@@ -12,10 +12,18 @@ import {
   getMythologies,
   getMythology,
   getStoriesForMythology,
+  getWorksForMythology,
 } from "@/lib/content/repository"
+import { workTypes } from "@/lib/content/schema"
 import { figureTile } from "@/lib/figureTile"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { buildMetadata, metaDescription, mythologyJsonLd } from "@/lib/seo"
+import {
+  buildMetadata,
+  joinNames,
+  metaDescription,
+  mythologyJsonLd,
+  mythologyPageTitle,
+} from "@/lib/seo"
 import { paths } from "@/lib/site"
 
 const kindEyebrow = {
@@ -37,7 +45,11 @@ export const generateMetadata = async ({ params }: Props) => {
   const myth = getMythology((await params).slug)
   if (!myth) return {}
   return buildMetadata({
-    title: `${myth.name}とは？${myth.kind === "myth" ? "主な神々" : "主な人物"}・物語と解説記事`,
+    title: mythologyPageTitle(
+      myth.name,
+      myth.kind,
+      getWorksForMythology(myth).length > 0
+    ),
     description: metaDescription(myth.description),
     path: paths.mythology(myth.slug),
   })
@@ -49,6 +61,7 @@ const Page = async ({ params }: Props) => {
   const figures = getFiguresForMythology(myth)
   const articles = getArticlesForMythology(myth)
   const stories = getStoriesForMythology(myth)
+  const works = getWorksForMythology(myth)
   return (
     <>
       <JsonLd data={mythologyJsonLd(myth, figures)} />
@@ -93,6 +106,24 @@ const Page = async ({ params }: Props) => {
       {stories.length > 0 && (
         <Section title="主な物語" en="Stories" id="stories">
           <StoryList stories={stories} />
+        </Section>
+      )}
+      {works.length > 0 && (
+        <Section title={`${myth.name}を元ネタにした作品`} en="Works" id="works">
+          <TileList
+            items={works.map(({ work, characters }) => ({
+              href: paths.work(work.slug),
+              title: `『${work.title}』`,
+              eyebrow: workTypes[work.type],
+              description:
+                characters.length > 0
+                  ? `元ネタが登場する${characters.some((c) => c.kind !== "character") ? "キャラクター・設定" : "キャラクター"}：${joinNames(
+                      characters.map((c) => c.name),
+                      4
+                    )}`
+                  : undefined,
+            }))}
+          />
         </Section>
       )}
       <Section title={`${myth.name}の記事`} en="Articles" id="articles">

@@ -79,6 +79,14 @@ export const blocksToPlainText = (blocks: Block[]): string =>
           return block.items.map(stripInline).join(" ")
         case "image":
           return block.caption ?? ""
+        case "table":
+          return [
+            block.caption ?? "",
+            ...block.head,
+            ...block.rows.map((row) => row.join(" ")),
+          ]
+            .map(stripInline)
+            .join(" ")
       }
     })
     .join("\n")

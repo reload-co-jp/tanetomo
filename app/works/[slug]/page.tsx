@@ -8,14 +8,22 @@ import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { ImageFigure } from "@/components/common/ImageFigure"
 import { InfoTable } from "@/components/common/InfoTable"
 import { Link } from "@/components/common/Link"
-import { ChipList, PageHeader, Section } from "@/components/common/PageParts"
+import {
+  ChipList,
+  PageHeader,
+  Section,
+  TileList,
+} from "@/components/common/PageParts"
 import { SourceRefs } from "@/components/common/SourceRefs"
-import { workTypes } from "@/lib/content/schema"
+import { workTypes, type Work } from "@/lib/content/schema"
 import {
   getArticles,
   getArticlesForWork,
   getCharactersForWork,
+  getFiguresByIds,
   getImage,
+  getMotifFiguresForWork,
+  getRelatedWorks,
   getWorkImage,
   getMotifFigures,
   getMythologiesByIds,
@@ -24,7 +32,12 @@ import {
   getWorks,
 } from "@/lib/content/repository"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { buildMetadata, workJsonLd } from "@/lib/seo"
+import {
+  buildMetadata,
+  workJsonLd,
+  workPageDescription,
+  workPageTitle,
+} from "@/lib/seo"
 import { groupByKind, kindsLabel } from "@/lib/entryKind"
 import { paths, site } from "@/lib/site"
 import { css, Style } from "@/lib/styles/css"
@@ -41,25 +54,48 @@ export const generateStaticParams = () => {
     : [{ slug: "_" }]
 }
 
+/**
+ * 作品の元ネタになった神話・原典の名前（多い順）。
+ * キャラクターの主な元ネタの人物が属する神話を数え、作品の mythologyIds で補う。
+ */
+const workMythologyNames = (work: Work): string[] => {
+  const counts = new Map<string, number>()
+  for (const c of getCharactersForWork(work)) {
+    const figureId = c.motifs[0].figureId
+    const figure = figureId ? getFiguresByIds([figureId])[0] : undefined
+    const myth = figure && getMythologiesByIds(figure.mythologyIds)[0]
+    if (myth) counts.set(myth.name, (counts.get(myth.name) ?? 0) + 1)
+  }
+  const ranked = [...counts].sort((a, b) => b[1] - a[1]).map(([name]) => name)
+  const declared = getMythologiesByIds(work.mythologyIds).map((m) => m.name)
+  return [...new Set([...ranked, ...declared])]
+}
+
 export const generateMetadata = async ({ params }: Props) => {
   const work = getWork((await params).slug)
   if (!work) return {}
   const characters = getCharactersForWork(work)
+  const mythologyNames = workMythologyNames(work)
   return buildMetadata({
     title:
       work.seoTitle ??
-      `『${work.title}』${kindsLabel(characters)}の元ネタ一覧｜神話・伝承のモチーフ`,
+      workPageTitle({
+        title: work.title,
+        kinds: kindsLabel(characters),
+        entryCount: characters.length,
+        mythologyNames,
+      }),
     description:
       work.seoDescription ??
-      `『${work.title}』に登場する${characters
-        .slice(0, 4)
-        .map((c) => c.name)
-        .join(
-          "・"
-        )}などの${kindsLabel(characters)}の元ネタ・モチーフを、原典の神話とあわせて解説します。`.slice(
-        0,
-        160
-      ),
+      workPageDescription({
+        title: work.title,
+        kinds: kindsLabel(characters),
+        entries: characters.map((c) => ({
+          name: c.name,
+          origin: getMotifFigures(c)[0]?.name,
+        })),
+        mythologyNames,
+      }),
     path: paths.work(work.slug),
     image: getWorkImage(work),
     noindex: characters.length === 0 && getArticlesForWork(work).length === 0,
@@ -120,7 +156,8 @@ const Page = async ({ params }: Props) => {
   const characters = getCharactersForWork(work)
   const sources = getSourcesByIds(work.sourceIds)
   const direct = getArticlesForWork(work)
-  const motifFigures = [...new Set(characters.flatMap(getMotifFigures))]
+  const motifFigures = getMotifFiguresForWork(work)
+  const relatedWorks = getRelatedWorks(work, 6)
   const motifArticles = getArticles().filter(
     (a) =>
       !direct.includes(a) &&
@@ -257,6 +294,26 @@ const Page = async ({ params }: Props) => {
             items={motifFigures.map((f) => ({
               href: paths.figure(f.slug),
               label: f.name,
+            }))}
+          />
+        </Section>
+      )}
+
+      {relatedWorks.length > 0 && (
+        <Section
+          title="同じ元ネタが登場する作品"
+          en="Related Works"
+          id="related-works"
+        >
+          <TileList
+            items={relatedWorks.map(({ work: w, sharedFigures }) => ({
+              href: paths.work(w.slug),
+              title: `『${w.title}』`,
+              eyebrow: workTypes[w.type],
+              description: `共通する元ネタ：${sharedFigures
+                .slice(0, 4)
+                .map((f) => f.name)
+                .join("・")}${sharedFigures.length > 4 ? " ほか" : ""}`,
             }))}
           />
         </Section>

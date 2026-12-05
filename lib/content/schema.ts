@@ -77,6 +77,17 @@ export const blockSchema = z.discriminatedUnion("type", [
     imageId: id,
     caption: z.string().optional(),
   }),
+  z.object({
+    /** 比較表（原典と作品の対応など）。セルにはインライン記法（リンク・強調）を使える */
+    type: z.literal("table"),
+    /** 表の見出し（キャプション） */
+    caption: z.string().optional(),
+    /** 列見出し */
+    head: z.array(z.string().min(1)).min(2),
+    /** 行（各行のセル数は列見出しと同じにする） */
+    rows: z.array(z.array(z.string())).min(1),
+    ...claimRefs,
+  }),
 ])
 export type Block = z.infer<typeof blockSchema>
 

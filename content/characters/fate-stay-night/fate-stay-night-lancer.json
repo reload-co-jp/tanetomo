@@ -65,32 +65,32 @@
       "text": "ランサーは槍兵のサーヴァントで、紅い魔槍を持つ。真名はケルト神話の大英雄でアイルランドの光の皇子クー・フーリン。死力を尽くした戦いを求めて召喚に応じた。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-lancer-work-gaebolg",
       "text": "宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、呪いの槍で因果を逆転し、「敵の心臓に命中している」という結果を作ったのちに攻撃を放つ。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-lancer-work-rune",
       "text": "ランサーは18の原初のルーンを習得しており、魔術にも秀でている。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-lancer-work-survive",
       "text": "ランサーは「戦闘続行」スキルの恩恵により、勝つよりも生き残ることに特化したサーヴァントとも称される。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-lancer-myth-name",

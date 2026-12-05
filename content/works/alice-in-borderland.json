@@ -12,7 +12,7 @@
   "synopsis": "退屈な毎日にうんざりし、ゲームばかりしていた青年・有栖良平（アリス）。ある夜、親友のカルベ、チョータと渋谷で騒いでいたところ、夜空に花火のような光が上がり、気がつくと三人は人のいない東京に立っていました。\n\nわけもわからないまま参加させられた最初のげぇむで、三人はこの世界のルールを知ります。生き残るためには、次々とげぇむに挑み続けるしかありません。やがてアリスは、一人で生き抜いてきたクライマーの少女ウサギと出会い、滞在者たちが集まる拠点「ビーチ」の存在を知ることになります。",
   "mythologyIds": ["alice-in-wonderland"],
   "articleIds": [],
-  "sourceIds": ["work-alice-in-borderland"],
+  "sourceIds": ["work-alice-in-borderland", "carroll-alice"],
   "highlights": [
     {
       "title": "主要人物の名前は『不思議の国のアリス』から",
@@ -27,5 +27,225 @@
       "text": "原作のハートの女王は、生きたフラミンゴを槌に、ハリネズミを球にしてクロッケーを楽しみ、気に入らない者に「首をはねよ！」と命じます。今際の国でハートのQのミラがアリスに挑むげぇむが「くろっけぇ」なのは、この有名な場面への目くばせです。"
     }
   ],
-  "imageIds": ["tenniel-alice-croquet"]
+  "imageIds": ["tenniel-alice-croquet"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "元ネタはルイス・キャロルの『不思議の国のアリス』",
+      "anchor": "source"
+    },
+    {
+      "type": "paragraph",
+      "text": "『今際の国のアリス』の元ネタは、ルイス・キャロルの児童小説『[不思議の国のアリス](/sources/alice-in-wonderland/)』です。主人公のアリス（有栖）をはじめ、ウサギ（宇佐木）、チシヤ、ボーシヤなど、主要な登場人物の多くが原作の登場人物にちなんだ名前をもっています。",
+      "claimIds": ["aib-w-names"]
+    },
+    {
+      "type": "paragraph",
+      "text": "借りているのは名前だけではありません。「見知らぬ世界に迷い込む」「トランプの住人が支配する」「最後に目を覚ます」という原作の骨組みが、命がけのサバイバルの物語に置き換えられています。以下では、登場人物・トランプ・結末の三つの観点から、作品と原作を比べます。",
+      "claimIds": ["aib-w-structure"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場人物と原作の対応表",
+      "anchor": "characters-table"
+    },
+    {
+      "type": "table",
+      "caption": "『今際の国のアリス』の主な登場人物と『不思議の国のアリス』の元ネタ",
+      "head": [
+        "作品の登場人物",
+        "原作の元ネタ",
+        "原作での姿",
+        "作品での役回り"
+      ],
+      "rows": [
+        [
+          "[アリス](/characters/alice-in-borderland-arisu/)（有栖良平）",
+          "[アリス](/figures/alice/)",
+          "白ウサギを追ってウサギ穴に飛び込み、不思議の国に迷い込む少女（第1章）",
+          "人のいない東京「今際の国」に迷い込み、「げぇむ」に挑む主人公"
+        ],
+        [
+          "[ウサギ](/characters/alice-in-borderland-usagi/)（宇佐木柚葉）",
+          "[白ウサギ](/figures/white-rabbit/)",
+          "懐中時計を手に「遅れちゃう！」と急ぎ、アリスを不思議の国へ導く（第1章）",
+          "アリスと出会い、ともに生き抜くヒロイン"
+        ],
+        [
+          "[チシヤ](/characters/alice-in-borderland-chishiya/)（苣屋駿太郎）",
+          "[チェシャ猫](/figures/cheshire-cat/)",
+          "「ここではみんな狂ってる」と語り、姿を消したり現したりする（第6章）",
+          "今際の国を「童話の世界」と呼び、一歩引いた立場から駆け引きを続ける"
+        ],
+        [
+          "[ボーシヤ](/characters/alice-in-borderland-boshiya/)（弾間剛）",
+          "[帽子屋](/figures/hatter/)",
+          "「時間」とけんかして6時のまま、終わらないお茶会を続ける（第7章）",
+          "終わりの見えない日々を過ごす拠点「ビーチ」を率いる"
+        ],
+        [
+          "[ミラ](/characters/alice-in-borderland-mira/)（加納未来）",
+          "[ハートの女王](/figures/queen-of-hearts/)",
+          "フラミンゴとハリネズミでクロッケーをし、「首をはねよ！」と叫ぶ（第8章）",
+          "絵札「ハートのQ」として「くろっけぇ」を主催する"
+        ]
+      ],
+      "claimIds": [
+        "aib-w-names",
+        "aib-w-hole",
+        "aib-w-cat",
+        "aib-w-hatter",
+        "aib-w-croquet"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "名前の対応は作中の命名から明らかですが、性格や役回りの重なりは人物ごとに濃淡があります。たとえばミラはクロッケーの場面を直接踏まえていますが、怒りっぽい原作の女王とは対照的に、無表情で人の心を操る人物として描かれています。それぞれの詳しい比較は、表の各キャラクターのページで解説しています。",
+      "claimIds": ["aib-w-depth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "トランプのマークの役割：原作は身分、作品は「げぇむ」の種類",
+      "anchor": "cards"
+    },
+    {
+      "type": "paragraph",
+      "text": "原作の第8章で、ハートの女王の行列はトランプの姿をした者たちで構成されています。先頭は棍棒（クラブ）を持った10人の兵士、次にダイヤで飾られた10人の廷臣、続いてハートで飾られた10人の王子・王女です。白いバラを赤く塗っていた庭師たちも「2」「5」「7」という数で呼び合い、アリスは「なんだ、ただのトランプじゃない」と心の中でつぶやきます。",
+      "claimIds": ["aib-w-procession"]
+    },
+    {
+      "type": "paragraph",
+      "text": "今際の国では、トランプのマークが「げぇむ」の種類を、数字が難しさを表します。スペードは肉体、ダイヤは知能、クラブはチームワーク、ハートは人の心をもてあそぶ心理戦です。物語が進むと、「ハートのQ」のように絵札の名を名乗る「国民」が現れます。",
+      "claimIds": ["aib-w-suits"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "編集部の考察",
+      "text": "原作ではマークがトランプの住人の身分（兵士・廷臣・王族）を表し、作品では挑む「げぇむ」の性質を表しています。どちらもトランプを、人の役割や力に結びつけて世界のルールにしている点が共通しています。ただし、作者がこの対応を意図したかどうかを示す資料は確認できていません。",
+      "claimIds": ["aib-w-cards-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "結末：夢からの目覚めと臨死体験",
+      "anchor": "ending"
+    },
+    {
+      "type": "paragraph",
+      "text": "原作の第12章で、アリスが「あんたたちなんか、ただのトランプのくせに！」と叫ぶと、トランプが舞い上がって襲いかかり、アリスは姉のひざの上で目を覚まします。不思議の国の出来事は、すべて夢だったのです。",
+      "claimIds": ["aib-w-wake"]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品では、今際の国が隕石の落下で臨死状態にあった人々が経験した世界だったことが明かされ、アリスは現実の世界で、今際の国の記憶を失った状態で目を覚まします。「夢」を「臨死体験」に置き換えながら、迷い込んだ世界から最後に目覚めるという原作の構造を受け継いでいるといえます。詳しくは[アリスのページ](/characters/alice-in-borderland-arisu/)で比べています。",
+      "claimIds": ["aib-w-end", "aib-w-end-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "aib-w-names",
+      "text": "本作品の登場人物名はほとんど片仮名で書かれ、主人公のアリスをはじめ『不思議の国のアリス』の登場人物にちなんだ名前の人物が多い。",
+      "classification": "creative",
+      "sourceIds": ["work-alice-in-borderland"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。作品本編での照合は未了。"
+    },
+    {
+      "id": "aib-w-structure",
+      "text": "見知らぬ世界に迷い込み、トランプの住人が支配する世界を経て、最後に目を覚ますという原作の筋立てが、作品の物語の骨組みと対応している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "編集部の比較。原作の該当箇所は第1・8・12章。"
+    },
+    {
+      "id": "aib-w-hole",
+      "text": "アリスは、懐中時計をチョッキのポケットから取り出して急ぐ白ウサギの後を追い、ウサギ穴に飛び込んだ。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第1章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-cat",
+      "text": "チェシャ猫は「ここではみんな狂ってるのさ。わたしも狂ってるし、きみも狂ってる」と言い、姿を消したり現したりした。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第6章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-hatter",
+      "text": "帽子屋は「時間」とけんかして以来いつも6時のままで、ずっとお茶の時間が続いていると語った。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第7章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-croquet",
+      "text": "ハートの女王のクロッケーでは、球は生きたハリネズミ、木槌は生きたフラミンゴで、女王は1分に一度は「首をはねよ！」と叫んだ。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第8章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-depth",
+      "text": "ミラはクロッケーによる対決でハートの女王を踏まえるが、怒りっぽい原作の女王とは対照的に、無表情で心理を操る人物として造形されている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-procession",
+      "text": "女王の行列は、棍棒（clubs）を持った10人の兵士、ダイヤで飾られた10人の廷臣、ハートで飾られた10人の王子・王女の順に進んだ。兵士はバラを塗っていた庭師と同じく平たい長方形の姿で、庭師たちは2・5・7と呼び合っていた。アリスは彼らを「ただのトランプ」と考えた。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第8章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-suits",
+      "text": "げぇむはトランプのカードと結びつき、マークが種類（スペード＝肉体、ダイヤ＝知能、クラブ＝チームワーク、ハート＝心理戦）を、数字が難しさを表す。物語の後半では絵札の名を名乗る「国民」が登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-alice-in-borderland"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。作品本編での照合は未了。"
+    },
+    {
+      "id": "aib-w-cards-cmp",
+      "text": "原作のマークは住人の身分を、作品のマークはげぇむの性質を表し、どちらもトランプを人の役割や力に結びつけている。作者の意図は未確認。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-wake",
+      "text": "アリスが「あんたたちなんか、ただのトランプのくせに！」と言うと、トランプが舞い上がって襲いかかり、アリスは姉のひざで目を覚ました。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "sourceLocation": "『不思議の国のアリス』第12章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aib-w-end",
+      "text": "「今際の国」は隕石落下で臨死状態にあった人々が経験した世界で、アリスは現実世界でその記憶を失った状態で目覚める。",
+      "classification": "creative",
+      "sourceIds": ["work-alice-in-borderland"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。作品本編での照合は未了。"
+    },
+    {
+      "id": "aib-w-end-cmp",
+      "text": "原作の夢の世界を臨死体験の世界に置き換えつつ、迷い込んで最後に目覚める構造を受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

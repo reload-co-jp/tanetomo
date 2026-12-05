@@ -314,8 +314,21 @@ export const validateContent = (
           ? block.items
           : block.type === "image"
             ? []
-            : [block.text]
+            : block.type === "table"
+              ? block.head
+              : [block.text]
       if (texts.some(isBlank)) error(f, `${at}: 空のテキストがあります`)
+      if (block.type === "table") {
+        block.rows.forEach((row, r) => {
+          if (row.length !== block.head.length)
+            error(
+              f,
+              `${at}: 表の ${r + 1} 行目のセル数（${row.length}）が列見出し（${block.head.length}）と一致しません`
+            )
+          if (isBlank(row[0] ?? ""))
+            error(f, `${at}: 表の ${r + 1} 行目の先頭セルが空です`)
+        })
+      }
       const next = blocks[i + 1]
       if (
         block.type === "heading" &&

@@ -89,25 +89,32 @@ export const getTags = (): { name: string; count: number }[] => {
 
 /**
  * 関連記事を算出する。
- * 明示指定（relatedArticleIds）を優先し、残りは共有する人物・テーマ・作品・
- * 神話体系・カテゴリー・タグの重み付きスコアで並べる。
+ * 明示指定（relatedArticleIds）を優先し、残りは関連性の重み付きスコアで並べる。
+ * 重みは「同じ作品 → 同じキャラクター・人物 → 同じ物語・神話 → 同じテーマ（モチーフ）
+ * → タグ・カテゴリー」の順に大きくする。
  */
+export const relatedArticleScore = (a: Article, b: Article): number => {
+  const overlap = (x: string[], y: string[]) =>
+    x.filter((v) => y.includes(v)).length
+  return (
+    overlap(a.workIds, b.workIds) * 4 +
+    overlap(a.characterIds, b.characterIds) * 4 +
+    overlap(a.figureIds, b.figureIds) * 3 +
+    overlap(a.storyIds, b.storyIds) * 2 +
+    overlap(a.mythologyIds, b.mythologyIds) * 2 +
+    overlap(a.topicIds, b.topicIds) * 2 +
+    overlap(a.tags, b.tags) +
+    (a.category === b.category ? 1 : 0)
+  )
+}
+
 export const getRelatedArticles = (article: Article, limit = 4): Article[] => {
   const explicit = pick(getArticles(), article.relatedArticleIds)
-  const overlap = (a: string[], b: string[]) =>
-    a.filter((v) => b.includes(v)).length
   const scored = getArticles()
     .filter((a) => a.id !== article.id && !explicit.includes(a))
     .map((a) => ({
       article: a,
-      score:
-        overlap(a.figureIds, article.figureIds) * 3 +
-        overlap(a.storyIds, article.storyIds) * 3 +
-        overlap(a.topicIds, article.topicIds) * 2 +
-        overlap(a.workIds, article.workIds) * 2 +
-        overlap(a.mythologyIds, article.mythologyIds) +
-        overlap(a.tags, article.tags) +
-        (a.category === article.category ? 1 : 0),
+      score: relatedArticleScore(a, article),
     }))
     .filter((s) => s.score > 0)
     .sort((x, y) => y.score - x.score || newestFirst(x.article, y.article))
@@ -372,14 +379,104 @@ export const getCharactersForArticle = (article: Article): Character[] => {
   return [...explicit, ...viaFigure]
 }
 
-/** 同じ人物・怪物を元ネタにした、ほかのキャラクター */
+/**
+ * 同じ人物・怪物を元ネタにした、ほかのキャラクター。
+ * 主な元ネタ（最初のモチーフ）が同じもの → 共有する元ネタの数が多いもの →
+ * 別の作品のもの、の順に並べる（同じ作品のキャラクターは別の欄で一覧できるため）。
+ */
 export const getCharactersWithSameMotif = (
-  character: Character
+  character: Character,
+  limit = Infinity
 ): Character[] => {
   const figureIds = getMotifFigures(character).map((f) => f.id)
-  return getCharacters().filter(
-    (c) =>
-      c.id !== character.id &&
-      c.motifs.some((m) => m.figureId && figureIds.includes(m.figureId))
-  )
+  const main = character.motifs[0].figureId
+  return getCharacters()
+    .filter(
+      (c) =>
+        c.id !== character.id &&
+        c.motifs.some((m) => m.figureId && figureIds.includes(m.figureId))
+    )
+    .map((c) => {
+      const shared = new Set(
+        c.motifs.flatMap((m) =>
+          m.figureId && figureIds.includes(m.figureId) ? [m.figureId] : []
+        )
+      ).size
+      const sameMain = main !== undefined && c.motifs[0].figureId === main
+      return {
+        c,
+        score:
+          (sameMain ? 10 : 0) +
+          shared * 2 +
+          (c.workId !== character.workId ? 1 : 0),
+      }
+    })
+    .sort((x, y) => y.score - x.score)
+    .map((x) => x.c)
+    .slice(0, limit)
+}
+
+/** 作品に登場するキャラクターの元ネタになった人物・怪物（重複なし） */
+const motifFiguresByWork = new Map<string, Figure[]>()
+export const getMotifFiguresForWork = (work: Work): Figure[] => {
+  const cached = motifFiguresByWork.get(work.id)
+  if (cached) return cached
+  const figures = uniq(getCharactersForWork(work).flatMap(getMotifFigures))
+  motifFiguresByWork.set(work.id, figures)
+  return figures
+}
+
+/**
+ * 同じ人物・怪物を元ネタにした、ほかの作品。
+ * 共有する元ネタの人物の数で並べ、同数なら作品に紐づく神話体系の重なりで並べる。
+ * 共有する人物（表示用）も返す。
+ */
+export const getRelatedWorks = (
+  work: Work,
+  limit = 6
+): { work: Work; sharedFigures: Figure[] }[] => {
+  const figures = getMotifFiguresForWork(work)
+  const figureIds = new Set(figures.map((f) => f.id))
+  return getWorks()
+    .filter((w) => w.id !== work.id)
+    .map((w) => {
+      const sharedFigures = getMotifFiguresForWork(w).filter((f) =>
+        figureIds.has(f.id)
+      )
+      const sharedMyths = w.mythologyIds.filter((id) =>
+        work.mythologyIds.includes(id)
+      ).length
+      return {
+        work: w,
+        sharedFigures,
+        score: sharedFigures.length * 3 + sharedMyths,
+      }
+    })
+    .filter((x) => x.sharedFigures.length > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map(({ work, sharedFigures }) => ({ work, sharedFigures }))
+}
+
+/**
+ * 神話・原典を元ネタにした作品。
+ * 作品の mythologyIds で明示したもの＋登場キャラクターの元ネタの人物がその神話に属するもの。
+ * 元ネタになったキャラクターの数が多い順に並べ、キャラクター（表示用）も返す。
+ */
+export const getWorksForMythology = (
+  mythology: Mythology
+): { work: Work; characters: Character[] }[] => {
+  const figureIds = new Set(getFiguresForMythology(mythology).map((f) => f.id))
+  return getWorks()
+    .map((work) => ({
+      work,
+      characters: getCharactersForWork(work).filter((c) =>
+        c.motifs.some((m) => m.figureId && figureIds.has(m.figureId))
+      ),
+    }))
+    .filter(
+      (x) =>
+        x.characters.length > 0 || x.work.mythologyIds.includes(mythology.id)
+    )
+    .sort((a, b) => b.characters.length - a.characters.length)
 }

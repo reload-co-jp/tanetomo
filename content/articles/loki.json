@@ -15,7 +15,7 @@
     "トリックスター"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": ["loki", "thor", "odin", "freyja"],
@@ -27,6 +27,7 @@
   "sourceIds": [
     "work-record-of-ragnarok",
     "work-danmachi",
+    "work-god-of-war-2018",
     "snorri-edda",
     "poetic-edda"
   ],
@@ -47,6 +48,11 @@
       "type": "paragraph",
       "text": "『ダンジョンに出会いを求めるのは間違っているだろうか』（ダンまち）のロキは、ロキ・ファミリアを率いる女神です。天界では退屈しのぎにほかの神々を扇動して殺し合いをさせようとする物騒な神で、トリックスターとも言われていましたが、下界に来てから丸くなったとされます。",
       "claimIds": ["loki-work-dm"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『ゴッド・オブ・ウォー』（2018）では、主人公クレイトスの息子アトレウスに、母が付けた本当の名が「ロキ」であったことが物語の終わりに明かされます。作品と北欧神話の対応は「[『ゴッド・オブ・ウォー』の元ネタ](/articles/god-of-war-norse-mythology/)」で解説しています。",
+      "claimIds": ["loki-work-gow"]
     },
     {
       "type": "heading",
@@ -82,7 +88,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ロキのいたずらは、ときに神々に益ももたらしました。ロキがトールの妻シヴの髪を切り落としたことがきっかけで、小人たちが黄金の髪、オーディンの槍グングニル、トールの槌ミョルニルなどの宝を作ることになります。",
+      "text": "ロキのいたずらは、ときに神々に益ももたらしました。ロキが[トール](/articles/thor/)の妻シヴの髪を切り落としたことがきっかけで、小人たちが黄金の髪、オーディンの槍グングニル、トールの槌ミョルニルなどの宝を作ることになります。",
       "claimIds": ["loki-sif"]
     },
     {
@@ -273,6 +279,14 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "loki-work-gow",
+      "text": "『ゴッド・オブ・ウォー』（2018）では、旅の終わりに、母フェイがアトレウスに付けた名前が「ロキ」であることが明かされる。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。作品本編での照合は未了。"
     }
   ]
 }

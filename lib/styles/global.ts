@@ -393,6 +393,8 @@ export const globalCss = css`
 
   .t-two-col {
     display: grid;
+    /* 横スクロールする表などの幅で列が広がらないよう、最小幅を 0 にする */
+    grid-template-columns: minmax(0, 1fr);
     gap: 40px;
   }
   @media ${bp.lg} {

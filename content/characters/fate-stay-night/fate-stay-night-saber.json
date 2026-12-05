@@ -5,6 +5,8 @@
   "reading": "せいばー",
   "alternativeNames": ["アルトリア・ペンドラゴン"],
   "workId": "fate-stay-night",
+  "seoTitle": "セイバー（アルトリア）の元ネタは？アーサー王伝説との違いを原典で解説",
+  "seoDescription": "『Fate/stay night』のセイバーの真名はアルトリア・ペンドラゴン、つまりアーサー王。石に刺さった選定の剣、湖の乙女のエクスカリバー、鞘とアヴァロンを、マロリー『アーサー王の死』の原典と比べて解説します。",
   "description": {
     "text": "聖杯戦争で主人公・衛宮士郎に召喚された、剣士（セイバー）のクラスのサーヴァント。少女の姿をした騎士で、王としてふるまう。",
     "claimIds": ["fsn-sa-work"]
@@ -96,40 +98,40 @@
       "text": "セイバーは、衛宮士郎に召喚された剣士（セイバー）のクラスのサーヴァントで、少女の姿をした騎士である。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-sa-work-name",
       "text": "セイバーの真名はアルトリア・ペンドラゴン（アーサー王）。作中では、選定の剣を岩から引き抜いた少女アルトリアが性別を偽ってアーサーを名乗り王になったとされ、肉体の成長はその瞬間から止まった。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-sa-work-excalibur",
       "text": "宝具「約束された勝利の剣（エクスカリバー）」は、使い手の魔力を光に変換し斬撃として放つ。セイバーがこれを使ったことで真名が明らかになる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-sa-work-caliburn",
       "text": "選定の剣「勝利すべき黄金の剣（カリバーン）」は、生前の時点で折れている。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-sa-work-avalon",
       "text": "「全て遠き理想郷（アヴァロン）」は、アーサー王が死後にたどり着いた妖精郷と同じ名を持つエクスカリバーの鞘で、治癒や老化の停滞をもたらす。生前のセイバーの手元からは失われている。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-sa-myth-birth",
@@ -203,5 +205,22 @@
     }
   ],
   "sourceIds": ["work-fate-stay-night", "malory-morte-darthur"],
-  "articleIds": []
+  "articleIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典のアーサー王をもっと知る",
+      "anchor": "read-more"
+    },
+    {
+      "type": "paragraph",
+      "text": "セイバーの元ネタであるアーサー王の物語は、15世紀にトマス・マロリーがまとめた『アーサー王の死』でよく知られています。石に刺さった剣を抜いて王となり、湖の乙女からエクスカリバーを授かり、致命傷を負ってアヴィリオンへ去るまでの王の生涯は「[アーサー王とは](/articles/king-arthur/)」で、円卓の騎士やランスロットとグィネヴィアの恋を含む伝説の全体像は「[アーサー王伝説とは](/articles/arthurian-legend-overview/)」で解説しています。『Fate』シリーズのほかのサーヴァントの元ネタは「[Fateシリーズのサーヴァント元ネタ一覧](/articles/fate-servants-origins/)」にまとめています。",
+      "claimIds": [
+        "fsn-sa-myth-stone",
+        "fsn-sa-myth-lake",
+        "fsn-sa-myth-avilion"
+      ]
+    }
+  ]
 }

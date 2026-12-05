@@ -53,16 +53,16 @@
       "text": "アサシンは、キャスターのルール違反によって、柳洞寺の山門を依り代に「マスターが存在しない」状態で召喚されたサーヴァントで、侍姿をしている。英霊としての真名は佐々木小次郎だが、作中世界では佐々木小次郎は架空の人物であり、彼を演じるのにもっとも適した無名の剣士の亡霊が、佐々木小次郎という架空の英霊の殻をかぶった存在である。依り代となった山門を離れることができないため、山門の護りを命じられている。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-as-work-sword",
       "text": "アサシンの得物は5尺あまりの刀で、宝具は持たないが、磨き抜かれた剣技は「多重次元屈折現象」と呼ばれる魔法域に達し、魔力を使わず、まったく同時に3つの斬撃を繰り出す必殺の「燕返し」を編み出している。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fsn-as-myth-name",

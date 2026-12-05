@@ -4,7 +4,7 @@
   "title": "クー・フーリンとは？『Fate』ランサーの元ネタ、ゲイ・ボルグとゲシュ（禁忌）をケルト神話の原典から解説",
   "shortTitle": "クー・フーリンの元ネタ",
   "eyecatchText": "クー・フーリン",
-  "description": "『Fate/stay night』のランサーの真名クー・フーリン。「クランの猛犬」という名の由来、師スカアハ、親友フェル・ディアドを倒した槍ゲイ・ボルグ、犬の肉の禁忌を破って迎えた最期まで、アイルランドの原典から解説します。",
+  "description": "『Fate』ランサーの真名クー・フーリンは、アルスター物語群の少年英雄。「クランの猛犬」の名の由来、父ルー、師スカアハ、親友フェル・ディアドを倒したゲイ・ボルグ、犬の肉の禁忌を破って迎えた最期まで、原典から解説します。",
   "lead": "『Fate/stay night』で紅い魔槍を振るうランサー。その真名は、アイルランドの英雄クー・フーリンです。「必ず心臓を貫く」槍ゲイ・ボルグは、原典ではどのような武器だったのか。犬にまつわる名前と禁忌、そして壮絶な最期を、中世アイルランドの物語からたどります。",
   "category": "character-origins",
   "tags": [
@@ -16,7 +16,7 @@
     "スカアハ"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": ["cu-chulainn", "scathach", "medb", "lugh"],
@@ -32,7 +32,8 @@
   "sourceIds": [
     "work-fate-stay-night",
     "tain-bo-cuailnge",
-    "aided-con-culainn"
+    "aided-con-culainn",
+    "cath-maige-tuired"
   ],
   "relatedArticleIds": [
     "celtic-mythology-overview",
@@ -48,8 +49,51 @@
     },
     {
       "type": "paragraph",
-      "text": "『Fate/stay night』のランサーは、紅い魔槍を持つ槍兵のサーヴァントです。真名はケルト神話の大英雄でアイルランドの「光の皇子」クー・フーリン。宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、「敵の心臓に命中している」という結果を先に作ってから攻撃を放つ、因果を逆転させる呪いの槍とされています。",
+      "text": "『Fate/stay night』のランサーは、紅い魔槍を持つ槍兵のサーヴァントです。真名はケルト神話の大英雄でアイルランドの「光の皇子」クー・フーリン。宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、「敵の心臓に命中している」という結果を先に作ってから攻撃を放つ、因果を逆転させる呪いの槍とされています。シリーズのほかのサーヴァントの元ネタは「[Fateシリーズのサーヴァント元ネタ一覧](/articles/fate-servants-origins/)」にまとめています。",
       "claimIds": ["cc-work", "cc-work-gaebolg"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "クー・フーリンとは——アルスター物語群の少年英雄",
+      "anchor": "who"
+    },
+    {
+      "type": "paragraph",
+      "text": "クー・フーリンは、中世アイルランドの写本に伝わる「アルスター物語群」の主人公です。アルスター（ウラド）の王コンホヴァルのもとで育った少年英雄で、その活躍の中心となる叙事物語『クアルンゲの牛捕り』では、5歳で都エウィン・ワハの少年たちの仲間入りをし、6歳で武芸を学びに出て、7歳で武器を取り、敵軍に立ち向かったときは17歳だったと語られます。ケルト神話の資料と物語群の分け方は「[ケルト神話とは](/articles/celtic-mythology-overview/)」で解説しています。",
+      "claimIds": ["cc-age"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『クアルンゲの牛捕り』は、題名のとおり、コナハトの女王メドヴがクアルンゲの牛を求めてアルスターに攻め入る戦いの物語です。このときアルスターの戦士たちは、王コンホヴァルをはじめ衰弱に陥って戦えませんでした。それを免れていたのはクー・フーリンと父スアルタウだけで、クー・フーリンはアイルランドの四つの州の軍勢を、ほぼただ一人で国境に食い止め続けます。",
+      "claimIds": ["cc-debility"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "父は光の神ルー",
+      "anchor": "lugh"
+    },
+    {
+      "type": "paragraph",
+      "text": "人間の父スアルタウとは別に、クー・フーリンには神の父がいます。戦いで深い傷を負ったクー・フーリンの前に一人の戦士が現れ、「わたしは妖精の丘から来たお前の父、ルー・マク・エスレンだ」と名乗りました。ルーはクー・フーリンを三日三晩眠らせ、そのあいだ代わりに軍勢と戦い、目覚めるまでに傷をすべて癒したといいます。",
+      "claimIds": ["cc-lug"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ルーは、神々の一族トゥアタ・デー・ダナンの若き英雄で、『マグ・トゥレドの戦い』では、フォウォレの王バロールの邪眼を投石器の石で撃ち抜いて倒しています。『Fate』シリーズなどでクー・フーリンが「光の皇子」と呼ばれる背景には、この父子の関係があると考えられます。ルーの物語は「[ルーとバロール](/articles/lugh-and-balor/)」で解説しています。",
+      "claimIds": ["cc-lug-balor", "cc-cmp-lug"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "戦いの前の「大いなるゆがみ」",
+      "anchor": "distortion"
+    },
+    {
+      "type": "paragraph",
+      "text": "傷の癒えたクー・フーリンが再び軍勢に向かうとき、その体には「大いなるゆがみ」が起こります。全身の肉は流れの中の木や葦のように震え、足やすね、膝が後ろへ、かかとやふくらはぎが前へと入れ替わり、恐ろしく、見分けのつかない異形の姿になったと語られます。美しい少年英雄が、戦いのときには人ならぬ姿に変わる。この二面性も、原典のクー・フーリンの大きな特徴です。",
+      "claimIds": ["cc-distortion"]
     },
     {
       "type": "heading",
@@ -147,8 +191,10 @@
       "type": "list",
       "ordered": false,
       "items": [
+        "クー・フーリンはアルスター物語群の主人公で、『クアルンゲの牛捕り』でメドヴの軍勢を17歳でほぼ一人で食い止めた",
         "クー・フーリンの名は、鍛冶師クランの番犬の代わりを申し出たことに由来する",
         "スカアハのもとで、乳兄弟フェル・ディアドとともに武芸を学んだ",
+        "神の父ルーが現れて三日三晩眠らせ、傷を癒した。戦いの前には体が「大いなるゆがみ」で異形に変わる",
         "原典のゲイ・ボルグは、足で投げ、体内で二十四に分かれる槍",
         "犬の肉を食べてはならない禁忌を破らされ、石柱に体を結んで立ったまま死んだ"
       ],
@@ -161,24 +207,24 @@
       "text": "ランサーは槍兵のサーヴァントで紅い魔槍を持つ。真名はケルト神話の大英雄でアイルランドの光の皇子クー・フーリン。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "cc-work-gaebolg",
       "text": "宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、呪いの槍で因果を逆転し、「敵の心臓に命中している」という結果を作ったのちに攻撃を放つ。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "cc-work-survive",
       "text": "ランサーは「戦闘続行」スキルの恩恵により、勝つよりも生き残ることに特化したサーヴァントとも称される。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "cc-name-1",
@@ -258,6 +304,54 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "作者の意図は確認できないため、筆者の読みとして示す。"
+    },
+    {
+      "id": "cc-age",
+      "text": "フェルグスによれば、クー・フーリンは5歳でエウィン・ワハの少年たちのもとへ行き、6歳でスカアハのもとへ武芸を学びに行き、7歳で武器を取った。今は17歳である。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 134頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cc-debility",
+      "text": "コンホヴァルとアルスターの戦士たちは衰弱に陥っており、それを免れていたのはクー・フーリンとその父スアルタウだけだった。クー・フーリンは自らを「アイルランドの四つの大きな州にただ一人で立ち向かっている」と語る。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 126頁・131頁・183頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cc-lug",
+      "text": "妖精の丘から来た戦士が「わたしはお前の父、ルー・マク・エスレン」と名乗り、クー・フーリンを三日三晩眠らせて、そのあいだ軍勢と戦い、傷をすべて癒した。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 183–184頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cc-lug-balor",
+      "text": "バロールのまぶたが上げられると、ルーは投石器で石を放ち、石は眼を頭の後ろまで突き抜けさせた。",
+      "classification": "fact",
+      "sourceIds": ["cath-maige-tuired"],
+      "sourceLocation": "『マグ・トゥレドの戦い』Stokes 英訳 Revue Celtique 12, 101頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cc-cmp-lug",
+      "text": "作品などでクー・フーリンを「光の皇子」と呼ぶ背景には、神ルーの子という原典の設定があると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "「光の皇子」という呼び名そのものは原典の表現ではない。"
+    },
+    {
+      "id": "cc-distortion",
+      "text": "大いなるゆがみがクー・フーリンに起こり、恐ろしく、多くの形をもつ、見分けのつかない姿になった。全身の肉は流れの中の木や葦のように震え、足・すね・膝は後ろへ、かかと・ふくらはぎは前へ来た。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 187頁",
+      "verificationStatus": "verified"
     }
   ]
 }

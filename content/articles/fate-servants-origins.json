@@ -1,0 +1,698 @@
+{
+  "id": "fate-servants-origins",
+  "slug": "fate-servants-origins",
+  "title": "Fateシリーズのサーヴァント元ネタ一覧｜真名と神話・伝説・歴史の原典を作品別に解説",
+  "shortTitle": "Fateシリーズのサーヴァント元ネタ一覧",
+  "eyecatchText": "Fate 英霊の元ネタ",
+  "description": "『Fate/stay night』『Fate/Zero』『Fate/Apocrypha』『Fate/Grand Order』『Fate/strange Fake』のサーヴァントの真名と元ネタを作品別の一覧表で整理。アーサー王、クー・フーリン、ギルガメシュ、カルナなどを伝える原典と、作品をまたぐ因縁の由来を解説します。",
+  "lead": "セイバーはアーサー王、ランサーはクー・フーリン——『Fate』シリーズのサーヴァントは、神話・伝説・歴史の英雄たちです。作品ごとにサーヴァントの真名と元ネタの人物、その人物を伝える原典を一覧表にまとめ、作品をまたいだ因縁が原典のどの物語に由来するのかを解説します。",
+  "category": "comparison",
+  "tags": [
+    "Fate",
+    "FGO",
+    "Fate/stay night",
+    "Fate/Zero",
+    "Fate/Apocrypha",
+    "Fate/Grand Order",
+    "サーヴァント",
+    "元ネタ一覧"
+  ],
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "status": "published",
+  "figureIds": [],
+  "storyIds": [],
+  "topicIds": [],
+  "workIds": [
+    "fate-stay-night",
+    "fate-zero",
+    "fate-apocrypha",
+    "fate-grand-order",
+    "fate-strange-fake"
+  ],
+  "mythologyIds": ["arthurian", "greek", "mesopotamian", "celtic", "indian"],
+  "characterIds": [],
+  "sourceIds": [
+    "work-fate-stay-night",
+    "work-fate-zero",
+    "work-fate-apocrypha",
+    "work-fate-grand-order",
+    "work-fate-strange-fake",
+    "tain-bo-cuailnge",
+    "gilgamesh-epic",
+    "malory-morte-darthur",
+    "mahabharata",
+    "shiji",
+    "apollodorus-library"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Fateシリーズのサーヴァントとは",
+      "anchor": "servant"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate』シリーズでは、神話・伝説・歴史に名を残した英雄が「サーヴァント」として召喚され、魔術師（マスター）と組んで聖杯をめぐって戦います。サーヴァントはセイバー（剣士）、ランサー（槍兵）、ライダー（騎兵）などの「クラス」の名で呼ばれ、本当の名である「真名」が、元ネタとなった英雄を指します。聖杯をめぐる戦いという枠組み自体も、アーサー王伝説の「聖杯」がモチーフです（[聖杯戦争](/characters/fate-stay-night-holy-grail-war/)）。",
+      "claimIds": ["fsh-servant"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この記事では、タネトモで元ネタを解説しているサーヴァントを作品別に一覧にし、元ネタの人物と、その人物を伝える代表的な原典をまとめました。表のキャラクター名から、作品の設定と原典を並べて比べた各ページに進めます。",
+      "claimIds": ["fsh-servant"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "表の読み方",
+      "text": "「元ネタを伝える主な原典」は、その人物について知るための代表的な資料で、作品の制作者が参照した資料という意味ではありません。また、セイバーが少女の姿で描かれるように、作品の設定は原典の人物像から大きく変えられていることがあります。作品の設定（CREATIVE）と原典の内容は、各キャラクターページで区別して解説しています。",
+      "claimIds": ["fsh-reading"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『Fate/stay night』のサーヴァントと元ネタ",
+      "anchor": "sn"
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/stay night』のサーヴァントの元ネタ一覧",
+      "head": [
+        "サーヴァント",
+        "真名・元ネタ",
+        "神話・伝説・歴史",
+        "元ネタを伝える主な原典"
+      ],
+      "rows": [
+        [
+          "[セイバー](/characters/fate-stay-night-saber/)",
+          "[アーサー王](/figures/arthur/)",
+          "アーサー王伝説",
+          "トマス・マロリー『アーサー王の死』"
+        ],
+        [
+          "[ランサー](/characters/fate-stay-night-lancer/)",
+          "[クー・フーリン](/figures/cu-chulainn/)",
+          "ケルト神話",
+          "『クアルンゲの牛捕り』"
+        ],
+        [
+          "[ライダー](/characters/fate-stay-night-rider/)",
+          "[メデューサ](/figures/medusa/)",
+          "ギリシャ神話",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[キャスター](/characters/fate-stay-night-caster/)",
+          "[メディア](/figures/medea/)",
+          "ギリシャ神話",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[バーサーカー](/characters/fate-stay-night-berserker/)",
+          "[ヘラクレス](/figures/heracles/)",
+          "ギリシャ神話",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[アサシン](/characters/fate-stay-night-assassin/)",
+          "[佐々木小次郎](/figures/sasaki-kojiro/)",
+          "近世日本の偉人",
+          "豊田景英『二天記』"
+        ],
+        [
+          "[ギルガメッシュ（前回のアーチャー）](/characters/fate-stay-night-gilgamesh/)",
+          "[ギルガメシュ](/figures/gilgamesh/)",
+          "メソポタミア神話",
+          "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
+        ]
+      ],
+      "claimIds": ["fsh-sn"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典を詳しく解説した記事：セイバーは「[アーサー王とは](/articles/king-arthur/)」、ランサーは「[クー・フーリンとは](/articles/cu-chulainn/)」、ライダーは「[メデューサとは](/articles/medusa/)」、バーサーカーは「[ヘラクレスとは](/articles/heracles/)」、ギルガメッシュは「[ギルガメシュ叙事詩とは](/articles/gilgamesh/)」。",
+      "claimIds": ["fsh-sn"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『Fate/Zero』のサーヴァントと元ネタ",
+      "anchor": "zero"
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/Zero』のサーヴァントの元ネタ一覧",
+      "head": [
+        "サーヴァント",
+        "真名・元ネタ",
+        "神話・伝説・歴史",
+        "元ネタを伝える主な原典"
+      ],
+      "rows": [
+        [
+          "[ライダー](/characters/fate-zero-rider/)",
+          "[アレクサンドロス大王](/figures/alexander/)",
+          "古代ギリシャ・ローマの偉人",
+          "プルタルコス『英雄伝（対比列伝）』"
+        ],
+        [
+          "[バーサーカー](/characters/fate-zero-berserker/)",
+          "[ランスロット](/figures/lancelot/)",
+          "アーサー王伝説",
+          "トマス・マロリー『アーサー王の死』"
+        ]
+      ],
+      "claimIds": ["fsh-zero"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典を詳しく解説した記事：ライダーは「[アレクサンドロス大王とは](/articles/alexander-the-great/)」。バーサーカーのランスロットを含む円卓の騎士の物語は「[アーサー王伝説とは](/articles/arthurian-legend-overview/)」。",
+      "claimIds": ["fsh-zero"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『Fate/Apocrypha』のサーヴァントと元ネタ",
+      "anchor": "apo"
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/Apocrypha』のサーヴァントの元ネタ一覧",
+      "head": [
+        "サーヴァント",
+        "真名・元ネタ",
+        "神話・伝説・歴史",
+        "元ネタを伝える主な原典"
+      ],
+      "rows": [
+        [
+          "[ルーラー](/characters/fate-apocrypha-ruler/)",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
+          "中世ヨーロッパの偉人",
+          "ルーアンの異端審問法廷（記録）『ジャンヌ・ダルク処刑裁判記録』"
+        ],
+        [
+          "[赤のセイバー](/characters/fate-apocrypha-red-saber/)",
+          "[モードレッド](/figures/mordred/)",
+          "アーサー王伝説",
+          "トマス・マロリー『アーサー王の死』"
+        ],
+        [
+          "[赤のランサー](/characters/fate-apocrypha-red-lancer/)",
+          "[カルナ](/figures/karna/)",
+          "インド神話",
+          "ヴィヤーサ『マハーバーラタ』"
+        ],
+        [
+          "[赤のバーサーカー](/characters/fate-apocrypha-red-berserker/)",
+          "[スパルタクス](/figures/spartacus/)",
+          "古代ギリシャ・ローマの偉人",
+          "プルタルコス『英雄伝（対比列伝）』"
+        ],
+        [
+          "[黒のランサー](/characters/fate-apocrypha-black-lancer/)",
+          "[ドラキュラ伯爵](/figures/dracula/)",
+          "吸血鬼ドラキュラ",
+          "ブラム・ストーカー『吸血鬼ドラキュラ』"
+        ],
+        [
+          "[黒のバーサーカー](/characters/fate-apocrypha-black-berserker/)",
+          "[フランケンシュタインの怪物](/figures/frankensteins-creature/)",
+          "フランケンシュタイン",
+          "メアリー・シェリー『フランケンシュタイン（1831年改訂版）』"
+        ],
+        [
+          "[シロウ・コトミネ（天草四郎）](/characters/fate-apocrypha-shirou-kotomine/)",
+          "[天草四郎](/figures/amakusa-shiro/)",
+          "近世日本の偉人",
+          "島原・天草一揆の指導層『四郎法度書』"
+        ]
+      ],
+      "claimIds": ["fsh-apo"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典を詳しく解説した記事：赤のランサーは「[カルナとは](/articles/karna/)」。ジャンヌ・ダルクの史実は「[ジャンヌ・オルタの元ネタ](/articles/fgo-jeanne-alter/)」でも扱っています。",
+      "claimIds": ["fsh-apo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『Fate/Grand Order』のサーヴァントと元ネタ",
+      "anchor": "fgo"
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/Grand Order』のサーヴァントの元ネタ一覧",
+      "head": [
+        "サーヴァント",
+        "真名・元ネタ",
+        "神話・伝説・歴史",
+        "元ネタを伝える主な原典"
+      ],
+      "rows": [
+        [
+          "[アルジュナ](/characters/fgo-arjuna/)",
+          "[アルジュナ](/figures/arjuna/)",
+          "インド神話",
+          "ヴィヤーサ『マハーバーラタ』"
+        ],
+        [
+          "[スカサハ](/characters/fgo-scathach/)",
+          "[スカアハ](/figures/scathach/)",
+          "ケルト神話",
+          "『クアルンゲの牛捕り』"
+        ],
+        [
+          "[メイヴ](/characters/fgo-medb/)",
+          "[メドヴ](/figures/medb/)",
+          "ケルト神話",
+          "『クアルンゲの牛捕り』"
+        ],
+        [
+          "[マーリン](/characters/fgo-merlin/)",
+          "[マーリン](/figures/merlin/)",
+          "アーサー王伝説",
+          "トマス・マロリー『アーサー王の死』"
+        ],
+        [
+          "[イシュタル](/characters/fgo-ishtar/)",
+          "[イシュタル](/figures/ishtar/)",
+          "メソポタミア神話",
+          "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
+        ],
+        [
+          "[ティアマト](/characters/fgo-tiamat/)",
+          "[ティアマト](/figures/tiamat/)",
+          "メソポタミア神話",
+          "『エヌマ・エリシュ』"
+        ],
+        [
+          "[ケツァル・コアトル](/characters/fgo-quetzalcoatl/)",
+          "[ケツァルコアトル](/figures/quetzalcoatl/)",
+          "アステカ神話",
+          "ベルナルディーノ・デ・サアグン『ヌエバ・エスパーニャ諸事物概史』"
+        ],
+        [
+          "[ネロ・クラウディウス](/characters/fgo-nero/)",
+          "[ネロ](/figures/nero/)",
+          "古代ギリシャ・ローマの偉人",
+          "スエトニウス『ローマ皇帝伝 ネロ伝』"
+        ],
+        [
+          "[始皇帝](/characters/fgo-qin-shi-huang/)",
+          "[始皇帝](/figures/qin-shi-huang/)",
+          "古代中国の偉人",
+          "司馬遷『史記』"
+        ],
+        [
+          "[項羽](/characters/fgo-xiang-yu/)",
+          "[項羽](/figures/xiang-yu/)",
+          "古代中国の偉人",
+          "司馬遷『史記』"
+        ],
+        [
+          "[ジャンヌ・ダルク〔オルタ〕](/characters/fgo-jeanne-alter/)",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
+          "中世ヨーロッパの偉人",
+          "ルーアンの異端審問法廷（記録）『ジャンヌ・ダルク処刑裁判記録』"
+        ],
+        [
+          "[武蔵坊弁慶](/characters/fgo-benkei/)",
+          "[武蔵坊弁慶](/figures/benkei/)",
+          "日本の伝説",
+          "『義経記』"
+        ],
+        [
+          "[源頼光](/characters/fgo-raikou/)",
+          "[源頼光](/figures/minamoto-no-yorimitsu/)",
+          "日本の伝説",
+          "『太平記』"
+        ],
+        [
+          "[レオナルド・ダ・ヴィンチ](/characters/fate-grand-order-da-vinci/)",
+          "[レオナルド・ダ・ヴィンチ](/figures/leonardo-da-vinci/)",
+          "近世ヨーロッパの偉人",
+          "ジョルジョ・ヴァザーリ『美術家列伝』"
+        ]
+      ],
+      "claimIds": ["fsh-fgo"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典を詳しく解説した記事：「[ジャンヌ・オルタの元ネタ](/articles/fgo-jeanne-alter/)」「[FGO始皇帝の元ネタ](/articles/fgo-qin-shi-huang/)」「[ケツァルコアトルとは](/articles/quetzalcoatl/)」「[エヌマ・エリシュとは](/articles/enuma-elish/)」（ティアマト）。",
+      "claimIds": ["fsh-fgo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『Fate/strange Fake』のサーヴァントと元ネタ",
+      "anchor": "sf"
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/strange Fake』のサーヴァントの元ネタ一覧",
+      "head": [
+        "サーヴァント",
+        "真名・元ネタ",
+        "神話・伝説・歴史",
+        "元ネタを伝える主な原典"
+      ],
+      "rows": [
+        [
+          "[ギルガメッシュ](/characters/fate-strange-fake-gilgamesh/)",
+          "[ギルガメシュ](/figures/gilgamesh/)",
+          "メソポタミア神話",
+          "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
+        ],
+        [
+          "[エルキドゥ](/characters/fate-strange-fake-enkidu/)",
+          "[エンキドゥ](/figures/enkidu/)",
+          "メソポタミア神話",
+          "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
+        ],
+        [
+          "[アルケイデス](/characters/fate-strange-fake-alcides/)",
+          "[ヘラクレス](/figures/heracles/)",
+          "ギリシャ神話",
+          "アポロドロス『ビブリオテーケー（邦題『ギリシア神話』）』"
+        ],
+        [
+          "[ヒッポリュテ](/characters/fate-strange-fake-hippolyta/)",
+          "[ヒッポリュテ](/figures/hippolyta/)",
+          "ギリシャ神話",
+          "アポロドロス『ビブリオテーケー（邦題『ギリシア神話』）』"
+        ]
+      ],
+      "claimIds": ["fsh-sf"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典を詳しく解説した記事：ギルガメッシュとエルキドゥは「[ギルガメシュ叙事詩とは](/articles/gilgamesh/)」、アルケイデスは「[ヘラクレスとは](/articles/heracles/)」。",
+      "claimIds": ["fsh-sf"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話・伝説・歴史別に見るサーヴァント",
+      "anchor": "by-mythology"
+    },
+    {
+      "type": "paragraph",
+      "text": "元ネタを神話・伝説・歴史ごとに分けると、サーヴァントの出どころの幅広さがわかります。神々や神話の英雄だけでなく、実在した皇帝や聖女、さらには小説の怪物までがサーヴァントとして登場しています。",
+      "claimIds": ["fsh-variety"]
+    },
+    {
+      "type": "list",
+      "items": [
+        "[ギリシャ神話](/sources/greek/)：ライダー、キャスター、バーサーカー、アルケイデス、ヒッポリュテ",
+        "[メソポタミア神話](/sources/mesopotamian/)：ギルガメッシュ、イシュタル、ティアマト、エルキドゥ",
+        "[アーサー王伝説](/sources/arthurian/)：セイバー、バーサーカー、赤のセイバー、マーリン",
+        "[ケルト神話](/sources/celtic/)：ランサー、スカサハ、メイヴ",
+        "[古代ギリシャ・ローマの偉人](/sources/classical-antiquity/)：ライダー、赤のバーサーカー、ネロ・クラウディウス",
+        "[近世日本の偉人](/sources/early-modern-japan/)：アサシン、シロウ・コトミネ",
+        "[中世ヨーロッパの偉人](/sources/medieval-europe/)：ルーラー、ジャンヌ・ダルク〔オルタ〕",
+        "[インド神話](/sources/indian/)：赤のランサー、アルジュナ",
+        "[古代中国の偉人](/sources/ancient-china/)：始皇帝、項羽",
+        "[日本の伝説](/sources/japanese-legends/)：武蔵坊弁慶、源頼光",
+        "[吸血鬼ドラキュラ](/sources/dracula/)：黒のランサー",
+        "[フランケンシュタイン](/sources/frankenstein/)：黒のバーサーカー",
+        "[アステカ神話](/sources/aztec/)：ケツァル・コアトル",
+        "[近世ヨーロッパの偉人](/sources/early-modern-europe/)：レオナルド・ダ・ヴィンチ"
+      ],
+      "claimIds": ["fsh-variety"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "同じ原典でつながるサーヴァント",
+      "anchor": "connections"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品をまたいで因縁をもつサーヴァントの多くは、原典でも同じ物語に登場します。原典の関係を知ると、作品の人間関係がより立体的に見えてきます。",
+      "claimIds": ["fsh-connections"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ケルト神話：クー・フーリン・スカサハ・メイヴ",
+      "anchor": "rel-celtic"
+    },
+    {
+      "type": "paragraph",
+      "text": "クー・フーリン（『Fate/stay night』のランサー）、スカサハ、メイヴは、いずれもアイルランドの『クアルンゲの牛捕り』に登場します。スカアハ（スカサハ）はクー・フーリンと親友フェル・ディアドに同じ戦いの技を教えた師で、メドヴ（メイヴ）はクー・フーリンがただ一人で立ち向かった、アルスター遠征軍を率いるコナハトの女王です。師弟と宿敵という原典の関係が、作品のキャラクター同士の関係にも引き継がれています。",
+      "claimIds": ["fsh-rel-scathach", "fsh-rel-medb", "fsh-rel-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "メソポタミア神話：ギルガメッシュ・エルキドゥ・イシュタル",
+      "anchor": "rel-mesopotamian"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ギルガメシュ叙事詩』では、神々が造ったエンキドゥがウルクの王ギルガメシュと激しく組み合ったのち、無二の友となります。女神イシュタルはギルガメシュに求婚して拒まれると、父アヌに天の牡牛を造らせますが、二人はその牡牛を倒しました。『Fate/strange Fake』でのギルガメッシュとエルキドゥの再会や、『Fate/Grand Order』のイシュタルとの関係は、この叙事詩の人間関係を下敷きにしています。",
+      "claimIds": [
+        "fsh-rel-enkidu",
+        "fsh-rel-ishtar",
+        "fsh-rel-bull",
+        "fsh-rel-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アーサー王伝説：アーサー王・ランスロット・モードレッド・マーリン",
+      "anchor": "rel-arthurian"
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーの『アーサー王の死』では、マーリンの計略でアーサーが生まれ、騎士エクターに預けられて育ちます。王国は、王妃とランスロットの関係が明るみに出たことでアーサーとランスロットの戦いに発展し、その留守にアーサーの子モードレッドが王位を奪います。最後の戦いで、アーサーとモードレッドは互いに致命傷を負いました。セイバー、ランスロット、モードレッド、マーリンが作品をまたいで因縁をもつのは、この物語の結末があるからです。",
+      "claimIds": [
+        "fsh-rel-merlin",
+        "fsh-rel-lancelot",
+        "fsh-rel-mordred",
+        "fsh-rel-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "インド神話：カルナとアルジュナ",
+      "anchor": "rel-indian"
+    },
+    {
+      "type": "paragraph",
+      "text": "『マハーバーラタ』のクライマックスで、カルナは戦車の車輪が地面に沈んだまま、宿敵アルジュナに討たれます。車輪を引き上げるまで待てというカルナの訴えは、クリシュナに退けられました。『Fate』シリーズでアルジュナがカルナを宿命の好敵手とするのは、この決着を踏まえたものです。",
+      "claimIds": ["fsh-rel-karna", "fsh-rel-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "古代中国：始皇帝と項羽",
+      "anchor": "rel-ancient-china"
+    },
+    {
+      "type": "paragraph",
+      "text": "司馬遷の『史記』によれば、項羽は鼎を持ち上げるほどの怪力の持ち主で、秦を滅ぼしたのちに「西楚の覇王」と名乗りました。始皇帝が築いた秦は、その死後、項羽らによって滅ぼされます。『Fate/Grand Order』で始皇帝と項羽が同じ物語に登場するのは、この歴史の流れを背景にしています。",
+      "claimIds": ["fsh-rel-xiangyu", "fsh-rel-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ギリシャ神話：ヘラクレスとヒッポリュテ",
+      "anchor": "rel-greek"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの『ビブリオテーケー』によれば、ヘラクレスの第九の功業は、アマゾンの女王ヒッポリュテがもつアレスの帯を持ち帰ることでした。『Fate/strange Fake』でヒッポリュテがアルケイデス（ヘラクレス）を自分の獲物とみなすのは、この功業で起きた因縁を踏まえた設定と読めます。",
+      "claimIds": ["fsh-rel-belt", "fsh-rel-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Fateシリーズのサーヴァントの「真名」は、神話・伝説・歴史・文学の人物を指す",
+        "元ネタはギリシャ神話・メソポタミア神話・アーサー王伝説・ケルト神話・インド神話から、実在の皇帝や聖女、小説の怪物まで幅広い",
+        "作品の設定は原典から大きく変えられていることが多く、各キャラクターページで作品と原典を区別して比べている",
+        "スカサハとクー・フーリン、ギルガメッシュとエルキドゥ、カルナとアルジュナなど、作品の因縁の多くは原典の人物関係に対応している"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fsh-servant",
+      "text": "『Fate』シリーズでは、神話・伝説・歴史上の英雄がサーヴァントとしてクラスの名で召喚され、その本来の名は真名と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-reading",
+      "text": "表の原典は元ネタの人物を知るための代表的な資料で、制作者が参照した資料を示すものではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-sn",
+      "text": "『Fate/stay night』のサーヴァントの真名は、セイバーがアルトリア・ペンドラゴン（アーサー王）、ランサーがクー・フーリン、ライダーがメドゥーサ、キャスターがメディア、バーサーカーがヘラクレス、アサシンが佐々木小次郎（を名乗る無名の剣士）である。前回の聖杯戦争のアーチャー・ギルガメッシュも現界している。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-zero",
+      "text": "『Fate/Zero』のライダーの真名はイスカンダル（アレクサンドロス大王）、バーサーカーの真名は円卓の騎士ランスロットである。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-zero"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-apo",
+      "text": "『Fate/Apocrypha』のルーラーはジャンヌ・ダルク、赤のセイバーはモードレッド、赤のランサーはカルナ、赤のバーサーカーはスパルタクス、黒のランサーはヴラド三世、黒のバーサーカーはフランケンシュタインの人造人間、シロウ・コトミネの正体は天草四郎時貞である。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-fgo",
+      "text": "『Fate/Grand Order』には、アルジュナ、スカサハ、メイヴ、マーリン、イシュタル、ティアマト、ケツァル・コアトル、ネロ・クラウディウス、始皇帝、項羽、ジャンヌ・ダルク〔オルタ〕、武蔵坊弁慶（を名乗る常陸坊海尊）、源頼光、レオナルド・ダ・ヴィンチなどのサーヴァントが登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-sf",
+      "text": "『Fate/strange Fake』には、ギルガメッシュ、エルキドゥ、アルケイデス（ヘラクレス）、ヒッポリュテなどのサーヴァントが登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-strange-fake"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく（Wikipedia 日本語版などで確認）。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-variety",
+      "text": "この記事で扱うサーヴァントの元ネタは、神話の神々・英雄、伝説の騎士、実在の歴史上の人物、小説の登場人物にわたる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "元ネタの分類は、タネトモの人物ページの分類（神話・伝説・歴史・文学）にもとづく。"
+    },
+    {
+      "id": "fsh-connections",
+      "text": "作品のサーヴァント同士の関係の多くは、元ネタの人物が同じ原典に登場することに対応している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-rel-scathach",
+      "text": "クー・フーリンとフェル・ディアドは、ともにスカアハのもとで同じ戦いの技を学んだ。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 174頁・207頁"
+    },
+    {
+      "id": "fsh-rel-medb",
+      "text": "コナハトの女王メドヴと夫アリルはクルアハンにアイルランドの軍勢を集め、ドン・クアルンゲを奪うためにアルスターへ遠征した。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 冒頭（O'Rahilly 英訳）"
+    },
+    {
+      "id": "fsh-rel-enkidu",
+      "text": "『ギルガメシュ叙事詩』によれば、ギルガメシュとエンキドゥは牡牛のように組み合い、敷居は砕け壁は揺れた。ギルガメシュが膝を地につけて怒りが静まると、エンキドゥは、母ニンスンがギルガメシュを英雄たちの上に高め、エンリルが王権を授けたと讃えた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第2粘土板"
+    },
+    {
+      "id": "fsh-rel-ishtar",
+      "text": "イシュタルはギルガメシュに求婚し、黄金の戦車を約束した。ギルガメシュは、イシュタルが愛した者たち（タンムズ、鳥、獅子、馬、羊飼いなど）の末路を挙げて拒んだ。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "fsh-rel-bull",
+      "text": "イシュタルは父アヌに天の牡牛を造らせた。ギルガメシュとエンキドゥは牡牛を殺し、その心臓を太陽神に捧げた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "fsh-rel-merlin",
+      "text": "マーリンはユーサー王をコーンウォール公の姿に変えてティンタジェル城に送り、生まれた子を自分に引き渡させた。アーサーはマーリンの手で騎士エクターに預けられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第1〜3章"
+    },
+    {
+      "id": "fsh-rel-lancelot",
+      "text": "ランスロットと王妃の関係が明かされたことからアーサーはランスロットと戦い、その留守中にモードレッドが王位を奪った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第20巻第1〜2章・第10章、第21巻第1章"
+    },
+    {
+      "id": "fsh-rel-mordred",
+      "text": "最後の戦いでアーサーはモードレッドを槍で貫き、モードレッドは死に際にアーサーの頭に致命傷を与えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第21巻第4章"
+    },
+    {
+      "id": "fsh-rel-karna",
+      "text": "カルナは車輪を引き上げるまで待てとアルジュナに訴えたが、ヴァースデーヴァ（クリシュナ）はカルナの過去の行いを挙げて退けた。アルジュナはアンジャリカと呼ばれる矢でカルナの首を落とした。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』カルナの巻 90–91節（Ganguli 英訳）"
+    },
+    {
+      "id": "fsh-rel-xiangyu",
+      "text": "項籍（字は羽）は身の丈八尺あまりで、鼎を持ち上げるほどの力があった。秦を滅ぼしたのち、自ら西楚の覇王と号した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻7 項羽本紀"
+    },
+    {
+      "id": "fsh-rel-belt",
+      "text": "アポロドロスによれば、ヘラクレスの第九の功業はアマゾンの女王ヒッポリュテの帯を持ち帰ることだった。アマゾンはテルモドン川のほとりに住む戦にすぐれた一族で、投げ槍の妨げにならないよう右の乳房を切り取っていた。ヒッポリュテはほかの誰よりも優れているしるしとしてアレスの帯を持ち、エウリュステウスの娘アドメテがそれを欲しがった。ヒッポリュテはテミスキュラの港を訪れたヘラクレスに帯を与えると約束したが、ヘラがアマゾンに化けて「よそ者が女王をさらおうとしている」と言いふらし、アマゾンたちは武装して馬で船に押し寄せた。裏切りを疑ったヘラクレスはヒッポリュテを殺して帯を奪った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.9"
+    },
+    {
+      "id": "fsh-rel-cmp",
+      "text": "作品のサーヴァント同士の関係と原典の人物関係の対応は、編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作側が原典のどの資料を参照したかは確認していない。"
+    }
+  ]
+}

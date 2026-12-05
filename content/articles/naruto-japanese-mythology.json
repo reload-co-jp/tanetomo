@@ -17,7 +17,7 @@
     "日本神話"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -40,7 +40,14 @@
   "workIds": ["naruto"],
   "characterIds": ["naruto-uchiha-itachi", "naruto-uchiha-sasuke"],
   "topicIds": ["divine-items"],
-  "sourceIds": ["work-naruto", "kojiki", "nihon-shoki"],
+  "sourceIds": [
+    "work-naruto",
+    "kojiki",
+    "nihon-shoki",
+    "jiraiya-goketsu-monogatari",
+    "shanhaijing",
+    "fengshen-yanyi"
+  ],
   "relatedArticleIds": [
     "yamata-no-orochi",
     "amaterasu",
@@ -186,6 +193,50 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "うちは一族以外の元ネタ——伝説の三忍と九尾",
+      "anchor": "others"
+    },
+    {
+      "type": "paragraph",
+      "text": "『NARUTO』には、日本神話のほかにも古典の物語を元ネタにしたキャラクターがいます。蝦蟇・蛇・蛞蝓を口寄せする「伝説の三忍」の自来也・大蛇丸・綱手は、江戸時代後期の合巻（絵入りの長編読み物）『児雷也豪傑譚』の主要人物がもとになっています。原典でも三人は蝦蟇・蛇・蛞蝓の術を使い、蛇は蝦蟇に、蛞蝓は蛇に強いという「三すくみ」の関係にあります。",
+      "claimIds": ["nj-sannin-work", "nj-sansukumi"]
+    },
+    {
+      "type": "table",
+      "caption": "『NARUTO』のキャラクターと古典の元ネタ",
+      "head": ["作品のキャラクター", "元ネタ", "原典での姿"],
+      "rows": [
+        [
+          "[自来也](/characters/naruto-jiraiya/)",
+          "[児雷也](/figures/jiraiya/)（『児雷也豪傑譚』）",
+          "妙香山で仙素道人から蝦蟇の妖術を授かった義賊"
+        ],
+        [
+          "[大蛇丸](/characters/naruto-orochimaru/)",
+          "[大蛇丸](/figures/orochimaru/)（『児雷也豪傑譚』）",
+          "大蛇と人のあいだに生まれ、大蛇の妖術を使う悪賊"
+        ],
+        [
+          "[綱手](/characters/naruto-tsunade/)",
+          "[綱手](/figures/tsunade/)（『児雷也豪傑譚』）",
+          "蛞蝓仙人から術を授かり、のちに児雷也の妻となる"
+        ],
+        [
+          "[九喇嘛](/characters/naruto-kurama/)（九尾）",
+          "[九尾の狐](/figures/nine-tailed-fox/)（『山海経』ほか）",
+          "青丘の山にすむ、九本の尾をもち人を食う獣"
+        ]
+      ],
+      "claimIds": ["nj-jiraiya", "nj-orochimaru", "nj-tsunade", "nj-kyubi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "うちは一族の術が神々の名を借りているのに対し、三忍は江戸の読み物の人物と術の組み合わせをそのまま受け継いでいます。九尾の狐は、中国の地理書『山海経』に記された九尾の獣や、『封神演義』で妲己に取りついた千年の狐の伝承につながる存在です。それぞれの詳しい比較は、表の各キャラクターのページで解説しています。",
+      "claimIds": ["nj-kyubi", "nj-daji", "nj-cmp-others"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "まとめ",
       "anchor": "summary"
     },
@@ -196,7 +247,8 @@
         "「天照」「月読」「須佐能乎」は、イザナギの禊から同時に生まれた三貴子の名に由来する",
         "サスケの「天照」が左目に宿るのは、天照大御神が左目から生まれた記述と一致する",
         "「加具土命」の元は、母イザナミを焼いて死なせた火の神カグツチ",
-        "十拳剣と草薙剣は、スサノオのヤマタノオロチ退治にまつわる剣"
+        "十拳剣と草薙剣は、スサノオのヤマタノオロチ退治にまつわる剣",
+        "伝説の三忍は『児雷也豪傑譚』の蝦蟇・蛇・蛞蝓の三すくみ、九喇嘛は『山海経』などの九尾の狐が元ネタ"
       ],
       "claimIds": []
     }
@@ -207,48 +259,48 @@
       "text": "うちはイタチは万華鏡写輪眼の幻術「月読」を操り、その効力はサスケの幻術よりはるかに大きい。また瞳術「天照」を使い、須佐能乎を発現させる。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。「暁 (NARUTO)」も参照。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。「暁 (NARUTO)」も参照。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-work-sasuke",
       "text": "サスケの万華鏡写輪眼には、左目に強力無比な黒炎を発生させる瞳術「天照」、右目に黒炎を制御する「炎遁・加具土命」が覚醒し、第三の力「須佐能乎」も身につけた。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-work-susanoo",
       "text": "サスケの須佐能乎は当初は肋骨の形状しか出せなかったが、戦いを経て進化し、マダラ戦で「完成体須佐能乎」を顕現させた。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-work-totsuka",
       "text": "イタチは草薙の剣の一種で実体をもたない霊剣を所有し、サスケに取りついていた大蛇丸を封印した。須佐能乎の十拳剣で長門も封印している。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。「暁 (NARUTO)」も参照。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。「暁 (NARUTO)」も参照。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-work-kusanagi",
       "text": "作中の草薙の剣はいくつか存在する刀の総称で、大蛇丸の所有するものは頑強な日本刀、サスケの剣は鞘や拵えが異なる直刀である。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-work-takemikazuchi",
       "text": "サスケの雷遁の術には「建御雷神」がある。",
       "classification": "creative",
       "sourceIds": ["work-naruto"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "nj-three",
@@ -352,6 +404,69 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
+    },
+    {
+      "id": "nj-sannin-work",
+      "text": "自来也・大蛇丸・綱手は「伝説の三忍」と呼ばれ、それぞれ蝦蟇・蛇・蛞蝓を口寄せする。三忍は『児雷也豪傑譚』の主要人物を基にしている。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの記述にもとづく。作品本編での照合は未了。"
+    },
+    {
+      "id": "nj-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "sourceLocation": "全編の梗概",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-jiraiya",
+      "text": "尾形周馬弘行は妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、児雷也と名乗る。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "sourceLocation": "全編の梗概",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-orochimaru",
+      "text": "越後国で大蛇と男のあいだに生まれた子が悪賊・大蛇丸となり、大蛇の妖術を使う。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "sourceLocation": "全編の梗概",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-tsunade",
+      "text": "綱手は蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となる。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "sourceLocation": "全編の梗概",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-kyubi",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-daji",
+      "text": "冀州侯蘇護の娘妲己は千年狐狸に魂魄を吸われて死に、狐がその体を借りて紂王を惑わした。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "sourceLocation": "『封神演義』第4回",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nj-cmp-others",
+      "text": "うちは一族の術が神名を借りるのに対し、三忍は『児雷也豪傑譚』の人物と術の組み合わせを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
     }
   ]
 }

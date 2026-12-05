@@ -27,6 +27,7 @@ import {
   getFiguresByIds,
   getMotifFigures,
   getMythologies,
+  getMythologiesByIds,
   getOriginArticlesForCharacter,
   getSourcesByIds,
   getStoriesForFigure,
@@ -36,7 +37,14 @@ import { stripInline } from "@/lib/content/text"
 import { characterTile } from "@/lib/characterTile"
 import { kindLabel, kindsLabel } from "@/lib/entryKind"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { buildMetadata, characterJsonLd, metaDescription } from "@/lib/seo"
+import {
+  buildMetadata,
+  characterDescriptionHead,
+  characterJsonLd,
+  characterPageTitle,
+  metaDescription,
+  type OriginRef,
+} from "@/lib/seo"
 import { paths, site } from "@/lib/site"
 import { css, Style } from "@/lib/styles/css"
 import { winCss } from "@/lib/styles/global"
@@ -89,41 +97,51 @@ const mainOriginNoun = (character: Character) => {
   )
 }
 
-/** 主な元ネタの人物名（タイトル・説明文用。検索されやすい固有名を前に出す） */
-const originNames = (character: Character, max: number) =>
+/** 主な元ネタの人物と、その人物が属する神話・原典（タイトル・説明文用） */
+const originRefs = (character: Character, max: number): OriginRef[] =>
   getMotifFigures(character)
     .slice(0, max)
-    .map((f) => f.name)
+    .map((f) => {
+      const myth = getMythologiesByIds(f.mythologyIds)[0]
+      return {
+        figureName: f.name,
+        mythologyName: myth?.name,
+        mythologyKind: myth?.kind,
+      }
+    })
 
 /**
  * 「〇〇 元ネタ」「〇〇 モデル」で検索されることを想定し、
- * キャラクター名・作品名・元ネタの人物名をタイトルに含める。
+ * キャラクター名・作品名・元ネタの人物名と神話名をタイトルに含める。
  * 元ネタの人物が未登録のときは最初のモチーフの見出しで代用する。
  */
-const characterTitle = (character: Character, work?: Work) => {
-  if (character.seoTitle) return character.seoTitle
-  const names = originNames(character, 2)
-  const origin = names.length > 0 ? names.join("・") : character.motifs[0].label
-  return `${character.name}（${work?.title ?? "作品"}）の元ネタは？${origin}の${mainOriginNoun(character)}`
-}
+const characterTitle = (character: Character, work?: Work) =>
+  character.seoTitle ??
+  characterPageTitle({
+    name: character.name,
+    workTitle: work?.title ?? "作品",
+    origins: originRefs(character, 2),
+    fallbackLabel: character.motifs[0].label,
+    fallbackNoun: mainOriginNoun(character),
+  })
 
 /**
  * ページごとに固有の説明文にする（全ページ共通の定型文だと検索結果で
- * 差別化できず、重複扱いもされやすい）。元ネタの人物名を先頭に置き、
+ * 差別化できず、重複扱いもされやすい）。元ネタの人物名と神話名を先頭に置き、
  * キャラクターの紹介文で補う。
  */
 const characterDescription = (character: Character, work?: Work) => {
   if (character.seoDescription) return character.seoDescription
-  const names = originNames(character, 3)
-  const labels = character.motifs.map((m) => m.label).join("・")
   const subject =
     character.kind === "character"
       ? character.name
       : `${kindLabel(character)}「${character.name}」`
-  const head =
-    names.length > 0
-      ? `『${work?.title ?? ""}』${subject}の元ネタは${names.join("・")}。`
-      : `『${work?.title ?? ""}』${subject}の元ネタ（${labels}）を解説。`
+  const head = characterDescriptionHead({
+    subject,
+    workTitle: work?.title ?? "",
+    origins: originRefs(character, 3),
+    labels: character.motifs.map((m) => m.label),
+  })
   return metaDescription(`${head}${stripInline(character.description.text)}`)
 }
 
@@ -207,7 +225,7 @@ const Page = async ({ params }: Props) => {
   const stories = [...new Set(motifFigures.flatMap(getStoriesForFigure))]
   const directArticles = getArticlesForCharacter(character)
   const originArticles = getOriginArticlesForCharacter(character)
-  const sameMotif = getCharactersWithSameMotif(character)
+  const sameMotif = getCharactersWithSameMotif(character, 8)
   const sameWork = getCharactersForWork(work).filter(
     (c) => c.id !== character.id
   )

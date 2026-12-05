@@ -392,6 +392,32 @@ describe("validateContent: headings, links and empty text", () => {
     data({ articles: [baseArticle({ body: blocks })] })
   const p = { type: "paragraph", text: "本文", claimIds: ["claim-1"] }
 
+  it("checks table blocks: cell counts, empty cells and links", () => {
+    const h = { type: "heading", level: 2, text: "比較" }
+    const table = (rows: string[][], head = ["作品", "原典"]) => ({
+      type: "table",
+      head,
+      rows,
+      claimIds: ["claim-1"],
+    })
+    expect(errors(body([h, table([["メデューサ", "神統記"]])]))).toEqual([])
+    expect(
+      errors(body([h, table([["メデューサ"]])])).some((m) =>
+        m.includes("セル数")
+      )
+    ).toBe(true)
+    expect(
+      errors(body([h, table([["", "神統記"]])])).some((m) =>
+        m.includes("先頭セルが空")
+      )
+    ).toBe(true)
+    expect(
+      errors(body([h, table([["[なし](/articles/none/)", "x"]])])).some((m) =>
+        m.includes("/articles/none/")
+      )
+    ).toBe(true)
+  })
+
   it("detects skipped heading levels and bodies starting below h2", () => {
     expect(
       errors(

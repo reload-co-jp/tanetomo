@@ -44,16 +44,16 @@
       "text": "本作品の登場人物名はほとんど片仮名で書かれ、主人公のアリスをはじめ「不思議の国のアリス」の登場人物にちなんだ名前の人物が多い。",
       "classification": "creative",
       "sourceIds": ["work-alice-in-borderland"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aib-chishiya-work",
       "text": "苣屋駿太郎（チシヤ）は医大生。他人の命はもちろん己の命にさえ価値を見出さない。「今際の国」を皆がよく知る童話の世界と称し、著者のニーズに答えられる人物こそが「今際の国」を生き抜くことができるという独特の考えを持つ。",
       "classification": "creative",
       "sourceIds": ["work-alice-in-borderland"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aib-chishiya-myth",
@@ -68,8 +68,8 @@
       "text": "「チシヤ」の名は、作中の命名方針と音の類似から、チェシャ猫（Cheshire Cat）にちなむと考えられる。",
       "classification": "editorial",
       "sourceIds": [],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版は命名方針を記すが、チシヤ個人の由来は明記していない。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版は命名方針を記すが、チシヤ個人の由来は明記していない。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aib-chishiya-cmp",

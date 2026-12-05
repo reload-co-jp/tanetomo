@@ -40,16 +40,16 @@
       "text": "本作品の登場人物名はほとんど片仮名で書かれ、主人公のアリスをはじめ「不思議の国のアリス」の登場人物にちなんだ名前の人物が多い。",
       "classification": "creative",
       "sourceIds": ["work-alice-in-borderland"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aib-boshiya-work",
       "text": "弾間剛（ボーシヤ）は「ビーチ」の支配者。父親の店を受け継ぎ、商店街の人間から「帽子屋（ボーシヤ）」のあだ名をつけられた。いつまで続くか解らない「今際の国」の絶望から人々を救うため「ビーチ」を創設し、“出国する手段”という偽りの希望を掲げて滞在者を率いたが、やがて独裁者と化した。",
       "classification": "creative",
       "sourceIds": ["work-alice-in-borderland"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「今際の国のアリス」の記述で確認。 作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aib-boshiya-myth",

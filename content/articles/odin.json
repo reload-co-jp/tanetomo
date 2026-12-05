@@ -15,7 +15,7 @@
     "ルーン"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-05",
   "status": "published",
   "featured": false,
   "figureIds": ["odin", "thor", "loki", "brynhildr"],
@@ -48,6 +48,11 @@
       "type": "paragraph",
       "text": "『散文エッダ』によれば、オーディンはアース神族で最も高く最も古い神で、すべてを治め、ほかの神々は子が父に従うように彼に仕えます。すべての神々の父であることから「万物の父（アルファズル）」と呼ばれ、戦で倒れた者はみな彼の養子となるため「戦死者の父」とも呼ばれました。",
       "claimIds": ["odin-chief", "odin-names"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オーディンの出自も『散文エッダ』に語られています。原初の牝牛アウズンブラが霜に覆われた塩辛い石をなめると現れたブーリの孫が、オーディン、ヴィリ、ヴェーの三兄弟です。この「ボルの息子たち」は原初の巨人ユミルを殺し、その体から大地や海、天を造りました。天地創造の物語は「[ユミルとは](/articles/ymir/)」で詳しく紹介しています。",
+      "claimIds": ["odin-ymir"]
     },
     {
       "type": "heading",
@@ -235,6 +240,14 @@
       "text": "ラグナロクを「宿願」とする作品の設定は、原典でのオーディンの運命とは異なる。",
       "classification": "editorial",
       "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "odin-ymir",
+      "text": "牝牛アウズンブラが霜に覆われた塩辛い石をなめて現れたブーリの孫がオーディン、ヴィリ、ヴェーで、このボルの息子たちが巨人ユミルを殺し、その体から大地・海・天を作った。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 6〜8章",
       "verificationStatus": "verified"
     }
   ]

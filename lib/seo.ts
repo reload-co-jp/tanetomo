@@ -104,6 +104,191 @@ export const figurePageTitle = (
   return hasMainArticle ? `${label}のプロフィール・登場作品` : `${label}とは`
 }
 
+// --- 作品・キャラクター・原典ページの title / description ------------------------------
+
+/** 元ネタの人物と、その人物が属する神話・原典 */
+export type OriginRef = {
+  figureName: string
+  mythologyName?: string
+  mythologyKind?: Mythology["kind"]
+}
+
+const overlaps = (a: string, b: string) => a.includes(b) || b.includes(a)
+
+/** 名前を「・」でつなぐ。max を超えた分は「など」でまとめる */
+export const joinNames = (names: string[], max: number) =>
+  `${names.slice(0, max).join("・")}${names.length > max ? "など" : ""}`
+
+/**
+ * 元ネタの呼び方。検索されやすい神話・原典の名を人物名の前に置く。
+ *   ギリシャ神話のゼウス／不思議の国のアリスのチェシャ猫／史実のレオニダス／
+ *   ハムレット（原典名と人物名が重なる場合）
+ */
+export const originPhrase = ({
+  figureName,
+  mythologyName,
+  mythologyKind,
+}: OriginRef) => {
+  if (!mythologyName) return figureName
+  if (mythologyKind === "history") return `史実の${figureName}`
+  // 原典名と人物名が重なる場合（ハムレット、アルセーヌ・ルパンなど）は人物名だけにする
+  if (overlaps(mythologyName, figureName)) return figureName
+  return `${mythologyName}の${figureName}`
+}
+
+/** 主な元ネタ（最大2人）を、同じ原典ならまとめて表す */
+const originsPhrase = (origins: OriginRef[], max: number) => {
+  const [first, ...rest] = origins.slice(0, max)
+  const sameMyth = rest.every((o) => o.mythologyName === first.mythologyName)
+  return [
+    originPhrase(first),
+    ...rest.map((o) => (sameMyth ? o.figureName : originPhrase(o))),
+  ].join("・")
+}
+
+/**
+ * キャラクター・設定ページの title。「〇〇 元ネタ」で検索されることを想定し、
+ * キャラクター名・作品名・元ネタの人物名と神話名を含める。
+ * キャラクターと元ネタが同名のとき（例: 作品のゼウスとギリシャ神話のゼウス）は
+ * 「元ネタは？ゼウス」と同語反復になるため、原典との違いを示す形にする。
+ */
+export const characterPageTitle = ({
+  name,
+  workTitle,
+  origins,
+  fallbackLabel,
+  fallbackNoun,
+}: {
+  name: string
+  workTitle: string
+  origins: OriginRef[]
+  /** 元ネタの人物が未登録のときに使うモチーフの見出し */
+  fallbackLabel: string
+  fallbackNoun: string
+}) => {
+  const head = `${name}（${workTitle}）の元ネタは？`
+  // 長い title は検索結果で省略されるため、候補を短い順に試す
+  const fit = (...candidates: string[]) =>
+    candidates.find((t) => t.length <= TITLE_MAX) ?? candidates.at(-1)!
+  if (origins.length === 0) return `${head}${fallbackLabel}の${fallbackNoun}`
+  if (overlaps(name, origins[0].figureName))
+    return fit(
+      `${head}${originPhrase(origins[0])}との違い`,
+      `${head}${origins[0].mythologyKind === "history" ? "史実" : "原典"}との違い`
+    )
+  return fit(
+    `${head}${originsPhrase(origins, 2)}`,
+    `${head}${originsPhrase(origins, 1)}`,
+    `${head}${origins[0].figureName}`
+  )
+}
+
+/** サイト名を除いた title の目安の上限（全角換算） */
+const TITLE_MAX = 42
+
+/** キャラクター・設定ページの description の書き出し（このあとに紹介文を続ける） */
+export const characterDescriptionHead = ({
+  subject,
+  workTitle,
+  origins,
+  labels,
+}: {
+  /** 「ゼウス」「設定「ラピュタ」」など */
+  subject: string
+  workTitle: string
+  origins: OriginRef[]
+  labels: string[]
+}) => {
+  if (origins.length === 0)
+    return `『${workTitle}』の${subject}の元ネタ（${labels.join("・")}）を解説。`
+  if (overlaps(subject, origins[0].figureName))
+    return `『${workTitle}』の${subject}は、${originPhrase(origins[0])}がモチーフ。`
+  return `『${workTitle}』の${subject}の元ネタは、${originsPhrase(origins, 3)}。`
+}
+
+/**
+ * 作品ページの title。元ネタの神話・原典の名を入れて、作品ごとに固有の title にする。
+ * 掲載が1件だけの作品は、キャラクターページと検索意図が重ならないよう作品を主語にする。
+ */
+export const workPageTitle = ({
+  title,
+  kinds,
+  entryCount,
+  mythologyNames,
+}: {
+  title: string
+  /** 「キャラクター」「キャラクター・設定」など */
+  kinds: string
+  entryCount: number
+  mythologyNames: string[]
+}) => {
+  if (mythologyNames.length === 0)
+    return `『${title}』${kinds}の元ネタ一覧｜神話・伝承のモチーフ`
+  const myths = joinNames(mythologyNames, 2)
+  if (entryCount <= 1)
+    return `『${title}』の元ネタは？${myths}とのつながりを解説`
+  const full = `『${title}』${kinds}の元ネタ一覧｜${myths}のモチーフ`
+  if (full.length <= TITLE_MAX) return full
+  const one = `『${title}』${kinds}の元ネタ一覧｜${joinNames(mythologyNames, 1)}のモチーフ`
+  return one.length <= TITLE_MAX ? one : `『${title}』${kinds}の元ネタ一覧`
+}
+
+/** 作品ページの description */
+export const workPageDescription = ({
+  title,
+  kinds,
+  entries,
+  mythologyNames,
+}: {
+  title: string
+  kinds: string
+  /** 掲載するキャラクターと主な元ネタの人物名 */
+  entries: { name: string; origin?: string }[]
+  mythologyNames: string[]
+}) => {
+  const myths =
+    mythologyNames.length > 0
+      ? `${joinNames(mythologyNames, 3)}の原典`
+      : "原典の神話・伝承"
+  if (entries.length === 1) {
+    const [e] = entries
+    const origin =
+      e.origin && !overlaps(e.name, e.origin) ? `「${e.origin}」` : ""
+    return metaDescription(
+      `『${title}』に登場する${e.name}の元ネタ${origin}を、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
+    )
+  }
+  const listed = entries
+    .slice(0, 3)
+    .map((e) =>
+      e.origin && !overlaps(e.name, e.origin)
+        ? `${e.name}（元ネタ：${e.origin}）`
+        : e.name
+    )
+    .join("・")
+  const count = entries.length > 3 ? `など${entries.length}件の` : "の"
+  return metaDescription(
+    `『${title}』に登場する${listed}${count}${kinds}の元ネタを、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
+  )
+}
+
+/** 神話・原典ページの title */
+export const mythologyPageTitle = (
+  name: string,
+  kind: Mythology["kind"],
+  hasWorks: boolean
+) => {
+  const members = {
+    myth: "主な神々・物語",
+    legend: "主な人物・物語",
+    history: "主な人物・逸話",
+    literature: "主な登場人物・物語",
+  }[kind]
+  return hasWorks
+    ? `${name}とは？${members}と元ネタにした作品`
+    : `${name}とは？${members}と解説記事`
+}
+
 // --- 構造化データ（JSON-LD） ---------------------------------------------------
 
 const organizationId = `${absoluteUrl("/")}#organization`

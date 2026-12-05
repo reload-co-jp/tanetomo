@@ -132,6 +132,49 @@ const styles = css`
     font-weight: 600;
     color: ${color.ink};
   }
+  .t-table {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .t-table__scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid ${color.border};
+    border-radius: 8px;
+  }
+  .t-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.7;
+  }
+  .t-table__caption {
+    font-family: ${font.display};
+    font-weight: 600;
+    padding: 0 0 0.5em;
+    color: ${color.ink};
+  }
+  .t-table th,
+  .t-table td {
+    padding: 0.6em 0.8em;
+    border-bottom: 1px solid ${color.border};
+    text-align: left;
+    vertical-align: top;
+  }
+  .t-table thead th {
+    background: ${color.paper};
+    font-size: 0.8rem;
+    color: ${color.muted};
+    white-space: nowrap;
+  }
+  .t-table tbody tr:last-child th,
+  .t-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .t-table tbody th {
+    font-weight: 600;
+    min-width: 6em;
+  }
   ${Object.entries(classificationColor)
     .map(([k, c]) => `.t-note--${k}{border-left:8px solid ${c.fg};}`)
     .join("")}
@@ -244,6 +287,56 @@ export const ArticleBody = ({
         if (!image) return null
         return <ImageFigure key={i} image={image} caption={block.caption} />
       }
+      case "table":
+        return (
+          <figure key={i} className="t-table">
+            {block.caption && (
+              <figcaption className="t-table__caption">
+                <Inline text={block.caption} />
+              </figcaption>
+            )}
+            <div
+              className="t-table__scroll"
+              role="region"
+              aria-label={block.caption ?? "表"}
+            >
+              <table>
+                <thead>
+                  <tr>
+                    {block.head.map((cell, j) => (
+                      <th key={j} scope="col">
+                        <Inline text={cell} />
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {block.rows.map((row, r) => (
+                    <tr key={r}>
+                      {row.map((cell, j) =>
+                        j === 0 ? (
+                          <th key={j} scope="row">
+                            <Inline text={cell} />
+                          </th>
+                        ) : (
+                          <td key={j}>
+                            <Inline text={cell} />
+                          </td>
+                        )
+                      )}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {block.claimIds.length > 0 && (
+              <p className="t-meta">
+                根拠：
+                <ClaimMarks claimIds={block.claimIds} claims={claims} />
+              </p>
+            )}
+          </figure>
+        )
     }
   }
   return (
