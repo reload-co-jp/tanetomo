@@ -43,27 +43,27 @@
       "text": "肥後の尾形家の遺児・尾形周馬弘行は信濃で育ち、妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かって児雷也と名乗る。",
       "classification": "fact",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全編の梗概",
-      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "fg-jiraiya-sansukumi",
       "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
       "classification": "fact",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全編の梗概",
-      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "fg-jiraiya-2",
       "text": "自来也が物語に初めて登場するのは感和亭鬼武の読本『自来也説話』（1806年）で、名は宋代の盗賊「我来也」の話にもとづくとされる。",
       "classification": "scholarship",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "解題（成立の背景）",
-      "note": "Wikipedia日本語版「自来也」の記述で確認。"
+      "note": "Wikipedia日本語版「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     }
   ],
   "relatedFigureIds": ["tsunade", "orochimaru"],

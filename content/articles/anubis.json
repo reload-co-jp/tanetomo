@@ -15,7 +15,7 @@
     "ジョジョの奇妙な冒険"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "featured": false,
   "figureIds": ["anubis", "osiris", "thoth", "isis", "horus"],
@@ -138,18 +138,18 @@
       "text": "アヌビスはジャッカル（イヌ科の動物）の姿、またはジャッカルの頭をもつ人の姿で表される墓の守護神である。",
       "classification": "fact",
       "sourceIds": ["book-of-the-dead"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "「死者の書」第125章の挿絵（アニのパピルス）ほか",
-      "note": "墓地のイヌ科動物との結びつきについては英語版Wikipedia「Anubis」とその参考文献を参照。"
+      "note": "墓地のイヌ科動物との結びつきについては英語版Wikipedia「Anubis」とその参考文献を参照。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "an-titles",
       "text": "アヌビスは防腐処理の神で、「防腐処理の場にいる者」「聖なる地の主」「西方の者たちの第一人者」などの称号をもつ。",
       "classification": "scholarship",
       "sourceIds": ["book-of-the-dead"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "「死者の書」ほか",
-      "note": "称号は英語版Wikipedia「Anubis」とその参考文献（Wilkinson 2003 ほか）で確認。"
+      "note": "称号は英語版Wikipedia「Anubis」とその参考文献（Wilkinson 2003 ほか）で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "an-weighing",
@@ -164,9 +164,9 @@
       "text": "アメミトはワニの頭、ライオンまたはヒョウの上半身、カバの下半身をもつ女神で、名は「死者を食らうもの」を意味する。",
       "classification": "fact",
       "sourceIds": ["book-of-the-dead"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "「死者の書」第125章の挿絵",
-      "note": "英語版Wikipedia「Ammit」とその参考文献で確認。"
+      "note": "英語版Wikipedia「Ammit」とその参考文献で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "an-horus",
