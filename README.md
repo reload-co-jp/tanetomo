@@ -40,17 +40,18 @@
 
 ## スクリプト
 
-| コマンド             | 説明                                                                                                                   |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`           | 開発サーバーを起動                                                                                                     |
-| `pnpm validate`      | コンテンツの検証（`pnpm build` 前にも自動実行）                                                                        |
-| `pnpm audit:sources` | 出典の棚卸し（`--csv` / `--md` で一覧を書き出し）                                                                      |
-| `pnpm audit:site`    | ビルド後のページ棚卸し（title・description の重複、h1、canonical、被リンク、本文文字数、リンク切れ。`--csv` / `--md`） |
-| `pnpm build`         | 静的サイトをビルド（`out/` に出力）                                                                                    |
-| `pnpm test`          | テスト（バリデーション・検索・テキスト処理）                                                                           |
-| `pnpm lint`          | ESLint                                                                                                                 |
-| `pnpm typecheck`     | TypeScript の型チェック                                                                                                |
-| `pnpm format`        | Prettier で整形（`format:check` で確認のみ）                                                                           |
+| コマンド             | 説明                                                                                                                                                           |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`           | 開発サーバーを起動                                                                                                                                             |
+| `pnpm validate`      | コンテンツの検証（`pnpm build` 前にも自動実行）                                                                                                                |
+| `pnpm audit:sources` | 出典の棚卸し（`--csv` / `--md` で一覧を書き出し）                                                                                                              |
+| `pnpm audit:site`    | ビルド後のページ棚卸し（title・description の重複、h1、canonical、被リンク、本文文字数、リンク切れ。`--csv` / `--md`）                                         |
+| `pnpm seo:demand`    | 検索需要データ（CSV）と既存ページの照合・コンテンツページの棚卸し（`--demand` / `--inventory` / `--md` / `--tracking`。手順は `docs/search-demand/README.md`） |
+| `pnpm build`         | 静的サイトをビルド（`out/` に出力）                                                                                                                            |
+| `pnpm test`          | テスト（バリデーション・検索・テキスト処理）                                                                                                                   |
+| `pnpm lint`          | ESLint                                                                                                                                                         |
+| `pnpm typecheck`     | TypeScript の型チェック                                                                                                                                        |
+| `pnpm format`        | Prettier で整形（`format:check` で確認のみ）                                                                                                                   |
 
 ## ディレクトリ構成
 
