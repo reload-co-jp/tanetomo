@@ -12,7 +12,15 @@
   "synopsis": "神社の娘で、ごく普通の女子高生・草薙結衣は、ある日、実家の神社の蔵で古い鏡を見つけ、まばゆい光に包まれて見知らぬ場所へ引き込まれてしまいます。そこは、ゼウスが神々のために作った箱庭の学園でした。\n\nゼウスは結衣に、神々に人間について教える役目を与えます。神々が人間を理解して卒業しない限り、結衣ももとの世界には帰れません。ギリシャのアポロンやハデス、北欧のバルドル、ロキ、トール、エジプトのアヌビス、日本の戸塚尊（スサノオ）、戸塚月人（ツクヨミ）たち。個性的な神々との、にぎやかな学園生活が始まります。",
   "mythologyIds": ["greek", "norse", "japanese", "egyptian"],
   "articleIds": [],
-  "sourceIds": ["work-kamigami-no-asobi"],
+  "sourceIds": [
+    "work-kamigami-no-asobi",
+    "homeric-hymn-demeter",
+    "snorri-edda",
+    "book-of-the-dead",
+    "plutarch-isis-osiris",
+    "kojiki",
+    "homer-iliad"
+  ],
   "highlights": [
     {
       "title": "名前に添えられた神話のアイテム",
@@ -27,5 +35,196 @@
       "text": "『古事記』では、黄泉の国から帰ったイザナギが禊をしたとき、左目からアマテラス、右目からツクヨミ、鼻からスサノオが生まれました。月の神ツクヨミと荒ぶる神スサノオは、ともに三貴子と呼ばれる兄弟です。本作では、物静かな兄・月人と、情に厚い弟・尊として登場します。"
     }
   ],
-  "imageIds": []
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前の後半は神話の「持ち物」",
+      "anchor": "names"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神々の悪戯』の神々の多くは、「神の名・もう一つの名」という形の名前をもちます。もう一つの名には、その神の別名や、神話でその神に結びつく船・帯・杖などの名が当てられています。作品の名前と、原典での意味を並べました。",
+      "claimIds": ["kamiw-names-work", "kamiw-names-cmp"]
+    },
+    {
+      "type": "table",
+      "caption": "『神々の悪戯』の神々の名前と原典での意味",
+      "head": ["キャラクター", "名前の後半", "原典での意味"],
+      "rows": [
+        [
+          "[ハデス・アイドネウス](/characters/kamigami-hades/)",
+          "アイドネウス",
+          "『デメテル讃歌』でハデスを呼ぶ別名"
+        ],
+        [
+          "[バルドル・フリングホルニ](/characters/kamigami-balder/)",
+          "フリングホルニ",
+          "『散文エッダ』で、亡くなったバルドルを火葬した船の名"
+        ],
+        [
+          "[トール・メギンギャルズ](/characters/kamigami-thor/)",
+          "メギンギャルズ",
+          "『散文エッダ』でトールの宝とされる、締めると神の力が半分増す力帯（メギンギョルズ）"
+        ],
+        [
+          "[アヌビス・マアト](/characters/kamigami-anubis/)",
+          "マアト",
+          "「死者の書」の心臓の計量で、心臓と比べられる羽根の持ち主である真理の女神"
+        ],
+        [
+          "[トト・カドゥケウス](/characters/kamigami-thoth/)",
+          "カドゥケウス",
+          "ギリシャのヘルメスの杖。古代にはトトがヘルメスと同一視された"
+        ],
+        [
+          "[戸塚尊](/characters/kamigami-takeru/)・[戸塚月人](/characters/kamigami-tsukito/)",
+          "戸塚（とつか）",
+          "スサノオがヤマタノオロチを斬った十拳剣（とつかのつるぎ）と読みが重なる"
+        ],
+        [
+          "[ロキ・レーヴァテイン](/characters/kamigami-loki/)",
+          "レーヴァテイン",
+          "北欧の詩に出てくる武器の名（本サイトでは原典の該当箇所を未確認）"
+        ]
+      ],
+      "claimIds": [
+        "kamiw-names-work",
+        "kamiw-aidoneus",
+        "kamiw-ship",
+        "kamiw-belt",
+        "kamiw-maat",
+        "kamiw-thoth",
+        "kamiw-totsuka",
+        "kamiw-names-cmp"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "名前の由来について作品側の公式な説明は確認できていないため、表の対応は編集部の整理です。レーヴァテインは、本サイトでまだ原典の該当箇所を確認できていないため、意味の説明を控えています。",
+      "claimIds": ["kamiw-names-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典の関係と、作品の関係の違い",
+      "anchor": "relations"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品は、神話の神々の関係を大きく組み替えています。いちばん大きな違いはロキとバルドルです。作品の二人は幼なじみの親友ですが、『散文エッダ』では、ロキがヤドリギを盲目のヘズに渡して投げさせ、バルドルを死に追いやります。バルドルの名の後半「フリングホルニ」が、そのとき亡骸を焼いた船の名であることを考えると、作品は二人の悲劇的な関係を知ったうえで、あえて親友として描いていると読めます。",
+      "claimIds": ["kamiw-loki-balder", "kamiw-ship", "kamiw-cmp-loki"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、原典の関係が引き継がれている例もあります。『古事記』では、伊耶那岐命が禊で右の目を洗ったときに月読命、鼻を洗ったときに須佐之男命が生まれており、作品で月人（ツクヨミ）が尊（スサノオ）の兄とされるのは、この誕生の順と合います。また『イリアス』でハデスが「人間に最も憎まれる神」と語られることは、自分に近づくと不幸になると信じて他者から距離を置く作品のハデス像と通じています。",
+      "claimIds": ["kamiw-tsukuyomi", "kamiw-hated", "kamiw-cmp-keep"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kamiw-names-work",
+      "text": "作中の神々は、ハデス・アイドネウス、バルドル・フリングホルニ、ロキ・レーヴァテイン、トール・メギンギャルズ、アヌビス・マアト、トト・カドゥケウス、戸塚尊、戸塚月人と名乗る。",
+      "classification": "creative",
+      "sourceIds": ["work-kamigami-no-asobi"],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は各キャラクターページの claim と同じ確認範囲（作品本編・公式資料での照合は未了）。"
+    },
+    {
+      "id": "kamiw-names-cmp",
+      "text": "名前の後半が神話でその神に結びつく別名・持ち物の名に当たるという対応は、編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の公式な説明は確認できていない。"
+    },
+    {
+      "id": "kamiw-aidoneus",
+      "text": "『デメテル讃歌』ではハデスを「アイドネウス」「多くの者を迎える者」などの名で呼ぶ。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-demeter"],
+      "sourceLocation": "『デメテル讃歌』2, 9, 17行など",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-ship",
+      "text": "神々はバルドルの亡骸を海辺に運んだ。バルドルの船はフリングホルニといい、あらゆる船の中で最も大きかった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-belt",
+      "text": "トールは槌ミョルニル、締めると神の力が半分増す力帯（メギンギョルズ）、槌の柄を握るのに欠かせない鉄の手袋を宝としてもつ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 21章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-maat",
+      "text": "「死者の書」第125章の挿絵では、死者の心臓が天秤で真理の女神マアトの羽根と比べられる。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-thoth",
+      "text": "プルタルコスは、エジプトの神トトをヘルメスの名で呼んでいる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』12–13章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-totsuka",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-loki-balder",
+      "text": "ロキはヤドリギを取ってきて盲目のヘズに渡し、狙いを教えて投げさせた。ヤドリギはバルドルを貫いた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-cmp-loki",
+      "text": "原典でバルドルの死を招くロキを、作品はバルドルの親友として描いている。名前に葬送の船の名を用いていることから、作品は原典の関係を踏まえたうえで組み替えていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、筆者の読みとして示す。"
+    },
+    {
+      "id": "kamiw-tsukuyomi",
+      "text": "伊耶那岐命が禊で左の目を洗ったときに天照大御神、右の目を洗ったときに月読命、鼻を洗ったときに須佐之男命が生まれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊〜三貴子の分治）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-hated",
+      "text": "アガメムノンは、ハデスはなだめることも屈服させることもできず、それゆえ人間に最も憎まれる神だと語る。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』9.158–159",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kamiw-cmp-keep",
+      "text": "ツクヨミを兄、スサノオを弟とする作品の設定は『古事記』の誕生の順と合い、孤独なハデス像は『イリアス』の「最も憎まれる神」という評と通じる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }
