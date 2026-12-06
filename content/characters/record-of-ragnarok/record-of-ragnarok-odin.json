@@ -69,9 +69,10 @@
       "id": "ror-odin-work",
       "text": "オーディンは北欧の最高神で、眼帯をつけ、両肩にワタリガラスのフギンとムニンを乗せている。今回のラグナロクを「我が宿願」と語るなど、独自の思惑をもつ。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "北欧の最高神で、両肩にワタリガラスのフギンとムニンを乗せていることは公式サイトで確認。眼帯と「我が宿願」の台詞は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）・公式サイト 第3期キャラクター（/chara/）「オーディン」"
     },
     {
       "id": "ror-odin-myth-chief",
@@ -113,6 +114,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "snorri-edda"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "snorri-edda",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

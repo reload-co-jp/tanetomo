@@ -81,35 +81,36 @@
   "claims": [
     {
       "id": "ror-heracles-work",
-      "text": "ヘラクレスはラグナロクに神側の闘士として出場する半神半人で、「不屈の闘神」と呼ばれる。人類の滅亡には反対している。",
+      "text": "ヘラクレスは第4回戦の神側闘士で、人から神に成った半神半人の「不屈の闘神」。人であった頃の名はアルケイデスで、人類を愛している。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「ヘラクレス」"
     },
     {
       "id": "ror-heracles-work-round",
       "text": "ヘラクレスは第4回戦でジャック・ザ・リッパーと戦い、敗れた。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第4回戦でヘラクレスとジャック・ザ・リッパーが対戦することは公式サイトで確認。勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「ヘラクレス」「ジャック・ザ・リッパー」"
     },
     {
       "id": "ror-heracles-work-club",
       "text": "ヘラクレスの神器は、獅子の頭をかたどった棍棒である。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-heracles-work-labors",
       "text": "ヘラクレスは「十二の災禍と罪過」によって体に刺青が広がり、全身を覆うと消滅する。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-heracles-myth-birth",
@@ -178,7 +179,8 @@
   "sourceIds": [
     "work-record-of-ragnarok",
     "hesiod-theogony",
-    "apollodorus-library"
+    "apollodorus-library",
+    "record-of-ragnarok-official"
   ],
   "articleIds": []
 }

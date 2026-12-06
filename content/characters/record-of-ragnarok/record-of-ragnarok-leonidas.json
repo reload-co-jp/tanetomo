@@ -6,7 +6,7 @@
   "alternativeNames": ["レオニダス王"],
   "workId": "record-of-ragnarok",
   "description": {
-    "text": "「人類史上最強の反逆者」と呼ばれるスパルタ王。ラグナロク第9回戦でアポロンと戦い、敗れて消滅した。",
+    "text": "「スパルタ最強の叛逆者」と呼ばれるスパルタ王。ラグナロク第9回戦でアポロンと戦い、敗れて消滅した。",
     "claimIds": ["ror-le-work"]
   },
   "nameOrigin": {
@@ -75,19 +75,20 @@
   "claims": [
     {
       "id": "ror-le-work",
-      "text": "レオニダス王は「人類史上最強の反逆者」と呼ばれる人類側の闘士で、第9回戦でアポロンと戦い、神器の盾が砕けて消滅した。神器は戦乙女ゲイレルルが錬成した盾である。",
+      "text": "レオニダス王は第9回戦の人類側闘士で、「スパルタ最強の叛逆者」と呼ばれる。神器は戦乙女13姉妹の五女ゲイレルルが神器錬成した盾。第9回戦でアポロンと戦い、盾が砕けて消滅した。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第9回戦の人類側闘士であること、公式サイトでの呼び名が「スパルタ最強の叛逆者」であること、神器が五女ゲイレルルの神器錬成による盾であることは公式サイトで確認。勝敗と結末は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）「レオニダス」「ゲイレルル」・「アポロン」"
     },
     {
       "id": "ror-le-work-past",
       "text": "作中では、テルモピュライの戦いはアポロンの栄光を讃えるカルネイア祭の最中に起こり、祭りの期間は軍事行動が禁じられていた。アポロンの神託を憎むレオニダスは議会にあったアポロン像を壊して単身で出陣し、死を覚悟してついてきたスパルタ兵300人とともに戦死したとされる。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-le-myth-300",
@@ -128,6 +129,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "herodotus-histories"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "herodotus-histories",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

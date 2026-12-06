@@ -35,9 +35,9 @@
       "id": "ror-vol-work",
       "text": "ラグナロクでは、戦乙女が人類の闘士のために神器錬成する。呂布奉先は戦乙女の四女・ランドグリーズが神器錬成した方天戟で戦い、アダムは七女・レギンレイヴが神器錬成したメリケンサックで戦った。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ランドグリーズ」「レギンレイヴ」"
     },
     {
       "id": "ror-vol-myth",
@@ -55,6 +55,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "snorri-edda"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "snorri-edda",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

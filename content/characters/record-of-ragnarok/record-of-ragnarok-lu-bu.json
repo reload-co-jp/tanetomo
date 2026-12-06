@@ -6,7 +6,7 @@
   "alternativeNames": ["呂布"],
   "workId": "record-of-ragnarok",
   "description": {
-    "text": "個の強さでは三國時代最強とうたわれる「中華最強の英雄」。人類側の第1回戦の闘士としてトールと戦い、敗れた。",
+    "text": "「中華最強の武人」とうたわれる三國時代の武将。人類側の第1回戦の闘士としてトールと戦い、敗れた。",
     "claimIds": ["ror-lb-work", "ror-lb-work-round"]
   },
   "nameOrigin": {
@@ -94,43 +94,44 @@
   "claims": [
     {
       "id": "ror-lb-work",
-      "text": "呂布奉先は、個の強さでは三國時代最強とうたわれる「中華最強の英雄」で、人類側の闘士として登場する。",
+      "text": "呂布奉先は第1回戦の人類側闘士で、「中華最強の武人」とされる。ブリュンヒルデからは戦場で出会った中でも「最凶かつ最狂の戦士」と賞賛される。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「呂布奉先」"
     },
     {
       "id": "ror-lb-work-past",
       "text": "作中の呂布は、幼少期から最強を求めて強者と戦い続け、己の時代で己が最強になったと悟って退屈し、その人生に終止符を打つため曹操に敗れて処刑されたとされる。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-lb-work-weapon",
-      "text": "呂布の武器は、戦乙女ランドグリーズが神器錬成した方天戟である。",
+      "text": "呂布の武器は、戦乙女13姉妹の四女ランドグリーズが神器錬成した方天戟である。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ランドグリーズ」"
     },
     {
       "id": "ror-lb-work-round",
       "text": "ラグナロク第1回戦で呂布はトールと戦い、両脚を破壊されたのちに乱入した愛馬の赤兎馬に跨がって最後の一撃に挑むが敗れ、首を切られて消滅した。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第1回戦で呂布とトールが対戦することは公式サイトで確認。試合の経過と勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「呂布奉先」「トール」"
     },
     {
       "id": "ror-lb-work-spinoff",
       "text": "呂布を主人公にしたスピンオフ『終末のワルキューレ異聞 呂布奉先飛将伝』が連載された。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。掲載誌・単行本での照合は未了。"
     },
     {
       "id": "ror-lb-myth-name",
@@ -210,6 +211,11 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "sanguo-yanyi", "sanguozhi"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "sanguo-yanyi",
+    "sanguozhi",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

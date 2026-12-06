@@ -6,8 +6,8 @@
   "alternativeNames": ["宇宙の破壊神"],
   "workId": "record-of-ragnarok",
   "description": {
-    "text": "インド神話の破壊と創造の神で、「宇宙の破壊神」と呼ばれる。印度神界の絶対神として1117柱の頂点に立つ。武器を使わず自らの体で戦い、第5回戦で雷電為右衛門と対戦した。",
-    "claimIds": ["ror-shiva-work"]
+    "text": "インド神話の破壊と創造の神で、「宇宙の破壊神」と呼ばれる。印度神界の絶対神として1116柱の頂点に立つ。武器を使わず自らの体で戦い、第5回戦で雷電為右衛門と対戦した。",
+    "claimIds": ["ror-shiva-work", "ror-shiva-work-body"]
   },
   "nameOrigin": {
     "text": "名前はヒンドゥー教の三大神の一柱、シヴァに由来する。",
@@ -67,35 +67,43 @@
   "claims": [
     {
       "id": "ror-shiva-work",
-      "text": "シヴァは印度神話の破壊と創造の神で「宇宙の破壊神」と呼ばれる。印度神界の絶対神で印度神1117柱の頂点。武器は使用せずに自身の身体で戦い、第5回戦で雷電為右衛門と戦った。",
+      "text": "シヴァは第5回戦の神側闘士で、印度1116柱の頂点に立つ絶対神。「宇宙の破壊神」と呼ばれ、第5回戦の人類側闘士・雷電為右衛門と戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）・公式サイト 第3期キャラクター（/chara/）「シヴァ」「雷電為右衛門」"
+    },
+    {
+      "id": "ror-shiva-work-body",
+      "text": "シヴァはゼウスと同じく武器を使わず、自らの体で戦う。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-shiva-work-look",
       "text": "シヴァは薄紫の肌に4本の腕、額と目の下合わせて3つの目を持っている。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-shiva-work-rudra",
       "text": "暴風神ルドラはシヴァの幼なじみで唯一無二の友。印度神界の絶対神を決める戦いで、ルドラは自ら降参してシヴァに印度神界を託した。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-shiva-work-dance",
       "text": "シヴァはかつて印度神界ではほぼ無名の神で、将来は「踊りの王」（ナラタージャ）になろうとしていた。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-shiva-myth-eyes",
@@ -129,6 +137,10 @@
       "note": "ナタラージャとしてのシヴァ像は南インドのチョーラ朝期のブロンズ像などで広く知られる。"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "mahabharata"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "mahabharata",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

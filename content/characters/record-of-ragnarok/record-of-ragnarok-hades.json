@@ -62,27 +62,28 @@
   "claims": [
     {
       "id": "ror-hades-work",
-      "text": "ハデスはラグナロクに神側の闘士として出場する「冥界の王」で、ゼウス、ポセイドン、アダマスらギリシャ四兄弟の長兄とされる。",
+      "text": "ハデスは第7回戦の神側闘士で、冥界から緊急参戦した「ギリシャ最強三兄弟の長兄」にして「冥界の王」。弟ポセイドンには、兄の征服神アダマスを一撃で屠った過去がある。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）「ハデス」・公式サイト 第1期キャラクター（/1st/character/）「ポセイドン」"
     },
     {
       "id": "ror-hades-work-round",
       "text": "ハデスは第7回戦で始皇帝と戦い、敗れた。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第7回戦でハデスと始皇帝が対戦することは公式サイトで確認。勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）「ハデス」「始皇帝」"
     },
     {
       "id": "ror-hades-work-bident",
       "text": "ハデスの神器は二叉の槍バイデントである。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-hades-myth-kids",
@@ -126,7 +127,8 @@
   "sourceIds": [
     "work-record-of-ragnarok",
     "hesiod-theogony",
-    "apollodorus-library"
+    "apollodorus-library",
+    "record-of-ragnarok-official"
   ],
   "articleIds": []
 }
