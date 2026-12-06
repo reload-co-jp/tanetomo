@@ -18,7 +18,7 @@
     "元ネタ一覧"
   ],
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "figureIds": [],
   "storyIds": [],
@@ -43,7 +43,12 @@
     "malory-morte-darthur",
     "mahabharata",
     "shiji",
-    "apollodorus-library"
+    "apollodorus-library",
+    "stoker-dracula",
+    "nitenki",
+    "kokura-hibun",
+    "gikeiki",
+    "joan-condemnation-trial"
   ],
   "body": [
     {
@@ -66,7 +71,7 @@
       "type": "note",
       "classification": "editorial",
       "title": "表の読み方",
-      "text": "「元ネタを伝える主な原典」は、その人物について知るための代表的な資料で、作品の制作者が参照した資料という意味ではありません。また、セイバーが少女の姿で描かれるように、作品の設定は原典の人物像から大きく変えられていることがあります。作品の設定（CREATIVE）と原典の内容は、各キャラクターページで区別して解説しています。",
+      "text": "「元ネタを伝える主な資料」は、その人物について知るための代表的な資料で、作品の制作者が参照した資料という意味ではありません。「元ネタの種類」では、実在した人物、神話・伝承の存在、伝説上の人物、文学作品の登場人物を区別しています。実在の人物でも、作品の人物像は後世の伝説や物語から取られていることがあります。また、セイバーが少女の姿で描かれるように、作品の設定は原典の人物像から大きく変えられていることがあります。作品の設定（CREATIVE）と原典の内容は、各キャラクターページで区別して解説しています。",
       "claimIds": ["fsh-reading"]
     },
     {
@@ -81,50 +86,50 @@
       "head": [
         "サーヴァント",
         "真名・元ネタ",
-        "神話・伝説・歴史",
-        "元ネタを伝える主な原典"
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
       ],
       "rows": [
         [
           "[セイバー](/characters/fate-stay-night-saber/)",
           "[アーサー王](/figures/arthur/)",
-          "アーサー王伝説",
+          "伝説上の王（アーサー王伝説）",
           "トマス・マロリー『アーサー王の死』"
         ],
         [
           "[ランサー](/characters/fate-stay-night-lancer/)",
           "[クー・フーリン](/figures/cu-chulainn/)",
-          "ケルト神話",
+          "アイルランドの伝承の英雄（ケルト神話）",
           "『クアルンゲの牛捕り』"
         ],
         [
           "[ライダー](/characters/fate-stay-night-rider/)",
           "[メデューサ](/figures/medusa/)",
-          "ギリシャ神話",
+          "ギリシャ神話の怪物（ゴルゴン）",
           "ヘシオドス『神統記』"
         ],
         [
           "[キャスター](/characters/fate-stay-night-caster/)",
           "[メディア](/figures/medea/)",
-          "ギリシャ神話",
+          "ギリシャ神話の王女・魔女",
           "ヘシオドス『神統記』"
         ],
         [
           "[バーサーカー](/characters/fate-stay-night-berserker/)",
           "[ヘラクレス](/figures/heracles/)",
-          "ギリシャ神話",
+          "ギリシャ神話の英雄",
           "ヘシオドス『神統記』"
         ],
         [
           "[アサシン](/characters/fate-stay-night-assassin/)",
-          "[佐々木小次郎](/figures/sasaki-kojiro/)",
-          "近世日本の偉人",
-          "豊田景英『二天記』"
+          "[佐々木小次郎](/figures/sasaki-kojiro/)の名を借りた無名の剣士（作中の設定）",
+          "実在の剣術家「岩流」と、後世の伝記で形づくられた人物像",
+          "小倉碑文、豊田景英『二天記』"
         ],
         [
           "[ギルガメッシュ（前回のアーチャー）](/characters/fate-stay-night-gilgamesh/)",
           "[ギルガメシュ](/figures/gilgamesh/)",
-          "メソポタミア神話",
+          "メソポタミアの叙事詩の英雄王",
           "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
         ]
       ],
@@ -147,20 +152,20 @@
       "head": [
         "サーヴァント",
         "真名・元ネタ",
-        "神話・伝説・歴史",
-        "元ネタを伝える主な原典"
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
       ],
       "rows": [
         [
           "[ライダー](/characters/fate-zero-rider/)",
           "[アレクサンドロス大王](/figures/alexander/)",
-          "古代ギリシャ・ローマの偉人",
+          "実在の人物（マケドニア王）",
           "プルタルコス『英雄伝（対比列伝）』"
         ],
         [
           "[バーサーカー](/characters/fate-zero-berserker/)",
           "[ランスロット](/figures/lancelot/)",
-          "アーサー王伝説",
+          "伝説上の騎士（アーサー王伝説）",
           "トマス・マロリー『アーサー王の死』"
         ]
       ],
@@ -183,50 +188,50 @@
       "head": [
         "サーヴァント",
         "真名・元ネタ",
-        "神話・伝説・歴史",
-        "元ネタを伝える主な原典"
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
       ],
       "rows": [
         [
           "[ルーラー](/characters/fate-apocrypha-ruler/)",
           "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
-          "中世ヨーロッパの偉人",
+          "実在の人物（15世紀フランス）",
           "ルーアンの異端審問法廷（記録）『ジャンヌ・ダルク処刑裁判記録』"
         ],
         [
           "[赤のセイバー](/characters/fate-apocrypha-red-saber/)",
           "[モードレッド](/figures/mordred/)",
-          "アーサー王伝説",
+          "伝説上の騎士（アーサー王伝説）",
           "トマス・マロリー『アーサー王の死』"
         ],
         [
           "[赤のランサー](/characters/fate-apocrypha-red-lancer/)",
           "[カルナ](/figures/karna/)",
-          "インド神話",
+          "インドの叙事詩の英雄",
           "ヴィヤーサ『マハーバーラタ』"
         ],
         [
           "[赤のバーサーカー](/characters/fate-apocrypha-red-berserker/)",
           "[スパルタクス](/figures/spartacus/)",
-          "古代ギリシャ・ローマの偉人",
+          "実在の人物（古代ローマの剣闘士）",
           "プルタルコス『英雄伝（対比列伝）』"
         ],
         [
           "[黒のランサー](/characters/fate-apocrypha-black-lancer/)",
-          "[ドラキュラ伯爵](/figures/dracula/)",
-          "吸血鬼ドラキュラ",
-          "ブラム・ストーカー『吸血鬼ドラキュラ』"
+          "ヴラド三世（宝具で[吸血鬼ドラキュラ](/figures/dracula/)の姿に変わる）",
+          "実在の人物（ワラキア公）。宝具の吸血鬼像は小説の登場人物",
+          "ブラム・ストーカー『吸血鬼ドラキュラ』（吸血鬼像の出どころ）"
         ],
         [
           "[黒のバーサーカー](/characters/fate-apocrypha-black-berserker/)",
           "[フランケンシュタインの怪物](/figures/frankensteins-creature/)",
-          "フランケンシュタイン",
+          "小説の登場人物",
           "メアリー・シェリー『フランケンシュタイン（1831年改訂版）』"
         ],
         [
           "[シロウ・コトミネ（天草四郎）](/characters/fate-apocrypha-shirou-kotomine/)",
           "[天草四郎](/figures/amakusa-shiro/)",
-          "近世日本の偉人",
+          "実在の人物（島原・天草一揆の指導者）",
           "島原・天草一揆の指導層『四郎法度書』"
         ]
       ],
@@ -249,92 +254,92 @@
       "head": [
         "サーヴァント",
         "真名・元ネタ",
-        "神話・伝説・歴史",
-        "元ネタを伝える主な原典"
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
       ],
       "rows": [
         [
           "[アルジュナ](/characters/fgo-arjuna/)",
           "[アルジュナ](/figures/arjuna/)",
-          "インド神話",
+          "インドの叙事詩の英雄",
           "ヴィヤーサ『マハーバーラタ』"
         ],
         [
           "[スカサハ](/characters/fgo-scathach/)",
           "[スカアハ](/figures/scathach/)",
-          "ケルト神話",
+          "アイルランドの伝承の女戦士（ケルト神話）",
           "『クアルンゲの牛捕り』"
         ],
         [
           "[メイヴ](/characters/fgo-medb/)",
           "[メドヴ](/figures/medb/)",
-          "ケルト神話",
+          "アイルランドの伝承の女王（ケルト神話）",
           "『クアルンゲの牛捕り』"
         ],
         [
           "[マーリン](/characters/fgo-merlin/)",
           "[マーリン](/figures/merlin/)",
-          "アーサー王伝説",
+          "伝説上の魔術師（アーサー王伝説）",
           "トマス・マロリー『アーサー王の死』"
         ],
         [
           "[イシュタル](/characters/fgo-ishtar/)",
           "[イシュタル](/figures/ishtar/)",
-          "メソポタミア神話",
+          "メソポタミアの女神",
           "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
         ],
         [
           "[ティアマト](/characters/fgo-tiamat/)",
           "[ティアマト](/figures/tiamat/)",
-          "メソポタミア神話",
+          "メソポタミア神話の原初の女神",
           "『エヌマ・エリシュ』"
         ],
         [
           "[ケツァル・コアトル](/characters/fgo-quetzalcoatl/)",
           "[ケツァルコアトル](/figures/quetzalcoatl/)",
-          "アステカ神話",
+          "アステカの神",
           "ベルナルディーノ・デ・サアグン『ヌエバ・エスパーニャ諸事物概史』"
         ],
         [
           "[ネロ・クラウディウス](/characters/fgo-nero/)",
           "[ネロ](/figures/nero/)",
-          "古代ギリシャ・ローマの偉人",
+          "実在の人物（ローマ皇帝）",
           "スエトニウス『ローマ皇帝伝 ネロ伝』"
         ],
         [
           "[始皇帝](/characters/fgo-qin-shi-huang/)",
           "[始皇帝](/figures/qin-shi-huang/)",
-          "古代中国の偉人",
+          "実在の人物（秦の皇帝）",
           "司馬遷『史記』"
         ],
         [
           "[項羽](/characters/fgo-xiang-yu/)",
           "[項羽](/figures/xiang-yu/)",
-          "古代中国の偉人",
+          "実在の人物（秦末の武将）",
           "司馬遷『史記』"
         ],
         [
           "[ジャンヌ・ダルク〔オルタ〕](/characters/fgo-jeanne-alter/)",
-          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
-          "中世ヨーロッパの偉人",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)の「もう一つの姿」（作中の設定）",
+          "実在の人物をもとにした作品独自の姿",
           "ルーアンの異端審問法廷（記録）『ジャンヌ・ダルク処刑裁判記録』"
         ],
         [
           "[武蔵坊弁慶](/characters/fgo-benkei/)",
-          "[武蔵坊弁慶](/figures/benkei/)",
-          "日本の伝説",
+          "[武蔵坊弁慶](/figures/benkei/)を名乗る常陸坊海尊（作中の設定）",
+          "軍記物語・伝説の人物（『義経記』）",
           "『義経記』"
         ],
         [
           "[源頼光](/characters/fgo-raikou/)",
           "[源頼光](/figures/minamoto-no-yorimitsu/)",
-          "日本の伝説",
+          "実在の武将（平安時代）と後世の説話",
           "『太平記』"
         ],
         [
           "[レオナルド・ダ・ヴィンチ](/characters/fate-grand-order-da-vinci/)",
           "[レオナルド・ダ・ヴィンチ](/figures/leonardo-da-vinci/)",
-          "近世ヨーロッパの偉人",
+          "実在の人物（ルネサンスの芸術家）",
           "ジョルジョ・ヴァザーリ『美術家列伝』"
         ]
       ],
@@ -357,32 +362,32 @@
       "head": [
         "サーヴァント",
         "真名・元ネタ",
-        "神話・伝説・歴史",
-        "元ネタを伝える主な原典"
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
       ],
       "rows": [
         [
           "[ギルガメッシュ](/characters/fate-strange-fake-gilgamesh/)",
           "[ギルガメシュ](/figures/gilgamesh/)",
-          "メソポタミア神話",
+          "メソポタミアの叙事詩の英雄王",
           "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
         ],
         [
           "[エルキドゥ](/characters/fate-strange-fake-enkidu/)",
           "[エンキドゥ](/figures/enkidu/)",
-          "メソポタミア神話",
+          "メソポタミアの叙事詩の登場人物",
           "シン・レーキ・ウンニンニ『ギルガメシュ叙事詩（標準バビロニア版）』"
         ],
         [
           "[アルケイデス](/characters/fate-strange-fake-alcides/)",
           "[ヘラクレス](/figures/heracles/)",
-          "ギリシャ神話",
+          "ギリシャ神話の英雄（ヘラクレスの幼名）",
           "アポロドロス『ビブリオテーケー（邦題『ギリシア神話』）』"
         ],
         [
           "[ヒッポリュテ](/characters/fate-strange-fake-hippolyta/)",
           "[ヒッポリュテ](/figures/hippolyta/)",
-          "ギリシャ神話",
+          "ギリシャ神話のアマゾンの女王",
           "アポロドロス『ビブリオテーケー（邦題『ギリシア神話』）』"
         ]
       ],
@@ -392,6 +397,66 @@
       "type": "paragraph",
       "text": "原典を詳しく解説した記事：ギルガメッシュとエルキドゥは「[ギルガメシュ叙事詩とは](/articles/gilgamesh/)」、アルケイデスは「[ヘラクレスとは](/articles/heracles/)」。",
       "claimIds": ["fsh-sf"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "真名と元ネタの関係に注意が必要なサーヴァント",
+      "anchor": "caution"
+    },
+    {
+      "type": "paragraph",
+      "text": "サーヴァントの中には、真名の人物と、作品で描かれる姿の出どころが一致しない者がいます。史実の人物と、後世の伝説や小説で作られた人物像を混同しないよう、代表的な例を整理します。",
+      "claimIds": ["fsh-caution"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "黒のランサー：ヴラド三世と吸血鬼ドラキュラ",
+      "anchor": "vlad-dracula"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/Apocrypha』の黒のランサーの真名は、実在のワラキア公ヴラド三世です。一方、宝具で変わる「吸血鬼ドラキュラ」の姿は、ブラム・ストーカーの小説『吸血鬼ドラキュラ』（1897年）の伯爵像に由来します。小説の伯爵は、トルコと戦った一族の者として語られ、ヴァン・ヘルシングは伯爵を「トルコと戦って名をあげたヴォイヴォド（公）ドラキュラ」その人だったはずだと推測します。ただし小説の本文に「ヴラド」という名は出てきません。",
+      "claimIds": ["fsh-apo", "fsh-vlad-novel"]
+    },
+    {
+      "type": "paragraph",
+      "text": "つまり、史実のワラキア公と、小説の吸血鬼の伯爵は別の存在です。作品はこの二つを同一視せず、「小説によって押しつけられた吸血鬼の名」をヴラド三世自身が憎むという形で、両者のずれをキャラクターの動機にしています（[黒のランサーのページ](/characters/fate-apocrypha-black-lancer/)）。",
+      "claimIds": ["fsh-vlad-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アサシン：「佐々木小次郎」の名を借りた無名の剣士",
+      "anchor": "kojiro"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/stay night』のアサシンは佐々木小次郎と名乗りますが、作中では佐々木小次郎は架空の人物とされ、その役にもっともふさわしい無名の剣士の亡霊が名を借りている、という設定です。史料のうえでも、武蔵と戦った相手はもっとも古い小倉碑文に「岩流」とあるだけで、「佐々木小次郎」という姓名がそろうのは後世の伝記『二天記』の注釈です（[アサシンのページ](/characters/fate-stay-night-assassin/)）。",
+      "claimIds": ["fsh-sn", "fsh-kojiro-name"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "武蔵坊弁慶：弁慶を名乗る常陸坊海尊",
+      "anchor": "benkei"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/Grand Order』の武蔵坊弁慶の正体は、主君・源義経の最期の戦いに居合わせなかった家臣、常陸坊海尊です。『義経記』では、衣川の合戦の朝、常陸坊をはじめとする十一人は近くの山寺を拝みに出ていて戻らなかったとされます。最後まで義経を守った弁慶と、その場にいなかった海尊の対照を、作品は一人のサーヴァントに重ねています（[武蔵坊弁慶のページ](/characters/fgo-benkei/)）。",
+      "claimIds": ["fsh-fgo", "fsh-kaison"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ジャンヌ・ダルク〔オルタ〕：史料にない「復讐者」",
+      "anchor": "jeanne-alter"
+    },
+    {
+      "type": "paragraph",
+      "text": "〔オルタ〕は、ジャンヌ・ダルクが復讐を望んでいたら、という反転した姿として描かれる作品独自の存在です。処刑裁判の記録では、ジャンヌは剣より旗のほうがずっと好きで、一人も殺したことはないと答えています。復讐者という性格は、史実のジャンヌから取られたものではありません（[ジャンヌ・オルタの元ネタ](/articles/fgo-jeanne-alter/)）。",
+      "claimIds": ["fsh-fgo", "fsh-joan-banner", "fsh-alter-cmp"]
     },
     {
       "type": "heading",
@@ -417,7 +482,7 @@
         "[インド神話](/sources/indian/)：赤のランサー、アルジュナ",
         "[古代中国の偉人](/sources/ancient-china/)：始皇帝、項羽",
         "[日本の伝説](/sources/japanese-legends/)：武蔵坊弁慶、源頼光",
-        "[吸血鬼ドラキュラ](/sources/dracula/)：黒のランサー",
+        "[吸血鬼ドラキュラ](/sources/dracula/)：黒のランサー（真名は実在のヴラド三世。吸血鬼の姿は小説に由来）",
         "[フランケンシュタイン](/sources/frankenstein/)：黒のバーサーカー",
         "[アステカ神話](/sources/aztec/)：ケツァル・コアトル",
         "[近世ヨーロッパの偉人](/sources/early-modern-europe/)：レオナルド・ダ・ヴィンチ"
@@ -443,7 +508,7 @@
     },
     {
       "type": "paragraph",
-      "text": "クー・フーリン（『Fate/stay night』のランサー）、スカサハ、メイヴは、いずれもアイルランドの『クアルンゲの牛捕り』に登場します。スカアハ（スカサハ）はクー・フーリンと親友フェル・ディアドに同じ戦いの技を教えた師で、メドヴ（メイヴ）はクー・フーリンがただ一人で立ち向かった、アルスター遠征軍を率いるコナハトの女王です。師弟と宿敵という原典の関係が、作品のキャラクター同士の関係にも引き継がれています。",
+      "text": "クー・フーリン（『Fate/stay night』のランサー）、スカサハ、メイヴは、いずれもアイルランドの『クアルンゲの牛捕り』に登場します。スカアハ（スカサハ）はクー・フーリンと親友フェル・ディアドに同じ戦いの技を教えた師で、メドヴ（メイヴ）はクー・フーリンがただ一人で立ち向かった、アルスター遠征軍を率いるコナハトの女王です。作品のキャラクター同士の師弟・因縁の関係は、この原典の関係と対応しています。",
       "claimIds": ["fsh-rel-scathach", "fsh-rel-medb", "fsh-rel-cmp"]
     },
     {
@@ -454,7 +519,7 @@
     },
     {
       "type": "paragraph",
-      "text": "『ギルガメシュ叙事詩』では、神々が造ったエンキドゥがウルクの王ギルガメシュと激しく組み合ったのち、無二の友となります。女神イシュタルはギルガメシュに求婚して拒まれると、父アヌに天の牡牛を造らせますが、二人はその牡牛を倒しました。『Fate/strange Fake』でのギルガメッシュとエルキドゥの再会や、『Fate/Grand Order』のイシュタルとの関係は、この叙事詩の人間関係を下敷きにしています。",
+      "text": "『ギルガメシュ叙事詩』では、神々が造ったエンキドゥがウルクの王ギルガメシュと激しく組み合ったのち、無二の友となります。女神イシュタルはギルガメシュに求婚して拒まれると、父アヌに天の牡牛を造らせますが、二人はその牡牛を倒しました。『Fate/strange Fake』でのギルガメッシュとエルキドゥの再会や、『Fate/Grand Order』のイシュタルとの関係は、この叙事詩の人間関係と対応しています。",
       "claimIds": [
         "fsh-rel-enkidu",
         "fsh-rel-ishtar",
@@ -486,7 +551,7 @@
     },
     {
       "type": "paragraph",
-      "text": "『マハーバーラタ』のクライマックスで、カルナは戦車の車輪が地面に沈んだまま、宿敵アルジュナに討たれます。車輪を引き上げるまで待てというカルナの訴えは、クリシュナに退けられました。『Fate』シリーズでアルジュナがカルナを宿命の好敵手とするのは、この決着を踏まえたものです。",
+      "text": "『マハーバーラタ』のクライマックスで、カルナは戦車の車輪が地面に沈んだまま、宿敵アルジュナに討たれます。車輪を引き上げるまで待てというカルナの訴えは、クリシュナに退けられました。『Fate』シリーズでアルジュナとカルナが宿命の好敵手とされるのは、この決着と重なります。",
       "claimIds": ["fsh-rel-karna", "fsh-rel-cmp"]
     },
     {
@@ -497,7 +562,7 @@
     },
     {
       "type": "paragraph",
-      "text": "司馬遷の『史記』によれば、項羽は鼎を持ち上げるほどの怪力の持ち主で、秦を滅ぼしたのちに「西楚の覇王」と名乗りました。始皇帝が築いた秦は、その死後、項羽らによって滅ぼされます。『Fate/Grand Order』で始皇帝と項羽が同じ物語に登場するのは、この歴史の流れを背景にしています。",
+      "text": "司馬遷の『史記』によれば、項羽は鼎を持ち上げるほどの怪力の持ち主で、秦を滅ぼしたのちに「西楚の覇王」と名乗りました。始皇帝が築いた秦は、その死後、項羽らによって滅ぼされます。『Fate/Grand Order』で始皇帝と項羽が同じ物語に登場するのは、この歴史の流れと重なります（ただし作品では、史実で秦を滅ぼした側の項羽が始皇帝の配下に置かれています）。",
       "claimIds": ["fsh-rel-xiangyu", "fsh-rel-cmp"]
     },
     {
@@ -693,6 +758,61 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "制作側が原典のどの資料を参照したかは確認していない。"
+    },
+    {
+      "id": "fsh-caution",
+      "text": "サーヴァントの中には、真名の人物と、作品で描かれる姿の出どころ（後世の伝説・小説など）が一致しない者がいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "各キャラクターページの creative / fact の claim にもとづく整理。"
+    },
+    {
+      "id": "fsh-vlad-novel",
+      "text": "ストーカー『吸血鬼ドラキュラ』では、伯爵が自分の一族をトルコと戦った者として語り（第3章）、ヴァン・ヘルシングは伯爵を「トルコと戦って名をあげたヴォイヴォド・ドラキュラ」その人だったはずだと推測する（第18章）。本文に「ヴラド」という名は出てこない。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "sourceLocation": "『吸血鬼ドラキュラ』第3章・第18章（Project Gutenberg #345 の本文で照合。「Vlad」は本文中に0件）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-vlad-cmp",
+      "text": "作品は、史実のワラキア公と小説の吸血鬼の伯爵を同一視せず、両者のずれを黒のランサーの動機にしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定（真名・宝具・動機）は黒のランサーのページの claim にもとづき、作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "fsh-kojiro-name",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-kaison",
+      "text": "衣川の合戦の朝、常陸坊をはじめとする十一人は近くの山寺を拝みに出ていて戻らなかった。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-joan-banner",
+      "text": "ジャンヌは剣より旗のほうがずっと好きだと答え、敵を攻めるときは誰も殺さないように自ら旗を掲げ、一人も殺したことはないと述べた。",
+      "classification": "fact",
+      "sourceIds": ["joan-condemnation-trial"],
+      "sourceLocation": "処刑裁判記録 1431年2月27日の尋問",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-alter-cmp",
+      "text": "〔オルタ〕の復讐者という性格は史料に見られない作品独自の設定である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
     }
   ]
 }
