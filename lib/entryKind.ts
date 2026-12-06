@@ -4,7 +4,11 @@ import { entryKinds, type Character, type EntryKind } from "./content/schema"
 export const kindLabel = (entry: Pick<Character, "kind">) =>
   entryKinds[entry.kind].label
 
-/** 一覧に含まれる種類を「キャラクター・設定」のようにまとめた表示名 */
+/**
+ * 一覧に含まれる種類を「キャラクター・設定」のようにまとめた表示名。
+ * 空の一覧では「キャラクター」を返すため、件数が0になりうる見出し・title では
+ * 呼び出し側で0件の場合を分けること（例: lib/seo.ts の workPageHeading）。
+ */
 export const kindsLabel = (entries: Pick<Character, "kind">[]) => {
   const kinds = (Object.keys(entryKinds) as EntryKind[]).filter((k) =>
     entries.some((e) => e.kind === k)
