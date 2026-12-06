@@ -8,7 +8,7 @@
   "workId": "fate-stay-night",
   "description": {
     "text": "地方都市・冬木市に数十年に一度現れるとされる、持ち主のあらゆる願いを叶える「聖杯」をめぐる争い。7人の魔術師（マスター）が7騎の使い魔（サーヴァント）と契約して戦い、聖杯を手にできるのはただ一組だけとされる。",
-    "claimIds": ["fsn-hgw-work"]
+    "claimIds": ["fsn-hgw-official", "fsn-hgw-work"]
   },
   "motifs": [
     {
@@ -17,28 +17,28 @@
       "label": "聖杯（サングリアル）",
       "inWork": {
         "text": "持ち主のあらゆる願いを叶えるとされ、手にできるのはただ一組。",
-        "claimIds": ["fsn-hgw-work"]
+        "claimIds": ["fsn-hgw-official"]
       },
       "inMyth": {
         "text": "マロリーの『アーサー王の死』では、聖杯が円卓の広間に現れると、騎士たちはそれぞれ世界でいちばん好きな食べ物と飲み物で満たされた。騎士たちは聖杯を求めて探索の旅に出るが、それを見ることができたのはガラハッドら清らかな騎士に限られた。",
-        "claimIds": ["fsn-hgw-myth"]
+        "claimIds": ["fsn-hgw-myth", "fsn-hgw-myth-heal"]
       }
     }
   ],
   "comparison": [
     {
       "text": "「望むものを与える器」「多くの者が求めるが、手にできるのはわずか」という点は、アーサー王伝説の聖杯探索と共通する。一方、原典の聖杯は神聖な器で、資格は心の清らかさによって決まる。作品では、魔術師たちが殺し合いで奪い合う「願望機」として描かれている。",
-      "claimIds": ["fsn-hgw-work", "fsn-hgw-myth", "fsn-hgw-cmp"]
+      "claimIds": ["fsn-hgw-official", "fsn-hgw-myth", "fsn-hgw-cmp"]
     }
   ],
   "claims": [
     {
       "id": "fsn-hgw-work",
-      "text": "冬木市に数十年に一度現れるとされる、持ち主のあらゆる願いを叶える「聖杯」。7人の魔術師（マスター）は7騎の使い魔（サーヴァント）と契約し、聖杯を巡る抗争「聖杯戦争」に臨む。聖杯を手にできるのはただ一組である。",
+      "text": "聖杯は冬木市に数十年に一度現れるとされる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
       "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。公式サイトの用語集には出現の周期についての記述がなく、作品本編・公式資料での照合は未了。基本設定（願望機・七人のマスターと七騎のサーヴァント）は fsn-hgw-official で公式資料により確認済み。"
     },
     {
       "id": "fsn-hgw-myth",
@@ -54,8 +54,141 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "fsn-hgw-official",
+      "text": "「聖杯戦争」は、手にした者のあらゆる願いを叶えるという万能の願望機「聖杯」を降臨させるための儀式。聖堂教会と魔術協会の監督のもと、七人の魔術師（マスター）が七騎の英霊（サーヴァント）を召喚し、最後のひとりになるまで殺し合う。サーヴァントは聖杯の力によって神話や伝説の英雄が全盛期の姿で現界したもので、七つのクラスで一騎ずつ召喚され、自らの願いを叶えるために召喚に応じている。",
+      "classification": "creative",
+      "sourceIds": ["fate-sn-hf-glossary"],
+      "verificationStatus": "verified",
+      "sourceLocation": "劇場版「Fate/stay night [Heaven's Feel]」公式サイト 用語集「聖杯戦争」「サーヴァント」"
+    },
+    {
+      "id": "fsn-hgw-myth-dish",
+      "text": "ガラハッドらの前で聖杯の中から現れた主は、手にした器について、聖木曜日（最後の晩餐の日）に子羊を食べた聖なる皿であると告げた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第17巻第20章",
+      "note": "キャクストン版を現代綴りに改めた本文（Project Gutenberg #1252、第2巻）で照合。原文は「the holy dish wherein I ate the lamb on Sheer-Thursday」。"
+    },
+    {
+      "id": "fsn-hgw-myth-heal",
+      "text": "聖杯が近くを通ると、瀕死の傷を負っていたパーシヴァルとエクターはたちまち癒えた。エクターは、それは乙女が運ぶ聖なる器で、主イエス・キリストの聖なる血の一部が入っており、完全な者でなければ見ることができないと説明した。別の場面では、病の騎士が聖杯に触れて口づけすると病が癒えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第11巻第14章、第13巻第18章",
+      "note": "キャクストン版を現代綴りに改めた本文（Project Gutenberg #1252、第2巻）で照合。"
+    },
+    {
+      "id": "fsn-hgw-name",
+      "text": "作品の「聖杯」という名前は、アーサー王伝説などで知られるキリスト教伝承の聖杯（Holy Grail）から取られたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "名称の一致にもとづく編集部の整理。制作側が由来を説明した資料は確認できていないため、作者の意図としては扱わない。"
+    },
+    {
+      "id": "fsn-hgw-cmp-table",
+      "text": "伝説の聖杯は最後の晩餐の皿で、癒やしと食物をもたらし、心の清らかな騎士だけが見て探索を成し遂げる。作品の聖杯は願いを叶える願望機で、魔術師とサーヴァントが殺し合って最後に残った者が手にする。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-fate-stay-night", "malory-morte-darthur"],
-  "articleIds": []
+  "sourceIds": [
+    "work-fate-stay-night",
+    "fate-sn-hf-glossary",
+    "malory-morte-darthur"
+  ],
+  "articleIds": ["arthurian-legend-overview"],
+  "seoTitle": "聖杯戦争（Fate/stay night）の元ネタは？アーサー王伝説の聖杯",
+  "seoDescription": "『Fate/stay night』の「聖杯戦争」の元ネタは、アーサー王伝説の聖杯。最後の晩餐の皿とされ、傷を癒やし清らかな騎士だけが目にした伝説の聖杯と、七人のマスターが殺し合って奪い合う作品の願望機を、公式設定とマロリーの原典から比べます。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "聖杯戦争の元ネタは？",
+      "anchor": "answer"
+    },
+    {
+      "type": "paragraph",
+      "text": "「聖杯戦争」の「聖杯」は、アーサー王伝説などで知られるキリスト教伝承の聖杯（Holy Grail）から取られた名前と考えられます。伝説の聖杯は、騎士たちが探し求めた聖なる器でした。ただし、制作側が名前の由来を説明した資料は確認できていないため、ここでは名前の一致にもとづく編集部の整理として扱います。",
+      "claimIds": ["fsn-hgw-name"]
+    },
+    {
+      "type": "paragraph",
+      "text": "名前は同じでも、伝説の聖杯と作品の聖杯は性格が大きく異なります。以下では、公式サイトの用語集で作品の設定を、15世紀のトマス・マロリー『アーサー王の死』で伝説の聖杯を確認し、両者を比べます。",
+      "claimIds": ["fsn-hgw-official", "fsn-hgw-cmp-table"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "作品の「聖杯戦争」：公式の設定",
+      "anchor": "official"
+    },
+    {
+      "type": "paragraph",
+      "text": "公式サイトの用語集によれば、聖杯戦争は、手にした者のあらゆる願いを叶えるという万能の願望機「聖杯」を降臨させるための儀式です。聖堂教会と魔術協会の監督のもと、七人の魔術師（マスター）が七騎の英霊（サーヴァント）を召喚し、最後のひとりになるまで殺し合います。サーヴァントは神話や伝説の英雄が聖杯の力で全盛期の姿で現界したもので、セイバー、アーチャー、ランサー、ライダー、キャスター、アサシン、バーサーカーの七つのクラスで一騎ずつ召喚されます。",
+      "claimIds": ["fsn-hgw-official"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "伝説の聖杯：マロリー『アーサー王の死』での姿",
+      "anchor": "grail"
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーの物語では、聖霊降臨祭の日に白い錦に覆われた聖杯が円卓の広間に現れ、騎士たちはそれぞれいちばん好きな食べ物と飲み物で満たされます。ガウェインらは聖杯をはっきり見るまで帰らないと誓って探索の旅に出ました。",
+      "claimIds": ["fsn-hgw-myth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯には癒やしの力もあります。瀕死の傷を負ったパーシヴァルとエクターは、聖杯が近くを通るとたちまち癒え、エクターはそれを「主イエス・キリストの聖なる血の一部が入った聖なる器で、完全な者でなければ見ることができない」と説明します。病の騎士が聖杯に触れて口づけし、病が癒える場面もあります。",
+      "claimIds": ["fsn-hgw-myth-heal"]
+    },
+    {
+      "type": "paragraph",
+      "text": "探索を成し遂げたのは、清らかな騎士ガラハッドでした。聖杯の中から現れた主は、手にした器を「聖木曜日に子羊を食べた聖なる皿」、つまり最後の晩餐の皿だと告げます。ガラハッドはのちにサラスの町で聖杯の奥義を目にしたのち亡くなりました。",
+      "claimIds": ["fsn-hgw-myth-dish", "fsn-hgw-myth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "伝説の聖杯と聖杯戦争の聖杯の比較",
+      "anchor": "compare"
+    },
+    {
+      "type": "table",
+      "caption": "伝説の聖杯と『Fate/stay night』の聖杯",
+      "head": ["項目", "伝説の聖杯（マロリー）", "聖杯戦争の聖杯（公式設定）"],
+      "rows": [
+        [
+          "正体",
+          "最後の晩餐で子羊を食べた聖なる皿。主の血が入っている",
+          "手にした者のあらゆる願いを叶える万能の願望機"
+        ],
+        ["もたらすもの", "好きな食べ物と飲み物、傷や病の癒やし", "願いの成就"],
+        [
+          "手にする条件",
+          "心の清らかさ。完全な者でなければ見ることもできない",
+          "七人のマスターと七騎のサーヴァントの殺し合いで、最後のひとりになること"
+        ]
+      ],
+      "claimIds": [
+        "fsn-hgw-myth",
+        "fsn-hgw-myth-heal",
+        "fsn-hgw-myth-dish",
+        "fsn-hgw-official",
+        "fsn-hgw-cmp-table"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "「望みを満たす器を、多くの者が求めながら限られた者だけが手にする」という構図は共通しています。一方、資格を心の清らかさで決める伝説に対し、作品では殺し合いによって奪い合う点が大きく異なります。聖杯を求めるサーヴァントのひとり[セイバー](/characters/fate-stay-night-saber/)の正体がアーサー王であることは、作品ページの「[聖杯戦争とアーサー王伝説の聖杯](/works/fate-stay-night/#holy-grail)」でも触れています。アーサー王伝説全体の流れは「[アーサー王伝説とは？](/articles/arthurian-legend-overview/)」で解説しています。",
+      "claimIds": ["fsn-hgw-cmp", "fsn-hgw-cmp-table"]
+    }
+  ]
 }
