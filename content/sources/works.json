@@ -18,6 +18,17 @@
     "notes": "作品内の設定について述べる際の出典。"
   },
   {
+    "id": "fate-sn-hf-glossary",
+    "title": "劇場版「Fate/stay night [Heaven's Feel]」公式サイト 用語集",
+    "author": "TYPE-MOON・ufotable・FSNPC",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月6日閲覧",
+    "url": "https://www.fate-sn.com/1st/story-chara/glossary.html",
+    "urlLabel": "劇場版「Fate/stay night [Heaven's Feel]」公式サイト",
+    "notes": "アニプレックスが運営する劇場版の公式サイト。用語集の「聖杯戦争」「サーヴァント」「令呪」で、聖杯戦争の基本設定を確認した。"
+  },
+  {
     "id": "work-one-piece",
     "title": "ONE PIECE",
     "author": "尾田栄一郎",
