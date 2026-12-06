@@ -62,27 +62,29 @@
   "claims": [
     {
       "id": "ror-thor-work",
-      "text": "トールは北欧神話最強とうたわれる戦神で、「雷の狂戦士」の異名をもつ雷神。",
+      "text": "トールは第1回戦の神側闘士で、北欧神話最強の戦神。「雷の狂戦士（バーサーカー）」の異名をもつ。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「トール」"
     },
     {
       "id": "ror-thor-work-round",
       "text": "トールはラグナロク第1回戦で呂布奉先と戦い、勝利した。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第1回戦でトールと呂布が対戦することは公式サイトで確認。勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「トール」「呂布奉先」"
     },
     {
       "id": "ror-thor-work-weapon",
       "text": "トールの神器は巨大な戦槌ミョルニル。鉄の手袋ヤールングレイプルは、覚醒前のミョルニルをトールが握り壊さないためのものとされる。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "トールが自身の体を上回る超巨大神器「ミョルニル」を扱うことは公式サイトで確認。鉄の手袋ヤールングレイプルの設定は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「トール」"
     },
     {
       "id": "ror-thor-myth-strong",
@@ -123,6 +125,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "snorri-edda"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "snorri-edda",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

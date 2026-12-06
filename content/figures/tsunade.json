@@ -33,18 +33,18 @@
       "text": "綱手は尾形家の系譜に連なる娘で、蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となる。",
       "classification": "fact",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全編の梗概",
-      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "fg-tsunade-sansukumi",
       "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
       "classification": "fact",
       "sourceIds": ["jiraiya-goketsu-monogatari"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全編の梗概",
-      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。"
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     }
   ],
   "relatedFigureIds": ["jiraiya", "orochimaru"],

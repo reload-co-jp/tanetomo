@@ -18,7 +18,7 @@
     "鵺"
   ],
   "publishedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "featured": false,
   "figureIds": ["nue"],
@@ -208,9 +208,9 @@
       "text": "饒速日命は天降る際、天神御祖から天璽瑞宝十種（沖津鏡・辺津鏡・八握剣・生玉・死返玉・足玉・道返玉・蛇比礼・蜂比礼・品物之比礼）を授けられた。",
       "classification": "fact",
       "sourceIds": ["sendai-kuji-hongi"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "『先代旧事本紀』巻3 天神本紀",
-      "note": "名称の表記は Wikipedia 日本語版「十種神宝」による。"
+      "note": "名称の表記は Wikipedia 日本語版「十種神宝」による。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "at-kujihongi",

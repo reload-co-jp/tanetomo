@@ -79,33 +79,35 @@
       "id": "ror-qsh-work",
       "text": "始皇帝は、550年にわたる春秋戦国時代に終止符を打って中華統一を初めて成し遂げた「始まりの王」で、自らを『始皇帝』と号した。一人称は『朕』で、相手が神であろうと構わず尊大な態度を取る。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "中華統一を初めて成し遂げた「始まりの王」であることは公式サイトで確認。一人称や態度の描写は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）「始皇帝」"
     },
     {
       "id": "ror-qsh-work-round",
       "text": "始皇帝は人類側の第7回戦の闘士として冥界の王ハデスと戦い、左腕を失う重傷を負いながら勝利した。神器は戦乙女アルヴィトが神器錬成した『神羅鎧袖』で、戦いの中で『神羅鎧袖改・始皇勾践剣』に変化した。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第7回戦の人類側闘士であること、神器が十女アルヴィトの神器錬成による「神羅鎧袖」であることは公式サイトで確認。勝敗・負傷・神器の変化は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）「始皇帝」「アルヴィト」"
     },
     {
       "id": "ror-qsh-work-past",
       "text": "始皇帝は趙で生まれ、2歳で父と母と国から捨てられて人質として扱われ、長平の戦いで起こった投降兵の虐殺による憎悪を一身に受けながら暮らした。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-qsh-work-chiyou",
       "text": "始皇帝は中華統一後、かつて中華を支配していた魔神・蚩尤を単身で討伐し、その闘いの中で5つの体系からなる究極の武術『蚩尤』を習得した。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。"
     },
     {
       "id": "ror-qsh-myth-title",
@@ -155,6 +157,10 @@
       "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "shiji"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "shiji",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

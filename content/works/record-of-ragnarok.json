@@ -21,7 +21,17 @@
     "ancient-china"
   ],
   "articleIds": ["record-of-ragnarok-valkyries"],
-  "sourceIds": ["work-record-of-ragnarok"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "snorri-edda",
+    "sanguozhi",
+    "sanguo-yanyi",
+    "herodotus-histories",
+    "shiji",
+    "hesiod-theogony",
+    "mahabharata"
+  ],
   "highlights": [
     {
       "title": "戦死者を選ぶ戦乙女ワルキューレ",
@@ -29,12 +39,360 @@
     },
     {
       "title": "オーディンに背いたブリュンヒルデ",
-      "text": "北欧の『ヴォルスンガ・サガ』などで、ブリュンヒルデはオーディンの意に反して、戦で勝つべき王を負けさせなかったために罰を受けます。眠りの棘で刺され、炎の壁に囲まれた館で、英雄シグルズが訪れるまで眠り続けることになりました。神々に逆らって人類の側に立つ本作のブリュンヒルデにも、反逆者の面影があります。"
+      "text": "北欧の『ヴォルスンガ・サガ』などで、ブリュンヒルデはオーディンの意に反して、老王ヒャルムグンナルを死なせ、相手方に勝利を与えたために罰を受けます。眠りの棘で刺され、炎の壁に囲まれた館で、英雄シグルズが訪れるまで眠り続けることになりました。神々に逆らって人類の側に立つ本作のブリュンヒルデにも、反逆者の面影があります。"
     },
     {
       "title": "神話を越えた夢の対戦",
       "text": "雷神トール対呂布、ゼウス対人類の祖アダム、ポセイドン対佐々木小次郎、ハデス対始皇帝など、本作の対戦カードは、時代も文化圏も異なる神と人の組み合わせが魅力です。それぞれの神話や歴史の逸話が、戦いの技や過去の回想として巧みに織り込まれています。"
     }
   ],
-  "imageIds": ["arbo-asgardsreien"]
+  "imageIds": ["arbo-asgardsreien"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "闘士の元ネタ早見表：神話の神々と実在の人物",
+      "anchor": "fighters"
+    },
+    {
+      "type": "paragraph",
+      "text": "『終末のワルキューレ』の対戦は、神側が世界各地の神話の神々、人類側が実在した歴史上の人物という組み合わせが基本です。同じ「元ネタ」でも、神側は神話の原典、人類側は史書とその後に書かれた物語が下敷きになっており、確かめるべき資料の種類が異なります。タネトモで元ネタを解説している闘士を、元ネタの種類ごとに整理しました。",
+      "claimIds": ["rorw-structure", "rorw-matches"]
+    },
+    {
+      "type": "table",
+      "caption": "『終末のワルキューレ』の闘士と元ネタの種類（タネトモで解説しているキャラクター）",
+      "head": [
+        "キャラクター",
+        "陣営",
+        "元ネタ",
+        "元ネタの種類",
+        "元ネタを伝える主な資料"
+      ],
+      "rows": [
+        [
+          "[トール](/characters/record-of-ragnarok-thor/)",
+          "神（第1回戦）",
+          "[トール](/figures/thor/)",
+          "北欧神話の神",
+          "『散文エッダ』"
+        ],
+        [
+          "[呂布奉先](/characters/record-of-ragnarok-lu-bu/)",
+          "人類（第1回戦）",
+          "[呂布](/figures/lu-bu/)",
+          "実在の武将。武器・愛馬のイメージは『三国志演義』",
+          "正史『三国志』、『三国志演義』"
+        ],
+        [
+          "[ゼウス](/characters/record-of-ragnarok-zeus/)",
+          "神（第2回戦）",
+          "[ゼウス](/figures/zeus/)",
+          "ギリシャ神話の神",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[ポセイドン](/characters/record-of-ragnarok-poseidon/)",
+          "神（第3回戦）",
+          "[ポセイドン](/figures/poseidon/)",
+          "ギリシャ神話の神",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[ヘラクレス](/characters/record-of-ragnarok-heracles/)",
+          "神（第4回戦）",
+          "[ヘラクレス](/figures/heracles/)",
+          "ギリシャ神話の英雄（人として生まれ、のちに神々の一員となる）",
+          "アポロドロス『ビブリオテーケー』"
+        ],
+        [
+          "[シヴァ](/characters/record-of-ragnarok-shiva/)",
+          "神（第5回戦）",
+          "[シヴァ](/figures/shiva/)",
+          "インドの神",
+          "『マハーバーラタ』"
+        ],
+        [
+          "[ハデス](/characters/record-of-ragnarok-hades/)",
+          "神（第7回戦）",
+          "[ハデス](/figures/hades/)",
+          "ギリシャ神話の神",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[始皇帝](/characters/record-of-ragnarok-qin-shi-huang/)",
+          "人類（第7回戦）",
+          "[始皇帝](/figures/qin-shi-huang/)",
+          "実在の皇帝",
+          "司馬遷『史記』"
+        ],
+        [
+          "[アポロン](/characters/record-of-ragnarok-apollo/)",
+          "神（第9回戦）",
+          "[アポロン](/figures/apollo/)",
+          "ギリシャ神話の神",
+          "ホメロス『イリアス』"
+        ],
+        [
+          "[レオニダス](/characters/record-of-ragnarok-leonidas/)",
+          "人類（第9回戦）",
+          "[レオニダス](/figures/leonidas/)",
+          "実在のスパルタ王",
+          "ヘロドトス『歴史』"
+        ],
+        [
+          "[須佐之男命](/characters/record-of-ragnarok-susanoo/)",
+          "神（第10回戦）",
+          "[スサノオ](/figures/susanoo/)",
+          "日本神話の神",
+          "『古事記』"
+        ],
+        [
+          "[ロキ](/characters/record-of-ragnarok-loki/)",
+          "神（第11回戦）",
+          "[ロキ](/figures/loki/)",
+          "北欧神話の神（原典の終末戦争では巨人の側につく）",
+          "『散文エッダ』"
+        ],
+        [
+          "[ブリュンヒルデ](/characters/record-of-ragnarok-brunhilde/)",
+          "戦乙女（ラグナロクの提案者）",
+          "[ブリュンヒルド](/figures/brynhildr/)",
+          "北欧の伝承の戦乙女",
+          "『古エッダ』"
+        ]
+      ],
+      "claimIds": ["rorw-matches", "rorw-reading"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「元ネタを伝える主な資料」は、その神や人物を知るための代表的な資料で、作者が参照した資料という意味ではありません。対戦の組み合わせは公式サイトのキャラクター紹介で確認できる範囲（第1〜9回戦）を中心に、第10・11回戦は二次資料にもとづいて記載しています。",
+      "claimIds": ["rorw-reading", "rorw-matches"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "北欧神話のラグナロクとの違い",
+      "anchor": "ragnarok"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品名と大会名の「ラグナロク」は、北欧神話の「神々の運命」から取られています。ただし原典のラグナロクは、神々と人類の戦いではありません。『散文エッダ』では、ムスペルの子らを率いるスルト、フェンリル狼、ミズガルズの大蛇、ロキと霜の巨人たちがヴィーグリーズの野に集い、神々と戦います。オーディンはフェンリル狼に呑まれ、トールは大蛇を倒したのちに毒を浴びて倒れ、最後はスルトの炎が世界を焼き尽くします。",
+      "claimIds": ["rorw-myth-host", "rorw-myth-battle"]
+    },
+    {
+      "type": "paragraph",
+      "text": "作品は、この「神々が敵と戦う終末の戦争」を、神々と人類が代表を立てて一対一で戦う13番勝負に置き換えました。原典では巨人の側について神々と戦うロキが、作品では神側の闘士として出場しているのも、この置き換えによるずれの一つです。原典の詳しい流れは「[ラグナロクとは](/articles/ragnarok/)」、作品の大会の設定は「[ラグナロク（作中の事件）](/characters/record-of-ragnarok-ragnarok/)」で解説しています。",
+      "claimIds": ["rorw-structure", "rorw-cmp-ragnarok"]
+    },
+    {
+      "type": "paragraph",
+      "text": "人類の側に立つ戦乙女（ワルキューレ）も、原典とは立場が逆です。『散文エッダ』のワルキューレは、オーディンがあらゆる戦いに送り出し、人の死の運命を定めて勝利を授ける者たちで、神々に仕える存在です。13姉妹がそれぞれ何を意味する名をもち、誰の武器になったかは「[戦乙女13姉妹の元ネタ](/articles/record-of-ragnarok-valkyries/)」にまとめています。",
+      "claimIds": ["rorw-myth-valkyrie", "rorw-cmp-valkyrie"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "実在の人物と、後世の物語がつくった人物像",
+      "anchor": "history"
+    },
+    {
+      "type": "paragraph",
+      "text": "人類側の闘士は実在した人物ですが、作品に描かれる姿がそのまま史書にあるわけではありません。史書の記録、後世の物語で加わったイメージ、作品の創作が重なっています。",
+      "claimIds": ["rorw-cmp-history"]
+    },
+    {
+      "type": "list",
+      "items": [
+        "**呂布奉先**：正史『三国志』は呂布が「飛将」と呼ばれたことや、愛馬「赤兎」の名を伝えますが、董卓が赤兎を贈った話は見えません。赤兎馬を裏切りの代価として受け取る話や、方天画戟を手にした姿は『三国志演義』で描かれたものです（[呂布奉先のページ](/characters/record-of-ragnarok-lu-bu/)）",
+        "**レオニダス**：ヘロドトスによれば、スパルタ人はカルネイア祭のために国にとどまり、レオニダスの部隊は本隊に先立って送り出された先遣隊でした。神の祭りの禁を破った王の単身出陣という作品の筋立ては、この記録を描き直したものです（[レオニダスのページ](/characters/record-of-ragnarok-leonidas/)）",
+        "**始皇帝**：趙の都・邯鄲で人質の子として生まれたことは『史記』にあります。一方、魔神・蚩尤を討ったという設定は作品の創作で、『史記』で蚩尤を討つのは伝説の帝王・黄帝です（[始皇帝のページ](/characters/record-of-ragnarok-qin-shi-huang/)）"
+      ],
+      "claimIds": [
+        "rorw-lb-sz",
+        "rorw-lb-yanyi",
+        "rorw-le-carneia",
+        "rorw-qsh-birth",
+        "rorw-qsh-chiyou"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "神々の系譜と作品の設定",
+      "anchor": "genealogy"
+    },
+    {
+      "type": "paragraph",
+      "text": "神側の設定にも、原典の系譜を踏まえた部分と作品独自の部分があります。ヘシオドスの『神統記』では、クロノスとレアの子はヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスで、ハデスをポセイドンとゼウスより先に挙げています。作品でハデスが兄弟の長兄とされるのはこの順序と合いますが、兄弟の一人「アダマス」は原典の系譜には見られない作品独自の神です（[ハデスのページ](/characters/record-of-ragnarok-hades/)）。",
+      "claimIds": ["rorw-myth-kronos", "rorw-cmp-adamas"]
+    },
+    {
+      "type": "paragraph",
+      "text": "インドの神では、『マハーバーラタ』が「彼はルドラであり、シヴァであり…」とたたえるように、ルドラはシヴァと同じ神の別名として扱われます。作品はこの二つの名を、幼なじみの親友という別々の神に分けて描いています（[シヴァのページ](/characters/record-of-ragnarok-shiva/)）。また、人間として生まれ、苦難を終えて神々の一員となった原典のヘラクレスが、作品で神側に立ちながら人類を愛する闘士として描かれるのは、この二つの世界にまたがる出自と重ねて読めます（[ヘラクレスのページ](/characters/record-of-ragnarok-heracles/)）。",
+      "claimIds": [
+        "rorw-myth-rudra",
+        "rorw-cmp-rudra",
+        "rorw-myth-heracles",
+        "rorw-cmp-heracles"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "rorw-structure",
+      "text": "『終末のワルキューレ』のラグナロクは、神々の下した人類滅亡の審判に戦乙女ブリュンヒルデが異を唱えて開かれる、神々と人類の代表による一対一の13番勝負である。",
+      "classification": "creative",
+      "sourceIds": ["record-of-ragnarok-official"],
+      "sourceLocation": "公式サイト 第1期キャラクター（アフロディテ役のキャストコメント）・第2期キャラクター「ブリュンヒルデ」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-matches",
+      "text": "第1回戦はトール対呂布奉先、第2回戦はゼウス対アダム、第3回戦はポセイドン対佐々木小次郎、第4回戦はヘラクレス対ジャック・ザ・リッパー、第5回戦はシヴァ対雷電為右衛門、第7回戦はハデス対始皇帝、第9回戦はアポロン対レオニダス王。第10回戦は須佐之男命対沖田総司、第11回戦はロキ対シモ・ヘイヘである。",
+      "classification": "creative",
+      "sourceIds": ["record-of-ragnarok-official", "work-record-of-ragnarok"],
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期・第2期・第3期キャラクター（各闘士の「第N回戦、神側／人類側闘士」の記載）",
+      "verificationStatus": "partially_verified",
+      "note": "第1〜9回戦の組み合わせは公式サイトで確認。第10回戦（須佐之男命対沖田総司）・第11回戦（ロキ対シモ・ヘイヘ）の組み合わせは Wikipedia 日本語版「終末のワルキューレ」の記述で確認し、作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "rorw-reading",
+      "text": "表の「元ネタを伝える主な資料」は、その神や人物を知るための代表的な資料で、作者が参照した資料を示すものではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-host",
+      "text": "天が裂けてムスペルの子らが現れ、スルトが先頭を進む。フェンリル狼、ミズガルズの大蛇、ロキと霜の巨人たちがヴィーグリーズの野に集う。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-battle",
+      "text": "オーディンはフェンリル狼に呑まれ、トールはミズガルズの大蛇を倒したのち、その毒を浴びて九歩進んで倒れる。スルトが大地に炎を放ち、全世界を焼き尽くす。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-ragnarok",
+      "text": "作品は、神々と巨人・怪物たちの終末戦争である原典のラグナロクを、神々と人類の一対一の勝負に置き換えている。原典で巨人側につくロキが神側の闘士となっているのもその一例である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-valkyrie",
+      "text": "ワルキューレはオーディンがあらゆる戦いに送り出す者たちで、人の死の運命を定め、勝利を授ける。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 36章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-valkyrie",
+      "text": "原典で神々に仕える戦乙女が、作品では人類の側に立って神々と戦う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-history",
+      "text": "人類側の闘士の人物像は、史書の記録・後世の物語で加わったイメージ・作品の創作が重なってできている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-lb-sz",
+      "text": "正史『三国志』呂布伝は、呂布が「飛将」と号したこと、袁紹のもとで張燕と戦った箇所で「布に良馬あり、赤兔と曰う」と記す。董卓が赤兎を贈ったという話は見えない。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "sourceLocation": "正史『三国志』魏書 呂布伝",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-lb-yanyi",
+      "text": "『三国志演義』第3回では、董卓の部下李粛が名馬赤兎と金銀を呂布に贈り、呂布は養父丁原を殺して董卓に降った。演義の呂布は方天画戟を手にして登場する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "sourceLocation": "『三国志演義』第3回",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-le-carneia",
+      "text": "ヘロドトスによれば、スパルタ人はカルネイア祭のため国にとどまり、祭りが済んだら全軍で駆けつけるつもりで、同盟軍を励ますためにレオニダスの部隊を本隊に先立って送り出した。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "sourceLocation": "ヘロドトス『歴史』7.206",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-qsh-birth",
+      "text": "秦の公子子楚が趙に人質となっていたとき、邯鄲で子の政（のちの始皇帝）が生まれた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "sourceLocation": "『史記』巻85 呂不韋列伝",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-qsh-chiyou",
+      "text": "『史記』五帝本紀では、黄帝が涿鹿の野で蚩尤と戦い、これを捕らえて殺した。始皇帝が蚩尤を討ったという話は作品の創作である。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "sourceLocation": "『史記』巻1 五帝本紀",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-kronos",
+      "text": "レアはクロノスとの間に、ヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』453–458行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-adamas",
+      "text": "ハデスを兄弟の長兄とする作品の設定は『神統記』の順序と合うが、アダマスは原典の系譜に見られない作品独自の神である。",
+      "classification": "editorial",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-rudra",
+      "text": "『マハーバーラタ』では、「彼はルドラであり、シヴァであり、アグニであり、すべてである」とマハーデーヴァがたたえられる。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』ドローナの巻 202節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-rudra",
+      "text": "原典で同一視されるルドラとシヴァを、作品は別々の神として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-myth-heracles",
+      "text": "苦難を終えたヘラクレスは、オリュンポスでヘベを妻とし、不死の神々のもとで老いることなく暮らしている。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』950–955行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rorw-cmp-heracles",
+      "text": "人として生まれ神々の一員となった原典のヘラクレスの出自は、神側に立ちながら人類を愛する作品のヘラクレスと重ねて読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
+    }
+  ]
 }

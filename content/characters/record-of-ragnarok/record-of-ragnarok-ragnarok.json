@@ -59,11 +59,11 @@
   "claims": [
     {
       "id": "ror-ragnarok-work",
-      "text": "『終末のワルキューレ』のラグナロクは、人類の滅亡を決めた神々の決議に戦乙女ブリュンヒルデが待ったをかけて開かれる、神々と人類の代表13人ずつが一対一で戦う「神VS人類最終闘争」である。",
+      "text": "『終末のワルキューレ』のラグナロクは、神々の下した人類滅亡の審判に戦乙女ブリュンヒルデが異を唱えて開かれる、神々と人類の代表による一対一の13番勝負「神VS人類最終闘争」である。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「アフロディテ」役のキャストコメント・公式サイト 第2期キャラクター（/2nd/character/）「ブリュンヒルデ」"
     },
     {
       "id": "ror-ragnarok-myth-what",
@@ -113,6 +113,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "snorri-edda"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "snorri-edda",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": ["ragnarok"]
 }

@@ -208,7 +208,8 @@ export const characterDescriptionHead = ({
 
 /**
  * 作品ページの title。元ネタの神話・原典の名を入れて、作品ごとに固有の title にする。
- * 掲載が1件だけの作品は、キャラクターページと検索意図が重ならないよう作品を主語にする。
+ * 掲載が1件以下の作品は、キャラクターページと検索意図が重ならないよう作品を主語にする
+ * （0件で「一覧」と書くと内容と食い違うため、一覧型は2件以上に限る）。
  */
 export const workPageTitle = ({
   title,
@@ -222,16 +223,29 @@ export const workPageTitle = ({
   entryCount: number
   mythologyNames: string[]
 }) => {
-  if (mythologyNames.length === 0)
-    return `『${title}』${kinds}の元ネタ一覧｜神話・伝承のモチーフ`
   const myths = joinNames(mythologyNames, 2)
   if (entryCount <= 1)
-    return `『${title}』の元ネタは？${myths}とのつながりを解説`
+    return mythologyNames.length > 0
+      ? `『${title}』の元ネタは？${myths}とのつながりを解説`
+      : `『${title}』の元ネタは？神話・伝承とのつながりを解説`
+  if (mythologyNames.length === 0)
+    return `『${title}』${kinds}の元ネタ一覧｜神話・伝承のモチーフ`
   const full = `『${title}』${kinds}の元ネタ一覧｜${myths}のモチーフ`
   if (full.length <= TITLE_MAX) return full
   const one = `『${title}』${kinds}の元ネタ一覧｜${joinNames(mythologyNames, 1)}のモチーフ`
   return one.length <= TITLE_MAX ? one : `『${title}』${kinds}の元ネタ一覧`
 }
+
+/** 作品ページの h1（掲載が0件のときは「キャラクター」を前提にしない） */
+export const workPageHeading = (
+  title: string,
+  kinds: string,
+  entryCount: number
+) => (entryCount > 0 ? `『${title}』${kinds}の元ネタ` : `『${title}』の元ネタ`)
+
+/** 件数の助数詞。キャラクターだけなら「人」、設定・事件を含むなら「件」 */
+const entryCounter = (kinds: string, n: number) =>
+  `${n}${kinds === "キャラクター" ? "人" : "件"}`
 
 /** 作品ページの description */
 export const workPageDescription = ({
@@ -239,23 +253,41 @@ export const workPageDescription = ({
   kinds,
   entries,
   mythologyNames,
+  articleCount = 0,
 }: {
   title: string
   kinds: string
   /** 掲載するキャラクターと主な元ネタの人物名 */
   entries: { name: string; origin?: string }[]
   mythologyNames: string[]
+  /** 作品に関連する解説記事の数（キャラクターが0件のときの説明に使う） */
+  articleCount?: number
 }) => {
+  const tail = "作品の設定と原典の違いも紹介します。"
   const myths =
     mythologyNames.length > 0
       ? `${joinNames(mythologyNames, 3)}の原典`
       : "原典の神話・伝承"
+  if (entries.length === 0) {
+    // キャラクターの解説がない作品：件数やキャラクターの存在を示さない
+    if (articleCount > 0)
+      return metaDescription(
+        mythologyNames.length > 0
+          ? `『${title}』と${joinNames(mythologyNames, 3)}のつながりを、元ネタを解説した記事とあわせて紹介。${tail}`
+          : `『${title}』の元ネタになった神話・伝承を、解説記事とあわせて紹介。${tail}`
+      )
+    return metaDescription(
+      mythologyNames.length > 0
+        ? `『${title}』の作品概要と、関連する${joinNames(mythologyNames, 3)}を紹介します。`
+        : `『${title}』の作品概要を紹介します。`
+    )
+  }
   if (entries.length === 1) {
     const [e] = entries
     const origin =
       e.origin && !overlaps(e.name, e.origin) ? `「${e.origin}」` : ""
     return metaDescription(
-      `『${title}』に登場する${e.name}の元ネタ${origin}を、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
+      `『${title}』に登場する${e.name}の元ネタ${origin}を、${myths}とあわせて解説。${tail}`
     )
   }
   const listed = entries
@@ -266,9 +298,13 @@ export const workPageDescription = ({
         : e.name
     )
     .join("・")
-  const count = entries.length > 3 ? `など${entries.length}件の` : "の"
+  // 2〜3件：「A・Bの2人の元ネタ」／4件以上：「A・B・Cなどキャラクター8人の元ネタ」
+  const subject =
+    entries.length > 3
+      ? `${listed}など${kinds}${entryCounter(kinds, entries.length)}`
+      : `${listed}の${entryCounter(kinds, entries.length)}`
   return metaDescription(
-    `『${title}』に登場する${listed}${count}${kinds}の元ネタを、${myths}とあわせて解説。作品の設定と原典の違いも紹介します。`
+    `『${title}』に登場する${subject}の元ネタを、${myths}とあわせて解説。${tail}`
   )
 }
 
@@ -485,7 +521,11 @@ export const workJsonLd = (
 ) => {
   const persons = characters.filter((c) => c.kind === "character")
   return webPageJsonLd({
-    name: `『${work.title}』${kindsLabel(characters)}の元ネタ`,
+    name: workPageHeading(
+      work.title,
+      kindsLabel(characters),
+      characters.length
+    ),
     description: work.description,
     path: paths.work(work.slug),
     type: "CollectionPage",

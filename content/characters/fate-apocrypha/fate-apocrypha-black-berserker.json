@@ -58,17 +58,18 @@
       "id": "fapo-fran-work",
       "text": "黒のバーサーカーは白いドレスを着た虚ろな瞳の少女で、真名はヴィクター・フランケンシュタインの生み出した人造人間フランケンシュタイン。伝説上の醜い大男とは全く異なる容姿をしている。言語能力は失われているが、極めて冷静沈着で思慮深い。聖杯への願いは「自分と同じ存在の伴侶を得ること」。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名、ヴィクター・フランケンシュタインに造られたこと、小説の怪物と異なり容貌が美しいこと、言葉を発せないが高度な思考能力をもつことは公式サイトで確認。服装と聖杯への願いはWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「フランケンシュタイン」"
     },
     {
       "id": "fapo-fran-work-tree",
       "text": "黒のバーサーカーは切り札として宝具「磔刑の雷樹（ブラステッド・ツリー）」を有するが、いわゆる自爆攻撃であり、発動すると自身は確実に死を迎える。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-fran-myth-name",
@@ -102,6 +103,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-fate-apocrypha", "shelley-frankenstein"],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "shelley-frankenstein",
+    "fate-apocrypha-official"
+  ],
   "articleIds": []
 }

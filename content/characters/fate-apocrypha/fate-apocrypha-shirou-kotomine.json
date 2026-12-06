@@ -52,17 +52,18 @@
       "id": "fapo-sk-work",
       "text": "シロウ・コトミネは赤のアサシンのマスターで、聖堂教会から派遣された監督役を兼任する若い神父。その正体は人間ではなく16体目のサーヴァントで、第三次聖杯戦争にてアインツベルンが召喚したルーラーのサーヴァント、天草四郎時貞である。大聖杯に触れて受肉し、監督役の言峰璃正の支援を受けて養子の立場を得て、60年もの間次の聖杯戦争を待ち続けていた。聖杯にかける願いは「全人類の救済」だという。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "聖堂教会から派遣された監督役の神父でセミラミス（赤のアサシン）のマスターであること、第三次聖杯戦争でアインツベルンにルーラーとして召喚され、大聖杯に触れて受肉したことは公式サイトで確認。言峰璃正との関係はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「天草四郎時貞」"
     },
     {
       "id": "fapo-sk-work-arms",
       "text": "シロウ・コトミネは、生前に多くの奇跡を成したという両手が昇華された宝具「右腕・悪逆捕食（ライトハンド・イヴィルイーター）」と「左腕・天恵基盤（レフトハンド・キサナドゥマトリクス）」を持ち、古今東西のあらゆる魔術基盤に接続することで、あらゆる魔術の行使を可能とする。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-sk-myth-hatto",
@@ -91,7 +92,8 @@
   "sourceIds": [
     "work-fate-apocrypha",
     "shiro-hattosho",
-    "hosokawa-tadatoshi-letter-1638"
+    "hosokawa-tadatoshi-letter-1638",
+    "fate-apocrypha-official"
   ],
   "articleIds": []
 }

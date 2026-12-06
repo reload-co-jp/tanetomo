@@ -77,25 +77,27 @@
       "id": "ror-hermes-work",
       "text": "ヘルメスはオリュンポス12神の一柱で、伝令神。燕尾服を着た美青年の姿で、父ゼウスの執事として仕えている。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "オリンポス十二神の一柱で神々の伝令使、ゼウスに付き従うことは公式サイトで確認。燕尾服・執事などの描写は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ヘルメス」"
     },
     {
       "id": "ror-hermes-work-trick",
       "text": "ヘルメスは「狡猾な曲者」とされ、叔父アダマスの反逆に加担していた。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-hermes-work-violin",
       "text": "ヘルメスはゼウスが戦いに臨む際、バイオリンを演奏する。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "ヘルメスがバイオリンを弾くことは公式サイトで確認。ゼウスの戦いの場面で演奏することは作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ヘルメス」"
     },
     {
       "id": "ror-hermes-myth-birth",
@@ -145,6 +147,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "apollodorus-library"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "apollodorus-library",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

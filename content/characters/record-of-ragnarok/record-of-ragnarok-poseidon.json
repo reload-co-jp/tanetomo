@@ -60,25 +60,27 @@
       "id": "ror-poseidon-work",
       "text": "ポセイドンはラグナロクに神側の闘士として出場する海の神で、「大海の暴君」「海のゼウス（ゼウス・エナリオス）」と呼ばれる。ゼウスの兄の一人とされる。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "ゼウスの兄で「大海の暴君」と呼ばれる第3回戦の神側闘士であることは公式サイトで確認。「海のゼウス」の呼び名は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ポセイドン」"
     },
     {
       "id": "ror-poseidon-work-round",
       "text": "ポセイドンは第3回戦で佐々木小次郎と戦い、敗れた。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第3回戦でポセイドンと佐々木小次郎が対戦することは公式サイトで確認。勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ポセイドン」・公式サイト 第3期キャラクター（/chara/）「佐々木小次郎」"
     },
     {
       "id": "ror-poseidon-work-trident",
       "text": "ポセイドンは神器トライデントを武器とする。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-poseidon-myth-kids",
@@ -125,7 +127,8 @@
     "work-record-of-ragnarok",
     "hesiod-theogony",
     "apollodorus-library",
-    "homer-iliad"
+    "homer-iliad",
+    "record-of-ragnarok-official"
   ],
   "articleIds": []
 }

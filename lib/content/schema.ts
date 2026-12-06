@@ -445,16 +445,20 @@ export const sourceTypes = {
 } as const
 
 /**
- * 出典の信頼度の区分（優先順位の高い順）。
- * - primary: 一次資料（原典・作者本人の発言・公式資料・公的機関の資料）
+ * 出典の信頼度の区分（優先順位の高い順）。主張の検証ステータスとは別の概念で、
+ * 「どの種類の資料か」を表す（その資料で主張を確認できたかは verificationStatus で表す）。
+ * - primary: 一次資料（神話の原典・古典文学・歴史資料・当事者の記録・公的機関の資料）
  * - scholarly: 学術資料（査読論文・大学や研究機関の出版物・学術書）
- * - secondary: 信頼できる二次資料（専門家の解説・博物館/図書館の解説・出版社や報道機関の資料）
+ * - official: 公式資料（作品本編・公式サイト・公式設定資料・作者や制作者本人の発言）。
+ *   作品の設定（creative）の根拠として使う。神話・歴史の事実の根拠にはならない
+ * - secondary: 信頼できる二次資料（専門家の解説・事典・博物館/図書館の解説・出版社や報道機関の資料）
  * - general: 一般的な参考資料（Wikipedia・個人ブログ・まとめサイトなど）
  * 省略時は type から決まる（sourceReliability を参照）。
  */
 export const sourceReliabilities = {
   primary: "一次資料",
   scholarly: "学術資料",
+  official: "公式資料",
   secondary: "信頼できる二次資料",
   general: "一般的な参考資料",
 } as const
@@ -489,7 +493,7 @@ export type Source = z.infer<typeof sourceSchema>
 const defaultReliability: Record<Source["type"], SourceReliability> = {
   primary: "primary",
   translation: "primary",
-  work: "primary",
+  work: "official",
   secondary: "scholarly",
   reference: "secondary",
   web: "general",

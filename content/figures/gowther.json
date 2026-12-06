@@ -38,27 +38,27 @@
       "text": "子に恵まれないオーストリア公の妃は、夫だと思った者と果樹園で交わってゴウザーを身ごもる。ゴウザーはマーリンの異母兄弟とされる。赤子のゴウザーは乳母たちを死なせ、母の乳首を噛み切った。",
       "classification": "fact",
       "sourceIds": ["sir-gowther"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
-      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "fg-gowther-2",
       "text": "ゴウザーは母から出生の秘密を聞き、ローマで赦しを求める。贖罪は口をきかず、犬の口に入ったものしか食べないことで、皇帝の宮廷で犬と食事をとる道化として暮らした。",
       "classification": "fact",
       "sourceIds": ["sir-gowther"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
-      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "fg-gowther-3",
       "text": "皇帝の口のきけない娘を求めるスルタンとの戦いで、ゴウザーは三日にわたり黒・赤・白の鎧で正体を隠して戦い、スルタンの首をはねた。皇女が神の赦しを告げ、二人は結婚する。ゴウザーの墓では奇跡が起きた。",
       "classification": "fact",
       "sourceIds": ["sir-gowther"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
-      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     }
   ],
   "relatedFigureIds": ["merlin"],

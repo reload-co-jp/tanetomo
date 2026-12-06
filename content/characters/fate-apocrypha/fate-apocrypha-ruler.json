@@ -77,25 +77,26 @@
       "id": "fapo-jeanne-work",
       "text": "ルーラーの真名は「オルレアンの乙女」と呼ばれたフランスの英雄ジャンヌ・ダルク。聖杯大戦の審判として大聖杯に召喚された15体目のサーヴァントで、全サーヴァントの真名の把握などの能力をもつ。肉体・霊格が一致するレティシアに憑依する形で現界した。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名と、聖杯大戦の監督役として大聖杯によって召喚されたことは公式サイトで確認。15体目のサーヴァントであることや憑依の設定はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ジャンヌ・ダルク」"
     },
     {
       "id": "fapo-jeanne-work-flag",
       "text": "旗の宝具「我が神はここにありて（リュミノジテ・エテルネッル）」は普段は武器として扱い、真名解放によって聖なる守りを展開する。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-jeanne-work-pucelle",
       "text": "ルーラーは第二の宝具として、一度発動すれば自らを滅ぼす概念結晶武装「紅蓮の聖女（ラ・ピュセル）」をもつ。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-jeanne-myth-voices",
@@ -148,7 +149,8 @@
   "sourceIds": [
     "work-fate-apocrypha",
     "joan-condemnation-trial",
-    "pernoud-joan-of-arc"
+    "pernoud-joan-of-arc",
+    "fate-apocrypha-official"
   ],
   "articleIds": []
 }

@@ -52,9 +52,10 @@
       "id": "ror-apollo-work",
       "text": "アポロンはラグナロク第9回戦でレオニダスと戦って勝利した。神器は「アルテミスの糸」。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第9回戦の神側闘士であることは公式サイトで確認。勝敗と神器「アルテミスの糸」は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。作品本編での照合は未了。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第3期キャラクター（/chara/）"
     },
     {
       "id": "ror-apollo-myth-bow",
@@ -80,6 +81,11 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "homer-iliad", "hesiod-theogony"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "homer-iliad",
+    "hesiod-theogony",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

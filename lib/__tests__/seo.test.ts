@@ -9,6 +9,7 @@ import {
   mythologyPageTitle,
   originPhrase,
   workPageDescription,
+  workPageHeading,
   workPageTitle,
 } from "../seo"
 
@@ -223,7 +224,9 @@ describe("workPageTitle / workPageDescription", () => {
       ],
       mythologyNames: ["ギリシャ神話"],
     })
-    expect(d).toContain("ゼウス・メリノエ（元ネタ：ヘカテ）・Aなど4件の")
+    expect(d).toContain(
+      "ゼウス・メリノエ（元ネタ：ヘカテ）・Aなどキャラクター4人の元ネタ"
+    )
     expect(d).toContain("ギリシャ神話の原典")
     expect(d.length).toBeLessThanOrEqual(120)
   })
@@ -252,5 +255,157 @@ describe("mythologyPageTitle", () => {
     expect(mythologyPageTitle("北欧神話", "myth", false)).toBe(
       "北欧神話とは？主な神々・物語と解説記事"
     )
+  })
+})
+
+describe("作品ページの title・description（件数別）", () => {
+  const base = { title: "X", mythologyNames: ["ギリシャ神話"] }
+  const entries = (n: number) =>
+    Array.from({ length: n }, (_, i) => ({
+      name: `キャラ${i + 1}`,
+      origin: `人物${i + 1}`,
+    }))
+  /** 0件・1件の文に出てはいけない、件数やキャラクターの存在を前提にした表現 */
+  const unnatural = [
+    /0件/,
+    /0人/,
+    /の0/,
+    /など1/,
+    /・の/,
+    /のの/,
+    /、。/,
+    /undefined/,
+  ]
+  const expectNatural = (text: string) => {
+    for (const re of unnatural) expect(text).not.toMatch(re)
+    expect(text.length).toBeLessThanOrEqual(120)
+  }
+
+  it("キャラクター0件・関連記事あり：キャラクターに触れず記事と原典を示す", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: [],
+      articleCount: 2,
+    })
+    expect(d).toBe(
+      "『X』とギリシャ神話のつながりを、元ネタを解説した記事とあわせて紹介。作品の設定と原典の違いも紹介します。"
+    )
+    expect(d).not.toContain("キャラクター")
+    expect(d).not.toContain("登場する")
+    expectNatural(d)
+  })
+  it("キャラクター0件・関連記事あり・原典なし", () => {
+    const d = workPageDescription({
+      title: "X",
+      kinds: "キャラクター",
+      entries: [],
+      mythologyNames: [],
+      articleCount: 1,
+    })
+    expect(d).toBe(
+      "『X』の元ネタになった神話・伝承を、解説記事とあわせて紹介。作品の設定と原典の違いも紹介します。"
+    )
+    expectNatural(d)
+  })
+  it("キャラクターも関連記事もない：件数も解説の存在も示さない", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: [],
+    })
+    expect(d).toBe("『X』の作品概要と、関連するギリシャ神話を紹介します。")
+    expect(
+      workPageDescription({
+        title: "X",
+        kinds: "キャラクター",
+        entries: [],
+        mythologyNames: [],
+      })
+    ).toBe("『X』の作品概要を紹介します。")
+    expectNatural(d)
+  })
+  it("キャラクター0件の title と h1 は「一覧」「キャラクター」を含めない", () => {
+    const t = workPageTitle({ ...base, kinds: "キャラクター", entryCount: 0 })
+    expect(t).toBe("『X』の元ネタは？ギリシャ神話とのつながりを解説")
+    expect(
+      workPageTitle({
+        title: "X",
+        kinds: "キャラクター",
+        entryCount: 0,
+        mythologyNames: [],
+      })
+    ).toBe("『X』の元ネタは？神話・伝承とのつながりを解説")
+    expect(workPageHeading("X", "キャラクター", 0)).toBe("『X』の元ネタ")
+    expect(workPageHeading("X", "キャラクター", 3)).toBe(
+      "『X』キャラクターの元ネタ"
+    )
+  })
+  it("キャラクター1件：名前と元ネタを1文で示し、title は作品が主語", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: entries(1),
+    })
+    expect(d).toBe(
+      "『X』に登場するキャラ1の元ネタ「人物1」を、ギリシャ神話の原典とあわせて解説。作品の設定と原典の違いも紹介します。"
+    )
+    expect(
+      workPageTitle({ ...base, kinds: "キャラクター", entryCount: 1 })
+    ).toBe("『X』の元ネタは？ギリシャ神話とのつながりを解説")
+    expectNatural(d)
+  })
+  it("キャラクター2件：「A・Bの2人」", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: entries(2),
+    })
+    expect(d).toContain(
+      "キャラ1（元ネタ：人物1）・キャラ2（元ネタ：人物2）の2人の元ネタを"
+    )
+    expect(
+      workPageTitle({ ...base, kinds: "キャラクター", entryCount: 2 })
+    ).toBe("『X』キャラクターの元ネタ一覧｜ギリシャ神話のモチーフ")
+    expectNatural(d)
+  })
+  it("キャラクター3件：全員を挙げ「など」を付けない", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: entries(3),
+    })
+    expect(d).toContain("・キャラ3（元ネタ：人物3）の3人の元ネタを")
+    expect(d).not.toContain("など")
+    expectNatural(d)
+  })
+  it("4件以上：3件を挙げ「など〇人」で締める。設定を含む場合は「件」", () => {
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: entries(8),
+    })
+    expect(d).toContain(
+      "・キャラ3（元ネタ：人物3）などキャラクター8人の元ネタを"
+    )
+    expect(d).not.toContain("キャラ4")
+    expectNatural(d)
+    const mixed = workPageDescription({
+      ...base,
+      kinds: "キャラクター・設定",
+      entries: entries(5),
+    })
+    expect(mixed).toContain("などキャラクター・設定5件の元ネタを")
+    expectNatural(mixed)
+  })
+  it("title と description が同じ原典名を示す", () => {
+    const t = workPageTitle({ ...base, kinds: "キャラクター", entryCount: 5 })
+    const d = workPageDescription({
+      ...base,
+      kinds: "キャラクター",
+      entries: entries(5),
+    })
+    expect(t).toContain("ギリシャ神話")
+    expect(d).toContain("ギリシャ神話")
   })
 })

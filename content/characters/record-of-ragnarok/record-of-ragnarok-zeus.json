@@ -64,25 +64,27 @@
       "id": "ror-zeus-work",
       "text": "ゼウスはラグナロクに神側の闘士として出場するギリシャ神話の最高神で、「全宇宙の父（ゴッドファーザー・オブ・コスモス）」と呼ばれる。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "ギリシャ神話の主神で神々の王、第2回戦の神側闘士であることは公式サイトで確認。「全宇宙の父」の呼び名は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）・公式サイト 第3期キャラクター（/chara/）「ゼウス」"
     },
     {
       "id": "ror-zeus-work-round",
       "text": "ゼウスは第2回戦で「全人類の父」アダムと戦い、勝利した。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "第2回戦でゼウスと「全人類の父」アダムが対戦することは公式サイトで確認。勝敗は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ゼウス」「アダム」"
     },
     {
       "id": "ror-zeus-work-fist",
       "text": "ゼウスは武器を持たず肉体で戦い、最終形態は「阿陀磨須（アダマス）」と呼ばれる。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。公式サイトのキャラクター紹介には記載がない。"
     },
     {
       "id": "ror-zeus-myth-kids",
@@ -126,7 +128,8 @@
   "sourceIds": [
     "work-record-of-ragnarok",
     "hesiod-theogony",
-    "apollodorus-library"
+    "apollodorus-library",
+    "record-of-ragnarok-official"
   ],
   "articleIds": []
 }

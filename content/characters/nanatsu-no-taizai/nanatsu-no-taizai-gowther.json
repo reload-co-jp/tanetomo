@@ -74,18 +74,18 @@
       "text": "子に恵まれないオーストリア公の妃は、夫だと思った者と交わってゴウザーを身ごもる。ゴウザーはマーリンの異母兄弟とされる。",
       "classification": "fact",
       "sourceIds": ["sir-gowther"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
-      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "nnt-gw-myth-penance",
       "text": "ゴウザーは出生の秘密を知ってローマで赦しを求め、口をきかず、犬の口に入ったものしか食べない贖罪を果たし、のちに神の赦しを得た。",
       "classification": "fact",
       "sourceIds": ["sir-gowther"],
-      "verificationStatus": "verified",
+      "verificationStatus": "partially_verified",
       "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
-      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。"
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
     },
     {
       "id": "nnt-gw-cmp",

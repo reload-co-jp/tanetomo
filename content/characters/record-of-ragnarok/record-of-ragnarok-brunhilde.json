@@ -57,19 +57,20 @@
   "claims": [
     {
       "id": "ror-brunhilde-work",
-      "text": "ブリュンヒルデは本作の主人公で戦乙女の長姉。人類に「終末」を与える神々の決議に待ったをかけ、ラグナロクの開催を提唱する。",
+      "text": "ブリュンヒルデは戦乙女13姉妹の長姉。神々の下した人類滅亡の審判に異を唱え、神VS人類最終闘争（ラグナロク）を提案する。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）・公式サイト 第3期キャラクター（/chara/）「ブリュンヒルデ」"
     },
     {
       "id": "ror-brunhilde-work-valkyrie",
       "text": "戦乙女（ワルキューレ）は北欧の半神で、地上の人類を神兵候補として天に召す「魂の運び手」を担う13人の姉妹とされる。",
       "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「終末のワルキューレ」の記述で確認。"
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "partially_verified",
+      "note": "戦乙女が13姉妹であること、ブリュンヒルデが半神半人であることは公式サイトで確認。「魂の運び手」などの役割は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「ブリュンヒルデ」"
     },
     {
       "id": "ror-brunhilde-myth-defy",
@@ -104,6 +105,11 @@
       "note": "作者の意図は確認できないため、読み方の一つとして示す。"
     }
   ],
-  "sourceIds": ["work-record-of-ragnarok", "poetic-edda", "snorri-edda"],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "poetic-edda",
+    "snorri-edda",
+    "record-of-ragnarok-official"
+  ],
   "articleIds": []
 }

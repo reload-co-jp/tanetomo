@@ -36,6 +36,7 @@ import {
   buildMetadata,
   workJsonLd,
   workPageDescription,
+  workPageHeading,
   workPageTitle,
 } from "@/lib/seo"
 import { groupByKind, kindsLabel } from "@/lib/entryKind"
@@ -95,6 +96,7 @@ export const generateMetadata = async ({ params }: Props) => {
           origin: getMotifFigures(c)[0]?.name,
         })),
         mythologyNames,
+        articleCount: getArticlesForWork(work).length,
       }),
     path: paths.work(work.slug),
     image: getWorkImage(work),
@@ -190,7 +192,11 @@ const Page = async ({ params }: Props) => {
       />
       <PageHeader
         eyebrow={`${workTypes[work.type]} · Works`}
-        title={`『${work.title}』${kindsLabel(characters)}の元ネタ`}
+        title={workPageHeading(
+          work.title,
+          kindsLabel(characters),
+          characters.length
+        )}
         description={work.description}
       />
       {keyVisual && (

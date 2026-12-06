@@ -15,7 +15,7 @@
     "プルタルコス"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "featured": false,
   "figureIds": ["alexander"],
@@ -174,40 +174,40 @@
       "text": "ライダーはウェイバー・ベルベットに召喚された豪放磊落な大男で、初戦で真名を名乗り、他のサーヴァントを自らの軍門に勧誘する。真名はイスカンダル。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "alx-work-wish",
       "text": "イスカンダルが聖杯に託す願いは受肉で、その後は自らの力で再び世界を征服することを望んでいる。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "alx-work-chariot",
       "text": "イスカンダルの宝具の一つは、2匹の神牛が引く大型戦車「神威の車輪（ゴルディアス・ホイール）」である。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "alx-work-army",
       "text": "宝具「王の軍勢（アイオニオン・ヘタイロイ）」は生前の遠征軍の豪傑たちを召喚する固有結界で、愛馬ブケファラスもその一員とされる。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "alx-work-iliad",
       "text": "イスカンダルはホメロスを尊敬し、『イリアス』を肌身離さず持ち歩いている。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "alx-aristotle",
