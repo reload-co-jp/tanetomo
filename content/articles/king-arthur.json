@@ -16,7 +16,7 @@
     "アーサー王伝説"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "featured": false,
   "figureIds": ["arthur", "merlin", "morgan-le-fay", "mordred"],
@@ -189,40 +189,40 @@
       "text": "セイバーは衛宮士郎に召喚された少女の姿の騎士で、宝具「約束された勝利の剣（エクスカリバー）」を使ったことで真名が明らかになる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "kar-work-name",
       "text": "セイバーの真名はアルトリア・ペンドラゴン（アーサー王）。選定の剣を岩から引き抜いた少女アルトリアが性別を偽ってアーサーを名乗り、王になったとされる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "kar-work-items",
       "text": "セイバーには、生前に折れた選定の剣「勝利すべき黄金の剣（カリバーン）」、魔力を光に変えて放つ「約束された勝利の剣（エクスカリバー）」、エクスカリバーの鞘「全て遠き理想郷（アヴァロン）」が関わる。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "kar-work-avalon",
       "text": "鞘「全て遠き理想郷（アヴァロン）」は、生前のセイバーの手元からは失われている。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "kar-work-wish",
       "text": "セイバーが聖杯に託す願いは「王の選定のやり直し」である。",
       "classification": "creative",
       "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "kar-birth",

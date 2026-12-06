@@ -48,7 +48,8 @@
     "nitenki",
     "kokura-hibun",
     "gikeiki",
-    "joan-condemnation-trial"
+    "joan-condemnation-trial",
+    "fate-apocrypha-official"
   ],
   "body": [
     {
@@ -779,9 +780,10 @@
       "id": "fsh-vlad-cmp",
       "text": "作品は、史実のワラキア公と小説の吸血鬼の伯爵を同一視せず、両者のずれを黒のランサーの動機にしている。",
       "classification": "editorial",
-      "sourceIds": [],
-      "verificationStatus": "partially_verified",
-      "note": "作品の設定（真名・宝具・動機）は黒のランサーのページの claim にもとづき、作品本編・公式資料での照合は未了。"
+      "sourceIds": ["fate-apocrypha-official"],
+      "verificationStatus": "verified",
+      "note": "公式サイトの解説は、ヴラド三世が後世の小説で吸血鬼ドラキュラ伯爵のモデルとされ、イメージをねじ曲げられたことを本人が憎むと説明している。",
+      "sourceLocation": "公式サイト キャラクター「ヴラド三世」（解説コラム）"
     },
     {
       "id": "fsh-kojiro-name",

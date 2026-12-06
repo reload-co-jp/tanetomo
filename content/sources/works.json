@@ -41,10 +41,10 @@
     "author": "終末のワルキューレ製作委員会",
     "type": "web",
     "reliability": "official",
-    "publishedPeriod": "2026年12月5日閲覧",
+    "publishedPeriod": "2026年12月6日閲覧",
     "url": "https://ragnarok-official.com/",
     "urlLabel": "アニメ『終末のワルキューレ』公式サイト",
-    "notes": "アニメの公式サイト。第1期（/1st/character/）・第2期（/2nd/character/）・第3期（/chara/）のキャラクター紹介で、戦乙女13姉妹の何番目の姉妹か、名前の意味、神器錬成で誰の武器になったかを確認した。"
+    "notes": "アニメの公式サイト。第1期（/1st/character/）・第2期（/2nd/character/）・第3期（/chara/）のキャラクター紹介で、闘士の対戦回と陣営、呼び名、戦乙女13姉妹の何番目の姉妹か、名前の意味、神器錬成で誰の武器になったかを確認した。"
   },
   {
     "id": "work-danmachi",
@@ -108,6 +108,17 @@
     "publishedPeriod": "2012〜2014年（小説）",
     "publisher": "TYPE-MOON BOOKS",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「Fate/Apocrypha」でも確認している。"
+  },
+  {
+    "id": "fate-apocrypha-official",
+    "title": "TVアニメ「Fate/Apocrypha」公式サイト キャラクター",
+    "author": "Fate/Apocrypha製作委員会",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月6日閲覧",
+    "url": "https://fate-apocrypha.com/character/",
+    "urlLabel": "TVアニメ「Fate/Apocrypha」公式サイト",
+    "notes": "各サーヴァントのキャラクター紹介（真名、契約したマスター、英霊の解説コラム）で作品の設定を確認した。"
   },
   {
     "id": "work-dragon-ball",

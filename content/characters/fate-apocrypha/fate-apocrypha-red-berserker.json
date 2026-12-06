@@ -73,33 +73,35 @@
       "id": "fapo-spa-work",
       "text": "赤のバーサーカーは全身に数え切れないほどの傷跡を持つ筋骨隆々とした巨漢の戦士で、真名はトラキアの剣闘士であり第三次奴隷戦争の指導者スパルタクス。常に微笑を浮かべ、敵の攻撃をあえて受けながら敵を殺戮する。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名がトラキア出身の剣闘士で第三次奴隷戦争の指導者スパルタクスであることは公式サイトで確認。外見と戦い方の描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「スパルタクス」"
     },
     {
       "id": "fapo-spa-work-tyrant",
       "text": "赤のバーサーカーは味方の制止をものともせず「圧政者に立ち向かう」という本能のみを行動原理とする。言葉を話せるが狂化スキルのランクはEXで、意思の疎通は基本的に成立しない。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "会話は可能だが命令にほとんど従わず、圧制者を屠ることのみを喜びとすることは公式サイトで確認。狂化スキルのランクはWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「スパルタクス」"
     },
     {
       "id": "fapo-spa-work-weapon",
       "text": "赤のバーサーカーはグラディウスで強烈な衝撃波を生むほどの斬撃を放ち、パンクラチオンそのものの戦い方も行う。3メートル近いゴーレムを素手で砕くほどの怪力をもつ。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-spa-work-np",
       "text": "赤のバーサーカーの宝具「疵獣の咆吼（クライング・ウォーモンガー）」は、受けたダメージの一部を魔力に変換して体内に蓄積する常時発動型の宝具。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-spa-myth-revolt",
@@ -141,6 +143,10 @@
       "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
     }
   ],
-  "sourceIds": ["work-fate-apocrypha", "plutarch-lives"],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "plutarch-lives",
+    "fate-apocrypha-official"
+  ],
   "articleIds": []
 }

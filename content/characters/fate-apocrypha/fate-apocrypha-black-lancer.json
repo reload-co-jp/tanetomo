@@ -35,17 +35,18 @@
       "id": "fapo-vlad-work",
       "text": "黒のランサーの真名は串刺し公と畏怖されたワラキアの領主ヴラド三世。当時最強の軍事力を誇ったオスマン帝国の侵攻を幾たびも退けた護国の大英雄。聖杯への願いは「吸血鬼ドラキュラ」として汚された自身の名誉の復権。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
       "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ヴラド三世」（解説コラム）"
     },
     {
       "id": "fapo-vlad-work-legend",
       "text": "黒のランサーは、多くの伝説に伝わる吸血鬼ドラキュラの姿に変貌する宝具「鮮血の伝承（レジェンド・オブ・ドラキュリア）」を有する。日光や聖印に弱いという吸血鬼特有の弱点も抱えてしまうため、本人は「人の王としての誇りのないただの化け物」に成り下がるとしてこれを酷く忌み嫌う。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "宝具「鮮血の伝承」で吸血鬼そのものに変貌すること、本人がこれを憎むことは公式サイトで確認。吸血鬼の弱点の描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ヴラド三世」（解説コラム）"
     },
     {
       "id": "fapo-vlad-myth-mirror",
@@ -71,6 +72,10 @@
       "verificationStatus": "verified"
     }
   ],
-  "sourceIds": ["work-fate-apocrypha", "stoker-dracula"],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "stoker-dracula",
+    "fate-apocrypha-official"
+  ],
   "articleIds": []
 }

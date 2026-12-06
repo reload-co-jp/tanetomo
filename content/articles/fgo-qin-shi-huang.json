@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["FGO", "Fate/Grand Order", "始皇帝", "項羽", "史記", "徐福", "秦"],
   "publishedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-06",
   "status": "published",
   "featured": false,
   "figureIds": ["qin-shi-huang", "xiang-yu", "xu-fu"],
@@ -159,16 +159,16 @@
       "text": "始皇帝はルーラーのサーヴァントで、Lostbelt No.3「人智統合真国 シン」に登場する中国異聞帯の王。芥ヒナコに項羽を下賜した。",
       "classification": "creative",
       "sourceIds": ["work-fate-grand-order"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aq-grand",
       "text": "作中で始皇帝は冠位に匹敵すると評されている。",
       "classification": "creative",
       "sourceIds": ["work-fate-grand-order"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "aq-birth",

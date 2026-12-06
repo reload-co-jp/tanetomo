@@ -78,33 +78,34 @@
       "id": "fapo-karna-work",
       "text": "赤のランサーは肉体と一体化したかのような黄金の鎧を纏う青年で、真名はインドの叙事詩「マハーバーラタ」に登場する不死身の大英雄カルナ。慎ましくも誇り高い性格で、敵であろうとその手練は賞賛する。",
       "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名が『マハーバーラタ』の不死身の英雄カルナであること、肉体と一体化した黄金の鎧をもつこと、誇り高い人物像は公式サイトで確認。敵の手練を賞賛するという描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「カルナ」"
     },
     {
       "id": "fapo-karna-work-armor",
       "text": "黄金の鎧「日輪よ、具足となれ（カヴァーチャ＆クンダーラ）」は最高レベルの防御力を持つとされる宝具。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-karna-work-shakti",
       "text": "赤のランサーは対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-karna-work-brahma",
       "text": "赤のランサーは対国宝具「梵天よ、我を呪え（ブラフマーストラ・クンダーラ）」を有する。",
       "classification": "creative",
       "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fapo-karna-myth-birth",
@@ -146,6 +147,10 @@
       "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
     }
   ],
-  "sourceIds": ["work-fate-apocrypha", "mahabharata"],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "mahabharata",
+    "fate-apocrypha-official"
+  ],
   "articleIds": []
 }

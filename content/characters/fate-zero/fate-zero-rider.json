@@ -83,48 +83,48 @@
       "text": "ライダーは第四次聖杯戦争でウェイバー・ベルベットに召喚されたサーヴァントで、豪放磊落な大男。初戦で真名を公に名乗り、ほかのサーヴァントを自らの軍門に勧誘する。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-work-name",
       "text": "ライダーの真名はイスカンダル。彼の宝具「王の軍勢」で呼び出されるのは、かつて彼とともにユーラシア大陸を駆け巡ったマケドニアの将兵たちである。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-work-wish",
       "text": "ライダーが聖杯に託す願いは受肉で、その後は自らの力で再び世界を征服することを望んでいる。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-work-chariot",
       "text": "ライダーの宝具の一つは、2匹の神牛が牽引する大型戦車「神威の車輪（ゴルディアス・ホイール）」である。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-work-army",
       "text": "宝具「王の軍勢（アイオニオン・ヘタイロイ）」は、生前の遠征軍の豪傑たちをサーヴァントとして独立召喚する固有結界で、愛馬ブケファラスもその一員とされる。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-work-iliad",
       "text": "ライダーはホメロスを尊敬し、『イリアス』を肌身離さず持ち歩いている。",
       "classification": "creative",
       "sourceIds": ["work-fate-zero"],
-      "verificationStatus": "verified",
-      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。"
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Zero」の記述で確認。作品本編・公式資料での照合は未了。"
     },
     {
       "id": "fz-ri-myth-king",
