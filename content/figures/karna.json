@@ -24,6 +24,21 @@
     {
       "type": "heading",
       "level": 3,
+      "text": "ヴァスシェーナとカルナ——二つの名前"
+    },
+    {
+      "type": "paragraph",
+      "text": "「ヴァスシェーナ」はカルナのもとの名です。原典によれば、川を流れてきた赤子は黄金の鎧を身につけ、耳飾りで顔を飾っていました。御者アディラタとその妻ラーダーが養子とし、輝く鎧と黄金の耳飾りを見たバラモンたちが、子をヴァスシェーナと名づけたとされます。",
+      "claimIds": ["fg-karna-vasu"]
+    },
+    {
+      "type": "paragraph",
+      "text": "のちに、生来の鎧と耳飾りを体から切り取ってインドラに与えた行いのために「カルナ」と呼ばれるようになった、と叙事詩は語ります。これは叙事詩の中での説明で、サンスクリット語の karṇa は一般に「耳」を意味する語です。名前の言語学的な語源とは区別して読む必要があります。出生から最期までは「[カルナとは？マハーバーラタの英雄と黄金の鎧](/articles/karna/)」で詳しく解説しています。",
+      "claimIds": ["fg-karna-name"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
       "text": "鎧と耳飾りを差し出す"
     },
     {
@@ -79,6 +94,24 @@
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
       "sourceLocation": "『マハーバーラタ』カルナの巻 90–91節（Ganguli 英訳）"
+    },
+    {
+      "id": "fg-karna-vasu",
+      "text": "箱に入って川を流れてきた子は、黄金の鎧（golden mail）を身につけ、耳飾りで顔を飾っていた。御者アディラタとその妻ラーダーが養子とし、輝く鎧と黄金の耳飾りを見たバラモンたちは、子をヴァスシェーナと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 307節（Ganguli 英訳）",
+      "note": "記事「カルナ」の claim ka-golden と同じ箇所。"
+    },
+    {
+      "id": "fg-karna-name",
+      "text": "原典は、カルナのもとの名はヴァスシェーナで、生来の鎧（と耳飾り）を体から切り取って与えた行いのためにカルナと呼ばれるようになったと語る。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』始まりの巻 67節・111節、森の巻 308節（Ganguli 英訳）",
+      "note": "記事「カルナ」の claim ka-name と同じ箇所。叙事詩の中で語られる名の由来の説明で、サンスクリット語の karṇa は一般に「耳」を意味する語であり、言語学的な語源とは区別して扱う。"
     }
   ],
   "relatedFigureIds": ["surya", "arjuna", "indra", "krishna"],
