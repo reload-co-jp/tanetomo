@@ -1,0 +1,84 @@
+{
+  "id": "ura",
+  "slug": "ura",
+  "name": "温羅",
+  "reading": "うら",
+  "alternativeNames": [],
+  "type": "monster",
+  "roles": ["鬼", "鬼ノ城の主"],
+  "mythologyIds": ["japanese-legends"],
+  "description": "岡山（古代の吉備国）の温羅伝説に登場する鬼。異国から流れ着いた王子で、鬼ノ城に住んで人々を苦しめたが、吉備津彦命に退治されたと伝えられる。はねられた首は吉備津神社の御釜殿の下に埋められ、鳴釜神事で吉凶を告げるとされる。一説に昔話「桃太郎」の鬼のモデル。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "伝説が語る温羅",
+      "anchor": "legend"
+    },
+    {
+      "type": "paragraph",
+      "text": "温羅は、岡山の吉備地方に伝わる温羅伝説の鬼です。伝承では、戦いに敗れて異国から流れ着いた王子で、鬼ノ城に住み、貢物や婦女子を奪って人々に恐れられたとされます。",
+      "claimIds": ["ura-f-story"]
+    },
+    {
+      "type": "paragraph",
+      "text": "吉備津彦命との戦いでは、矢と投げた石が空中でぶつかり合い、片目を射られて流れた血が川を赤く染め、鯉に化けて逃げたところを鵜に化けた吉備津彦に捕らえられたと伝えられます。はねられた首はうなり声を上げ続け、吉備津神社の御釜殿の下に埋められました。",
+      "claimIds": ["ura-f-battle"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鬼ノ城と鳴釜神事",
+      "anchor": "places"
+    },
+    {
+      "type": "paragraph",
+      "text": "温羅の居城とされる鬼ノ城は、実際には総社市の鬼城山にある古代山城で、発掘調査によって長い城壁や城門の跡が確かめられています。吉備津神社の御釜殿では、今も釜の音で吉凶を占う鳴釜神事が行われ、温羅の妻だった阿曽媛の郷の女性が神事に仕えると伝えられます。伝説の詳しい筋と、記紀に書かれた吉備津彦との違いは「[温羅伝説とは](/articles/ura-legend/)」で解説しています。",
+      "claimIds": ["ura-f-kinojo", "ura-f-kama"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ura-f-story",
+      "text": "温羅は戦いに敗れ異国から流れ着いた王子で、鬼ノ城に住んで貢物や婦女子を略奪し、人々に恐れられたと言い伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["okayama-kanko-ura"],
+      "sourceLocation": "「鬼ノ城（総社市）」の項",
+      "verificationStatus": "verified",
+      "note": "伝承としてそう語られていることを確認した。"
+    },
+    {
+      "id": "ura-f-battle",
+      "text": "吉備津彦の矢と温羅の石が空中でぶつかった（矢喰宮）、射られた温羅の片目の血で川が赤く染まった（血吸川）、鯉に化けた温羅を鵜に化けた吉備津彦が捕らえた（鯉喰神社）、はねられてもうなり続けた首を吉備津神社の御釜殿に埋めたと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["okayama-kanko-ura"],
+      "sourceLocation": "「矢喰宮」「血吸川」「鯉喰神社」「吉備津神社」の項",
+      "verificationStatus": "verified",
+      "note": "伝承としてそう語られていることを確認した。細部は資料によって異なる。"
+    },
+    {
+      "id": "ura-f-kinojo",
+      "text": "鬼ノ城は総社市の鬼城山（標高約400m）の古代山城で、長く温羅伝承の舞台とされてきたが、発掘調査で城壁・城門・水門・角楼などの実態が明らかになりつつある。",
+      "classification": "fact",
+      "sourceIds": ["okayama-kodai-kinojo"],
+      "sourceLocation": "「雄大な鬼ノ城」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ura-f-kama",
+      "text": "吉備津神社の御釜殿では釜の音で吉凶を占う鳴釜神事が行われ、温羅の妻であった阿曽媛の郷の女性が阿曽女として代々奉仕している。",
+      "classification": "fact",
+      "sourceIds": ["okayama-kanko-ura"],
+      "sourceLocation": "「吉備津神社（岡山市）」の項",
+      "verificationStatus": "verified"
+    }
+  ],
+  "relatedFigureIds": ["kibitsuhiko", "momotaro"],
+  "relatedStoryIds": [],
+  "articleIds": ["ura-legend"],
+  "sourceIds": [
+    "okayama-kanko-ura",
+    "okayama-city-kibitsu-ura",
+    "okayama-kodai-kinojo"
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "id": "holy-grail-legend",
+  "slug": "holy-grail-legend",
+  "title": "聖杯伝説とは？アーサー王伝説の聖杯の正体と漁夫王、ガラハッドの聖杯探索をわかりやすく解説",
+  "shortTitle": "聖杯伝説とは？聖杯の正体と聖杯探索",
+  "eyecatchText": "聖杯",
+  "description": "アーサー王伝説の聖杯は、最初は「ひとつの皿」でした。キリストの血を受けた器、天の石へと変わった聖杯の正体、傷ついた漁夫王、パーシヴァルとガラハッドの聖杯探索の結末を、マロリーの原典と研究資料から解説します。",
+  "lead": "キリストの血を受けた杯として知られる聖杯は、初めて物語に登場したときは特別な由来のない「ひとつの皿」でした。作品ごとに姿を変えた聖杯の正体、聖杯の城の傷ついた王、ガラハッドの聖杯探索の結末までをたどります。",
+  "category": "myths",
+  "tags": [
+    "聖杯",
+    "聖杯伝説",
+    "アーサー王伝説",
+    "漁夫王",
+    "ガラハッド",
+    "パーシヴァル",
+    "Fate"
+  ],
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "status": "published",
+  "thumbnail": "rossetti-sanct-grael",
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖杯伝説とは",
+      "anchor": "what"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯伝説は、中世ヨーロッパのアーサー王物語で、円卓の騎士たちが聖なる器「聖杯（Holy Grail）」を探し求める物語群です。現在では、聖杯は「最後の晩餐でキリストが用いた器で、アリマタヤのヨセフが十字架上のキリストの血を受けたもの」と説明されるのが一般的です。",
+      "claimIds": ["hgl-common"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、この意味づけは最初からあったものではありません。聖杯が初めて物語に現れる12世紀末のクレティアン・ド・トロワの作品では、聖杯は特別な由来をもたない「ひとつの皿」でした。キリストの器という意味を加えたのは、少し後のロベール・ド・ボロンです。ドイツのヴォルフラム・フォン・エッシェンバッハは、聖杯を器ではなく石として描きました。",
+      "claimIds": ["hgl-common", "hgl-chretien", "hgl-wolfram"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この記事では、聖杯の姿が作品ごとにどう変わったか、聖杯伝説に欠かせない「傷ついた王（漁夫王）」と聖杯の騎士たち、そして15世紀のトマス・マロリー『アーサー王の死』で物語がどう結末を迎えるかをたどります。『Fate/stay night』の「聖杯戦争」との比較は[聖杯戦争の元ネタ](/characters/fate-stay-night-holy-grail-war/)で詳しく扱っています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖杯の正体は作品ごとに変わる",
+      "anchor": "changes"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "クレティアン・ド・トロワ：「ひとつの皿」",
+      "anchor": "chretien"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯が初めて登場するのは、フランスの詩人クレティアン・ド・トロワの未完の物語『ペルスヴァル、または聖杯の物語』（1190年頃）です。主人公の若者ペルスヴァル（パーシヴァル）は、傷を負った漁夫王の城を訪れ、聖杯が運ばれる不思議な行列を目にします。",
+      "claimIds": ["hgl-perceval-debut"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「グラアル（graal）」という語は、ラテン語の gradale に由来するとされます。食事の各段階（gradus）で食卓に運ばれる皿を指す言葉でした。クレティアンは「ある一つのグラアル（un graal）」と書いており、聖杯は唯一無二の聖遺物ではなく、ふつうの名詞としての「皿」だったことになります。",
+      "claimIds": ["hgl-chretien"]
+    },
+    {
+      "type": "paragraph",
+      "text": "クレティアンの物語は未完に終わったため、のちに4つの続編が書き継がれました。",
+      "claimIds": ["hgl-continuations"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ロベール・ド・ボロン：キリストの血を受けた器",
+      "anchor": "boron"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯を「最後の晩餐でキリストが用いた器で、アリマタヤのヨセフが十字架上のキリストの血を受けたもの」としたのは、ロベール・ド・ボロンの韻文物語『アリマタヤのヨセフ』です。成立は12世紀の最後の10年か、13世紀の初めごろと考えられています。中世の物語では、この聖杯はヨセフとその従者たちによってブリテン島のグラストンベリーに運ばれたと語られるようになりました。",
+      "claimIds": ["hgl-boron"]
+    },
+    {
+      "type": "paragraph",
+      "text": "現在よく知られる「キリストの杯」としての聖杯は、このロベールの意味づけを受け継いだものです。",
+      "claimIds": ["hgl-common"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ヴォルフラム・フォン・エッシェンバッハ：天の石",
+      "anchor": "wolfram"
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、ドイツの詩人ヴォルフラム・フォン・エッシェンバッハの『パルツィヴァール』（1200〜1210年頃）は、聖杯を器ではなく石として描きます。この石は人々に糧を与え、それを見た者はその週のうちに死ぬことがないとされます。物語の骨組みはクレティアンを受け継ぎ、主人公パルツィヴァールは傷ついた漁夫王（ヴォルフラムではアンフォルタス）を癒やすための問いを発しなければなりません。",
+      "claimIds": ["hgl-wolfram", "hgl-parzival"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "マロリー：聖杯探索の完成形",
+      "anchor": "malory"
+    },
+    {
+      "type": "paragraph",
+      "text": "英語圏で最もよく読まれてきたのは、15世紀のトマス・マロリーがフランス語と英語の物語をまとめた『アーサー王の死』（1485年刊）です。ここでは聖杯は「サングリアル（Sangreal）」とも呼ばれ、主の血の一部を納めた聖なる器として描かれます。円卓の騎士たちは聖霊降臨祭の日に聖杯の奇跡を目にして探索の旅に出て、清らかな騎士ガラハッドがそれを成し遂げます。",
+      "claimIds": ["hgl-malory-quest"]
+    },
+    {
+      "type": "table",
+      "caption": "主な作品での聖杯と聖杯の騎士",
+      "head": ["作品", "成立", "聖杯の姿", "探索を果たす騎士"],
+      "rows": [
+        [
+          "クレティアン・ド・トロワ『ペルスヴァル、または聖杯の物語』",
+          "1190年頃（未完）",
+          "「ひとつの皿」。特別な由来は語られない",
+          "ペルスヴァル"
+        ],
+        [
+          "ロベール・ド・ボロン『アリマタヤのヨセフ』",
+          "12世紀末〜13世紀初め",
+          "最後の晩餐の器。ヨセフがキリストの血を受けた",
+          "—（聖杯の由来を語る物語）"
+        ],
+        [
+          "ヴォルフラム・フォン・エッシェンバッハ『パルツィヴァール』",
+          "1200〜1210年頃",
+          "糧を与え、見た者を死から守る石",
+          "パルツィヴァール"
+        ],
+        [
+          "トマス・マロリー『アーサー王の死』",
+          "1485年刊",
+          "主の血を納めた聖なる器。最後の晩餐の皿",
+          "ガラハッド（パーシヴァルとボールスも同行）"
+        ]
+      ],
+      "claimIds": [
+        "hgl-chretien",
+        "hgl-boron",
+        "hgl-wolfram",
+        "hgl-perceval-debut",
+        "hgl-parzival",
+        "hgl-malory-knights",
+        "hgl-malory-dish"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "漁夫王と「痛ましい一撃」",
+      "anchor": "fisher-king"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯伝説には、聖杯を守る城の王が深い傷を負って癒えず、その国が荒れ果てているという筋立てがくり返し現れます。クレティアンの物語でペルスヴァルが訪れるのも、この傷ついた「漁夫王」の城です。",
+      "claimIds": ["hgl-perceval-debut"]
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーは、王が傷を負った理由を物語の前半で語っています。騎士ベイリンは、ペラム王の城で不思議な槍を手に取り、王を突きました。その一撃で城の屋根と壁は崩れ落ち、ペラム王は長年傷ついたまま、聖杯探索でガラハッドに癒やされるまで治りませんでした。その槍は、ロンギヌスが主の脇腹を突いたのと同じ槍であり、城にはアリマタヤのヨセフがこの国に運んだ主の血の一部があったと語られます。人々はベイリンに「お前が王に与えた痛ましい一撃（dolorous stroke）のせいで、三つの国が滅んだ」と叫びました。",
+      "claimIds": ["hgl-dolorous"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この傷は、聖杯探索の終わりで癒やされます。ガラハッドは聖杯を目にしたのち、主に命じられて槍の血を「傷ついた王（Maimed King）」の脚に塗りました。王はすぐに起き上がって健やかな身体となり、修道院に入って聖なる生涯を送ったといいます。",
+      "claimIds": ["hgl-heal-king"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "漁夫王の名前について",
+      "text": "クレティアンが「漁夫王」と呼んだ王は、作品によって名前も設定も異なります。ヴォルフラムではアンフォルタス、マロリーではペラム王やペレス王が「傷ついた王」として登場します。「漁夫王」と検索して出てくる説明が資料によって食い違うのは、このためです。",
+      "claimIds": ["hgl-fisher-names"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖杯の騎士：パーシヴァルからガラハッドへ",
+      "anchor": "knights"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯を得る騎士も、時代によって変わりました。クレティアンとその続編では、聖杯の探索を果たすのはペルスヴァル（パーシヴァル）です。一方、その後のフランスの物語やマロリーでは、主役はガラハッドになり、パーシヴァルとボールスがそれに同行します。",
+      "claimIds": ["hgl-malory-knights"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「危険な座」に座ったガラハッド",
+      "anchor": "siege-perilous"
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーでは、円卓には、ふさわしくない者が座れば災いに遭う「危険な座（Siege Perilous）」がありました。ある聖霊降臨祭の日、老騎士に連れられてきた若者がこの席の覆いを取ると、「これは高貴なる王子ガラハッドの座である」という文字が現れます。円卓の騎士たちは、この若者こそ聖杯を成し遂げる者だと語り合いました。ガラハッドは、ランスロットとペレス王の娘とのあいだに生まれた子でした。",
+      "claimIds": ["hgl-siege"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "サラスの町で迎えた結末",
+      "anchor": "sarras"
+    },
+    {
+      "type": "paragraph",
+      "text": "ガラハッド、パーシヴァル、ボールスの3人は、傷ついた王のいるカーボネック城で聖杯を目にします。そこで聖杯の中から現れた主は、手にした器を「聖木曜日に子羊を食べた聖なる皿」と告げ、この器は今夜ログレス（アーサーの王国）を去り、二度とこの地では見られないと語りました。この国の人々が悪しき生き方に陥り、聖杯をふさわしく敬わなくなったためです。",
+      "claimIds": ["hgl-malory-dish"]
+    },
+    {
+      "type": "paragraph",
+      "text": "3人は船で聖地サラスへ渡り、ガラハッドはその町の王となります。1年後、アリマタヤのヨセフを名のる者が現れてミサを行い、ガラハッドは望みどおり聖杯の奥義を目にして息を引き取りました。すると天から手が降りてきて聖杯と槍を天へ運び去り、それ以後、聖杯を見たと言える者はいなくなりました。",
+      "claimIds": ["hgl-galahad-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "パーシヴァルは庵で1年2か月を過ごしたのちに亡くなり、ボールスだけがアーサーの宮廷へ戻って聖杯の冒険を語りました。その話は書きとめられて、ソールズベリーに納められたといいます。",
+      "claimIds": ["hgl-bors"]
+    },
+    {
+      "type": "paragraph",
+      "text": "聖霊降臨祭に聖杯が円卓の広間に現れて騎士たちを食べ物と飲み物で満たした場面や、聖杯が傷を癒やした場面は、[聖杯戦争の元ネタ](/characters/fate-stay-night-holy-grail-war/)で原文の箇所とともに紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖杯伝説と現代の作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯伝説は近代以降も多くの作品に取り入れられてきました。テニスンの詩はガラハッドの聖杯探索の印象を英語圏に広め、ジェシー・ウェストンの『祭祀からロマンスへ』は聖杯物語の起源を豊穣儀礼に求める説を広めて、T・S・エリオット『荒地』に影響を与えました。映画では『インディ・ジョーンズ／最後の聖戦』『モンティ・パイソン・アンド・ホーリー・グレイル』などが聖杯探索を題材にしています。",
+      "claimIds": ["hgl-modern"]
+    },
+    {
+      "type": "paragraph",
+      "text": "日本では『Fate/stay night』に始まるFateシリーズが、聖杯をめぐる争いを物語の軸にしています。作品の聖杯は「手にした者の願いを叶える万能の願望機」とされ、伝説の聖杯のように心の清らかさではなく、魔術師とサーヴァントの戦いで持ち主が決まります。作品の設定と伝説の比較は[聖杯戦争の元ネタ](/characters/fate-stay-night-holy-grail-war/)と[『Fate/stay night』の作品ページ](/works/fate-stay-night/)にまとめています。",
+      "claimIds": ["hgl-fate"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/strange Fake』でセイバーとして召喚される[リチャード1世](/figures/richard-i/)は、アーサー王を敬愛する王として描かれます。史実のリチャード1世も、同時代の年代記に「アーサー王の剣」を贈った王として記録されています。",
+      "claimIds": ["hgl-richard"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "聖杯は、クレティアン・ド・トロワの物語に「ひとつの皿」として現れ、ロベール・ド・ボロンによってキリストの血を受けた器となり、ヴォルフラムでは天の石として描かれました。マロリー『アーサー王の死』では、痛ましい一撃で傷ついた王を癒やし、清らかな騎士ガラハッドとともに天へ去る聖なる器として物語が閉じられます。",
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "「聖杯」という言葉ひとつにも、作品ごとに異なる姿があります。アーサー王伝説の全体像は[アーサー王伝説とは](/articles/arthurian-legend-overview/)、聖杯探索に関わる騎士については[ランスロット](/figures/lancelot/)のページもあわせてご覧ください。",
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "hgl-common",
+      "text": "聖杯は一般に、キリストが最後の晩餐で用いた杯で、アリマタヤのヨセフが十字架上のキリストの血を受けたものとされる。この意味づけは、ロベール・ド・ボロンが韻文物語『アリマタヤのヨセフ』でアーサー王伝説に持ち込んだものである。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-chretien",
+      "text": "「グラアル（grail）」はラテン語 gradale に由来し、食事の各段階（gradus）に食卓へ運ばれる皿を指した。クレティアンら初期の作者はこの意味で用いており、クレティアンは「un graal（ひとつのグラアル）」と書いて、唯一無二の品として扱っていない。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
+      "verificationStatus": "verified",
+      "note": "語源は Camelot Project の解説による。語源については別の説もある。"
+    },
+    {
+      "id": "hgl-perceval-debut",
+      "text": "ペルスヴァルはクレティアン・ド・トロワの未完の『聖杯の物語（Conte du Graal）』（1190年頃）で初めて登場し、傷ついた漁夫王の城で聖杯の行列を目にする。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-perceval"],
+      "sourceLocation": "Background Essay「OVERVIEW」第2段落",
+      "verificationStatus": "verified",
+      "note": "成立年は資料により1180年頃〜1190年頃と幅がある。"
+    },
+    {
+      "id": "hgl-continuations",
+      "text": "クレティアンの未完の物語を書き継ぐ続編が4つある（作者不明の2作、マネシエ、ジェルベール・ド・モントルイユ）。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第2段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-boron",
+      "text": "ロベール・ド・ボロンの『アリマタヤのヨセフ』は、12世紀の最後の10年か13世紀の初めごろに書かれたと考えられる。中世の物語では、聖杯はアリマタヤのヨセフとその従者たちによってブリテン島のグラストンベリーに運ばれたとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-wolfram",
+      "text": "ヴォルフラム・フォン・エッシェンバッハの『パルツィヴァール』は、聖杯を、糧を与え、見た者がその週のうちに死ぬことを防ぐ石として描く。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-parzival",
+      "text": "ヴォルフラムの『パルツィヴァール』（1200〜1210年頃）はクレティアンの物語を土台とし、主人公は漁夫王（アンフォルタス）を癒やすために必要な問いを発しなければならない。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-perceval"],
+      "sourceLocation": "Background Essay「OVERVIEW」第2〜3段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-malory-quest",
+      "text": "マロリー『アーサー王の死』で、聖杯（Sangreal）は主の血の一部を納めた聖なる器とされ、聖霊降臨祭の日に円卓の広間に現れたのち、騎士たちは探索に出る。探索を成し遂げるのはガラハッドである。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第2巻第16章、第13巻第7章、第17巻第20〜22章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-malory-knights",
+      "text": "クレティアンとその続編ではペルスヴァルが聖杯探索を果たす騎士である。ほかのフランスの物語やマロリーでは主な聖杯の騎士はガラハッドで、マロリーではパーシヴァルとボールスも探索を果たす。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail", "malory-morte-darthur"],
+      "sourceLocation": "camelot-holy-grail: Background Essay 第2段落／malory-morte-darthur: 第17巻第19〜23章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-dolorous",
+      "text": "ベイリンはペラム王の城で不思議な槍を取ってペラム王を突き、城の屋根と壁が崩れ落ちた。ペラム王は長年傷ついたまま、聖杯探索でガラハッドに癒やされるまで治らなかった。その場所にはアリマタヤのヨセフがこの国に運んだ主の血の一部があり、槍はロンギヌスが主を突いた槍であった。人々は、ベイリンがペラム王に与えた痛ましい一撃（dolorous stroke）で三つの国が滅んだと非難した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第2巻第15〜16章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-heal-king",
+      "text": "主はガラハッドに、槍の血を傷ついた王（Maimed King）の脚と全身に塗れば健やかになると告げ、ガラハッドがそのとおりにすると、王は起き上がって健やかな身体となり、白衣の修道士の修道院に入った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第17巻第20〜21章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-fisher-names",
+      "text": "聖杯の城の傷ついた王は作品ごとに名前と設定が異なり、クレティアンでは漁夫王、ヴォルフラムではアンフォルタス、マロリーではペラム王・ペレス王が傷ついた王として現れる。",
+      "classification": "editorial",
+      "sourceIds": ["camelot-perceval", "malory-morte-darthur"],
+      "sourceLocation": "camelot-perceval: Background Essay「OVERVIEW」／malory-morte-darthur: 第2巻第16章、第17巻第5章",
+      "verificationStatus": "verified",
+      "note": "マロリーではペラム王とペレス王の関係が箇所によって一貫しない。ここでは各作品の呼び名を並べた編集部の整理として示す。"
+    },
+    {
+      "id": "hgl-siege",
+      "text": "老騎士が若者を危険な座に導いて覆いを取ると「これは高貴なる王子ガラハッドの座である」という文字があった。円卓の騎士たちは、彼こそ聖杯を成し遂げる者だと語った。王妃は、ランスロットがペレス王の娘とのあいだにもうけた子で名はガラハッドだと推測した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第13巻第4章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-malory-dish",
+      "text": "カーボネック城で聖杯の中から現れた主は、手にした器を聖木曜日に子羊を食べた聖なる皿だと告げ、この地の人々が悪しき生き方に陥り聖杯をふさわしく敬わないため、聖杯は今夜ログレスを去り二度と見られないと語った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第17巻第20章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-galahad-death",
+      "text": "サラスの王となったガラハッドは1年後、アリマタヤのヨセフと名のる者のミサで聖杯の奥義を目にして息を引き取った。天から手が降りて聖杯と槍を天へ運び、以後、聖杯を見たと言える者はいなかった。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第17巻第22章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-bors",
+      "text": "パーシヴァルは庵で1年2か月を過ごしたのち亡くなり、ボールスはアーサーの宮廷へ戻って聖杯の冒険を語った。それは大きな書物に記され、ソールズベリーに納められた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "第17巻第23章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-modern",
+      "text": "テニスンは英語圏の聖杯探索のイメージに大きな影響を与え、ジェシー・ウェストン『祭祀からロマンスへ』は聖杯物語の豊穣儀礼起源説を広めてエリオット『荒地』に用いられた。『インディ・ジョーンズ／最後の聖戦』『モンティ・パイソン・アンド・ホーリー・グレイル』なども聖杯を題材にしている。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第2〜3段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-fate",
+      "text": "『Fate/stay night』の聖杯は手にした者のあらゆる願いを叶える万能の願望機で、聖杯戦争では七人のマスターと七騎のサーヴァントが最後のひとりになるまで争う。",
+      "classification": "creative",
+      "sourceIds": ["fate-sn-hf-glossary"],
+      "sourceLocation": "用語集「聖杯戦争」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hgl-richard",
+      "text": "『Fate/strange Fake』のセイバーの真名はリチャード1世で、アーサー王を敬愛する獅子心王とされる。ロジャー・オブ・ハウデンの年代記は、リチャード1世が「アーサーの剣」とされる剣をシチリア王タンクレードに贈ったと記す。",
+      "classification": "fact",
+      "sourceIds": ["fate-strange-fake-official", "hoveden-annals"],
+      "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」／hoveden-annals: Riley 英訳第2巻 p.194（1191年）",
+      "verificationStatus": "verified"
+    }
+  ],
+  "figureIds": ["arthur", "lancelot", "richard-i"],
+  "mythologyIds": ["arthurian"],
+  "storyIds": [],
+  "workIds": ["fate-stay-night", "fate-strange-fake"],
+  "characterIds": ["fate-stay-night-holy-grail-war"],
+  "topicIds": [],
+  "sourceIds": [
+    "malory-morte-darthur",
+    "camelot-holy-grail",
+    "camelot-perceval",
+    "fate-sn-hf-glossary",
+    "fate-strange-fake-official",
+    "hoveden-annals"
+  ],
+  "relatedArticleIds": [
+    "arthurian-legend-overview",
+    "king-arthur",
+    "fate-servants-origins"
+  ]
+}

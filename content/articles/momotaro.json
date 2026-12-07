@@ -9,7 +9,7 @@
   "category": "myths",
   "tags": ["桃太郎", "鬼", "昔話", "古事記", "芥川龍之介", "桃源暗鬼"],
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "status": "published",
   "featured": false,
   "body": [
@@ -112,6 +112,11 @@
       "type": "paragraph",
       "text": "桃太郎が退治する鬼について、「おに」という言葉の語源には諸説あります。「隠（おぬ）」が転じたもので、もとは姿の見えない、この世ならざるものを意味したという説が知られる一方、中国から伝わった疫病の神「瘟（おん）」の字音に由来するという説も論じられています。どちらかに確定しているわけではありません。",
       "claimIds": ["mt-oni-name"]
+    },
+    {
+      "type": "paragraph",
+      "text": "岡山（古代の吉備国）には、吉備津彦命が鬼ノ城の鬼・温羅を退治したという伝説があり、一説に桃太郎の原型とされています。伝説のあらすじと、記紀に書かれた吉備津彦との違いは「[温羅伝説とは](/articles/ura-legend/)」で解説しています。",
+      "claimIds": []
     },
     {
       "type": "heading",
@@ -288,6 +293,7 @@
   "relatedArticleIds": [
     "japanese-legends-overview",
     "izanagi-and-orpheus",
-    "yamata-no-orochi"
+    "yamata-no-orochi",
+    "ura-legend"
   ]
 }

@@ -1,0 +1,110 @@
+{
+  "id": "fate-strange-fake-saber",
+  "slug": "fate-strange-fake-saber",
+  "kind": "character",
+  "name": "セイバー",
+  "reading": "せいばー",
+  "alternativeNames": ["リチャード1世", "獅子心王"],
+  "workId": "fate-strange-fake",
+  "description": {
+    "text": "スノーフィールドの聖杯戦争で召喚されたセイバー。真名はイングランド王リチャード1世で、「獅子心王」の異名をもつ。アーサー王を敬愛し、若いころにはアーサー王伝説の遺産を探して放蕩を繰り返したとされる。",
+    "claimIds": ["fsf-saber-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "richard-i",
+      "label": "リチャード1世（獅子心王）",
+      "inWork": {
+        "text": "中世ノルマンディーの君主にしてイングランド王。「獅子心王」の異名をもつ勇猛な王であると同時に、神話と歴史の境目をさまよった最後の王として「彷徨える王」の異名ももつとされる。",
+        "claimIds": ["fsf-saber-work"]
+      },
+      "inMyth": {
+        "text": "史実のリチャード1世は1189〜1199年のイングランド王。第3回十字軍でサラディンと戦い、帰国途中にオーストリアで捕らえられ、多額の身代金で解放された。1199年、シャリュ城の包囲中に受けた矢傷がもとで亡くなった。",
+        "claimIds": ["fsf-saber-hist", "fsf-saber-hist-death"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "arthur",
+      "label": "アーサー王の剣（カリブルヌス／エクスカリバー）",
+      "inWork": {
+        "text": "宝具「永久に遠き勝利の剣」は、手にした武具を擬似的にエクスカリバーとして扱う。装飾剣から木の枝まで使えるが、威力や耐久性は得物しだい。身の回りの品にエクスカリバーと名づけていた逸話が昇華されたものとされる。",
+        "claimIds": ["fsf-saber-work-np"]
+      },
+      "inMyth": {
+        "text": "ロジャー・オブ・ハウデンの年代記によれば、1191年、リチャード1世はシチリア王タンクレードに、ブリトン人が「カリブルヌス」と呼ぶアーサー王の剣を贈った。",
+        "claimIds": ["fsf-saber-hist-caliburn"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アーサー王の剣と結びつく点は、史実の記録と作品の設定で共通しています。ただし年代記に残るのは、アーサー王の剣を他国の王に「贈った」という記事です。手にした品に次々とエクスカリバーの名をつけたという逸話は、今回参照した年代記には見当たらず、作品が史実の記録を膨らませた設定として読むのが安全です。",
+      "claimIds": [
+        "fsf-saber-hist-caliburn",
+        "fsf-saber-work-np",
+        "fsf-saber-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fsf-saber-work",
+      "text": "セイバーはスノーフィールドの聖杯戦争で召喚された。真名はリチャード1世で、中世ノルマンディーの君主にしてイングランド王。『獅子心王』の異名をもつと同時に、神代の残滓を残すイングランドで神話と歴史の境目をさまよった最後の王として『彷徨える王』の異名ももつ。アーサー王を敬愛し、若いころにはアーサー王伝説の遺産を探し放蕩を繰り返していたという。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-strange-fake", "fate-strange-fake-official"],
+      "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」（紹介・真名）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsf-saber-work-np",
+      "text": "宝具「永久に遠き勝利の剣」は自身の手に持った武具をエクスカリバーとする宝具で、装飾剣から木の枝まで擬似的に宝具・エクスカリバーとして使えるが、威力や耐久性は得物に照応する。リチャード1世が食器から丸めた羊皮紙、拾った棒切れに至るまでエクスカリバーの名をつけていたという逸話が昇華されたもの。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-strange-fake", "fate-strange-fake-official"],
+      "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」（宝具）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsf-saber-hist",
+      "text": "リチャード1世は1189〜1199年に在位したイングランド王で、異名は Coeur de Lion（獅子心王）。1190年に十字軍に出発してサラディンに勝利し、1192年のヤッファ条約で戦いを終えたが、帰国途中にオーストリアで捕らえられ、銀15万マルクの身代金で1194年に解放された。",
+      "classification": "fact",
+      "sourceIds": ["royal-uk-richard-i"],
+      "sourceLocation": "「Richard I Coeur de Lion ('The Lionheart')」本文第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsf-saber-hist-death",
+      "text": "1199年、リチャード1世はシャリュ城を包囲中にクロスボウの矢で腕を射られ、負傷から12日目に亡くなった。",
+      "classification": "fact",
+      "sourceIds": ["hoveden-annals"],
+      "sourceLocation": "Riley 英訳第2巻 pp.452–454（1199年）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsf-saber-hist-caliburn",
+      "text": "1191年、リチャード1世はカターニアでシチリア王タンクレードに、ブリトン人が「カリブルヌス」と呼んだ、かつての勇敢なイングランド王アーサーの剣を贈った。",
+      "classification": "fact",
+      "sourceIds": ["hoveden-annals"],
+      "sourceLocation": "Riley 英訳第2巻 p.194（1191年）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsf-saber-cmp",
+      "text": "史実の記録はアーサー王の剣を贈ったという記事で、品々にエクスカリバーと名づけた逸話は今回参照した年代記には見当たらないため、作品の設定として扱う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "ハウデンの年代記（Riley 英訳第2巻）で確認した範囲での判断。ほかの資料に典拠がある可能性は排除しない。"
+    }
+  ],
+  "sourceIds": [
+    "work-fate-strange-fake",
+    "fate-strange-fake-official",
+    "royal-uk-richard-i",
+    "hoveden-annals"
+  ],
+  "articleIds": ["holy-grail-legend"],
+  "body": [],
+  "seoDescription": "『Fate/strange Fake』のセイバーの真名は、獅子心王と呼ばれたイングランド王リチャード1世。宝具「永久に遠き勝利の剣」の設定と、同時代の年代記に残る「アーサー王の剣」を贈った記録を比べて解説します。"
+}

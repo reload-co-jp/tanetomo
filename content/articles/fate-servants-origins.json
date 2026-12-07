@@ -18,7 +18,7 @@
     "元ネタ一覧"
   ],
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "status": "published",
   "figureIds": [],
   "storyIds": [],
@@ -49,7 +49,9 @@
     "kokura-hibun",
     "gikeiki",
     "joan-condemnation-trial",
-    "fate-apocrypha-official"
+    "fate-apocrypha-official",
+    "fate-strange-fake-official",
+    "hoveden-annals"
   ],
   "body": [
     {
@@ -368,6 +370,12 @@
       ],
       "rows": [
         [
+          "[セイバー](/characters/fate-strange-fake-saber/)",
+          "[リチャード1世](/figures/richard-i/)",
+          "中世イングランドの王（獅子心王）",
+          "ロジャー・オブ・ハウデン『年代記』"
+        ],
+        [
           "[ギルガメッシュ](/characters/fate-strange-fake-gilgamesh/)",
           "[ギルガメシュ](/figures/gilgamesh/)",
           "メソポタミアの叙事詩の英雄王",
@@ -392,11 +400,11 @@
           "アポロドロス『ビブリオテーケー（邦題『ギリシア神話』）』"
         ]
       ],
-      "claimIds": ["fsh-sf"]
+      "claimIds": ["fsh-sf", "fsh-sf-saber"]
     },
     {
       "type": "paragraph",
-      "text": "原典を詳しく解説した記事：ギルガメッシュとエルキドゥは「[ギルガメシュ叙事詩とは](/articles/gilgamesh/)」、アルケイデスは「[ヘラクレスとは](/articles/heracles/)」。",
+      "text": "原典を詳しく解説した記事：ギルガメッシュとエルキドゥは「[ギルガメシュ叙事詩とは](/articles/gilgamesh/)」、アルケイデスは「[ヘラクレスとは](/articles/heracles/)」。セイバーのリチャード1世とアーサー王の剣の関係は「[リチャード1世](/figures/richard-i/)」。",
       "claimIds": ["fsh-sf"]
     },
     {
@@ -814,6 +822,14 @@
       "text": "〔オルタ〕の復讐者という性格は史料に見られない作品独自の設定である。",
       "classification": "editorial",
       "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsh-sf-saber",
+      "text": "『Fate/strange Fake』のセイバーの真名は、獅子心王の異名をもつイングランド王リチャード1世。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-strange-fake", "fate-strange-fake-official"],
+      "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」（真名）",
       "verificationStatus": "verified"
     }
   ]

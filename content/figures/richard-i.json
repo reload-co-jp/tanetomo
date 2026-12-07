@@ -1,0 +1,157 @@
+{
+  "id": "richard-i",
+  "slug": "richard-i",
+  "name": "リチャード1世",
+  "reading": "りちゃーどいっせい",
+  "originalName": "Richard I",
+  "romanized": "Richard Coeur de Lion",
+  "alternativeNames": ["獅子心王", "リチャード獅子心王", "Coeur de Lion"],
+  "type": "historical",
+  "roles": ["イングランド王", "十字軍の指揮官"],
+  "mythologyIds": ["medieval-europe"],
+  "description": "イングランド王（在位 1189〜1199年）。「獅子心王（Coeur de Lion）」の異名で知られる。第3回十字軍でサラディンと戦い、帰国の途中にオーストリアで捕らえられた。1191年、シチリア王タンクレードに「アーサー王の剣」とされる剣を贈ったことが同時代の年代記に記録されている。『Fate/strange Fake』のセイバーの真名。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「獅子心王」リチャード1世とは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "リチャード1世は、ヘンリー2世の息子で、1189年から1199年までイングランド王の位にありました。即位の翌年の1190年に十字軍に出発し、国の統治はほかの者にまかせています。異名の「獅子心王」は、フランス語の Coeur de Lion（獅子の心）を訳したものです。",
+      "claimIds": ["rich-reign"]
+    },
+    {
+      "type": "paragraph",
+      "text": "十字軍では、アッコンの包囲戦、アルスフとヤッファの戦いでサラディンに勝利し、1192年のヤッファ条約で戦いを終えました。しかし聖地からの帰り道にオーストリアで捕らえられ、1193年には神聖ローマ皇帝ハインリヒ6世の手に渡されます。銀15万マルクという重い身代金が支払われて解放されたのは1194年のことでした。",
+      "claimIds": ["rich-crusade"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アーサー王の剣を贈った王",
+      "anchor": "caliburn"
+    },
+    {
+      "type": "paragraph",
+      "text": "リチャード1世とアーサー王伝説を結びつける記録が、同時代の年代記作者ロジャー・オブ・ハウデンの年代記にあります。1191年3月、十字軍の途中でシチリアに滞在していたリチャードは、カターニアでシチリア王タンクレードと会見しました。タンクレードが金銀や馬、絹織物などの贈り物を差し出すと、リチャードは友好のしるしの小さな指輪だけを受け取り、自分からはブリトン人が「カリブルヌス」と呼ぶ、かつての勇敢なイングランド王アーサーの剣を贈ったといいます。タンクレードはその返礼に、大きな船4隻とガレー船15隻を贈りました。",
+      "claimIds": ["rich-caliburn"]
+    },
+    {
+      "type": "paragraph",
+      "text": "年代記は、この剣がどこから来たのか、本当にアーサー王の剣だったのかを説明していません。少なくとも12世紀末のイングランド王の周辺で、「アーサー王の剣」が王の贈り物として価値をもつと考えられていたことがうかがえます。アーサー王の剣そのものについては[アーサー王伝説とは](/articles/arthurian-legend-overview/)、剣の名前の違いについては[アーサー王とは](/articles/king-arthur/)で解説しています。",
+      "claimIds": ["rich-caliburn", "rich-caliburn-note"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "シャリュの包囲と最期",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "ハウデンの年代記によれば、1199年、リモージュ子爵が自領で見つけた財宝の一部をリチャードに差し出しましたが、リチャードは全部を受け取る権利があるとしてこれを拒み、財宝が隠されていると考えた子爵のシャリュ城を包囲しました。城の周りを偵察していたとき、城から放たれたクロスボウの矢が腕に当たり、治らない傷となります。",
+      "claimIds": ["rich-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "死を覚悟したリチャードは、王国を弟ジョンに譲り、自分を射た者を呼び出して理由を問いました。射手は、王に父と2人の兄弟を殺されたと答え、どんな責め苦も受けると言いましたが、リチャードは「お前を許す」と言って解放させています。リチャードは負傷から12日目に亡くなり、遺言により心臓はルーアンに、遺体はフォントヴローの父の足もとに葬られました。年代記は、射手の名をベルトラン・ド・グルドンとしていますが、別の名を伝える記録もあります。",
+      "claimIds": ["rich-death-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『Fate/strange Fake』のセイバー",
+      "anchor": "fate"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/strange Fake』では、リチャード1世はスノーフィールドの聖杯戦争で召喚されたセイバーの真名です。公式サイトは、アーサー王を敬愛し、若いころにはアーサー王伝説の遺産を探して放蕩を重ねた王として紹介しています。宝具「永久に遠き勝利の剣」は、手にした武具をエクスカリバーとして扱う力で、食器や羊皮紙、拾った棒切れにまで「エクスカリバー」と名づけていたという逸話にもとづくと説明されています。",
+      "claimIds": ["rich-fate"]
+    },
+    {
+      "type": "paragraph",
+      "text": "同時代の年代記で確認できるのは、リチャードが「アーサー王の剣」をタンクレードに贈ったという記録です。身の回りの品に「エクスカリバー」と名づけたという話は、今回参照した年代記には見当たらず、作品の設定として読むのが安全です。詳しくは[セイバー（Fate/strange Fake）](/characters/fate-strange-fake-saber/)を参照してください。聖杯や円卓の騎士をめぐるアーサー王伝説の物語は[聖杯伝説とは](/articles/holy-grail-legend/)で解説しています。同じ「中世ヨーロッパの偉人」には、[カール大帝](/figures/charlemagne/)や[ジャンヌ・ダルク](/figures/jeanne-d-arc/)もいます。",
+      "claimIds": ["rich-caliburn", "rich-fate", "rich-fate-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "rich-reign",
+      "text": "リチャード1世はヘンリー2世の存命する最年長の息子で、1189年から1199年まで在位した。1190年に十字軍に出発し、イングランドの統治はほかの者にまかせた。異名は Coeur de Lion（獅子心王）。",
+      "classification": "fact",
+      "sourceIds": ["royal-uk-richard-i"],
+      "sourceLocation": "「Richard I Coeur de Lion ('The Lionheart')」本文第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rich-crusade",
+      "text": "リチャード1世はアッコンの包囲戦、アルスフとヤッファの戦いでサラディンに勝利し、1192年のヤッファ条約で戦いを終えた。帰国の途中オーストリアで捕らえられ、1193年に皇帝ハインリヒ6世の手に移された。銀15万マルクの身代金が支払われ、1194年に解放された。",
+      "classification": "fact",
+      "sourceIds": ["royal-uk-richard-i"],
+      "sourceLocation": "「Richard I Coeur de Lion ('The Lionheart')」本文第1段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rich-caliburn",
+      "text": "1191年3月、リチャード1世はカターニアでシチリア王タンクレードと会見した。タンクレードの多くの贈り物のうち小さな指輪だけを受け取り、ブリトン人が「カリブルヌス」と呼んだ、かつての勇敢なイングランド王アーサーの剣を贈った。タンクレードは大型船4隻とガレー船15隻を贈った。",
+      "classification": "fact",
+      "sourceIds": ["hoveden-annals"],
+      "sourceLocation": "Riley 英訳第2巻 pp.193–194（1191年）",
+      "verificationStatus": "verified",
+      "note": "英訳の該当箇所の綴りは「Calibum」（底本の文字認識による綴りの可能性がある）。原文ラテン語は Caliburnus。"
+    },
+    {
+      "id": "rich-caliburn-note",
+      "text": "年代記は剣の入手経緯や真偽を記していない。12世紀末の王の周辺で「アーサー王の剣」が贈り物として価値をもつと考えられていたことがうかがえる。",
+      "classification": "editorial",
+      "sourceIds": ["hoveden-annals"],
+      "sourceLocation": "Riley 英訳第2巻 p.194（1191年）",
+      "verificationStatus": "verified",
+      "note": "入手経緯について年代記に記述がないことは本文で確認した。後半は記述から読み取れる編集部の解釈。"
+    },
+    {
+      "id": "rich-death",
+      "text": "1199年、リモージュ子爵が見つけた財宝の一部を差し出したが、リチャード1世は全部を受け取る権利があるとして拒み、財宝が隠されていると考えたシャリュ城を包囲した。城を偵察中、城からクロスボウの矢を腕に受け、治らない傷となった。",
+      "classification": "fact",
+      "sourceIds": ["hoveden-annals", "royal-uk-richard-i"],
+      "sourceLocation": "hoveden-annals: Riley 英訳第2巻 p.452（1199年）／royal-uk-richard-i: 本文第2段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rich-death-2",
+      "text": "リチャード1世は王国を弟ジョンに遺し、自分を射たベルトラン・ド・グルドンを呼んで理由を問うた。射手は王に父と2人の兄弟を殺されたと答えたが、王は死を許して解放を命じた。王は負傷から12日目に亡くなり、心臓はルーアン、遺体はフォントヴローの父の足もとに葬られた。",
+      "classification": "fact",
+      "sourceIds": ["hoveden-annals"],
+      "sourceLocation": "Riley 英訳第2巻 pp.452–454（1199年）",
+      "verificationStatus": "verified",
+      "note": "射手の名について、Riley の注は別の記録が「ピーター・バジル」と呼ぶことを記す。王が許したのちにも射手が処刑されたと年代記は続けて記す。"
+    },
+    {
+      "id": "rich-fate",
+      "text": "『Fate/strange Fake』のセイバーの真名はリチャード1世。アーサー王を敬愛し、若いころはアーサー王伝説の遺産を探して放蕩を繰り返していたとされる。宝具「永久に遠き勝利の剣」は手にした武具をエクスカリバーとする宝具で、食器や丸めた羊皮紙、拾った棒切れにまで『エクスカリバー』の名をつけていたという逸話が昇華されたもの。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-strange-fake", "fate-strange-fake-official"],
+      "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」（真名・宝具）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "rich-fate-cmp",
+      "text": "同時代の記録で確認できるのはアーサー王の剣を贈った記事で、身の回りの品にエクスカリバーと名づけたという逸話は今回参照した年代記には見当たらない。",
+      "classification": "editorial",
+      "sourceIds": ["hoveden-annals"],
+      "verificationStatus": "verified",
+      "note": "ハウデンの年代記（Riley 英訳第2巻）の本文検索で、Arthur・Caliburn に関する記述は1191年の贈与の記事のみであることを確認した。ほかの年代記・文学作品にこの逸話の典拠がある可能性は排除できないため、断定しない。"
+    }
+  ],
+  "relatedFigureIds": ["arthur", "charlemagne", "jeanne-d-arc"],
+  "relatedStoryIds": ["richard-gives-caliburn", "death-of-richard-i"],
+  "articleIds": ["holy-grail-legend"],
+  "sourceIds": [
+    "hoveden-annals",
+    "royal-uk-richard-i",
+    "fate-strange-fake-official",
+    "work-fate-strange-fake"
+  ]
+}
