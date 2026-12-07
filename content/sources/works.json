@@ -1111,5 +1111,16 @@
     "url": "https://en.wikipedia.org/wiki/Lupin_the_Third",
     "urlLabel": "Wikipedia 英語版",
     "notes": "連載誌・連載期間、海外での題名の変更、ルブラン作品のフランスでのパブリックドメイン化についての記述の確認に使用。いずれも原資料での確認は未実施。"
+  },
+  {
+    "id": "fate-strange-fake-official",
+    "title": "TVアニメ『Fate/strange Fake』公式サイト キャラクター",
+    "author": "TYPE-MOON・アニプレックス",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月7日閲覧",
+    "url": "https://fate-strange-fake.com/character/",
+    "urlLabel": "TVアニメ『Fate/strange Fake』公式サイト",
+    "notes": "アニメの公式サイト。キャラクター「セイバー」の真名・異名・宝具の解説を確認した。"
   }
 ]

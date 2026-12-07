@@ -17,8 +17,12 @@
     "arthurian",
     "early-modern-japan"
   ],
-  "articleIds": [],
-  "sourceIds": ["work-fate-stay-night", "malory-morte-darthur"],
+  "articleIds": ["holy-grail-legend"],
+  "sourceIds": [
+    "work-fate-stay-night",
+    "malory-morte-darthur",
+    "camelot-holy-grail"
+  ],
   "highlights": [
     {
       "title": "セイバーと「選定の剣」",
@@ -50,6 +54,11 @@
       "type": "paragraph",
       "text": "「望みを満たす器を、多くの者が求めながら限られた者だけが手にする」という構図は原典と共通します。一方、魔術師とサーヴァントが殺し合って奪い合う願望機という性格は作品独自のものです。聖杯を求める側の主人公格であるセイバーの正体がアーサー王であることも、この枠組みと響き合っています（[聖杯戦争の設定](/characters/fate-stay-night-holy-grail-war/)）。",
       "claimIds": ["fsnw-grail-cmp", "fsnw-saber"]
+    },
+    {
+      "type": "paragraph",
+      "text": "伝説の聖杯は、最初から「キリストの器」だったわけではありません。聖杯の姿が中世の物語のなかでどう変わったかは「[聖杯伝説とは](/articles/holy-grail-legend/)」で解説しています。",
+      "claimIds": ["fsn-grail-history"]
     },
     {
       "type": "heading",
@@ -190,6 +199,14 @@
       "text": "第五次聖杯戦争のサーヴァントの元ネタは、ギリシャ神話の怪物・魔女・英雄、ケルトの伝承の英雄、伝説上の王、メソポタミアの叙事詩の英雄王、実在の剣術家をもとに後世に形づくられた人物像にわたる。",
       "classification": "editorial",
       "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fsn-grail-history",
+      "text": "聖杯の意味は作品ごとに異なり、クレティアン・ド・トロワら初期の作者では「ひとつの皿（un graal）」、ロベール・ド・ボロン『アリマタヤのヨセフ』ではキリストが最後の晩餐で用い、アリマタヤのヨセフがキリストの血を受けた器、ヴォルフラム・フォン・エッシェンバッハ『パルツィヴァール』では糧を与える石とされる。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
       "verificationStatus": "verified"
     }
   ]

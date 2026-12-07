@@ -192,5 +192,84 @@
     "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%97%8F",
     "urlLabel": "Wikipedia 中国語版",
     "notes": "「三蔵」が経・律・論に通じた高僧の称号であることの確認に使用。"
+  },
+  {
+    "id": "camelot-holy-grail",
+    "title": "The Holy Grail（Camelot Project）",
+    "author": "Alan Lupack",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月7日閲覧",
+    "publisher": "ロチェスター大学 ロビンズ図書館",
+    "url": "https://d.lib.rochester.edu/camelot/theme/holy-grail.html",
+    "urlLabel": "Robbins Library Digital Projects（ロチェスター大学）",
+    "notes": "ロチェスター大学ロビンズ図書館のアーサー王伝説データベース「Camelot Project」の解説。聖杯の意味がロベール・ド・ボロン以前と以後で変わること、クレティアン・ド・トロワ、ヴォルフラム・フォン・エッシェンバッハ、マロリーでの聖杯と聖杯の騎士の違いを確認した。"
+  },
+  {
+    "id": "camelot-perceval",
+    "title": "Perceval（Camelot Project）",
+    "author": "Kyle Ann Huskin",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月7日閲覧",
+    "publisher": "ロチェスター大学 ロビンズ図書館",
+    "url": "https://d.lib.rochester.edu/camelot-project/theme/perceval.html",
+    "urlLabel": "Robbins Library Digital Projects（ロチェスター大学）",
+    "notes": "Camelot Project の人物解説。ペルスヴァル（パーシヴァル）がクレティアン・ド・トロワ『聖杯の物語』（1190年頃）で初めて登場し、傷ついた漁夫王の城で聖杯の行列を目にすること、ヴォルフラム『パルツィヴァール』での扱いを確認した。"
+  },
+  {
+    "id": "royal-uk-richard-i",
+    "title": "Richard I Coeur de Lion ('The Lionheart') (r.1189-1199)",
+    "author": "英国王室",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月7日閲覧",
+    "url": "https://www.royal.uk/richard-i",
+    "urlLabel": "The Royal Family（英国王室公式サイト）",
+    "notes": "英国王室公式サイトの歴代君主の解説。リチャード1世の異名、十字軍での戦い、オーストリアでの捕縛と身代金、シャリュでの死を確認した。"
+  },
+  {
+    "id": "okayama-city-kibitsu-ura",
+    "title": "吉備津神社ー温羅伝説と犬養毅元首相ー",
+    "author": "岡山市 広報広聴課",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2024年5月1日掲載（2026年12月7日閲覧）",
+    "url": "https://www.city.okayama.jp/0000060097.html",
+    "urlLabel": "岡山市公式サイト（広報紙「歴史遊歩」）",
+    "notes": "岡山市の広報紙の記事。温羅伝説が吉備津彦による鬼神・温羅の退治の話であること、一説に吉備津彦が桃太郎、温羅が鬼のモデルとされること、吉備津神社が吉備津彦を祭神とすることを確認した。"
+  },
+  {
+    "id": "okayama-city-japan-heritage",
+    "title": "「桃太郎伝説」の生まれたまち おかやまのストーリーが日本遺産に認定されました",
+    "author": "岡山市 プロモーション・MICE推進課",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2018年5月25日掲載（2026年12月7日閲覧）",
+    "url": "https://www.city.okayama.jp/kankou/0000004627.html",
+    "urlLabel": "岡山市公式サイト",
+    "notes": "日本遺産「「桃太郎伝説」の生まれたまち おかやま ～古代吉備の遺産が誘う鬼退治の物語～」の認定（2018年5月24日、岡山市・倉敷市・総社市・赤磐市）とストーリーの概要。"
+  },
+  {
+    "id": "okayama-kanko-ura",
+    "title": "桃太郎＆温羅 知れば知るほど惹き込まれる！『温羅伝説』をめぐる旅",
+    "author": "おか旅編集部（岡山観光WEB）",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2017年7月26日掲載（2026年12月7日閲覧）",
+    "url": "https://www.okayama-kanko.jp/okatabi/72/page",
+    "urlLabel": "岡山観光WEB【公式】",
+    "notes": "岡山県の公式観光サイトの記事。鬼ノ城・吉備津神社（御釜殿と鳴釜神事）・矢喰宮・血吸川・鯉喰神社に伝わる温羅伝説の場面を確認した。伝承の紹介であり、史実の検証ではない。"
+  },
+  {
+    "id": "okayama-kodai-kinojo",
+    "title": "雄大な鬼ノ城",
+    "author": "葛原克人（岡山県古代吉備文化財センター）",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "1998年（『グラフおかやま』1998年11月号。2019年10月15日転載、2026年12月7日閲覧）",
+    "url": "https://www.pref.okayama.jp/site/kodai/632641.html",
+    "urlLabel": "岡山県古代吉備文化財センター",
+    "notes": "岡山県古代吉備文化財センターの研究員による解説。鬼ノ城が総社市の鬼城山（標高約400m）の古代山城で、長く温羅伝承の舞台とされてきたが、発掘調査で城壁（約2.8km）・城門・水門・角楼などの実態が明らかになりつつあることを確認した。"
   }
 ]

@@ -1,0 +1,79 @@
+{
+  "id": "kibitsuhiko",
+  "slug": "kibitsuhiko",
+  "name": "吉備津彦命",
+  "reading": "きびつひこのみこと",
+  "alternativeNames": ["吉備津彦", "大吉備津日子命", "比古伊佐勢理毘古命"],
+  "type": "hero",
+  "roles": ["吉備の平定者", "四道将軍", "吉備津神社の祭神"],
+  "mythologyIds": ["japanese", "japanese-legends"],
+  "description": "『古事記』では孝霊天皇の皇子・大吉備津日子命として弟とともに吉備国を平定し、『日本書紀』では崇神天皇に西道へ遣わされた四道将軍の一人。岡山の温羅伝説では鬼・温羅を退治した英雄とされ、一説に桃太郎のモデルとされる。吉備津神社に祀られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "記紀に書かれた吉備津彦",
+      "anchor": "kiki"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』では、孝霊天皇の皇子・比古伊佐勢理毘古命の別名が大吉備津日子命とされます。弟の若日子建吉備津日子命とともに、針間（播磨）の氷河之前に忌瓮を据え、針間を入口として吉備国を平定しました。大吉備津日子命は吉備の上道臣の祖とされています。",
+      "claimIds": ["kib-kojiki"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『日本書紀』では、崇神天皇10年に西道へ遣わされた将軍として現れます。大彦命・武渟川別・丹波道主命とともに各地へ派遣された、いわゆる四道将軍の一人です。崇神天皇60年には、武渟河別とともに出雲振根を討っています。",
+      "claimIds": ["kib-shoki"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "温羅伝説の英雄として",
+      "anchor": "legend"
+    },
+    {
+      "type": "paragraph",
+      "text": "岡山の温羅伝説では、吉備津彦は鬼ノ城に住む鬼・温羅を退治した英雄として語られ、一説には昔話の桃太郎のモデルとされます。吉備津彦を祭神とする吉備津神社は、温羅伝説ゆかりの神社として知られています。ただし、記紀の吉備津彦の記事には温羅や鬼退治の話は書かれていません。伝説の筋と記紀との違いは「[温羅伝説とは](/articles/ura-legend/)」で解説しています。",
+      "claimIds": ["kib-legend", "kib-absent"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kib-kojiki",
+      "text": "孝霊天皇の皇子・比古伊佐勢理毘古命は亦の名を大吉備津日子命といい、若日子建吉備津日子命とともに針間の氷河之前に忌瓮を据え、針間を道の口として吉備国を言向け和した。大吉備津日子命は吉備上道臣の祖。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』中巻 孝霊天皇段",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kib-shoki",
+      "text": "崇神天皇10年9月、大彦命を北陸、武渟川別を東海、吉備津彦を西道、丹波道主命を丹波に遣わした。崇神天皇60年、吉備津彦と武渟河別を遣わして出雲振根を誅した。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "sourceLocation": "『日本書紀』巻第五 崇神天皇10年9月条・60年7月条",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kib-legend",
+      "text": "温羅伝説は吉備津彦が鬼神・温羅を退治する話で、一説には吉備津彦が桃太郎、温羅が鬼のモデルとされる。吉備津神社は吉備津彦を祭神とする。",
+      "classification": "fact",
+      "sourceIds": ["okayama-city-kibitsu-ura"],
+      "sourceLocation": "「吉備津神社ー温羅伝説と犬養毅元首相ー」第1〜2段落",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kib-absent",
+      "text": "『古事記』孝霊天皇段と『日本書紀』崇神天皇紀の吉備津彦の記事には、温羅や鬼退治の話は書かれていない。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki", "nihon-shoki"],
+      "sourceLocation": "kojiki: 中巻 孝霊天皇段／nihon-shoki: 巻第五 崇神天皇紀",
+      "verificationStatus": "verified",
+      "note": "該当記事の本文で確認した。"
+    }
+  ],
+  "relatedFigureIds": ["ura", "momotaro"],
+  "relatedStoryIds": [],
+  "articleIds": ["ura-legend"],
+  "sourceIds": ["kojiki", "nihon-shoki", "okayama-city-kibitsu-ura"]
+}

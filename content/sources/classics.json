@@ -1244,5 +1244,17 @@
     "url": "https://www.tolkienestate.com/letters/letter-to-the-poet-w-h-auden-7-jun-1955/",
     "urlLabel": "Tolkien Estate（W. H. オーデン宛書簡 1955年6月7日の抜粋）",
     "notes": "トールキンの書簡集。書簡番号は初版の番号で示す。オーデン宛書簡（第163信）は Tolkien Estate 公式サイト掲載の抜粋で本文を確認した。エディス・ブラット宛（第1信）とミルトン・ウォルドマン宛（第131信）の該当箇所は、書簡集の原本ではなく研究書・解説での引用によって確認している。"
+  },
+  {
+    "id": "hoveden-annals",
+    "title": "ロジャー・オブ・ハウデン年代記",
+    "originalTitle": "Chronica",
+    "author": "ロジャー・オブ・ハウデン（ホウデン）",
+    "translator": "H. T. ライリー英訳（The Annals of Roger de Hoveden, 1853）",
+    "type": "primary",
+    "publishedPeriod": "12世紀末〜1201年頃",
+    "url": "https://archive.org/details/annalsofrogerdeh02hoveuoft",
+    "urlLabel": "Internet Archive（Riley 英訳 第2巻）",
+    "notes": "12世紀イングランドの聖職者ロジャー・オブ・ハウデンが書いた年代記。リチャード1世の十字軍と死を同時代の記録として伝える。箇所は Riley 英訳第2巻の年とページで示す。"
   }
 ]

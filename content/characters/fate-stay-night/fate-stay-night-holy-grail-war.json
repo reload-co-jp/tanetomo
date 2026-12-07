@@ -95,14 +95,23 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "fsn-hgw-grail-history",
+      "text": "聖杯の意味は作品ごとに異なり、クレティアン・ド・トロワら初期の作者では「ひとつの皿（un graal）」、ロベール・ド・ボロン『アリマタヤのヨセフ』ではキリストが最後の晩餐で用い、アリマタヤのヨセフがキリストの血を受けた器、ヴォルフラム・フォン・エッシェンバッハ『パルツィヴァール』では糧を与える石とされる。",
+      "classification": "scholarship",
+      "sourceIds": ["camelot-holy-grail"],
+      "sourceLocation": "Background Essay 第1段落",
+      "verificationStatus": "verified"
     }
   ],
   "sourceIds": [
     "work-fate-stay-night",
     "fate-sn-hf-glossary",
-    "malory-morte-darthur"
+    "malory-morte-darthur",
+    "camelot-holy-grail"
   ],
-  "articleIds": ["arthurian-legend-overview"],
+  "articleIds": ["arthurian-legend-overview", "holy-grail-legend"],
   "seoTitle": "聖杯戦争（Fate/stay night）の元ネタは？アーサー王伝説の聖杯",
   "seoDescription": "『Fate/stay night』の「聖杯戦争」の元ネタは、アーサー王伝説の聖杯。最後の晩餐の皿とされ、傷を癒やし清らかな騎士だけが目にした伝説の聖杯と、七人のマスターが殺し合って奪い合う作品の願望機を、公式設定とマロリーの原典から比べます。",
   "body": [
@@ -189,6 +198,11 @@
       "type": "paragraph",
       "text": "「望みを満たす器を、多くの者が求めながら限られた者だけが手にする」という構図は共通しています。一方、資格を心の清らかさで決める伝説に対し、作品では殺し合いによって奪い合う点が大きく異なります。聖杯を求めるサーヴァントのひとり[セイバー](/characters/fate-stay-night-saber/)の正体がアーサー王であることは、作品ページの「[聖杯戦争とアーサー王伝説の聖杯](/works/fate-stay-night/#holy-grail)」でも触れています。アーサー王伝説全体の流れは「[アーサー王伝説とは？](/articles/arthurian-legend-overview/)」で解説しています。",
       "claimIds": ["fsn-hgw-cmp", "fsn-hgw-cmp-table"]
+    },
+    {
+      "type": "paragraph",
+      "text": "伝説の聖杯そのものが時代とともにどう変わったか（クレティアン・ド・トロワの「ひとつの皿」、ロベール・ド・ボロンのキリストの器、ヴォルフラムの石）や、傷ついた漁夫王、ガラハッドの聖杯探索の結末は「[聖杯伝説とは](/articles/holy-grail-legend/)」で解説しています。",
+      "claimIds": ["fsn-hgw-grail-history"]
     }
   ]
 }

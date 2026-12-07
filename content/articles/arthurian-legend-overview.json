@@ -17,7 +17,7 @@
     "基礎知識"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-07",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -42,7 +42,11 @@
   "characterIds": [],
   "topicIds": [],
   "sourceIds": ["malory-morte-darthur"],
-  "relatedArticleIds": ["king-arthur", "what-is-mythology"],
+  "relatedArticleIds": [
+    "king-arthur",
+    "what-is-mythology",
+    "holy-grail-legend"
+  ],
   "body": [
     {
       "type": "heading",
@@ -149,6 +153,11 @@
         "モルガン・ル・フェイ：アーサーの異父姉。魔術に通じ、エクスカリバーの鞘を盗む"
       ],
       "claimIds": ["arl-lancelot", "arl-mordred", "arl-morgan"]
+    },
+    {
+      "type": "paragraph",
+      "text": "円卓の騎士たちが最も尊い冒険としたのが、聖なる器を求める聖杯探索です。聖杯の正体の移り変わりと、ガラハッドやパーシヴァルの探索の結末は「[聖杯伝説とは](/articles/holy-grail-legend/)」で詳しく紹介しています。",
+      "claimIds": []
     },
     {
       "type": "paragraph",
