@@ -1,6 +1,8 @@
 import { ReactNode } from "react"
+import type { Image } from "@/lib/content/schema"
 import { css, Style } from "@/lib/styles/css"
 import { color, font, radius, shadow } from "@/lib/styles/theme"
+import { Eyecatch } from "./Eyecatch"
 import { Link } from "./Link"
 import { Mascot, MascotName } from "./Mascot"
 
@@ -245,6 +247,28 @@ const tileStyles = css`
     padding-top: 8px;
     align-self: flex-start;
   }
+  /* 画像つきタイル：上部に画像を全幅で敷き、説明文は短く切る */
+  .t-tile__visual {
+    margin: -18px -18px 8px;
+  }
+  .t-tile__visual .t-eyecatch {
+    border: 0;
+    border-bottom: 2.5px solid ${color.line};
+    border-radius: 0;
+  }
+  .t-tile__visual img {
+    object-position: center 25%;
+    transition: transform 0.3s;
+  }
+  .t-tile:hover .t-tile__visual img {
+    transform: scale(1.05);
+  }
+  .t-tile--visual .t-tile__desc {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
   .t-tile--soon {
     opacity: 0.7;
     border-style: dashed;
@@ -262,6 +286,8 @@ export type Tile = {
   eyebrow?: string
   description?: string
   meta?: string
+  /** タイル上部に出す画像。image がなければ word をタイポグラフィで表示する */
+  visual?: { image?: Image; word: string; eyebrow?: string }
 }
 
 /** 人物・神話・テーマ・作品などのタイル一覧 */
@@ -271,7 +297,14 @@ export const TileList = ({ items }: { items: Tile[] }) => (
     <ul className="t-tiles">
       {items.map((item) => (
         <li key={item.href ?? item.title}>
-          <div className={`t-tile${item.href ? "" : " t-tile--soon"}`}>
+          <div
+            className={`t-tile${item.href ? "" : " t-tile--soon"}${item.visual ? " t-tile--visual" : ""}`}
+          >
+            {item.visual && (
+              <div className="t-tile__visual">
+                <Eyecatch {...item.visual} />
+              </div>
+            )}
             {item.eyebrow && (
               <span className="t-tile__eyebrow">{item.eyebrow}</span>
             )}

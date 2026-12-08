@@ -6,7 +6,11 @@ import {
   TileList,
 } from "@/components/common/PageParts"
 import { workTypes } from "@/lib/content/schema"
-import { getCharactersForWork, getWorks } from "@/lib/content/repository"
+import {
+  getCharactersForWork,
+  getWorkImage,
+  getWorks,
+} from "@/lib/content/repository"
 import { buildMetadata } from "@/lib/seo"
 import { paths } from "@/lib/site"
 
@@ -65,6 +69,11 @@ const Page = () => {
               title: `『${w.title}』`,
               eyebrow: w.author,
               description: w.description,
+              visual: {
+                image: getWorkImage(w),
+                word: w.title,
+                eyebrow: genreEn[w.type],
+              },
               meta: `元ネタ解説 ${getCharactersForWork(w).length}キャラクター`,
             }))}
           />
