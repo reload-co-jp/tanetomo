@@ -1,9 +1,18 @@
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
-import { PageHeader, TileList } from "@/components/common/PageParts"
-import { workTypes } from "@/lib/content/schema"
-import { getCharactersForWork, getWorks } from "@/lib/content/repository"
+import {
+  ChipList,
+  PageHeader,
+  Section,
+  TileList,
+} from "@/components/common/PageParts"
+import {
+  getCharactersForWork,
+  getWorkImage,
+  getWorks,
+} from "@/lib/content/repository"
 import { buildMetadata } from "@/lib/seo"
 import { paths } from "@/lib/site"
+import { genreAnchor, groupByWorkType } from "@/lib/workGenre"
 
 export const metadata = buildMetadata({
   title: "作品から探す",
@@ -13,7 +22,7 @@ export const metadata = buildMetadata({
 })
 
 const Page = () => {
-  const works = getWorks()
+  const groups = groupByWorkType(getWorks(), (w) => w)
   return (
     <>
       <Breadcrumbs items={[{ name: "作品", href: paths.works() }]} />
@@ -21,20 +30,37 @@ const Page = () => {
         eyebrow="Works"
         title="作品から探す"
         description="アニメ・漫画などの作品に登場するキャラクターや設定と、その背景にある神話・伝承を結びつけて紹介します。作品の設定と神話の内容は区別して記載しています。"
-      />
-      {works.length === 0 ? (
-        <p className="t-empty">作品ページは準備中です。</p>
-      ) : (
-        <TileList
-          items={works.map((w) => ({
-            href: paths.work(w.slug),
-            title: `『${w.title}』`,
-            eyebrow: `${workTypes[w.type]} · ${w.author}`,
-            description: w.description,
-            meta: `元ネタ解説 ${getCharactersForWork(w).length}キャラクター`,
+      >
+        <ChipList
+          label="ジャンル"
+          items={groups.map((g) => ({
+            href: genreAnchor(g.type),
+            label: g.label,
+            sub: `${g.items.length}`,
           }))}
         />
+      </PageHeader>
+      {groups.length === 0 && (
+        <p className="t-empty">作品ページは準備中です。</p>
       )}
+      {groups.map((g) => (
+        <Section key={g.type} title={g.label} en={g.en} id={`genre-${g.type}`}>
+          <TileList
+            items={g.items.map((w) => ({
+              href: paths.work(w.slug),
+              title: `『${w.title}』`,
+              eyebrow: w.author,
+              description: w.description,
+              visual: {
+                image: getWorkImage(w),
+                word: w.title,
+                eyebrow: g.en,
+              },
+              meta: `元ネタ解説 ${getCharactersForWork(w).length}キャラクター`,
+            }))}
+          />
+        </Section>
+      ))}
     </>
   )
 }

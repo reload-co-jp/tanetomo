@@ -1,6 +1,6 @@
 import type { Tile } from "@/components/common/PageParts"
 import { motifAspects, type Character } from "./content/schema"
-import { getWorksByIds } from "./content/repository"
+import { getCharacterImage, getWorksByIds } from "./content/repository"
 import { kindLabel } from "./entryKind"
 import { paths } from "./site"
 
@@ -22,3 +22,9 @@ export const characterTile = (character: Character): Tile => {
     ].join("・"),
   }
 }
+
+/** 画像つきのキャラクタータイル。画像がなければ名前をアイキャッチとして表示する */
+export const characterVisualTile = (character: Character): Tile => ({
+  ...characterTile(character),
+  visual: { image: getCharacterImage(character), word: character.name },
+})
