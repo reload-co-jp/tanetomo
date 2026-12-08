@@ -256,6 +256,10 @@ export const globalCss = css`
   .t-section:first-child {
     margin-top: 0;
   }
+  /* 入れ子のセクション（ジャンル見出し直下の作品見出しなど）は見出しに詰めて置く */
+  .t-section__head + .t-section {
+    margin-top: 0;
+  }
   .t-section__head {
     display: flex;
     align-items: flex-end;
