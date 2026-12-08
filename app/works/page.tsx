@@ -5,7 +5,6 @@ import {
   Section,
   TileList,
 } from "@/components/common/PageParts"
-import { workTypes } from "@/lib/content/schema"
 import {
   getCharactersForWork,
   getWorkImage,
@@ -13,6 +12,7 @@ import {
 } from "@/lib/content/repository"
 import { buildMetadata } from "@/lib/seo"
 import { paths } from "@/lib/site"
+import { genreAnchor, groupByWorkType } from "@/lib/workGenre"
 
 export const metadata = buildMetadata({
   title: "作品から探す",
@@ -21,21 +21,8 @@ export const metadata = buildMetadata({
   path: paths.works(),
 })
 
-const genreEn: Record<keyof typeof workTypes, string> = {
-  manga: "Manga",
-  anime: "Anime",
-  game: "Game",
-  novel: "Novel",
-  film: "Film",
-  drama: "Drama",
-}
-
 const Page = () => {
-  const works = getWorks()
-  // ジャンル（作品の主な媒体 type）ごとに分ける。並びは workTypes の定義順。
-  const groups = (Object.keys(workTypes) as (keyof typeof workTypes)[])
-    .map((type) => ({ type, works: works.filter((w) => w.type === type) }))
-    .filter((g) => g.works.length > 0)
+  const groups = groupByWorkType(getWorks(), (w) => w)
   return (
     <>
       <Breadcrumbs items={[{ name: "作品", href: paths.works() }]} />
@@ -47,9 +34,9 @@ const Page = () => {
         <ChipList
           label="ジャンル"
           items={groups.map((g) => ({
-            href: `#genre-${g.type}-title`,
-            label: workTypes[g.type],
-            sub: `${g.works.length}`,
+            href: genreAnchor(g.type),
+            label: g.label,
+            sub: `${g.items.length}`,
           }))}
         />
       </PageHeader>
@@ -57,14 +44,9 @@ const Page = () => {
         <p className="t-empty">作品ページは準備中です。</p>
       )}
       {groups.map((g) => (
-        <Section
-          key={g.type}
-          title={workTypes[g.type]}
-          en={genreEn[g.type]}
-          id={`genre-${g.type}`}
-        >
+        <Section key={g.type} title={g.label} en={g.en} id={`genre-${g.type}`}>
           <TileList
-            items={g.works.map((w) => ({
+            items={g.items.map((w) => ({
               href: paths.work(w.slug),
               title: `『${w.title}』`,
               eyebrow: w.author,
@@ -72,7 +54,7 @@ const Page = () => {
               visual: {
                 image: getWorkImage(w),
                 word: w.title,
-                eyebrow: genreEn[w.type],
+                eyebrow: g.en,
               },
               meta: `元ネタ解説 ${getCharactersForWork(w).length}キャラクター`,
             }))}
