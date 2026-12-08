@@ -2,7 +2,7 @@ import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { PageHeader, Section, TileList } from "@/components/common/PageParts"
 import { JsonLd } from "@/components/seo/JsonLd"
 import { getCharactersForWork, getWorks } from "@/lib/content/repository"
-import { characterTile } from "@/lib/characterTile"
+import { characterVisualTile } from "@/lib/characterTile"
 import { buildMetadata, itemListJsonLd } from "@/lib/seo"
 import { paths } from "@/lib/site"
 
@@ -43,7 +43,7 @@ const Page = () => {
           id={`work-${work.slug}`}
           more={{ href: paths.work(work.slug), label: "作品ページ" }}
         >
-          <TileList items={characters.map(characterTile)} />
+          <TileList items={characters.map(characterVisualTile)} />
         </Section>
       ))}
     </>
