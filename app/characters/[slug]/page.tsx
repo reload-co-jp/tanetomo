@@ -6,6 +6,7 @@ import { EvidenceText } from "@/components/character/EvidenceText"
 import { OriginSummary } from "@/components/character/OriginSummary"
 import { AdSlot } from "@/components/common/AdSlot"
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
+import { ImageFigure } from "@/components/common/ImageFigure"
 import { Link } from "@/components/common/Link"
 import { PageHeader, Section, TileList } from "@/components/common/PageParts"
 import { StoryList } from "@/components/common/StoryList"
@@ -21,6 +22,7 @@ import {
   getArticlesForCharacter,
   getCharacter,
   getCharacterImage,
+  getImage,
   getCharacters,
   getCharactersForWork,
   getCharactersWithSameMotif,
@@ -68,7 +70,7 @@ export const generateMetadata = async ({ params }: Props) => {
     title: characterTitle(character, work),
     description: characterDescription(character, work),
     path: paths.character(character.slug),
-    image: getCharacterImage(character),
+    image: getCharacterImage(character, { shareable: true }),
   })
 }
 
@@ -207,6 +209,13 @@ const styles = css`
     margin-top: 14px;
     font-size: 0.85rem;
   }
+  .t-char__visual {
+    margin-bottom: 16px;
+  }
+  .t-char__visual .t-figure img {
+    max-height: min(60vh, 480px);
+    margin-inline: 0;
+  }
   .t-compare {
     padding-left: 1.4em;
     max-width: 40em;
@@ -232,6 +241,7 @@ const Page = async ({ params }: Props) => {
   const sources = getSourcesByIds(character.sourceIds)
   const claims = character.claims
   const main = character.motifs[0]
+  const image = getImage(character.imageId)
 
   return (
     <>
@@ -242,7 +252,7 @@ const Page = async ({ params }: Props) => {
           work,
           motifFigures,
           characterDescription(character, work),
-          getCharacterImage(character)
+          getCharacterImage(character, { shareable: true })
         )}
       />
       <Breadcrumbs
@@ -280,6 +290,11 @@ const Page = async ({ params }: Props) => {
           />
 
           <Section title="作品での位置づけ" en="In the Work" id="profile">
+            {image && (
+              <div className="t-char__visual">
+                <ImageFigure image={image} caption={character.name} eager />
+              </div>
+            )}
             <p className="t-char__block">
               <EvidenceText value={character.description} claims={claims} />
             </p>

@@ -20,6 +20,9 @@ const styles = css`
     margin-top: 6px;
     line-height: 1.6;
   }
+  .t-figure figcaption a {
+    color: inherit;
+  }
 `
 
 /** 出典・ライセンス表記つきの画像 */
@@ -50,7 +53,23 @@ export const ImageFigure = ({
         </>
       )}
       {image.aiGenerated && "【AI生成画像・実在の史料ではありません】"}
-      出典：{image.credit}（{image.license}）
+      {image.quotation ? (
+        <>
+          引用元：
+          {image.sourceUrl ? (
+            <a href={image.sourceUrl} target="_blank" rel="noopener noreferrer">
+              {image.source}
+            </a>
+          ) : (
+            image.source
+          )}
+          （{image.credit}）
+        </>
+      ) : (
+        <>
+          出典：{image.credit}（{image.license}）
+        </>
+      )}
     </figcaption>
   </figure>
 )

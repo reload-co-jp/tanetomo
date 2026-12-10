@@ -27,5 +27,13 @@
       "text": "コナンの好敵手・怪盗キッドは、モーリス・ルブランが生んだ紳士怪盗アルセーヌ・ルパンになぞらえて「平成のアルセーヌ・ルパン」と呼ばれます。ホームズとルパンが対決するルブランの作品のように、探偵と怪盗の知恵比べが繰り広げられます。"
     }
   ],
-  "imageIds": ["paget-holmes-moriarty-reichenbach"]
+  "imageIds": [
+    "official-work-detective-conan",
+    "paget-holmes-moriarty-reichenbach"
+  ],
+  "officialImage": {
+    "pageUrl": "https://www.ytv.co.jp/conan/",
+    "label": "読売テレビ『名探偵コナン』公式サイト",
+    "copyright": "©青山剛昌／小学館・読売テレビ・TMS 1996"
+  }
 }

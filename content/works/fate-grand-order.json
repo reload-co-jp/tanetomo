@@ -39,5 +39,12 @@
       "text": "ランサーの武蔵坊弁慶の正体は、源義経の家臣・常陸坊海尊です。伝説では、海尊は衣川の戦いのとき外出していて主君の最期に居合わせず、その後、不老不死となって各地で義経の物語を語り伝えたとされます。この伝承が、弁慶を名乗る彼の複雑な心情のもとになっています。"
     }
   ],
-  "imageIds": ["layard-chaos-monster-sun-god"]
+  "imageIds": [
+    "official-work-fate-grand-order",
+    "layard-chaos-monster-sun-god"
+  ],
+  "officialImage": {
+    "pageUrl": "https://www.fate-go.jp/",
+    "copyright": "©TYPE-MOON / FGO PROJECT"
+  }
 }

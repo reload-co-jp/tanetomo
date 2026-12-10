@@ -23,5 +23,9 @@
       "text": "ヒンドゥー教のシヴァは三つの目をもつ男神で、氷とは直接の関係がありません。シリーズのシヴァは、初期の作品から氷をつかさどる女性の姿の召喚獣として描かれており、本作でもヒロインのジルが宿す力となっています。"
     }
   ],
-  "imageIds": ["arbo-asgardsreien"]
+  "imageIds": ["official-work-final-fantasy-xvi", "arbo-asgardsreien"],
+  "officialImage": {
+    "pageUrl": "https://jp.finalfantasyxvi.com/",
+    "copyright": "© SQUARE ENIX"
+  }
 }

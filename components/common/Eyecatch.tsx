@@ -128,6 +128,22 @@ const styles = css`
       font-size: 1.5rem;
     }
   }
+  /* 引用画像は一覧のカードでも著作権表記を画像の上に重ねて表示する */
+  .t-eyecatch__copyright {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    max-width: 100%;
+    padding: 2px 6px;
+    font-size: 0.65rem;
+    line-height: 1.4;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.55);
+    border-top-left-radius: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   .t-eyecatch__credit {
     font-size: 0.75rem;
     color: ${color.muted};
@@ -163,14 +179,19 @@ export const Eyecatch = ({
       }
     >
       {image ? (
-        <img
-          src={assetPath(image.src)}
-          alt={image.alt}
-          width={image.width}
-          height={image.height}
-          loading={priority ? "eager" : "lazy"}
-          decoding="async"
-        />
+        <>
+          <img
+            src={assetPath(image.src)}
+            alt={image.alt}
+            width={image.width}
+            height={image.height}
+            loading={priority ? "eager" : "lazy"}
+            decoding="async"
+          />
+          {image.quotation && variant === "card" && (
+            <small className="t-eyecatch__copyright">{image.credit}</small>
+          )}
+        </>
       ) : (
         <div className="t-eyecatch__type" aria-hidden="true">
           {eyebrow && <span className="t-eyecatch__eyebrow">{eyebrow}</span>}
@@ -182,7 +203,9 @@ export const Eyecatch = ({
     {image && variant === "hero" && (
       <figcaption className="t-eyecatch__credit">
         {image.aiGenerated && "【AI生成画像・実在の史料ではありません】"}
-        {image.credit}（{image.license}）
+        {image.quotation
+          ? `引用元：${image.source}（${image.credit}）`
+          : `${image.credit}（${image.license}）`}
       </figcaption>
     )}
   </figure>

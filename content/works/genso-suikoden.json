@@ -23,5 +23,10 @@
       "text": "仲間の名前が刻まれる石版は、『水滸伝』で百八人がそろったとき、天から降ってきた石碣に好漢たちの名が刻まれていたという場面を思わせる設定です。"
     }
   ],
-  "imageIds": ["kuniyoshi-suikoden-zhang-shun"]
+  "imageIds": ["official-work-genso-suikoden", "kuniyoshi-suikoden-zhang-shun"],
+  "officialImage": {
+    "pageUrl": "https://www.konami.com/games/suikoden/ja/",
+    "label": "幻想水滸伝 公式ポータルサイト（KONAMI）",
+    "copyright": "©Konami Digital Entertainment"
+  }
 }

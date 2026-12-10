@@ -27,5 +27,9 @@
       "text": "北欧神話の『ヒュンドラの歌』では、美と愛の女神フレイヤが、人間の若者オッタルを熱心に守護します。フレイヤが乗る猪ヒルディスヴィーニは、オッタルが姿を変えたものとも解釈されています。本作でオッタルがフレイヤの忠実な右腕として描かれるのは、この神話を踏まえた設定です。"
     }
   ],
-  "imageIds": ["velazquez-forge-of-vulcan"]
+  "imageIds": ["official-work-danmachi", "velazquez-forge-of-vulcan"],
+  "officialImage": {
+    "pageUrl": "https://danmachi.com/",
+    "label": "「ダンまち」シリーズポータルサイト"
+  }
 }

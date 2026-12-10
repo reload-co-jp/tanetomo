@@ -27,5 +27,10 @@
       "text": "神話のトールは、槌ミョルニルで巨人たちを打ち倒す、神々の最強の守り手です。ラグナロクでは宿敵である世界蛇ヨルムンガンドと相討ちになると予言されています。本作のトールが背負う重い運命と父への複雑な思いにも注目です。"
     }
   ],
-  "imageIds": ["doepler-ragnarok"]
+  "imageIds": ["official-work-god-of-war-ragnarok", "doepler-ragnarok"],
+  "officialImage": {
+    "pageUrl": "https://www.playstation.com/ja-jp/games/god-of-war-ragnarok/",
+    "label": "PlayStation公式サイト『ゴッド・オブ・ウォー ラグナロク』",
+    "copyright": "©Sony Interactive Entertainment LLC."
+  }
 }

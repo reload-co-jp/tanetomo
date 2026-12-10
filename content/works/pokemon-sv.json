@@ -27,5 +27,9 @@
       "text": "芥川龍之介は短編『桃太郎』（1924年）で、平和に暮らす鬼ヶ島に攻め込む侵略者として桃太郎を描きました。「英雄」と「鬼」の立場が入れ替わる「碧の仮面」の物語も、昔話を別の視点から語り直す、こうした試みの系譜に連なっています。"
     }
   ],
-  "imageIds": []
+  "imageIds": ["official-work-pokemon-sv"],
+  "officialImage": {
+    "pageUrl": "https://www.pokemon.co.jp/ex/sv/ja/",
+    "copyright": "©2022 Pokémon. ©1995-2022 Nintendo/Creatures Inc. /GAME FREAK inc."
+  }
 }

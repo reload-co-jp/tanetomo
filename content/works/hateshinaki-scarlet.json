@@ -27,5 +27,13 @@
       "text": "死者たちがさまよいながら「見果てぬ場所」を目指す死者の国は、ダンテの『神曲』煉獄篇から着想を得ています。煉獄篇では、罪を悔いた魂たちが、天国へ近づくために山を登りながら、自らの罪を清めていきます。"
     }
   ],
-  "imageIds": ["delacroix-hamlet-ghost-terrace", "dore-purgatorio"]
+  "imageIds": [
+    "official-work-hateshinaki-scarlet",
+    "delacroix-hamlet-ghost-terrace",
+    "dore-purgatorio"
+  ],
+  "officialImage": {
+    "pageUrl": "https://scarlet-movie.jp/",
+    "copyright": "©2025 スタジオ地図"
+  }
 }

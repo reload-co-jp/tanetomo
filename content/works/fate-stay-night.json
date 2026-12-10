@@ -37,7 +37,12 @@
       "text": "ライダーの正体は、見た者を石にする怪物メドゥーサ。神話では、英雄ペルセウスがメドゥーサの首を切り落としたとき、天馬ペガサスが生まれたと語られます（ヘシオドス『神統記』）。原典でメデューサ自身が天馬に乗る場面はなく、ライダーが天馬を駆るのは、この母子の関係を結びつけた作品の設定です。"
     }
   ],
-  "imageIds": ["rossetti-sanct-grael"],
+  "imageIds": ["official-work-fate-stay-night", "rossetti-sanct-grael"],
+  "officialImage": {
+    "pageUrl": "https://www.fate-sn.com/",
+    "label": "劇場版「Fate/stay night [Heaven's Feel]」公式サイト",
+    "copyright": "©TYPE-MOON・ufotable・FSNPC"
+  },
   "body": [
     {
       "type": "heading",

@@ -27,5 +27,13 @@
       "text": "仮想世界の名前「ツクヨミ」は、日本神話で月を司る神・月読命（ツクヨミ）を思わせます。月から来た少女が活躍する舞台に月の神の名がつけられているのは、『竹取物語』と日本神話の両方を意識したネーミングといえるでしょう。"
     }
   ],
-  "imageIds": ["taketori-discovery-kaguya", "taketori-monogatari-tosa-1"]
+  "imageIds": [
+    "official-work-cho-kaguya-hime",
+    "taketori-discovery-kaguya",
+    "taketori-monogatari-tosa-1"
+  ],
+  "officialImage": {
+    "pageUrl": "https://www.cho-kaguyahime.com/",
+    "copyright": "©コロリド・ツインエンジンパートナーズ"
+  }
 }

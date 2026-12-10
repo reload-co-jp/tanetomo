@@ -27,5 +27,10 @@
       "text": "ルコアの本名ケツァルコアトルは、アステカの「羽毛の蛇」の神です。神話では、宿敵テスカトリポカにだまされて酒を飲み、酔って過ちを犯したことを恥じて、国を去ったと語られます。作中のルコアが「元神」とされているのも、この神話を踏まえた設定です。"
     }
   ],
-  "imageIds": ["rackham-sigurd-fafnir"]
+  "imageIds": ["official-work-maidragon", "rackham-sigurd-fafnir"],
+  "officialImage": {
+    "pageUrl": "https://maidragon.jp/",
+    "label": "「小林さんちのメイドラゴン」アニメポータルサイト",
+    "copyright": "©クール教信者・双葉社／ドラゴン生活向上委員会"
+  }
 }

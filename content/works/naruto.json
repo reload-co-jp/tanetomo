@@ -27,5 +27,10 @@
       "text": "伝説の三忍、自来也（ガマ）、綱手（ナメクジ）、大蛇丸（ヘビ）は、江戸時代の読本『児雷也豪傑譚』がもとになっています。原作では、ガマの妖術を使う児雷也、ナメクジの術を使う綱手、大蛇丸の三者が、互いに得意と苦手の関係にある「三すくみ」として描かれました。"
     }
   ],
-  "imageIds": ["kunisada-iwato-kagura"]
+  "imageIds": ["official-work-naruto", "kunisada-iwato-kagura"],
+  "officialImage": {
+    "pageUrl": "https://naruto-official.com/",
+    "label": "NARUTO OFFICIAL SITE",
+    "copyright": "©岸本斉史 スコット／集英社"
+  }
 }

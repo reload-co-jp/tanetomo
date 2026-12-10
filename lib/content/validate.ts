@@ -705,7 +705,25 @@ export const validateContent = (
   for (const image of data.images) {
     if (options.fileExists && !options.fileExists(image.src))
       error(image.__file, `画像ファイルが存在しません: public${image.src}`)
+    if (image.quotation && !image.sourceUrl)
+      error(
+        image.__file,
+        "引用画像（quotation）には引用元の sourceUrl が必要です"
+      )
   }
+
+  // --- 公式画像の取得元が登録済みで、まだ取得していないもの ----------------------
+  const officialPending = [
+    ...data.works.filter(
+      (w) => w.officialImage && !w.imageIds.includes(`official-work-${w.slug}`)
+    ),
+    ...data.characters.filter((c) => c.officialImage && !c.imageId),
+  ]
+  for (const entry of officialPending)
+    info(
+      entry.__file,
+      "officialImage の画像が未取得です（pnpm images:official で取得）"
+    )
 
   // --- Wikipedia 経由で確認した作品設定など（ファイル単位でまとめて警告） ------
   for (const [file, n] of wikipediaCreative)

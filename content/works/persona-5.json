@@ -33,7 +33,12 @@
       "text": "モルガナのペルソナ「ゾロ」は、ジョンストン・マッカレーが1919年に発表した小説『カピストラーノの疫病神』の主人公です。スペイン統治下のカリフォルニアで、ふだんは軟弱な貴族を装いながら、黒い仮面とマントの剣士として圧政者と戦います。正体を隠して悪を裁く姿は、怪盗団そのものです。"
     }
   ],
-  "imageIds": ["zorro-curse-of-capistrano"],
+  "imageIds": ["official-work-persona-5", "zorro-curse-of-capistrano"],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
   "claims": [
     {
       "id": "p5w-personas",

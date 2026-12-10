@@ -46,7 +46,12 @@
       "text": "雷神トール対呂布、ゼウス対人類の祖アダム、ポセイドン対佐々木小次郎、ハデス対始皇帝など、本作の対戦カードは、時代も文化圏も異なる神と人の組み合わせが魅力です。それぞれの神話や歴史の逸話が、戦いの技や過去の回想として巧みに織り込まれています。"
     }
   ],
-  "imageIds": ["arbo-asgardsreien"],
+  "imageIds": ["official-work-record-of-ragnarok", "arbo-asgardsreien"],
+  "officialImage": {
+    "pageUrl": "https://ragnarok-official.com/",
+    "label": "アニメ『終末のワルキューレ』公式サイト",
+    "copyright": "©アジチカ・梅村真也・フクイタクミ／コアミックス"
+  },
   "body": [
     {
       "type": "heading",

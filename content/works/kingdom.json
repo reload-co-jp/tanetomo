@@ -27,5 +27,10 @@
       "text": "物語の序盤で描かれる成蟜の反乱は、『史記』にも記されています。ただし『史記』では、成蟜は趙を攻める軍を率いていた際に反乱を起こし、敗れて死んだとされ、作中の王宮での政変とは事情が異なります。史実と物語の違いを比べるのも楽しみの一つです。"
     }
   ],
-  "imageIds": ["terracotta-army"]
+  "imageIds": ["official-work-kingdom", "terracotta-army"],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/",
+    "label": "TVアニメ「キングダム」公式サイト",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  }
 }

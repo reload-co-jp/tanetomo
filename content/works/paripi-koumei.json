@@ -27,5 +27,13 @@
       "text": "敵の矢を集める「草船借箭」や、偽りの降伏で敵をあざむく「苦肉の計」、空っぽの城で敵を引き返させる「空城の計」など、『三国志演義』で知られる名高い計略が、作中ではライブやSNSでの戦略に姿を変えて登場します。原典を知っていると、孔明の作戦の意図がよりよくわかります。"
     }
   ],
-  "imageIds": ["yoshitoshi-gentoku-visits-komei"]
+  "imageIds": [
+    "official-work-paripi-koumei",
+    "yoshitoshi-gentoku-visits-komei"
+  ],
+  "officialImage": {
+    "pageUrl": "https://paripikoumei-anime.com/",
+    "label": "アニメ「パリピ孔明」公式サイト",
+    "copyright": "©四葉夕卜・小川亮・講談社／「パリピ孔明」製作委員会"
+  }
 }

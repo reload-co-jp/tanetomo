@@ -262,6 +262,26 @@ export const storySchema = z.object({
 export type Story = z.infer<typeof storySchema>
 
 // ---------------------------------------------------------------------------
+// 公式画像（作品・キャラクターの公式サイトから取得する引用画像）
+// ---------------------------------------------------------------------------
+
+/**
+ * 公式サイトの画像の取得元（pnpm images:official で取得して content/images に登録する）。
+ * imageUrl を省略すると pageUrl の og:image を使う
+ */
+export const officialImageSchema = z.object({
+  /** 画像を掲載している公式ページ（出典として表示する） */
+  pageUrl: z.url(),
+  /** 画像そのものの URL（省略時は pageUrl の og:image） */
+  imageUrl: z.url().optional(),
+  /** 引用元として表示するページ名（省略時は「『作品名』公式サイト」） */
+  label: z.string().min(1).optional(),
+  /** 著作権表記（例: ©TYPE-MOON・ufotable・FSNPC）。省略時は作品の author */
+  copyright: z.string().min(1).optional(),
+})
+export type OfficialImage = z.infer<typeof officialImageSchema>
+
+// ---------------------------------------------------------------------------
 // 作品
 // ---------------------------------------------------------------------------
 
@@ -296,6 +316,8 @@ export const workSchema = z.object({
     .default([]),
   /** 作品ページに掲載する画像（キャラクター・元ネタ人物の画像も自動で掲載する） */
   imageIds: ids,
+  /** 公式サイトのキービジュアルの取得元（pnpm images:official で imageIds の先頭に登録） */
+  officialImage: officialImageSchema.optional(),
   /** 検索結果に出す title（省略時は「『作品名』キャラクターの元ネタ一覧｜…」） */
   seoTitle: z.string().min(1).optional(),
   /** meta description（省略時は登場キャラクター名から自動生成） */
@@ -393,6 +415,8 @@ export const characterSchema = z.object({
   /** 詳しく解説する記事（記事側の characterIds からも自動で関連付く） */
   articleIds: ids,
   imageId: id.optional(),
+  /** 公式サイトのキャラクター画像の取得元（pnpm images:official で imageId に登録） */
+  officialImage: officialImageSchema.optional(),
   /** 検索結果に出す title（省略時は「〇〇（作品）の元ネタは？…」） */
   seoTitle: z.string().min(1).optional(),
   /** meta description（省略時は元ネタの人物名と紹介文から自動生成） */
@@ -523,6 +547,11 @@ export const imageSchema = z.object({
   credit: z.string().min(1),
   /** AI生成画像の場合 true（実在の史料と誤認されないよう表示する） */
   aiGenerated: z.boolean().default(false),
+  /**
+   * 著作権のある画像を引用として掲載する場合 true（公式サイトのキービジュアルなど）。
+   * 出所を「引用元」として表示し、OGP・構造化データの画像には使わない
+   */
+  quotation: z.boolean().default(false),
 })
 export type Image = z.infer<typeof imageSchema>
 

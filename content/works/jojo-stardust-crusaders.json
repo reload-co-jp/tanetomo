@@ -27,5 +27,13 @@
       "text": "DIOの館を守るハヤブサ、ペット・ショップのスタンドは、ハヤブサの頭をもつ天空の神ホルス。ボインゴの予言の漫画を描くスタンドは、文字と知恵、記録を司る神トトです。どちらも、神話の神の姿や役割が能力にうまく生かされています。"
     }
   ],
-  "imageIds": ["wellcome-anubis-weighing-heart"]
+  "imageIds": [
+    "official-work-jojo-stardust-crusaders",
+    "wellcome-anubis-weighing-heart"
+  ],
+  "officialImage": {
+    "pageUrl": "https://jojo-portal.com/",
+    "label": "「ジョジョの奇妙な冒険」公式ポータルサイト",
+    "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社"
+  }
 }
