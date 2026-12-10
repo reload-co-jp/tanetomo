@@ -271,5 +271,27 @@
     "url": "https://www.pref.okayama.jp/site/kodai/632641.html",
     "urlLabel": "岡山県古代吉備文化財センター",
     "notes": "岡山県古代吉備文化財センターの研究員による解説。鬼ノ城が総社市の鬼城山（標高約400m）の古代山城で、長く温羅伝承の舞台とされてきたが、発掘調査で城壁（約2.8km）・城門・水門・角楼などの実態が明らかになりつつあることを確認した。"
+  },
+  {
+    "id": "wikipedia-ja-kusuriya",
+    "title": "薬屋のひとりごと（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月10日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、上級妃（四夫人）の宮と位、壬氏・楼蘭妃・白娘々などの登場人物の設定の確認に使用。原作・公式資料での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-kusuriya-anime",
+    "title": "薬屋のひとりごと (アニメ)（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月10日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E8%96%AC%E5%B1%8B%E3%81%AE%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "テレビアニメの放送期間・アニメーション制作・各話サブタイトル（第3期第50話「火鼠の皮衣」、第53話「白蛇仙女」など）の確認に使用。",
+    "reliability": "general"
   }
 ]

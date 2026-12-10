@@ -1,0 +1,68 @@
+{
+  "id": "kusuriya-no-hitorigoto-jinshi",
+  "slug": "kusuriya-no-hitorigoto-jinshi",
+  "name": "壬氏",
+  "reading": "ジンシ",
+  "alternativeNames": [],
+  "workId": "kusuriya-no-hitorigoto",
+  "originNoun": "中国史",
+  "seoTitle": "壬氏（薬屋のひとりごと）の元ネタは？中国の宮廷に仕えた宦官",
+  "seoDescription": "『薬屋のひとりごと』の壬氏が装う「宦官」とは何か。後宮の管理を担当する美形の宦官という設定を、『後漢書』宦者列伝や唐の後宮制度の記述と比べながら、史実の宦官と作品独自の設定の違いを解説します。",
+  "description": {
+    "text": "後宮の管理を担当する美形の宦官。天女のような微笑みをもつと称され、猫猫の才能に目をつけて後宮の事件の解決を手伝わせる。その正体は、現皇帝の弟とされる人物。",
+    "claimIds": ["kh-js-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "label": "宦官",
+      "inWork": {
+        "text": "宦官として後宮を管理し、妃たちのいる後宮に出入りする。",
+        "claimIds": ["kh-js-work"]
+      },
+      "inMyth": {
+        "text": "『後漢書』宦者列伝の序は、宦官が古くから王朝に仕え、門の守りや後宮の女性たちの取り締まりにあたったことを述べ、後漢の中興のはじめには宦官をすべて去勢者から採るようになったと記す。",
+        "claimIds": ["kh-js-eunuch"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の宦官は、去勢されているからこそ後宮に出入りを許された官人だった。作中の壬氏は宦官として後宮を管理するが、実は皇族という別の顔をもつ。宦官という身分が「後宮に入れる男性」の仮の姿として使われている点が、作品独自の工夫といえる。",
+      "claimIds": ["kh-js-eunuch", "kh-js-work", "kh-js-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kh-js-work",
+      "text": "壬氏は後宮の管理を担当する美形の宦官で、「天女の微笑み」などと形容される。その正体は現皇帝の弟とされる人物である。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「壬氏」「華瑞月」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-js-eunuch",
+      "text": "『後漢書』宦者列伝の序は、宦官が古くから王朝に仕えていたこと、閽者が中門の禁を守り、寺人が後宮の女性の戒めをつかさどったことを述べ、後漢の中興のはじめには宦官をすべて去勢者（閹人）から採るようになったと記す。",
+      "classification": "fact",
+      "sourceIds": ["hou-hanshu"],
+      "sourceLocation": "『後漢書』巻78 宦者列伝・序（「閽者守中門之禁，寺人掌女宮之戒」「中興之初，宦官悉用閹人」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合（同ページは簡体字が混じる版面）。"
+    },
+    {
+      "id": "kh-js-cmp",
+      "text": "作品は、去勢者として後宮に出入りできる宦官という身分を、皇族である壬氏の仮の姿として用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kusuriya-no-hitorigoto",
+    "wikipedia-ja-kusuriya",
+    "hou-hanshu"
+  ],
+  "articleIds": []
+}

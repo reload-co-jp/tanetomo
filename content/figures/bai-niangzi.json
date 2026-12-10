@@ -1,0 +1,73 @@
+{
+  "id": "bai-niangzi",
+  "slug": "bai-niangzi",
+  "name": "白娘子",
+  "reading": "はくじょうし",
+  "originalName": "白娘子",
+  "romanized": "Bai Niangzi",
+  "alternativeNames": ["白素貞", "白蛇", "白娘娘"],
+  "type": "fictional",
+  "roles": ["白蛇の精", "白蛇伝のヒロイン"],
+  "mythologyIds": ["chinese"],
+  "description": "中国の白蛇伝説のヒロイン。明末の短編小説『警世通言』巻28「白娘子永鎮雷峰塔」では、美しい女性に化けた白蛇の精で、杭州の青年・許宣と結ばれるが、金山寺の法海禅師に正体を暴かれ、西湖のほとりの雷峰塔の下に封じられる。日本では上田秋成『雨月物語』の「蛇性の婬」に翻案された。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「白娘子永鎮雷峰塔」のあらすじ"
+    },
+    {
+      "type": "paragraph",
+      "text": "舞台は南宋の紹興年間の杭州。薬屋で働く青年・許宣は、西湖で雨宿りをしていた白い服の美女・白娘子と、その侍女の青青に出会い、やがて夫婦になります。ところが白娘子の周りでは不思議な事件が続き、ある夜、許宣の義兄は、白娘子の部屋に吊り桶ほどもある太い白蛇がとぐろを巻き、目を灯火のように光らせているのを見てしまいます。",
+      "claimIds": ["fg-bai-niangzi-snake"]
+    },
+    {
+      "type": "paragraph",
+      "text": "最後に白娘子は、金山寺の法海禅師に問いただされて正体を現し、三尺ほどの白蛇の姿に戻ります。侍女の青青も、西湖の橋の下の淵で千年の気を得た青魚の精でした。禅師は二匹を鉢盂（托鉢の鉢）に入れて封じ、雷峰寺の前に置いて石を積み、塔を築きました。禅師は「西湖の水が涸れ、雷峰塔が倒れるとき、白蛇は世に出る」という偈を残しています。",
+      "claimIds": ["fg-bai-niangzi-leifeng"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "日本への伝わり——「蛇性の婬」"
+    },
+    {
+      "type": "paragraph",
+      "text": "上田秋成の『雨月物語』（1776年刊）の「蛇性の婬」は、この話を紀伊国に移した翻案です。若者・豊雄に言い寄る美女・真女児（まなご）の正体は大蛇で、道成寺の法海和尚が芥子の香のしみた袈裟をかぶせて捕らえ、鉄鉢に封じて寺の庭に埋めました。和尚の名「法海」も原話と同じです。",
+      "claimIds": ["fg-bai-niangzi-ugetsu"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-bai-niangzi-snake",
+      "text": "『警世通言』巻28「白娘子永鎮雷峰塔」は、南宋の高宗の紹興年間の杭州を舞台とする。許宣の義兄・李募事は、白娘子の部屋に吊り桶ほどの太さの大きな白蛇がとぐろを巻き、両目が灯火のように金色に光っているのを見た。",
+      "classification": "fact",
+      "sourceIds": ["jingshi-tongyan"],
+      "sourceLocation": "『警世通言』巻28「白娘子永鎮雷峰塔」（「話說宋高宗南渡，紹興年間」「只見房中蟠著一條吊桶來粗大白蛇，兩眼一似燈盞，放出金光來」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。白蛇を目撃した場面は、本文では「員外」（李克用）が見る場面と、李募事が許宣に「親眼看見他是一條大白蛇」と語る場面の二つがある。"
+    },
+    {
+      "id": "fg-bai-niangzi-leifeng",
+      "text": "法海禅師に問われた白娘子は、青青は西湖の第三橋の下の淵で千年の気を得た青魚だと答えた。禅師は青魚と白蛇を現形させ、白娘子は三尺ほどの白蛇の姿に戻った。禅師は二匹を鉢盂に入れて封じ、雷峰寺の前に置いて塔を築かせ、「西湖水乾，江湖不起，雷峰塔倒，白蛇出世」の偈を残した。",
+      "classification": "fact",
+      "sourceIds": ["jingshi-tongyan"],
+      "sourceLocation": "『警世通言』巻28「白娘子永鎮雷峰塔」末尾",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "fg-bai-niangzi-ugetsu",
+      "text": "『雨月物語』「蛇性の婬」では、紀伊国の大宅の豊雄に、真女児（まなご）と名乗る女が言い寄る。その正体は蛇で、道成寺の法海和尚が芥子の香のしみた袈裟で捕らえて鉄鉢に納め、袈裟で封じて寺の庭に埋め、今も蛇が塚があるという。校注者の鵜月洋は、注で『警世通言』「白娘子永鎮雷峰塔」の対応箇所を多数挙げている。",
+      "classification": "fact",
+      "sourceIds": ["ugetsu-monogatari"],
+      "sourceLocation": "『雨月物語』巻四「蛇性の婬」末尾／鵜月洋校注の注（一七一・二二八・三九一など）",
+      "verificationStatus": "verified",
+      "note": "青空文庫の校注本の本文と注で照合。"
+    }
+  ],
+  "relatedFigureIds": ["daji"],
+  "relatedStoryIds": ["white-snake-leifeng-pagoda"],
+  "articleIds": [],
+  "sourceIds": ["jingshi-tongyan", "ugetsu-monogatari"]
+}
