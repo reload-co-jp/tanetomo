@@ -1,0 +1,81 @@
+{
+  "id": "yasei-no-lastboss-leon",
+  "slug": "yasei-no-lastboss-leon",
+  "name": "レオン",
+  "reading": "れおん",
+  "alternativeNames": [],
+  "workId": "yasei-no-lastboss",
+  "seoTitle": "レオン（野生のラスボスが現れた！）の元ネタは？ネメアの獅子",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のレオンの元ネタは、ヘラクレスに倒された不死身の怪物ネメアの獅子。十二星天最強の獅子王という作品の設定と、『ビブリオテーケー』が語る獅子座の由来の怪物を比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で「獅子」の座を与えられた獅子王。十二星天最強の魔物で、本性を現すと巨大な「ネメアの獅子」となる。ルファスに敗れて臣下となったが、封印後に契約を破棄して野生に戻った。",
+    "claimIds": ["lb-leon-work", "lb-leon-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "heracles",
+      "label": "ネメアの獅子",
+      "inWork": {
+        "text": "本性を現すと全長150メートルを超える「ネメアの獅子」となる、十二星天最強の魔物。",
+        "claimIds": ["lb-leon-work"]
+      },
+      "inMyth": {
+        "text": "ネメアの獅子はテュポンの子で、傷つけることのできない獣。ヘラクレスの最初の功業の相手となり、洞穴に追いこまれて首を絞められ倒された。",
+        "claimIds": ["lb-myth-lion"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のネメアの獅子はどんな武器も通さない不死身の怪物で、作中のレオンが「十二星天最強」とされるのと重なる。ただし原典の獅子はヘラクレスに倒されて皮をはがれる側で、作品では覇王に敗れたのちも誇り高く、再戦を望む強者として描かれている。",
+      "claimIds": ["lb-myth-lion", "lb-leon-work", "lb-leon-cmp"]
+    },
+    {
+      "text": "獅子座は、ヘラクレスに倒されたネメアの獅子が星になったものとして語られることが多い。作品は星座の名と神話の怪物の名を一人のキャラクターに重ねている。",
+      "claimIds": ["lb-leon-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-leon-work",
+      "text": "レオンは「獅子」の座を与えられた獅子王で、十二星天最強の存在。かつて四強に数えられた魔物で、ルファスに敗れて軍門に下ったが、忠誠心は薄く、ルファスが封印された際に契約を破棄した。本性を現すと全長150メートルを超える「ネメアの獅子」となる。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「レオン」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。「獅子」の称号はコミックナタリーの記事でも確認。"
+    },
+    {
+      "id": "lb-leon-s2",
+      "text": "テレビアニメ第2期の追加キャストとして、「獅子」の称号を持つレオン役に大塚明夫が決定した。",
+      "classification": "creative",
+      "sourceIds": ["natalie-lastboss-s2-pv2"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年9月11日の記事"
+    },
+    {
+      "id": "lb-myth-lion",
+      "text": "エウリュステウスがヘラクレスに最初に命じた仕事は、ネメアの獅子の皮を持ち帰ることだった。この獅子はテュポンの子で、傷つけることのできない獣だった。ヘラクレスは矢が効かないと知ると棍棒で追い、二つの口をもつ洞穴に追いこんで、一方の入口をふさぎ、首を絞めて殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.5.1",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-leon-cmp",
+      "text": "レオンの本性が「ネメアの獅子」とされているのは、獅子座の由来として語られるネメアの獅子を踏まえたものと読める。原典では英雄に倒される怪物を、作品は覇王に仕える最強の臣下としている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "natalie-lastboss-s2-pv2",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

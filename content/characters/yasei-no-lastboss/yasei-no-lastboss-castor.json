@@ -1,0 +1,94 @@
+{
+  "id": "yasei-no-lastboss-castor",
+  "slug": "yasei-no-lastboss-castor",
+  "name": "カストール",
+  "reading": "かすとーる",
+  "alternativeNames": ["ポルクス"],
+  "workId": "yasei-no-lastboss",
+  "seoTitle": "カストール（野生のラスボスが現れた！）の元ネタは？双子座のカストルとアルゴナウタイ",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のカストールの元ネタは、双子座のカストルと、イアソンとともにアルゴー船で旅した英雄たちアルゴナウタイ。アルゴー船の船長という作品の設定と原典を比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で「双子」の座を与えられた妖精兄妹の兄。巨大な錨を操る戦士で、空を飛ぶ巨大なアルゴー船の船長。妹ポルクスが呼び出す英雄たち「アルゴナウタイ」を率い、「覇道十二星天最大の戦力」とされる。",
+    "claimIds": ["lb-cs-work", "lb-cs-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "castor",
+      "label": "カストル（ディオスクロイ）",
+      "inWork": {
+        "text": "「双子」の座を妹ポルクスと二人で占める妖精兄妹の兄。",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "カストルとポリュデウケス（ポルックス）はゼウスの子の双子で、アルゴー船の乗組員に名を連ねた。",
+        "claimIds": ["lb-myth-argo"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "jason",
+      "label": "アルゴー船とアルゴナウタイ",
+      "inWork": {
+        "text": "空を飛ぶ巨大なアルゴー船の船長で、妹のスキル「英雄の帰還（アルゴナウタイ）」で呼び出された英雄たちを指揮する。",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "イアソンのもとにギリシャ中の勇士が集まってアルゴー船に乗り組み、彼らはアルゴナウタイと呼ばれた。",
+        "claimIds": ["lb-myth-argo"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のカストルとポリュデウケスは、アルゴー船に乗った大勢の英雄の一部にすぎず、船長はイアソン、舵取りはティピュスだった。作品のカストールは船そのものの船長となり、乗組員の名「アルゴナウタイ」は死せる英雄の軍勢を呼ぶスキルの名になっている。",
+      "claimIds": ["lb-myth-argo", "lb-cs-work", "lb-cs-cmp"]
+    },
+    {
+      "text": "双子座は、カストルとポリュデウケスの兄弟が星になったものとされる。作品で兄妹二人で一つの座を占めるという設定は、この双子の星座を踏まえていると読める。",
+      "claimIds": ["lb-cs-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-cs-work",
+      "text": "カストールは「双子」の座を与えられた妖精兄妹の兄で、空を飛ぶ巨大なアルゴー船の船長。妹ポルクスと二人で一つの座とされる。ポルクスがスキル「英雄の帰還（アルゴナウタイ）」で召喚した英雄たちを指揮・統率する力をもち、「覇道十二星天最大の戦力」とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「カストール」「ポルクス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-cs-s2",
+      "text": "テレビアニメ第2期の追加キャストとして、双子の称号の片割れで巨大な錨を操る戦士・カストール役に櫻井孝宏が決定した。",
+      "classification": "creative",
+      "sourceIds": ["natalie-lastboss-s2-pv1"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年8月4日の記事"
+    },
+    {
+      "id": "lb-myth-argo",
+      "text": "イアソンは神託の許しを得てギリシャの勇士たちを集め、アルゴー船で船出した。集まった者には、船の舵を取ったティピュス、オルペウス、ゼウスの子カストルとポリュデウケス（ポルックス）の兄弟、ヘラクレスらがいた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.9.16",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-cs-cmp",
+      "text": "作品は、双子座の由来であるカストルとポリュデウケスの兄弟を妖精の兄妹に置き換え、彼らが乗り組んだアルゴー船と乗組員の名アルゴナウタイを、それぞれ船と召喚スキルの名として用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "natalie-lastboss-s2-pv1",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

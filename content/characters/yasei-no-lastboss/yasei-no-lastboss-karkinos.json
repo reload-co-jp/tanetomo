@@ -1,0 +1,77 @@
+{
+  "id": "yasei-no-lastboss-karkinos",
+  "slug": "yasei-no-lastboss-karkinos",
+  "name": "カルキノス",
+  "reading": "かるきのす",
+  "alternativeNames": [],
+  "workId": "yasei-no-lastboss",
+  "seoTitle": "カルキノス（野生のラスボスが現れた！）の元ネタは？ヒュドラに加勢した蟹",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のカルキノスの元ネタは、ギリシャ神話でヘラクレスとヒュドラの戦いに加勢した蟹。十二星随一の防御力をもつ盾役という作品の設定と、蟹座の由来となった神話を比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で「蟹」の座を与えられたキングクラブ。人化すると怪しい英語を話す軽いノリの青年になるが、十二星随一の防御力を誇る盾役として、ルファスからも信頼されている。",
+    "claimIds": ["lb-kk-work", "lb-kk-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "heracles",
+      "label": "ヒュドラに加勢した蟹（カルキノス）",
+      "inWork": {
+        "text": "「蟹」の称号をもつキングクラブで、十二星随一の防御力を誇る盾役。",
+        "claimIds": ["lb-kk-work", "lb-kk-s2"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスがヒュドラと戦ったとき、巨大な蟹がヒュドラに加勢してヘラクレスの足をかんだが、殺された。",
+        "claimIds": ["lb-myth-crab"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "名前の「カルキノス（Karkinos）」はギリシャ語で蟹を意味し、蟹座のギリシャ語名でもある。原典の蟹はヘラクレスにあっさり殺される端役だが、作品では十二星随一の守りをもつ頼れる盾役になっている。",
+      "claimIds": ["lb-myth-crab", "lb-kk-work", "lb-kk-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-kk-work",
+      "text": "カルキノスは「蟹」の座を与えられたキングクラブで、人化した際は怪しい英語を口にするノリの軽い青年だが、十二星随一の防御力を誇る盾役で、ルファスからも高く評価され信頼されている。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「カルキノス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-kk-s2",
+      "text": "テレビアニメ第2期の追加キャストとして、覇道十二星天の1人で蟹の称号を持つモンスター・カルキノス役に鈴木崚汰が決定した。",
+      "classification": "creative",
+      "sourceIds": ["natalie-lastboss-s2-pv1"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年8月4日の記事"
+    },
+    {
+      "id": "lb-myth-crab",
+      "text": "ヘラクレスがレルネのヒュドラと戦ったとき、ヒュドラは彼の足に巻きつき、頭を打ち砕いても一つから二つが生えてきた。そこへ巨大な蟹がヒュドラに加勢して彼の足をかんだが、ヘラクレスは蟹を殺し、イオラオスに助けを求めた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.5.2",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-kk-cmp",
+      "text": "カルキノスはギリシャ語で蟹を意味する語で、蟹座の名でもある。作品は、神話ではすぐに倒される蟹を、最も守りの堅い臣下として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "natalie-lastboss-s2-pv1",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}
