@@ -69,6 +69,7 @@ describe("buildMetadata", () => {
         license: "Public domain",
         credit: "c",
         aiGenerated: false,
+        quotation: false,
       },
     })
     expect(meta.openGraph?.images).toEqual([
@@ -77,6 +78,32 @@ describe("buildMetadata", () => {
         width: 800,
         height: 1000,
         alt: "ゼウス像",
+      },
+    ])
+  })
+  it("引用画像は OGP に使わず既定の画像にする", () => {
+    const meta = buildMetadata({
+      path: "/works/kingdom/",
+      image: {
+        id: "official-work-kingdom",
+        src: "/images/official/works/kingdom.webp",
+        width: 1000,
+        height: 525,
+        alt: "キービジュアル",
+        source: "公式サイト",
+        sourceUrl: "https://example.com/",
+        author: "a",
+        license: "引用（著作権法第32条）",
+        credit: "©a",
+        aiGenerated: false,
+        quotation: true,
+      },
+    })
+    expect(meta.openGraph?.images).toEqual([
+      {
+        url: "https://tanetomo.reload.co.jp/og-default.jpg",
+        width: 1200,
+        height: 630,
       },
     ])
   })

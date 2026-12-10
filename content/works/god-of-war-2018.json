@@ -27,5 +27,10 @@
       "text": "母フェイと旅を続けるうちに、アトレウスには、巨人族とのつながりや、別の「本当の名」があることが明らかになっていきます。その名を知ったとき、北欧神話の結末ラグナロクへとつながる、物語の大きな仕掛けが見えてきます。"
     }
   ],
-  "imageIds": ["eckersberg-baldr-dead"]
+  "imageIds": ["official-work-god-of-war-2018", "eckersberg-baldr-dead"],
+  "officialImage": {
+    "pageUrl": "https://www.playstation.com/ja-jp/games/god-of-war/",
+    "label": "PlayStation公式サイト『ゴッド・オブ・ウォー』",
+    "copyright": "©Sony Interactive Entertainment LLC."
+  }
 }

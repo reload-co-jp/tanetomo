@@ -29,5 +29,10 @@
       "text": "アルセーヌ・ルパンの権利をめぐる事情から、ルパン三世はフランスなどで別名に変えて紹介されたことがあります。フランスでは「エドガー・ド・ラ・カンブリオール」という名前で放送されました。"
     }
   ],
-  "imageIds": ["arsene-lupin-gentleman-cambrioleur"]
+  "imageIds": ["official-work-lupin-iii", "arsene-lupin-gentleman-cambrioleur"],
+  "officialImage": {
+    "pageUrl": "https://lupin-3rd.net/",
+    "label": "ルパン三世NETWORK（公式サイト）",
+    "copyright": "原作：モンキー・パンチ ©TMS"
+  }
 }

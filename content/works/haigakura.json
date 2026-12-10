@@ -27,5 +27,10 @@
       "text": "『山海経』の相柳は、九つの頭と蛇の体をもつ怪物で、水の神・共工の臣下です。毒をまき散らして大地を荒らしたため、治水の英雄・禹に退治されたと伝えられます。本作では、九人いる水の龍神として登場します。"
     }
   ],
-  "imageIds": []
+  "imageIds": ["official-work-haigakura"],
+  "officialImage": {
+    "pageUrl": "https://haigakura.jp/",
+    "label": "TVアニメ「ハイガクラ」公式サイト",
+    "copyright": "©高山しのぶ・一迅社／ハイガクラ製作委員会"
+  }
 }

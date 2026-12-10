@@ -83,5 +83,12 @@
     }
   ],
   "sourceIds": ["work-persona-3", "ovid-metamorphoses"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p3re.jp/",
+    "imageUrl": "https://p3re.jp/resources/img/top/character_modal/img_character1_f234d553552dd807c323dfecb0663805.webp",
+    "label": "『ペルソナ３ リロード』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-3-protagonist"
 }

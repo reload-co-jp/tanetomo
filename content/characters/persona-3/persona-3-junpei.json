@@ -80,5 +80,12 @@
     "apollodorus-library",
     "plutarch-isis-osiris"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p3re.jp/",
+    "imageUrl": "https://p3re.jp/resources/img/top/character_modal/img_character3_8d55fc1f031912e82dd4ad824966f324.webp",
+    "label": "『ペルソナ３ リロード』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-3-junpei"
 }

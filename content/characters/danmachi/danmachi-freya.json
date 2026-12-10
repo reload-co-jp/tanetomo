@@ -125,5 +125,12 @@
     }
   ],
   "sourceIds": ["work-danmachi", "snorri-edda"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://danmachi.com/danmachi3/character/",
+    "imageUrl": "https://danmachi.com/danmachi3/character/images/freya_tachi.png",
+    "label": "TVアニメ「ダンまちⅢ」公式サイト キャラクター",
+    "copyright": "©大森藤ノ・SBクリエイティブ/ダンまち3製作委員会"
+  },
+  "imageId": "official-character-danmachi-freya"
 }

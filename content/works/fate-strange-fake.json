@@ -31,5 +31,13 @@
       "text": "メソポタミアの『ギルガメシュ叙事詩』で、神々が粘土から造ったエルキドゥは、暴君だったギルガメッシュと戦ったのち、無二の親友となります。二人は森の番人フンババや天の牡牛を倒しますが、神々の怒りを買ったエルキドゥは死んでしまいます。その友の死が、ギルガメッシュを不死を求める旅へと駆り立てました。"
     }
   ],
-  "imageIds": ["knupfer-hercules-girdle-hippolyta"]
+  "imageIds": [
+    "official-work-fate-strange-fake",
+    "knupfer-hercules-girdle-hippolyta"
+  ],
+  "officialImage": {
+    "pageUrl": "https://fate-strange-fake.com/",
+    "label": "アニメ「Fate/strange Fake」公式サイト",
+    "copyright": "©成田良悟・TYPE-MOON/KADOKAWA/FSFPC"
+  }
 }

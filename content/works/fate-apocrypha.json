@@ -35,5 +35,10 @@
       "text": "黒のバーサーカーは、メアリー・シェリーの小説『フランケンシュタイン』でヴィクター・フランケンシュタインが生み出した人造人間です。原作の怪物は、孤独に耐えかねて「自分と同じ伴侶を造ってほしい」と創造主に頼みます。作中の聖杯への願いは、この原作の切実な願いそのものです。"
     }
   ],
-  "imageIds": ["vlad-tepes-ambras-portrait"]
+  "imageIds": ["official-work-fate-apocrypha", "vlad-tepes-ambras-portrait"],
+  "officialImage": {
+    "pageUrl": "https://fate-apocrypha.com/",
+    "label": "TVアニメ「Fate/Apocrypha」公式サイト",
+    "copyright": "©東出祐一郎・TYPE-MOON / FAPC"
+  }
 }

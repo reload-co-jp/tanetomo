@@ -64,5 +64,12 @@
     }
   ],
   "sourceIds": ["work-persona-3", "apollodorus-library"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p3re.jp/",
+    "imageUrl": "https://p3re.jp/resources/img/top/character_modal/img_character4_c2cb516cf128fecc4092c0a37743c366.webp",
+    "label": "『ペルソナ３ リロード』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-3-akihiko-sanada"
 }

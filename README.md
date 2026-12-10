@@ -40,18 +40,19 @@
 
 ## スクリプト
 
-| コマンド             | 説明                                                                                                                                                           |
-| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`           | 開発サーバーを起動                                                                                                                                             |
-| `pnpm validate`      | コンテンツの検証（`pnpm build` 前にも自動実行）                                                                                                                |
-| `pnpm audit:sources` | 出典の棚卸し（`--csv` / `--md` で一覧を書き出し）                                                                                                              |
-| `pnpm audit:site`    | ビルド後のページ棚卸し（title・description の重複、h1、canonical、被リンク、本文文字数、リンク切れ。`--csv` / `--md`）                                         |
-| `pnpm seo:demand`    | 検索需要データ（CSV）と既存ページの照合・コンテンツページの棚卸し（`--demand` / `--inventory` / `--md` / `--tracking`。手順は `docs/search-demand/README.md`） |
-| `pnpm build`         | 静的サイトをビルド（`out/` に出力）                                                                                                                            |
-| `pnpm test`          | テスト（バリデーション・検索・テキスト処理）                                                                                                                   |
-| `pnpm lint`          | ESLint                                                                                                                                                         |
-| `pnpm typecheck`     | TypeScript の型チェック                                                                                                                                        |
-| `pnpm format`        | Prettier で整形（`format:check` で確認のみ）                                                                                                                   |
+| コマンド               | 説明                                                                                                                                                           |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`             | 開発サーバーを起動                                                                                                                                             |
+| `pnpm validate`        | コンテンツの検証（`pnpm build` 前にも自動実行）                                                                                                                |
+| `pnpm images:official` | 作品・キャラクターの公式画像（`officialImage`）を取得して引用画像として登録                                                                                    |
+| `pnpm audit:sources`   | 出典の棚卸し（`--csv` / `--md` で一覧を書き出し）                                                                                                              |
+| `pnpm audit:site`      | ビルド後のページ棚卸し（title・description の重複、h1、canonical、被リンク、本文文字数、リンク切れ。`--csv` / `--md`）                                         |
+| `pnpm seo:demand`      | 検索需要データ（CSV）と既存ページの照合・コンテンツページの棚卸し（`--demand` / `--inventory` / `--md` / `--tracking`。手順は `docs/search-demand/README.md`） |
+| `pnpm build`           | 静的サイトをビルド（`out/` に出力）                                                                                                                            |
+| `pnpm test`            | テスト（バリデーション・検索・テキスト処理）                                                                                                                   |
+| `pnpm lint`            | ESLint                                                                                                                                                         |
+| `pnpm typecheck`       | TypeScript の型チェック                                                                                                                                        |
+| `pnpm format`          | Prettier で整形（`format:check` で確認のみ）                                                                                                                   |
 
 ## ディレクトリ構成
 
@@ -295,7 +296,31 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
 }
 ```
 
-画像が未登録の記事は、主な人物名を使ったタイポグラフィのアイキャッチが自動で表示されます。アニメ・漫画の公式画像や書籍の図版は無断で使用しないでください。
+画像が未登録の記事は、主な人物名を使ったタイポグラフィのアイキャッチが自動で表示されます。アニメ・漫画の公式画像や書籍の図版は、次の「公式画像（引用）」の手順以外では使用しないでください。
+
+### 公式画像（引用）
+
+作品・キャラクターの画像は、公式サイトの画像を引用として掲載できます。作品・キャラクターの JSON に `officialImage` を書き、`pnpm images:official` を実行すると、画像を取得して webp に変換し（`public/images/official/`）、`content/images/official-work-<slug>.json`・`official-character-<slug>.json` を作成して、作品は `imageIds` の先頭、キャラクターは `imageId` に登録します。
+
+```json
+"officialImage": {
+  "pageUrl": "https://kingdom-anime.com/",
+  "label": "TVアニメ「キングダム」公式サイト",
+  "copyright": "©原泰久／集英社・キングダム製作委員会"
+}
+```
+
+- `pageUrl`：画像を掲載している公式ページ（引用元として表示・リンク）。`imageUrl` を省略すると、このページの `og:image` を取得します
+- `imageUrl`：画像の URL（キャラクター画像など、og:image 以外を使う場合）
+- `label`：引用元として表示するページ名（省略時は「『作品名』公式サイト」）
+- `copyright`：公式サイトに記載の著作権表記をそのまま書く（省略時は「©作品の author」）
+
+取得した画像は `quotation: true`（引用画像）として登録され、作品ページ・キャラクターページでは「引用元：（公式ページへのリンク）（著作権表記）」、一覧のカードでは画像の上に著作権表記を表示します。SNS で画像だけが単独表示されないよう、引用画像は OGP・構造化データの画像には使いません（パブリックドメインの画像があればそちらを使います）。
+
+- 取得済みの画像は再取得しません（取り直す場合は `--force`、特定の作品だけ取得する場合は slug を指定：`pnpm images:official kingdom`）
+- サイトが画像の取得を拒否する場合（403 など）は、回避せず `officialImage` を削除してください
+- 引用は本文（元ネタ解説）が主、画像が従となる範囲で行い、公式サイトの利用規約で転載が禁止されていないか確認してください
+- 取得には `curl`、変換には ImageMagick（`convert`・`identify`）が必要です
 
 ### title・description の自動生成
 

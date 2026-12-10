@@ -182,5 +182,12 @@
     "apollodorus-library",
     "record-of-ragnarok-official"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://ragnarok-official.com/2nd/character/",
+    "imageUrl": "https://ragnarok-official.com/2nd/wp-content/themes/ragnarok2-teaser/_assets/images/char/detail/char_004_pc.png",
+    "label": "アニメ『終末のワルキューレⅡ』公式サイト キャラクター",
+    "copyright": "©アジチカ・梅村真也・フクイタクミ／コアミックス"
+  },
+  "imageId": "official-character-record-of-ragnarok-heracles"
 }

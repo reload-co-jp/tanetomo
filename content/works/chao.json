@@ -27,5 +27,9 @@
       "text": "原作の人魚姫は、人間には死後も残る「不滅の魂」があり、人魚にはそれがないことを知って、人間の世界にあこがれます。人間と人魚の根本的な違いは、原作でも本作でも物語を動かす大切なテーマになっています。"
     }
   ],
-  "imageIds": ["dulac-little-mermaid-prince"]
+  "imageIds": ["official-work-chao", "dulac-little-mermaid-prince"],
+  "officialImage": {
+    "pageUrl": "https://www.chao-movie.com/",
+    "copyright": "©2025「ChaO」製作委員会"
+  }
 }

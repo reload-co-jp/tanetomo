@@ -145,5 +145,12 @@
     }
   ],
   "sourceIds": ["work-maidragon", "sahagun-historia"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://maidragon.jp/2nd/character/",
+    "imageUrl": "https://maidragon.jp/2nd/character/img/lecore_visual.png",
+    "label": "TVアニメ「小林さんちのメイドラゴンS」公式サイト キャラクター",
+    "copyright": "©クール教信者・双葉社／ドラゴン生活向上委員会"
+  },
+  "imageId": "official-character-maidragon-lucoa"
 }

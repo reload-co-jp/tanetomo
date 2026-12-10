@@ -27,5 +27,10 @@
       "text": "どれほど処刑されても死なない画眉丸が、不老不死の仙薬を探しに行くという皮肉な設定も、本作の魅力の一つです。生と死、愛する者のもとへ帰りたいという願いが、仙薬をめぐる物語の芯になっています。"
     }
   ],
-  "imageIds": ["kuniyoshi-xu-fu-expedition"]
+  "imageIds": ["official-work-jigokuraku", "kuniyoshi-xu-fu-expedition"],
+  "officialImage": {
+    "pageUrl": "https://www.jigokuraku.com/",
+    "label": "アニメ「地獄楽」公式サイト",
+    "copyright": "©賀来ゆうじ／集英社・ツインエンジン・MAPPA"
+  }
 }

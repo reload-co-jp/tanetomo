@@ -105,6 +105,13 @@
     "hoveden-annals"
   ],
   "articleIds": ["holy-grail-legend"],
+  "officialImage": {
+    "pageUrl": "https://fate-strange-fake.com/character/",
+    "imageUrl": "https://fate-strange-fake.com/assets/img/page/character/saber/ph_pc.webp",
+    "label": "アニメ「Fate/strange Fake」公式サイト キャラクター",
+    "copyright": "©成田良悟・TYPE-MOON/KADOKAWA/FSFPC"
+  },
   "body": [],
-  "seoDescription": "『Fate/strange Fake』のセイバーの真名は、獅子心王と呼ばれたイングランド王リチャード1世。宝具「永久に遠き勝利の剣」の設定と、同時代の年代記に残る「アーサー王の剣」を贈った記録を比べて解説します。"
+  "seoDescription": "『Fate/strange Fake』のセイバーの真名は、獅子心王と呼ばれたイングランド王リチャード1世。宝具「永久に遠き勝利の剣」の設定と、同時代の年代記に残る「アーサー王の剣」を贈った記録を比べて解説します。",
+  "imageId": "official-character-fate-strange-fake-saber"
 }

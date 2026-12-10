@@ -27,5 +27,10 @@
       "text": "真田明彦のペルソナ「ポリデュークス」と、荒垣真次郎のペルソナ「カストール」は、ギリシャ神話の双子ディオスクロイがもとになっています。人間のカストルが戦死すると、不死のポリュデウケスは自分の不死を分け合うことを願い、二人は一日おきに天と冥界で過ごすことになったと語られます。幼なじみの二人の絆が、神話の兄弟に重ねられています。"
     }
   ],
-  "imageIds": ["waterhouse-sleep-death"]
+  "imageIds": ["official-work-persona-3", "waterhouse-sleep-death"],
+  "officialImage": {
+    "pageUrl": "https://p3re.jp/",
+    "label": "『ペルソナ３ リロード』公式サイト",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  }
 }

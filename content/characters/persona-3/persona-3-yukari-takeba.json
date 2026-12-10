@@ -65,5 +65,12 @@
     }
   ],
   "sourceIds": ["work-persona-3", "herodotus-histories"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p3re.jp/",
+    "imageUrl": "https://p3re.jp/resources/img/top/character_modal/img_character2_b7a5d0380d83442589cd0fdb356577aa.webp",
+    "label": "『ペルソナ３ リロード』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-3-yukari-takeba"
 }

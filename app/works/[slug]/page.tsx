@@ -99,7 +99,7 @@ export const generateMetadata = async ({ params }: Props) => {
         articleCount: getArticlesForWork(work).length,
       }),
     path: paths.work(work.slug),
-    image: getWorkImage(work),
+    image: getWorkImage(work, { shareable: true }),
     noindex: characters.length === 0 && getArticlesForWork(work).length === 0,
   })
 }
@@ -183,7 +183,13 @@ const Page = async ({ params }: Props) => {
   return (
     <>
       <Style id="work">{styles}</Style>
-      <JsonLd data={workJsonLd(work, characters, getWorkImage(work))} />
+      <JsonLd
+        data={workJsonLd(
+          work,
+          characters,
+          getWorkImage(work, { shareable: true })
+        )}
+      />
       <Breadcrumbs
         items={[
           { name: "作品", href: paths.works() },

@@ -56,5 +56,12 @@
     }
   ],
   "sourceIds": ["work-haigakura", "shanhaijing"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://haigakura.jp/character/hakushurin/",
+    "imageUrl": "https://haigakura.jp/wp-content/themes/haigakura-jp/images/character/stand-hakushurin.png",
+    "label": "TVアニメ「ハイガクラ」公式サイト キャラクター",
+    "copyright": "©高山しのぶ・一迅社／ハイガクラ製作委員会"
+  },
+  "imageId": "official-character-haigakura-hakushurin"
 }

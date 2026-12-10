@@ -72,5 +72,12 @@
     }
   ],
   "sourceIds": ["work-persona-5", "mcculley-capistrano"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/character/morgana/",
+    "imageUrl": "https://p5r.jp/resources/img/character/morgana/costume1_eae37499d983d1091be7cdc1bf2fb4b4.png",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-5-mona"
 }

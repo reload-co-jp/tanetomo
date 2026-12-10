@@ -273,11 +273,21 @@ export const getArticlesForSource = (source: Source) =>
 export const getImage = (id: string | undefined): Image | undefined =>
   id ? byId(content().images, id) : undefined
 
-/** キャラクターの代表画像（OGP・構造化データ用）。なければ主な元ネタ人物の画像 */
-export const getCharacterImage = (character: Character): Image | undefined =>
-  getImage(character.imageId) ??
+/** 代表画像の選び方。shareable: OGP・構造化データ用（引用画像を除く） */
+type ImageOptions = { shareable?: boolean }
+const usableImage = (id: string | undefined, options: ImageOptions = {}) => {
+  const image = getImage(id)
+  return image && !(options.shareable && image.quotation) ? image : undefined
+}
+
+/** キャラクターの代表画像。なければ主な元ネタ人物の画像 */
+export const getCharacterImage = (
+  character: Character,
+  options: ImageOptions = {}
+): Image | undefined =>
+  usableImage(character.imageId, options) ??
   getFiguresByIds(character.motifs.flatMap((m) => m.figureId ?? []))
-    .map((f) => getImage(f.imageId))
+    .map((f) => usableImage(f.imageId, options))
     .find((img) => img !== undefined)
 
 /** 記事の代表画像（OGP・構造化データ用）。サムネイル → 本文の画像 → 関連人物の画像 */
@@ -290,11 +300,16 @@ export const getArticleImage = (article: Article): Image | undefined =>
     .map((f) => getImage(f.imageId))
     .find((img) => img !== undefined)
 
-/** 作品の代表画像（OGP・構造化データ用）。なければ登場キャラクターの画像 */
-export const getWorkImage = (work: Work): Image | undefined =>
-  getImage(work.imageIds[0]) ??
+/** 作品の代表画像。なければ登場キャラクターの画像 */
+export const getWorkImage = (
+  work: Work,
+  options: ImageOptions = {}
+): Image | undefined =>
+  work.imageIds
+    .map((id) => usableImage(id, options))
+    .find((img) => img !== undefined) ??
   getCharactersForWork(work)
-    .map(getCharacterImage)
+    .map((c) => getCharacterImage(c, options))
     .find((img) => img !== undefined)
 
 // --- トップページ --------------------------------------------------------------

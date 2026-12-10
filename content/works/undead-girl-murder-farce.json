@@ -27,5 +27,13 @@
       "text": "怪物たちを擁する犯罪組織《夜宴》を率いるのは、ホームズの宿敵モリアーティ教授です。原作のモリアーティはロンドンの犯罪を裏から操る天才数学者でしたが、本作では怪物たちを束ねる黒幕として、主人公たちの前に立ちはだかります。"
     }
   ],
-  "imageIds": ["around-the-world-80-days-illustration"]
+  "imageIds": [
+    "official-work-undead-girl-murder-farce",
+    "around-the-world-80-days-illustration"
+  ],
+  "officialImage": {
+    "pageUrl": "https://undeadgirl.jp/",
+    "label": "TVアニメ『アンデッドガール・マーダーファルス』公式サイト",
+    "copyright": "©青崎有吾・講談社／鳥籠使い一行"
+  }
 }

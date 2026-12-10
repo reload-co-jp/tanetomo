@@ -56,5 +56,12 @@
     }
   ],
   "sourceIds": ["work-undead-girl-murder-farce", "doyle-final-problem"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://undeadgirl.jp/",
+    "imageUrl": "https://undeadgirl.jp/assets/img/top/character/chara9.png",
+    "label": "TVアニメ『アンデッドガール・マーダーファルス』公式サイト キャラクター",
+    "copyright": "©青崎有吾・講談社／鳥籠使い一行"
+  },
+  "imageId": "official-character-undead-girl-moriarty"
 }

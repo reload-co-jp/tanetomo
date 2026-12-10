@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "validate": "tsx scripts/validate-content.ts",
+    "images:official": "tsx scripts/fetch-official-images.ts",
     "audit:sources": "tsx scripts/audit-sources.ts",
     "audit:site": "tsx scripts/audit-site.ts",
     "seo:demand": "tsx scripts/seo-demand.ts",

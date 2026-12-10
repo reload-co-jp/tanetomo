@@ -36,6 +36,8 @@ export const buildMetadata = ({
   tags,
   noindex = false,
 }: MetaInput): Metadata => {
+  // 引用画像（公式サイトのキービジュアルなど）は SNS で単独表示される OGP には使わない
+  if (typeof image === "object" && image.quotation) image = undefined
   const url = absoluteUrl(path)
   const fullTitle = title
     ? `${title}｜${site.name}`
@@ -452,7 +454,9 @@ export const webPageJsonLd = ({
   inLanguage: "ja",
   isPartOf: { "@id": websiteId },
   publisher: publisherJsonLd(),
-  ...(image ? { primaryImageOfPage: imageObjectJsonLd(image) } : {}),
+  ...(image && !image.quotation
+    ? { primaryImageOfPage: imageObjectJsonLd(image) }
+    : {}),
   ...(about ? { about } : {}),
   ...(mentions && mentions.length > 0 ? { mentions } : {}),
 })

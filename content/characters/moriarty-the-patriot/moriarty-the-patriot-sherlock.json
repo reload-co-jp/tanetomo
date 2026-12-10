@@ -81,5 +81,12 @@
     "doyle-study-in-scarlet",
     "doyle-final-problem"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.moriarty-anime.com/characters",
+    "imageUrl": "https://www.moriarty-anime.com/assets/img/characters/5/img.webp",
+    "label": "TVアニメ「憂国のモリアーティ」公式サイト キャラクター",
+    "copyright": "©三好 輝／集英社・憂国のモリアーティ製作委員会"
+  },
+  "imageId": "official-character-moriarty-the-patriot-sherlock"
 }
