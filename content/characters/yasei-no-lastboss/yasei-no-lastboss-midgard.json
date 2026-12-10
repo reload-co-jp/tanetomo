@@ -1,0 +1,69 @@
+{
+  "id": "yasei-no-lastboss-midgard",
+  "slug": "yasei-no-lastboss-midgard",
+  "kind": "setting",
+  "name": "ミズガルズ",
+  "reading": "みずがるず",
+  "alternativeNames": [],
+  "workId": "yasei-no-lastboss",
+  "seoTitle": "ミズガルズ（野生のラスボスが現れた！）の元ネタは？北欧神話の人間の世界",
+  "seoDescription": "『野生のラスボスが現れた！』の舞台ミズガルズの元ネタは、北欧神話で人間の住む世界。『散文エッダ』で巨人ユミルのまつげから作られたとされる砦の伝承と、作品の世界設定を比べて解説します。",
+  "description": {
+    "text": "物語の舞台となる世界の名。オンラインRPG『エクスゲートオンライン』の200年後にあたる世界で、主人公ルファスはここで覇道十二星天を探す旅に出る。ヘルヘイム、ヴァナヘイムといった土地もある。",
+    "claimIds": ["lb-mg-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "ymir",
+      "label": "ミズガルズ（北欧神話）",
+      "inWork": {
+        "text": "作品の舞台となる世界そのものの名。",
+        "claimIds": ["lb-mg-work"]
+      },
+      "inMyth": {
+        "text": "神々は巨人ユミルのまつげで、巨人の攻撃に備える砦を大地のまわりに築き、それをミズガルズと呼んだ。",
+        "claimIds": ["lb-myth-midgard"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のミズガルズは「中の囲い」を意味し、巨人の住む外側の土地から人間の世界を守る砦の名だった。作品ではこの名を世界全体の名として使い、ヘルヘイム、ヴァナヘイムなど北欧神話のほかの世界の名を土地の名にしている。",
+      "claimIds": ["lb-myth-midgard", "lb-mg-work", "lb-mg-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-mg-work",
+      "text": "作品の舞台は、『エクスゲートオンライン』の200年後の世界ミズガルズで、作中にはヘルヘイム、ヴァナヘイムといった土地も登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：あらすじ・登場人物「アイゴケロス」「パルテノス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-myth-midgard",
+      "text": "『散文エッダ』の「ギュルヴィたぶらかし」によれば、神々は大地のまわりの海辺の土地を巨人族に与え、巨人の攻撃に備えて大地のまわりに砦を築いた。その砦には巨人ユミルのまつげ（眉）が使われ、ミズガルズと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」8章",
+      "verificationStatus": "verified",
+      "note": "Project Gutenberg の R. B. アンダーソン英訳（The Younger Edda）の該当章で照合。"
+    },
+    {
+      "id": "lb-mg-cmp",
+      "text": "作品は、北欧神話で人間の世界を囲む砦の名だったミズガルズを、物語の舞台となる世界全体の名として用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}
