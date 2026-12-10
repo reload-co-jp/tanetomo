@@ -95,5 +95,12 @@
     "hosokawa-tadatoshi-letter-1638",
     "fate-apocrypha-official"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://fate-apocrypha.com/character/",
+    "imageUrl": "https://fate-apocrypha.com/assets/img/chara/detail/detail_shirou.png",
+    "label": "TVアニメ「Fate/Apocrypha」公式サイト キャラクター",
+    "copyright": "©東出祐一郎・TYPE-MOON / FAPC"
+  },
+  "imageId": "official-character-fate-apocrypha-shirou-kotomine"
 }

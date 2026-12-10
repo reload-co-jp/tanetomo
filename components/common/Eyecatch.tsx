@@ -33,6 +33,11 @@ const styles = css`
     height: 100%;
     object-fit: cover;
   }
+  /* 縦長の引用画像（キャラクターの立ち絵など）は切り取らずに全体を収める */
+  .t-eyecatch img.t-eyecatch__img--portrait {
+    object-fit: contain;
+    padding-top: 4px;
+  }
   .t-eyecatch__type {
     position: absolute;
     inset: 0;
@@ -181,6 +186,11 @@ export const Eyecatch = ({
       {image ? (
         <>
           <img
+            className={
+              image.quotation && image.height > image.width
+                ? "t-eyecatch__img--portrait"
+                : undefined
+            }
             src={assetPath(image.src)}
             alt={image.alt}
             width={image.width}

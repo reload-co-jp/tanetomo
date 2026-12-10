@@ -83,5 +83,12 @@
     }
   ],
   "sourceIds": ["work-fate-grand-order", "malory-morte-darthur"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.fate-go.jp/servant/caster.html",
+    "imageUrl": "https://www.fate-go.jp/assets/img/pc/in_character/img/caster04.png",
+    "label": "Fate/Grand Order 公式サイト サーヴァント",
+    "copyright": "©TYPE-MOON / FGO PROJECT"
+  },
+  "imageId": "official-character-fgo-merlin"
 }

@@ -87,5 +87,12 @@
     "hesiod-theogony",
     "record-of-ragnarok-official"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://ragnarok-official.com/chara/apollo.html",
+    "imageUrl": "https://ragnarok-official.com/core_sys/images/main/cont/character/apollo.png",
+    "label": "アニメ『終末のワルキューレⅢ』公式サイト キャラクター",
+    "copyright": "©アジチカ・梅村真也・フクイタクミ／コアミックス"
+  },
+  "imageId": "official-character-record-of-ragnarok-apollo"
 }

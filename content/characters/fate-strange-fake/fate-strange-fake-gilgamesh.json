@@ -79,5 +79,12 @@
     }
   ],
   "sourceIds": ["work-fate-strange-fake", "gilgamesh-epic"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://fate-strange-fake.com/character/",
+    "imageUrl": "https://fate-strange-fake.com/assets/img/page/character/archer/ph_pc.webp",
+    "label": "アニメ「Fate/strange Fake」公式サイト キャラクター",
+    "copyright": "©成田良悟・TYPE-MOON/KADOKAWA/FSFPC"
+  },
+  "imageId": "official-character-fate-strange-fake-gilgamesh"
 }

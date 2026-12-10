@@ -69,5 +69,11 @@
     }
   ],
   "sourceIds": ["work-pokemon-sv", "iwaya-nihon-mukashibanashi"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://zukan.pokemon.co.jp/detail/1025",
+    "label": "ポケモンずかん（モモワロウ）",
+    "copyright": "©Pokémon/Nintendo/Creatures/GAME FREAK"
+  },
+  "imageId": "official-character-pokemon-sv-momowarou"
 }

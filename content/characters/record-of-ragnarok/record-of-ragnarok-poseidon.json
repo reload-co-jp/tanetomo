@@ -130,5 +130,12 @@
     "homer-iliad",
     "record-of-ragnarok-official"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://ragnarok-official.com/1st/character/",
+    "imageUrl": "https://ragnarok-official.com/1st/wp/wp-content/themes/ragnarok-main/_assets/images/char/main/poseidon.png",
+    "label": "アニメ『終末のワルキューレ』（第1期）公式サイト キャラクター",
+    "copyright": "©アジチカ・梅村真也・フクイタクミ／コアミックス"
+  },
+  "imageId": "official-character-record-of-ragnarok-poseidon"
 }

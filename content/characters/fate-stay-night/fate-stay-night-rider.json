@@ -167,5 +167,12 @@
     "apollodorus-library",
     "pindar-odes"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.fate-sn.com/1st/story-chara/chara.html",
+    "imageUrl": "https://www.fate-sn.com/1st/assets/img/character/rider.jpg",
+    "label": "劇場版「Fate/stay night [Heaven's Feel]」Ⅰ.presage flower 公式サイト キャラクター",
+    "copyright": "©TYPE-MOON・ufotable・FSNPC"
+  },
+  "imageId": "official-character-fate-stay-night-rider"
 }

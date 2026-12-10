@@ -76,5 +76,12 @@
     }
   ],
   "sourceIds": ["work-persona-5", "snorri-edda"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/character/akechi/",
+    "imageUrl": "https://p5r.jp/resources/img/character/akechi/costume2_ba0dc390ef31c9bdd4faf7724de7ce86.png",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-5-crow"
 }

@@ -58,5 +58,12 @@
     }
   ],
   "sourceIds": ["work-tougen-anki", "iwaya-nihon-mukashibanashi"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://tougenanki-anime.com/#character",
+    "imageUrl": "https://tougenanki-anime.com/character/img/shiki_visual.png",
+    "label": "アニメ『桃源暗鬼』公式サイト キャラクター",
+    "copyright": "©漆原侑来（秋田書店）／桃源暗鬼製作委員会"
+  },
+  "imageId": "official-character-tougen-anki-shiki"
 }

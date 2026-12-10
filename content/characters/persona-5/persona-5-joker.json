@@ -88,5 +88,12 @@
     "leblanc-gentleman-burglar",
     "leblanc-cagliostro"
   ],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/character/hero/",
+    "imageUrl": "https://p5r.jp/resources/img/character/hero/costume2_fbfcd04fd7ce91f54b1ec840887c9923.png",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-5-joker"
 }

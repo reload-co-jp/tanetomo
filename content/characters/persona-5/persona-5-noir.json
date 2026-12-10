@@ -59,5 +59,12 @@
     }
   ],
   "sourceIds": ["work-persona-5", "dumas-three-musketeers"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/character/haru/",
+    "imageUrl": "https://p5r.jp/resources/img/character/haru/costume2_a9d760d4aeeab57ab5ded13789e7a0b9.png",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-5-noir"
 }

@@ -103,6 +103,10 @@ const download = (target: Target) => {
       `${raw}[0]`,
       "-auto-orient",
       "-strip",
+      // キャラクター画像は立ち絵の周りの余白（透過・単色）を切り詰める
+      ...(target.kind === "character"
+        ? ["-fuzz", "2%", "-trim", "+repage"]
+        : []),
       "-resize",
       `${MAX_SIZE}x${MAX_SIZE}>`,
       "-quality",

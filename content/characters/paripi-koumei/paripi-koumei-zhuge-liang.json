@@ -218,5 +218,12 @@
     }
   ],
   "sourceIds": ["work-paripi-koumei", "sanguo-yanyi", "sanguozhi"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://paripikoumei-anime.com/tv/character/",
+    "imageUrl": "https://paripikoumei-anime.com/tv/assets/images/character/shokatsu-komei/pic.png",
+    "label": "TVアニメ「パリピ孔明」公式サイト キャラクター",
+    "copyright": "©四葉夕卜・小川亮・講談社／「パリピ孔明」製作委員会"
+  },
+  "imageId": "official-character-paripi-koumei-zhuge-liang"
 }

@@ -199,5 +199,12 @@
     }
   ],
   "sourceIds": ["work-fate-zero", "plutarch-lives"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.fate-zero.jp/characters/index.html",
+    "imageUrl": "https://www.fate-zero.jp/characters/img/modal/modal_13.png",
+    "label": "TVアニメ「Fate/Zero」公式サイト キャラクター",
+    "copyright": "©Nitroplus／TYPE-MOON・ufotable・FZPC"
+  },
+  "imageId": "official-character-fate-zero-rider"
 }

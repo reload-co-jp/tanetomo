@@ -59,5 +59,12 @@
     }
   ],
   "sourceIds": ["work-persona-5", "merimee-carmen"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://p5r.jp/character/anne/",
+    "imageUrl": "https://p5r.jp/resources/img/character/anne/costume2_0d74813eff29e913d4925f1887fc90a9.png",
+    "label": "『ペルソナ５ ザ・ロイヤル』公式サイト キャラクター",
+    "copyright": "©ATLUS ©SEGA All rights reserved."
+  },
+  "imageId": "official-character-persona-5-panther"
 }

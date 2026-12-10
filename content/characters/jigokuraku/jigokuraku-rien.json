@@ -77,5 +77,12 @@
     }
   ],
   "sourceIds": ["work-jigokuraku", "shiji"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.jigokuraku.com/character/",
+    "imageUrl": "https://www.jigokuraku.com/assets/img/character/chara/img_ten_01.jpg",
+    "label": "アニメ「地獄楽」公式サイト キャラクター",
+    "copyright": "©賀来ゆうじ／集英社・ツインエンジン・MAPPA"
+  },
+  "imageId": "official-character-jigokuraku-rien"
 }

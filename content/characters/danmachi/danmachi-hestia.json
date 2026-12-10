@@ -125,5 +125,12 @@
     }
   ],
   "sourceIds": ["work-danmachi", "hesiod-theogony", "homeric-hymn-aphrodite"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://danmachi.com/danmachi3/character/",
+    "imageUrl": "https://danmachi.com/danmachi3/character/images/hestia_tachi.png",
+    "label": "TVアニメ「ダンまちⅢ」公式サイト キャラクター",
+    "copyright": "©大森藤ノ・SBクリエイティブ/ダンまち3製作委員会"
+  },
+  "imageId": "official-character-danmachi-hestia"
 }
