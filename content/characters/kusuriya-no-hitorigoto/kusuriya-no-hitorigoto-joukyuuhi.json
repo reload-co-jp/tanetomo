@@ -1,0 +1,99 @@
+{
+  "id": "kusuriya-no-hitorigoto-joukyuuhi",
+  "slug": "kusuriya-no-hitorigoto-joukyuuhi",
+  "kind": "setting",
+  "name": "上級妃（四夫人）",
+  "reading": "じょうきゅうひ",
+  "alternativeNames": ["四夫人", "貴妃", "賢妃", "徳妃", "淑妃"],
+  "workId": "kusuriya-no-hitorigoto",
+  "originNoun": "中国史",
+  "seoTitle": "上級妃・四夫人（薬屋のひとりごと）の元ネタは？唐の貴妃・淑妃・徳妃・賢妃",
+  "seoDescription": "『薬屋のひとりごと』の上級妃（玉葉妃・梨花妃・里樹妃・阿多妃・楼蘭妃）の位、貴妃・賢妃・徳妃・淑妃の元ネタは唐の後宮制度の四夫人。『旧唐書』后妃伝の記述と楊貴妃の例から、作品の設定との共通点と違いを解説します。",
+  "description": {
+    "text": "後宮で最も格式が高い、宝石の名を冠した四つの宮に住む皇帝の妃たち。翡翠宮の玉葉妃は貴妃、水晶宮の梨花妃は賢妃、金剛宮の里樹妃は徳妃、柘榴宮の阿多妃は淑妃の位をもつ。阿多妃が去ったあとは楼蘭妃が淑妃となる。",
+    "claimIds": ["kh-hi-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "label": "唐の四夫人",
+      "inWork": {
+        "text": "上級妃は正一品の位をもつ四夫人で、位の名は貴妃・賢妃・徳妃・淑妃。",
+        "claimIds": ["kh-hi-work"]
+      },
+      "inMyth": {
+        "text": "唐は皇后の下に貴妃・淑妃・徳妃・賢妃を各一人置いて「夫人」とし、正一品とした。",
+        "claimIds": ["kh-hi-tang"]
+      }
+    },
+    {
+      "aspect": "title",
+      "label": "楊貴妃の「貴妃」",
+      "inWork": {
+        "text": "皇帝の寵妃・玉葉妃の位は貴妃で、のちに東宮となる男児を産む。",
+        "claimIds": ["kh-hi-gyokuyou"]
+      },
+      "inMyth": {
+        "text": "唐の玄宗の寵妃・楊貴妃は、宮中で「娘子」と呼ばれ、その待遇は実質的に皇后と同じだった。",
+        "claimIds": ["kh-hi-yang"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作中の四つの位の名は、唐の四夫人と完全に一致する。ただし『旧唐書』の並び順は貴妃・淑妃・徳妃・賢妃で、作品は四人を宮の名で区別している。宝石の名の宮に住むという設定は、史料には見られない作品独自のもの。",
+      "claimIds": ["kh-hi-work", "kh-hi-tang", "kh-hi-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kh-hi-work",
+      "text": "作中の上級妃は、宝石の名を冠した四つの宮に住む正一品の四夫人で、翡翠宮の玉葉妃は貴妃、水晶宮の梨花妃は賢妃、金剛宮の里樹妃は徳妃、柘榴宮の阿多妃は淑妃である。阿多妃が去ったあとは楼蘭妃が淑妃として柘榴宮に入る。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「上級妃」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-hi-gyokuyou",
+      "text": "玉葉妃は翡翠宮に住む皇帝の寵妃で、位は貴妃。のちに東宮となる男児を出産し、「玉葉后」と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「玉葉妃」・あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-hi-tang",
+      "text": "唐は隋の制度にならい、皇后の下に貴妃・淑妃・徳妃・賢妃を各一人置いて夫人とし、正一品とした。",
+      "classification": "fact",
+      "sourceIds": ["jiu-tangshu"],
+      "sourceLocation": "『旧唐書』巻51 后妃伝上・序（「唐因隋制，皇后之下，有貴妃、淑妃、德妃、賢妃各一人，為夫人，正一品」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-hi-yang",
+      "text": "『旧唐書』楊貴妃伝によれば、楊貴妃は宮中で「娘子」と呼ばれ、その礼遇は実質的に皇后と同じだった。",
+      "classification": "fact",
+      "sourceIds": ["jiu-tangshu"],
+      "sourceLocation": "『旧唐書』巻51 楊貴妃伝（「宮中呼為『娘子』，禮數實同皇后」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-hi-cmp",
+      "text": "作中の位名は唐の四夫人と一致するが、宝石の名を冠した宮に住むという設定は作品独自のものである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kusuriya-no-hitorigoto",
+    "wikipedia-ja-kusuriya",
+    "jiu-tangshu"
+  ],
+  "articleIds": []
+}

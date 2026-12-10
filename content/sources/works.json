@@ -1122,5 +1122,25 @@
     "url": "https://fate-strange-fake.com/character/",
     "urlLabel": "TVアニメ『Fate/strange Fake』公式サイト",
     "notes": "アニメの公式サイト。キャラクター「セイバー」の真名・異名・宝具の解説を確認した。"
+  },
+  {
+    "id": "work-kusuriya-no-hitorigoto",
+    "title": "薬屋のひとりごと",
+    "author": "日向夏",
+    "type": "work",
+    "publishedPeriod": "2011年〜（小説）、2023年〜（テレビアニメ）",
+    "publisher": "イマジカインフォス（ヒーロー文庫）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「薬屋のひとりごと」の記述でも確認している。"
+  },
+  {
+    "id": "natalie-kusuriya-season3",
+    "title": "「薬屋のひとりごと」第3期に上田麗奈、PVも公開　劇場版オリキャラもお披露目",
+    "author": "コミックナタリー編集部",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年8月15日（2026年12月10日閲覧）",
+    "url": "https://natalie.mu/comic/news/685312",
+    "urlLabel": "コミックナタリー",
+    "notes": "テレビアニメ第3期の放送開始日（2026年10月2日）、第3期のあらすじ、白娘々（パイニャンニャン）の公式の人物紹介（白い肌・白い髪・赤い瞳をもつ「謎の仙女」）を伝えるニュース記事。著作権表記は「©日向夏・イマジカインフォス／「薬屋のひとりごと」製作委員会」。"
   }
 ]

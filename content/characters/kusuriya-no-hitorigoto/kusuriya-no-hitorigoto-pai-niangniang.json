@@ -1,0 +1,133 @@
+{
+  "id": "kusuriya-no-hitorigoto-pai-niangniang",
+  "slug": "kusuriya-no-hitorigoto-pai-niangniang",
+  "name": "白娘々",
+  "reading": "パイニャンニャン",
+  "alternativeNames": ["白娘娘"],
+  "workId": "kusuriya-no-hitorigoto",
+  "seoTitle": "白娘々（薬屋のひとりごと）の元ネタは？白蛇伝の白娘子",
+  "seoDescription": "『薬屋のひとりごと』第3期の白娘々（パイニャンニャン）の元ネタと考えられる白蛇伝の白娘子を解説。白い髪と赤い瞳で蛇神として崇められる謎の仙女と、『警世通言』で雷峰塔に封じられた白蛇の精を、原典にもとづいて比べます。",
+  "description": {
+    "text": "テレビアニメ第3期に登場する謎の仙女。透き通るような白い肌、白い髪、赤い瞳をもち、その容貌から蛇神として人々の注目を集める。旅芸人を装って各地で暗躍し、「心癒し、俗世の痛みを消すことのできる薬」をささやく。",
+    "claimIds": ["kh-pai-work", "kh-pai-pv"]
+  },
+  "nameOrigin": {
+    "text": "名前の「白娘」は、中国の白蛇伝説のヒロイン・白娘子と同じ字。「娘娘（ニャンニャン）」は中国語で女神や皇后などへの敬称として使われる語。作者が白蛇伝を由来と明言した資料は確認できていない。",
+    "claimIds": ["kh-pai-cmp-name"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "bai-niangzi",
+      "label": "白娘子（白蛇伝）",
+      "inWork": {
+        "text": "白い髪と赤い瞳をもつ「白娘々」は、その姿から蛇神として注目を集める。第3期の第53話のサブタイトルは「白蛇仙女」。",
+        "claimIds": ["kh-pai-work", "kh-pai-ep"]
+      },
+      "inMyth": {
+        "text": "『警世通言』巻28「白娘子永鎮雷峰塔」の白娘子は、美女に化けた白蛇の精。部屋で吊り桶ほどもある太い白蛇の姿を見られ、最後は三尺ほどの白蛇に戻される。",
+        "claimIds": ["kh-pai-myth-snake"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "bai-niangzi",
+      "label": "雷峰塔に封じられた白蛇",
+      "inWork": {
+        "text": "白娘々は人々を惑わす謎の仙女として巷を騒がせ、茘の国に影を落とす。",
+        "claimIds": ["kh-pai-pv"]
+      },
+      "inMyth": {
+        "text": "白娘子は金山寺の法海禅師に正体を暴かれ、侍女の青魚の精・青青とともに鉢盂に封じられて、雷峰塔の下に閉じこめられた。",
+        "claimIds": ["kh-pai-myth-leifeng"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の白娘子は人ならぬ白蛇の精だが、許宣を一途に慕う女性として描かれる。作中の白娘々は、白い容姿のために蛇神として崇められる人物で、その姿と人々の信仰を利用して暗躍する。白蛇伝の「白い蛇の女」というイメージを、人を惑わす仙女の物語に移していると読める。",
+      "claimIds": ["kh-pai-work", "kh-pai-myth-snake", "kh-pai-cmp"]
+    },
+    {
+      "text": "白蛇伝は日本にも伝わり、上田秋成『雨月物語』の「蛇性の婬」に翻案された。こちらでも、美女・真女児の正体は蛇で、道成寺の法海和尚に鉢へ封じられる。",
+      "claimIds": ["kh-pai-ugetsu"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kh-pai-work",
+      "text": "白娘々（パイニャンニャン）は透き通るような白い肌、白い髪、赤い瞳をもつ謎の仙女で、その容貌から蛇神として注目を集め、旅芸人を装って各地で暗躍する。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kusuriya-season3", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "コミックナタリー 2026年8月15日の記事／Wikipedia「薬屋のひとりごと」：登場人物「白娘々」",
+      "note": "容姿と「謎の仙女」はコミックナタリーが伝える公式の人物紹介で確認。「蛇神として注目を集める」「旅芸人を装う」は Wikipedia 日本語版の記述で、原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-pai-pv",
+      "text": "第3期の本PVは、白娘々の「心癒し、俗世の痛みを消すことのできる薬」という言葉で終わる。第3期のあらすじでは、人々を惑わす謎の仙女の噂が飛び交い始める。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kusuriya-season3"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年8月15日の記事"
+    },
+    {
+      "id": "kh-pai-ep",
+      "text": "テレビアニメ第3期の第53話のサブタイトルは「白蛇仙女」である。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kusuriya-anime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと (アニメ)」：各話リスト（第3期）",
+      "note": "Wikipedia 日本語版の各話リストで確認。公式サイトでの照合は未実施。"
+    },
+    {
+      "id": "kh-pai-myth-snake",
+      "text": "『警世通言』巻28「白娘子永鎮雷峰塔」の白娘子は白蛇の精で、その部屋には吊り桶ほどの太さの白蛇がとぐろを巻いているのが目撃された。法海禅師の前で、白娘子は三尺ほどの白蛇の姿に戻った。",
+      "classification": "fact",
+      "sourceIds": ["jingshi-tongyan"],
+      "sourceLocation": "『警世通言』巻28「白娘子永鎮雷峰塔」",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-pai-myth-leifeng",
+      "text": "法海禅師は白蛇と青魚を鉢盂に入れて封じ、雷峰寺の前に置いて塔を築かせた。禅師は「西湖の水が涸れ、雷峰塔が倒れるとき、白蛇は世に出る」という偈を残した。",
+      "classification": "fact",
+      "sourceIds": ["jingshi-tongyan"],
+      "sourceLocation": "『警世通言』巻28「白娘子永鎮雷峰塔」末尾（「西湖水乾，江湖不起，雷峰塔倒，白蛇出世」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-pai-ugetsu",
+      "text": "『雨月物語』「蛇性の婬」では、豊雄に言い寄った真女児の正体は蛇で、道成寺の法海和尚が袈裟で捕らえて鉄鉢に封じた。校注者の鵜月洋は、注で『警世通言』「白娘子永鎮雷峰塔」の対応箇所を挙げている。",
+      "classification": "fact",
+      "sourceIds": ["ugetsu-monogatari"],
+      "sourceLocation": "『雨月物語』巻四「蛇性の婬」末尾／鵜月洋校注の注（三九一など）",
+      "verificationStatus": "verified",
+      "note": "青空文庫の校注本の本文と注で照合。"
+    },
+    {
+      "id": "kh-pai-cmp-name",
+      "text": "「白娘々」の名は白蛇伝の白娘子と「白娘」の字を共有する。作者が白蛇伝を由来と明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kh-pai-cmp",
+      "text": "作品は、白蛇伝の「白い蛇の女」というイメージを、白い容姿のために蛇神として崇められる人物に移している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "natalie-kusuriya-season3",
+    "wikipedia-ja-kusuriya",
+    "wikipedia-ja-kusuriya-anime",
+    "jingshi-tongyan",
+    "ugetsu-monogatari"
+  ],
+  "articleIds": []
+}

@@ -1256,5 +1256,61 @@
     "url": "https://archive.org/details/annalsofrogerdeh02hoveuoft",
     "urlLabel": "Internet Archive（Riley 英訳 第2巻）",
     "notes": "12世紀イングランドの聖職者ロジャー・オブ・ハウデンが書いた年代記。リチャード1世の十字軍と死を同時代の記録として伝える。箇所は Riley 英訳第2巻の年とページで示す。"
+  },
+  {
+    "id": "jingshi-tongyan",
+    "title": "警世通言",
+    "originalTitle": "警世通言",
+    "author": "馮夢龍（編）",
+    "type": "primary",
+    "publishedPeriod": "1624年（明・天啓4年）",
+    "url": "https://zh.wikisource.org/wiki/%E8%AD%A6%E4%B8%96%E9%80%9A%E8%A8%80",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "明末の馮夢龍が編んだ白話短編小説集「三言」の一つ。第28巻「白娘子永鎮雷峰塔」は、白蛇の精・白娘子と青魚の精・青青、杭州の青年・許宣の物語で、のちの「白蛇伝」の基本形とされる。箇所は巻数で示す。"
+  },
+  {
+    "id": "ugetsu-monogatari",
+    "title": "雨月物語",
+    "author": "上田秋成",
+    "translator": "鵜月洋（校注）",
+    "type": "primary",
+    "publishedPeriod": "1776年（安永5年）刊",
+    "publisher": "角川文庫『改訂 雨月物語 現代語訳付き』（2006年）を底本とする青空文庫版",
+    "url": "https://www.aozora.gr.jp/cards/001271/card60608.html",
+    "urlLabel": "青空文庫（校注 雨月物語）",
+    "notes": "江戸時代の読本。中国の白話小説を下敷きにした怪異譚9編を収める。巻四「蛇性の婬」は『警世通言』巻28「白娘子永鎮雷峰塔」を翻案したもので、青空文庫版の鵜月洋の注にも原話の該当句が多数挙げられている。"
+  },
+  {
+    "id": "jiu-tangshu",
+    "title": "旧唐書",
+    "originalTitle": "舊唐書",
+    "author": "劉昫ほか",
+    "type": "primary",
+    "publishedPeriod": "945年（後晋）",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "唐の歴史を記した正史。巻51「后妃伝上」の序に唐の後宮の位階（皇后の下の四夫人・九嬪など）が、同巻の楊貴妃伝に玄宗の寵妃・楊貴妃の事績が記される。"
+  },
+  {
+    "id": "hanshu",
+    "title": "漢書",
+    "originalTitle": "漢書",
+    "author": "班固",
+    "type": "primary",
+    "publishedPeriod": "1世紀後半（後漢）",
+    "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "前漢の歴史を記した正史。巻96「西域伝」に、タリム盆地のオアシス国家・楼蘭（のちの鄯善）の記事がある。"
+  },
+  {
+    "id": "hou-hanshu",
+    "title": "後漢書",
+    "originalTitle": "後漢書",
+    "author": "范曄",
+    "type": "primary",
+    "publishedPeriod": "5世紀（南朝宋）",
+    "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "後漢の歴史を記した正史。巻78「宦者列伝」の序は、宦官の起源と、後漢以降に宦官がもっぱら去勢者から選ばれたことを述べる。"
   }
 ]

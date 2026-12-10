@@ -1,0 +1,280 @@
+{
+  "id": "kusuriya-no-hitorigoto",
+  "slug": "kusuriya-no-hitorigoto",
+  "title": "薬屋のひとりごと",
+  "reading": "くすりやのひとりごと",
+  "type": "novel",
+  "mediaTypes": ["novel", "manga", "anime"],
+  "author": "日向夏",
+  "period": "2011年〜（「小説家になろう」連載開始）、2014年〜（ヒーロー文庫）、2023年〜（テレビアニメ。第3期は2026年10月〜）",
+  "description": "架空の中華風の帝国「茘（リー）」の後宮を舞台に、薬師の少女・猫猫（マオマオ）が薬と毒の知識で宮廷の事件の謎を解くミステリー。上級妃の位や宦官、楼蘭、白蛇の仙女など、中国の歴史と伝説に由来する要素が多く登場する。",
+  "world": "舞台は、中国の王朝を思わせる架空の帝国「茘」。皇帝の妃たちが暮らす後宮には、2000人の官女と1000人の宦官が仕えています。後宮の頂点に立つのは、宝石の名を冠した四つの宮に住む「上級妃」で、それぞれ貴妃・賢妃・徳妃・淑妃の位をもっています。\n\n物語は後宮から始まり、外廷、花街、さらに西の都や隣国へと広がっていきます。2026年10月に始まったテレビアニメ第3期では、「国を襲う災害の予兆」と、人々を惑わす謎の仙女・白娘々（パイニャンニャン）の噂が描かれます。",
+  "synopsis": "花街で薬師として働いていた少女・猫猫は、薬草を採りに出かけた森で人さらいにあい、後宮に下女として売られてしまいます。年季が明けるまで目立たずに過ごすつもりでしたが、皇子たちが衰弱していく事件の原因を見抜いたことから、後宮を管理する美形の宦官・壬氏（ジンシ）に目をつけられます。\n\n猫猫は上級妃の一人・玉葉妃の毒見役に取り立てられ、壬氏に頼まれるまま、後宮で起こる不可解な事件の謎を、薬と毒の知識で解き明かしていくことになります。",
+  "mythologyIds": ["chinese", "ancient-china"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-kusuriya-no-hitorigoto",
+    "natalie-kusuriya-season3",
+    "wikipedia-ja-kusuriya",
+    "wikipedia-ja-kusuriya-anime",
+    "jingshi-tongyan",
+    "ugetsu-monogatari",
+    "jiu-tangshu",
+    "hanshu",
+    "hou-hanshu",
+    "taketori-monogatari"
+  ],
+  "highlights": [
+    {
+      "title": "白娘々と「白蛇伝」",
+      "text": "第3期に登場する謎の仙女・白娘々（パイニャンニャン）は、白い髪と赤い瞳をもち、その姿から蛇神として人々の注目を集めます。名前から思い浮かぶのは、中国の白蛇伝説のヒロイン・白娘子。明末の小説『警世通言』では、美女に化けた白蛇の精が西湖のほとりで青年と結ばれ、最後は雷峰塔の下に封じられます。"
+    },
+    {
+      "title": "上級妃の位は唐の「四夫人」",
+      "text": "玉葉妃は貴妃、梨花妃は賢妃、里樹妃は徳妃、阿多妃（のちに楼蘭妃）は淑妃。作中の上級妃の四つの位は、唐の後宮で皇后に次ぐ「四夫人」（貴妃・淑妃・徳妃・賢妃、正一品）と同じ名前です。楊貴妃の「貴妃」も、この位の一つでした。"
+    },
+    {
+      "title": "「楼蘭」はシルクロードの幻の王国",
+      "text": "楼蘭妃の名の「楼蘭」は、タリム盆地の東端にあったオアシス国家の名です。『漢書』西域伝は「鄯善国、本名は楼蘭」と記し、漢と匈奴のあいだで揺れ動いた国として描いています。"
+    }
+  ],
+  "seoTitle": "薬屋のひとりごとの元ネタとは？白娘々と白蛇伝、唐の後宮制度から解説",
+  "seoDescription": "『薬屋のひとりごと』の元ネタを解説。第3期の白娘々（パイニャンニャン）と白蛇伝の白娘子、上級妃の貴妃・賢妃・徳妃・淑妃と唐の四夫人、壬氏が装う宦官、楼蘭妃の名の由来の楼蘭王国まで、原典と作品独自の設定を区別して紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『薬屋のひとりごと』は、架空の中華風の帝国「茘」の後宮を舞台にしたミステリーです。作品の世界は架空ですが、上級妃の位、宦官、楼蘭、白蛇の仙女など、中国の歴史や伝説から取られたと考えられる要素が多く登場します。ここでは、それらの元ネタを、**原典・史料で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["kh-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "白娘々と白蛇伝説"
+    },
+    {
+      "type": "paragraph",
+      "text": "テレビアニメ第3期（2026年10月〜）に登場する白娘々（パイニャンニャン）は、透き通るような白い肌、白い髪、赤い瞳をもち、巷を騒がせている謎の仙女です。その容貌から蛇神として注目を集め、旅芸人を装って各地で暗躍します。第3期の第53話のサブタイトルは「白蛇仙女」です。",
+      "claimIds": ["kh-w-pai", "kh-w-ep"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「白い蛇の仙女」といえば、中国でもっとも有名なのは白蛇伝説のヒロイン・白娘子です。明末の馮夢龍が編んだ『警世通言』（1624年）巻28「白娘子永鎮雷峰塔」では、白蛇の精・白娘子が美女に化けて杭州の青年・許宣と結ばれますが、金山寺の法海禅師に正体を暴かれ、西湖のほとりの雷峰塔の下に封じられます。くわしくは[白娘子](/figures/bai-niangzi/)の人物ページで紹介しています。",
+      "claimIds": ["kh-w-baishe"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「白娘々」と「白娘子」",
+      "text": "「白娘々」という名と、白い姿で蛇神として崇められる設定は、白蛇伝の白娘子を強く連想させます。ただし、作者が白蛇伝を元ネタにしたと明言した資料は確認できていません。また、原典の白娘子は人を惑わす妖怪でありながら許宣を一途に慕う存在ですが、作中の白娘々は、白い容姿を利用して人々を惑わす人間として描かれています。",
+      "claimIds": ["kh-w-cmp-pai"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "上級妃の位と唐の後宮制度"
+    },
+    {
+      "type": "paragraph",
+      "text": "作中の後宮で最も格式が高いのは、宝石の名を冠した四つの宮に住む「上級妃」です。翡翠宮の玉葉妃は貴妃、水晶宮の梨花妃は賢妃、金剛宮の里樹妃は徳妃、柘榴宮の阿多妃は淑妃で、阿多妃が後宮を去ったあとは楼蘭妃が淑妃として柘榴宮に入ります。",
+      "claimIds": ["kh-w-hi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この四つの位の名は、唐の後宮制度とそのまま一致します。『旧唐書』后妃伝の序は、唐は隋の制度にならい、皇后の下に貴妃・淑妃・徳妃・賢妃を各一人置いて「夫人」とし、正一品としたと記しています。その下には九嬪（正二品）、婕妤（正三品）、美人（正四品）、才人（正五品）などが続きました。",
+      "claimIds": ["kh-w-tang"]
+    },
+    {
+      "type": "paragraph",
+      "text": "唐の玄宗に愛された楊貴妃の「貴妃」も、この四夫人の筆頭の位です。『旧唐書』楊貴妃伝によれば、宮中で彼女は「娘子」と呼ばれ、その待遇は実質的に皇后と同じでした。",
+      "claimIds": ["kh-w-yang"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "壬氏と宦官"
+    },
+    {
+      "type": "paragraph",
+      "text": "壬氏は、後宮の管理を担当する美形の宦官として登場します。宦官は、去勢されて宮中に仕えた男性の官人です。『後漢書』宦者列伝の序は、宦官の起源を古い時代にさかのぼらせ、後漢の中興のはじめには宦官をすべて去勢者から採るようになったと記しています。",
+      "claimIds": ["kh-w-jinshi", "kh-w-eunuch"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "楼蘭妃と楼蘭王国"
+    },
+    {
+      "type": "paragraph",
+      "text": "楼蘭妃は、有力な一族「子（シ）」の娘で、阿多妃と入れ替わりに淑妃となった上級妃です。名前の「楼蘭」は、西域にあったオアシス国家の名と同じです。『漢書』西域伝は「鄯善国、本名は楼蘭」と記し、楼蘭が漢の西域への道筋にあたり、漢と匈奴のあいだで揺れ動いたことを伝えています。",
+      "claimIds": ["kh-w-rouran", "kh-w-loulan"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「火鼠の皮衣」——かぐや姫の難題"
+    },
+    {
+      "type": "paragraph",
+      "text": "第3期の第50話には「火鼠の皮衣」というサブタイトルがつけられています。火鼠の皮衣（かわごろも）は、『竹取物語』でかぐや姫が求婚者の右大臣阿倍御主人に求めた宝です。御主人は唐土の商人から手に入れた皮衣を差し出しましたが、火にくべるとめらめらと燃えてしまい、偽物だとわかりました。",
+      "claimIds": ["kh-w-ep", "kh-w-hinezumi"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "中国の伝説と日本の古典の交わり",
+      "text": "火鼠の皮衣は、日本の物語の中で「唐土にある」とされた宝です。中国風の世界を舞台にした作品が、そのサブタイトルに日本の古典の言葉を用いているのは興味深い点です。ただし、この回の内容と『竹取物語』との関係は、本ページでは確認できていません。",
+      "claimIds": ["kh-w-cmp-hinezumi"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典・史実と作品独自の設定の違い"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**国と時代**：作品の「茘」は架空の国で、特定の王朝を描いたものではない。上級妃の位名は唐の制度と一致するが、宝石の名を冠した四つの宮は作品独自の設定",
+        "**白娘々**：白蛇伝の白娘子は白蛇の精だが、作中の白娘々は蛇神として崇められる人物として描かれる",
+        "**楼蘭**：史実の楼蘭は国の名。作品では上級妃の名として使われている"
+      ],
+      "claimIds": [
+        "kh-w-hi",
+        "kh-w-tang",
+        "kh-w-pai",
+        "kh-w-baishe",
+        "kh-w-rouran",
+        "kh-w-loulan"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じく中国の伝説から生まれたキャラクターは、[妲己](/figures/daji/)や[哪吒](/figures/nezha/)の人物ページからたどれます。",
+      "claimIds": ["kh-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kh-w-setting",
+      "text": "『薬屋のひとりごと』は、架空の中華風の帝国「茘（リー）」を舞台に、後宮に勤める少女・猫猫が薬学の知識で宮廷の事件の謎を解く物語である。2011年10月に「小説家になろう」で連載が始まった。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：概要",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-w-pai",
+      "text": "白娘々（パイニャンニャン）は、透き通るような白い肌、白い髪、赤い瞳をもち、巷を騒がせている謎の仙女である。その容貌から蛇神として注目を集め、旅芸人を装って各地で暗躍する。テレビアニメ第3期は2026年10月2日に放送が始まった。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kusuriya-season3", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "コミックナタリー 2026年8月15日の記事／Wikipedia「薬屋のひとりごと」：登場人物「白娘々」",
+      "note": "白い肌・白い髪・赤い瞳の「謎の仙女」であることと第3期の放送開始日は、公式発表を伝えるコミックナタリーの記事で確認。「蛇神として注目を集める」「旅芸人を装う」は Wikipedia 日本語版の記述によるもので、原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-w-ep",
+      "text": "テレビアニメ第3期の第50話のサブタイトルは「火鼠の皮衣」、第53話のサブタイトルは「白蛇仙女」である。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kusuriya-anime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと (アニメ)」：各話リスト（第3期）",
+      "note": "Wikipedia 日本語版の各話リストで確認。公式サイトでの照合は未実施。"
+    },
+    {
+      "id": "kh-w-baishe",
+      "text": "『警世通言』巻28「白娘子永鎮雷峰塔」では、白蛇の精・白娘子が杭州の青年・許宣と結ばれるが、金山寺の法海禅師に正体を暴かれ、青魚の精・青青とともに鉢盂に封じられて、雷峰寺の前に築かれた塔（雷峰塔）の下に閉じこめられる。",
+      "classification": "fact",
+      "sourceIds": ["jingshi-tongyan"],
+      "sourceLocation": "『警世通言』巻28「白娘子永鎮雷峰塔」末尾",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-w-cmp-pai",
+      "text": "「白娘々」という名と、白い姿で蛇神として注目を集める設定は、白蛇伝の白娘子を連想させる。作者がこれを元ネタとしたと明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kh-w-hi",
+      "text": "作中の上級妃は、宝石の名を冠した四つの宮に住む正一品の四夫人で、翡翠宮の玉葉妃は貴妃、水晶宮の梨花妃は賢妃、金剛宮の里樹妃は徳妃、柘榴宮の阿多妃は淑妃である。阿多妃が去ったあとは楼蘭妃が淑妃として柘榴宮に入る。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「上級妃」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-w-tang",
+      "text": "唐は隋の制度にならい、皇后の下に貴妃・淑妃・徳妃・賢妃を各一人置いて夫人とし、正一品とした。その下に九嬪（正二品）、婕妤九人（正三品）、美人九人（正四品）、才人九人（正五品）などを置いた。",
+      "classification": "fact",
+      "sourceIds": ["jiu-tangshu"],
+      "sourceLocation": "『旧唐書』巻51 后妃伝上・序（「唐因隋制，皇后之下，有貴妃、淑妃、德妃、賢妃各一人，為夫人，正一品」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-w-yang",
+      "text": "『旧唐書』楊貴妃伝によれば、楊貴妃は宮中で「娘子」と呼ばれ、その礼遇は実質的に皇后と同じだった。",
+      "classification": "fact",
+      "sourceIds": ["jiu-tangshu"],
+      "sourceLocation": "『旧唐書』巻51 楊貴妃伝（「宮中呼為『娘子』，禮數實同皇后」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-w-jinshi",
+      "text": "壬氏は後宮の管理を担当する美形の宦官として登場するが、その正体は現皇帝の弟とされる人物である。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「壬氏」「華瑞月」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-w-eunuch",
+      "text": "『後漢書』宦者列伝の序は、宦官が古くから王朝に仕えていたことを述べ、後漢の中興のはじめには宦官をすべて去勢者（閹人）から採り、ほかの士人を交えなくなったと記す。",
+      "classification": "fact",
+      "sourceIds": ["hou-hanshu"],
+      "sourceLocation": "『後漢書』巻78 宦者列伝・序（「中興之初，宦官悉用閹人，不復雜調他士」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合（同ページは簡体字が混じる版面）。"
+    },
+    {
+      "id": "kh-w-rouran",
+      "text": "楼蘭妃は、子（シ）一族の当主・子昌の娘で、阿多妃と入れ替わりに柘榴宮に入った淑妃である。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「楼蘭妃」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "kh-w-loulan",
+      "text": "『漢書』西域伝は「鄯善国、本名は楼蘭」と記す。楼蘭は漢から西域へ向かう道筋にあたり、漢の使者を攻撃したり匈奴の耳目となったりしたため、武帝の時代に漢の攻撃を受けた。",
+      "classification": "fact",
+      "sourceIds": ["hanshu"],
+      "sourceLocation": "『漢書』巻96上 西域伝上「鄯善国」（「鄯善國，本名樓蘭」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-w-hinezumi",
+      "text": "『竹取物語』で、かぐや姫は右大臣阿倍御主人に「唐土にある火鼠の裘」を求めた。御主人は唐土の王卿から手に入れた皮衣を差し出したが、火にくべるとめらめらと燃え、偽物だとわかった。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』「火鼠の裘」の段",
+      "verificationStatus": "verified",
+      "note": "ウィキソースの國民文庫本で照合。"
+    },
+    {
+      "id": "kh-w-cmp-hinezumi",
+      "text": "中国風の世界を舞台にした作品が、日本の古典『竹取物語』の宝「火鼠の皮衣」をサブタイトルに用いている。回の内容と『竹取物語』との関係は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
+}

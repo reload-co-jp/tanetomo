@@ -1,0 +1,79 @@
+{
+  "id": "kusuriya-no-hitorigoto-rouran",
+  "slug": "kusuriya-no-hitorigoto-rouran",
+  "name": "楼蘭妃",
+  "reading": "ロウランひ",
+  "alternativeNames": ["楼蘭"],
+  "workId": "kusuriya-no-hitorigoto",
+  "originNoun": "中国史",
+  "seoTitle": "楼蘭妃（薬屋のひとりごと）の元ネタは？西域の楼蘭王国",
+  "seoDescription": "『薬屋のひとりごと』の楼蘭妃の名の元ネタと考えられる西域のオアシス国家・楼蘭を解説。『漢書』西域伝の「鄯善国、本名は楼蘭」の記述から、漢と匈奴のあいだで揺れた国の歴史と、子一族の娘として描かれる楼蘭妃を比べます。",
+  "description": {
+    "text": "有力な一族「子（シ）」の当主・子昌の娘で、阿多妃と入れ替わりに柘榴宮に入った淑妃。会うたびに化粧や衣装を大きく変え、皇帝にも別人のような印象を与える。",
+    "claimIds": ["kh-rr-work"]
+  },
+  "nameOrigin": {
+    "text": "名前は、西域（現在の中国・新疆ウイグル自治区）にあったオアシス国家「楼蘭」と同じ。作者が楼蘭王国を由来と明言した資料は確認できていない。",
+    "claimIds": ["kh-rr-loulan", "kh-rr-cmp-name"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "楼蘭王国",
+      "inWork": {
+        "text": "子一族の娘で、上級妃の一人・淑妃となる。",
+        "claimIds": ["kh-rr-work"]
+      },
+      "inMyth": {
+        "text": "『漢書』西域伝は「鄯善国、本名は楼蘭」と記す。楼蘭は漢から西域へ向かう道筋にあり、漢の使者を襲ったり匈奴の耳目となったりしたため、漢の攻撃を受けた。",
+        "claimIds": ["kh-rr-loulan"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の楼蘭は、漢と匈奴という二つの大国にはさまれ、どちらにつくかで揺れ動いた国だった。楼蘭妃も、皇帝の妃でありながら実家の子一族の思惑を背負った人物として描かれる。この重なりは編集部の読みで、作品が楼蘭の歴史を踏まえているという根拠はない。",
+      "claimIds": ["kh-rr-loulan", "kh-rr-work", "kh-rr-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kh-rr-work",
+      "text": "楼蘭妃は、子（シ）一族の当主・子昌の娘で、阿多妃と入れ替わりに柘榴宮に入った淑妃である。派手な化粧と様々な衣装で外見を頻繁に変え、皇帝も通うたびに別人のような印象を受ける。",
+      "classification": "creative",
+      "sourceIds": ["work-kusuriya-no-hitorigoto", "wikipedia-ja-kusuriya"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「薬屋のひとりごと」：登場人物「楼蘭妃」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。物語後半の正体にかかわる設定は、ネタバレを避けて扱わない。"
+    },
+    {
+      "id": "kh-rr-loulan",
+      "text": "『漢書』西域伝は「鄯善国、本名は楼蘭」と記し、王は扞泥城を治所とし、陽関から1600里の位置にあったとする。楼蘭は漢の西域への道筋にあたり、漢の使者を攻撃し、たびたび匈奴の耳目となったため、武帝は趙破奴を遣わして攻撃させた。",
+      "classification": "fact",
+      "sourceIds": ["hanshu"],
+      "sourceLocation": "『漢書』巻96上 西域伝上「鄯善国」（「鄯善國，本名樓蘭，王治扞泥城，去陽關千六百里」）",
+      "verificationStatus": "verified",
+      "note": "Wikisource の原文で照合。"
+    },
+    {
+      "id": "kh-rr-cmp-name",
+      "text": "楼蘭妃の名は西域のオアシス国家・楼蘭と同じである。作者がこれを由来と明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "kh-rr-cmp",
+      "text": "二つの大国のあいだで揺れた楼蘭と、皇帝の妃でありながら実家の思惑を背負う楼蘭妃の立場は重ねて読めるが、作品がこれを踏まえているという根拠はない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kusuriya-no-hitorigoto",
+    "wikipedia-ja-kusuriya",
+    "hanshu"
+  ],
+  "articleIds": []
+}
