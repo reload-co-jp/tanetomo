@@ -293,5 +293,16 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "テレビアニメの放送期間・アニメーション制作・各話サブタイトル（第3期第50話「火鼠の皮衣」、第53話「白蛇仙女」など）の確認に使用。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-yasei-no-lastboss",
+    "title": "野生のラスボスが現れた!（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月10日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%9F%E3%81%AE%E3%83%A9%E3%82%B9%E3%83%9C%E3%82%B9%E3%81%8C%E7%8F%BE%E3%82%8C%E3%81%9F!",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品のあらすじ、覇道十二星天・七英雄などの登場人物、テレビアニメの放送期間の確認に使用。原作・公式資料での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
   }
 ]

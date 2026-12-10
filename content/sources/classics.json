@@ -1312,5 +1312,17 @@
     "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8",
     "urlLabel": "Wikisource（原文）",
     "notes": "後漢の歴史を記した正史。巻78「宦者列伝」の序は、宦官の起源と、後漢以降に宦官がもっぱら去勢者から選ばれたことを述べる。"
+  },
+  {
+    "id": "ovid-fasti",
+    "title": "祭暦",
+    "originalTitle": "Fasti",
+    "author": "オウィディウス",
+    "translator": "J. G. フレイザー 英訳（1931年）",
+    "type": "primary",
+    "publishedPeriod": "8年頃（未完）",
+    "url": "https://www.theoi.com/Text/OvidFasti5.html",
+    "urlLabel": "Theoi Project（フレイザー英訳）",
+    "notes": "ローマの暦に沿って祭礼と星座の由来を語るラテン語の詩。第5巻に、大地がけしかけた蠍がオリオンを襲い、オリオンが星になった話がある。箇所は巻と行で示す。"
   }
 ]

@@ -1,0 +1,76 @@
+{
+  "id": "yasei-no-lastboss-scorpius",
+  "slug": "yasei-no-lastboss-scorpius",
+  "name": "スコルピウス",
+  "reading": "すこるぴうす",
+  "alternativeNames": [],
+  "workId": "yasei-no-lastboss",
+  "seoTitle": "スコルピウス（野生のラスボスが現れた！）の元ネタは？オリオンを襲った蠍",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のスコルピウスの元ネタは、ギリシャ・ローマ神話で狩人オリオンを襲った蠍。毒の女王と呼ばれる作品の設定と、オウィディウス『祭暦』が語る蠍座の由来を比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で「蠍」の座を与えられたエンペラーバーサクスコーピオン。毒の女王とも呼ばれる。かつて災害級の魔物として恐れられたが、ルファスに敗れて配下となり、ルファスに激しい愛情を向ける。",
+    "claimIds": ["lb-sc-work", "lb-sc-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "オリオンを襲った蠍",
+      "inWork": {
+        "text": "「蠍」の称号をもつ魔物で、毒の女王と呼ばれる。",
+        "claimIds": ["lb-sc-work", "lb-sc-s2"]
+      },
+      "inMyth": {
+        "text": "オウィディウス『祭暦』では、「倒せぬ獣はない」と豪語したオリオンに大地が蠍をけしかけ、オリオンは星々のあいだに置かれた。",
+        "claimIds": ["lb-myth-scorpion"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「スコルピウス（Scorpius）」はラテン語で蠍、蠍座の学名でもある。原典の蠍は大地が差し向けた刺客で、作品のスコルピウスも毒をもつ強大な魔物として描かれる。",
+      "claimIds": ["lb-myth-scorpion", "lb-sc-work", "lb-sc-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-sc-work",
+      "text": "スコルピウスは「蠍」の座を与えられたエンペラーバーサクスコーピオンで、毒の女王とも呼ばれる。かつて災害級魔物として恐れられたが、ルファスに敗れて軍門に下り、ルファスに強い愛情を抱いている。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「スコルピウス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-sc-s2",
+      "text": "テレビアニメ第2期の追加キャストとして、蠍の称号を持つ魔物・スコルピウス役にたかはし智秋が決定した。",
+      "classification": "creative",
+      "sourceIds": ["natalie-lastboss-s2-pv1"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年8月4日の記事"
+    },
+    {
+      "id": "lb-myth-scorpion",
+      "text": "オリオンは「自分に倒せぬ獣はない」と口にして神々の怒りを買った。大地は蠍をけしかけて女神ラトナ（レト）を襲わせ、身を投げ出してかばったオリオンを、ラトナは星々のあいだに置いた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-fasti"],
+      "sourceLocation": "『祭暦』5巻 537–544行",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。オリオンの死については、アルテミスに射殺されたとする伝承など異説が多い。"
+    },
+    {
+      "id": "lb-sc-cmp",
+      "text": "スコルピウスはラテン語で蠍を意味し、蠍座の学名でもある。作品は、オリオンを襲った蠍の毒のイメージを「毒の女王」という異名に重ねていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "natalie-lastboss-s2-pv1",
+    "ovid-fasti"
+  ],
+  "articleIds": []
+}

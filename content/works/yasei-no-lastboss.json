@@ -1,0 +1,269 @@
+{
+  "id": "yasei-no-lastboss",
+  "slug": "yasei-no-lastboss",
+  "title": "野生のラスボスが現れた！",
+  "reading": "やせいのらすぼすがあらわれた",
+  "type": "novel",
+  "mediaTypes": ["novel", "manga", "anime"],
+  "author": "炎頭",
+  "period": "2015年〜（「小説家になろう」連載）、2016〜2019年（書籍、全9巻）、2025年〜（テレビアニメ。第2期は2026年10月〜）",
+  "description": "オンラインRPGの自キャラ「黒翼の覇王」ルファス・マファールに憑依した主人公が、200年後の世界ミズガルズで、かつての配下「覇道十二星天」を探して旅をするファンタジー。十二星天の名は黄道十二星座とその元になったギリシャ神話から、世界の名は北欧神話から取られている。",
+  "world": "舞台は、オンラインRPG『エクスゲートオンライン』の200年後にあたる世界「ミズガルズ」。かつて全世界を支配下に置いた覇王ルファス・マファールは、七英雄との戦いの末に封印されたとされ、その配下だった「覇道十二星天」は世界中に散っています。\n\n十二星天は、牡羊のアリエス、天秤のリーブラ、獅子のレオン、蟹のカルキノス、蠍のスコルピウス、双子のカストールとポルクスなど、黄道十二星座の名と称号をもつ魔物や人々です。2026年10月に始まったテレビアニメ第2期では、レオン、カルキノス、スコルピウス、カストールらが新たに登場します。",
+  "synopsis": "オンラインRPG『エクスゲートオンライン』で、初めて全世界を支配するなど無双を重ねたプレイヤーキャラクター、ルファス・マファール。そのプレイヤーである「俺」は、画面に現れた「創世神アロヴィナス」の問いに答えたことで、200年後のゲーム世界ミズガルズに飛ばされ、ルファスと一体化してしまいます。\n\nかつての部下「覇道十二星天」や、敵対した「七英雄」の動向が気になるルファスは、十二星天を連れ戻す旅に出ます。しかしその途中で、人類と対立し世界を支配しようとする「魔神族」との争いに巻き込まれていきます。",
+  "mythologyIds": ["greek", "norse"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "natalie-lastboss-s2-pv1",
+    "natalie-lastboss-s2-pv2",
+    "wikipedia-ja-yasei-no-lastboss",
+    "apollodorus-library",
+    "ovid-fasti",
+    "snorri-edda"
+  ],
+  "highlights": [
+    {
+      "title": "十二星天はギリシャ神話の星座",
+      "text": "獅子のレオンは本性を現すと「ネメアの獅子」となり、蟹のカルキノスの名はギリシャ語で「蟹」。ヘラクレスに倒されたネメアの獅子と、ヒュドラに加勢した蟹は、どちらも星座の獅子座と蟹座の由来として語られる怪物です。"
+    },
+    {
+      "title": "カストールとアルゴナウタイ",
+      "text": "双子のカストールは空を飛ぶ巨大なアルゴー船の船長で、妹のポルクスは英雄の死者を呼び出すスキル「英雄の帰還（アルゴナウタイ）」をもちます。ギリシャ神話のカストルとポリュデウケス（ポルックス）の双子は、イアソンとともにアルゴー船で金羊毛を求めた英雄たちの一員でした。"
+    },
+    {
+      "title": "世界の名「ミズガルズ」は北欧神話",
+      "text": "ミズガルズは、北欧神話で人間の住む世界の名です。『散文エッダ』では、神々が巨人ユミルのまつげを使って、巨人の攻撃から守るための砦を築き、それをミズガルズと呼んだと語られます。"
+    }
+  ],
+  "seoTitle": "野生のラスボスが現れた！の元ネタとは？覇道十二星天とギリシャ神話・北欧神話",
+  "seoDescription": "『野生のラスボスが現れた！』の元ネタを解説。覇道十二星天のレオン（ネメアの獅子）、カルキノス（ヒュドラの蟹）、スコルピウス（オリオンの蠍）、カストール（アルゴナウタイ）と、世界の名ミズガルズの由来を、原典と作品独自の設定を区別して紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『野生のラスボスが現れた！』は、ゲームの自キャラ「黒翼の覇王」ルファス・マファールに憑依した主人公が、200年後の世界ミズガルズを旅する物語です。ルファスの配下「覇道十二星天」は黄道十二星座の名をもち、その多くは星座の元になったギリシャ神話の怪物や英雄に結びついています。ここでは、テレビアニメ第2期（2026年10月〜）で登場するキャラクターを中心に、元ネタを**原典で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["lb-w-setting", "lb-w-s2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "覇道十二星天と黄道十二星座"
+    },
+    {
+      "type": "paragraph",
+      "text": "覇道十二星天は、12の星座を冠するルファスの忠実な臣下たちです。牡羊のアリエス、天秤のリーブラ、獅子のレオン、蟹のカルキノス、蠍のスコルピウス、乙女のウィルゴ、双子のカストールとポルクスなど、それぞれが星座の名と称号をもっています。",
+      "claimIds": ["lb-w-twelve"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "レオンとネメアの獅子"
+    },
+    {
+      "type": "paragraph",
+      "text": "「獅子」の称号をもつレオンは十二星天最強の魔物で、本性を現すと全長150メートルを超える「ネメアの獅子」になります。ギリシャ神話のネメアの獅子は、ヘラクレスの十二の功業の最初の相手で、どんな武器も通さない不死身の獣でした。ヘラクレスは棍棒で追いつめ、素手で首を絞めて倒しています。",
+      "claimIds": ["lb-w-leon", "lb-w-myth-lion"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "カルキノスとヒュドラの蟹"
+    },
+    {
+      "type": "paragraph",
+      "text": "「蟹」の称号をもつカルキノスは、十二星随一の防御力を誇る盾役です。カルキノス（Karkinos）はギリシャ語で蟹のこと。神話では、ヘラクレスが九つの頭の水蛇ヒュドラと戦ったとき、巨大な蟹がヒュドラに加勢してヘラクレスの足をかみましたが、すぐに踏みつぶされてしまいます。",
+      "claimIds": ["lb-w-karkinos", "lb-w-myth-crab"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "スコルピウスとオリオンの蠍"
+    },
+    {
+      "type": "paragraph",
+      "text": "「蠍」の称号をもつスコルピウスは、毒の女王とも呼ばれる魔物です。オウィディウスの『祭暦』は、大言壮語した狩人オリオンに向けて大地が蠍をけしかけ、オリオンは星になったと語ります。蠍座とオリオン座が夜空で同時に見えないのはこのためだ、という説明も広く知られています。",
+      "claimIds": ["lb-w-scorpius", "lb-w-myth-scorpion"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "カストールとアルゴナウタイ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「双子」の称号をもつカストールは巨大な錨を操る戦士で、空を飛ぶ巨大なアルゴー船の船長です。妹のポルクスとふたりで一つの座を占め、ポルクスが呼び出す英雄たち「アルゴナウタイ」を指揮します。神話のカストルとポリュデウケス（ラテン語名ポルックス）はゼウスの子の双子で、イアソンのアルゴー船に乗り組んだ英雄たち（アルゴナウタイ）の一員でした。",
+      "claimIds": ["lb-w-castor", "lb-w-myth-argo"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ミズガルズ——北欧神話の人間の世界"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の世界の名「ミズガルズ」は、北欧神話で人間が住む世界の名です。『散文エッダ』によれば、神々は巨人ユミルを殺してその体から世界を作り、巨人の攻撃に備えてユミルのまつげで砦を築き、それをミズガルズと呼びました。作中にはほかにも、ヘルヘイム、ヴァナヘイムといった北欧神話の世界の名をもつ土地が登場します。",
+      "claimIds": ["lb-w-midgard", "lb-w-myth-midgard"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "ギリシャの星座と北欧の世界",
+      "text": "作品は、配下の名と称号を黄道十二星座（ギリシャ神話）から、世界や土地の名を北欧神話から取り、二つの神話の名前を一つの世界に同居させています。星座の怪物たちが、もとの神話では英雄に倒される側だったのに対し、作品では覇王に仕える強大な臣下として描かれているのも特徴です。",
+      "claimIds": ["lb-w-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典と作品独自の設定の違い"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**レオン**：原典のネメアの獅子はヘラクレスに倒される怪物。作品では十二星天最強の魔物として、覇王ルファスに仕える",
+        "**カルキノス**：原典の蟹はヘラクレスに簡単に殺される端役。作品では十二星随一の防御力をもつ盾役",
+        "**カストール**：原典ではアルゴー船の乗組員の一人。作品ではアルゴー船の船長で、英雄の軍勢を率いる",
+        "**ミズガルズ**：原典では人間の住む世界を囲む砦の名。作品では物語の舞台となる世界全体の名"
+      ],
+      "claimIds": [
+        "lb-w-leon",
+        "lb-w-myth-lion",
+        "lb-w-karkinos",
+        "lb-w-myth-crab",
+        "lb-w-castor",
+        "lb-w-myth-argo",
+        "lb-w-midgard",
+        "lb-w-myth-midgard"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘラクレスの功業は[ヘラクレス](/figures/heracles/)、アルゴー船の冒険は[イアソン](/figures/jason/)、ミズガルズの元になった巨人は[ユミル](/figures/ymir/)の人物ページで紹介しています。",
+      "claimIds": ["lb-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-w-setting",
+      "text": "『野生のラスボスが現れた！』では、オンラインRPG『エクスゲートオンライン』のプレイヤーキャラクター、ルファス・マファールのプレイヤーである「俺」が、200年後のゲーム世界ミズガルズに飛ばされてルファスと一体化し、かつての配下「覇道十二星天」を連れ戻す旅に出る。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-w-s2",
+      "text": "テレビアニメ第2期は、TOKYO MX で2026年10月3日に放送が始まった。",
+      "classification": "creative",
+      "sourceIds": ["natalie-lastboss-s2-pv2"],
+      "verificationStatus": "verified",
+      "sourceLocation": "コミックナタリー 2026年9月11日の記事"
+    },
+    {
+      "id": "lb-w-twelve",
+      "text": "覇道十二星天は12の星座を冠するルファスの臣下たちで、牡羊のアリエス、天秤のリーブラ、獅子のレオン、蟹のカルキノス、蠍のスコルピウス、乙女のウィルゴ、双子のカストールとポルクスなどがいる。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-w-leon",
+      "text": "レオンは「獅子」の座を与えられた獅子王で、十二星天最強の存在。本性を現すと全長150メートルを超える巨体の「ネメアの獅子」となる。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「レオン」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。「獅子」の称号をもつことはコミックナタリーの記事でも確認。"
+    },
+    {
+      "id": "lb-w-karkinos",
+      "text": "カルキノスは「蟹」の座を与えられたキングクラブで、十二星随一の防御力を誇る盾役である。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「カルキノス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。「蟹の称号を持つモンスター」であることはコミックナタリーの記事でも確認。"
+    },
+    {
+      "id": "lb-w-scorpius",
+      "text": "スコルピウスは「蠍」の座を与えられたエンペラーバーサクスコーピオンで、毒の女王とも呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「スコルピウス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。「蠍の称号を持つ魔物」であることはコミックナタリーの記事でも確認。"
+    },
+    {
+      "id": "lb-w-castor",
+      "text": "カストールは「双子」の座を与えられた妖精兄妹の兄で、空を飛ぶ巨大なアルゴー船の船長。妹ポルクスがスキル「英雄の帰還（アルゴナウタイ）」で呼び出した英雄たちを指揮・統率する。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「カストール」「ポルクス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。「双子の称号の片割れで巨大な錨を操る戦士」であることはコミックナタリーの記事でも確認。"
+    },
+    {
+      "id": "lb-w-midgard",
+      "text": "作品の舞台となる世界の名はミズガルズで、作中にはヘルヘイム、ヴァナヘイムといった土地も登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：あらすじ・登場人物「アイゴケロス」「パルテノス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-w-myth-lion",
+      "text": "エウリュステウスがヘラクレスに最初に命じた仕事は、ネメアの獅子の皮を持ち帰ることだった。この獅子はテュポンの子で、傷つけることのできない獣だった。ヘラクレスは矢が効かないと知ると棍棒で追い、二つの口をもつ洞穴に追いこんで、一方の入口をふさぎ、首を絞めて殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.5.1",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-w-myth-crab",
+      "text": "ヘラクレスがレルネのヒュドラと戦ったとき、ヒュドラは彼の足に巻きつき、頭を打ち砕いても一つから二つが生えてきた。そこへ巨大な蟹がヒュドラに加勢して彼の足をかんだが、ヘラクレスは蟹を殺し、イオラオスに助けを求めた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.5.2",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-w-myth-scorpion",
+      "text": "オリオンは「自分に倒せぬ獣はない」と口にして神々の怒りを買った。大地は蠍をけしかけて女神ラトナ（レト）を襲わせ、身を投げ出してかばったオリオンを、ラトナは星々のあいだに置いた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-fasti"],
+      "sourceLocation": "『祭暦』5巻 537–544行",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。オリオンの死については、アルテミスに射殺されたとする伝承など異説が多い。"
+    },
+    {
+      "id": "lb-w-myth-argo",
+      "text": "イアソンは神託の許しを得てギリシャの勇士たちを集め、アルゴー船で船出した。集まった者には、船の舵を取ったティピュス、オルペウス、ゼウスの子カストルとポリュデウケス（ポルックス）の兄弟、ヘラクレスらがいた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.9.16",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-w-myth-midgard",
+      "text": "『散文エッダ』の「ギュルヴィたぶらかし」によれば、神々は大地のまわりの海辺の土地を巨人族に与え、巨人の攻撃に備えて大地のまわりに砦を築いた。その砦には巨人ユミルのまつげ（眉）が使われ、ミズガルズと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」8章",
+      "verificationStatus": "verified",
+      "note": "Project Gutenberg の R. B. アンダーソン英訳（The Younger Edda）の該当章で照合。"
+    },
+    {
+      "id": "lb-w-cmp",
+      "text": "作品は配下の名を黄道十二星座（ギリシャ神話）から、世界や土地の名を北欧神話から取っている。原典で英雄に倒される星座の怪物を、覇王に仕える臣下として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
+}
