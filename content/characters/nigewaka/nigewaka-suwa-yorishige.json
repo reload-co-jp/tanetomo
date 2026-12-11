@@ -1,0 +1,73 @@
+{
+  "id": "nigewaka-suwa-yorishige",
+  "slug": "nigewaka-suwa-yorishige",
+  "name": "諏訪頼重",
+  "reading": "すわ よりしげ",
+  "seoTitle": "諏訪頼重（逃げ上手の若君）の元ネタは？太平記の諏訪三河守",
+  "seoDescription": "『逃げ上手の若君』で時行をかくまう諏訪頼重は、未来を見通す現人神として描かれる諏訪大社の神官。『太平記』で時行とともに挙兵し、大御堂で自害した「諏訪三河守」と比べて解説します。",
+  "originNoun": "軍記物語",
+  "description": {
+    "text": "北条家に仕える信濃国諏訪の領主で、諏訪大社の神官。現人神として敬われ、未来が見えるとされる。鎌倉を逃れた時行を保護し、2年後に天を揺るがす英雄になると予言する。",
+    "claimIds": ["nw-yorishige-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "諏訪三河守",
+      "inWork": {
+        "text": "時行を導いて中先代の乱を起こすが、尊氏に敗れて致命傷を負う。死後は時行の死も偽装する。",
+        "claimIds": ["nw-yorishige-work"]
+      },
+      "inMyth": {
+        "text": "『太平記』では、時行の挙兵に諏訪三河守が加わり、のちに諏訪三河守をはじめ四十三人が大御堂で自害し、みな顔の皮を剥いでいたという。",
+        "claimIds": ["nw-yorishige-rise", "nw-yorishige-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『太平記』の本文は「諏訪三河守」と記すだけで、人物像はほとんど描かない。作品はこの人物を、未来を見通す現人神で、時行の師となる陽気な神官として大きくふくらませている。",
+      "claimIds": ["nw-yorishige-rise", "nw-yorishige-work", "nw-yorishige-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nw-yorishige-work",
+      "text": "諏訪頼重は北条家に仕える信濃国諏訪の領主にして諏訪大社の神官で、出雲大社の出雲家と並ぶ現人神として敬われている。未来が見えるとされ、時行に2年後に天を揺るがす英雄となると予言する。中先代の乱で尊氏に敗北して致命傷を負い、死後は時行の死も偽装した。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：登場人物「諏訪頼重」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nw-yorishige-rise",
+      "text": "相摸次郎時行は五万余騎の軍勢を率いてにわかに信濃国に打ち越え、日を置かず鎌倉へ攻め上った。時行の側には諏訪三河守・三浦介入道らが加わり、三方から鎌倉へ押し寄せると聞いた足利直義は鎌倉を落ちた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「中前代蜂起事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-yorishige-end",
+      "text": "足利尊氏の東国下向ののち、諏訪三河守をはじめ主だった大名四十三人は大御堂の内に走り入って皆自害した。死骸はみな顔の皮を剥いでいて誰とも見分けがつかず、相模次郎時行もきっとこの中にいるのだろうと思われた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「足利殿東国下向事付時行滅亡事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-yorishige-cmp",
+      "text": "作品の諏訪頼重は、『太平記』に「諏訪三河守」として登場し大御堂で自害した諏訪氏の当主にあたる。本文に個人名は記されていない。現人神として未来を見る姿は作品独自の造形。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka", "taiheiki"],
+  "workId": "nigewaka",
+  "articleIds": [],
+  "alternativeNames": []
+}

@@ -381,5 +381,16 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品の概要、あらすじ、楠木湊と神・霊獣たち（山神、風神・雷神、霊亀・応龍・麒麟・鳳凰、天照大神、天狐）の設定、テレビアニメの放送情報の確認に使用。原作での照合は未実施。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nigewaka",
+    "title": "逃げ上手の若君（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%80%83%E3%81%92%E4%B8%8A%E6%89%8B%E3%81%AE%E8%8B%A5%E5%90%9B",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、北条時行・諏訪頼重・足利尊氏・北条高時などの登場人物、テレビアニメの放送期間の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
   }
 ]
