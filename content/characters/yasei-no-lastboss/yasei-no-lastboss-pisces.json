@@ -1,0 +1,68 @@
+{
+  "id": "yasei-no-lastboss-pisces",
+  "slug": "yasei-no-lastboss-pisces",
+  "name": "ピスケス",
+  "reading": "ぴすけす",
+  "alternativeNames": ["エロス"],
+  "seoTitle": "ピスケス（野生のラスボスが現れた！）の元ネタは？魚座とエロス",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のピスケスは「魚」の座をもち、本名はエロス。テュポンから逃れたウェヌス（アフロディテ）とその子を二匹の魚が運んだという、オウィディウス『祭暦』の魚座の由来と比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で、「魚」の座を与えられている。本名はエロス。意思を持つ魔法で、龍のプロトタイプとされる。",
+    "claimIds": ["lb-pisces-work"]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "魚座とエロス",
+      "inWork": {
+        "text": "「魚」の座を与えられ、本名はエロス。",
+        "claimIds": ["lb-pisces-work"]
+      },
+      "inMyth": {
+        "text": "『祭暦』によれば、ディオネ（ウェヌス）は恐ろしいテュポンから逃れてユーフラテス川に来た。二匹の魚が彼女を背に乗せて救い、その褒美として星座になった。",
+        "claimIds": ["lb-pisces-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "オウィディウスの『祭暦』では、魚座の魚は、テュポンから逃れたウェヌス（ギリシャ神話のアフロディテ）を救ったとされ、同じ場面では幼い子（クピド、ギリシャ名エロス）も一緒に逃げている。作品は「魚」の座のキャラクターにエロスの名を与えている。",
+      "claimIds": ["lb-pisces-myth", "lb-pisces-work", "lb-pisces-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-pisces-work",
+      "text": "ピスケスは「魚」の座を与えられている。本名はエロス。意思を持つ魔法で、龍のプロトタイプ。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」の「ピスケス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-pisces-myth",
+      "text": "かつて、ユピテルが天を守るために武器を取ったとき、ディオネは恐ろしいテュポンから逃れてユーフラテス川に来た。二匹の魚が彼女を背に乗せて受け止め、その相応の褒美として、いま星々のあいだにいる。",
+      "classification": "fact",
+      "sourceIds": ["ovid-fasti"],
+      "sourceLocation": "オウィディウス『祭暦』2.453以下",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。 同じ箇所で幼い子をつれて逃げていることを述べる。ディオネはここではウェヌスを指す。"
+    },
+    {
+      "id": "lb-pisces-cmp",
+      "text": "魚座の由来としてアフロディテとエロスが魚になって（または魚に救われて）テュポンから逃れた話がよく知られており、ピスケスの本名エロスはこれを踏まえたものと読める。作中の資料で明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "ovid-fasti"
+  ],
+  "workId": "yasei-no-lastboss",
+  "articleIds": []
+}

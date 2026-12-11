@@ -1,0 +1,71 @@
+{
+  "id": "yasei-no-lastboss-taurus",
+  "slug": "yasei-no-lastboss-taurus",
+  "name": "タウルス",
+  "reading": "たうるす",
+  "alternativeNames": ["アステリオス"],
+  "seoTitle": "タウルス（野生のラスボスが現れた！）の元ネタは？ミノタウロスのアステリオス",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のタウルスは、「牡牛」の座をもつミノタウロスで、本名はアステリオス。『ビブリオテーケー』でアステリオスと呼ばれたミノタウロスと比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で、「牡牛」の座を与えられたミノタウロス。本名はアステリオス。",
+    "claimIds": ["lb-taurus-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "ミノタウロス（アステリオス）",
+      "inWork": {
+        "text": "「牡牛」の座を与えられたミノタウロスで、本名はアステリオス。",
+        "claimIds": ["lb-taurus-work"]
+      },
+      "inMyth": {
+        "text": "パシファエはアステリオスを産み、これがミノタウロスと呼ばれた。顔は牛で、ほかは人間の姿だった。ミノスは神託に従い、彼をラビュリントスに閉じこめて見張った。",
+        "claimIds": ["lb-taurus-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作品はミノタウロスに、神話での本名アステリオスまでそのまま与えている。原典のミノタウロスは迷宮に閉じこめられた怪物だが、作品では覇王に仕える十二星天の一員。",
+      "claimIds": ["lb-taurus-myth", "lb-taurus-work", "lb-taurus-cmp"]
+    },
+    {
+      "text": "「牡牛」の座とミノタウロスの組み合わせは、牛の頭をもつ怪物を牡牛座に重ねた作品独自の割り当て。",
+      "claimIds": ["lb-taurus-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-taurus-work",
+      "text": "タウルスは「牡牛」の座を与えられたミノタウロス。本名はアステリオス。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」の「タウルス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-taurus-myth",
+      "text": "パシファエはアステリオスを産み、これはミノタウロスと呼ばれた。彼は牛の顔をもち、ほかの部分は人間だった。ミノスはある神託に従い、彼をラビュリントスに閉じこめて見張った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』3.1.4",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-taurus-cmp",
+      "text": "タウルスの本名アステリオスは、『ビブリオテーケー』がミノタウロスの名として伝えるアステリオスと一致する。牡牛座にミノタウロスを当てたのは作品の設定。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "apollodorus-library"
+  ],
+  "workId": "yasei-no-lastboss",
+  "articleIds": []
+}

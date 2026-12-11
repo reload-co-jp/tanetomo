@@ -1,0 +1,68 @@
+{
+  "id": "yasei-no-lastboss-aries",
+  "slug": "yasei-no-lastboss-aries",
+  "name": "アリエス",
+  "reading": "ありえす",
+  "seoTitle": "アリエス（野生のラスボスが現れた！）の元ネタは？牡羊座と金羊毛の羊",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のアリエスは「牡羊」の座をもつ虹色羊。オウィディウス『祭暦』が語る、プリクソスを運び星座になった金羊毛の牡羊と比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で、「牡羊」の座を与えられた世にも珍しい「虹色羊」。人の姿にもなれる。",
+    "claimIds": ["lb-aries-work"]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "title",
+      "label": "牡羊座（金羊毛の牡羊）",
+      "inWork": {
+        "text": "「牡羊」の座を与えられた虹色羊。",
+        "claimIds": ["lb-aries-work"]
+      },
+      "inMyth": {
+        "text": "『祭暦』によれば、プリクソスとヘレを乗せて海を渡った牡羊は、岸に着くと星座になり、その金の羊毛はコルキスに運ばれた。",
+        "claimIds": ["lb-aries-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "牡羊座の由来とされる牡羊は金色の羊毛をもつ羊で、作品のアリエスは虹色の羊毛をもつ珍しい羊とされている。金羊毛の羊を思わせる「珍しい毛の羊」を、作品は虹色に変えて描いている。",
+      "claimIds": ["lb-aries-myth", "lb-aries-work", "lb-aries-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-aries-work",
+      "text": "アリエスは「牡羊」の座を与えられた世にも珍しい「虹色羊」で、人の姿にもなれる。技「ハマル」は相手の最大HPの50%を削る。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」の「アリエス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-aries-myth",
+      "text": "プリクソスとヘレを運んだ牡羊は、岸に着くと星座にされ、その金の羊毛はコルキスの家々へ運ばれた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-fasti"],
+      "sourceLocation": "オウィディウス『祭暦』3.851以下",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。 該当箇所の脚注は、太陽が牡羊座に入ることを指すと説明している。"
+    },
+    {
+      "id": "lb-aries-cmp",
+      "text": "アリエスが虹色の毛をもつ珍しい羊とされているのは、牡羊座の由来である金羊毛の牡羊を意識したものと読めるが、作中の資料で明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "ovid-fasti"
+  ],
+  "workId": "yasei-no-lastboss",
+  "articleIds": [],
+  "alternativeNames": []
+}

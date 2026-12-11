@@ -1,0 +1,77 @@
+{
+  "id": "yasei-no-lastboss-pollux",
+  "slug": "yasei-no-lastboss-pollux",
+  "name": "ポルクス",
+  "reading": "ぽるくす",
+  "seoTitle": "ポルクス（野生のラスボスが現れた！）の元ネタは？双子座のポリュデウケス",
+  "seoDescription": "『野生のラスボスが現れた！』覇道十二星天のポルクスは、兄カストールと「双子」の座を分け合う妖精姫。不死を兄と分け合ったギリシャ神話のポリュデウケス（ポルックス）と比べて解説します。",
+  "description": {
+    "text": "覇道十二星天の一人で、兄カストールとともに「双子」の座を与えられた妖精兄妹の妹。「妖精姫」と呼ばれ、英雄の死者を呼び出すスキル「英雄の帰還（アルゴナウタイ）」をもつ。",
+    "claimIds": ["lb-pollux-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "polydeuces",
+      "label": "ポリュデウケス（ポルックス）",
+      "inWork": {
+        "text": "兄カストールとふたりで「双子」の座を占める妹。",
+        "claimIds": ["lb-pollux-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスはポルックスを天に上げたが、ポルックスは兄弟カストルが死んだままでは不死を受けないと拒んだ。ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+        "claimIds": ["lb-pollux-myth"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "polydeuces",
+      "label": "アルゴナウタイ",
+      "inWork": {
+        "text": "英雄の死者を呼び出すスキル「英雄の帰還（アルゴナウタイ）」をもつ。",
+        "claimIds": ["lb-pollux-work"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のポルックスは兄弟の男神（英雄）で、兄弟の死を前に自らの不死を分け合うほど強い絆で結ばれていた。作品は双子を兄と妹に変え、ふたりで一つの座を分け合う関係として描いている。",
+      "claimIds": ["lb-pollux-myth", "lb-pollux-work", "lb-pollux-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "lb-pollux-work",
+      "text": "ポルクスは「双子」の座を与えられた妖精兄妹の妹で、兄はカストール。「妖精姫」と呼ばれ、木龍のアバターでもある。英雄の死者を呼び出すスキル「英雄の帰還（アルゴナウタイ）」をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」の「ポルクス」「カストール」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-pollux-myth",
+      "text": "ゼウスはイダスを雷で撃ち、ポルックスを天に運び上げた。しかしポルックスは兄弟カストルが死んだままでは不死を受け入れることを拒んだので、ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』3.11.2",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
+    },
+    {
+      "id": "lb-pollux-cmp",
+      "text": "ポルクスの名とスキル名「アルゴナウタイ」は、アルゴー船に乗り組んだ双子の英雄カストルとポリュデウケス（ラテン語名ポルックス）を踏まえたものと読める。神話では兄弟だった双子を、作品は兄と妹にしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss",
+    "apollodorus-library"
+  ],
+  "workId": "yasei-no-lastboss",
+  "articleIds": [],
+  "alternativeNames": []
+}

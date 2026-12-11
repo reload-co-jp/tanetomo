@@ -96,6 +96,16 @@
     {
       "type": "heading",
       "level": 3,
+      "text": "タウルス、アリエス、ピスケス、ポルクス"
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの十二星天にも、星座の由来になった神話の名が見られます。「牡牛」のタウルスはミノタウロスで、本名はアステリオス。『ビブリオテーケー』は、パシファエが産んだミノタウロスの名をアステリオスと伝えています。「魚」のピスケスの本名はエロスで、オウィディウスの『祭暦』は、テュポンから逃れた女神ウェヌスを二匹の魚が救い、星座になったと語ります。「牡羊」のアリエスは虹色の羊で、『祭暦』では、プリクソスを運んだ金羊毛の牡羊が星座になったとされます。カストールの妹ポルクスの名は、不死を兄弟と分け合った双子の英雄ポルックスから取られています。",
+      "claimIds": ["lb-w-more", "lb-w-myth-more"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
       "text": "ミズガルズ——北欧神話の人間の世界"
     },
     {
@@ -264,6 +274,24 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "lb-w-more",
+      "text": "「牡牛」のタウルスはミノタウロスで本名はアステリオス。「魚」のピスケスの本名はエロス。「牡羊」のアリエスは虹色羊。ポルクスはカストールの妹で、「双子」の座を兄と分け合う。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「覇道十二星天」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    },
+    {
+      "id": "lb-w-myth-more",
+      "text": "パシファエはアステリオスを産み、これはミノタウロスと呼ばれた（『ビブリオテーケー』3.1.4）。ディオネ（ウェヌス）がテュポンから逃れてユーフラテス川に来たとき、二匹の魚が背に乗せて受け止め、その褒美に星座となった（『祭暦』2.453以下）。プリクソスとヘレを運んだ牡羊は岸に着くと星座にされた（『祭暦』3.851以下）。ポルックスは兄弟カストルが死んだままでは不死を受けないと拒み、二人は一日おきに神々と人間のもとで過ごすことになった（『ビブリオテーケー』3.11.2）。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library", "ovid-fasti"],
+      "sourceLocation": "apollodorus-library: 3.1.4、3.11.2、ovid-fasti: 2.453以下、3.851以下",
+      "verificationStatus": "verified",
+      "note": "Theoi Project 掲載のフレイザー英訳で照合。"
     }
   ]
 }
