@@ -370,5 +370,16 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品の概要、あらすじ（序章・第1部・第2部）、エウメネス・フィリッポス2世・アレクサンドロス・オリュンピアス・アリストテレス・エウリュディケなどの登場人物、テレビアニメの放送情報とキャストの確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-kusunokitei",
+    "title": "神の庭付き楠木邸（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧（2026年9月26日版）",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E3%81%AE%E5%BA%AD%E4%BB%98%E3%81%8D%E6%A5%A0%E6%9C%A8%E9%82%B8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、楠木湊と神・霊獣たち（山神、風神・雷神、霊亀・応龍・麒麟・鳳凰、天照大神、天狐）の設定、テレビアニメの放送情報の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
   }
 ]

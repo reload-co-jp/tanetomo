@@ -1,0 +1,210 @@
+{
+  "id": "kusunokitei",
+  "slug": "kusunokitei",
+  "title": "神の庭付き楠木邸",
+  "reading": "かみのにわつきくすのきてい",
+  "type": "novel",
+  "mediaTypes": ["novel", "manga", "anime"],
+  "author": "えんじゅ",
+  "period": "2021年〜（「小説家になろう」連載、書籍は電撃の新文芸）、2021年〜（漫画）、2026年（テレビアニメ）",
+  "description": "悪霊付きの空き家の管理人になった青年・楠木湊と、そこに住み着いた神々や霊獣たちとの暮らしを描くほのぼのファンタジー。風神・雷神、霊亀・応龍・麒麟・鳳凰の「四霊」、天照大神、九尾の狐の天狐など、日本と中国の神話・伝承の神々が登場する。",
+  "world": "遠い親戚が建てた空き家の管理を任された楠木湊。そこは悪霊付き物件でしたが、湊の退魔の力で悪霊は祓われ、山神をはじめとする神々や霊獣たちが住み着くようになります。神々は湊以外の人には基本的に姿が見えず、高級なお菓子やお酒をねだりながら、湊とのんびり暮らしています。2026年4月から6月にかけてテレビアニメが放送されました。",
+  "synopsis": "遠い親戚が建てたという空き家を管理することになった青年・楠木湊。悪霊が住みついていたその家は、湊が引っ越してきたことで清められ、山神をはじめとする神々や霊獣たちが次々に住み着くようになります。",
+  "mythologyIds": ["japanese", "chinese"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-kusunokitei",
+    "wikipedia-ja-kusunokitei",
+    "kojiki",
+    "liji",
+    "shanhaijing",
+    "wikipedia-ja-fujin",
+    "wikipedia-ja-raijin"
+  ],
+  "highlights": [
+    {
+      "title": "四霊がそろう庭",
+      "text": "池の霊亀と応龍、石灯籠の鳳凰、旅する麒麟。『礼記』が麟・鳳・亀・龍を「四霊」と呼んだ瑞獣が、楠木邸の庭にそろっています。"
+    },
+    {
+      "title": "洞窟の天照大神",
+      "text": "作品の天照大神は神域の洞窟に住み、湊に「閉じ込める力」を授けます。『古事記』の天照大御神は、天の石屋戸にこもって世界を闇にした女神でした。"
+    },
+    {
+      "title": "子どもの風神・雷神",
+      "text": "風袋を背負う鬼神と太鼓を打つ雷さまとして対で描かれてきた風神・雷神が、作品では酒好きの子どもの姿で登場します。"
+    }
+  ],
+  "seoTitle": "神の庭付き楠木邸の元ネタとは？四霊・風神雷神・天照大神・九尾の狐",
+  "seoDescription": "『神の庭付き楠木邸』に登場する神々の元ネタを解説。霊亀・応龍・麒麟・鳳凰の四霊（『礼記』）、風神・雷神、天の石屋戸の天照大神（『古事記』）、九尾の狐の天狐（『山海経』）を、原典と作品独自の設定に分けて紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『神の庭付き楠木邸』は、悪霊付きの空き家の管理人になった楠木湊のもとに、神々や霊獣が住み着いていく物語です。登場する神々の多くは、日本や中国の神話・古典に由来します。ここでは、2026年に放送されたテレビアニメに登場する神々を中心に、元ネタを**原典で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["ku-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "霊亀・応龍・麒麟・鳳凰——四霊"
+    },
+    {
+      "type": "paragraph",
+      "text": "楠木邸の池には霊亀と応龍が住み、庭の石灯籠には鳳凰がひよこの姿で住んでいます。麒麟はふだん世界を旅していて、ときどき湊の家に現れます。作品ではこの四柱が、吉祥をもたらす四種の瑞獣「四霊」とされています。",
+      "claimIds": ["ku-w-reiki-work", "ku-w-shirei-work"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『礼記』禮運篇は、麟・鳳・亀・龍を「四霊」と呼び、龍を飼いならせば魚は驚き逃げず、鳳なら鳥が、麟なら獣が驚かず、亀なら人の情が失われない、と説いています。",
+      "claimIds": ["ku-w-reiki-myth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "風神・雷神"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の風神・雷神は、子どもの姿をした酒好きの神々です。日本の美術では、風神は風袋を背負った青い鬼神、雷神は牛の角をもち虎の革のふんどしを締めて太鼓を打つ鬼の姿で、俵屋宗達の風神雷神図屏風のように対で描かれてきました。",
+      "claimIds": ["ku-w-fr-work", "ku-w-fr-myth-fujin", "ku-w-fr-myth-raijin"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天照大神と天の石屋戸"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の天照大神は、神域の洞窟に住む片付けの苦手な神で、湊に「閉じ込める力」を授けます。『古事記』の天照大御神は、スサノオの乱暴を恐れて天の石屋戸にこもり、世界を闇に包んだ太陽の女神です。",
+      "claimIds": ["ku-w-ama-work", "ku-w-ama-myth"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天狐——九尾の狐"
+    },
+    {
+      "type": "paragraph",
+      "text": "隣町の神社に祀られる天狐は九尾の狐で、山神とはライバル同士です。『山海経』は、青丘の山に九本の尾をもつ狐のような獣がいると記しています。",
+      "claimIds": ["ku-w-tenko-work", "ku-w-tenko-myth"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "恐ろしい神から、身近な神へ",
+      "text": "作品に登場する神々は、原典では世界を闇にする女神や、人を食う獣、鬼の姿の神として語られるものも少なくありません。作品はそれらを、お菓子やお酒を好む身近な隣人として描き直しています。",
+      "claimIds": ["ku-w-cmp"]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の神々は、[天照大神](/figures/amaterasu/)と[九尾の狐](/figures/nine-tailed-fox/)の人物ページで紹介しています。",
+      "claimIds": ["ku-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ku-w-setting",
+      "text": "『神の庭付き楠木邸』では、遠い親戚が建てた空き家を管理することになった楠木湊の退魔能力で悪霊が祓われ、山神を始め霊獣が多数住み着くようになる。テレビアニメは2026年4月5日から6月21日までテレビ朝日系列「NUMAnimation」枠ほかで全12話が放送された。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：あらすじ、テレビアニメ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-reiki-work",
+      "text": "霊亀は湊の家の池に住む亀で、吉祥をもたらす四種の瑞獣（四霊）の一柱。商店街の福引一等など、湊に幸運をもたらした。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「霊亀」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-shirei-work",
+      "text": "応龍は四霊の一柱で池に住む。麒麟は四霊の一柱で、普段は世界を旅し、時折湊の家に現れる。鳳凰は四霊の一柱で、普段はひよこの姿で庭の石灯籠に住む。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「応龍」「麒麟」「鳳凰」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-reiki-myth",
+      "text": "『礼記』禮運篇は、麟・鳳・亀・龍を「四霊」と呼ぶ（「何謂四靈？麟、鳳、龜、龍，謂之四靈。」）。龍を飼いならせば魚は驚き逃げず、鳳を飼いならせば鳥は驚き飛ばず、麟を飼いならせば獣は驚き走らず、亀を飼いならせば人の情は失われない、と説く。",
+      "classification": "fact",
+      "sourceIds": ["liji"],
+      "sourceLocation": "『礼記』禮運篇",
+      "verificationStatus": "verified",
+      "note": "ウィキソース（中国語版）掲載の本文で照合。"
+    },
+    {
+      "id": "ku-w-fr-work",
+      "text": "風神・雷神は、その名の通り風と雷を司る神々。見た目は子供で大の酒好き。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「風神・雷神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-fr-myth-fujin",
+      "text": "日本の風神は風袋を背負った様式で描かれ、少なくとも室町時代には風袋を持った青鬼という姿が確立していた。俵屋宗達の風神雷神図屏風はその代表的なものである。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-fujin"],
+      "sourceLocation": "Wikipedia「風神」：日本の風神",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。美術史の研究書での照合は未実施。"
+    },
+    {
+      "id": "ku-w-fr-myth-raijin",
+      "text": "日本の雷さまは鬼の様態で、牛の角を持ち虎の革のふんどしを締め、太鼓を打ち鳴らす姿が馴染み深い。雷神は風神と対で描かれることが多い。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-raijin"],
+      "sourceLocation": "Wikipedia「雷神」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    },
+    {
+      "id": "ku-w-ama-work",
+      "text": "天照大神は、とある神域の洞窟に住む神。ずぼらで片付けが苦手。湊らを神域に呼んで片付けさせ、礼として湊に「閉じ込める力」を与えた。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「天照大神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-ama-myth",
+      "text": "天照大御神はスサノオの乱暴を恐れて天の石屋戸を閉じてこもり、高天原も葦原中国も暗くなって常夜が続いた。神々は八尺の勾玉と八尺の鏡を榊に掛け、天宇受売命が舞って神々が笑うと、戸を細く開けた天照大御神を天手力男神が引き出し、世界は再び明るくなった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（天の石屋戸）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ku-w-tenko-work",
+      "text": "天狐は隣町の神社に祀られる九尾の狐で、山神とライバル関係にある。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「天狐」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-w-tenko-myth",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ku-w-cmp",
+      "text": "作品は、原典で畏怖の対象として語られる神々や霊獣を、菓子や酒を好む身近な存在として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
+}

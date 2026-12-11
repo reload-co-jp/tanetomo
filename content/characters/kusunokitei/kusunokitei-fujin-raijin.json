@@ -1,0 +1,95 @@
+{
+  "id": "kusunokitei-fujin-raijin",
+  "slug": "kusunokitei-fujin-raijin",
+  "name": "風神・雷神",
+  "reading": "ふうじん・らいじん",
+  "alternativeNames": ["風神", "雷神"],
+  "seoTitle": "風神・雷神（神の庭付き楠木邸）の元ネタは？風神雷神図",
+  "seoDescription": "『神の庭付き楠木邸』の風神・雷神は、子どもの姿をした酒好きの神々。風袋を背負った鬼神と太鼓を打つ雷さまとして対で描かれてきた日本の風神雷神と比べて解説します。",
+  "description": {
+    "text": "その名の通り風と雷をつかさどる神々。見た目は子どもで、大の酒好き。風神は湊に、身を守るために風を操る力を貸している。",
+    "claimIds": ["ku-fr-work"]
+  },
+  "originNoun": "日本の美術・信仰",
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "風神",
+      "inWork": {
+        "text": "風をつかさどる神。湊に風を操る力を貸す。",
+        "claimIds": ["ku-fr-work"]
+      },
+      "inMyth": {
+        "text": "日本の風神は、風袋を背負った青い鬼神の姿で描かれてきた。",
+        "claimIds": ["ku-fr-myth-fujin"]
+      }
+    },
+    {
+      "aspect": "name",
+      "label": "雷神",
+      "inWork": {
+        "text": "雷をつかさどる神。風神と二人で登場する。",
+        "claimIds": ["ku-fr-work"]
+      },
+      "inMyth": {
+        "text": "日本の雷神は、牛の角をもち虎の革のふんどしを締め、太鼓を打ち鳴らす鬼の姿で描かれ、風神と対で描かれることが多い。",
+        "claimIds": ["ku-fr-myth-raijin"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "日本の美術では、風神と雷神は鬼のような姿で対に描かれてきた。作品は二神を対で登場させつつ、恐ろしげな鬼神ではなく、子どもの姿をした酒好きの神々として描いている。",
+      "claimIds": [
+        "ku-fr-myth-fujin",
+        "ku-fr-myth-raijin",
+        "ku-fr-work",
+        "ku-fr-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ku-fr-work",
+      "text": "風神・雷神は、その名の通り風と雷を司る神々。見た目は子供で大の酒好き。風神は湊の護身用に風を操る能力を貸与している。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「風神・雷神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-fr-myth-fujin",
+      "text": "日本の風神は風袋を背負った様式で描かれ、少なくとも室町時代には風袋を持った青鬼という姿が確立していた。俵屋宗達の風神雷神図屏風はその代表的なものである。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-fujin"],
+      "sourceLocation": "Wikipedia「風神」：日本の風神",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。美術史の研究書での照合は未実施。"
+    },
+    {
+      "id": "ku-fr-myth-raijin",
+      "text": "日本の雷さまは鬼の様態で、牛の角を持ち虎の革のふんどしを締め、太鼓を打ち鳴らす姿が馴染み深い。雷神は風神と対で描かれることが多い。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-raijin"],
+      "sourceLocation": "Wikipedia「雷神」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    },
+    {
+      "id": "ku-fr-cmp",
+      "text": "作品の風神・雷神が二柱一組で登場するのは、日本で風神と雷神が対で描かれてきた伝統を踏まえたものと読める。子どもの姿は作品独自の造形。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kusunokitei",
+    "wikipedia-ja-kusunokitei",
+    "wikipedia-ja-fujin",
+    "wikipedia-ja-raijin"
+  ],
+  "workId": "kusunokitei",
+  "articleIds": []
+}

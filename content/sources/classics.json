@@ -1324,5 +1324,15 @@
     "url": "https://www.theoi.com/Text/OvidFasti5.html",
     "urlLabel": "Theoi Project（フレイザー英訳）",
     "notes": "ローマの暦に沿って祭礼と星座の由来を語るラテン語の詩。第5巻に、大地がけしかけた蠍がオリオンを襲い、オリオンが星になった話がある。箇所は巻と行で示す。"
+  },
+  {
+    "id": "liji",
+    "title": "礼記",
+    "author": "作者未詳（儒家の礼に関する文献を前漢に編纂）",
+    "type": "primary",
+    "publishedPeriod": "前漢（紀元前1世紀頃に現在の形に編纂）",
+    "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%A6%AE%E9%81%8B",
+    "urlLabel": "ウィキソース（禮運篇）",
+    "notes": "儒家の経典である五経の一つ。礼の意義や制度を説く49篇からなる。禮運篇で、麟・鳳・亀・龍を「四霊」と呼ぶ。箇所は篇名で示す。"
   }
 ]

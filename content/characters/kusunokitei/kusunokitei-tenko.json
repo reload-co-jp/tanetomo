@@ -1,0 +1,63 @@
+{
+  "id": "kusunokitei-tenko",
+  "slug": "kusunokitei-tenko",
+  "name": "天狐",
+  "reading": "てんこ",
+  "seoTitle": "天狐（神の庭付き楠木邸）の元ネタは？九尾の狐",
+  "seoDescription": "『神の庭付き楠木邸』で隣町の神社に祀られる天狐は九尾の狐。『山海経』に記された青丘の山の九尾の狐と比べて解説します。",
+  "description": {
+    "text": "隣町の神社に祀られる九尾の狐。山神とはライバル関係にある。眷属に黒狐のツムギがいる。",
+    "claimIds": ["ku-tenko-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "nine-tailed-fox",
+      "label": "九尾の狐",
+      "inWork": {
+        "text": "隣町の神社に祀られる九尾の狐。",
+        "claimIds": ["ku-tenko-work"]
+      },
+      "inMyth": {
+        "text": "『山海経』によれば、青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+        "claimIds": ["ku-tenko-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『山海経』の九尾の狐は人を食う獣として記されるが、作品の天狐は神社に祀られる神格で、山神と張り合うライバルとして描かれている。",
+      "claimIds": ["ku-tenko-myth", "ku-tenko-work", "ku-tenko-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ku-tenko-work",
+      "text": "天狐は隣町の神社に祀られる九尾の狐で、山神とライバル関係にある。天狐の眷属に黒狐のツムギがいる。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「天狐」「ツムギ」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-tenko-myth",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ku-tenko-cmp",
+      "text": "作品の天狐は、古典に記された九尾の狐を、神社に祀られる神格として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei", "shanhaijing"],
+  "workId": "kusunokitei",
+  "articleIds": [],
+  "alternativeNames": []
+}
