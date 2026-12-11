@@ -1,0 +1,146 @@
+{
+  "id": "jigoku-sensei-nube",
+  "slug": "jigoku-sensei-nube",
+  "title": "地獄先生ぬ〜べ〜",
+  "reading": "じごくせんせいぬーべー",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime"],
+  "author": "真倉翔（原作）・岡野剛（作画）",
+  "period": "1993〜1999年（『週刊少年ジャンプ』連載、全31巻）、1996〜1997年（テレビアニメ）、2025〜2026年（テレビアニメ。第2クールは2026年1月〜3月）",
+  "description": "「鬼の手」をもつ霊能力者の小学校教師・鵺野鳴介（ぬ〜べ〜）が、児童を守るために妖怪や悪霊と戦う学園コメディーアクション。雪女のゆきめ、妖狐の玉藻京介、鬼の覇鬼など、日本の伝承の妖怪をもとにしたキャラクターが登場する。",
+  "world": "舞台は童守町の童守小学校。5年3組の担任・鵺野鳴介は、左手に鬼を封印した「鬼の手」をもつ霊能力者で、「ぬ〜べ〜」と呼ばれています。学校や町に現れる妖怪や悪霊から児童を守るなかで、雪女のゆきめ、妖狐の玉藻京介らと出会っていきます。2025年から2026年にかけて、新たなテレビアニメが2クールにわたって放送されました。",
+  "synopsis": "童守小学校5年3組の担任・鵺野鳴介は、ふだんは頼りない貧乏教師。しかしその左手には、地獄の鬼を封じた「鬼の手」が宿っています。ぬ〜べ〜は、児童たちに迫る妖怪や悪霊に、鬼の手で立ち向かいます。",
+  "mythologyIds": ["japanese-legends"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-nube",
+    "wikipedia-ja-nube",
+    "wikipedia-ja-nube-characters",
+    "wikipedia-ja-tamamo-kyosuke",
+    "hearn-kwaidan",
+    "shanhaijing",
+    "wikipedia-ja-oni"
+  ],
+  "highlights": [
+    {
+      "title": "ゆきめと八雲の「雪女」",
+      "text": "人間の教師に恋をする雪女ゆきめ。小泉八雲の「雪女」も、人間の男と結ばれて十人の子をもうけた雪女の物語でした。"
+    },
+    {
+      "title": "玉藻前の名をもつ妖狐",
+      "text": "妖狐・玉藻京介の名前の由来は玉藻前。作品では、九尾の狐が妖狐一族の神とされています。"
+    }
+  ],
+  "seoTitle": "地獄先生ぬ〜べ〜の元ネタとは？雪女ゆきめ・玉藻京介（玉藻前）・鬼の手",
+  "seoDescription": "『地獄先生ぬ〜べ〜』の妖怪の元ネタを解説。雪女ゆきめと小泉八雲『怪談』の「雪女」、玉藻京介と玉藻前・九尾の狐、鬼の手に封印された覇鬼と日本の鬼の姿を、原典と作品独自の設定に分けて紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『地獄先生ぬ〜べ〜』は、「鬼の手」をもつ小学校教師・鵺野鳴介が、児童を守るために妖怪や悪霊と戦う物語です。2025年から2026年にかけて新たなテレビアニメが放送されました。ここでは、主な妖怪のキャラクターについて、元ネタを**原典で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["nb-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ゆきめと小泉八雲の「雪女」"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゆきめは「ぬ〜べ〜のフィアンセ」を自称する雪女です。小泉八雲の『怪談』の「雪女」では、雪女が吹雪の夜に木こりを凍え死にさせますが、若い巳之吉は見逃します。のちに娘お雪として巳之吉と結婚し十人の子をもうけますが、巳之吉があの夜のことを話すと正体を明かし、白い霧となって消えていきました。",
+      "claimIds": ["nb-w-yukime", "nb-w-myth-yukime"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "玉藻京介と九尾の狐"
+    },
+    {
+      "type": "paragraph",
+      "text": "玉藻京介は400歳の妖狐で、人間に化ける「人化の術」のために髑髏を求めています。名前の由来は玉藻前とされ、作品では九尾の狐が妖狐一族の神として登場します。『山海経』は、青丘の山に九本の尾をもつ狐のような獣がいると記しています。",
+      "claimIds": ["nb-w-tamamo", "nb-w-myth-nine"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鬼の手と鬼三兄妹"
+    },
+    {
+      "type": "paragraph",
+      "text": "ぬ〜べ〜の「鬼の手」は、鬼三兄妹の長男で巨大な赤鬼・覇鬼を左手に封印したものです。弟の絶鬼は青鬼。角を生やし、虎の皮の褌をつけ、金棒を持つ大男という日本の鬼の一般的な姿が、作品の鬼たちにも受け継がれています。",
+      "claimIds": ["nb-w-haki", "nb-w-myth-oni"]
+    },
+    {
+      "type": "paragraph",
+      "text": "九尾の狐については[九尾の狐](/figures/nine-tailed-fox/)の人物ページで紹介しています。",
+      "claimIds": ["nb-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nb-w-setting",
+      "text": "『地獄先生ぬ〜べ〜』は、「鬼」の手を持つ霊能小学校教師の「ぬ〜べ〜」こと鵺野鳴介が、児童を守るために妖怪や悪霊を退治する学園コメディーアクション。2025年版テレビアニメは、第1クールが2025年7月2日から9月24日、第2クールが2026年1月7日から3月25日まで、テレビ朝日系列ほかで放送された。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-nube"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「地獄先生ぬ〜べ〜」：概要、アニメ（2025年版）",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-w-yukime",
+      "text": "ゆきめは「ぬ〜べ〜のフィアンセ」を自称する雪女。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-nube-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「地獄先生ぬ〜べ〜の登場人物」：ぬ〜べ〜の仲間「ゆきめ」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-w-myth-yukime",
+      "text": "武蔵国の村に住む木こりの茂作と巳之吉は、大吹雪にあって渡し守の小屋に泊まった。夜、白ずくめの女が茂作の上にかがんで息を吹きかけ、茂作は凍え死んだ。女は若い巳之吉を哀れんで命を助け、今夜見たことを誰かに話せば殺すと告げた。のちに巳之吉はお雪という娘と結婚し、十人の子をもうけたが、お雪はいつまでも若々しかった。ある夜、巳之吉があの晩のことを話すと、お雪は自分がその雪女だと明かし、子どもたちのために命は取らないと言って、白い霧となって煙出しから消えた。",
+      "classification": "fact",
+      "sourceIds": ["hearn-kwaidan"],
+      "sourceLocation": "小泉八雲『怪談』「雪女（Yuki-Onna）」",
+      "verificationStatus": "verified",
+      "note": "Project Gutenberg 掲載の英語原文で照合。"
+    },
+    {
+      "id": "nb-w-tamamo",
+      "text": "玉藻京介は400歳の妖狐で、人間に化ける「人化の術」を完成させるため髑髏を求めている。名前の由来は玉藻前。九尾の狐は妖狐一族の神である巨大な妖狐。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-nube",
+        "wikipedia-ja-tamamo-kyosuke",
+        "wikipedia-ja-nube-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「玉藻京介」：人物；Wikipedia「地獄先生ぬ〜べ〜の登場人物」：神・神獣関連「九尾の狐」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-w-myth-nine",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nb-w-haki",
+      "text": "ぬ〜べ〜の「鬼の手」は、鬼三兄妹の長男で巨大な赤鬼の覇鬼を左手に封印したもの。次男の絶鬼は青鬼。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-nube-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「地獄先生ぬ〜べ〜の登場人物」：地獄関係「覇鬼」「絶鬼」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-w-myth-oni",
+      "text": "一般的な鬼の姿は、頭に2本もしくは1本の角が生え、虎の皮の褌や腰布をつけ、表面に突起のある金棒を持った大男の姿である。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni"],
+      "sourceLocation": "Wikipedia「鬼」：概要",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    }
+  ]
+}

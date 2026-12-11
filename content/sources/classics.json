@@ -1334,5 +1334,16 @@
     "url": "https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%A6%AE%E9%81%8B",
     "urlLabel": "ウィキソース（禮運篇）",
     "notes": "儒家の経典である五経の一つ。礼の意義や制度を説く49篇からなる。禮運篇で、麟・鳳・亀・龍を「四霊」と呼ぶ。箇所は篇名で示す。"
+  },
+  {
+    "id": "hearn-kwaidan",
+    "title": "怪談（Kwaidan: Stories and Studies of Strange Things）",
+    "originalTitle": "Kwaidan: Stories and Studies of Strange Things",
+    "author": "ラフカディオ・ハーン（小泉八雲）",
+    "type": "primary",
+    "publishedPeriod": "1904年",
+    "url": "https://www.gutenberg.org/files/1210/1210-h/1210-h.htm",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "小泉八雲が日本の古い怪談・伝承を英語で再話した作品集。「雪女（Yuki-Onna）」は、序文で武蔵国西多摩郡調布村の農夫から聞いた話とされる。箇所は話の題で示す。"
   }
 ]

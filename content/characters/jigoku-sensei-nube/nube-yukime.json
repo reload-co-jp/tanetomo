@@ -1,0 +1,64 @@
+{
+  "id": "nube-yukime",
+  "slug": "nube-yukime",
+  "name": "ゆきめ",
+  "reading": "ゆきめ",
+  "seoTitle": "ゆきめ（地獄先生ぬ〜べ〜）の元ネタは？小泉八雲『怪談』の雪女",
+  "seoDescription": "『地獄先生ぬ〜べ〜』で「ぬ〜べ〜のフィアンセ」を自称する雪女ゆきめの元ネタを解説。人間の男と結ばれて子をもうけ、正体を明かして消えた小泉八雲『怪談』の雪女と比べます。",
+  "originNoun": "怪談",
+  "description": {
+    "text": "「ぬ〜べ〜のフィアンセ」を自称する雪女。岩手県出身。一度は山の神によって、伝説通りの冷酷な雪女の人格を吹き込まれてぬ〜べ〜と敵対する。",
+    "claimIds": ["nb-yukime-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "雪女",
+      "inWork": {
+        "text": "人間のぬ〜べ〜に恋をし、そのフィアンセを自称する雪女。",
+        "claimIds": ["nb-yukime-work"]
+      },
+      "inMyth": {
+        "text": "小泉八雲の「雪女」では、雪女は息を吹きかけて木こりを凍え死にさせるが、若い巳之吉は見逃す。のちに娘お雪として巳之吉と結婚し十人の子をもうけるが、秘密を話されると正体を明かして消える。",
+        "claimIds": ["nb-yukime-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "八雲の雪女は、人を凍え死にさせる恐ろしさと、人間の男と結ばれて子を育てる情の深さをあわせもつ。作品のゆきめは、人間の教師に一途に恋する雪女として描かれる一方、「伝説通りに冷酷な雪女」の人格に変えられる場面では、伝承の恐ろしい面が呼び出されている。",
+      "claimIds": ["nb-yukime-myth", "nb-yukime-work", "nb-yukime-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nb-yukime-work",
+      "text": "ゆきめは「ぬ〜べ〜のフィアンセ」を自称する雪女で、岩手県出身。山の神に体の氷の結晶の破片から別個体として再生され、伝説通りに冷酷な雪女の人格を吹き込まれてぬ〜べ〜と敵対する。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-nube-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「地獄先生ぬ〜べ〜の登場人物」：ぬ〜べ〜の仲間「ゆきめ」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-yukime-myth",
+      "text": "武蔵国の村に住む木こりの茂作と巳之吉は、大吹雪にあって渡し守の小屋に泊まった。夜、白ずくめの女が茂作の上にかがんで息を吹きかけ、茂作は凍え死んだ。女は若い巳之吉を哀れんで命を助け、今夜見たことを誰かに話せば殺すと告げた。のちに巳之吉はお雪という娘と結婚し、十人の子をもうけたが、お雪はいつまでも若々しかった。ある夜、巳之吉があの晩のことを話すと、お雪は自分がその雪女だと明かし、子どもたちのために命は取らないと言って、白い霧となって煙出しから消えた。",
+      "classification": "fact",
+      "sourceIds": ["hearn-kwaidan"],
+      "sourceLocation": "小泉八雲『怪談』「雪女（Yuki-Onna）」",
+      "verificationStatus": "verified",
+      "note": "Project Gutenberg 掲載の英語原文で照合。"
+    },
+    {
+      "id": "nb-yukime-cmp",
+      "text": "人間の男と結ばれる雪女という作品のゆきめ像は、小泉八雲の「雪女」に代表される雪女の伝承と重なる。作中の資料で八雲の話がモデルと明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nube", "wikipedia-ja-nube-characters", "hearn-kwaidan"],
+  "workId": "jigoku-sensei-nube",
+  "articleIds": [],
+  "alternativeNames": []
+}

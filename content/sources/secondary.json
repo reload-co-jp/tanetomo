@@ -392,5 +392,38 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品の概要、あらすじ、北条時行・諏訪頼重・足利尊氏・北条高時などの登場人物、テレビアニメの放送期間の確認に使用。原作での照合は未実施。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nube",
+    "title": "地獄先生ぬ〜べ〜（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E5%85%88%E7%94%9F%E3%81%AC%E3%80%9C%E3%81%B9%E3%80%9C",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要と、2025年版テレビアニメの放送期間（第1クール 2025年7月〜9月、第2クール 2026年1月〜3月）の確認に使用。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nube-characters",
+    "title": "地獄先生ぬ〜べ〜の登場人物（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E5%85%88%E7%94%9F%E3%81%AC%E3%80%9C%E3%81%B9%E3%80%9C%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "鵺野鳴介、玉藻京介、ゆきめ、覇鬼・絶鬼・眠鬼、九尾の狐などの登場人物の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-tamamo-kyosuke",
+    "title": "玉藻京介（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E8%97%BB%E4%BA%AC%E4%BB%8B",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "玉藻京介の設定（400歳の妖狐、人化の術と髑髏、名前の由来が玉藻前であること、九尾の狐との関係）の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
   }
 ]
