@@ -17,7 +17,10 @@
     "wikipedia-ja-yaiba",
     "denfaminico-yaiba-s2",
     "taketori-monogatari",
-    "kojiki"
+    "kojiki",
+    "mynavi-yaiba-s2-gekko",
+    "wikipedia-ja-urashima-taro",
+    "wikipedia-ja-tsuki-no-usagi"
   ],
   "highlights": [
     {
@@ -34,7 +37,7 @@
     }
   ],
   "seoTitle": "YAIBAの元ネタとは？かぐや（竹取物語）・龍神・ヤマタノオロチと日本神話",
-  "seoDescription": "『真・侍伝 YAIBA』第2期「かぐや編」の元ネタを解説。月の女帝かぐやと『竹取物語』のかぐや姫、龍神と「龍の首の玉」、鉄刃とスサノオ、ヤマタノオロチと覇王剣（草薙剣）の由来を、原典と作品独自の設定を区別して紹介します。",
+  "seoDescription": "『真・侍伝 YAIBA』第2期「かぐや編」の元ネタを解説。月の女帝かぐやと『竹取物語』、龍神と「龍の首の玉」、峰さやかと浦島太郎・乙姫、ゲッコーと月の兎、鉄刃とスサノオ、ヤマタノオロチと草薙剣の由来を、原典と作品独自の設定を区別して紹介します。",
   "body": [
     {
       "type": "paragraph",
@@ -55,6 +58,26 @@
       "type": "paragraph",
       "text": "『竹取物語』のかぐや姫も月の都の人です。姫は求婚する五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めました。八月十五日の夜、帝が二千人の人を竹取の翁の家に遣わして守らせますが、姫は迎えに来た天人たちとともに月へ帰っていきます。",
       "claimIds": ["yb-w-myth-kaguya"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "峰さやかと浦島太郎・乙姫"
+    },
+    {
+      "type": "paragraph",
+      "text": "かぐやに狙われるヒロインの峰さやかは、浦島太郎を初代とする峰家の娘で、乙姫の血を引く「龍の巫女」とされます。御伽草子の「浦島太郎」では、太郎が逃がしてやった亀が女性の姿で現れ、太郎を竜宮城へ連れていきます。「竜宮」「乙姫」「玉手箱」といった呼び名は、中世の御伽草子に由来するとされています。",
+      "claimIds": ["yb-w-sayaka", "yb-w-myth-urashima"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ゲッコーと月の兎"
+    },
+    {
+      "type": "paragraph",
+      "text": "第2期に登場するゲッコーは、かぐやのかつての右腕で、将軍ツキカゲの弟にあたる色黒のウサギです。月に兎がいるという話は、仏教説話にもとづきます。猿・狐・兎が倒れた老人を助けようとし、何も採れなかった兎は自分の身を捧げようと火に飛び込みます。老人は帝釈天の正体を現し、兎を月へ昇らせたといいます。",
+      "claimIds": ["yb-w-gekko", "yb-w-myth-rabbit"]
     },
     {
       "type": "heading",
@@ -238,6 +261,42 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-sayaka",
+      "text": "峰さやかは剣道道場の娘で、作品のヒロイン。峰家の初代は浦島太郎で、さやかは乙姫の血を引く「龍の巫女」であると物語中盤に判明し、月の女帝かぐやに狙われる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「峰さやか」「峰家」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-urashima",
+      "text": "御伽草子（御伽文庫）の「浦島太郎」では、太郎が逃がしてやった亀が女性の姿で舟に乗って現れ、二人は竜宮城へ行く。現代の浦島太郎の話にみられる「竜宮」「乙姫」「玉手箱」などの呼称は、中世の御伽草子に由来するとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-urashima-taro"],
+      "sourceLocation": "Wikipedia「浦島太郎」：御伽文庫",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。御伽草子の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-w-gekko",
+      "text": "ゲッコーはツキカゲの弟で色黒のウサギ。かぐやのかつての右腕で、かぐやが千年の眠りについている間に月を乗っ取ろうと反乱を起こし、囚われていた。テレビアニメ第2期では内田雄馬が演じる。",
+      "classification": "creative",
+      "sourceIds": ["mynavi-yaiba-s2-gekko", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "マイナビニュース 2026年11月18日の記事；Wikipedia「YAIBA」：登場人物「ゲッコー」",
+      "note": "役柄とキャストはマイナビニュースの記事、「色黒のウサギ」はWikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-rabbit",
+      "text": "猿・狐・兎の3匹が力尽きた老人に出会い、何も採れなかった兎は自らの身を捧げるため火の中へ飛び込んだ。老人は帝釈天の正体を現し、兎を月へ昇らせた。この説話は『ジャータカ』などに見られ、日本では『今昔物語集』などに収録された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tsuki-no-usagi"],
+      "sourceLocation": "Wikipedia「月の兎」：概要・仏教説話",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の要約で確認。ジャータカ・今昔物語集の原文での照合は未実施。"
     }
   ]
 }

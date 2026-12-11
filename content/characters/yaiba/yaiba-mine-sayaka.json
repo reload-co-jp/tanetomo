@@ -1,0 +1,89 @@
+{
+  "id": "yaiba-mine-sayaka",
+  "slug": "yaiba-mine-sayaka",
+  "name": "峰さやか",
+  "reading": "みね さやか",
+  "alternativeNames": ["さやか"],
+  "workId": "yaiba",
+  "originNoun": "御伽草子",
+  "seoTitle": "峰さやか（YAIBA）の元ネタは？浦島太郎と乙姫・龍の巫女",
+  "seoDescription": "『YAIBA』のヒロイン峰さやかは、浦島太郎を初代とする峰家の娘で、乙姫の血を引く「龍の巫女」。御伽草子の浦島太郎と、竜宮の乙姫の名の由来を、作品独自の設定と区別して解説します。",
+  "description": {
+    "text": "剣道道場の娘で、刃が居候する峰家のヒロイン。峰家の初代は浦島太郎で、さやかは乙姫の血を引く「龍の巫女」であることが物語の中盤に判明し、月の女帝かぐやに狙われる。",
+    "claimIds": ["yb-sayaka-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "label": "乙姫と浦島太郎",
+      "inWork": {
+        "text": "峰家の初代は浦島太郎で、さやかは乙姫の血を引く「龍の巫女」。かぐやが本来の姿に戻る鍵として狙われる。",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "御伽草子の浦島太郎は、釣り上げた亀を逃がしてやり、舟で来た女性とともに竜宮城へ行く。女性は助けられた亀だったと明かし、形見の箱を渡す。太郎は鶴に、女性は亀になり、夫婦の明神として祀られたという。",
+        "claimIds": ["yb-sayaka-myth-otogi"]
+      }
+    },
+    {
+      "aspect": "name",
+      "label": "竜宮の乙姫",
+      "inWork": {
+        "text": "さやかの血筋の元となった乙姫は「龍の巫女」とされる。",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "「竜宮」「乙姫」「玉手箱」の呼び名は中世の御伽草子に由来するとされ、より古い『丹後国風土記』逸文では、浦嶼子の相手は亀比売と呼ばれる。",
+        "claimIds": ["yb-sayaka-myth-name"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "御伽草子では浦島太郎と亀の女性は夫婦の明神となって物語を終えるが、作品はその血筋が現代まで続いているとし、子孫のさやかを物語の鍵に置いている。竜宮の姫を「龍の巫女」と呼び、龍神の玉や月の女帝かぐやの物語と結びつけたのは作品独自の設定。",
+      "claimIds": ["yb-sayaka-myth-otogi", "yb-sayaka-work", "yb-sayaka-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-sayaka-work",
+      "text": "峰さやかは剣道道場の娘で、作品のヒロイン。峰家の初代は浦島太郎で、乙姫（龍の巫女）の血を引く。物語中盤に乙姫の血を引く龍の巫女と判明し、月の女帝かぐやに狙われる。かぐやは龍の巫女の身体に同化しており、さやかのエキスが本来の姿に戻る鍵となる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「峰さやか」「峰家」「かぐや」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-sayaka-myth-otogi",
+      "text": "御伽草子（御伽文庫）の「浦島太郎」では、太郎は釣り上げた亀を逃がしてやる。数日後、一人の女性が舟で浜に着き、二人は舟で竜宮城へ行く。別れ際、女性は自分が助けられた亀であったと明かし、形見の箱を渡す。太郎が箱を開けると老人になり、鶴となって蓬莱山へ飛び去った。二人はのちに夫婦の明神として祀られた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-urashima-taro"],
+      "sourceLocation": "Wikipedia「浦島太郎」：御伽文庫",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の要約で確認。御伽草子の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-sayaka-myth-name",
+      "text": "現代の浦島太郎の話にみられる「竜宮」「乙姫」「玉手箱」などの呼称は、中世の御伽草子に由来するとされる。浦島太郎の原型とされる8世紀の『丹後国風土記』逸文の浦嶼子の話では、相手の女性は亀比売と呼ばれる。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-urashima-taro"],
+      "sourceLocation": "Wikipedia「浦島太郎」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書・原文での照合は未実施。"
+    },
+    {
+      "id": "yb-sayaka-cmp",
+      "text": "峰家の初代を浦島太郎、さやかを乙姫の血を引く「龍の巫女」とする設定は、竜宮の乙姫の伝承を踏まえ、龍神の玉の物語と結びつけたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "wikipedia-ja-urashima-taro"
+  ],
+  "articleIds": []
+}

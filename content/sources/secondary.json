@@ -315,5 +315,27 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品の概要、あらすじ（八鬼編〜ヤマタノオロチ編）、かぐや・龍神・ヤマタノオロチなどの登場人物、「登場する剣」の節、テレビアニメ『真・侍伝 YAIBA』の放送期間の確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-urashima-taro",
+    "title": "浦島太郎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%B3%B6%E5%A4%AA%E9%83%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "御伽草子（御伽文庫）の「浦島太郎」の筋、「竜宮」「乙姫」「玉手箱」の呼称が中世の御伽草子に由来すること、『丹後国風土記』逸文の浦嶼子と亀比売の確認に使用。御伽草子・風土記の原文での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-tsuki-no-usagi",
+    "title": "月の兎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧（2026年4月4日版）",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%AE%E5%85%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "月の兎の仏教説話（猿・狐・兎と帝釈天）と、それが『ジャータカ』に見え、『今昔物語集』などに収録されたことの確認に使用。ジャータカ・今昔物語集の原文での照合は未実施。",
+    "reliability": "general"
   }
 ]
