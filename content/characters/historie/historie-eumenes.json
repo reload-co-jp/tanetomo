@@ -1,0 +1,111 @@
+{
+  "id": "historie-eumenes",
+  "slug": "historie-eumenes",
+  "name": "エウメネス",
+  "reading": "えうめねす",
+  "seoTitle": "エウメネス（ヒストリエ）の元ネタは？カルディアのエウメネスと史実",
+  "seoDescription": "『ヒストリエ』の主人公エウメネスは、アレクサンドロス大王の書記官となる実在の人物。スキタイ人の拾い子という作品の設定と、プルタルコス『英雄伝』エウメネス伝が伝える荷車引きの子という出自、フィリッポスに見いだされた逸話を比べて解説します。",
+  "description": {
+    "text": "本作の主人公。カルディアの実力者ヒエロニュモスの養子として育つが、スキタイ人の拾い子という出自が暴露されて奴隷に落ちる。のちにフィリッポス2世に見いだされ、マケドニアの書記官となる。",
+    "claimIds": ["hs-eumenes-work"]
+  },
+  "originNoun": "史書",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "カルディアのエウメネス（史実）",
+      "inWork": {
+        "text": "カルディアで育ち、奴隷に落ちて各地を放浪したのち、カルディアに戻ってフィリッポス2世の誘いに乗り、マケドニアの書記官見習いとなる。",
+        "claimIds": ["hs-eumenes-work", "hs-eumenes-philip"]
+      },
+      "inMyth": {
+        "text": "プルタルコスが引くドゥリスによれば、エウメネスは貧しい荷車引きの子で、カルディアでパンクラティオンやレスリングをしているところをフィリッポスに気に入られ、従者に加えられた。",
+        "claimIds": ["hs-eumenes-myth-origin"]
+      }
+    },
+    {
+      "aspect": "role",
+      "label": "書記官",
+      "inWork": {
+        "text": "マケドニアの書記官となる。",
+        "claimIds": ["hs-eumenes-work"]
+      },
+      "inMyth": {
+        "text": "フィリッポスの死後は書記官長の肩書きしかもたなかったが、王の主だった友人たちと同じほど重んじられた。",
+        "claimIds": ["hs-eumenes-myth-secretary"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料が伝えるエウメネスの出自は、貧しい荷車引きの子とする説と、父がフィリッポスと友好関係にあったとする説に分かれる。作品はそのどちらとも違う「スキタイ人の拾い子」という出自を創作し、少年期の奴隷生活と放浪を物語の柱にしている。",
+      "claimIds": [
+        "hs-eumenes-myth-origin",
+        "hs-eumenes-work",
+        "hs-eumenes-cmp"
+      ]
+    },
+    {
+      "text": "プルタルコスは、エウメネスがのちにヘファイスティオンと激しく口論したことを伝えている。作品ではヘファイスティオンがアレクサンドロスのもう一つの人格とされており、史実の因縁がどう描かれるかも見どころになる。",
+      "claimIds": ["hs-eumenes-myth-hephaestion", "hs-eumenes-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-eumenes-work",
+      "text": "エウメネスは本作の主人公で、のちにマケドニアの書記官となる。トラキアの都市国家カルディアの実力者ヒエロニュモスの養子として育つが、その出自はスキタイ人で、後にそれが暴露されたことで奴隷身分に墜ちる。史実のエウメネスの出自は不明で、スキタイ人であったとするのは本作の創作とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：あらすじ「第1部」、登場人物「エウメネス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-eumenes-philip",
+      "text": "カルディアに戻ったエウメネスは、商人アンティゴノス（実はフィリッポス2世）の誘いに乗ってマケドニアへ行き、書記官見習いとなる。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：あらすじ「第1部」「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-eumenes-myth-origin",
+      "text": "ドゥリスによれば、カルディアのエウメネスは、トラキアのケルソネソスで貧しさから荷車引きをしていた男の子だった。フィリッポスがカルディアを訪れ、若者や少年たちのパンクラティオンやレスリングを見ていたとき、エウメネスはフィリッポスの気に入り、その従者に加えられた。プルタルコス自身は、父との客人としての友好関係からフィリッポスがエウメネスを取り立てたという説の方がもっともらしいと述べる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』エウメネス伝 1.1–2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-eumenes-myth-secretary",
+      "text": "フィリッポスの死後、エウメネスは書記官長（chief secretary）の肩書きしかもたなかったが、王の主だった友人たちと同じほど重んじられた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』エウメネス伝 1.2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-eumenes-myth-hephaestion",
+      "text": "エウメネスは贈り物をめぐってヘファイスティオンと口論し、二人の間で多くの罵り合いがあった。ヘファイスティオンの死後、アレクサンドロスはその口論のことでエウメネスを責めたが、エウメネスはヘファイスティオンの墓に惜しみなく寄進して王の怒りを和らげた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』エウメネス伝 2.4–5",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-eumenes-cmp",
+      "text": "作品は、史料で出自が定まらないエウメネスに「スキタイ人の拾い子」という独自の出自を与え、フィリッポスに見いだされる史料の逸話を、少年期の長い物語の先に置いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "alternativeNames": [],
+  "workId": "historie"
+}

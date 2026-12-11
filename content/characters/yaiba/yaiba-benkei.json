@@ -1,0 +1,84 @@
+{
+  "id": "yaiba-benkei",
+  "slug": "yaiba-benkei",
+  "name": "武蔵坊弁慶",
+  "reading": "むさしぼう べんけい",
+  "alternativeNames": ["弁慶"],
+  "workId": "yaiba",
+  "seoTitle": "武蔵坊弁慶（YAIBA）の元ネタは？千本の太刀と義経記",
+  "seoDescription": "『YAIBA』龍神の玉編の武蔵坊弁慶は、玉の形のものを99個集めた怪力の豪傑。千本の太刀を集めようとして999本目まで奪った『義経記』の弁慶と比べて解説します。",
+  "description": {
+    "text": "源義経の家来だった豪傑。鬼丸が牛を媒介に魂を呼び込んで蘇らせた。実力はかなりのものだが頭は悪く、伝説の玉を探して玉の形のものを99個も集める。",
+    "claimIds": ["yb-benkei-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "benkei",
+      "label": "千本の太刀集め",
+      "inWork": {
+        "text": "伝説の玉を探して、ビー玉やけん玉など玉の形のものを集め、「氷の玉」を含めて合計99個を持っていた。",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "弁慶は人の太刀を千本取って宝にしようと夜な夜な京中で太刀を奪い、999本を集めたのち、牛若（義経）に敗れて主従の契りを結んだ。",
+        "claimIds": ["yb-benkei-gikeiki"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "benkei",
+      "label": "義経の家来",
+      "inWork": {
+        "text": "義経の家来だっただけのことはあり、実力はかなりのもの。",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "衣川の合戦で弁慶は鎧に無数の矢を受けながら戦い、薙刀を逆さに杖にして仁王立ちのまま死んだ。",
+        "claimIds": ["yb-benkei-stand"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の弁慶は千本の太刀を集めようとして999本まで奪い、作品の弁慶は玉の形のものを99個集める。何かを数多く集める豪傑という『義経記』の弁慶像を、玉探しの物語に合わせて置き換えたものと読める。",
+      "claimIds": ["yb-benkei-gikeiki", "yb-benkei-work", "yb-benkei-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-benkei-work",
+      "text": "作中の武蔵坊弁慶は、鬼丸が牛を媒介に魂を呼び込んで蘇らせた。義経の家来だっただけのことはあり実力はかなりのものだが、頭はかなり悪い。伝説の玉を探して玉の形状のもの（ビー玉、けん玉など）を集め、武蔵一行と遭遇したときには「伝説の玉（氷の玉）」を含め合計99個を持っていた。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「龍神の玉編」の「武蔵坊弁慶」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-benkei-gikeiki",
+      "text": "弁慶は人の太刀を千本取って宝にしようと夜な夜な京中で太刀を奪い、九百九十九本を集めたのち、五条の天神と清水寺で牛若（義経）に敗れて主従の契りを結んだ。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "sourceLocation": "『義経記』巻第三「弁慶洛中にて人の太刀を奪ひ取る事」「弁慶義経に君臣の契約申す事」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-benkei-stand",
+      "text": "衣川の合戦で弁慶は鎧に無数の矢を受けながら戦い、薙刀を逆さに杖にして仁王立ちのまま死んだ。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-benkei-cmp",
+      "text": "作品の弁慶が玉の形のものを99個集めているのは、『義経記』で弁慶が千本の太刀を集めようとし999本まで奪った話を踏まえたものと読める。作中の資料でそう明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba", "gikeiki"],
+  "articleIds": []
+}

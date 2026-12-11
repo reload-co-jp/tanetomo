@@ -1173,5 +1173,72 @@
     "url": "https://natalie.mu/comic/news/689140",
     "urlLabel": "コミックナタリー",
     "notes": "第2期の追加キャスト（「獅子」の称号を持つレオン、「射手」のサジタリウス、七曜のメルクリウス）と、放送開始日（TOKYO MX 2026年10月3日）を伝える記事。"
+  },
+  {
+    "id": "work-yaiba",
+    "title": "YAIBA",
+    "author": "青山剛昌",
+    "type": "work",
+    "publishedPeriod": "1988〜1993年（『週刊少年サンデー』連載）、1993年（テレビアニメ『剣勇伝説YAIBA』）、2025年〜（テレビアニメ『真・侍伝 YAIBA』）",
+    "publisher": "小学館",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「YAIBA」の記述でも確認している。"
+  },
+  {
+    "id": "denfaminico-yaiba-s2",
+    "title": "TVアニメ『真･侍伝 YAIBA』第2期「かぐや編」が2027年1月9日より放送決定！",
+    "author": "電ファミニコゲーマー編集部",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年9月19日（2026年12月11日閲覧）",
+    "url": "https://news.denfaminicogamer.jp/news/260919e",
+    "urlLabel": "電ファミニコゲーマー",
+    "notes": "第2期「かぐや編」の放送開始日（読売テレビ・日本テレビ系 2027年1月9日〔土〕夕方5時30分）と、追加キャスト（かぐや：小清水亜美、ツキカゲ：内山昂輝）を伝える記事。著作権表記は「©青山剛昌/小学館/真･侍伝 YAIBA 製作委員会」。"
+  },
+  {
+    "id": "mynavi-yaiba-s2-gekko",
+    "title": "『真・侍伝 YAIBA』第2期「かぐや編」に内田雄馬が出演決定 - OP主題歌はCHiCO with HoneyWorks",
+    "author": "マイナビニュース MN ホビー編集部",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年11月18日（2026年12月11日閲覧）",
+    "url": "https://news.mynavi.jp/article/20261118-5350882/",
+    "urlLabel": "マイナビニュース",
+    "notes": "第2期の追加キャストとして、かぐやのかつての右腕ゲッコー（演：内田雄馬）を紹介する記事。ゲッコーは、かぐやが千年の眠りについている間に月を乗っ取ろうと反乱を起こして囚われていた人物で、初代龍神に右目を奪われたことを恨んで刃を狙う、ツキカゲの弟と紹介されている。著作権表記は「(c)青山剛昌/小学館/真･侍伝YAIBA製作委員会」。"
+  },
+  {
+    "id": "work-historie",
+    "title": "ヒストリエ",
+    "author": "岩明均",
+    "type": "work",
+    "publishedPeriod": "2003年〜（『月刊アフタヌーン』連載）、2027年〜（テレビアニメ）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「ヒストリエ」の記述でも確認している。"
+  },
+  {
+    "id": "work-kusunokitei",
+    "title": "神の庭付き楠木邸",
+    "author": "えんじゅ",
+    "type": "work",
+    "publishedPeriod": "2021年〜（「小説家になろう」連載、電撃の新文芸）、2026年（テレビアニメ）",
+    "publisher": "KADOKAWA",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「神の庭付き楠木邸」の記述でも確認している。"
+  },
+  {
+    "id": "work-nigewaka",
+    "title": "逃げ上手の若君",
+    "author": "松井優征",
+    "type": "work",
+    "publishedPeriod": "2021〜2026年（『週刊少年ジャンプ』連載、全27巻）、2024年・2026年（テレビアニメ）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「逃げ上手の若君」の記述でも確認している。"
+  },
+  {
+    "id": "work-nube",
+    "title": "地獄先生ぬ〜べ〜",
+    "author": "真倉翔（原作）・岡野剛（作画）",
+    "type": "work",
+    "publishedPeriod": "1993〜1999年（『週刊少年ジャンプ』連載、全31巻）、1996〜1997年・2025〜2026年（テレビアニメ）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「地獄先生ぬ〜べ〜」「地獄先生ぬ〜べ〜の登場人物」「玉藻京介」の記述でも確認している。"
   }
 ]

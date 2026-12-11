@@ -1,0 +1,94 @@
+{
+  "id": "historie-philippos",
+  "slug": "historie-philippos",
+  "name": "フィリッポス2世",
+  "reading": "ふぃりっぽすにせい",
+  "alternativeNames": ["アンティゴノス"],
+  "seoTitle": "フィリッポス2世（ヒストリエ）の元ネタは？隻眼の王と蛇の神託",
+  "seoDescription": "『ヒストリエ』の隻眼の王フィリッポス2世の元ネタを解説。商人アンティゴノスを名乗ってエウメネスを召し抱える作品の設定と、蛇の姿の神をのぞき見て片目を失ったというプルタルコスの伝承、アッタロスの姪との結婚と暗殺を比べます。",
+  "originNoun": "史書",
+  "description": {
+    "text": "マケドニアの隻眼の王。商人「アンティゴノス」を名乗ってカルディアを訪れ、エウメネスの弁舌と機略を認めて家臣に召し抱える。のちにアッタロスの姪エウリュディケを第7王妃に迎える。",
+    "claimIds": ["hs-philip-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "label": "隻眼の王",
+      "inWork": {
+        "text": "片目の王で、商人アンティゴノスを名乗ってエウメネスに近づく。",
+        "claimIds": ["hs-philip-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、フィリッポスは妻オリュンピアスと寝床をともにする蛇の姿の神を戸の隙間からのぞき見たため、その目を失うことになると神託で告げられた。",
+        "claimIds": ["hs-philip-myth-eye"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "label": "アッタロスの姪との結婚と暗殺",
+      "inWork": {
+        "text": "エウメネスと恋仲だったアッタロスの姪エウリュディケを、第7王妃として召す。",
+        "claimIds": ["hs-philip-work"]
+      },
+      "inMyth": {
+        "text": "アッタロスの姪クレオパトラとの結婚の宴で王子アレクサンドロスとアッタロスが衝突した。のちにフィリッポスはパウサニアスに殺された。",
+        "claimIds": ["hs-philip-myth-wedding", "hs-philip-myth-death"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料のフィリッポスは片目を失った王で、プルタルコスはその原因を、蛇の姿の神をのぞいた罰とする神託の話として伝える。作品は隻眼の王を、身分を偽って人材を見いだす老獪な人物として描いている。",
+      "claimIds": ["hs-philip-myth-eye", "hs-philip-work", "hs-philip-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-philip-work",
+      "text": "フィリッポス2世は隻眼の王。商人「アンティゴノス」を名乗ってカルディアに来た際、エウメネスの弁舌と機略を認めて家臣に召し抱える。紀元前337年、アッタロスの姪でエウメネスと恋仲だったエウリュディケを第7王妃として召す。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「フィリッポス2世」「エウリュディケ」、あらすじ「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-philip-myth-eye",
+      "text": "フィリッポスはメガロポリスのカイロンをデルフォイに遣わした。神託は、妻と寝床をともにする蛇の姿の神を戸の隙間からのぞき見たその目を、フィリッポスは失うことになると告げた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 3.1–2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-philip-myth-wedding",
+      "text": "もっとも公然の争いは、クレオパトラの結婚の際にアッタロスが引き起こした。娘のおじアッタロスは酔って、王国の正統な後継者を神々に願うようマケドニア人に呼びかけた。怒ったアレクサンドロスは「私を庶子と思うのか」と言って杯を投げつけた。フィリッポスは剣を抜いて立ち上がったが、怒りと酒のためにつまずいて倒れた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 9.6–9",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-philip-myth-death",
+      "text": "アッタロスとクレオパトラのはからいでひどい辱めを受けたパウサニアスがフィリッポスを殺すと、非難の大半はオリュンピアスに向けられ、アレクサンドロスにもいくらかの嫌疑がかかった。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 10.6",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-philip-cmp",
+      "text": "作品のフィリッポスは史料と同じく隻眼の王として描かれ、身分を偽ってエウメネスを見いだす点が独自の脚色になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "workId": "historie"
+}

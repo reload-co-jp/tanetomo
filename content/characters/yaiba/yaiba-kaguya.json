@@ -1,0 +1,107 @@
+{
+  "id": "yaiba-kaguya",
+  "slug": "yaiba-kaguya",
+  "name": "かぐや",
+  "reading": "かぐや",
+  "alternativeNames": ["月の女帝"],
+  "workId": "yaiba",
+  "seoTitle": "かぐや（YAIBA）の元ネタは？竹取物語のかぐや姫",
+  "seoDescription": "『真・侍伝 YAIBA』第2期「かぐや編」の敵、月の女帝かぐやの元ネタは『竹取物語』のかぐや姫。1000年前に地球を侵略した征服者という作品の設定と、五つの難題を出して月へ帰った原典のかぐや姫を比べて解説します。",
+  "description": {
+    "text": "月に住む「月星人」を率いる月の女帝。1000年前の平安時代に地球侵略のため日本へやって来た征服者で、初代龍神に撃退された。現代に目覚め、龍の巫女の血を引くさやかを狙う。",
+    "claimIds": ["yb-kaguya-work", "yb-kaguya-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "kaguya-hime",
+      "label": "かぐや姫（竹取物語）",
+      "inWork": {
+        "text": "月から来た女帝。1000年前、日本に攻めてきて一時は都を占拠し、「3つの宝」を探し出すよう要求した。",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "竹の中から見つかった娘で、実は月の都の人。求婚する五人の貴公子に五つの宝を求め、八月十五日の夜に天人とともに月へ帰った。",
+        "claimIds": ["yb-kaguya-myth-treasures", "yb-kaguya-myth-moon"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "kaguya-hime",
+      "label": "かぐや姫の難題",
+      "inWork": {
+        "text": "「3つの宝」を探し出すよう要求したことが仇となり、宝を探しに出た侍（のちの初代龍神）に撃退された。",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝の五つを求め、誰も本物を持ち帰れなかった。",
+        "claimIds": ["yb-kaguya-myth-treasures"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のかぐや姫は月の都から地上に下り、帝が遣わした人々も天人には逆らえないまま、月へ帰っていく。作品はこれを裏返し、月から地上へ攻めてきて都を占拠した征服者としている。",
+      "claimIds": ["yb-kaguya-myth-moon", "yb-kaguya-work", "yb-kaguya-cmp"]
+    },
+    {
+      "text": "原典では五つの難題が求婚者を退けるために出されるのに対し、作品では宝の要求がかえってかぐや自身を倒す力（龍神の玉）を生むという筋立てになっている。宝の数も五つから三つに変わっている。",
+      "claimIds": [
+        "yb-kaguya-myth-treasures",
+        "yb-kaguya-work",
+        "yb-kaguya-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-kaguya-work",
+      "text": "かぐやは月星人を率いる月の女帝で、龍神の対になる存在。真実は1000年前の平安時代、地球侵略をもくろんで日本へやって来て、一時は都を占拠した傲慢で残酷な征服者。3つの宝を探し出すよう要求したことが仇となり、初代龍神に撃退された。龍の巫女の身体に同化しており、24時間ごとに若い女性の精気を吸わなければならない。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「かぐや編」の「かぐや」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-kaguya-s2",
+      "text": "テレビアニメ『真・侍伝 YAIBA』第2期「かぐや編」（読売テレビ・日本テレビ系、2027年1月9日〜）で、かぐや役を小清水亜美が演じる。",
+      "classification": "creative",
+      "sourceIds": ["denfaminico-yaiba-s2"],
+      "verificationStatus": "verified",
+      "sourceLocation": "電ファミニコゲーマー 2026年9月19日の記事"
+    },
+    {
+      "id": "yb-kaguya-myth-treasures",
+      "text": "かぐや姫は五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めた。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』五人の貴公子の求婚",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の國民文庫本で照合。"
+    },
+    {
+      "id": "yb-kaguya-myth-moon",
+      "text": "かぐや姫は自らを月の都の人だと明かした。八月十五日、帝の使いとして二千人の人が竹取の翁の家に遣わされたが、人々は戦う心を失い、姫は迎えに来た天人とともに月へ帰った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』かぐや姫の昇天",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の國民文庫本で照合。"
+    },
+    {
+      "id": "yb-kaguya-cmp",
+      "text": "かぐやの名と月から来たという設定、宝の要求は『竹取物語』のかぐや姫を踏まえたものと読める。原典で月へ帰っていく姫を、作品は月から地球を侵略する女帝として描き直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "denfaminico-yaiba-s2",
+    "taketori-monogatari"
+  ],
+  "articleIds": []
+}

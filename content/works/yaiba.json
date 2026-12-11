@@ -1,0 +1,391 @@
+{
+  "id": "yaiba",
+  "slug": "yaiba",
+  "title": "YAIBA",
+  "reading": "やいば",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime"],
+  "author": "青山剛昌",
+  "period": "1988〜1993年（『週刊少年サンデー』連載、全24巻）、1993〜1994年（テレビアニメ『剣勇伝説YAIBA』）、2025年〜（テレビアニメ『真・侍伝 YAIBA』。第2期「かぐや編」は2027年1月〜）",
+  "description": "天下一のサムライを目指す少年・鉄刃と、魔剣「風神剣」の力で鬼になったライバル鬼丸との戦いを描く、青山剛昌のコメディタッチの剣劇漫画。月から来た女帝かぐやは『竹取物語』を、伝説の魔物ヤマタノオロチと主人公の血筋は『古事記』のスサノオ神話を下敷きにしている。",
+  "world": "舞台は現代の日本。ジャングル育ちの少年・鉄刃は、剣道場の娘・峰さやかの家に居候し、雷神の力が宿る魔剣「雷神剣」を手にします。対になる魔剣「風神剣」で鬼となった鬼丸猛が国会議事堂を「鬼丸城」に変え、刃は400歳で生きている剣豪・宮本武蔵の指導を受けながら戦います。\n\n物語の後半では、日本各地の「伝説の玉」を集めて手にする「龍神の玉」、1000年前に地球へ攻めてきた月の女帝かぐや、そして太古に封印された魔物ヤマタノオロチと、日本の古典や神話に由来する敵が次々に登場します。2027年1月に始まるテレビアニメ『真・侍伝 YAIBA』第2期は、かぐやとの戦いを描く「かぐや編」です。",
+  "synopsis": "ジャングルで父と修行していた少年・鉄刃は、日本に帰って剣道場の娘・峰さやかの家に居候することになります。天下一のサムライを目指す刃は、雷神の力が宿る魔剣「雷神剣」を手にしますが、同じころ、ライバルの鬼丸猛は家に伝わる魔剣「風神剣」に呑まれて鬼となり、「魔王鬼丸」を名乗って日本を支配しようとします。\n\n刃は宮本武蔵に剣を学び、鬼丸の手下「八鬼」や「鬼丸四天王」と戦いながら成長していきます。やがて日本各地の伝説の玉を探す旅に出た刃が「龍神の玉」を手にしたとき、月に眠っていた女帝が目を覚まします。",
+  "mythologyIds": [
+    "japanese-legends",
+    "japanese",
+    "early-modern-japan",
+    "chinese"
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "denfaminico-yaiba-s2",
+    "taketori-monogatari",
+    "kojiki",
+    "mynavi-yaiba-s2-gekko",
+    "wikipedia-ja-urashima-taro",
+    "wikipedia-ja-tsuki-no-usagi",
+    "gikeiki",
+    "nitenki",
+    "shanhaijing",
+    "wikipedia-ja-fujin",
+    "wikipedia-ja-raijin"
+  ],
+  "highlights": [
+    {
+      "title": "月の女帝かぐやと『竹取物語』",
+      "text": "第2期の敵、月の女帝かぐやは、1000年前の平安時代に地球侵略のため日本へやって来た征服者とされます。『竹取物語』のかぐや姫も月の都の人で、求婚者たちに難題の宝を求めました。作品は、この難題が仇になってかぐやが撃退された、と物語を読み替えています。"
+    },
+    {
+      "title": "龍神と「龍の首の玉」",
+      "text": "刃に龍神の玉を授ける龍神は、もとは平安時代に、かぐやの要求で龍神の玉を探しに出かけた殿上人だったとされます。『竹取物語』では、大伴御行の大納言が「龍の首の玉」を求めて海に出ますが、嵐に遭って玉を手に入れられずに終わります。"
+    },
+    {
+      "title": "スサノオとヤマタノオロチ",
+      "text": "原作の終盤、刃はスサノオの血を引くことがわかり、ヤマタノオロチと戦います。『古事記』のスサノオはオロチを酒で酔わせて斬り、その尾から草那芸之大刀（草薙剣）を見つけて天照大御神に献上しました。"
+    }
+  ],
+  "seoTitle": "YAIBAの元ネタとは？かぐや（竹取物語）・龍神・ヤマタノオロチと日本神話",
+  "seoDescription": "『真・侍伝 YAIBA』第2期「かぐや編」の元ネタを解説。月の女帝かぐやと『竹取物語』、龍神と「龍の首の玉」、峰さやかと浦島太郎・乙姫、ゲッコーと月の兎、鉄刃とスサノオ、ヤマタノオロチと草薙剣の由来を、原典と作品独自の設定を区別して紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『YAIBA』は、天下一のサムライを目指す少年・鉄刃と、魔剣で鬼になった鬼丸との戦いを描く青山剛昌の剣劇漫画です。物語の後半には、月の女帝かぐや、龍神、ヤマタノオロチと、日本の古典や神話に由来する敵や存在が登場します。ここでは、テレビアニメ『真・侍伝 YAIBA』第2期「かぐや編」（2027年1月〜）で登場するキャラクターを中心に、元ネタを**原典で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["yb-w-setting", "yb-w-s2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "雷神剣と風神剣——風神雷神の対"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃の「雷神剣」と鬼丸の「風神剣」は、それぞれ雷神と風神の力が宿る対の魔剣です。鬼丸は風神剣に宿る風神に呑まれ、2本の角が生えた鬼「魔王鬼丸」となります。日本の美術では、風神は風袋を背負った鬼神、雷神は牛の角をもち虎の革のふんどしを締めて太鼓を打つ鬼の姿で描かれ、俵屋宗達の風神雷神図屏風のように対で描かれてきました。",
+      "claimIds": ["yb-w-swords", "yb-w-myth-fujin-raijin"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "かぐやと『竹取物語』"
+    },
+    {
+      "type": "paragraph",
+      "text": "かぐや編の敵は、月に住む「月星人」を率いる女帝かぐやです。作中では、かぐやは1000年前の平安時代に地球侵略のため日本へやって来て、一時は都を占拠した征服者で、「3つの宝」を探し出すよう要求したことが仇となって初代龍神に撃退された、とされています。",
+      "claimIds": ["yb-w-kaguya"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『竹取物語』のかぐや姫も月の都の人です。姫は求婚する五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めました。八月十五日の夜、帝が二千人の人を竹取の翁の家に遣わして守らせますが、姫は迎えに来た天人たちとともに月へ帰っていきます。",
+      "claimIds": ["yb-w-myth-kaguya"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "峰さやかと浦島太郎・乙姫"
+    },
+    {
+      "type": "paragraph",
+      "text": "かぐやに狙われるヒロインの峰さやかは、浦島太郎を初代とする峰家の娘で、乙姫の血を引く「龍の巫女」とされます。御伽草子の「浦島太郎」では、太郎が逃がしてやった亀が女性の姿で現れ、太郎を竜宮城へ連れていきます。「竜宮」「乙姫」「玉手箱」といった呼び名は、中世の御伽草子に由来するとされています。",
+      "claimIds": ["yb-w-sayaka", "yb-w-myth-urashima"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ゲッコーと月の兎"
+    },
+    {
+      "type": "paragraph",
+      "text": "第2期に登場するゲッコーは、かぐやのかつての右腕で、将軍ツキカゲの弟にあたる色黒のウサギです。月に兎がいるという話は、仏教説話にもとづきます。猿・狐・兎が倒れた老人を助けようとし、何も採れなかった兎は自分の身を捧げようと火に飛び込みます。老人は帝釈天の正体を現し、兎を月へ昇らせたといいます。",
+      "claimIds": ["yb-w-gekko", "yb-w-myth-rabbit"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "龍神と「龍の首の玉」"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃に「龍神の玉」を授ける龍神は、もとは平安時代、日本を制圧したかぐやの要求で龍神の玉を探しに出かけた殿上人で、侍だったとされます。玉の力でかぐやに匹敵する力を得て、かぐやを退けました。",
+      "claimIds": ["yb-w-ryujin"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『竹取物語』で「龍の首に五色に光る玉」を求められたのは、大伴御行の大納言です。大納言は自ら筑紫の海へ漕ぎ出しますが、激しい風と雷に襲われ、「かぐや姫という大盗人のやつが、人を殺そうとしたのだ」と言って、玉を得られないまま帰りました。",
+      "claimIds": ["yb-w-myth-dragon-jewel"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "よみがえる剣豪と歴史上の人物"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃の師となる宮本武蔵は、江戸初期の剣豪その人で、作中では400歳で生きています。鬼丸は、武蔵の永遠のライバル佐々木小次郎をはじめ、歴史上の人物を次々によみがえらせます。龍神の玉編では、牛を媒介に蘇った武蔵坊弁慶が玉の形のものを99個も集め、狐を媒介に蘇った天草四郎時貞は、本性の九尾の狐の姿で刃を苦しめます。",
+      "claimIds": ["yb-w-history"]
+    },
+    {
+      "type": "paragraph",
+      "text": "史料や古典に残る姿と比べると、作品のひねりが見えてきます。『義経記』の弁慶は、千本の太刀を集めようと京で太刀を奪い、999本まで集めたところで牛若（義経）に敗れました。『二天記』の小次郎は刃渡り三尺あまりの太刀を使い、作品ではそれがどこまでも伸びる妖刀「物干し竿」になっています。九尾の狐は、『山海経』に青丘の山に住む九本の尾の獣として記されています。",
+      "claimIds": ["yb-w-myth-benkei", "yb-w-myth-kojiro", "yb-w-myth-nine"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鉄刃とスサノオ、覇王剣と草薙剣"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃の「雷神剣」と鬼丸の「風神剣」は、もとは一つの剣で、神々によって二つに分けられた「光の聖剣・覇王剣」の片割れとされます。覇王剣は、かつてスサノオがヤマタノオロチを封印するために天照大神から授かった剣で、原作終盤のヤマタノオロチ編では、刃がスサノオの血を引くことが明かされます。",
+      "claimIds": ["yb-w-yaiba", "yb-w-haoken"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』では、剣の向きが逆です。須佐之男命がヤマタノオロチを斬ったとき、中の尾から都牟刈の大刀が現れ、須佐之男命はこれを天照大御神に献上しました。これが草那芸之大刀（草薙剣）です。",
+      "claimIds": ["yb-w-myth-sword"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ヤマタノオロチ——日本列島になった大蛇"
+    },
+    {
+      "type": "paragraph",
+      "text": "原作の最終章に登場するヤマタノオロチは、かつてスサノオによって大地に封印された太古の魔物です。人間の邪気を吸って巨大化し、日本列島そのものがオロチと化していた、という壮大な設定になっています。『古事記』の八俣遠呂智も、一つの体に八つの頭と八つの尾があり、長さは八つの谷と八つの峰にわたる巨大な大蛇でした。",
+      "claimIds": ["yb-w-orochi", "yb-w-myth-orochi"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "古典の「その後」を描く",
+      "text": "作品は、『竹取物語』と『古事記』の物語を「1000年前の出来事」「太古の出来事」として作中の過去に置き、その続きを現代の刃たちに戦わせています。かぐやが求めた宝の話や、スサノオがオロチを倒した話が、現代の敵の由来や主人公の血筋として生かされているのが特徴です。",
+      "claimIds": ["yb-w-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典と作品独自の設定の違い"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**かぐや**：原典のかぐや姫は月の都から地上に下り、月へ帰っていく人。作品では、月から地球を侵略しに来た女帝",
+        "**宝の要求**：原典では五人の求婚者に五つの難題を出す。作品では「3つの宝」の要求が仇となり、撃退される",
+        "**龍神**：原典の大伴御行は龍の首の玉を得られずに諦める。作品では玉を探しに出た殿上人が龍神となり、かぐやを退ける",
+        "**覇王剣**：原典では須佐之男命がオロチの尾から得た大刀を天照大御神に献上する。作品では天照大神がスサノオに剣を授ける",
+        "**ヤマタノオロチ**：原典では須佐之男命に斬り散らされる。作品では大地に封印され、日本列島そのものになっている",
+        "**武蔵坊弁慶**：原典では千本の太刀を集めようとして999本まで奪う。作品では玉の形のものを99個集める"
+      ],
+      "claimIds": [
+        "yb-w-kaguya",
+        "yb-w-myth-kaguya",
+        "yb-w-ryujin",
+        "yb-w-myth-dragon-jewel",
+        "yb-w-haoken",
+        "yb-w-myth-sword",
+        "yb-w-orochi",
+        "yb-w-myth-orochi",
+        "yb-w-history",
+        "yb-w-myth-benkei"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の物語は、[かぐや姫](/figures/kaguya-hime/)、[スサノオ](/figures/susanoo/)、[ヤマタノオロチ](/figures/yamata-no-orochi/)、[宮本武蔵](/figures/miyamoto-musashi/)、[武蔵坊弁慶](/figures/benkei/)、[天草四郎](/figures/amakusa-shiro/)の人物ページで紹介しています。",
+      "claimIds": ["yb-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-w-setting",
+      "text": "『YAIBA』は、天下一のサムライを目指す少年・鉄刃と、剣の魔力で鬼になった鬼丸との戦いを描くコメディタッチの漫画。刃は「雷神剣」を手にし、鬼丸は家に伝わる魔剣「風神剣」で鬼となる。物語は八鬼編、四天王編、龍神の玉編、かぐや編、地の民編、ヤマタノオロチ編と進む。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：概要、あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-s2",
+      "text": "テレビアニメ『真・侍伝 YAIBA』第2期「かぐや編」は、読売テレビ・日本テレビ系で2027年1月9日（土）夕方5時30分から放送が始まる。追加キャストはかぐや役が小清水亜美、ツキカゲ役が内山昂輝。",
+      "classification": "creative",
+      "sourceIds": ["denfaminico-yaiba-s2", "wikipedia-ja-yaiba"],
+      "verificationStatus": "verified",
+      "sourceLocation": "電ファミニコゲーマー 2026年9月19日の記事"
+    },
+    {
+      "id": "yb-w-kaguya",
+      "text": "かぐやは月星人を率いる月の女帝。真実は1000年前の平安時代、地球侵略をもくろんで日本へやって来て、一時は都を占拠した征服者。3つの宝を探し出すよう要求したことが仇となり、初代龍神に撃退された。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「かぐや編」の「かぐや」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-kaguya",
+      "text": "かぐや姫は五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めた。姫は自らを月の都の人だと明かし、八月十五日、帝の使いとして二千人の人が竹取の翁の家に遣わされたが、姫は迎えに来た天人とともに月へ帰った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』五人の貴公子の求婚、かぐや姫の昇天",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の國民文庫本で照合。「二千人の人」は本文の表記で、「兵士」とは書かれていない。"
+    },
+    {
+      "id": "yb-w-ryujin",
+      "text": "龍神は、もとは平安時代、日本を制圧したかぐやの要求により龍神の玉を探しに出かけた殿上人で侍。龍神の玉の力でかぐやに匹敵する力を与えられ、かぐやを退けた。千年ののち、刃に龍神の玉を授ける。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「かぐや編」の「龍神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-dragon-jewel",
+      "text": "かぐや姫は大伴御行の大納言に「龍の首に五色に光る玉」を求めた。大納言は自ら筑紫の方の海に漕ぎ出したが、激しい風が吹いて雷が落ちかかり、楫取に「龍のしわざ」と言われて神に祈った。のちに大納言は、龍は鳴神の類であったと言い、「かぐや姫てふ大盜人のやつが、人を殺さんとするなりけり」と述べた。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』龍の首の玉（大伴御行の大納言）",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の國民文庫本で照合。本文では雷を「神」「鳴神」と書く。"
+    },
+    {
+      "id": "yb-w-yaiba",
+      "text": "鉄刃は天下一のサムライを目指す主人公で、「雷神剣」を抜いたことで冒険が始まる。ヤマタノオロチ編で、スサノオの血を引いていることが判明する。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「鉄刃」、あらすじ「ヤマタノオロチ編」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-haoken",
+      "text": "雷神剣と風神剣は、もとは一つの剣で、「光の聖剣・覇王剣」が神々によって二つに分けられたときに生じた片割れ。覇王剣は雷神剣と風神剣が合体してできる剣で、かつてスサノオがヤマタノオロチを封印するために天照大神から授かったもの。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場する剣「雷神剣」「覇王剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-sword",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。中の尾を斬ったとき十拳剣の刃が欠け、尾を裂くと中から都牟刈の大刀が現れた。須佐之男命はこれを天照大御神に献上した。これが草那芸之大刀である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-orochi",
+      "text": "ヤマタノオロチは鬼丸が復活させた太古の伝説の魔物。かつてスサノオにより大地に封印されたが、人間の邪気を吸いながら巨大化し、日本列島そのものがオロチと化していた。復活直後は日本列島の形の一つ首の竜だったが、のちに八つ首の本来の姿に戻った。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「ヤマタノオロチ編」の「ヤマタノオロチ」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-orochi",
+      "text": "八俣遠呂智は目が赤かがちのようで、一つの体に八つの頭と八つの尾があり、体には苔と檜・杉が生え、長さは八つの谷と八つの峰にわたる。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-cmp",
+      "text": "作品は『竹取物語』と『古事記』の物語を作中の過去の出来事として置き、かぐやの宝の要求や、スサノオのオロチ退治を、現代の敵の由来や主人公の血筋として用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-sayaka",
+      "text": "峰さやかは剣道道場の娘で、作品のヒロイン。峰家の初代は浦島太郎で、さやかは乙姫の血を引く「龍の巫女」であると物語中盤に判明し、月の女帝かぐやに狙われる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「峰さやか」「峰家」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-urashima",
+      "text": "御伽草子（御伽文庫）の「浦島太郎」では、太郎が逃がしてやった亀が女性の姿で舟に乗って現れ、二人は竜宮城へ行く。現代の浦島太郎の話にみられる「竜宮」「乙姫」「玉手箱」などの呼称は、中世の御伽草子に由来するとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-urashima-taro"],
+      "sourceLocation": "Wikipedia「浦島太郎」：御伽文庫",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。御伽草子の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-w-gekko",
+      "text": "ゲッコーはツキカゲの弟で色黒のウサギ。かぐやのかつての右腕で、かぐやが千年の眠りについている間に月を乗っ取ろうと反乱を起こし、囚われていた。テレビアニメ第2期では内田雄馬が演じる。",
+      "classification": "creative",
+      "sourceIds": ["mynavi-yaiba-s2-gekko", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "マイナビニュース 2026年11月18日の記事；Wikipedia「YAIBA」：登場人物「ゲッコー」",
+      "note": "役柄とキャストはマイナビニュースの記事、「色黒のウサギ」はWikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-rabbit",
+      "text": "猿・狐・兎の3匹が力尽きた老人に出会い、何も採れなかった兎は自らの身を捧げるため火の中へ飛び込んだ。老人は帝釈天の正体を現し、兎を月へ昇らせた。この説話は『ジャータカ』などに見られ、日本では『今昔物語集』などに収録された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tsuki-no-usagi"],
+      "sourceLocation": "Wikipedia「月の兎」：概要・仏教説話",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の要約で確認。ジャータカ・今昔物語集の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-w-history",
+      "text": "作中の宮本武蔵は江戸初期の剣豪本人で、生きていて400歳。佐々木小次郎は鬼丸に蘇らされる。龍神の玉編では、鬼丸が牛を媒介に魂を呼び込んだ武蔵坊弁慶が玉の形状のものを合計99個集め、狐を媒介に魂を呼び込んだ天草四郎時貞が本性の九尾の狐の姿で刃を苦しめる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「宮本武蔵」「佐々木小次郎」「武蔵坊弁慶」「天草四郎時貞」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-benkei",
+      "text": "弁慶は人の太刀を千本取って宝にしようと夜な夜な京中で太刀を奪い、九百九十九本を集めたのち、五条の天神と清水寺で牛若（義経）に敗れて主従の契りを結んだ。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "sourceLocation": "『義経記』巻第三「弁慶洛中にて人の太刀を奪ひ取る事」「弁慶義経に君臣の契約申す事」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-myth-kojiro",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "sourceLocation": "『二天記』巌流島の決闘の条",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-myth-nine",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-swords",
+      "text": "雷神剣は雷神の力が宿る魔剣、風神剣は風神の力が宿る魔剣で、雷神剣に相対する。鬼丸は風神剣に宿る風神に呑まれて鬼になり、頭部に2本の角が生え、魔王鬼丸を名乗る。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「鬼丸猛」、登場する剣「雷神剣」「風神剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-fujin-raijin",
+      "text": "日本の風神は風袋を背負った様式で描かれ、少なくとも室町時代には風袋を持った青鬼の姿が確立していた。雷さまは鬼の様態で、牛の角を持ち虎の革のふんどしを締め、太鼓を打ち鳴らす姿が馴染み深い。風神と雷神は、俵屋宗達の風神雷神図屏風のように対で描かれることが多い。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-fujin", "wikipedia-ja-raijin"],
+      "sourceLocation": "Wikipedia「風神」：日本の風神；Wikipedia「雷神」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。美術史の研究書での照合は未実施。"
+    }
+  ]
+}

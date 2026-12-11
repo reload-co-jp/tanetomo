@@ -1,0 +1,94 @@
+{
+  "id": "yaiba-onimaru",
+  "slug": "yaiba-onimaru",
+  "name": "鬼丸猛",
+  "reading": "おにまる たけし",
+  "alternativeNames": ["鬼丸", "魔王鬼丸"],
+  "workId": "yaiba",
+  "seoTitle": "鬼丸（YAIBA）の元ネタは？風神剣と風神・鬼",
+  "seoDescription": "『YAIBA』の刃のライバル鬼丸猛は、魔剣「風神剣」に宿る風神に呑まれ、2本の角が生えた鬼「魔王鬼丸」となる。風袋を背負った鬼神として描かれてきた日本の風神と、角をもつ鬼の姿を、作品の設定と比べて解説します。",
+  "description": {
+    "text": "刃のライバル。家に代々伝わる魔剣「風神剣」に宿る風神に呑まれて鬼となり、頭に2本の角が生えて「魔王鬼丸」を名乗る。八鬼や黒鬼を従え、国会議事堂を鬼丸城に変えて日本を支配しようとする。",
+    "claimIds": ["yb-onimaru-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "label": "風神",
+      "inWork": {
+        "text": "鬼丸家に代々伝わる魔剣「風神剣」には風神の力が宿り、刃の雷神剣と対になる。",
+        "claimIds": ["yb-onimaru-work"]
+      },
+      "inMyth": {
+        "text": "日本の風神は風袋を背負った青い鬼神の姿で描かれ、雷神と対をなす。俵屋宗達の風神雷神図屏風がその代表。",
+        "claimIds": ["yb-onimaru-fujin"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "label": "鬼",
+      "inWork": {
+        "text": "風神に呑まれて鬼となり、頭に2本の角が生える。最後は角を切られて邪気が抜け、人間に戻る。",
+        "claimIds": ["yb-onimaru-work"]
+      },
+      "inMyth": {
+        "text": "一般的な鬼は、頭に1本か2本の角が生え、虎の皮の褌をつけ、金棒を持った大男の姿で描かれる。",
+        "claimIds": ["yb-onimaru-oni"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "日本の美術では風神も雷神も鬼の姿で描かれ、二神は対になって描かれてきた。作品は、風神剣をもつ鬼丸を角の生えた鬼とし、雷神剣をもつ刃と対立させることで、風神と雷神の対を主人公とライバルの対に重ねている。",
+      "claimIds": [
+        "yb-onimaru-fujin",
+        "yb-onimaru-oni",
+        "yb-onimaru-work",
+        "yb-onimaru-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-onimaru-work",
+      "text": "鬼丸猛は刃のライバル。鬼丸家に代々伝わる魔剣「風神剣」に宿る風神に呑まれて鬼になり、頭部に2本の角が生え、魔王鬼丸を名乗る。風神剣は風神の力が宿る魔剣で、雷神剣に相対する。八鬼や黒鬼を従えて国会議事堂を鬼丸城に改築するが、最後は刃の奇策で角を切られ、邪気が抜けて人間に戻る。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「鬼丸猛」、登場する剣「風神剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-onimaru-fujin",
+      "text": "日本の風神は、風袋を背負った様式で描かれ、俵屋宗達の風神雷神図屏風はその代表的なものである。少なくとも室町時代には、風袋を持った青鬼という風神の姿が確立していた。雷神は風神と対をなす存在とされる。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-fujin"],
+      "sourceLocation": "Wikipedia「風神」：日本の風神",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。美術史の研究書での照合は未実施。"
+    },
+    {
+      "id": "yb-onimaru-oni",
+      "text": "一般的な鬼の姿は、頭に2本もしくは1本の角が生え、虎の皮の褌や腰布をつけ、表面に突起のある金棒を持った大男の姿である。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni"],
+      "sourceLocation": "Wikipedia「鬼」：概要",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    },
+    {
+      "id": "yb-onimaru-cmp",
+      "text": "風神剣で鬼となる鬼丸と雷神剣をもつ刃の対立は、鬼の姿で対に描かれてきた風神と雷神を踏まえたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "wikipedia-ja-fujin",
+    "wikipedia-ja-oni"
+  ],
+  "articleIds": []
+}

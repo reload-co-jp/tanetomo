@@ -1,0 +1,84 @@
+{
+  "id": "yaiba-sasaki-kojiro",
+  "slug": "yaiba-sasaki-kojiro",
+  "name": "佐々木小次郎",
+  "reading": "ささき こじろう",
+  "workId": "yaiba",
+  "seoTitle": "佐々木小次郎（YAIBA）の元ネタは？物干し竿と巌流島",
+  "seoDescription": "『YAIBA』の佐々木小次郎は、鬼丸に蘇らされた武蔵の永遠のライバル。どこまでも伸びる妖刀「物干し竿」の設定と、『二天記』に記された三尺あまりの太刀と巌流島の決闘を比べて解説します。",
+  "description": {
+    "text": "宮本武蔵の永遠のライバル。鬼丸によって蘇らされ、どこまでも伸びる妖刀「物干し竿」を操る。",
+    "claimIds": ["yb-kojiro-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "sasaki-kojiro",
+      "label": "長い太刀（物干し竿）",
+      "inWork": {
+        "text": "呼びかけに応じて刀身がどこまでも伸びる妖刀「物干し竿」。柄紐を解くと時空に穴が開き、過去へつながる。",
+        "claimIds": ["yb-kojiro-work"]
+      },
+      "inMyth": {
+        "text": "『二天記』によれば、小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+        "claimIds": ["yb-kojiro-nitenki"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "sasaki-kojiro",
+      "label": "岩流小次郎",
+      "inWork": {
+        "text": "武蔵の永遠のライバル「佐々木小次郎」として、鬼丸によって蘇る。",
+        "claimIds": ["yb-kojiro-work"]
+      },
+      "inMyth": {
+        "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記される。",
+        "claimIds": ["yb-kojiro-name"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料の小次郎は三尺あまりの長い太刀で知られ、作品はその長さを誇張して、どこまでも伸びる妖刀「物干し竿」にしている。",
+      "claimIds": ["yb-kojiro-nitenki", "yb-kojiro-work", "yb-kojiro-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-kojiro-work",
+      "text": "作中の佐々木小次郎は武蔵の永遠のライバルで、鬼丸がクモ男の魔法の薬で蘇らせた。どこまでも伸びる妖刀「物干し竿」を使い、「伸びろ物干し竿」という呼びかけに応じて刀身が伸びる。柄紐を解くと時空に穴が空き、過去への穴が開く。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「佐々木小次郎」、登場する剣「物干し竿」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-kojiro-nitenki",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "sourceLocation": "『二天記』巌流島の決闘の条",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-kojiro-name",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-kojiro-cmp",
+      "text": "史料の小次郎は三尺あまりの長い太刀を用いたとされ、作品はその長さを誇張して、どこまでも伸びる妖刀「物干し竿」にしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba", "nitenki", "kokura-hibun"],
+  "articleIds": [],
+  "alternativeNames": []
+}

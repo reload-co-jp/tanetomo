@@ -1,0 +1,78 @@
+{
+  "id": "kusunokitei-reiki",
+  "slug": "kusunokitei-reiki",
+  "name": "霊亀",
+  "reading": "れいき",
+  "seoTitle": "霊亀（神の庭付き楠木邸）の元ネタは？四霊（麟・鳳・亀・龍）",
+  "seoDescription": "『神の庭付き楠木邸』の池に住む霊亀は、応龍・麒麟・鳳凰とともに「四霊」の一柱。『礼記』禮運篇が麟・鳳・亀・龍を四霊と呼ぶ記述と比べて、楠木邸の四霊を解説します。",
+  "description": {
+    "text": "湊の家の池に住む亀で、吉祥をもたらす四種の瑞獣「四霊」の一柱。日本酒や芋焼酎が好き。湊に商店街の福引の一等など幸運をもたらしている。",
+    "claimIds": ["ku-reiki-work"]
+  },
+  "originNoun": "古典",
+  "motifs": [
+    {
+      "aspect": "title",
+      "label": "四霊（麟・鳳・亀・龍）",
+      "inWork": {
+        "text": "四霊の一柱。同じく四霊の応龍は池に、鳳凰はひよこの姿で庭の石灯籠に住み、麒麟は世界を旅して時折訪れる。",
+        "claimIds": ["ku-reiki-work", "ku-shirei-work"]
+      },
+      "inMyth": {
+        "text": "『礼記』禮運篇は、麟・鳳・亀・龍を「四霊」と呼び、亀を飼いならせば人の情は失われない、と説く。",
+        "claimIds": ["ku-reiki-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『礼記』の四霊は麟・鳳・亀・龍。作品はこれを麒麟・鳳凰・霊亀・応龍の四柱として楠木邸に住まわせ、霊亀には福引や懸賞で幸運を呼ぶ「吉祥」の力を与えている。",
+      "claimIds": [
+        "ku-reiki-myth",
+        "ku-reiki-work",
+        "ku-shirei-work",
+        "ku-reiki-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ku-reiki-work",
+      "text": "霊亀は湊の家の池に住む亀で、吉祥をもたらす四種の瑞獣（四霊）の一柱。日本酒・芋焼酎好き。作中で商店街の福引一等や懸賞100万円など、湊に幸運をもたらした。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「霊亀」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-shirei-work",
+      "text": "応龍は四霊の一柱で、霊亀と同じく池に住む。麒麟は四霊の一柱で、普段は世界を旅し、時折湊の家に現れる。鳳凰は四霊の一柱で、普段はひよこの姿で庭の石灯籠に住む。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「応龍」「麒麟」「鳳凰」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-reiki-myth",
+      "text": "『礼記』禮運篇は、麟・鳳・亀・龍を「四霊」と呼ぶ（「何謂四靈？麟、鳳、龜、龍，謂之四靈。」）。龍を飼いならせば魚は驚き逃げず、鳳を飼いならせば鳥は驚き飛ばず、麟を飼いならせば獣は驚き走らず、亀を飼いならせば人の情は失われない、と説く。",
+      "classification": "fact",
+      "sourceIds": ["liji"],
+      "sourceLocation": "『礼記』禮運篇",
+      "verificationStatus": "verified",
+      "note": "ウィキソース（中国語版）掲載の本文で照合。"
+    },
+    {
+      "id": "ku-reiki-cmp",
+      "text": "霊亀・応龍・麒麟・鳳凰を「四霊」とする作品の設定は、『礼記』の麟・鳳・亀・龍の四霊を踏まえたもの。それぞれの性格や好みは作品独自の造形。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei", "liji"],
+  "workId": "kusunokitei",
+  "articleIds": [],
+  "alternativeNames": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "kusunokitei-amaterasu",
+  "slug": "kusunokitei-amaterasu",
+  "name": "天照大神",
+  "reading": "あまてらすおおみかみ",
+  "alternativeNames": ["アマテラス"],
+  "seoTitle": "天照大神（神の庭付き楠木邸）の元ネタは？天の石屋戸",
+  "seoDescription": "『神の庭付き楠木邸』の天照大神は、神域の洞窟に住む片付けの苦手な神で、湊に「閉じ込める力」を与える。『古事記』で天の石屋戸にこもった天照大御神と比べて解説します。",
+  "description": {
+    "text": "とある神域の洞窟に住む神。ずぼらで片付けが苦手。湊たちを神域に呼んで片付けをさせ、そのお礼として湊に「閉じ込める力」を与えた。",
+    "claimIds": ["ku-ama-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "amaterasu",
+      "label": "天の石屋戸",
+      "inWork": {
+        "text": "神域の洞窟に住み、湊に「閉じ込める力」を与える。",
+        "claimIds": ["ku-ama-work"]
+      },
+      "inMyth": {
+        "text": "天照大御神はスサノオの乱暴を恐れて天の石屋戸にこもり、世界は暗闇に包まれた。神々の祭りと天宇受売命の舞で戸を細く開けたところを、天手力男神に引き出された。",
+        "claimIds": ["ku-ama-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『古事記』の天照大御神は、石屋戸に自らを閉じこめて世界を闇にした太陽の女神。作品はこの「洞窟にこもる神」を、片付けが苦手で洞窟に住む気さくな神として描き、湊に与える力も「閉じ込める力」としている。",
+      "claimIds": ["ku-ama-myth", "ku-ama-work", "ku-ama-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ku-ama-work",
+      "text": "天照大神（アマテラス）は、とある神域の洞窟に住む神。ずぼらで片付けが苦手。湊らを神域に呼んで片付けさせ、礼として湊に「閉じ込める力」を与えた。",
+      "classification": "creative",
+      "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「神の庭付き楠木邸」：主な登場人物「神・霊獣等」の「天照大神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "ku-ama-myth",
+      "text": "天照大御神はスサノオの乱暴を恐れて天の石屋戸を閉じてこもり、高天原も葦原中国も暗くなって常夜が続いた。神々は八尺の勾玉と八尺の鏡を榊に掛け、天宇受売命が舞って神々が笑うと、戸を細く開けた天照大御神を天手力男神が引き出し、世界は再び明るくなった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（天の石屋戸）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ku-ama-cmp",
+      "text": "洞窟に住む天照大神が「閉じ込める力」を授けるという設定は、天の石屋戸に自らを閉じこめた『古事記』の天照大御神を踏まえたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-kusunokitei", "wikipedia-ja-kusunokitei", "kojiki"],
+  "workId": "kusunokitei",
+  "articleIds": []
+}

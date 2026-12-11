@@ -1,0 +1,124 @@
+{
+  "id": "yaiba-kurogane-yaiba",
+  "slug": "yaiba-kurogane-yaiba",
+  "name": "鉄刃",
+  "reading": "くろがね やいば",
+  "alternativeNames": ["刃"],
+  "workId": "yaiba",
+  "seoTitle": "鉄刃（YAIBA）の元ネタは？スサノオと覇王剣（草薙剣）",
+  "seoDescription": "『YAIBA』の主人公・鉄刃は、原作終盤でスサノオの血を引くことが明かされる。雷神剣と風神剣が合わさった覇王剣の設定と、『古事記』でスサノオがヤマタノオロチの尾から得た草那芸之大刀を比べて解説します。",
+  "description": {
+    "text": "天下一のサムライを目指す主人公。雷神の力が宿る魔剣「雷神剣」を抜いたことで冒険が始まり、宮本武蔵に剣を学ぶ。原作終盤で、スサノオの血を引くことが明らかになる。",
+    "claimIds": ["yb-yaiba-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "susanoo",
+      "label": "スサノオの血筋",
+      "inWork": {
+        "text": "ヤマタノオロチ編で、スサノオの血を引いていることが判明し、ヤマタノオロチに挑む。",
+        "claimIds": ["yb-yaiba-work"]
+      },
+      "inMyth": {
+        "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、十拳剣で斬り散らした。",
+        "claimIds": ["yb-yaiba-myth-sword"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "susanoo",
+      "label": "草那芸之大刀（草薙剣）",
+      "inWork": {
+        "text": "雷神剣と風神剣が合体した「光の聖剣・覇王剣」。かつてスサノオがヤマタノオロチを封印するために天照大神から授かった剣とされる。",
+        "claimIds": ["yb-yaiba-haoken"]
+      },
+      "inMyth": {
+        "text": "須佐之男命がオロチの中の尾を斬ると、中から都牟刈の大刀が現れた。須佐之男命はこれを天照大御神に献上した。これが草那芸之大刀である。",
+        "claimIds": ["yb-yaiba-myth-sword"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "label": "雷神",
+      "inWork": {
+        "text": "雷神の力が宿る魔剣「雷神剣」。武蔵によれば、その昔、雷神と風神が仲違いしたとき、腕を切り落とされた雷神が持っていた剣とされる。",
+        "claimIds": ["yb-yaiba-raijin-work"]
+      },
+      "inMyth": {
+        "text": "日本の雷神は、鬼の姿で牛の角をもち、虎の革のふんどしを締めて太鼓を打ち鳴らす姿で描かれ、風神と対で描かれることが多い。",
+        "claimIds": ["yb-yaiba-raijin"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典では、剣はオロチの尾から見つかり、須佐之男命から天照大御神へ献上される。作品では逆に、天照大神がオロチ封印のためにスサノオへ剣を授けたことになっている。",
+      "claimIds": ["yb-yaiba-myth-sword", "yb-yaiba-haoken", "yb-yaiba-cmp"]
+    },
+    {
+      "text": "原典の須佐之男命はオロチを斬り殺すが、作品のスサノオはオロチを大地に封印したとされ、その血を引く刃が現代でふたたびオロチと戦う。",
+      "claimIds": ["yb-yaiba-myth-sword", "yb-yaiba-work", "yb-yaiba-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-yaiba-work",
+      "text": "鉄刃は天下一のサムライを目指す主人公で、「雷神剣」を抜いたことで冒険が始まる。宮本武蔵の修行を受ける。ヤマタノオロチ編で、スサノオの血を引いていることが判明する。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「鉄刃」、あらすじ「八鬼編」「ヤマタノオロチ編」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-yaiba-haoken",
+      "text": "雷神剣と風神剣は、もとは一つの剣で、「光の聖剣・覇王剣」が神々によって二つに分けられたときに生じた片割れ。覇王剣は雷神剣と風神剣が合体してできる剣で、かつてスサノオがヤマタノオロチを封印するために天照大神から授かったもの。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場する剣「雷神剣」「覇王剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-yaiba-myth-sword",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。中の尾を斬ったとき十拳剣の刃が欠け、尾を裂くと中から都牟刈の大刀が現れた。須佐之男命はこれを天照大御神に献上した。これが草那芸之大刀である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-yaiba-cmp",
+      "text": "覇王剣がスサノオとヤマタノオロチに結びつけられているのは、『古事記』でオロチの尾から草那芸之大刀が見つかる話を踏まえたものと読める。原典で須佐之男命から天照大御神へ献上される剣を、作品は天照大神から授かった剣としている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-yaiba-raijin-work",
+      "text": "雷神剣は雷神の力が宿っている魔剣。ムサシによれば、その昔雷神と風神が仲違いしたとき、腕を切り落とされた雷神が持っていた剣。天狗岳に刺さっており、ムサシが驚くほど重い剣だった。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場する剣「雷神剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-yaiba-raijin",
+      "text": "日本の雷さまは鬼の様態で、牛の角を持ち虎の革のふんどしを締め、太鼓を打ち鳴らす姿が馴染み深い。雷神は風神と対で描かれることが多い。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-raijin"],
+      "sourceLocation": "Wikipedia「雷神」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "kojiki",
+    "wikipedia-ja-raijin"
+  ],
+  "articleIds": []
+}

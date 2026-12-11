@@ -304,5 +304,126 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品のあらすじ、覇道十二星天・七英雄などの登場人物、テレビアニメの放送期間の確認に使用。原作・公式資料での照合が済んでいない記述は、各主張の note に明記している。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-yaiba",
+    "title": "YAIBA（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/YAIBA",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ（八鬼編〜ヤマタノオロチ編）、かぐや・龍神・ヤマタノオロチなどの登場人物、「登場する剣」の節、テレビアニメ『真・侍伝 YAIBA』の放送期間の確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-urashima-taro",
+    "title": "浦島太郎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%B3%B6%E5%A4%AA%E9%83%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "御伽草子（御伽文庫）の「浦島太郎」の筋、「竜宮」「乙姫」「玉手箱」の呼称が中世の御伽草子に由来すること、『丹後国風土記』逸文の浦嶼子と亀比売の確認に使用。御伽草子・風土記の原文での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-tsuki-no-usagi",
+    "title": "月の兎（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧（2026年4月4日版）",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%AE%E5%85%8E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "月の兎の仏教説話（猿・狐・兎と帝釈天）と、それが『ジャータカ』に見え、『今昔物語集』などに収録されたことの確認に使用。ジャータカ・今昔物語集の原文での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-fujin",
+    "title": "風神（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%A5%9E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "日本の風神が風袋を背負った鬼神の姿で描かれること、俵屋宗達の風神雷神図屏風、雷神と対をなすことの確認に使用。美術史の研究書での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-raijin",
+    "title": "雷神（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E7%A5%9E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "日本の雷神が鬼の姿で牛の角をもち虎の革のふんどしを締め、太鼓を打ち鳴らす姿で描かれること、風神と対で描かれることの確認に使用。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-historie",
+    "title": "ヒストリエ（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ（序章・第1部・第2部）、エウメネス・フィリッポス2世・アレクサンドロス・オリュンピアス・アリストテレス・エウリュディケなどの登場人物、テレビアニメの放送情報とキャストの確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-kusunokitei",
+    "title": "神の庭付き楠木邸（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧（2026年9月26日版）",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E3%81%AE%E5%BA%AD%E4%BB%98%E3%81%8D%E6%A5%A0%E6%9C%A8%E9%82%B8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、楠木湊と神・霊獣たち（山神、風神・雷神、霊亀・応龍・麒麟・鳳凰、天照大神、天狐）の設定、テレビアニメの放送情報の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nigewaka",
+    "title": "逃げ上手の若君（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%80%83%E3%81%92%E4%B8%8A%E6%89%8B%E3%81%AE%E8%8B%A5%E5%90%9B",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、北条時行・諏訪頼重・足利尊氏・北条高時などの登場人物、テレビアニメの放送期間の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nube",
+    "title": "地獄先生ぬ〜べ〜（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E5%85%88%E7%94%9F%E3%81%AC%E3%80%9C%E3%81%B9%E3%80%9C",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要と、2025年版テレビアニメの放送期間（第1クール 2025年7月〜9月、第2クール 2026年1月〜3月）の確認に使用。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-nube-characters",
+    "title": "地獄先生ぬ〜べ〜の登場人物（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%8D%84%E5%85%88%E7%94%9F%E3%81%AC%E3%80%9C%E3%81%B9%E3%80%9C%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "鵺野鳴介、玉藻京介、ゆきめ、覇鬼・絶鬼・眠鬼、九尾の狐などの登場人物の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-tamamo-kyosuke",
+    "title": "玉藻京介（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E8%97%BB%E4%BA%AC%E4%BB%8B",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "玉藻京介の設定（400歳の妖狐、人化の術と髑髏、名前の由来が玉藻前であること、九尾の狐との関係）の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
   }
 ]

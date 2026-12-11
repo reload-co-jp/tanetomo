@@ -1,0 +1,121 @@
+{
+  "id": "nigewaka",
+  "slug": "nigewaka",
+  "title": "逃げ上手の若君",
+  "reading": "にげじょうずのわかぎみ",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime"],
+  "author": "松井優征",
+  "period": "2021〜2026年（『週刊少年ジャンプ』連載、全27巻）、2024年（テレビアニメ第1期）、2026年（第2期）",
+  "description": "鎌倉幕府の滅亡で一族を失った少年・北条時行が、「逃げる」ことを武器に足利尊氏に立ち向かう歴史漫画。時行の挙兵（中先代の乱）や諏訪頼重との関係は、南北朝時代の軍記物語『太平記』にも記されている。",
+  "world": "舞台は鎌倉時代末から南北朝時代にかけての日本。1333年、足利尊氏の謀反で鎌倉幕府が滅び、得宗北条高時の次男・時行は信濃国諏訪へ逃れます。諏訪大社の神官・諏訪頼重のもとで、時行は個性的な仲間「逃若党」とともに、逃げることを戦略にして尊氏打倒を目指します。テレビアニメ第2期は2026年7月から10月まで放送されました。",
+  "synopsis": "1333年、鎌倉幕府の後継者である少年・北条時行は、後醍醐天皇と内通した足利尊氏の謀反によって一族と居場所を失います。信濃国の神官・諏訪頼重に救われた時行は、「2年後に天を揺るがす英雄となる」と予言され、逃げる才能を磨きながら仲間とともに再起を目指します。",
+  "mythologyIds": ["japanese-legends"],
+  "articleIds": [],
+  "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka", "taiheiki"],
+  "highlights": [
+    {
+      "title": "『太平記』の相模次郎時行",
+      "text": "『太平記』巻第十三は、相模次郎時行が五万余騎を率いて信濃から鎌倉へ攻め上り、足利直義が鎌倉を落ちた「中前代蜂起」を伝えています。"
+    },
+    {
+      "title": "顔の見分けがつかない自害",
+      "text": "『太平記』では、諏訪三河守ら四十三人が大御堂で自害し、みな顔の皮を剥いでいたため誰とも見分けがつかなかったとされます。時行の生死はそこでは確かめられていません。"
+    }
+  ],
+  "seoTitle": "逃げ上手の若君の元ネタとは？太平記の北条時行・諏訪頼重と中先代の乱",
+  "seoDescription": "『逃げ上手の若君』の元ネタを解説。北条時行の挙兵（中先代の乱）と諏訪三河守（諏訪頼重）の最期を、『太平記』巻第十三の記述と作品独自の設定に分けて紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『逃げ上手の若君』は、鎌倉幕府滅亡ののち、北条時行が「逃げる」ことを武器に足利尊氏と戦う物語です。時行の挙兵と諏訪氏の最期は、南北朝時代の軍記物語『太平記』にも描かれています。ここでは、2026年に放送されたテレビアニメ第2期までの内容を中心に、**『太平記』で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["nw-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "中先代の乱——『太平記』の「中前代蜂起」"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の時行は、諏訪で頼重の指導を受け、1335年7月に挙兵して鎌倉を奪還します。『太平記』巻第十三「中前代蜂起事」でも、相摸次郎時行が五万余騎を率いてにわかに信濃に打ち越え、鎌倉へ攻め上ったと語られます。時行の側には諏訪三河守らが加わり、足利直義は鎌倉を落ちました。",
+      "claimIds": ["nw-w-tokiyuki", "nw-w-rise"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大御堂の自害と、逃げ延びる時行"
+    },
+    {
+      "type": "paragraph",
+      "text": "『太平記』によれば、足利尊氏が東国へ下ると、諏訪三河守をはじめ主だった大名四十三人が大御堂に走り入って皆自害しました。死骸はみな顔の皮を剥いでいて誰とも見分けがつかず、時行もきっとこの中にいるのだろうと思われた、と記されています。作品では、頼重が致命傷を負い、時行は死を装って行方をくらまします。",
+      "claimIds": ["nw-w-end", "nw-w-yorishige"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「見分けがつかない」から生まれた物語",
+      "text": "『太平記』は時行の生死をはっきり書かず、顔の見分けのつかない自害の場面で巻を閉じています。作品はこの余白を、「逃げ上手」の主人公が死を装って生き延びる物語として生かしています。",
+      "claimIds": ["nw-w-cmp"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『太平記』の名刀や鬼退治の話は、[源頼光](/figures/minamoto-no-yorimitsu/)と[渡辺綱](/figures/watanabe-no-tsuna/)の人物ページでも紹介しています。",
+      "claimIds": ["nw-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nw-w-setting",
+      "text": "『逃げ上手の若君』は、1333年に足利尊氏の謀反で鎌倉幕府が滅亡するなか、幕府の後継者である少年・北条時行が信濃国の神官・諏訪頼重に保護され、尊氏打倒を目指す物語。テレビアニメ第1期は2024年7月から9月、第2期は2026年7月17日から10月2日までフジテレビ系列ほかで放送された。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：概要、あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nw-w-tokiyuki",
+      "text": "北条時行は諏訪で頼重の指導のもと尊氏打倒を目指し、1335年7月に挙兵して鎌倉を奪還する。この乱は「中先代の乱」と呼ばれるようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nw-w-rise",
+      "text": "相摸次郎時行は五万余騎の軍勢を率いてにわかに信濃国に打ち越え、日を置かず鎌倉へ攻め上った。時行の側には諏訪三河守・三浦介入道らが加わり、三方から鎌倉へ押し寄せると聞いた足利直義は鎌倉を落ちた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「中前代蜂起事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-w-end",
+      "text": "足利尊氏の東国下向ののち、諏訪三河守をはじめ主だった大名四十三人は大御堂の内に走り入って皆自害した。死骸はみな顔の皮を剥いでいて誰とも見分けがつかず、相模次郎時行もきっとこの中にいるのだろうと思われた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「足利殿東国下向事付時行滅亡事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-w-yorishige",
+      "text": "諏訪頼重は中先代の乱で尊氏に敗北して致命傷を負う。時行は乱の後、死を装って行方をくらます。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：登場人物「諏訪頼重」「北条時行」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nw-w-cmp",
+      "text": "『太平記』が時行の生死をはっきり書かないことが、死を装って逃げ延びる作品の時行像と重なっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
+}

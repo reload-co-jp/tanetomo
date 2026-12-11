@@ -1,0 +1,99 @@
+{
+  "id": "historie-olympias",
+  "slug": "historie-olympias",
+  "name": "オリュンピアス",
+  "reading": "おりゅんぴあす",
+  "seoTitle": "オリュンピアス（ヒストリエ）の元ネタは？蛇を飼う王妃",
+  "seoDescription": "『ヒストリエ』でヘビを飼うアレクサンドロスの母オリュンピアスの元ネタを解説。バッコスの祭儀で大きな蛇を扱ったという伝承と、フィリッポス暗殺で非難を受けたというプルタルコスの記述を作品の設定と比べます。",
+  "originNoun": "史書",
+  "description": {
+    "text": "フィリッポス2世の第4王妃で、アレクサンドロスの実母。策略と剣技に長け、王宮でヘビを飼っている。息子に化粧をさせてあざを消し、もう一つの人格を育てた。",
+    "claimIds": ["hs-olympias-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "蛇を扱う王妃",
+      "inWork": {
+        "text": "王宮内でヘビを飼っている。",
+        "claimIds": ["hs-olympias-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、オリュンピアスはバッコスの祭儀の行列のために大きな飼いならした蛇を用意し、蛇は女たちの杖に巻きついたりした。",
+        "claimIds": ["hs-olympias-myth-serpents"]
+      }
+    },
+    {
+      "aspect": "role",
+      "label": "フィリッポス暗殺の黒幕とされる王妃",
+      "inWork": {
+        "text": "新たな王妃エウリュディケの毒殺をたくらみ、それを見破られて故国モロッシアへ護送される。",
+        "claimIds": ["hs-olympias-plot"]
+      },
+      "inMyth": {
+        "text": "パウサニアスがフィリッポスを殺すと、非難の大半はオリュンピアスに向けられた。",
+        "claimIds": ["hs-olympias-myth-blame"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料のオリュンピアスは、蛇を扱う祭儀に熱中した王妃として描かれ、夫の暗殺でも疑いをかけられた。作品はこの蛇との結びつきと陰謀家の面を強調し、王宮で蛇を飼い、恋敵の王妃の毒殺をたくらむ人物にしている。",
+      "claimIds": [
+        "hs-olympias-myth-serpents",
+        "hs-olympias-myth-blame",
+        "hs-olympias-work",
+        "hs-olympias-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-olympias-work",
+      "text": "オリュンピアスはフィリッポスの第4王妃でアレクサンドロスの実母。策略と剣技に長け、アレクサンドロスに化粧をさせてあざを消し、別人格を育てた。王宮内でヘビを飼っている。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「オリュンピアス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-olympias-plot",
+      "text": "紀元前337年、エウリュディケが第7王妃として召されると、オリュンピアスによる毒殺未遂をエウメネスが見破る。オリュンピアスは故国モロッシアへ護送される。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：あらすじ「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-olympias-myth-serpents",
+      "text": "オリュンピアスは、バッコスの祭儀の行列のために大きな飼いならした蛇を用意した。蛇は木蔦や箕の中から頭をもたげたり、女たちの杖に巻きついたりした。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 2.9",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-olympias-myth-blame",
+      "text": "アッタロスとクレオパトラのはからいでひどい辱めを受けたパウサニアスがフィリッポスを殺すと、非難の大半はオリュンピアスに向けられた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 10.6",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-olympias-cmp",
+      "text": "作品のオリュンピアスが王宮で蛇を飼う陰謀家として描かれているのは、蛇の祭儀や夫の暗殺への嫌疑を伝えるプルタルコスの記述と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "alternativeNames": [],
+  "workId": "historie"
+}

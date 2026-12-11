@@ -1,0 +1,77 @@
+{
+  "id": "yaiba-gekko",
+  "slug": "yaiba-gekko",
+  "name": "ゲッコー",
+  "reading": "げっこー",
+  "alternativeNames": [],
+  "workId": "yaiba",
+  "originNoun": "仏教説話",
+  "seoTitle": "ゲッコー（YAIBA）の元ネタは？月の兎",
+  "seoDescription": "『真・侍伝 YAIBA』第2期に登場する、かぐやのかつての右腕ゲッコー。月から来た色黒のウサギという作品の設定と、帝釈天によって月へ昇らされた兎の仏教説話（月の兎）を比べて解説します。",
+  "description": {
+    "text": "かぐやに仕える将軍ツキカゲの弟で、色黒のウサギ。かぐやのかつての右腕だったが、かぐやが眠っている間に月を乗っ取ろうと反乱を起こして囚われていた。初代龍神に右目を奪われたことを恨み、刃を狙う。",
+    "claimIds": ["yb-gekko-work", "yb-gekko-s2"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "label": "月の兎",
+      "inWork": {
+        "text": "月から来たかぐやの軍団の一員で、色黒のウサギ。",
+        "claimIds": ["yb-gekko-work"]
+      },
+      "inMyth": {
+        "text": "猿・狐・兎が倒れた老人を助けようとし、何も採れなかった兎は自らを食料として捧げるため火に飛び込んだ。老人は帝釈天の正体を現し、兎を月へ昇らせた。",
+        "claimIds": ["yb-gekko-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "月に兎がいるという伝承を、作品は月の軍団の兵士として取り入れている。仏教説話の兎は自分の身を捧げる慈悲の象徴だが、作品のゲッコーは主君への忠誠心が薄く、反乱を起こしたひねくれ者として描かれ、性格は正反対になっている。",
+      "claimIds": ["yb-gekko-myth", "yb-gekko-work", "yb-gekko-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-gekko-work",
+      "text": "ゲッコーはツキカゲの弟で色黒のウサギ。出来の良い兄と常に比較されてきたため、粗暴でひねくれた性格。かぐやへの忠誠心は高くなく、過去にクーデターを試みて失敗し、終身刑を受けていた。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「かぐや編」の「ゲッコー」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-gekko-s2",
+      "text": "テレビアニメ第2期の追加キャストとして、かぐやのかつての右腕ゲッコー役に内田雄馬が決定した。ゲッコーは、かぐやが千年の眠りについている間に月を乗っ取ろうと反乱を起こして囚われていた人物で、初代龍神に右目を奪われたことを恨み、龍神剣を持つ刃を狙う。ツキカゲの弟でもある。",
+      "classification": "creative",
+      "sourceIds": ["mynavi-yaiba-s2-gekko"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マイナビニュース 2026年11月18日の記事"
+    },
+    {
+      "id": "yb-gekko-myth",
+      "text": "猿・狐・兎の3匹が山中で力尽きた老人に出会い、猿は木の実を、狐は魚を与えたが、兎は何も採れなかった。兎は自らの身を食料として捧げるため、猿と狐に火を焚いてもらって火の中へ飛び込んだ。老人は帝釈天の正体を現し、兎を月へ昇らせた。この説話はインドの『ジャータカ』などに見られ、日本では『今昔物語集』などに収録された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tsuki-no-usagi"],
+      "sourceLocation": "Wikipedia「月の兎」：概要・仏教説話",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の要約で確認。ジャータカ・今昔物語集の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-gekko-cmp",
+      "text": "月から来たかぐやの部下がウサギの姿をしているのは、月に兎が住むという伝承を踏まえたものと読める。作中の資料で月の兎の説話がモデルと明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "mynavi-yaiba-s2-gekko",
+    "wikipedia-ja-tsuki-no-usagi"
+  ],
+  "articleIds": []
+}

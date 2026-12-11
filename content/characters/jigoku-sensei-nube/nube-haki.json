@@ -1,0 +1,68 @@
+{
+  "id": "nube-haki",
+  "slug": "nube-haki",
+  "name": "覇鬼",
+  "reading": "ばき",
+  "alternativeNames": ["鬼の手"],
+  "seoTitle": "覇鬼・鬼の手（地獄先生ぬ〜べ〜）の元ネタは？赤鬼と青鬼",
+  "seoDescription": "『地獄先生ぬ〜べ〜』の「鬼の手」に封印された覇鬼は、鬼三兄妹の長男の赤鬼。弟の絶鬼は青鬼。角と虎の皮の褌、金棒で知られる日本の鬼の姿と比べて解説します。",
+  "originNoun": "民間伝承",
+  "description": {
+    "text": "鬼三兄妹の長男で、巨大な体躯の赤鬼。ぬ〜べ〜の「鬼の手」はこの鬼を左手に封印したもの。弟の絶鬼は青鬼、妹は眠鬼。",
+    "claimIds": ["nb-haki-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "label": "赤鬼・青鬼",
+      "inWork": {
+        "text": "兄の覇鬼は巨大な赤鬼、弟の絶鬼は青鬼。妹の眠鬼は鬼の外皮を衣服のようにまとい、力の源である鬼のパンツをはく。",
+        "claimIds": ["nb-haki-work"]
+      },
+      "inMyth": {
+        "text": "一般的な鬼は、頭に角が生え、虎の皮の褌をつけ、金棒を持った大男の姿で描かれる。",
+        "claimIds": ["nb-haki-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作品の鬼たちは、赤鬼と青鬼、角、虎柄の衣といった、日本で広く知られた鬼の姿を受け継いでいる。そのうえで、鬼を主人公の左手に封印し、「鬼の手」として悪霊と戦う武器に変えたのが作品独自の発想。",
+      "claimIds": ["nb-haki-myth", "nb-haki-work", "nb-haki-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nb-haki-work",
+      "text": "覇鬼は鬼三兄妹の長男で、巨大な体躯の赤鬼。ぬ〜べ〜の「鬼の手」はこの鬼を左手に封印したもので、二重の封印でかろうじて押さえ込んでいる。次男の絶鬼は青鬼で、末妹の眠鬼は鬼の外皮を衣服のようにまとい、力の源である鬼のパンツを穿いていないと妖力を制御できない。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-nube-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「地獄先生ぬ〜べ〜の登場人物」：地獄関係「覇鬼」「絶鬼」「眠鬼」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-haki-myth",
+      "text": "一般的な鬼の姿は、頭に2本もしくは1本の角が生え、虎の皮の褌や腰布をつけ、表面に突起のある金棒を持った大男の姿である。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-oni"],
+      "sourceLocation": "Wikipedia「鬼」：概要",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。研究書での照合は未実施。"
+    },
+    {
+      "id": "nb-haki-cmp",
+      "text": "作品の鬼三兄妹は、赤鬼・青鬼や鬼の衣といった日本の鬼の一般的な姿を踏まえ、それを主人公の「鬼の手」という設定に結びつけている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-nube",
+    "wikipedia-ja-nube-characters",
+    "wikipedia-ja-oni"
+  ],
+  "workId": "jigoku-sensei-nube",
+  "articleIds": []
+}

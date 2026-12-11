@@ -1,0 +1,90 @@
+{
+  "id": "nube-tamamo-kyosuke",
+  "slug": "nube-tamamo-kyosuke",
+  "name": "玉藻京介",
+  "reading": "たまも きょうすけ",
+  "alternativeNames": ["荼吉権現天狐"],
+  "seoTitle": "玉藻京介（地獄先生ぬ〜べ〜）の元ネタは？玉藻前と九尾の狐",
+  "seoDescription": "『地獄先生ぬ〜べ〜』の妖狐・玉藻京介の元ネタを解説。名前の由来とされる玉藻前、妖狐一族の神である九尾の狐と、『山海経』に記された九尾の狐を比べます。",
+  "description": {
+    "text": "ぬ〜べ〜のライバルである400歳の妖狐。妖狐としては最上位にあたる。人間に化ける「人化の術」を完成させるため、自分に最も適した髑髏を求めている。名前の由来は玉藻前。",
+    "claimIds": ["nb-tamamo-work"]
+  },
+  "nameOrigin": {
+    "text": "名前の由来は、美女に化けた妖狐として知られる玉藻前とされる。",
+    "claimIds": ["nb-tamamo-name"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "nine-tailed-fox",
+      "label": "九尾の狐（玉藻前）",
+      "inWork": {
+        "text": "400歳の妖狐。妖狐一族の神である九尾の狐から、九つの尾の一本を与えられて復活を果たす。",
+        "claimIds": ["nb-tamamo-work"]
+      },
+      "inMyth": {
+        "text": "『山海経』によれば、青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+        "claimIds": ["nb-tamamo-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "玉藻の名は、九尾の狐が美女に化けた姿として語られる玉藻前に由来する。作品の玉藻は、人間の髑髏を使って人に化ける妖狐で、九尾の狐を一族の神としてあおぐ存在として描かれている。",
+      "claimIds": [
+        "nb-tamamo-name",
+        "nb-tamamo-work",
+        "nb-tamamo-myth",
+        "nb-tamamo-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nb-tamamo-work",
+      "text": "玉藻京介は400歳の妖狐で、ぬ〜べ〜のライバル。妖狐としての本名は「荼吉権現天狐」。人の世に災いをもたらす妖狐族の掟に従い、人間に化ける「人化の術」を完成させるため、自分に最も適した髑髏を求めている。妖狐一族の神である九尾の狐のもとに出向き、九つの尾の一本を与えられたことで復活を果たした。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-nube",
+        "wikipedia-ja-tamamo-kyosuke",
+        "wikipedia-ja-nube-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「玉藻京介」：人物、ぬ〜べ〜との関係；Wikipedia「地獄先生ぬ〜べ〜の登場人物」：九尾の狐",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-tamamo-name",
+      "text": "玉藻京介の名前の由来は玉藻前。",
+      "classification": "creative",
+      "sourceIds": ["work-nube", "wikipedia-ja-tamamo-kyosuke"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「玉藻京介」：人物",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nb-tamamo-myth",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nb-tamamo-cmp",
+      "text": "作品は、九尾の狐が美女に化けたとされる玉藻前の名を、人に化ける妖狐の名として用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-nube",
+    "wikipedia-ja-tamamo-kyosuke",
+    "wikipedia-ja-nube-characters",
+    "shanhaijing"
+  ],
+  "workId": "jigoku-sensei-nube",
+  "articleIds": []
+}

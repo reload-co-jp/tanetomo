@@ -1,0 +1,85 @@
+{
+  "id": "nigewaka-hojo-tokiyuki",
+  "slug": "nigewaka-hojo-tokiyuki",
+  "name": "北条時行",
+  "reading": "ほうじょう ときゆき",
+  "alternativeNames": ["小泉長寿丸"],
+  "seoTitle": "北条時行（逃げ上手の若君）の元ネタは？太平記の相模次郎時行と中先代の乱",
+  "seoDescription": "『逃げ上手の若君』の主人公・北条時行の元ネタを解説。逃げることに喜びを感じる作品の時行と、『太平記』が伝える相模次郎時行の信濃での挙兵、鎌倉攻め、大御堂での自害の場面を比べます。",
+  "originNoun": "軍記物語",
+  "description": {
+    "text": "鎌倉幕府の得宗・北条高時の次男。1333年、足利尊氏の謀反で幕府が滅びると、信濃国の諏訪頼重にかくまわれ、逃若党とともに尊氏打倒を目指す。逃げることそのものに興奮や奮起を感じる変わった性格。",
+    "claimIds": ["nw-tokiyuki-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "中先代の乱（相模次郎時行の挙兵）",
+      "inWork": {
+        "text": "諏訪で頼重の指導を受け、1335年7月に挙兵して鎌倉を奪還する。この乱はのちに「中先代の乱」と呼ばれる。",
+        "claimIds": ["nw-tokiyuki-work"]
+      },
+      "inMyth": {
+        "text": "『太平記』巻第十三「中前代蜂起事」によれば、相摸次郎時行は五万余騎を率いて信濃から鎌倉へ攻め上り、足利直義は鎌倉を落ちた。",
+        "claimIds": ["nw-tokiyuki-rise"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "label": "死を装って逃げる",
+      "inWork": {
+        "text": "中先代の乱ののち、時行は死を装って行方をくらます。",
+        "claimIds": ["nw-tokiyuki-work"]
+      },
+      "inMyth": {
+        "text": "『太平記』では、大御堂で自害した四十三人はみな顔の皮を剥いでいて見分けがつかず、時行もこの中にいるのだろうと思われた。",
+        "claimIds": ["nw-tokiyuki-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『太平記』は、自害した武士たちが顔の皮を剥いでいたため誰とも見分けがつかず、時行も「定めてこの中にいるのだろう」と書くにとどまる。作品はこの曖昧さを生かし、「逃げ上手」の時行が死を装って生き延びる物語にしている。",
+      "claimIds": ["nw-tokiyuki-end", "nw-tokiyuki-work", "nw-tokiyuki-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nw-tokiyuki-work",
+      "text": "北条時行は鎌倉幕府の後継者である少年で、1333年時点で8歳、北条高時の次男。足利尊氏の謀反で鎌倉幕府が滅亡すると、信濃国の神官・諏訪頼重に保護され、諏訪大社の稚児「小泉長寿丸」を名乗る。逃げることそのものに興奮や奮起を感じる変わった性格。1335年7月に挙兵して鎌倉を奪還し、この乱は「中先代の乱」と呼ばれるようになる。乱の後は死を装って行方をくらます。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：あらすじ、登場人物「北条時行」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "nw-tokiyuki-rise",
+      "text": "相摸次郎時行は五万余騎の軍勢を率いてにわかに信濃国に打ち越え、日を置かず鎌倉へ攻め上った。時行の側には諏訪三河守・三浦介入道らが加わり、三方から鎌倉へ押し寄せると聞いた足利直義は鎌倉を落ちた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「中前代蜂起事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-tokiyuki-end",
+      "text": "足利尊氏の東国下向ののち、諏訪三河守をはじめ主だった大名四十三人は大御堂の内に走り入って皆自害した。死骸はみな顔の皮を剥いでいて誰とも見分けがつかず、相模次郎時行もきっとこの中にいるのだろうと思われた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "sourceLocation": "『太平記』巻第十三「足利殿東国下向事付時行滅亡事」",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の本文で照合。"
+    },
+    {
+      "id": "nw-tokiyuki-cmp",
+      "text": "『太平記』が時行の生死をはっきり書かず、顔の見分けのつかない自害の場面で終えていることが、死を装って逃げ延びる作品の時行像と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka", "taiheiki"],
+  "workId": "nigewaka",
+  "articleIds": []
+}

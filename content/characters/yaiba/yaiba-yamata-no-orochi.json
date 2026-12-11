@@ -1,0 +1,88 @@
+{
+  "id": "yaiba-yamata-no-orochi",
+  "slug": "yaiba-yamata-no-orochi",
+  "name": "ヤマタノオロチ",
+  "reading": "やまたのおろち",
+  "alternativeNames": [],
+  "workId": "yaiba",
+  "seoTitle": "ヤマタノオロチ（YAIBA）の元ネタは？古事記の八俣遠呂智",
+  "seoDescription": "『YAIBA』最終章の敵ヤマタノオロチは、スサノオに封印され日本列島そのものになった魔物。八つの谷と八つの峰にわたる『古事記』の八俣遠呂智と比べて、作品独自の設定を解説します。",
+  "description": {
+    "text": "原作最終章の敵。かつてスサノオに大地へ封印された太古の魔物で、人間の邪気を吸って巨大化し、日本列島そのものがオロチと化していた。鬼丸によって復活させられる。",
+    "claimIds": ["yb-orochi-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "yamata-no-orochi",
+      "label": "八俣遠呂智（ヤマタノオロチ）",
+      "inWork": {
+        "text": "日本列島そのものと化していた太古の魔物。復活直後は日本列島の形の一つ首の竜で、のちに八つ首の本来の姿に戻った。",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "一つの体に八つの頭と八つの尾があり、体には苔と檜・杉が生え、長さは八つの谷と八つの峰にわたる大蛇。",
+        "claimIds": ["yb-orochi-myth-body"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "susanoo",
+      "label": "スサノオのオロチ退治",
+      "inWork": {
+        "text": "かつてスサノオによって大地に封印された。覇王剣を持つ刃に角を切られ、ふたたび大地（日本列島）に姿を変えて封印された。",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "須佐之男命は八塩折の酒でオロチを酔わせ、十拳剣で斬り散らした。尾の中からは都牟刈の大刀が現れた。",
+        "claimIds": ["yb-orochi-myth-slay"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のオロチは八つの谷と八つの峰にわたる巨体で、作品はこれをさらに押し広げ、日本列島そのものがオロチだったという設定にしている。",
+      "claimIds": ["yb-orochi-myth-body", "yb-orochi-work", "yb-orochi-cmp"]
+    },
+    {
+      "text": "原典のオロチは須佐之男命に斬り殺されるが、作品では封印されて生き続け、現代に復活する。倒し方も、酒で酔わせて斬るのではなく、覇王剣で角を切って邪気を消し、ふたたび封印するという形になっている。",
+      "claimIds": ["yb-orochi-myth-slay", "yb-orochi-work", "yb-orochi-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-orochi-work",
+      "text": "ヤマタノオロチは鬼丸が復活させた太古の伝説の魔物。かつてスサノオにより大地に封印されたが、人間の邪気を吸いながら巨大化し、日本列島そのものがオロチと化していた。復活直後は日本列島の形の一つ首の竜だったが、途中で八つ首の本来の姿へと戻った。覇王剣を持つ刃によって弱点の角を切られて邪気が消滅し、ふたたび大地（日本列島）に姿を変え、覇王剣が封印の礎となって完全に封印された。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「ヤマタノオロチ編」の「ヤマタノオロチ」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-orochi-myth-body",
+      "text": "八俣遠呂智は目が赤かがちのようで、一つの体に八つの頭と八つの尾があり、体には苔と檜・杉が生え、長さは八つの谷と八つの峰にわたる。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-orochi-myth-slay",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。中の尾を斬ったとき十拳剣の刃が欠け、尾を裂くと中から都牟刈の大刀が現れた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-orochi-cmp",
+      "text": "作品のヤマタノオロチは『古事記』の八俣遠呂智の巨体を日本列島の規模にまで広げ、退治ではなく封印された魔物として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba", "kojiki"],
+  "articleIds": []
+}

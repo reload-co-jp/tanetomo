@@ -1,0 +1,64 @@
+{
+  "id": "historie-aristoteles",
+  "slug": "historie-aristoteles",
+  "name": "アリストテレス",
+  "reading": "ありすとてれす",
+  "seoTitle": "アリストテレス（ヒストリエ）の元ネタは？ミエザの学校",
+  "seoDescription": "『ヒストリエ』でエウメネスと出会う哲学者アリストテレスの元ネタを解説。マケドニアで「ミエザの学校」を開く作品の設定と、フィリッポスがアリストテレスを招き、ミエザ近くのニンフの聖域を学び舎に与えたというプルタルコスの記述を比べます。",
+  "originNoun": "史書",
+  "description": {
+    "text": "ペルシアにスパイ容疑で追われる哲学者で、旅の途中のエウメネスと知り合う。フィリッポスの友人で、マケドニアで「ミエザの学校」を開く。",
+    "claimIds": ["hs-aristotle-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "ミエザの学校",
+      "inWork": {
+        "text": "マケドニアで「ミエザの学校」を開き、エウメネスもその場に関わる。",
+        "claimIds": ["hs-aristotle-work"]
+      },
+      "inMyth": {
+        "text": "フィリッポスは名高い哲学者アリストテレスを息子の師として招き、ミエザ近くのニンフの聖域を学び舎として与えた。",
+        "claimIds": ["hs-aristotle-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料のアリストテレスは王子アレクサンドロスの教師として招かれた哲学者で、作品ではそれに先立って逃亡中にエウメネスと出会い、主人公の知的な導き手の一人として描かれている。",
+      "claimIds": ["hs-aristotle-myth", "hs-aristotle-work", "hs-aristotle-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-aristotle-work",
+      "text": "アリストテレスはペルシアにスパイ容疑で追われる哲学者で、エウメネスと知り合う。フィリッポスの友人で、マケドニアで「ミエザの学校」を開く。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「アリストテレス」、あらすじ「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-aristotle-myth",
+      "text": "フィリッポスは、もっとも名高く学識ある哲学者アリストテレスを招き、ふさわしい謝礼を払った。そして学びの場としてミエザ近くのニンフの聖域を与え、そこには今もアリストテレスの石の座席や木陰の散歩道が示されている。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 7.2–4",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-aristotle-cmp",
+      "text": "作品は、アレクサンドロスの師として知られるアリストテレスを、主人公エウメネスとも早くから縁をもつ人物として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "alternativeNames": [],
+  "workId": "historie"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "historie-alexandros",
+  "slug": "historie-alexandros",
+  "name": "アレクサンドロス",
+  "reading": "あれくさんどろす",
+  "alternativeNames": ["アレクサンドロス大王"],
+  "seoTitle": "アレクサンドロス（ヒストリエ）の元ネタは？蛇のあざとヘファイスティオン",
+  "seoDescription": "『ヒストリエ』の王子アレクサンドロスは、蛇のあざと「ヘファイスティオン」というもう一つの人格をもつ。蛇の姿の神の子とする伝承、愛馬ブケファラス、史実の親友ヘファイスティオンを、プルタルコスの記述と比べて解説します。",
+  "description": {
+    "text": "フィリッポス2世とオリュンピアスの子。左右で瞳の色が違い、左目の上にヘビ状のあざがある。愛馬はブーケファラス。精神には「ヘファイスティオン」というもう一つの人格が宿っている。",
+    "claimIds": ["hs-alex-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "alexander",
+      "label": "蛇の神の子",
+      "inWork": {
+        "text": "左目の上にヘビ状のあざがあり、母オリュンピアスは王宮でヘビを飼っている。",
+        "claimIds": ["hs-alex-work", "hs-alex-olympias"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、眠るオリュンピアスのそばに蛇が横たわっているのが見られたことがあり、フィリッポスは妻と寝床をともにする蛇の姿の神をのぞき見たとされる。",
+        "claimIds": ["hs-alex-myth-serpent"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "hephaestion",
+      "label": "ヘファイスティオン",
+      "inWork": {
+        "text": "アレクサンドロスの精神に宿るもうひとつの人格。「不良」と称され、ヘビをひどく嫌う。",
+        "claimIds": ["hs-alex-work"]
+      },
+      "inMyth": {
+        "text": "史実のヘファイスティオンはアレクサンドロスの親友で、王は彼を「アレクサンドロスを愛する者」と呼んだ。",
+        "claimIds": ["hs-alex-myth-hephaestion"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "alexander",
+      "label": "愛馬ブケファラス",
+      "inWork": {
+        "text": "愛馬はブーケファラス。",
+        "claimIds": ["hs-alex-work"]
+      },
+      "inMyth": {
+        "text": "テッサリアのフィロネイコスがブケファラスを13タラントンでフィリッポスに売ろうと連れてきた。少年アレクサンドロスは、馬が自分の影におびえていると見抜いて乗りこなした。",
+        "claimIds": ["hs-alex-myth-bucephalas"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アレクサンドロスを蛇の姿の神の子とする伝承を、作品は顔の蛇のあざと、蛇を飼う母という形で取り入れている。",
+      "claimIds": ["hs-alex-myth-serpent", "hs-alex-work", "hs-alex-cmp"]
+    },
+    {
+      "text": "史実のヘファイスティオンは大王の幼なじみの親友で別の人物だが、作品はその名をアレクサンドロスの内にあるもう一つの人格に与えている。蛇を好む本来の人格に対し、もう一つの人格は蛇を嫌うという対比も作品独自の設定。",
+      "claimIds": ["hs-alex-myth-hephaestion", "hs-alex-work", "hs-alex-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-alex-work",
+      "text": "アレクサンドロスはオリュンピアスの子。左右で瞳の色が違い、左目の上にヘビ状のあざがある。愛馬はブーケファラス。「ヘファイスティオン」はアレクサンドロスの精神に宿るもうひとつの人格で、時折入れ替わる。「不良」と称される人格で問題行動ばかり起こし、アレクサンドロスとは反対にヘビをひどく嫌悪している。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「アレクサンドロス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-alex-olympias",
+      "text": "オリュンピアスはフィリッポスの第4王妃でアレクサンドロスの実母。策略と剣技に長け、アレクサンドロスに化粧をさせてあざを消し、別人格を育てた。王宮内でヘビを飼っている。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「オリュンピアス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-alex-myth-serpent",
+      "text": "眠っているオリュンピアスのそばに蛇が横たわっているのが見られたことがあった。のちにデルフォイの神託は、妻と寝床をともにする蛇の姿の神を戸の隙間からのぞき見たその目を、フィリッポスは失うことになると告げた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 2.6、3.1–2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-alex-myth-hephaestion",
+      "text": "アレクサンドロスは、ヘファイスティオンを「アレクサンドロスを愛する者（フィラレクサンドロス）」、クラテロスを「王を愛する者（フィロバシレウス）」と呼んでいた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 47章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hs-alex-myth-bucephalas",
+      "text": "テッサリアのフィロネイコスが、ブケファラスを13タラントンでフィリッポスに売ろうと連れてきた。少年アレクサンドロスは、馬が自分の影におびえていると見抜いて太陽の方へ向け、乗りこなした。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 6.1–7",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-alex-cmp",
+      "text": "作品は、蛇の神の子とする伝承を蛇のあざとして、史実の親友ヘファイスティオンの名をもう一つの人格として、アレクサンドロスの人物像に取り入れている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "workId": "historie"
+}

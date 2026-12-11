@@ -1,0 +1,89 @@
+{
+  "id": "yaiba-miyamoto-musashi",
+  "slug": "yaiba-miyamoto-musashi",
+  "name": "宮本武蔵",
+  "reading": "みやもと むさし",
+  "alternativeNames": ["ムサシ"],
+  "workId": "yaiba",
+  "seoTitle": "宮本武蔵（YAIBA）の元ネタは？400歳の剣豪と史実の武蔵",
+  "seoDescription": "『YAIBA』で刃の師となる宮本武蔵は、400歳で生きている江戸初期の剣豪本人。雷神剣を見守り続けた作品の武蔵と、『五輪書』『小倉碑文』に記された史実の武蔵の勝負を比べて解説します。",
+  "description": {
+    "text": "江戸初期の剣豪・宮本武蔵その人。作中では死なずに生きていて400歳。天狗岳で雷神剣を見守り続けてきた人物で、刃に剣を教える師となる。",
+    "claimIds": ["yb-musashi-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "miyamoto-musashi",
+      "label": "宮本武蔵（史実）",
+      "inWork": {
+        "text": "正保2年（1645年）に死んだとされていたが、実は生きていて400歳。雷神剣を見守り、刃の師となる。",
+        "claimIds": ["yb-musashi-work"]
+      },
+      "inMyth": {
+        "text": "『五輪書』によれば、武蔵は13歳で初めて勝負に勝ち、28、29歳までに60回あまり勝負して一度も負けなかった。",
+        "claimIds": ["yb-musashi-gorin"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "miyamoto-musashi",
+      "label": "巌流島の決闘",
+      "inWork": {
+        "text": "永遠のライバル佐々木小次郎が、鬼丸の手で蘇って武蔵と刃の前に立ちはだかる。",
+        "claimIds": ["yb-musashi-work"]
+      },
+      "inMyth": {
+        "text": "小倉碑文によれば、舟島で「岩流」と名乗る兵法の達人が三尺の白刃で挑んだが、武蔵は木刀の一撃で倒した。",
+        "claimIds": ["yb-musashi-kokura"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の武蔵は60回あまりの勝負で一度も負けなかったと自ら記した剣豪で、作品でも往年の剣豪として、剣の才能をもつ刃を導く師の役を担う。一方で、400歳まで生きて刃たちと騒ぐコミカルな姿は作品独自の造形。",
+      "claimIds": ["yb-musashi-gorin", "yb-musashi-work", "yb-musashi-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-musashi-work",
+      "text": "作中の宮本武蔵は江戸初期の実在の剣豪本人で、正保2年5月19日（1645年6月13日）に死んだとされていたが、作中では生きており年齢は400歳。天狗岳に住み着いて雷神剣を見守り続け、刃を導く師となる。永遠のライバル佐々木小次郎は、鬼丸によって蘇らされる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「宮本武蔵」「佐々木小次郎」、登場する剣「雷神剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-musashi-gorin",
+      "text": "武蔵は13歳で新当流の有馬喜兵衛に初めて勝ち、16歳で但馬の秋山という兵法者に勝ち、21歳で都に上って天下の兵法者と勝負した。28、29歳までに60回あまり勝負して、一度も負けなかったと記している。",
+      "classification": "fact",
+      "sourceIds": ["gorin-no-sho"],
+      "sourceLocation": "『五輪書』地の巻 序",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-musashi-kokura",
+      "text": "長門と豊前の間の舟島で、「岩流」と名乗る兵法の達人が三尺の白刃を手に挑んだが、武蔵は木刀の一撃でこれを倒した。",
+      "classification": "fact",
+      "sourceIds": ["kokura-hibun"],
+      "sourceLocation": "小倉碑文（巌流島の決闘の条）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-musashi-cmp",
+      "text": "作品は、天下無双の剣豪として知られる宮本武蔵を、400歳で生きている主人公の師として登場させ、史実のライバル佐々木小次郎との因縁も物語に取り入れている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "gorin-no-sho",
+    "kokura-hibun"
+  ],
+  "articleIds": []
+}
