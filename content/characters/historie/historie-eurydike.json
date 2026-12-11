@@ -1,0 +1,64 @@
+{
+  "id": "historie-eurydike",
+  "slug": "historie-eurydike",
+  "name": "エウリュディケ",
+  "reading": "えうりゅでぃけ",
+  "seoTitle": "エウリュディケ（ヒストリエ）の元ネタは？アッタロスの姪とフィリッポスの結婚",
+  "seoDescription": "『ヒストリエ』でエウメネスと恋仲になり、フィリッポスの第7王妃となるエウリュディケの元ネタを解説。アッタロスの姪とフィリッポスの結婚の宴で起きた争いを、プルタルコスの記述と比べます。",
+  "originNoun": "史書",
+  "description": {
+    "text": "マケドニアの名門貴族アッタロスの姪。居候先で知り合ったエウメネスと恋仲になるが、フィリッポス2世の第7王妃として召され、涙ながらに別れを選ぶ。",
+    "claimIds": ["hs-eurydike-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "アッタロスの姪とフィリッポスの結婚",
+      "inWork": {
+        "text": "アッタロスの姪で、フィリッポスの第7王妃となる。アッタロスはこの王妃入りを誉れとして受け入れる。",
+        "claimIds": ["hs-eurydike-work"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、フィリッポスとアッタロスの姪クレオパトラの結婚の宴で、アッタロスが正統な後継者を願うよう呼びかけ、怒ったアレクサンドロスが杯を投げつけた。",
+        "claimIds": ["hs-eurydike-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "プルタルコスはこの花嫁を「クレオパトラ」と呼び、結婚が王子アレクサンドロスとの争いの種になったことを伝える。作品は彼女をエウリュディケの名で登場させ、主人公エウメネスとの恋と別れという独自の物語を与えている。",
+      "claimIds": ["hs-eurydike-myth", "hs-eurydike-work", "hs-eurydike-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-eurydike-work",
+      "text": "エウリュディケはマケドニアの名門貴族アッタロスの姪。エウメネスと恋仲になるが、紀元前337年、フィリッポスの第7王妃として召され、涙ながらに別離を選ぶ。アッタロスは姪の王妃入りを誉れとして受け入れる。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「エウリュディケ」「アッタロス」、あらすじ「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-eurydike-myth",
+      "text": "もっとも公然の争いは、クレオパトラの結婚の際にアッタロスが引き起こした。娘のおじアッタロスは酔って、王国の正統な後継者を神々に願うようマケドニア人に呼びかけた。怒ったアレクサンドロスは「私を庶子と思うのか」と言って杯を投げつけた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 9.6–8",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-eurydike-cmp",
+      "text": "作品のエウリュディケは、プルタルコスが「クレオパトラ」と呼ぶアッタロスの姪にあたる。エウメネスとの恋は作品独自の創作。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "articleIds": [],
+  "alternativeNames": [],
+  "workId": "historie"
+}

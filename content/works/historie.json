@@ -1,0 +1,229 @@
+{
+  "id": "historie",
+  "slug": "historie",
+  "title": "ヒストリエ",
+  "reading": "ひすとりえ",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime"],
+  "author": "岩明均",
+  "period": "2003年〜（『月刊アフタヌーン』連載）、2027年〜（テレビアニメ）",
+  "description": "のちにアレクサンドロス大王の書記官となるカルディアのエウメネスの生涯を描く、岩明均の歴史漫画。フィリッポス2世、アレクサンドロス、オリュンピアス、アリストテレスら実在の人物が登場し、プルタルコス『英雄伝』などが伝える逸話が作品の随所に生かされている。",
+  "world": "舞台は紀元前4世紀、マケドニア王国が台頭する古代ギリシア世界。トラキアの都市国家カルディアで育った少年エウメネスは、出自の秘密から奴隷に落ち、黒海沿岸の村などを放浪したのち、マケドニアの王フィリッポス2世に見いだされて書記官となります。\n\nマケドニアの都ペラでは、蛇を飼う王妃オリュンピアス、蛇のあざと「もう一つの人格」をもつ王子アレクサンドロス、ミエザで学校を開く哲学者アリストテレスらと出会い、エウメネスは王家の争いに巻き込まれていきます。2027年1月からテレビアニメが放送されます。",
+  "synopsis": "紀元前343年、マケドニア軍に包囲されたトラキアの都市国家カルディア。旅の青年エウメネスは城門を開かせて故郷に入り、隻眼の商人アンティゴノスと出会います。\n\n物語はさかのぼり、カルディアの実力者ヒエロニュモスの養子として育ったエウメネスの少年時代へ。ある事件をきっかけに、自分がスキタイ人の拾い子だったと知らされたエウメネスは、奴隷として売られ、遠い異国へと旅立つことになります。",
+  "mythologyIds": ["classical-antiquity"],
+  "articleIds": [],
+  "sourceIds": ["work-historie", "wikipedia-ja-historie", "plutarch-lives"],
+  "highlights": [
+    {
+      "title": "荷車引きの子か、スキタイ人の拾い子か",
+      "text": "プルタルコスが引く史料では、エウメネスは貧しい荷車引きの子で、カルディアでレスリングをしているところをフィリッポスに見いだされたとされます。作品は、史料に定まらない出自を「スキタイ人の拾い子」として描きます。"
+    },
+    {
+      "title": "蛇の神の子アレクサンドロス",
+      "text": "プルタルコスは、眠るオリュンピアスのそばに蛇がいたこと、フィリッポスが蛇の姿の神をのぞき見て片目を失うと神託で告げられたことを伝えます。作品のアレクサンドロスには蛇のあざがあり、母は王宮で蛇を飼っています。"
+    },
+    {
+      "title": "もう一人のヘファイスティオン",
+      "text": "史実のヘファイスティオンは大王の親友ですが、作品ではアレクサンドロスの内に宿るもう一つの人格の名になっています。"
+    }
+  ],
+  "seoTitle": "ヒストリエの元ネタとは？エウメネス・アレクサンドロスと史実（プルタルコス『英雄伝』）",
+  "seoDescription": "アニメ化された『ヒストリエ』の元ネタを解説。主人公エウメネスの出自、隻眼のフィリッポス2世と蛇の神託、蛇のあざをもつアレクサンドロスとヘファイスティオン、オリュンピアス、ミエザのアリストテレスを、プルタルコス『英雄伝』の記述と作品独自の設定に分けて紹介します。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "『ヒストリエ』は、のちにアレクサンドロス大王の書記官となるカルディアのエウメネスを主人公とする、岩明均の歴史漫画です。登場人物の多くは実在の人物で、その姿にはプルタルコス『英雄伝』などが伝える逸話が生かされています。ここでは、2027年1月に始まるテレビアニメで登場する人物を中心に、**史料で確認できること**と**作品独自の設定**とに分けて紹介します。",
+      "claimIds": ["hs-w-setting"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エウメネス——史料に残る出自"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品のエウメネスは、カルディアの実力者ヒエロニュモスの養子として育ちますが、スキタイ人の拾い子という出自が暴かれて奴隷に落ちます。のちにフィリッポス2世に見いだされ、マケドニアの書記官となります。",
+      "claimIds": ["hs-w-eumenes"]
+    },
+    {
+      "type": "paragraph",
+      "text": "プルタルコスの『エウメネス伝』は、ドゥリスの説として、エウメネスは貧しさから荷車引きをしていた男の子で、カルディアでパンクラティオンやレスリングをしているところをフィリッポスに気に入られて従者になった、と伝えます。ただしプルタルコス自身は、父とフィリッポスとの友好関係から取り立てられたという説の方がもっともらしいと述べています。",
+      "claimIds": ["hs-w-myth-eumenes"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "フィリッポス2世とオリュンピアス——蛇の神託"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品のフィリッポス2世は隻眼の王で、商人アンティゴノスを名乗ってエウメネスに近づきます。王妃オリュンピアスは王宮でヘビを飼い、息子アレクサンドロスの左目の上にはヘビ状のあざがあります。",
+      "claimIds": ["hs-w-philip-olympias"]
+    },
+    {
+      "type": "paragraph",
+      "text": "プルタルコスによれば、眠るオリュンピアスのそばに蛇が横たわっているのが見られたことがあり、オリュンピアスはバッコスの祭儀に大きな飼いならした蛇を用いました。デルフォイの神託は、妻と寝床をともにする蛇の姿の神を戸の隙間からのぞいたその目を、フィリッポスは失うことになると告げたといいます。",
+      "claimIds": ["hs-w-myth-serpent"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アレクサンドロスともう一人のヘファイスティオン"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品のアレクサンドロスの精神には、「ヘファイスティオン」というもう一つの人格が宿っています。「不良」と称されるこの人格は、蛇を好むアレクサンドロスとは反対に蛇をひどく嫌っています。史実のヘファイスティオンはアレクサンドロスの親友で、王は彼を「アレクサンドロスを愛する者」と呼んでいました。",
+      "claimIds": ["hs-w-alex", "hs-w-myth-hephaestion"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ミエザのアリストテレス"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品のアリストテレスは、ペルシアにスパイ容疑で追われるなかでエウメネスと知り合い、のちにマケドニアで「ミエザの学校」を開きます。プルタルコスによれば、フィリッポスはアリストテレスを息子の師として招き、ミエザ近くのニンフの聖域を学び舎として与えました。",
+      "claimIds": ["hs-w-aristotle", "hs-w-myth-aristotle"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エウリュディケとアッタロスの宴"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品では、エウメネスと恋仲だったアッタロスの姪エウリュディケが、フィリッポスの第7王妃として召されます。プルタルコスはこの花嫁を「クレオパトラ」と呼び、結婚の宴でアッタロスが「正統な後継者」を願うよう呼びかけ、怒ったアレクサンドロスが杯を投げつけた事件を伝えています。のちにフィリッポスはパウサニアスに殺され、非難の大半はオリュンピアスに向けられました。",
+      "claimIds": ["hs-w-eurydike", "hs-w-myth-wedding"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "史料と作品独自の設定の違い"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**エウメネスの出自**：史料では荷車引きの子とする説と、父がフィリッポスの客人だったとする説がある。作品ではスキタイ人の拾い子",
+        "**ヘファイスティオン**：史実では大王の親友で別の人物。作品ではアレクサンドロスのもう一つの人格",
+        "**蛇**：史料では蛇の姿の神とオリュンピアスの伝承。作品ではアレクサンドロスの蛇のあざと、蛇を飼う王妃",
+        "**エウリュディケ**：プルタルコスは「クレオパトラ」と呼ぶアッタロスの姪。エウメネスとの恋は作品の創作"
+      ],
+      "claimIds": [
+        "hs-w-myth-eumenes",
+        "hs-w-eumenes",
+        "hs-w-alex",
+        "hs-w-myth-hephaestion",
+        "hs-w-myth-serpent",
+        "hs-w-philip-olympias",
+        "hs-w-eurydike",
+        "hs-w-myth-wedding"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "アレクサンドロスとヘファイスティオンの史実は、[アレクサンドロス大王](/figures/alexander/)と[ヘファイスティオン](/figures/hephaestion/)の人物ページで紹介しています。",
+      "claimIds": ["hs-w-setting"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hs-w-setting",
+      "text": "『ヒストリエ』は、のちにマケドニアの書記官となるエウメネスの生涯を描く歴史漫画。紀元前343年、マケドニア軍に包囲されたカルディアに入ったエウメネスが、隻眼の商人アンティゴノスと出会う場面から始まり、少年期の回想を経て、マケドニアの宮廷での物語へと進む。テレビアニメはMBS・TBSテレビほかで2027年1月から放送、制作はライデンフィルム、エウメネス役は島﨑信長。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：概要、あらすじ「序章」、テレビアニメ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-eumenes",
+      "text": "エウメネスはカルディアの実力者ヒエロニュモスの養子として育つが、その出自はスキタイ人で、後にそれが暴露されたことで奴隷身分に墜ちる。のちにフィリッポス2世の誘いに乗り、マケドニアの書記官となる。史実のエウメネスの出自は不明で、スキタイ人とするのは本作の創作とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「エウメネス」、あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-myth-eumenes",
+      "text": "ドゥリスによれば、カルディアのエウメネスは、トラキアのケルソネソスで貧しさから荷車引きをしていた男の子だった。フィリッポスがカルディアで若者や少年たちのパンクラティオンやレスリングを見ていたとき、エウメネスはフィリッポスの気に入り、その従者に加えられた。プルタルコス自身は、父との客人としての友好関係からフィリッポスがエウメネスを取り立てたという説の方がもっともらしいと述べる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』エウメネス伝 1.1–2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-w-philip-olympias",
+      "text": "フィリッポス2世は隻眼の王で、商人「アンティゴノス」を名乗ってエウメネスを召し抱える。オリュンピアスは王宮内でヘビを飼っており、アレクサンドロスの左目の上にはヘビ状のあざがある。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「フィリッポス2世」「オリュンピアス」「アレクサンドロス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-myth-serpent",
+      "text": "眠っているオリュンピアスのそばに蛇が横たわっているのが見られたことがあった。オリュンピアスはバッコスの祭儀の行列のために大きな飼いならした蛇を用意した。デルフォイの神託は、妻と寝床をともにする蛇の姿の神を戸の隙間からのぞき見たその目を、フィリッポスは失うことになると告げた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 2.6、2.9、3.1–2",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-w-alex",
+      "text": "「ヘファイスティオン」はアレクサンドロスの精神に宿るもうひとつの人格で、時折入れ替わる。「不良」と称される人格で、アレクサンドロスとは反対にヘビをひどく嫌悪している。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「アレクサンドロス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-myth-hephaestion",
+      "text": "アレクサンドロスは、ヘファイスティオンを「アレクサンドロスを愛する者（フィラレクサンドロス）」、クラテロスを「王を愛する者（フィロバシレウス）」と呼んでいた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 47章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hs-w-aristotle",
+      "text": "アリストテレスはペルシアにスパイ容疑で追われる哲学者で、エウメネスと知り合う。フィリッポスの友人で、マケドニアで「ミエザの学校」を開く。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「アリストテレス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-myth-aristotle",
+      "text": "フィリッポスは、もっとも名高く学識ある哲学者アリストテレスを招き、学びの場としてミエザ近くのニンフの聖域を与えた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 7.2–4",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    },
+    {
+      "id": "hs-w-eurydike",
+      "text": "エウリュディケはアッタロスの姪で、エウメネスと恋仲になるが、紀元前337年にフィリッポスの第7王妃として召される。",
+      "classification": "creative",
+      "sourceIds": ["work-historie", "wikipedia-ja-historie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ヒストリエ」：登場人物「エウリュディケ」、あらすじ「第2部」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "hs-w-myth-wedding",
+      "text": "クレオパトラの結婚の際、娘のおじアッタロスは酔って、王国の正統な後継者を神々に願うようマケドニア人に呼びかけ、怒ったアレクサンドロスは杯を投げつけた。のちにパウサニアスがフィリッポスを殺すと、非難の大半はオリュンピアスに向けられた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 9.6–8、10.6",
+      "verificationStatus": "verified",
+      "note": "Perrin 英訳（LacusCurtius）で照合。"
+    }
+  ]
+}

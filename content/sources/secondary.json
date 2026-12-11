@@ -359,5 +359,16 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "日本の雷神が鬼の姿で牛の角をもち虎の革のふんどしを締め、太鼓を打ち鳴らす姿で描かれること、風神と対で描かれることの確認に使用。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-historie",
+    "title": "ヒストリエ（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%82%B9%E3%83%88%E3%83%AA%E3%82%A8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ（序章・第1部・第2部）、エウメネス・フィリッポス2世・アレクサンドロス・オリュンピアス・アリストテレス・エウリュディケなどの登場人物、テレビアニメの放送情報とキャストの確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
   }
 ]
