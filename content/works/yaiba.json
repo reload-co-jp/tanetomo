@@ -10,7 +10,12 @@
   "description": "天下一のサムライを目指す少年・鉄刃と、魔剣「風神剣」の力で鬼になったライバル鬼丸との戦いを描く、青山剛昌のコメディタッチの剣劇漫画。月から来た女帝かぐやは『竹取物語』を、伝説の魔物ヤマタノオロチと主人公の血筋は『古事記』のスサノオ神話を下敷きにしている。",
   "world": "舞台は現代の日本。ジャングル育ちの少年・鉄刃は、剣道場の娘・峰さやかの家に居候し、雷神の力が宿る魔剣「雷神剣」を手にします。対になる魔剣「風神剣」で鬼となった鬼丸猛が国会議事堂を「鬼丸城」に変え、刃は400歳で生きている剣豪・宮本武蔵の指導を受けながら戦います。\n\n物語の後半では、日本各地の「伝説の玉」を集めて手にする「龍神の玉」、1000年前に地球へ攻めてきた月の女帝かぐや、そして太古に封印された魔物ヤマタノオロチと、日本の古典や神話に由来する敵が次々に登場します。2027年1月に始まるテレビアニメ『真・侍伝 YAIBA』第2期は、かぐやとの戦いを描く「かぐや編」です。",
   "synopsis": "ジャングルで父と修行していた少年・鉄刃は、日本に帰って剣道場の娘・峰さやかの家に居候することになります。天下一のサムライを目指す刃は、雷神の力が宿る魔剣「雷神剣」を手にしますが、同じころ、ライバルの鬼丸猛は家に伝わる魔剣「風神剣」に呑まれて鬼となり、「魔王鬼丸」を名乗って日本を支配しようとします。\n\n刃は宮本武蔵に剣を学び、鬼丸の手下「八鬼」や「鬼丸四天王」と戦いながら成長していきます。やがて日本各地の伝説の玉を探す旅に出た刃が「龍神の玉」を手にしたとき、月に眠っていた女帝が目を覚まします。",
-  "mythologyIds": ["japanese-legends", "japanese"],
+  "mythologyIds": [
+    "japanese-legends",
+    "japanese",
+    "early-modern-japan",
+    "chinese"
+  ],
   "articleIds": [],
   "sourceIds": [
     "work-yaiba",
@@ -20,7 +25,12 @@
     "kojiki",
     "mynavi-yaiba-s2-gekko",
     "wikipedia-ja-urashima-taro",
-    "wikipedia-ja-tsuki-no-usagi"
+    "wikipedia-ja-tsuki-no-usagi",
+    "gikeiki",
+    "nitenki",
+    "shanhaijing",
+    "wikipedia-ja-fujin",
+    "wikipedia-ja-raijin"
   ],
   "highlights": [
     {
@@ -43,6 +53,16 @@
       "type": "paragraph",
       "text": "『YAIBA』は、天下一のサムライを目指す少年・鉄刃と、魔剣で鬼になった鬼丸との戦いを描く青山剛昌の剣劇漫画です。物語の後半には、月の女帝かぐや、龍神、ヤマタノオロチと、日本の古典や神話に由来する敵や存在が登場します。ここでは、テレビアニメ『真・侍伝 YAIBA』第2期「かぐや編」（2027年1月〜）で登場するキャラクターを中心に、元ネタを**原典で確認できること**と**作品独自の設定**とに分けて紹介します。",
       "claimIds": ["yb-w-setting", "yb-w-s2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "雷神剣と風神剣——風神雷神の対"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃の「雷神剣」と鬼丸の「風神剣」は、それぞれ雷神と風神の力が宿る対の魔剣です。鬼丸は風神剣に宿る風神に呑まれ、2本の角が生えた鬼「魔王鬼丸」となります。日本の美術では、風神は風袋を背負った鬼神、雷神は牛の角をもち虎の革のふんどしを締めて太鼓を打つ鬼の姿で描かれ、俵屋宗達の風神雷神図屏風のように対で描かれてきました。",
+      "claimIds": ["yb-w-swords", "yb-w-myth-fujin-raijin"]
     },
     {
       "type": "heading",
@@ -97,6 +117,21 @@
     {
       "type": "heading",
       "level": 3,
+      "text": "よみがえる剣豪と歴史上の人物"
+    },
+    {
+      "type": "paragraph",
+      "text": "刃の師となる宮本武蔵は、江戸初期の剣豪その人で、作中では400歳で生きています。鬼丸は、武蔵の永遠のライバル佐々木小次郎をはじめ、歴史上の人物を次々によみがえらせます。龍神の玉編では、牛を媒介に蘇った武蔵坊弁慶が玉の形のものを99個も集め、狐を媒介に蘇った天草四郎時貞は、本性の九尾の狐の姿で刃を苦しめます。",
+      "claimIds": ["yb-w-history"]
+    },
+    {
+      "type": "paragraph",
+      "text": "史料や古典に残る姿と比べると、作品のひねりが見えてきます。『義経記』の弁慶は、千本の太刀を集めようと京で太刀を奪い、999本まで集めたところで牛若（義経）に敗れました。『二天記』の小次郎は刃渡り三尺あまりの太刀を使い、作品ではそれがどこまでも伸びる妖刀「物干し竿」になっています。九尾の狐は、『山海経』に青丘の山に住む九本の尾の獣として記されています。",
+      "claimIds": ["yb-w-myth-benkei", "yb-w-myth-kojiro", "yb-w-myth-nine"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
       "text": "鉄刃とスサノオ、覇王剣と草薙剣"
     },
     {
@@ -139,7 +174,8 @@
         "**宝の要求**：原典では五人の求婚者に五つの難題を出す。作品では「3つの宝」の要求が仇となり、撃退される",
         "**龍神**：原典の大伴御行は龍の首の玉を得られずに諦める。作品では玉を探しに出た殿上人が龍神となり、かぐやを退ける",
         "**覇王剣**：原典では須佐之男命がオロチの尾から得た大刀を天照大御神に献上する。作品では天照大神がスサノオに剣を授ける",
-        "**ヤマタノオロチ**：原典では須佐之男命に斬り散らされる。作品では大地に封印され、日本列島そのものになっている"
+        "**ヤマタノオロチ**：原典では須佐之男命に斬り散らされる。作品では大地に封印され、日本列島そのものになっている",
+        "**武蔵坊弁慶**：原典では千本の太刀を集めようとして999本まで奪う。作品では玉の形のものを99個集める"
       ],
       "claimIds": [
         "yb-w-kaguya",
@@ -149,12 +185,14 @@
         "yb-w-haoken",
         "yb-w-myth-sword",
         "yb-w-orochi",
-        "yb-w-myth-orochi"
+        "yb-w-myth-orochi",
+        "yb-w-history",
+        "yb-w-myth-benkei"
       ]
     },
     {
       "type": "paragraph",
-      "text": "原典の物語は、[かぐや姫](/figures/kaguya-hime/)、[スサノオ](/figures/susanoo/)、[ヤマタノオロチ](/figures/yamata-no-orochi/)の人物ページで紹介しています。",
+      "text": "原典の物語は、[かぐや姫](/figures/kaguya-hime/)、[スサノオ](/figures/susanoo/)、[ヤマタノオロチ](/figures/yamata-no-orochi/)、[宮本武蔵](/figures/miyamoto-musashi/)、[武蔵坊弁慶](/figures/benkei/)、[天草四郎](/figures/amakusa-shiro/)の人物ページで紹介しています。",
       "claimIds": ["yb-w-setting"]
     }
   ],
@@ -297,6 +335,57 @@
       "sourceLocation": "Wikipedia「月の兎」：概要・仏教説話",
       "verificationStatus": "partially_verified",
       "note": "Wikipedia 日本語版の要約で確認。ジャータカ・今昔物語集の原文での照合は未実施。"
+    },
+    {
+      "id": "yb-w-history",
+      "text": "作中の宮本武蔵は江戸初期の剣豪本人で、生きていて400歳。佐々木小次郎は鬼丸に蘇らされる。龍神の玉編では、鬼丸が牛を媒介に魂を呼び込んだ武蔵坊弁慶が玉の形状のものを合計99個集め、狐を媒介に魂を呼び込んだ天草四郎時貞が本性の九尾の狐の姿で刃を苦しめる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「宮本武蔵」「佐々木小次郎」「武蔵坊弁慶」「天草四郎時貞」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-benkei",
+      "text": "弁慶は人の太刀を千本取って宝にしようと夜な夜な京中で太刀を奪い、九百九十九本を集めたのち、五条の天神と清水寺で牛若（義経）に敗れて主従の契りを結んだ。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "sourceLocation": "『義経記』巻第三「弁慶洛中にて人の太刀を奪ひ取る事」「弁慶義経に君臣の契約申す事」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-myth-kojiro",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "sourceLocation": "『二天記』巌流島の決闘の条",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-myth-nine",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-w-swords",
+      "text": "雷神剣は雷神の力が宿る魔剣、風神剣は風神の力が宿る魔剣で、雷神剣に相対する。鬼丸は風神剣に宿る風神に呑まれて鬼になり、頭部に2本の角が生え、魔王鬼丸を名乗る。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「鬼丸猛」、登場する剣「雷神剣」「風神剣」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-w-myth-fujin-raijin",
+      "text": "日本の風神は風袋を背負った様式で描かれ、少なくとも室町時代には風袋を持った青鬼の姿が確立していた。雷さまは鬼の様態で、牛の角を持ち虎の革のふんどしを締め、太鼓を打ち鳴らす姿が馴染み深い。風神と雷神は、俵屋宗達の風神雷神図屏風のように対で描かれることが多い。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-fujin", "wikipedia-ja-raijin"],
+      "sourceLocation": "Wikipedia「風神」：日本の風神；Wikipedia「雷神」",
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版の記述で確認。美術史の研究書での照合は未実施。"
     }
   ]
 }

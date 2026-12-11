@@ -337,5 +337,27 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "月の兎の仏教説話（猿・狐・兎と帝釈天）と、それが『ジャータカ』に見え、『今昔物語集』などに収録されたことの確認に使用。ジャータカ・今昔物語集の原文での照合は未実施。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-fujin",
+    "title": "風神（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A2%A8%E7%A5%9E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "日本の風神が風袋を背負った鬼神の姿で描かれること、俵屋宗達の風神雷神図屏風、雷神と対をなすことの確認に使用。美術史の研究書での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-raijin",
+    "title": "雷神（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E7%A5%9E",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "日本の雷神が鬼の姿で牛の角をもち虎の革のふんどしを締め、太鼓を打ち鳴らす姿で描かれること、風神と対で描かれることの確認に使用。",
+    "reliability": "general"
   }
 ]

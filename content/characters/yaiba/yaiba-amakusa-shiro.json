@@ -1,0 +1,98 @@
+{
+  "id": "yaiba-amakusa-shiro",
+  "slug": "yaiba-amakusa-shiro",
+  "name": "天草四郎時貞",
+  "reading": "あまくさ しろう ときさだ",
+  "alternativeNames": ["天草四郎"],
+  "workId": "yaiba",
+  "seoTitle": "天草四郎（YAIBA）の元ネタは？島原の乱と九尾の狐",
+  "seoDescription": "『YAIBA』龍神の玉編の天草四郎時貞は、島原の乱の首謀者で、本性は九尾の狐。史料に残る原城の天草四郎と、『山海経』の九尾の狐を、作品の設定と比べて解説します。",
+  "description": {
+    "text": "「島原の乱」の首謀者。鬼丸が狐を媒介に魂を呼び込んで蘇らせた。阿蘇山で刃と化け合戦を繰り広げ、本性の九尾の狐の姿で刃を苦しめる。",
+    "claimIds": ["yb-amakusa-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "amakusa-shiro",
+      "label": "天草四郎（島原の乱）",
+      "inWork": {
+        "text": "「島原の乱」の首謀者が、鬼丸の手で狐を媒介に蘇る。邪法で八百万の神々を呼び寄せ、伝説の玉の在処を探す。",
+        "claimIds": ["yb-amakusa-work"]
+      },
+      "inMyth": {
+        "text": "原城に籠城した一揆勢には「益田四郎　ふらんしすこ」名義の掟書が出された。四郎は原城に乗り込んだ細川勢に討ち取られた。",
+        "claimIds": ["yb-amakusa-hist1", "yb-amakusa-hist2"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "nine-tailed-fox",
+      "label": "九尾の狐",
+      "inWork": {
+        "text": "本性は九尾の狐。化け合戦で刃を豆粒に化けさせて飲み込み、九尾の狐の姿で苦しめる。",
+        "claimIds": ["yb-amakusa-work"]
+      },
+      "inMyth": {
+        "text": "『山海経』によれば、青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+        "claimIds": ["yb-amakusa-nine"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史料の天草四郎はキリシタンの一揆の指導者で、名義の掟書にも洗礼名「ふらんしすこ」が記される。作品はこれを狐の魂で蘇った妖怪とし、八百万の神々を呼ぶ邪法を使う、九尾の狐の化身として描いている。",
+      "claimIds": ["yb-amakusa-hist1", "yb-amakusa-work", "yb-amakusa-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-amakusa-work",
+      "text": "作中の天草四郎時貞は「島原の乱」の首謀者。鬼丸が狐を媒介に魂を呼び込んだ。邪法を用いて八百万の神々を呼び寄せ「伝説の玉」の在処を探すが失敗する。阿蘇山で刃の変化の玉（金の玉）と化け合戦を繰り広げ、刃を豆粒に化けさせて飲み込むが吐き出され、本性の九尾の狐の姿で苦しめる。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「龍神の玉編」の「天草四郎時貞」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-amakusa-hist1",
+      "text": "原城に籠城した一揆勢に対し、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名義の掟書が出された。",
+      "classification": "fact",
+      "sourceIds": ["shiro-hattosho"],
+      "sourceLocation": "四郎法度書（寛永15年2月1日付）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-amakusa-hist2",
+      "text": "原城に乗り込んだ細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["hosokawa-tadatoshi-letter-1638"],
+      "sourceLocation": "細川忠利書状（1638年3月1日付、木下延俊宛）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-amakusa-nine",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "sourceLocation": "『山海経』南山経（青丘之山）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "yb-amakusa-cmp",
+      "text": "作品は、実在の一揆指導者である天草四郎を、狐の魂で蘇った九尾の狐の化身という妖怪として描いている。九尾の狐と天草四郎の結びつきは史料にはなく、作品独自の設定。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-yaiba",
+    "wikipedia-ja-yaiba",
+    "shiro-hattosho",
+    "hosokawa-tadatoshi-letter-1638",
+    "shanhaijing"
+  ],
+  "articleIds": []
+}
