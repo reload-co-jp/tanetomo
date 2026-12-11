@@ -304,5 +304,16 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "作品のあらすじ、覇道十二星天・七英雄などの登場人物、テレビアニメの放送期間の確認に使用。原作・公式資料での照合が済んでいない記述は、各主張の note に明記している。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-yaiba",
+    "title": "YAIBA（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月11日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/YAIBA",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ（八鬼編〜ヤマタノオロチ編）、かぐや・龍神・ヤマタノオロチなどの登場人物、「登場する剣」の節、テレビアニメ『真・侍伝 YAIBA』の放送期間の確認に使用。原作での照合が済んでいない記述は、各主張の note に明記している。",
+    "reliability": "general"
   }
 ]

@@ -1,0 +1,64 @@
+{
+  "id": "yaiba-ryujin",
+  "slug": "yaiba-ryujin",
+  "name": "龍神",
+  "reading": "りゅうじん",
+  "alternativeNames": ["初代龍神"],
+  "workId": "yaiba",
+  "originNoun": "竹取物語",
+  "seoTitle": "龍神（YAIBA）の元ネタは？竹取物語の「龍の首の玉」",
+  "seoDescription": "『YAIBA』で刃に龍神の玉を授ける龍神は、かぐやの要求で玉を探しに出た平安時代の殿上人。『竹取物語』で「龍の首の玉」を求めて嵐に遭った大伴御行の大納言と比べて解説します。",
+  "description": {
+    "text": "刃に「龍神の玉」を授ける存在。もとは平安時代、かぐやの要求で龍神の玉を探しに出かけた殿上人の侍で、玉の力でかぐやを退けた。",
+    "claimIds": ["yb-ryujin-work"]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "龍の首の玉（大伴御行の大納言）",
+      "inWork": {
+        "text": "かぐやの要求で龍神の玉を探しに出かけた殿上人。玉の力でかぐやに匹敵する力を得て、かぐやを退けた。",
+        "claimIds": ["yb-ryujin-work"]
+      },
+      "inMyth": {
+        "text": "大伴御行の大納言は「龍の首に五色に光る玉」を求めて海へ出たが、激しい風と雷に襲われ、かぐや姫を「大盗人」とののしって玉を得られずに終わった。",
+        "claimIds": ["yb-ryujin-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "どちらも、かぐやの求めで平安時代の貴族が龍の玉を探しに出る話。原典の大納言は嵐に遭い、龍を恐れて玉を諦めるが、作品の殿上人は玉を手に入れて龍神となり、かぐやを退ける。原典の失敗談を、作品は成功した英雄の物語に書き換えている。",
+      "claimIds": ["yb-ryujin-myth", "yb-ryujin-work", "yb-ryujin-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yb-ryujin-work",
+      "text": "龍神は、もとは平安時代、日本を制圧したかぐやの要求により龍神の玉を捜しに出かけた殿上人にして侍。龍神の玉の力でかぐやに匹敵する力を与えられ、これを退けた。千年ののち、刃に龍神の玉を授ける。",
+      "classification": "creative",
+      "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「YAIBA」：登場人物「かぐや編」の「龍神」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "yb-ryujin-myth",
+      "text": "かぐや姫は大伴御行の大納言に「龍の首に五色に光る玉」を求めた。大納言は自ら筑紫の方の海に漕ぎ出したが、激しい風が吹いて雷が落ちかかり、楫取に「龍のしわざ」と言われて神に祈った。のちに大納言は、龍は鳴神の類であったと言い、「かぐや姫てふ大盜人のやつが、人を殺さんとするなりけり」と述べて、姫の家のあたりさえ通るまいと言った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "sourceLocation": "『竹取物語』龍の首の玉（大伴御行の大納言）",
+      "verificationStatus": "verified",
+      "note": "ウィキソース掲載の國民文庫本で照合。本文では雷を「神」「鳴神」と書く。"
+    },
+    {
+      "id": "yb-ryujin-cmp",
+      "text": "かぐやの要求で龍神の玉を探しに出た殿上人という設定は、『竹取物語』で龍の首の玉を求めた大伴御行の大納言の挿話を踏まえたものと読める。作中の資料で、大伴御行がモデルだと明言されているかは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yaiba", "wikipedia-ja-yaiba", "taketori-monogatari"],
+  "articleIds": []
+}

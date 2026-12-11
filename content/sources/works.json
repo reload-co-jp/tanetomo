@@ -1173,5 +1173,25 @@
     "url": "https://natalie.mu/comic/news/689140",
     "urlLabel": "コミックナタリー",
     "notes": "第2期の追加キャスト（「獅子」の称号を持つレオン、「射手」のサジタリウス、七曜のメルクリウス）と、放送開始日（TOKYO MX 2026年10月3日）を伝える記事。"
+  },
+  {
+    "id": "work-yaiba",
+    "title": "YAIBA",
+    "author": "青山剛昌",
+    "type": "work",
+    "publishedPeriod": "1988〜1993年（『週刊少年サンデー』連載）、1993年（テレビアニメ『剣勇伝説YAIBA』）、2025年〜（テレビアニメ『真・侍伝 YAIBA』）",
+    "publisher": "小学館",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「YAIBA」の記述でも確認している。"
+  },
+  {
+    "id": "denfaminico-yaiba-s2",
+    "title": "TVアニメ『真･侍伝 YAIBA』第2期「かぐや編」が2027年1月9日より放送決定！",
+    "author": "電ファミニコゲーマー編集部",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年9月19日（2026年12月11日閲覧）",
+    "url": "https://news.denfaminicogamer.jp/news/260919e",
+    "urlLabel": "電ファミニコゲーマー",
+    "notes": "第2期「かぐや編」の放送開始日（読売テレビ・日本テレビ系 2027年1月9日〔土〕夕方5時30分）と、追加キャスト（かぐや：小清水亜美、ツキカゲ：内山昂輝）を伝える記事。著作権表記は「©青山剛昌/小学館/真･侍伝 YAIBA 製作委員会」。"
   }
 ]
