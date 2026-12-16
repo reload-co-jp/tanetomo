@@ -1,7 +1,7 @@
 import { ReactNode } from "react"
 import type { Image } from "@/lib/content/schema"
 import { css, Style } from "@/lib/styles/css"
-import { color, font, radius, shadow } from "@/lib/styles/theme"
+import { bp, color, font, radius, shadow } from "@/lib/styles/theme"
 import { Eyecatch } from "./Eyecatch"
 import { Link } from "./Link"
 import { Mascot, MascotName } from "./Mascot"
@@ -123,6 +123,44 @@ const chipStyles = css`
   .t-chip[aria-current] small {
     color: #fff;
   }
+  /* 「ほか N件」など一覧ページへ誘導するチップ */
+  .t-chip--more {
+    border-style: dashed;
+    background: transparent;
+    box-shadow: none;
+    color: ${color.link};
+  }
+  /* 件数の少ない項目は折りたたみ、必要なときだけ開く */
+  .t-chips-more {
+    margin-top: 10px;
+  }
+  .t-chips-more > summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: ${color.link};
+    list-style: none;
+    padding: 2px 0;
+  }
+  .t-chips-more > summary::-webkit-details-marker {
+    display: none;
+  }
+  .t-chips-more > summary::before {
+    content: "▸";
+    transition: transform 0.15s;
+  }
+  .t-chips-more[open] > summary::before {
+    transform: rotate(90deg);
+  }
+  .t-chips-more > summary:hover {
+    text-decoration: underline;
+  }
+  .t-chips-more[open] > summary {
+    margin-bottom: 10px;
+  }
 `
 
 export type Chip = {
@@ -130,6 +168,8 @@ export type Chip = {
   label: string
   sub?: string
   current?: boolean
+  /** 「ほか N件」など、一覧ページへ誘導するチップ */
+  more?: boolean
 }
 
 export const ChipList = ({
@@ -148,7 +188,7 @@ export const ChipList = ({
           <li key={item.href}>
             <Link
               href={item.href}
-              className="t-chip"
+              className={`t-chip${item.more ? " t-chip--more" : ""}`}
               aria-current={item.current ? "page" : undefined}
             >
               {item.label}
@@ -157,6 +197,42 @@ export const ChipList = ({
           </li>
         ))}
       </ul>
+    </>
+  )
+}
+
+/**
+ * 項目の多いチップ一覧。先頭の visible 件だけを表示し、残りは「すべて表示」で開く。
+ * 選択中（current）の項目は常に表示側に出す。
+ */
+export const CollapsibleChipList = ({
+  items,
+  visible,
+  label,
+  moreLabel = "すべて表示",
+  sortHidden,
+}: {
+  items: Chip[]
+  visible: number
+  label?: string
+  moreLabel?: string
+  /** 折りたたむ側の並び替え（五十音順にするなど） */
+  sortHidden?: (a: Chip, b: Chip) => number
+}) => {
+  const shown = items.filter((item, i) => i < visible || item.current)
+  const hidden = items.filter((item) => !shown.includes(item))
+  if (sortHidden) hidden.sort(sortHidden)
+  return (
+    <>
+      <ChipList items={shown} label={label} />
+      {hidden.length > 0 && (
+        <details className="t-chips-more">
+          <summary>
+            {moreLabel}（ほか{hidden.length}件）
+          </summary>
+          <ChipList items={hidden} label={label && `${label}（続き）`} />
+        </details>
+      )}
     </>
   )
 }
@@ -269,6 +345,48 @@ const tileStyles = css`
     -webkit-line-clamp: 3;
     overflow: hidden;
   }
+  /* 項目の多い一覧向けの詰めたタイル（スマートフォンでは2列） */
+  .t-tiles--compact {
+    gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  }
+  @media ${bp.md} {
+    .t-tiles--compact {
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+  }
+  .t-tiles--compact .t-tile {
+    padding: 12px 12px 10px;
+    gap: 4px;
+  }
+  .t-tiles--compact .t-tile__visual {
+    margin: -12px -12px 6px;
+  }
+  .t-tiles--compact .t-tile__title {
+    font-size: 0.95rem;
+    line-height: 1.45;
+  }
+  .t-tiles--compact .t-tile__eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
+  }
+  .t-tiles--compact .t-tile__desc {
+    font-size: 0.78rem;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  .t-tiles--compact .t-tile__meta {
+    font-size: 0.68rem;
+    padding-top: 4px;
+  }
+  @media (max-width: 599px) {
+    .t-tiles--compact .t-tile__desc--long {
+      display: none;
+    }
+  }
   .t-tile--soon {
     opacity: 0.7;
     border-style: dashed;
@@ -291,10 +409,17 @@ export type Tile = {
 }
 
 /** 人物・神話・テーマ・作品などのタイル一覧 */
-export const TileList = ({ items }: { items: Tile[] }) => (
+export const TileList = ({
+  items,
+  compact = false,
+}: {
+  items: Tile[]
+  /** 項目の多い一覧向けに詰めて表示する（説明文は2行まで。長い説明文はスマートフォンで省略） */
+  compact?: boolean
+}) => (
   <>
     <Style id="tiles">{tileStyles}</Style>
-    <ul className="t-tiles">
+    <ul className={`t-tiles${compact ? " t-tiles--compact" : ""}`}>
       {items.map((item) => (
         <li key={item.href ?? item.title}>
           <div
@@ -316,7 +441,11 @@ export const TileList = ({ items }: { items: Tile[] }) => (
               )}
             </h3>
             {item.description && (
-              <p className="t-tile__desc">{item.description}</p>
+              <p
+                className={`t-tile__desc${compact && item.description.length > 40 ? " t-tile__desc--long" : ""}`}
+              >
+                {item.description}
+              </p>
             )}
             {item.meta && <p className="t-tile__meta">{item.meta}</p>}
           </div>

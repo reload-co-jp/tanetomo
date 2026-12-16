@@ -46,6 +46,7 @@ const Page = () => {
       {groups.map((g) => (
         <Section key={g.type} title={g.label} en={g.en} id={`genre-${g.type}`}>
           <TileList
+            compact
             items={g.items.map((w) => ({
               href: paths.work(w.slug),
               title: `『${w.title}』`,
@@ -56,7 +57,7 @@ const Page = () => {
                 word: w.title,
                 eyebrow: g.en,
               },
-              meta: `元ネタ解説 ${getCharactersForWork(w).length}キャラクター`,
+              meta: `元ネタ解説 ${getCharactersForWork(w).length}件`,
             }))}
           />
         </Section>

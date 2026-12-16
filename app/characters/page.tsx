@@ -8,9 +8,35 @@ import {
 import { JsonLd } from "@/components/seo/JsonLd"
 import { getCharactersForWork, getWorks } from "@/lib/content/repository"
 import { characterVisualTile } from "@/lib/characterTile"
+import { kindLabel } from "@/lib/entryKind"
 import { buildMetadata, itemListJsonLd } from "@/lib/seo"
 import { paths } from "@/lib/site"
+import { css, Style } from "@/lib/styles/css"
+import { bp, color, font } from "@/lib/styles/theme"
 import { genreAnchor, groupByWorkType } from "@/lib/workGenre"
+
+const styles = css`
+  .t-work-index {
+    display: grid;
+    gap: 12px;
+  }
+  @media ${bp.md} {
+    .t-work-index__group {
+      display: grid;
+      grid-template-columns: 5em 1fr;
+      align-items: start;
+      gap: 12px;
+    }
+  }
+  .t-work-index__label {
+    font-family: ${font.display};
+    font-weight: 800;
+    font-size: 0.8rem;
+    color: ${color.accentDeep};
+    padding-top: 6px;
+    margin-bottom: 6px;
+  }
+`
 
 export const metadata = buildMetadata({
   title: "キャラクター・設定・事件から元ネタを探す",
@@ -27,6 +53,7 @@ const Page = () => {
   const genres = groupByWorkType(groups, (g) => g.work)
   return (
     <>
+      <Style id="work-index">{styles}</Style>
       <Breadcrumbs
         items={[{ name: "キャラクター・設定", href: paths.characters() }]}
       />
@@ -48,6 +75,28 @@ const Page = () => {
             sub: `${genre.items.reduce((n, g) => n + g.characters.length, 0)}`,
           }))}
         />
+        <details className="t-chips-more">
+          <summary>作品名から探す（{groups.length}作品）</summary>
+          <div className="t-work-index">
+            {genres.map((genre) => (
+              <div key={genre.type} className="t-work-index__group">
+                <p className="t-work-index__label">{genre.label}</p>
+                <ChipList
+                  label={`${genre.label}の作品`}
+                  items={[...genre.items]
+                    .sort((a, b) =>
+                      a.work.title.localeCompare(b.work.title, "ja")
+                    )
+                    .map(({ work, characters }) => ({
+                      href: `#work-${work.slug}-title`,
+                      label: `『${work.title}』`,
+                      sub: `${characters.length}`,
+                    }))}
+                />
+              </div>
+            ))}
+          </div>
+        </details>
       </PageHeader>
       {groups.length === 0 && (
         <p className="t-empty">元ネタ解説は準備中です。</p>
@@ -67,7 +116,14 @@ const Page = () => {
               id={`work-${work.slug}`}
               more={{ href: paths.work(work.slug), label: "作品ページ" }}
             >
-              <TileList items={characters.map(characterVisualTile)} />
+              <TileList
+                compact
+                items={characters.map((c) => ({
+                  ...characterVisualTile(c),
+                  // 作品名は見出しに出ているため、タイルでは設定・事件の区分だけを示す
+                  eyebrow: c.kind === "character" ? undefined : kindLabel(c),
+                }))}
+              />
             </Section>
           ))}
         </Section>
