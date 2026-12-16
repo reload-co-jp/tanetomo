@@ -1,5 +1,9 @@
 import { Breadcrumbs, Crumb } from "@/components/common/Breadcrumbs"
-import { ChipList, PageHeader } from "@/components/common/PageParts"
+import {
+  ChipList,
+  CollapsibleChipList,
+  PageHeader,
+} from "@/components/common/PageParts"
 import { Pagination } from "@/components/common/Pagination"
 import type { Article } from "@/lib/content/schema"
 import { getArticles, getCategories, getTags } from "@/lib/content/repository"
@@ -25,6 +29,9 @@ const styles = css`
     margin-bottom: 6px;
   }
 `
+
+/** 絞り込み欄に最初から表示するタグの数（記事数の多い順）。残りは折りたたむ */
+const POPULAR_TAGS = 24
 
 export const paginate = <T,>(
   items: T[],
@@ -95,9 +102,12 @@ export const ArticlesIndex = ({
           />
         </div>
         <div>
-          <p className="t-filters__label">タグで絞り込む</p>
-          <ChipList
+          <p className="t-filters__label">よく使われるタグで絞り込む</p>
+          <CollapsibleChipList
             label="タグ"
+            visible={POPULAR_TAGS}
+            moreLabel="すべてのタグを五十音順で表示"
+            sortHidden={(a, b) => a.label.localeCompare(b.label, "ja")}
             items={getTags().map((t) => ({
               href: paths.tag(t.name),
               label: `#${t.name}`,

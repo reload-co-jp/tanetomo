@@ -9,11 +9,7 @@ import { ChipList, Section, TileList } from "@/components/common/PageParts"
 import { Hero } from "@/components/home/Hero"
 import { PopularList } from "@/components/home/PopularList"
 import { JsonLd } from "@/components/seo/JsonLd"
-import {
-  classifications,
-  mythologyKinds,
-  workTypes,
-} from "@/lib/content/schema"
+import { classifications, mythologyKinds } from "@/lib/content/schema"
 import {
   getArticles,
   getCharacters,
@@ -31,14 +27,16 @@ import {
 import { buildMetadata, organizationJsonLd, websiteJsonLd } from "@/lib/seo"
 import { characterTile } from "@/lib/characterTile"
 import { paths } from "@/lib/site"
+import { genreAnchor, groupByWorkType } from "@/lib/workGenre"
 import { css, Style } from "@/lib/styles/css"
 import { winCss } from "@/lib/styles/global"
 import { bp, color, font } from "@/lib/styles/theme"
 
 export const metadata = buildMetadata({ path: "/" })
 
-/** トップページに掲載する作品・人物の数 */
-const HOME_WORKS = 12
+/** トップページに掲載する作品（ジャンルごと）・原典（区分ごと）・人物の数。残りは一覧ページへ誘導する */
+const HOME_WORKS_PER_GENRE = 6
+const HOME_SOURCES_PER_KIND = 10
 const HOME_FIGURES = 24
 
 const styles = css`
@@ -63,6 +61,9 @@ const styles = css`
   .t-sources {
     display: grid;
     gap: 18px;
+  }
+  .t-sources__note {
+    margin-top: 16px;
   }
   @media ${bp.md} {
     .t-sources__group {
@@ -157,12 +158,15 @@ const Page = () => {
     .sort((a, b) => b.count - a.count)
     .map(({ f }) => f)
   const figures = allFigures.slice(0, HOME_FIGURES)
+  // 作品はジャンルごとに、キャラクターの多い順で一部だけを掲載する
   const allWorks = getWorks()
-  const works = allWorks
-    .map((w) => ({ w, count: getCharactersForWork(w).length }))
-    .sort((a, b) => b.count - a.count)
-    .slice(0, HOME_WORKS)
-    .map(({ w }) => w)
+  const workGroups = groupByWorkType(
+    allWorks
+      .map((w) => ({ w, count: getCharactersForWork(w).length }))
+      .filter(({ count }) => count > 0)
+      .sort((a, b) => b.count - a.count),
+    ({ w }) => w
+  )
   const characters = getCharacters()
   const mythologies = getMythologies().filter((m) => !m.comingSoon)
   const sourceGroups = (
@@ -170,7 +174,10 @@ const Page = () => {
   )
     .map((kind) => ({
       kind,
-      items: mythologies.filter((m) => m.kind === kind),
+      items: mythologies
+        .filter((m) => m.kind === kind)
+        .map((m) => ({ m, count: getArticlesForMythology(m).length }))
+        .sort((a, b) => b.count - a.count),
     }))
     .filter((g) => g.items.length > 0)
 
@@ -197,24 +204,51 @@ const Page = () => {
         ) : (
           <p className="t-empty">キャラクターの元ネタ解説は準備中です。</p>
         )}
-        {works.length > 0 && (
-          <div style={{ marginTop: 20 }}>
-            <p className="t-meta" style={{ marginBottom: 8 }}>
-              作品から探す ／{" "}
-              <Link href={paths.works()}>
-                すべての作品（{allWorks.length}件）→
-              </Link>{" "}
-              ／ <Link href={paths.origins()}>神話から逆引きする →</Link>
-            </p>
-            <ChipList
-              items={works.map((w) => ({
-                href: paths.work(w.slug),
-                label: `『${w.title}』`,
-                sub: workTypes[w.type],
-              }))}
-            />
-          </div>
-        )}
+      </Section>
+
+      <Section
+        title="作品から探す"
+        mascot="ferret-curious"
+        en="Works"
+        id="works"
+        more={{
+          href: paths.works(),
+          label: `すべての作品（${allWorks.length}件）`,
+        }}
+      >
+        <div className="t-sources">
+          {workGroups.map((group) => (
+            <div key={group.type} className="t-sources__group">
+              <p className="t-sources__kind">{group.label}</p>
+              <ChipList
+                label={`${group.label}の作品`}
+                items={[
+                  ...group.items
+                    .slice(0, HOME_WORKS_PER_GENRE)
+                    .map(({ w, count }) => ({
+                      href: paths.work(w.slug),
+                      label: `『${w.title}』`,
+                      sub: `${count}`,
+                    })),
+                  ...(group.items.length > HOME_WORKS_PER_GENRE
+                    ? [
+                        {
+                          href: `${paths.works()}${genreAnchor(group.type)}`,
+                          label: `ほか${group.items.length - HOME_WORKS_PER_GENRE}作品`,
+                          more: true,
+                        },
+                      ]
+                    : []),
+                ]}
+              />
+            </div>
+          ))}
+        </div>
+        <p className="t-meta t-sources__note">
+          <Link href={paths.origins()}>
+            神話・伝承からキャラクターを逆引きする →
+          </Link>
+        </p>
       </Section>
 
       <div className="t-home-grid">
@@ -265,14 +299,24 @@ const Page = () => {
               <p className="t-sources__kind">{mythologyKinds[group.kind]}</p>
               <ChipList
                 label={mythologyKinds[group.kind]}
-                items={group.items.map((m) => {
-                  const count = getArticlesForMythology(m).length
-                  return {
-                    href: paths.mythology(m.slug),
-                    label: m.name,
-                    sub: count > 0 ? `${count}件` : undefined,
-                  }
-                })}
+                items={[
+                  ...group.items
+                    .slice(0, HOME_SOURCES_PER_KIND)
+                    .map(({ m, count }) => ({
+                      href: paths.mythology(m.slug),
+                      label: m.name,
+                      sub: count > 0 ? `${count}件` : undefined,
+                    })),
+                  ...(group.items.length > HOME_SOURCES_PER_KIND
+                    ? [
+                        {
+                          href: `${paths.mythologies()}#kind-${group.kind}-title`,
+                          label: `ほか${group.items.length - HOME_SOURCES_PER_KIND}件`,
+                          more: true,
+                        },
+                      ]
+                    : []),
+                ]}
               />
             </div>
           ))}
