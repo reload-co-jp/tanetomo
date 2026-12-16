@@ -180,8 +180,8 @@ const styles = css`
     .join("")}
 `
 
-/** 記事内広告を挟む h2 の順番（1始まり）。冒頭を避け、2番目・4番目の大見出しの直前に入れる */
-const IN_ARTICLE_AD_BEFORE_H2 = new Set([2, 4])
+/** 記事内広告を挟む h2 の間隔。冒頭を避け、2番目・4番目・6番目…と偶数番目の大見出しの直前に入れる */
+const IN_ARTICLE_AD_EVERY_H2 = 2
 
 /** 記事内広告を直前に挟むブロックの index 集合 */
 const inArticleAdPositions = (blocks: Block[]) => {
@@ -190,7 +190,7 @@ const inArticleAdPositions = (blocks: Block[]) => {
   blocks.forEach((block, i) => {
     if (block.type === "heading" && block.level === 2) {
       h2Count += 1
-      if (IN_ARTICLE_AD_BEFORE_H2.has(h2Count)) positions.add(i)
+      if (h2Count % IN_ARTICLE_AD_EVERY_H2 === 0) positions.add(i)
     }
   })
   return positions
