@@ -10,7 +10,13 @@
     "claimIds": ["sb-moriarty-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジム・モリアーティは、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、立場・役割「犯罪界のナポレオン」、エピソード「ライヘンバッハの滝」。",
+    "claimIds": [
+      "sb-moriarty-work",
+      "sb-moriarty-myth-napoleon",
+      "sb-moriarty-myth-reichenbach"
+    ]
   },
   "motifs": [
     {

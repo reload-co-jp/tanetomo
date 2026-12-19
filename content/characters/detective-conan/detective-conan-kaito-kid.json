@@ -10,7 +10,9 @@
     "claimIds": ["dc-kid-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "怪盗キッドは、アルセーヌ・ルパンをモデルにした作品独自のキャラクターで、おもに称号・肩書きの面で元ネタを踏まえている。ほかに、立場・役割「名探偵との対決」も取り入れられている。",
+    "claimIds": ["dc-kid-work", "dc-kid-myth-lupin", "dc-kid-myth-holmes"]
   },
   "motifs": [
     {

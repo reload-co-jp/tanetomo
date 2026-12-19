@@ -10,7 +10,13 @@
     "claimIds": ["dh-pegasus-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ペガサスは、ギリシャ神話のペガサス本人として登場する。作品に取り入れられているのは、名前「ペガサス（天馬）」。",
+    "claimIds": [
+      "dh-pegasus-work",
+      "dh-pegasus-myth-birth",
+      "dh-pegasus-myth-zeus"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の天馬ペガサス（ペガソス）に由来する。",

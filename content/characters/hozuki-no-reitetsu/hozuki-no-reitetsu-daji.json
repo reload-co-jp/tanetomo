@@ -10,7 +10,14 @@
     "claimIds": ["hzk-dj-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "妲己は、中国神話の妲己本人として登場する。作品に取り入れられているのは、名前「殷の紂王の妃・妲己」、外見「九尾の狐」。",
+    "claimIds": [
+      "hzk-dj-work-zhou",
+      "hzk-dj-myth-fox",
+      "hzk-dj-work",
+      "hzk-dj-myth-nine"
+    ]
   },
   "nameOrigin": {
     "text": "殷の紂王を惑わしたとされる妃・妲己から。本作でも「紂王ほどの男性はいない」と語る。",

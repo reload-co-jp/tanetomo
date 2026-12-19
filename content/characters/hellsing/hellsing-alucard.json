@@ -10,7 +10,14 @@
     "claimIds": ["hs-alucard-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アーカードは、『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。作品に取り入れられているのは、名前「ドラキュラ伯爵」、能力「鏡に映らない吸血鬼」、立場・役割「ヴァン・ヘルシング」。",
+    "claimIds": [
+      "hs-alucard-work",
+      "hs-alucard-myth-voivode",
+      "hs-alucard-myth-mirror",
+      "hs-alucard-myth-vh"
+    ]
   },
   "motifs": [
     {

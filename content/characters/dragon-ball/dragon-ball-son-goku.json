@@ -10,7 +10,17 @@
     "claimIds": ["db-goku-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "孫悟空は、『西遊記』の孫悟空をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、武器・道具「如意金箍棒」、能力「觔斗雲」も取り入れられている。",
+    "claimIds": [
+      "db-goku-work-name",
+      "db-goku-work-tail",
+      "db-goku-myth-name",
+      "db-goku-work-staff",
+      "db-goku-myth-staff",
+      "db-goku-work-cloud",
+      "db-goku-myth-cloud"
+    ]
   },
   "nameOrigin": {
     "text": "名前の由来は、中国の伝奇小説『西遊記』の孫悟空。",

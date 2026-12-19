@@ -11,7 +11,9 @@
     "claimIds": ["laputa-laputa-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "設定「ラピュタ」は、空飛ぶ島ラピュータの名前を借りた作品独自の設定。",
+    "claimIds": ["laputa-laputa-work", "laputa-laputa-myth"]
   },
   "nameOrigin": {
     "text": "「ラピュタ」の名は、スウィフトの『ガリヴァー旅行記』に登場する空飛ぶ島の王国から採られた。",

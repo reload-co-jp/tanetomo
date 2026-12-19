@@ -10,7 +10,14 @@
     "claimIds": ["rome-cs-work", "rome-cs-work-character"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ユリウス・カエサルは、史実のユリウス・カエサル本人として登場する。作品に取り入れられているのは、エピソード「内戦の始まり」、性格「敵への寛容」。",
+    "claimIds": [
+      "rome-cs-work",
+      "rome-cs-myth-rubicon",
+      "rome-cs-work-character",
+      "rome-cs-myth-clemency"
+    ]
   },
   "nameOrigin": {
     "text": "共和政ローマの将軍・政治家ガイウス・ユリウス・カエサルそのもの。",

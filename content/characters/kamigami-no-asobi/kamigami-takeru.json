@@ -10,7 +10,14 @@
     "claimIds": ["kami-takeru-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "戸塚尊は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、名前「須佐之男命」、性格「荒ぶる神」。",
+    "claimIds": [
+      "kami-takeru-work",
+      "kami-takeru-name",
+      "kami-takeru-myth-orochi",
+      "kami-takeru-myth-rampage"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,14 @@
     "claimIds": ["jjk-sukuna-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "両面宿儺は、日本神話の両面宿儺本人として登場する。作品に取り入れられているのは、外見「二つの顔、四本の腕」、立場・役割「朝廷に従わぬ者」。",
+    "claimIds": [
+      "jjk-sukuna-work-form",
+      "jjk-sukuna-myth",
+      "jjk-sukuna-work",
+      "jjk-sukuna-myth-defeat"
+    ]
   },
   "nameOrigin": {
     "text": "名前と姿は、『日本書紀』に記された飛騨の人物・宿儺に由来する。",

@@ -10,7 +10,9 @@
     "claimIds": ["rgnf-la-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "ラウリッツ・セイエルは、北欧神話のロキの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「巨人の血を引くいたずら者」。",
+    "claimIds": ["rgnf-la-work", "rgnf-la-myth-origin"]
   },
   "motifs": [
     {

@@ -10,7 +10,9 @@
     "claimIds": ["op-warcury-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "トップマン・ウォーキュリー聖は、封豨を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["op-warcury-work", "op-warcury-myth"]
   },
   "motifs": [
     {

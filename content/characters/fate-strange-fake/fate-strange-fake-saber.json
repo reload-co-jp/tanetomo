@@ -11,7 +11,15 @@
     "claimIds": ["fsf-saber-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "セイバーは、史実のリチャード1世本人として登場する。作品に取り入れられているのは、立場・役割「リチャード1世（獅子心王）」、武器・道具「アーサー王の剣（カリブルヌス／エクスカリバー）」。",
+    "claimIds": [
+      "fsf-saber-work",
+      "fsf-saber-hist",
+      "fsf-saber-hist-death",
+      "fsf-saber-work-np",
+      "fsf-saber-hist-caliburn"
+    ]
   },
   "motifs": [
     {

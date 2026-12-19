@@ -10,7 +10,9 @@
     "claimIds": ["amg-mn-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ミスター・ナンシーは、アカンの民話のアナンシ本人として登場する。作品に取り入れられているのは、名前「アナンシ」。",
+    "claimIds": ["amg-mn-work", "amg-mn-myth-stories"]
   },
   "motifs": [
     {

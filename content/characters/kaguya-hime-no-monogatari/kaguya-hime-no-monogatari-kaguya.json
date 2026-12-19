@@ -10,7 +10,20 @@
     "claimIds": ["kgy-kg-work", "kgy-kg-work-moon"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "かぐや姫は、日本の伝説のかぐや姫本人として登場する。作品に取り入れられているのは、名前「なよ竹のかぐや姫」、外見「竹から生まれ、すぐに育つ」、エピソード「五人の公達の求婚」、エピソード「御門の前で消える」。",
+    "claimIds": [
+      "kgy-kg-work-name",
+      "kgy-kg-work",
+      "kgy-kg-myth-name",
+      "kgy-kg-myth-birth",
+      "kgy-kg-work-suitors",
+      "kgy-kg-myth-suitors",
+      "kgy-kg-work-mikado",
+      "kgy-kg-myth-mikado",
+      "kgy-kg-work-moon",
+      "kgy-kg-myth-moon"
+    ]
   },
   "nameOrigin": {
     "text": "『竹取物語』のかぐや姫そのもの。原作と同じく斎部秋田が「なよたけのかぐや姫」と名づける。",

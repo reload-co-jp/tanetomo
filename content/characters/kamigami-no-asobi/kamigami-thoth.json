@@ -10,7 +10,13 @@
     "claimIds": ["kami-thoth-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "トト・カドゥケウスは、エジプト神話のトト本人として登場する。作品に取り入れられているのは、名前「知恵の神トト」、名前「カドゥケウス」。",
+    "claimIds": [
+      "kami-thoth-work",
+      "kami-thoth-myth-scribe",
+      "kami-thoth-myth-hermes"
+    ]
   },
   "motifs": [
     {

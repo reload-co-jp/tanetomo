@@ -11,7 +11,9 @@
     "claimIds": ["lb-pisces-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "ピスケスは、魚座の由来とされる神話の魚をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["lb-pisces-work", "lb-pisces-myth"]
   },
   "originNoun": "神話",
   "motifs": [

@@ -12,7 +12,9 @@
     "claimIds": ["fsf-gil-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ギルガメッシュは、メソポタミア神話のギルガメシュ本人として登場する。作品に取り入れられているのは、名前「ウルクの王」、立場・役割「エルキドゥとの友情」。",
+    "claimIds": ["fsf-gil-work", "fsf-gil-myth-king", "fsf-gil-myth-friend"]
   },
   "motifs": [
     {

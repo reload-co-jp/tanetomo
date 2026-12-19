@@ -11,7 +11,15 @@
     "claimIds": ["hs-alex-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アレクサンドロスは、史実のアレクサンドロス大王本人として登場する。作品に取り入れられているのは、外見「蛇の神の子」、名前「ヘファイスティオン」、エピソード「愛馬ブケファラス」。",
+    "claimIds": [
+      "hs-alex-work",
+      "hs-alex-olympias",
+      "hs-alex-myth-serpent",
+      "hs-alex-myth-hephaestion",
+      "hs-alex-myth-bucephalas"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,19 @@
     "claimIds": ["okm-am-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アマテラスは、日本神話の天照大御神本人として登場する。作品に取り入れられているのは、名前「天照大神（太陽神）」、能力「太陽を呼ぶ力（光明）」、武器・道具「三種の神器（鏡・勾玉・剣）」、エピソード「ヤマタノオロチとの戦い」。",
+    "claimIds": [
+      "okm-am-work-name",
+      "okm-am-myth-birth",
+      "okm-am-work-sun",
+      "okm-am-myth-iwato",
+      "okm-am-work-weapons",
+      "okm-am-myth-sword",
+      "okm-am-work",
+      "okm-am-work-orochi",
+      "okm-am-myth-orochi"
+    ]
   },
   "nameOrigin": {
     "text": "名前は太陽神・天照大神から。タイトルの「大神」は、天照大神であることと狼であることを掛けている。",

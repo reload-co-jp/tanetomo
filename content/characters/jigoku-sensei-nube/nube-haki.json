@@ -12,7 +12,9 @@
     "claimIds": ["nb-haki-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "覇鬼は、民間伝承の赤鬼・青鬼を外見のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["nb-haki-work", "nb-haki-myth"]
   },
   "motifs": [
     {

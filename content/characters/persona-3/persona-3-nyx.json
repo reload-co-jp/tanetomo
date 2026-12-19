@@ -10,7 +10,9 @@
     "claimIds": ["p3-nyx-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "ニュクスは、ギリシャ神話の夜の女神ニュクスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["p3-nyx-work", "p3-nyx-myth"]
   },
   "motifs": [
     {

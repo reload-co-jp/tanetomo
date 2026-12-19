@@ -10,7 +10,20 @@
     "claimIds": ["okm-su-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "スサノオは、日本神話のスサノオの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、名前「須佐之男命」、性格「命じられた務めを果たさない」、エピソード「ヤマタノオロチ退治とクシナダ」、武器・道具「木刀から霊剣へ」。",
+    "claimIds": [
+      "okm-su-work",
+      "okm-su-myth-birth",
+      "okm-su-work-lazy",
+      "okm-su-myth-weep",
+      "okm-su-work-kushinada",
+      "okm-su-myth-orochi",
+      "okm-su-work-sword",
+      "okm-su-myth-sword",
+      "okm-su-work-brother",
+      "okm-su-myth-brother"
+    ]
   },
   "nameOrigin": {
     "text": "名前はヤマタノオロチを退治した須佐之男命から。作中ではオロチを封じた英雄イザナギの子孫とされる。",

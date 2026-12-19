@@ -10,7 +10,9 @@
     "claimIds": ["nue-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "鵺は、日本の伝説の鵺本人として登場する。作品に取り入れられているのは、名前「鵺」。",
+    "claimIds": ["nue-work", "nue-myth-yorimasa"]
   },
   "motifs": [
     {

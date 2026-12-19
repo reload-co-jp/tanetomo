@@ -11,7 +11,17 @@
     "claimIds": ["op-marigold-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "ボア・マリーゴールドは、ゴルゴン三姉妹を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、外見「蛇の姿」、エピソード「天竜人の奴隷」も取り入れられている。",
+    "claimIds": [
+      "op-marigold-work",
+      "op-marigold-work-origin",
+      "op-marigold-myth",
+      "op-marigold-myth-mortal",
+      "op-marigold-myth-stone",
+      "op-marigold-work-slave",
+      "op-marigold-myth-punish"
+    ]
   },
   "nameOrigin": {
     "text": "「ゴルゴン三姉妹」という呼び名は、ギリシャ神話のゴルゴン（ステンノ・エウリュアレ・メデューサ）にもとづく。",

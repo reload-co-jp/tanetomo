@@ -10,7 +10,13 @@
     "claimIds": ["mp-william-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ウィリアム・ジェームズ・モリアーティは、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、名前「犯罪界のナポレオン」、設定・世界観「数学者」。",
+    "claimIds": [
+      "mp-william-work",
+      "mp-william-myth-napoleon",
+      "mp-william-myth-math"
+    ]
   },
   "motifs": [
     {

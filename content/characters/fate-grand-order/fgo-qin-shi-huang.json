@@ -11,7 +11,9 @@
     "claimIds": ["fgo-qsh-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "始皇帝は、史実の始皇帝本人として登場する。作品に取り入れられているのは、称号・肩書き「中国最初の皇帝」、立場・役割「項羽との関係」。",
+    "claimIds": ["fgo-qsh-work", "fgo-qsh-myth-title", "fgo-qsh-myth-xiangyu"]
   },
   "motifs": [
     {

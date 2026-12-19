@@ -10,7 +10,13 @@
     "claimIds": ["romehbo-cl-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "クレオパトラは、史実のクレオパトラ本人として登場する。作品に取り入れられているのは、エピソード「カエサルとの出会い」、エピソード「アントニウスとの結びつき」。",
+    "claimIds": [
+      "romehbo-cl-work",
+      "romehbo-cl-myth-carpet",
+      "romehbo-cl-myth-barge"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,9 @@
     "claimIds": ["aib-chishiya-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "チシヤは、『不思議の国のアリス』のチェシャ猫を性格のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["aib-chishiya-work", "aib-chishiya-myth"]
   },
   "nameOrigin": {
     "text": "本名は苣屋駿太郎（ちしや しゅんたろう）。原作のチェシャ猫にちなむ名前と考えられる。",

@@ -10,7 +10,14 @@
     "claimIds": ["ifr-ty-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "テュポンは、ギリシャ神話のテュポン本人として登場する。作品に取り入れられているのは、エピソード「ゼウスとの戦い」、外見「神々をおびやかす怪物」。",
+    "claimIds": [
+      "ifr-ty-work",
+      "ifr-ty-myth-defeat",
+      "ifr-ty-work-heroes",
+      "ifr-ty-myth-birth"
+    ]
   },
   "motifs": [
     {

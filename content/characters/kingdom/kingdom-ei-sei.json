@@ -10,7 +10,13 @@
     "claimIds": ["kd-eisei-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "嬴政は、史実の始皇帝本人として登場する。作品に取り入れられているのは、名前「秦王政（始皇帝）」、エピソード「成蟜の反乱」。",
+    "claimIds": [
+      "kd-eisei-work",
+      "kd-eisei-myth-emperor",
+      "kd-eisei-myth-chengjiao"
+    ]
   },
   "motifs": [
     {

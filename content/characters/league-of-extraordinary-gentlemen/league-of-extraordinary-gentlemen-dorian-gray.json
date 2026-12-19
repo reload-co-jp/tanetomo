@@ -10,7 +10,9 @@
     "claimIds": ["lxg-dg-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ドリアン・グレイは、『ドリアン・グレイの肖像』のドリアン・グレイ本人として登場する。作品に取り入れられているのは、能力「呪われた肖像画」。",
+    "claimIds": ["lxg-dg-work", "lxg-dg-myth-wish", "lxg-dg-myth-end"]
   },
   "motifs": [
     {

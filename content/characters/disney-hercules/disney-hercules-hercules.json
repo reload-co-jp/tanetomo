@@ -10,7 +10,17 @@
     "claimIds": ["dh-hercules-work", "dh-hercules-work-potion"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（ゼウスの子）」、エピソード「人間から神へ」。",
+    "claimIds": [
+      "dh-hercules-work",
+      "dh-hercules-work-mother",
+      "dh-hercules-myth-birth",
+      "dh-hercules-myth-snakes",
+      "dh-hercules-work-hero",
+      "dh-hercules-myth-labors",
+      "dh-hercules-myth-ascend"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の英雄ヘラクレスそのもの。",

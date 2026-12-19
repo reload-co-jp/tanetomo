@@ -10,7 +10,13 @@
     "claimIds": ["dm-ottar-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "オッタルは、北欧神話のオッタル本人として登場する。作品に取り入れられているのは、名前「フレイヤの信奉者オッタル」、エピソード「フレイヤの加護」。",
+    "claimIds": [
+      "dm-ottar-work",
+      "dm-ottar-myth-altar",
+      "dm-ottar-myth-lineage"
+    ]
   },
   "motifs": [
     {

@@ -12,7 +12,13 @@
     "claimIds": ["yb-kaguya-work", "yb-kaguya-s2"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "かぐやは、日本の伝説のかぐや姫本人として登場する。作品に取り入れられているのは、名前「かぐや姫（竹取物語）」、エピソード「かぐや姫の難題」。",
+    "claimIds": [
+      "yb-kaguya-work",
+      "yb-kaguya-myth-treasures",
+      "yb-kaguya-myth-moon"
+    ]
   },
   "motifs": [
     {

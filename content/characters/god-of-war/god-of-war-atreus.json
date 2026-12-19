@@ -10,7 +10,9 @@
     "claimIds": ["gow-atreus-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アトレウスは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、名前「ロキ」。",
+    "claimIds": ["gow-atreus-work-loki", "gow-atreus-myth"]
   },
   "motifs": [
     {

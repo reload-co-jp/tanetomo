@@ -9,7 +9,15 @@
     "claimIds": ["kaos-pr-work", "kaos-pr-work-plan"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、エピソード「鎖につながれたティタン」、性格「ゼウスと知恵比べをする者」。",
+    "claimIds": [
+      "kaos-pr-work",
+      "kaos-pr-work-freed",
+      "kaos-pr2-myth-chain",
+      "kaos-pr-work-plan",
+      "kaos-pr-myth-trick"
+    ]
   },
   "motifs": [
     {

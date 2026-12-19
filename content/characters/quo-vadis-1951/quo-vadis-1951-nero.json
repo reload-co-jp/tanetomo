@@ -10,7 +10,9 @@
     "claimIds": ["qv51-nr-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ネロは、史実のネロ本人として登場する。作品に取り入れられているのは、エピソード「ローマ大火とキリスト教徒迫害」、性格「歌う皇帝」。",
+    "claimIds": ["qv51-nr-work", "qv51-nr-myth-fire", "qv51-nr-myth-stage"]
   },
   "nameOrigin": {
     "text": "ローマ帝国第5代皇帝ネロそのもの。",

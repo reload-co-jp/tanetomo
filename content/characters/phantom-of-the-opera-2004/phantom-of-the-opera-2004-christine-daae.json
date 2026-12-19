@@ -10,7 +10,9 @@
     "claimIds": ["po04-cd-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "クリスティーヌ・ダーエは、『オペラ座の怪人』のクリスティーヌ・ダーエ本人として登場する。作品に取り入れられているのは、エピソード「音楽の天使」。",
+    "claimIds": ["po04-cd-work", "po04-cd-myth-angel"]
   },
   "motifs": [
     {

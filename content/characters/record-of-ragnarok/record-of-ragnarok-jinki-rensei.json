@@ -11,7 +11,9 @@
     "claimIds": ["ror-vol-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "設定「神器錬成」は、北欧神話の戦乙女（ワルキューレ）を設定・世界観のモチーフとして取り入れた作品独自の設定。",
+    "claimIds": ["ror-vol-work", "ror-vol-myth"]
   },
   "motifs": [
     {

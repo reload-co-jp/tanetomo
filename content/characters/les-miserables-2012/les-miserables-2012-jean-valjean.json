@@ -10,7 +10,14 @@
     "claimIds": ["lm12-jv-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジャン・バルジャンは、『レ・ミゼラブル』のジャン・ヴァルジャン本人として登場する。作品に取り入れられているのは、エピソード「銀の食器と司教」、エピソード「ジャベールを逃がす」。",
+    "claimIds": [
+      "lm12-jv-work",
+      "lm12-jv-myth-bishop",
+      "lm12-jv-work-javert",
+      "lm12-jv-myth-javert"
+    ]
   },
   "motifs": [
     {

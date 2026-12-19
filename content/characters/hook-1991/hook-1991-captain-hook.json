@@ -10,7 +10,14 @@
     "claimIds": ["hk91-ch-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "フック船長は、『ピーター・パン』のフック船長本人として登場する。作品に取り入れられているのは、エピソード「ワニとの因縁」、筋立て・展開「宿敵ピーター・パン」。",
+    "claimIds": [
+      "hk91-ch-work-end",
+      "hk91-ch-myth-croc",
+      "hk91-ch-work",
+      "hk91-ch-myth-end"
+    ]
   },
   "motifs": [
     {

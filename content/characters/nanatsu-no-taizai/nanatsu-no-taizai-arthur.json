@@ -10,7 +10,9 @@
     "claimIds": ["nnt-ar-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アーサー・ペンドラゴンは、アーサー王伝説のアーサー王本人として登場する。作品に取り入れられているのは、武器・道具「岩から抜いた剣」、立場・役割「マーリンとの絆」。",
+    "claimIds": ["nnt-ar-work", "nnt-ar-myth-sword", "nnt-ar-work-merlin"]
   },
   "motifs": [
     {

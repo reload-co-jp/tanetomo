@@ -12,7 +12,15 @@
     "claimIds": ["yb-yaiba-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "鉄刃は、日本神話のスサノオの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「スサノオの血筋」、武器・道具「草那芸之大刀（草薙剣）」、武器・道具「雷神」。",
+    "claimIds": [
+      "yb-yaiba-work",
+      "yb-yaiba-myth-sword",
+      "yb-yaiba-haoken",
+      "yb-yaiba-raijin-work",
+      "yb-yaiba-raijin"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,9 @@
     "claimIds": ["trk-ak-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "明智小五郎は、『江戸川乱歩の探偵小説』の明智小五郎本人として登場する。作品に取り入れられているのは、性格「無精な名探偵」、立場・役割「二十面相の宿敵」。",
+    "claimIds": ["trk-ak-work", "trk-ak-myth-dzaka", "trk-ak-myth-nijumenso"]
   },
   "motifs": [
     {

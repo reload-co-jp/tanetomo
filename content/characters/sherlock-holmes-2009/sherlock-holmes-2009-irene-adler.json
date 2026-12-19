@@ -10,7 +10,9 @@
     "claimIds": ["sh09-ia-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アイリーン・アドラーは、『シャーロック・ホームズ』のアイリーン・アドラー本人として登場する。作品に取り入れられているのは、立場・役割「ホームズの好敵手」。",
+    "claimIds": ["sh09-ia-work", "sh09-ia-myth-woman", "sh09-ia-myth-escape"]
   },
   "motifs": [
     {

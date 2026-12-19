@@ -10,7 +10,9 @@
     "claimIds": ["h2-heracles-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、立場・役割「怪物退治の英雄」。",
+    "claimIds": ["h2-heracles-work", "h2-heracles-myth-lion"]
   },
   "motifs": [
     {

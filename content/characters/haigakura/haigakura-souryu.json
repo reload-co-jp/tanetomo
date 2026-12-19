@@ -10,7 +10,9 @@
     "claimIds": ["hg-sr-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "相柳は、中国神話の相柳本人として登場する。作品に取り入れられているのは、名前「相柳」。",
+    "claimIds": ["hg-sr-work", "hg-sr-myth"]
   },
   "motifs": [
     {

@@ -10,7 +10,19 @@
     "claimIds": ["fz-ri-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ライダーは、史実のアレクサンドロス大王本人として登場する。作品に取り入れられているのは、名前「アレクサンドロス大王（マケドニア王）」、武器・道具「ゴルディオンの結び目」、能力「ヘタイロイ（王の仲間たち）」、性格「『イリアス』の愛読者」。",
+    "claimIds": [
+      "fz-ri-work-wish",
+      "fz-ri-myth-bucephalas",
+      "fz-ri-work-chariot",
+      "fz-ri-myth-gordian",
+      "fz-ri-work-army",
+      "fz-ri-myth-companions",
+      "fz-ri-work-iliad",
+      "fz-ri-myth-iliad",
+      "fz-ri-myth-achilles"
+    ]
   },
   "nameOrigin": {
     "text": "真名はイスカンダル。紀元前4世紀に東方遠征で大帝国を築いたマケドニア王、アレクサンドロス大王のこと。",

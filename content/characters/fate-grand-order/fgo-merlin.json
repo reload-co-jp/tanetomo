@@ -10,7 +10,14 @@
     "claimIds": ["fgo-merlin-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "マーリンは、アーサー王伝説のマーリン本人として登場する。作品に取り入れられているのは、立場・役割「アーサー王の導き手」、エピソード「幽閉」。",
+    "claimIds": [
+      "fgo-merlin-work",
+      "fgo-merlin-myth-birth",
+      "fgo-merlin-work-tower",
+      "fgo-merlin-myth-nimue"
+    ]
   },
   "motifs": [
     {

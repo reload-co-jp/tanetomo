@@ -10,7 +10,9 @@
     "claimIds": ["jw-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "ジョン・ウィックは、バーバ・ヤガー（異名）の名前を借りた作品独自のキャラクター。",
+    "claimIds": ["jw-work-baba-yaga", "jw-myth-forest", "jw-myth-fence"]
   },
   "nameOrigin": {
     "text": "本名ではなく異名。かつて裏社会で「バーバ・ヤガー」と呼ばれて恐れられていた。バーバ・ヤガーはロシア民話の森の魔女の名である。",

@@ -10,7 +10,14 @@
     "claimIds": ["nt59-su-work", "nt59-su-work-orochi"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "須佐之男命は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、エピソード「八岐大蛇退治」、エピソード「天岩戸のきっかけ」。",
+    "claimIds": [
+      "nt59-su-work-orochi",
+      "nt59-su-myth-orochi",
+      "nt59-su-work",
+      "nt59-su-myth-weep"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,14 @@
     "claimIds": ["ss-saori-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "城戸沙織は、ギリシャ神話のアテナの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「アテナ（戦いの女神）」。",
+    "claimIds": [
+      "ss-saori-work",
+      "ss-saori-myth-aegis",
+      "ss-saori-myth-perseus",
+      "ss-saori-myth-bridle"
+    ]
   },
   "motifs": [
     {

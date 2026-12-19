@@ -10,7 +10,9 @@
     "claimIds": ["ge-tetsuro-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "星野鉄郎は、『銀河鉄道の夜』の銀河を走る鉄道を設定・世界観のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「旅の連れとの別れ」も取り入れられている。",
+    "claimIds": ["ge-tetsuro-work", "ge-tetsuro-work-origin", "ge-tetsuro-myth"]
   },
   "motifs": [
     {

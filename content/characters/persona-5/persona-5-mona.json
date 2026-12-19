@@ -12,7 +12,9 @@
     "claimIds": ["p5-mona-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "モナは、怪傑ゾロを能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、名前「ディエゴ」も取り入れられている。",
+    "claimIds": ["p5-mona-work", "p5-mona-myth"]
   },
   "motifs": [
     {

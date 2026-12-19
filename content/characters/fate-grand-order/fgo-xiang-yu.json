@@ -10,7 +10,13 @@
     "claimIds": ["fgo-xiangyu-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "項羽は、史実の項羽本人として登場する。作品に取り入れられているのは、名前「西楚の覇王」、エピソード「垓下の歌と虞美人」。",
+    "claimIds": [
+      "fgo-xiangyu-work",
+      "fgo-xiangyu-myth-hegemon",
+      "fgo-xiangyu-myth-gaixia"
+    ]
   },
   "motifs": [
     {

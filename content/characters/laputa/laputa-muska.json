@@ -10,7 +10,9 @@
     "claimIds": ["laputa-muska-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "ムスカは、空飛ぶ島ラピュータの名前を借りた作品独自のキャラクター。",
+    "claimIds": ["laputa-muska-work", "laputa-muska-myth"]
   },
   "motifs": [
     {

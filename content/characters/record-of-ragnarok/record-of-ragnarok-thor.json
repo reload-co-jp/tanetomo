@@ -10,7 +10,14 @@
     "claimIds": ["ror-thor-work", "ror-thor-work-round"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "トールは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「トール（最強の神）」、武器・道具「ミョルニルと鉄の手袋」。",
+    "claimIds": [
+      "ror-thor-work",
+      "ror-thor-myth-strong",
+      "ror-thor-work-weapon",
+      "ror-thor-myth-treasures"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の雷神トールそのもの。",

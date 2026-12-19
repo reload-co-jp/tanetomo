@@ -10,7 +10,13 @@
     "claimIds": ["fapo-vlad-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "黒のランサーは、『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。作品に取り入れられているのは、能力「吸血鬼ドラキュラ」。",
+    "claimIds": [
+      "fapo-vlad-work-legend",
+      "fapo-vlad-myth-mirror",
+      "fapo-vlad-myth-turk"
+    ]
   },
   "motifs": [
     {

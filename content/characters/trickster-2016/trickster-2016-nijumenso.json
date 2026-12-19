@@ -10,7 +10,9 @@
     "claimIds": ["trk-nj-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "怪人二十面相は、『江戸川乱歩の探偵小説』の怪人二十面相本人として登場する。作品に取り入れられているのは、能力「変装の達人」、性格「人を殺さない」。",
+    "claimIds": ["trk-nj-work", "trk-nj-myth-faces", "trk-nj-myth-blood"]
   },
   "motifs": [
     {

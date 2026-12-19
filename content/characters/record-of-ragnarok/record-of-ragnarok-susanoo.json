@@ -10,7 +10,13 @@
     "claimIds": ["ror-susanoo-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "須佐之男命は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、名前「建速須佐之男命」、武器・道具「十拳剣」。",
+    "claimIds": [
+      "ror-susanoo-work",
+      "ror-susanoo-myth-birth",
+      "ror-susanoo-myth-orochi"
+    ]
   },
   "motifs": [
     {

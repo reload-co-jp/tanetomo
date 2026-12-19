@@ -10,7 +10,14 @@
     "claimIds": ["frozen-elsa-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "エルサは、アンデルセンの『雪の女王』をモデルにした作品独自のキャラクターで、おもに能力の面で元ネタを踏まえている。ほかに、エピソード「凍った心を溶かす愛」も取り入れられている。",
+    "claimIds": [
+      "frozen-elsa-work-castle",
+      "frozen-elsa-myth-queen",
+      "frozen-elsa-work-love",
+      "frozen-elsa-myth-tears"
+    ]
   },
   "motifs": [
     {

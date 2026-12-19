@@ -10,7 +10,9 @@
     "claimIds": ["smt5-tiamat-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ティアマトは、メソポタミア神話のティアマト本人として登場する。作品に取り入れられているのは、立場・役割「ティアマト」。",
+    "claimIds": ["smt5-tiamat-work", "smt5-tiamat-myth"]
   },
   "motifs": [
     {

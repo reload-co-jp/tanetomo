@@ -10,7 +10,9 @@
     "claimIds": ["lupin-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "ルパン三世は、『アルセーヌ・ルパン』のアルセーヌ・ルパンの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、名前「アルセーヌ・ルパン」、能力「変装の名人」。",
+    "claimIds": ["lupin-work", "lupin-myth-arrest", "lupin-myth-cagliostro"]
   },
   "motifs": [
     {

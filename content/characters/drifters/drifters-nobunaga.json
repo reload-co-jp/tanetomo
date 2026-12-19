@@ -10,7 +10,14 @@
     "claimIds": ["dft-on-work", "dft-on-work-king"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "織田信長は、史実の織田信長本人として登場する。作品に取り入れられているのは、エピソード「本能寺の変」、性格「人生五十年」。",
+    "claimIds": [
+      "dft-on-work",
+      "dft-on-myth-honnoji",
+      "dft-on-work-king",
+      "dft-on-myth-atsumori"
+    ]
   },
   "nameOrigin": {
     "text": "戦国大名・織田信長そのもの。",

@@ -10,7 +10,14 @@
     "claimIds": ["tm11-ml-work", "tm11-ml-work-richelieu"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ミレディ・ド・ウィンターは、『三銃士』のミレディ本人として登場する。作品に取り入れられているのは、立場・役割「三銃士を裏切る悪女」、エピソード「リシュリューの手先」。",
+    "claimIds": [
+      "tm11-ml-work",
+      "tm11-ml-myth-athos",
+      "tm11-ml-work-richelieu",
+      "tm11-ml-myth-brand"
+    ]
   },
   "nameOrigin": {
     "text": "アレクサンドル・デュマ『三銃士』の悪女ミレディから。",

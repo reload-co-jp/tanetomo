@@ -10,7 +10,14 @@
     "claimIds": ["ror-le-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "レオニダスは、史実のレオニダス本人として登場する。作品に取り入れられているのは、名前「レオニダス（スパルタ王）」、エピソード「カルネイア祭と出陣」、エピソード「アポロンの神託」。",
+    "claimIds": [
+      "ror-le-work-past",
+      "ror-le-myth-300",
+      "ror-le-myth-carneia",
+      "ror-le-myth-oracle"
+    ]
   },
   "nameOrigin": {
     "text": "名前は、テルモピュライの戦いで戦死したスパルタ王レオニダスそのもの。",

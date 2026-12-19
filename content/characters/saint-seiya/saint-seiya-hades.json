@@ -10,7 +10,9 @@
     "claimIds": ["ss-hades-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ハーデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」。",
+    "claimIds": ["ss-hades-work", "ss-hades-myth-pitiless", "ss-hades-myth-lot"]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデス（ハーデース）の名を用いている。",

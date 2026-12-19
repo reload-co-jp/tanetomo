@@ -10,7 +10,14 @@
     "claimIds": ["ss-seiya-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "星矢は、ペガサス（天馬）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "ss-seiya-work-pegasus",
+      "ss-seiya-myth-birth",
+      "ss-seiya-myth-bellerophon",
+      "ss-seiya-myth-zeus"
+    ]
   },
   "motifs": [
     {

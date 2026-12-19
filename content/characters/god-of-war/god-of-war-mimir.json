@@ -10,7 +10,9 @@
     "claimIds": ["gow-mimir-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ミーミルは、北欧神話のミーミル本人として登場する。作品に取り入れられているのは、設定・世界観「ミーミルの首」。",
+    "claimIds": ["gow-mimir-work", "gow-mimir-myth-well", "gow-mimir-myth-head"]
   },
   "motifs": [
     {

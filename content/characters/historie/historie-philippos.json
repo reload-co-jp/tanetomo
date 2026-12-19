@@ -12,7 +12,14 @@
     "claimIds": ["hs-philip-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "フィリッポス2世は、史書に伝わるマケドニア王フィリッポス2世本人として登場する。作品に取り入れられているのは、外見「隻眼の王」、エピソード「アッタロスの姪との結婚と暗殺」。",
+    "claimIds": [
+      "hs-philip-work",
+      "hs-philip-myth-eye",
+      "hs-philip-myth-wedding",
+      "hs-philip-myth-death"
+    ]
   },
   "motifs": [
     {

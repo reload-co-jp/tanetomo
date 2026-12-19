@@ -10,7 +10,16 @@
     "claimIds": ["onm-sm-work", "onm-sm-work2"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "安倍晴明は、日本の伝説の安倍晴明本人として登場する。作品に取り入れられているのは、能力「式神」、エピソード「呪詛を見破り、返す」、エピソード「天岩戸を開く」。",
+    "claimIds": [
+      "onm-sm-work-shiki",
+      "onm-sm-myth-kazan",
+      "onm-sm-work",
+      "onm-sm-myth-doma",
+      "onm-sm-work2",
+      "onm-sm-myth-iwato"
+    ]
   },
   "nameOrigin": {
     "text": "平安時代中期に実在した陰陽師、安倍晴明そのもの。のちの説話で、式神を使い呪いを見破る名人として語られた。",

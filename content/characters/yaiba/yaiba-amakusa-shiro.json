@@ -12,7 +12,14 @@
     "claimIds": ["yb-amakusa-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "天草四郎時貞は、史実の天草四郎本人として登場する。作品に取り入れられているのは、名前「天草四郎（島原の乱）」、外見「九尾の狐」。",
+    "claimIds": [
+      "yb-amakusa-work",
+      "yb-amakusa-hist1",
+      "yb-amakusa-hist2",
+      "yb-amakusa-nine"
+    ]
   },
   "motifs": [
     {

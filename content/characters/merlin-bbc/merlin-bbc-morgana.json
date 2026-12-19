@@ -10,7 +10,9 @@
     "claimIds": ["mlbbc-mg-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "モルガナ・ペンドラゴンは、アーサー王伝説のモルガン・ル・フェイ本人として登場する。作品に取り入れられているのは、立場・役割「アーサーの姉妹で敵」。",
+    "claimIds": ["mlbbc-mg-work", "mlbbc-mg-myth-scabbard"]
   },
   "motifs": [
     {

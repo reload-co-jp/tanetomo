@@ -10,7 +10,16 @@
     "claimIds": ["fapo-karna-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "赤のランサーは、インド神話のカルナ本人として登場する。作品に取り入れられているのは、外見「生まれながらの鎧と耳飾り」、武器・道具「インドラの槍」、武器・道具「ブラフマーストラ」。",
+    "claimIds": [
+      "fapo-karna-work-armor",
+      "fapo-karna-myth-birth",
+      "fapo-karna-work-shakti",
+      "fapo-karna-myth-armor",
+      "fapo-karna-work-brahma",
+      "fapo-karna-myth-death"
+    ]
   },
   "nameOrigin": {
     "text": "真名は『マハーバーラタ』の英雄カルナ。太陽神スーリヤとクンティーの子である。",

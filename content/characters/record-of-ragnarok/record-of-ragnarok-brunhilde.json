@@ -10,7 +10,15 @@
     "claimIds": ["ror-brunhilde-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ブリュンヒルデは、北欧神話のブリュンヒルド本人として登場する。作品に取り入れられているのは、名前「ブリュンヒルド（オーディンに背いた戦乙女）」、立場・役割「戦乙女（ワルキューレ）」。",
+    "claimIds": [
+      "ror-brunhilde-work",
+      "ror-brunhilde-myth-defy",
+      "ror-brunhilde-myth-sleep",
+      "ror-brunhilde-work-valkyrie",
+      "ror-brunhilde-myth-valkyrie"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧の英雄詩に登場する戦乙女ブリュンヒルドに由来する。",

@@ -12,7 +12,9 @@
     "claimIds": ["lb-cs-work", "lb-cs-s2"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "カストールは、カストル（ディオスクロイ）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、能力「アルゴー船とアルゴナウタイ」も取り入れられている。",
+    "claimIds": ["lb-cs-work", "lb-myth-argo"]
   },
   "motifs": [
     {

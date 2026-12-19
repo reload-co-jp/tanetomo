@@ -10,7 +10,19 @@
     "claimIds": ["mt-th-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ソーは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「雷神トール」、武器・道具「ハンマー（ムジョルニア）」、外見「片目を失う」、エピソード「ラグナロク」。",
+    "claimIds": [
+      "mt-th-work",
+      "mt-th-work-thunder",
+      "mt-th-myth-birth",
+      "mt-th-work-hammer",
+      "mt-th-work-ragnarok",
+      "mt-th-myth-treasures",
+      "mt-th-myth-after",
+      "mt-th-myth-eye",
+      "mt-th-myth-ragnarok"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話の雷神トールがモデル。フルネームは「ソー・オーディンソン（オーディンの息子）」。",

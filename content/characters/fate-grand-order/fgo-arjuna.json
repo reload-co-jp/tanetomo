@@ -10,7 +10,14 @@
     "claimIds": ["fgo-arj-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アルジュナは、インド神話のアルジュナ本人として登場する。作品に取り入れられているのは、武器・道具「弓ガーンディーヴァ」、能力「パーシュパタ」、立場・役割「宿敵カルナ」。",
+    "claimIds": [
+      "fgo-arj-work",
+      "fgo-arj-myth-gandiva",
+      "fgo-arj-myth-shiva",
+      "fgo-arj-myth-karna"
+    ]
   },
   "motifs": [
     {

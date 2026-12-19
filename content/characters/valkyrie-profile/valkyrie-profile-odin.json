@@ -10,7 +10,15 @@
     "claimIds": ["vp-od-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、立場・役割「アース神族の王」、エピソード「首に耳を傾ける」、立場・役割「エインフェリア（戦死者の軍勢）」。",
+    "claimIds": [
+      "vp-od-work",
+      "vp-od-myth-chief",
+      "vp-od-myth-head",
+      "vp-od-work-lenneth",
+      "vp-od-myth-einherjar"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話の主神オーディンから。",

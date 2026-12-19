@@ -11,7 +11,9 @@
     "claimIds": ["hg-skyo-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "設定「四凶」は、中国の古典に記された四凶本人として登場する。作品に取り入れられているのは、組織・集団「四凶（渾敦・窮奇・檮杌・饕餮）」。",
+    "claimIds": ["hg-skyo-work", "hg-skyo-myth"]
   },
   "motifs": [
     {

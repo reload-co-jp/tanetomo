@@ -10,7 +10,9 @@
     "claimIds": ["lxg-mh-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ミナ・ハーカーは、『吸血鬼ドラキュラ』のミナ・ハーカー本人として登場する。作品に取り入れられているのは、能力「吸血鬼の力」。",
+    "claimIds": ["lxg-mh-work", "lxg-mh-myth-blood"]
   },
   "motifs": [
     {

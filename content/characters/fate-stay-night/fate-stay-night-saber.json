@@ -12,7 +12,20 @@
     "claimIds": ["fsn-sa-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "セイバーは、アーサー王伝説のアーサー王本人として登場する。作品に取り入れられているのは、名前「アーサー王（ブリテンの王）」、武器・道具「石に刺さった剣（選定の剣）」、武器・道具「エクスカリバー（湖の乙女の剣）」、武器・道具「エクスカリバーの鞘とアヴァロン」。",
+    "claimIds": [
+      "fsn-sa-work-name",
+      "fsn-sa-work-excalibur",
+      "fsn-sa-myth-birth",
+      "fsn-sa-work-caliburn",
+      "fsn-sa-myth-stone",
+      "fsn-sa-myth-broken",
+      "fsn-sa-myth-lake",
+      "fsn-sa-work-avalon",
+      "fsn-sa-myth-morgan",
+      "fsn-sa-myth-avilion"
+    ]
   },
   "nameOrigin": {
     "text": "真名はアルトリア・ペンドラゴン、つまりアーサー王。作中では、選定の剣を岩から引き抜いた少女アルトリアが、性別を偽って「アーサー」を名乗り王になったとされる。",

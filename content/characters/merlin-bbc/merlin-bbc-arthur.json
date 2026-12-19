@@ -10,7 +10,9 @@
     "claimIds": ["mlbbc-ar-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アーサー・ペンドラゴンは、アーサー王伝説のアーサー王本人として登場する。作品に取り入れられているのは、立場・役割「ユーサーの子」。",
+    "claimIds": ["mlbbc-ar-work", "mlbbc-ar-myth-birth"]
   },
   "motifs": [
     {

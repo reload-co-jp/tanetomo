@@ -10,7 +10,15 @@
     "claimIds": ["fapo-spa-work", "fapo-spa-work-tyrant"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "赤のバーサーカーは、史実のスパルタクス本人として登場する。作品に取り入れられているのは、立場・役割「剣闘士の反乱」、武器・道具「剣闘士の剣と格闘」、性格「スパルタクスの人柄」。",
+    "claimIds": [
+      "fapo-spa-work-tyrant",
+      "fapo-spa-myth-revolt",
+      "fapo-spa-myth-death",
+      "fapo-spa-work-weapon",
+      "fapo-spa-myth-character"
+    ]
   },
   "nameOrigin": {
     "text": "真名は、ローマに反乱を起こしたトラキア出身の剣闘士スパルタクス。",

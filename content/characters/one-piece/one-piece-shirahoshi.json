@@ -10,7 +10,13 @@
     "claimIds": ["op-shirahoshi-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "しらほしは、ポセイドン（海の神）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "op-shirahoshi-work-poseidon",
+      "op-shirahoshi-myth-lot",
+      "op-shirahoshi-myth-beasts"
+    ]
   },
   "motifs": [
     {

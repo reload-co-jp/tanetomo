@@ -10,7 +10,14 @@
     "claimIds": ["hs-tk-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "太公望は、中国神話の太公望本人として登場する。作品に取り入れられているのは、名前「太公望呂尚」、設定・世界観「伏羲」。",
+    "claimIds": [
+      "hs-tk-work-origin",
+      "hs-tk-myth-shiji",
+      "hs-tk-work-fuxi",
+      "hs-tk-myth-fuxi"
+    ]
   },
   "motifs": [
     {

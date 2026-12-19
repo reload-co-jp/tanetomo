@@ -10,7 +10,9 @@
     "claimIds": ["p3-aigis-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "アイギスは、アテナのアイギスを名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p3-aigis-work-persona", "p3-aigis-myth"]
   },
   "motifs": [
     {

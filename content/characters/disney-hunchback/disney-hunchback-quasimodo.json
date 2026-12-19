@@ -10,7 +10,14 @@
     "claimIds": ["hb96-qm-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "カジモドは、『ノートルダム・ド・パリ』のカジモド本人として登場する。作品に取り入れられているのは、名前「カジモドという名」、エピソード「『聖域だ！』」。",
+    "claimIds": [
+      "hb96-qm-work-birth",
+      "hb96-qm-myth-name",
+      "hb96-qm-work-sanctuary",
+      "hb96-qm-myth-sanctuary"
+    ]
   },
   "motifs": [
     {

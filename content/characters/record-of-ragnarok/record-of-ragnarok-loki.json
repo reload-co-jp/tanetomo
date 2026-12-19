@@ -10,7 +10,9 @@
     "claimIds": ["ror-loki-work", "ror-loki-work-round"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「狡知の神」、能力「変身」。",
+    "claimIds": ["ror-loki-work", "ror-loki-myth-loki", "ror-loki-myth-salmon"]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキそのもの。",

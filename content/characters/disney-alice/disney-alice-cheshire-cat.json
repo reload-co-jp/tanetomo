@@ -10,7 +10,14 @@
     "claimIds": ["dal-cc-work", "dal-cc-work-queen"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "チェシャ猫は、『不思議の国のアリス』のチェシャ猫本人として登場する。作品に取り入れられているのは、立場・役割「帽子屋への案内」、エピソード「クロッケー場の猫」。",
+    "claimIds": [
+      "dal-cc-work",
+      "dal-cc-myth-mad",
+      "dal-cc-work-queen",
+      "dal-cc-myth-croquet"
+    ]
   },
   "nameOrigin": {
     "text": "ルイス・キャロル『不思議の国のアリス』のチェシャ猫から。",

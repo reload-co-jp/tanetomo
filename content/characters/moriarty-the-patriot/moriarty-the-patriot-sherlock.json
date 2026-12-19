@@ -10,7 +10,13 @@
     "claimIds": ["mp-sherlock-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」、エピソード「ライヘンバッハの対決」。",
+    "claimIds": [
+      "mp-sherlock-work",
+      "mp-sherlock-myth-consult",
+      "mp-sherlock-myth-reichenbach"
+    ]
   },
   "motifs": [
     {

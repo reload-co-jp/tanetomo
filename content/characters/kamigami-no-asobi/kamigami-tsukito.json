@@ -10,7 +10,9 @@
     "claimIds": ["kami-tsukito-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "戸塚月人は、日本神話の月読命本人として登場する。作品に取り入れられているのは、名前「月読命」。",
+    "claimIds": ["kami-tsukito-work", "kami-tsukito-myth-birth"]
   },
   "motifs": [
     {

@@ -11,7 +11,9 @@
     "claimIds": ["hs-aristotle-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アリストテレスは、史書に伝わる哲学者アリストテレス本人として登場する。作品に取り入れられているのは、エピソード「ミエザの学校」。",
+    "claimIds": ["hs-aristotle-work", "hs-aristotle-myth"]
   },
   "motifs": [
     {

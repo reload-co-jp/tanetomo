@@ -10,7 +10,14 @@
     "claimIds": ["hb-he-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘラは、北欧神話のヘル本人として登場する。作品に取り入れられているのは、立場・役割「死者の国の支配者」、設定・世界観「ロキの娘」。",
+    "claimIds": [
+      "hb-he-work",
+      "hb-he-work-end",
+      "hb-he-myth-rule",
+      "hb-he-myth-family"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話で死者の国を治める女神ヘルから。",

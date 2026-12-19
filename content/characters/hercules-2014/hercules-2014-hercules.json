@@ -10,7 +10,14 @@
     "claimIds": ["hc14-he-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、エピソード「狂気と妻子殺し」、エピソード「十二の難業」、外見「ケルベロスの幻」。",
+    "claimIds": [
+      "hc14-he-work",
+      "hc14-he-myth-madness",
+      "hc14-he-myth-labors",
+      "hc14-he-myth-twelve"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話最大の英雄ヘラクレスから。",

@@ -13,7 +13,9 @@
     "claimIds": ["ta-kikan-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "設定「桃太郎機関」は、日本の伝説の桃太郎の転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、組織・集団「桃太郎」。",
+    "claimIds": ["ta-kikan-work", "ta-kikan-myth"]
   },
   "motifs": [
     {

@@ -10,7 +10,13 @@
     "claimIds": ["p3-junpei-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "伊織順平は、ヘルメスを能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「トリスメギストス」も取り入れられている。",
+    "claimIds": [
+      "p3-junpei-work",
+      "p3-junpei-myth-herald",
+      "p3-junpei-myth-thoth"
+    ]
   },
   "motifs": [
     {

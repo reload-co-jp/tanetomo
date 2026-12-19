@@ -10,7 +10,9 @@
     "claimIds": ["ym94-tk-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ツクヨミは、日本神話の月読命本人として登場する。作品に取り入れられているのは、設定・世界観「月の神」、エピソード「日の神との対立」。",
+    "claimIds": ["ym94-tk-work", "ym94-tk-myth-birth", "ym94-tk-myth-split"]
   },
   "motifs": [
     {

@@ -10,7 +10,17 @@
     "claimIds": ["gwr-od-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、外見「片目」、能力「ワタリガラス」、エピソード「ラグナロク」、立場・役割「フレイヤとの関係」。",
+    "claimIds": [
+      "gwr-od-work",
+      "gwr-od-myth-eye",
+      "gwr-od-myth-ravens",
+      "gwr-od-work-end",
+      "gwr-od-myth-ragnarok",
+      "gwr-od-work-freya",
+      "gwr-od-myth-frigg"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話の主神オーディンそのもの。",

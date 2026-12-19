@@ -10,7 +10,13 @@
     "claimIds": ["fa-mordred-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "赤のセイバーは、アーサー王伝説のモードレッド本人として登場する。作品に取り入れられているのは、名前「叛逆の騎士モードレッド」、エピソード「カムランの戦い」。",
+    "claimIds": [
+      "fa-mordred-work",
+      "fa-mordred-myth-birth",
+      "fa-mordred-myth-camlann"
+    ]
   },
   "motifs": [
     {

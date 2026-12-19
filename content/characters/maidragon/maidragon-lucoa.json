@@ -10,7 +10,14 @@
     "claimIds": ["md-lucoa-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ケツァルコアトル（ルコア）は、アステカ神話のケツァルコアトル本人として登場する。作品に取り入れられているのは、外見「羽毛ある蛇」、立場・役割「神の座を追われた文化神」。",
+    "claimIds": [
+      "md-lucoa-work-form",
+      "md-lucoa-myth-wind",
+      "md-lucoa-work-past",
+      "md-lucoa-myth-fall"
+    ]
   },
   "nameOrigin": {
     "text": "名前はアステカ神話の神ケツァルコアトルに由来する。トールからは、風の神としての別名に由来する「エヘカトル」の渾名で呼ばれることもある。",

@@ -10,7 +10,17 @@
     "claimIds": ["bmw-zb-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "猪八戒は、中国神話の猪八戒本人として登場する。作品に取り入れられているのは、名前「天蓬元帥」、エピソード「金鐃に閉じこめられる」、エピソード「盤糸洞の蜘蛛の妖怪」、性格「色情と食欲」。",
+    "claimIds": [
+      "bmw-zb-work",
+      "bmw-zb-myth-origin",
+      "bmw-zb-myth-cymbals",
+      "bmw-zb-work-spider",
+      "bmw-zb-myth-spider",
+      "bmw-zb-myth-hundred",
+      "bmw-zb-myth-end"
+    ]
   },
   "nameOrigin": {
     "text": "『西遊記』で三蔵法師に従った弟子、猪八戒そのもの。",

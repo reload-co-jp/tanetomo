@@ -10,7 +10,16 @@
     "claimIds": ["dm-freya-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "フレイヤは、北欧神話のフレイヤ本人として登場する。作品に取り入れられているのは、名前「フレイヤ（愛と美の女神）」、設定・世界観「フォールクヴァング（軍勢の野）」。",
+    "claimIds": [
+      "dm-freya-work",
+      "dm-freya-work-charm",
+      "dm-freya-myth-renowned",
+      "dm-freya-myth-love",
+      "dm-freya-work-home",
+      "dm-freya-myth-folkvangr"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の女神フレイヤに由来する。",

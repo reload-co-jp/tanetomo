@@ -11,7 +11,15 @@
     "claimIds": ["gi-fr-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "フリーナは、ソロモン72柱の悪魔フォカロルを名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「人を水に沈める悪魔」も取り入れられている。",
+    "claimIds": [
+      "gi-fr-work",
+      "gi-fr-myth",
+      "gi-fr-work-prophecy",
+      "gi-fr-myth-water",
+      "gi-fr-myth-throne"
+    ]
   },
   "nameOrigin": {
     "text": "フリーナが演じていた水神の名「フォカロルス」は、魔術書『ゴエティア』の第41の霊フォカロル（Focalor）に由来すると考えられる。",

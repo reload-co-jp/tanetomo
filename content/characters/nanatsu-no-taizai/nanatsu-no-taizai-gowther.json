@@ -11,7 +11,14 @@
     "claimIds": ["nnt-gw-work", "nnt-gw-work-doll"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "ゴウセルは、サー・ゴウザーをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、筋立て・展開「罪と贖い」も取り入れられている。",
+    "claimIds": [
+      "nnt-gw-work-doll",
+      "nnt-gw-myth-birth",
+      "nnt-gw-work",
+      "nnt-gw-myth-penance"
+    ]
   },
   "nameOrigin": {
     "text": "中英語のロマンス『サー・ゴウザー』（Sir Gowther）の主人公と同じ名である。",

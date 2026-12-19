@@ -10,7 +10,14 @@
     "claimIds": ["h2-cr-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "クロノスは、ギリシャ神話のクロノス本人として登場する。作品に取り入れられているのは、立場・役割「子に王座を奪われた父」、設定・世界観「タルタロス」、称号・肩書き「時のティタン」。",
+    "claimIds": [
+      "h2-cr-work",
+      "h2-cr-myth-swallow",
+      "h2-cr-myth-tartarus",
+      "h2-cr-cmp-time"
+    ]
   },
   "nameOrigin": {
     "text": "モデルはゼウスたちの父であるティタン、クロノス。",

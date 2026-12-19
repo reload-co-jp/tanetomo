@@ -10,7 +10,9 @@
     "claimIds": ["yks-gy-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "関羽は、三国志の関羽本人として登場する。作品に取り入れられているのは、エピソード「五関に六将を斬る」、外見「見事なひげ」。",
+    "claimIds": ["yks-gy-work-pass", "yks-gy-myth-pass", "yks-gy-work"]
   },
   "motifs": [
     {

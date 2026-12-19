@@ -10,7 +10,9 @@
     "claimIds": ["jgr-rien-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "蓮は、『史記』の徐福と蓬莱の伝承をモデルにした作品独自のキャラクターで、おもに設定・世界観の面で元ネタを踏まえている。ほかに、立場・役割「不老不死の探求」も取り入れられている。",
+    "claimIds": ["jgr-rien-work", "jgr-rien-myth-xufu", "jgr-rien-work-premise"]
   },
   "motifs": [
     {

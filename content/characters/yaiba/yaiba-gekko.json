@@ -13,7 +13,9 @@
     "claimIds": ["yb-gekko-work", "yb-gekko-s2"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "ゲッコーは、仏教説話の月の兎を外見のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["yb-gekko-work", "yb-gekko-myth"]
   },
   "motifs": [
     {

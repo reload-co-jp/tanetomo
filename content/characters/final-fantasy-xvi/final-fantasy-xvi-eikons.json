@@ -11,7 +11,15 @@
     "claimIds": ["ff16-ek-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "設定「召喚獣（シヴァとオーディン）」は、ヒンドゥー教の神シヴァの名前を借りた作品独自の設定。ほかに、名前「北欧神話の主神オーディン」も取り入れられている。",
+    "claimIds": [
+      "ff16-ek-work",
+      "ff16-ek-work-jill",
+      "ff16-ek-myth-shiva",
+      "ff16-ek-work-barnabas",
+      "ff16-ek-myth-odin"
+    ]
   },
   "motifs": [
     {

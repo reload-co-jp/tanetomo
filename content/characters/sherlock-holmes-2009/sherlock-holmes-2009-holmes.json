@@ -10,7 +10,14 @@
     "claimIds": ["sh09-hl-work", "sh09-hl-work-reveal"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、能力「推理で『魔術』を暴く」、立場・役割「相棒ワトソンとの別れ」。",
+    "claimIds": [
+      "sh09-hl-work-reveal",
+      "sh09-hl-myth-quote",
+      "sh09-hl-work",
+      "sh09-hl-myth-morstan"
+    ]
   },
   "nameOrigin": {
     "text": "アーサー・コナン・ドイルの名探偵シャーロック・ホームズから。",

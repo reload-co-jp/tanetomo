@@ -10,7 +10,14 @@
     "claimIds": ["fgo-ish-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "イシュタルは、メソポタミア神話のイシュタル本人として登場する。作品に取り入れられているのは、名前「愛と戦いの女神イシュタル」、エピソード「天の牡牛」。",
+    "claimIds": [
+      "fgo-ish-work",
+      "fgo-ish-myth-proposal",
+      "fgo-ish-work-gil",
+      "fgo-ish-myth-bull"
+    ]
   },
   "motifs": [
     {

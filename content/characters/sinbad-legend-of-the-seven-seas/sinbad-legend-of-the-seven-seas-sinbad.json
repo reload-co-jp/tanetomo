@@ -10,7 +10,9 @@
     "claimIds": ["sb03-sb-work", "sb03-sb-work-eris"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "シンドバッドは、『千夜一夜物語』の船乗りシンドバッド本人として登場する。作品に取り入れられているのは、立場・役割「七つの海を旅する船乗り」、エピソード「海の怪物との戦い」。",
+    "claimIds": ["sb03-sb-work", "sb03-sb-myth-voyage", "sb03-sb-work-eris"]
   },
   "nameOrigin": {
     "text": "『千夜一夜物語』の船乗りシンドバッドから。",

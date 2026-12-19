@@ -10,7 +10,14 @@
     "claimIds": ["tl54-nm-work", "tl54-nm-work-past"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ネモ船長は、『海底二万里』のネモ船長本人として登場する。作品に取り入れられているのは、設定・世界観「陸を捨てた船長」、エピソード「家族を奪われた過去」。",
+    "claimIds": [
+      "tl54-nm-work",
+      "tl54-nm-myth-nautilus",
+      "tl54-nm-work-past",
+      "tl54-nm-myth-dakkar"
+    ]
   },
   "nameOrigin": {
     "text": "ジュール・ヴェルヌ『海底二万里』のネモ船長から。",

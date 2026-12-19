@@ -10,7 +10,14 @@
     "claimIds": ["nz19-nz-work", "nz19-nz-work-aobing"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "哪吒は、中国神話の哪吒本人として登場する。作品に取り入れられているのは、設定・世界観「霊珠子の化身」、エピソード「東海竜王の三太子・敖丙」。",
+    "claimIds": [
+      "nz19-nz-work",
+      "nz19-nz-myth-birth",
+      "nz19-nz-work-aobing",
+      "nz19-nz-myth-aobing"
+    ]
   },
   "nameOrigin": {
     "text": "『封神演義』などに登場する少年神・哪吒から。",

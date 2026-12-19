@@ -10,7 +10,14 @@
     "claimIds": ["fz-lancelot-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "バーサーカーは、アーサー王伝説のランスロット本人として登場する。作品に取り入れられているのは、名前「湖の騎士ランスロット」、エピソード「王妃との関係と円卓の崩壊」。",
+    "claimIds": [
+      "fz-lancelot-work",
+      "fz-lancelot-myth-ban",
+      "fz-lancelot-work-guilt",
+      "fz-lancelot-myth-fall"
+    ]
   },
   "motifs": [
     {

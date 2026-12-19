@@ -10,7 +10,9 @@
     "claimIds": ["smt5-aogami-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "アオガミは、須佐之男命（スサノオ）を名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["smt5-aogami-work", "smt5-aogami-myth"]
   },
   "motifs": [
     {

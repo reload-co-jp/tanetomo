@@ -10,7 +10,9 @@
     "claimIds": ["fsf-hi-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヒッポリュテは、ギリシャ神話のヒッポリュテ本人として登場する。作品に取り入れられているのは、武器・道具「軍神の帯」、立場・役割「ヘラクレスとの因縁」、外見「馬上の戦士」。",
+    "claimIds": ["fsf-hi-work", "fsf-hi-myth-belt"]
   },
   "nameOrigin": {
     "text": "かつてヘラクレスに殺されたアマゾネスの女王ヒッポリュテそのもの。",

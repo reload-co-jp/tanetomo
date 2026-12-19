@@ -12,7 +12,9 @@
     "claimIds": ["yb-orochi-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヤマタノオロチは、日本神話のヤマタノオロチ本人として登場する。作品に取り入れられているのは、名前「八俣遠呂智（ヤマタノオロチ）」、エピソード「スサノオのオロチ退治」。",
+    "claimIds": ["yb-orochi-work", "yb-orochi-myth-body", "yb-orochi-myth-slay"]
   },
   "motifs": [
     {

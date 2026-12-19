@@ -10,7 +10,14 @@
     "claimIds": ["hb96-fr-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "クロード・フロローは、『ノートルダム・ド・パリ』のクロード・フロロ本人として登場する。作品に取り入れられているのは、立場・役割「カジモドの育ての親」、エピソード「塔からの転落」。",
+    "claimIds": [
+      "hb96-fr-work-birth",
+      "hb96-fr-myth-adopt",
+      "hb96-fr-work-end",
+      "hb96-fr-myth-death"
+    ]
   },
   "motifs": [
     {

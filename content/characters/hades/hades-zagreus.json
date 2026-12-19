@@ -10,7 +10,9 @@
     "claimIds": ["hd-zg-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ザグレウスは、ギリシャ神話のザグレウス本人として登場する。作品に取り入れられているのは、名前「ザグレウスの名」、エピソード「何度でもよみがえる」。",
+    "claimIds": ["hd-zg-work", "hd-zg-myth-birth", "hd-zg-myth-death"]
   },
   "motifs": [
     {

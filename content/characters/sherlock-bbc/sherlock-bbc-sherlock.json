@@ -10,7 +10,13 @@
     "claimIds": ["sb-sherlock-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」、立場・役割「ワトソンとの出会い」。",
+    "claimIds": [
+      "sb-sherlock-work",
+      "sb-sherlock-myth-consult",
+      "sb-sherlock-myth-watson"
+    ]
   },
   "motifs": [
     {

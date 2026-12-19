@@ -10,7 +10,9 @@
     "claimIds": ["smt5-nuwa-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジョカは、中国神話の女媧本人として登場する。作品に取り入れられているのは、名前「女媧」。",
+    "claimIds": ["smt5-nuwa-work", "smt5-nuwa-myth"]
   },
   "motifs": [
     {

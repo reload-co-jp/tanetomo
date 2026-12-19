@@ -10,7 +10,14 @@
     "claimIds": ["gow-baldur-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "バルドルは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、能力「傷つかない体」、エピソード「ヤドリギ」。",
+    "claimIds": [
+      "gow-baldur-work",
+      "gow-baldur-myth-oath",
+      "gow-baldur-work-mistletoe",
+      "gow-baldur-myth-death"
+    ]
   },
   "motifs": [
     {

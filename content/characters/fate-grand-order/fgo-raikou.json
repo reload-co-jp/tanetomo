@@ -10,7 +10,13 @@
     "claimIds": ["fgo-raikou-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "源頼光は、日本の伝説の源頼光本人として登場する。作品に取り入れられているのは、名前「源頼光」、設定・世界観「牛鬼と母」。",
+    "claimIds": [
+      "fgo-raikou-work",
+      "fgo-raikou-myth-onikiri",
+      "fgo-raikou-myth-ushioni"
+    ]
   },
   "motifs": [
     {

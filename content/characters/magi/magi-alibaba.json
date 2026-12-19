@@ -10,7 +10,9 @@
     "claimIds": ["magi-alibaba-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "アリババ・サルージャは、『千夜一夜物語』のアリババをモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": ["magi-alibaba-work", "magi-alibaba-myth"]
   },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」の主人公アリババにちなむ。",

@@ -10,7 +10,14 @@
     "claimIds": ["h2-ty-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "テュポンは、ギリシャ神話のテュポン本人として登場する。作品に取り入れられているのは、称号・肩書き「すべての怪物の父」、エピソード「オリュンポスへの攻撃」、エピソード「討たれる怪物」。",
+    "claimIds": [
+      "h2-ty-work",
+      "h2-ty-myth-children",
+      "h2-ty-myth-birth",
+      "h2-ty-myth-defeat"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の怪物テュポン（テュポエウス）がモデル。",

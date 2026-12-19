@@ -10,7 +10,16 @@
     "claimIds": ["ror-zeus-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、名前「ゼウス（神々の王）」、武器・道具「雷霆（らいてい）」。",
+    "claimIds": [
+      "ror-zeus-work",
+      "ror-zeus-work-round",
+      "ror-zeus-myth-kids",
+      "ror-zeus-myth-lot",
+      "ror-zeus-work-fist",
+      "ror-zeus-myth-cyclopes"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の最高神ゼウスそのもの。",

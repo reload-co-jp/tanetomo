@@ -10,7 +10,9 @@
     "claimIds": ["magi-morgiana-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "モルジアナは、『千夜一夜物語』のモルジアナをモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。",
+    "claimIds": ["magi-morgiana-work", "magi-morgiana-myth"]
   },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」に登場する女奴隷モルジアナにちなむ。",

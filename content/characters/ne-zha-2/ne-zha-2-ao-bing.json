@@ -10,7 +10,14 @@
     "claimIds": ["nz2-ab-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "敖丙は、中国神話の敖丙本人として登場する。作品に取り入れられているのは、名前「東海竜王の三太子」、立場・役割「哪吒との関係」。",
+    "claimIds": [
+      "nz2-ab-work",
+      "nz2-ab-work-father",
+      "nz2-ab-myth-father",
+      "nz2-ab-myth-death"
+    ]
   },
   "nameOrigin": {
     "text": "『封神演義』の東海竜王敖光の三男（三太子）、敖丙。",

@@ -10,7 +10,19 @@
     "claimIds": ["s3-le-work", "s3-le-work-herald"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "レオニダスは、史実のレオニダス本人として登場する。作品に取り入れられているのは、エピソード「使者を穴に投げ込む」、立場・役割「300人の兵」、エピソード「裏切り者エフィアルテス」、エピソード「最期」。",
+    "claimIds": [
+      "s3-le-work-herald",
+      "s3-le-myth-herald",
+      "s3-le-work",
+      "s3-le-myth-300",
+      "s3-le-myth-carneia",
+      "s3-le-work-ephialtes",
+      "s3-le-myth-ephialtes",
+      "s3-le-work-death",
+      "s3-le-myth-death"
+    ]
   },
   "nameOrigin": {
     "text": "紀元前480年のテルモピュライの戦いで戦死した、スパルタ王レオニダスそのもの。",

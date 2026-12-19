@@ -10,7 +10,17 @@
     "claimIds": ["pj-pc-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "パーシー・ジャクソンは、英雄ペルセウスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「メドゥーサ」、武器・道具「剣アナクルーズモス」も取り入れられている。",
+    "claimIds": [
+      "pj-pc-work",
+      "pj-pc-myth-birth",
+      "pj-pc-work-medusa",
+      "pj-pc-myth-medusa",
+      "pj-pc-myth-polydectes",
+      "pj-pc-work-sword",
+      "pj-pc-myth-items"
+    ]
   },
   "nameOrigin": {
     "text": "フルネームは「ペルセウス・ジャクソン」。名前の由来は、メドゥーサを退治したギリシャ神話の英雄ペルセウス。",

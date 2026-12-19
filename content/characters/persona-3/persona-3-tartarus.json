@@ -11,7 +11,9 @@
     "claimIds": ["p3-tar-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "設定「タルタロス」は、ギリシャ神話の奈落タルタロスの名前を借りた作品独自の設定。ほかに、名前「タルタロス（奈落）」も取り入れられている。",
+    "claimIds": ["p3-tar-work", "p3-tar-myth"]
   },
   "motifs": [
     {

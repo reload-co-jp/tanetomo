@@ -10,7 +10,14 @@
     "claimIds": ["mbbc-mr-work", "mbbc-mr-work-gift"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "マーリンは、アーサー王伝説のマーリン本人として登場する。作品に取り入れられているのは、立場・役割「アーサーを守る魔術師」、エピソード「王の側近としての予言」。",
+    "claimIds": [
+      "mbbc-mr-work-gift",
+      "mbbc-mr-myth-birth",
+      "mbbc-mr-work-friend",
+      "mbbc-mr-myth-warn"
+    ]
   },
   "nameOrigin": {
     "text": "アーサー王伝説の魔術師マーリンから。",

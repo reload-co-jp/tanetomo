@@ -10,7 +10,9 @@
     "claimIds": ["yks-lb-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "劉備は、三国志の劉備本人として登場する。作品に取り入れられているのは、エピソード「桃園の誓い」、エピソード「三顧の礼」。",
+    "claimIds": ["yks-lb-work", "yks-lb-myth-oath", "yks-lb-myth-visit"]
   },
   "motifs": [
     {

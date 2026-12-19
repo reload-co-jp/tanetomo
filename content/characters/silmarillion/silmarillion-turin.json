@@ -10,7 +10,13 @@
     "claimIds": ["sil-turin-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "トゥーリン・トゥランバールは、クッレルヴォをモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": [
+      "sil-turin-work-end",
+      "sil-turin-myth-sister",
+      "sil-turin-myth-sword"
+    ]
   },
   "motifs": [
     {

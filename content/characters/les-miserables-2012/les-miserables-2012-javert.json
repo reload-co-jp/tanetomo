@@ -10,7 +10,14 @@
     "claimIds": ["lm12-jt-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジャベールは、『レ・ミゼラブル』のジャヴェール本人として登場する。作品に取り入れられているのは、立場・役割「バルジャンを追う警官」、エピソード「セーヌ川への身投げ」。",
+    "claimIds": [
+      "lm12-jt-work",
+      "lm12-jt-myth-born",
+      "lm12-jt-work-end",
+      "lm12-jt-myth-end"
+    ]
   },
   "motifs": [
     {

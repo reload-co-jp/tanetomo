@@ -12,7 +12,9 @@
     "claimIds": ["ta-shiki-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "一ノ瀬四季は、桃太郎に退治される鬼を立場・役割のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["ta-shiki-work", "ta-shiki-myth"]
   },
   "motifs": [
     {

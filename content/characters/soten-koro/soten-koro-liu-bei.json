@@ -10,7 +10,9 @@
     "claimIds": ["stk-lb-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "劉備は、三国志の劉備本人として登場する。作品に取り入れられているのは、外見「大きな耳」、エピソード「義兄弟の契り」。",
+    "claimIds": ["stk-lb-work", "stk-lb-myth-ears", "stk-lb-myth-oath"]
   },
   "motifs": [
     {

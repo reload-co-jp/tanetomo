@@ -10,7 +10,14 @@
     "claimIds": ["lpn-as-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "アサン・ディオプは、怪盗紳士ルパンを性格のモチーフとして取り入れた作品独自のキャラクター。ほかに、名前「ラウールという名」も取り入れられている。",
+    "claimIds": [
+      "lpn-as-work",
+      "lpn-as-myth-arrest",
+      "lpn-as-work-raoul",
+      "lpn-as-myth-raoul"
+    ]
   },
   "motifs": [
     {

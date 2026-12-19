@@ -10,7 +10,9 @@
     "claimIds": ["ww17-hi-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヒッポリタは、ギリシャ神話のヒッポリュテ本人として登場する。作品に取り入れられているのは、称号・肩書き「アマゾンの女王」。",
+    "claimIds": ["ww17-hi-work", "ww17-hi-myth-belt"]
   },
   "motifs": [
     {

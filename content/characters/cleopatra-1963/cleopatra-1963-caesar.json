@@ -10,7 +10,9 @@
     "claimIds": ["cl63-cs-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ユリウス・カエサルは、史実のユリウス・カエサル本人として登場する。作品に取り入れられているのは、エピソード「内戦の勝者」、エピソード「クレオパトラとの出会い」。",
+    "claimIds": ["cl63-cs-work", "cl63-cs-myth-rubicon", "cl63-cs-myth-carpet"]
   },
   "motifs": [
     {

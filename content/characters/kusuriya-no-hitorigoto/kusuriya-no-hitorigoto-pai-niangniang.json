@@ -12,7 +12,15 @@
     "claimIds": ["kh-pai-work", "kh-pai-pv"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "白娘々は、白娘子（白蛇伝）の名前を借りた作品独自のキャラクター。ほかに、エピソード「雷峰塔に封じられた白蛇」も取り入れられている。",
+    "claimIds": [
+      "kh-pai-work",
+      "kh-pai-ep",
+      "kh-pai-myth-snake",
+      "kh-pai-pv",
+      "kh-pai-myth-leifeng"
+    ]
   },
   "nameOrigin": {
     "text": "名前の「白娘」は、中国の白蛇伝説のヒロイン・白娘子と同じ字。「娘娘（ニャンニャン）」は中国語で女神や皇后などへの敬称として使われる語。作者が白蛇伝を由来と明言した資料は確認できていない。",

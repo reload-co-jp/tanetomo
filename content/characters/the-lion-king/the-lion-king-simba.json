@@ -10,7 +10,9 @@
     "claimIds": ["tlk-si-work", "tlk-si-work-ghost"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "シンバは、『ハムレット』の王子ハムレットをモデルにした作品独自のキャラクターで、おもに筋立て・展開の面で元ネタを踏まえている。ほかに、エピソード「父の霊との対話」も取り入れられている。",
+    "claimIds": ["tlk-si-work", "tlk-si-myth-ghost", "tlk-si-work-ghost"]
   },
   "motifs": [
     {

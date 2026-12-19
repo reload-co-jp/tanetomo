@@ -13,7 +13,13 @@
     "claimIds": ["yb-sayaka-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "峰さやかは、御伽草子の浦島太郎と竜宮の乙姫の転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「乙姫と浦島太郎」、名前「竜宮の乙姫」。",
+    "claimIds": [
+      "yb-sayaka-work",
+      "yb-sayaka-myth-otogi",
+      "yb-sayaka-myth-name"
+    ]
   },
   "motifs": [
     {

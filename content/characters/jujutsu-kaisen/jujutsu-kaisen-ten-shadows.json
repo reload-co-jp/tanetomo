@@ -15,7 +15,15 @@
     "claimIds": ["jjk-ts-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "設定「十種影法術」は、十種神宝を名前のモチーフとして取り入れた作品独自の設定。ほかに、名前「八握剣（やつかのつるぎ）」、名前「鵺」も取り入れられている。",
+    "claimIds": [
+      "jjk-ts-work",
+      "jjk-ts-work-marks",
+      "jjk-ts-myth",
+      "jjk-ts-work-mahoraga",
+      "jjk-ts-myth-nue"
+    ]
   },
   "nameOrigin": {
     "text": "術式名の「十種」は、『先代旧事本紀』に記された十種神宝（とくさのかんだから）と同じ語である。",

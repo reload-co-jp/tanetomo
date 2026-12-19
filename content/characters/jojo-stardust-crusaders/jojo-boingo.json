@@ -10,7 +10,9 @@
     "claimIds": ["jj-boingo-work", "jj-boingo-work-nine"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "ボインゴは、トト（トート）を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["jj-boingo-work-thoth", "jj-boingo-myth"]
   },
   "motifs": [
     {

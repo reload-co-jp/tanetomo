@@ -11,7 +11,9 @@
     "claimIds": ["gi-zl-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "鍾離は、ソロモン72柱の悪魔モラクスを名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["gi-zl-work", "gi-zl-myth"]
   },
   "nameOrigin": {
     "text": "岩神としての名「モラクス」は、魔術書『ゴエティア』に記されたソロモン72柱の悪魔の一体と同じ名である。",

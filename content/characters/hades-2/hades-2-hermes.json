@@ -10,7 +10,9 @@
     "claimIds": ["h2-hermes-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、立場・役割「神々の使者」。",
+    "claimIds": ["h2-hermes-work", "h2-hermes-myth-herald"]
   },
   "motifs": [
     {

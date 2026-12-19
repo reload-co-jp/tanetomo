@@ -10,7 +10,15 @@
     "claimIds": ["hs-nz-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "哪吒は、中国神話の哪吒本人として登場する。作品に取り入れられているのは、設定・世界観「霊珠子と蓮の化身」、武器・道具「乾坤圏・混天綾・風火輪」。",
+    "claimIds": [
+      "hs-nz-work-lotus",
+      "hs-nz-myth-birth",
+      "hs-nz-myth-lotus",
+      "hs-nz-work-weapons",
+      "hs-nz-myth-weapons"
+    ]
   },
   "motifs": [
     {

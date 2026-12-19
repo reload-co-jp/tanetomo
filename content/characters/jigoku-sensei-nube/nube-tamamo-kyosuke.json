@@ -11,7 +11,9 @@
     "claimIds": ["nb-tamamo-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "玉藻京介は、九尾の狐（玉藻前）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["nb-tamamo-work", "nb-tamamo-myth"]
   },
   "nameOrigin": {
     "text": "名前の由来は、美女に化けた妖狐として知られる玉藻前とされる。",

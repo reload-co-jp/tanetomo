@@ -10,7 +10,9 @@
     "claimIds": ["dm-loki-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「トリックスター」。",
+    "claimIds": ["dm-loki-work-trickster", "dm-loki-myth-loki"]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキに由来する。",

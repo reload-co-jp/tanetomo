@@ -10,7 +10,14 @@
     "claimIds": ["nrh-sm-work", "nrh-sm-work-mikado"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "安倍晴明（鵺）は、日本の伝説の安倍晴明本人として登場する。作品に取り入れられているのは、名前「陰陽師・安倍晴明」、名前「怪物・鵺」。",
+    "claimIds": [
+      "nrh-sm-work-mikado",
+      "nrh-sm-myth-seimei",
+      "nrh-sm-work",
+      "nrh-sm-myth-nue"
+    ]
   },
   "nameOrigin": {
     "text": "平安時代の陰陽師・安倍晴明と、源頼政に退治されたと伝わる怪物・鵺を組み合わせている。",

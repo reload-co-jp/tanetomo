@@ -10,7 +10,14 @@
     "claimIds": ["fgo-tia-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ティアマトは、メソポタミア神話のティアマト本人として登場する。作品に取り入れられているのは、立場・役割「原初の海の女神」、エピソード「怪物たちの母」、エピソード「マルドゥクによる死」。",
+    "claimIds": [
+      "fgo-tia-work",
+      "fgo-tia-myth-origin",
+      "fgo-tia-myth-monsters",
+      "fgo-tia-myth-death"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,13 @@
     "claimIds": ["p4-yosuke-work", "p4-yosuke-hero"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "花村陽介は、スサノオを能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「児雷也（ジライヤ）」も取り入れられている。",
+    "claimIds": [
+      "p4-yosuke-work-jiraiya",
+      "p4-yosuke-myth",
+      "p4-yosuke-jiraiya-myth"
+    ]
   },
   "motifs": [
     {

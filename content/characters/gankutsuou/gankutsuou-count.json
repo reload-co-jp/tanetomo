@@ -10,7 +10,14 @@
     "claimIds": ["gkt-ct-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "モンテ・クリスト伯爵は、『モンテ・クリスト伯』のエドモン・ダンテス本人として登場する。作品に取り入れられているのは、エピソード「シャトー・ディフへの投獄」、能力「脱獄と変身」。",
+    "claimIds": [
+      "gkt-ct-work",
+      "gkt-ct-myth-arrest",
+      "gkt-ct-myth-faria",
+      "gkt-ct-myth-escape"
+    ]
   },
   "motifs": [
     {

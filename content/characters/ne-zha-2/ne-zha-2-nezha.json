@@ -10,7 +10,18 @@
     "claimIds": ["nz2-nezha-work", "nz2-nezha-work-lotus"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "哪吒は、中国神話の哪吒本人として登場する。作品に取り入れられているのは、設定・世界観「霊珠の化身」、エピソード「蓮の化身として再生」、立場・役割「竜王の子・敖丙との関係」。",
+    "claimIds": [
+      "nz2-nezha-work",
+      "nz2-nezha-work-pearl",
+      "nz2-nezha-myth-birth",
+      "nz2-nezha-work-lotus",
+      "nz2-nezha-myth-lotus",
+      "nz2-nezha-work-friend",
+      "nz2-nezha-work-share",
+      "nz2-nezha-myth-aobing"
+    ]
   },
   "nameOrigin": {
     "text": "『封神演義』で、李靖の三男として陳塘関に生まれた少年神・哪吒。",

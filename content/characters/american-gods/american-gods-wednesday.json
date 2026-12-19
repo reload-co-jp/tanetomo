@@ -10,7 +10,14 @@
     "claimIds": ["amg-wd-work", "amg-wd-work-tree"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ミスター・ウェンズデイは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、名前「北欧神話の主神オーディン」、エピソード「世界樹に吊るされる」。",
+    "claimIds": [
+      "amg-wd-work",
+      "amg-wd-myth-chief",
+      "amg-wd-work-tree",
+      "amg-wd-myth-hang"
+    ]
   },
   "nameOrigin": {
     "text": "英語の Wednesday（水曜日）は「ウォドン（オーディン）の日」に由来し、名前そのものが正体を示している。",

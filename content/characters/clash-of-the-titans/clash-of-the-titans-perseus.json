@@ -10,7 +10,16 @@
     "claimIds": ["cot-pe-work-birth", "cot-pe-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ペルセウスは、ギリシャ神話のペルセウス本人として登場する。作品に取り入れられているのは、エピソード「箱に入れて海へ流される」、エピソード「メデューサ退治」、エピソード「アンドロメダの救出」。",
+    "claimIds": [
+      "cot-pe-work-birth",
+      "cot-pe-myth-birth",
+      "cot-pe-work",
+      "cot-pe-myth-medusa",
+      "cot-pe-work-kraken",
+      "cot-pe-myth-andromeda"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の英雄ペルセウスから。",

@@ -10,7 +10,14 @@
     "claimIds": ["hds-ha-work", "hds-ha-work-persephone"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、立場・役割「冥界の王」、エピソード「ペルセポネとザクロ」。",
+    "claimIds": [
+      "hds-ha-work",
+      "hds-ha-myth-lot",
+      "hds-ha-work-persephone",
+      "hds-ha-myth-pomegranate"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデスから。",

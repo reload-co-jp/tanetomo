@@ -10,7 +10,9 @@
     "claimIds": ["op-mars-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "マーカス・マーズ聖は、以津真天を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["op-mars-work", "op-mars-myth"]
   },
   "motifs": [
     {

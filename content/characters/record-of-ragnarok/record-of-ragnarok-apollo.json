@@ -10,7 +10,13 @@
     "claimIds": ["ror-apollo-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アポロンは、ギリシャ神話のアポロン本人として登場する。作品に取り入れられているのは、名前「光明神アポロン」、武器・道具「アルテミスの糸」。",
+    "claimIds": [
+      "ror-apollo-work",
+      "ror-apollo-myth-bow",
+      "ror-apollo-myth-twin"
+    ]
   },
   "motifs": [
     {

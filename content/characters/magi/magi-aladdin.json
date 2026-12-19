@@ -10,7 +10,9 @@
     "claimIds": ["magi-aladdin-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "アラジンは、『千夜一夜物語』のアラジンをモデルにした作品独自のキャラクターで、おもに武器・道具の面で元ネタを踏まえている。",
+    "claimIds": ["magi-aladdin-work", "magi-aladdin-myth"]
   },
   "nameOrigin": {
     "text": "「アラジンと魔法のランプ」の主人公アラジンにちなむ。",

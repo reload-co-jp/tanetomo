@@ -10,7 +10,14 @@
     "claimIds": ["tp-js-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジョン・シルバーは、『宝島』のロング・ジョン・シルヴァー本人として登場する。作品に取り入れられているのは、外見「機械の体とペット」、エピソード「宝と少年」。",
+    "claimIds": [
+      "tp-js-work",
+      "tp-js-myth-leg",
+      "tp-js-work-end",
+      "tp-js-myth-escape"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,14 @@
     "claimIds": ["hs-dj-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "妲己は、中国神話の妲己本人として登場する。作品に取り入れられているのは、立場・役割「妲己（千年狐狸精）」、設定・世界観「女媧の命」。",
+    "claimIds": [
+      "hs-dj-work-body",
+      "hs-dj-myth-fox",
+      "hs-dj-work-nuwa",
+      "hs-dj-myth-nuwa"
+    ]
   },
   "motifs": [
     {

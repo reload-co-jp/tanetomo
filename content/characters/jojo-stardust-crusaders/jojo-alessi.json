@@ -10,7 +10,9 @@
     "claimIds": ["jj-alessi-work", "jj-alessi-work-nine"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "アレッシーは、セトを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["jj-alessi-work-set", "jj-alessi-myth", "jj-alessi-myth-eye"]
   },
   "motifs": [
     {

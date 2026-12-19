@@ -10,7 +10,9 @@
     "claimIds": ["stk-gy-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "関羽は、三国志の関羽本人として登場する。作品に取り入れられているのは、武器・道具「青龍偃月刀」、設定・世界観「神となる武人」。",
+    "claimIds": ["stk-gy-work", "stk-gy-myth-wine"]
   },
   "motifs": [
     {

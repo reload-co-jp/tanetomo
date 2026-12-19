@@ -10,7 +10,9 @@
     "claimIds": ["smt5-koshi-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "越水ハヤオは、月読命（ツクヨミ）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["smt5-koshi-work", "smt5-koshi-myth"]
   },
   "motifs": [
     {

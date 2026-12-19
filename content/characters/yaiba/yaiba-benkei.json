@@ -12,7 +12,9 @@
     "claimIds": ["yb-benkei-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "武蔵坊弁慶は、日本の伝説の武蔵坊弁慶本人として登場する。作品に取り入れられているのは、エピソード「千本の太刀集め」、立場・役割「義経の家来」。",
+    "claimIds": ["yb-benkei-work", "yb-benkei-gikeiki", "yb-benkei-stand"]
   },
   "motifs": [
     {

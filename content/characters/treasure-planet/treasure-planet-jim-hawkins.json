@@ -10,7 +10,15 @@
     "claimIds": ["tp-jh-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ジム・ホーキンスは、『宝島』のジム・ホーキンズ本人として登場する。作品に取り入れられているのは、エピソード「宿屋の少年と宝の地図」、エピソード「反乱の計画を立ち聞きする」。",
+    "claimIds": [
+      "tp-jh-work",
+      "tp-jh-myth-inn",
+      "tp-jh-myth-map",
+      "tp-jh-work-mutiny",
+      "tp-jh-myth-barrel"
+    ]
   },
   "motifs": [
     {

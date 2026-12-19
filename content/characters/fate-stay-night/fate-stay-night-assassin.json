@@ -10,7 +10,14 @@
     "claimIds": ["fsn-as-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "アサシンは、佐々木小次郎の名前を借りた作品独自のキャラクター。ほかに、名前「『佐々木小次郎』という名」、武器・道具「長い太刀」も取り入れられている。",
+    "claimIds": [
+      "fsn-as-work",
+      "fsn-as-myth-name",
+      "fsn-as-work-sword",
+      "fsn-as-myth-sword"
+    ]
   },
   "nameOrigin": {
     "text": "巌流島で宮本武蔵と戦ったとされる剣客・佐々木小次郎から。",

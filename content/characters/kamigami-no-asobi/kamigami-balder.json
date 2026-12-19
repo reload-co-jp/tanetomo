@@ -10,7 +10,14 @@
     "claimIds": ["kami-balder-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "バルドル・フリングホルニは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、名前「光の神バルドル」、名前「フリングホルニ」、立場・役割「ロキとの関係」。",
+    "claimIds": [
+      "kami-balder-work",
+      "kami-balder-myth-light",
+      "kami-balder-myth-ship",
+      "kami-balder-myth-loki"
+    ]
   },
   "motifs": [
     {

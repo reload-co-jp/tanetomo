@@ -10,7 +10,9 @@
     "claimIds": ["aib-mira-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "ミラは、『不思議の国のアリス』のハートの女王を立場・役割のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["aib-mira-work", "aib-mira-myth"]
   },
   "nameOrigin": {
     "text": "本名は加納未来（かのう みら）。「ハートのクイーン」として、原作のハートの女王にあたる。",

@@ -10,7 +10,9 @@
     "claimIds": ["amg-cz-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "チェルノボグは、スラヴ神話のチェルノボグ本人として登場する。作品に取り入れられているのは、名前「黒い神」。",
+    "claimIds": ["amg-cz-work", "amg-cz-myth-black"]
   },
   "motifs": [
     {

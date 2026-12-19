@@ -10,7 +10,15 @@
     "claimIds": ["mt-lo-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、名前「ラウフェイの子ロキ」、性格「嘘と悪戯」、能力「変身と幻術」。",
+    "claimIds": [
+      "mt-lo-work",
+      "mt-lo-myth-origin",
+      "mt-lo-work-thor1",
+      "mt-lo-work-magic",
+      "mt-lo-myth-shape"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話の悪戯の神ロキがモデル。フルネームの「ロキ・ラウフェイソン」は「ラウフェイの息子」の意で、原典にも「ロキ・ラウフェイヤルソン」の呼び名がある。",

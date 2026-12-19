@@ -10,7 +10,9 @@
     "claimIds": ["fgo-dv-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "レオナルド・ダ・ヴィンチは、史実のレオナルド・ダ・ヴィンチ本人として登場する。作品に取り入れられているのは、外見「モナ・リザの姿」、立場・役割「万能の天才」。",
+    "claimIds": ["fgo-dv-work", "fgo-dv-myth-mona"]
   },
   "nameOrigin": {
     "text": "ルネサンスの画家・発明家レオナルド・ダ・ヴィンチ。",

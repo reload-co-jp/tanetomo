@@ -10,7 +10,9 @@
     "claimIds": ["h2-pos-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、立場・役割「海の神」。",
+    "claimIds": ["h2-pos-work", "h2-pos-myth-lot"]
   },
   "motifs": [
     {

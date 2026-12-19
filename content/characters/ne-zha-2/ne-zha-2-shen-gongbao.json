@@ -9,7 +9,15 @@
     "claimIds": ["nz2-sg-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "申公豹は、中国神話の申公豹本人として登場する。作品に取り入れられているのは、立場・役割「闡教の異端児」、設定・世界観「竜族と東海」、エピソード「南極仙翁と白鶴童子」。",
+    "claimIds": [
+      "nz2-sg-work",
+      "nz2-sg-myth-tempt",
+      "nz2-sg-myth-end",
+      "nz2-sg-work-guard",
+      "nz2-sg-work-wuliang"
+    ]
   },
   "nameOrigin": {
     "text": "『封神演義』で元始天尊に学んだ道士、申公豹。",

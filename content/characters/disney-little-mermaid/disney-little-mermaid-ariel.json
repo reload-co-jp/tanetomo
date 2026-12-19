@@ -10,7 +10,9 @@
     "claimIds": ["dlm-ariel-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "アリエルは、アンデルセンの『人魚姫』をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「声と引き換えの足」も取り入れられている。",
+    "claimIds": ["dlm-ariel-work", "dlm-ariel-myth-soul", "dlm-ariel-myth-end"]
   },
   "motifs": [
     {

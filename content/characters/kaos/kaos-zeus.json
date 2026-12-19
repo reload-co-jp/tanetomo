@@ -9,7 +9,16 @@
     "claimIds": ["kaos-zeus-work", "kaos-zeus-work-prophecy"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、エピソード「王座を脅かす予言」、立場・役割「プロメテウスへの罰」。",
+    "claimIds": [
+      "kaos-zeus-work-prophecy",
+      "kaos-zeus-work-fates",
+      "kaos-zeus-myth-metis",
+      "kaos-zeus-myth-cronus",
+      "kaos-zeus-work",
+      "kaos-pr-myth-chain"
+    ]
   },
   "motifs": [
     {

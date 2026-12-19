@@ -10,7 +10,16 @@
     "claimIds": ["ror-hades-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」、武器・道具「キュクロプスの兜」。",
+    "claimIds": [
+      "ror-hades-work",
+      "ror-hades-work-round",
+      "ror-hades-myth-kids",
+      "ror-hades-myth-lot",
+      "ror-hades-work-bident",
+      "ror-hades-myth-cyclopes"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の冥界の王ハデスそのもの。",

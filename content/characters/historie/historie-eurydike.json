@@ -11,7 +11,9 @@
     "claimIds": ["hs-eurydike-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "エウリュディケは、史書に伝わるフィリッポス2世の妃（アッタロスの姪）本人として登場する。作品に取り入れられているのは、エピソード「アッタロスの姪とフィリッポスの結婚」。",
+    "claimIds": ["hs-eurydike-work", "hs-eurydike-myth"]
   },
   "motifs": [
     {

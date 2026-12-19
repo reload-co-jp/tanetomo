@@ -11,7 +11,9 @@
     "claimIds": ["nb-yukime-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ゆきめは、怪談に語られる雪女本人として登場する。作品に取り入れられているのは、名前「雪女」。",
+    "claimIds": ["nb-yukime-work", "nb-yukime-myth"]
   },
   "motifs": [
     {

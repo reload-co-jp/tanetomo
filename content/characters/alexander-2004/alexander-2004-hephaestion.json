@@ -10,7 +10,13 @@
     "claimIds": ["alx04-hp-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘファイスティオンは、史実のヘファイスティオン本人として登場する。作品に取り入れられているのは、エピソード「アキレウスとパトロクロス」、エピソード「友の死」。",
+    "claimIds": [
+      "alx04-hp-work",
+      "alx04-hp-myth-achilles",
+      "alx04-hp-myth-death"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,9 @@
     "claimIds": ["gow-freya-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "フレイヤは、北欧神話のフレイヤ本人として登場する。作品に取り入れられているのは、名前「フレイヤ」、立場・役割「フリッグ（バルドルの母）」。",
+    "claimIds": ["gow-freya-work", "gow-freya-myth", "gow-freya-myth-frigg"]
   },
   "motifs": [
     {

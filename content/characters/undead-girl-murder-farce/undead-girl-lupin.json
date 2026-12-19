@@ -10,7 +10,9 @@
     "claimIds": ["ugmf-lupin-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アルセーヌ・ルパンは、『アルセーヌ・ルパン』のアルセーヌ・ルパン本人として登場する。作品に取り入れられているのは、名前「怪盗紳士ルパン」。",
+    "claimIds": ["ugmf-lupin-work", "ugmf-lupin-myth"]
   },
   "motifs": [
     {

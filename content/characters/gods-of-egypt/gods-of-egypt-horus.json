@@ -10,7 +10,15 @@
     "claimIds": ["goe-ho-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ホルスは、エジプト神話のホルス本人として登場する。作品に取り入れられているのは、エピソード「セトに目を奪われる」、筋立て・展開「父オシリスの仇討ち」。",
+    "claimIds": [
+      "goe-ho-work",
+      "goe-ho-myth-eye",
+      "goe-ho-work-ra",
+      "goe-ho-myth-train",
+      "goe-ho-myth-win"
+    ]
   },
   "nameOrigin": {
     "text": "エジプト神話の天空神ホルスから。",

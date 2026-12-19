@@ -10,7 +10,9 @@
     "claimIds": ["kami-anubis-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アヌビス・マアトは、エジプト神話のアヌビス本人として登場する。作品に取り入れられているのは、名前「死者の神アヌビス」、名前「真理の女神マアト」。",
+    "claimIds": ["kami-anubis-work", "kami-anubis-myth-scale"]
   },
   "motifs": [
     {

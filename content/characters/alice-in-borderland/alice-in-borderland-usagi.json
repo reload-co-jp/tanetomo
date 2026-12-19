@@ -10,7 +10,9 @@
     "claimIds": ["aib-usagi-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "ウサギは、『不思議の国のアリス』の白ウサギを名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["aib-usagi-work", "aib-usagi-myth"]
   },
   "nameOrigin": {
     "text": "本名は宇佐木柚葉（うさぎ ゆずは）。原作でアリスを不思議の国へ導く白ウサギにちなむ。",

@@ -10,7 +10,14 @@
     "claimIds": ["hb96-es-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "エスメラルダは、『ノートルダム・ド・パリ』のエスメラルダ本人として登場する。作品に取り入れられているのは、エピソード「さらし者のカジモドを助ける」、立場・役割「フロロに執着される」。",
+    "claimIds": [
+      "hb96-es-work",
+      "hb96-es-myth-water",
+      "hb96-es-work-frollo",
+      "hb96-es-myth-frame"
+    ]
   },
   "motifs": [
     {

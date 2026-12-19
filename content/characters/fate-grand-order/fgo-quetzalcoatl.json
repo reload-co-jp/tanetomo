@@ -10,7 +10,9 @@
     "claimIds": ["fgo-qc-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ケツァル・コアトルは、アステカ神話のケツァルコアトル本人として登場する。作品に取り入れられているのは、名前「羽毛ある蛇」、立場・役割「風の神・トゥーラの神」。",
+    "claimIds": ["fgo-qc-work", "fgo-qc-myth-name", "fgo-qc-myth-wind"]
   },
   "motifs": [
     {

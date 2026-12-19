@@ -15,7 +15,9 @@
     "claimIds": ["pk-tomo-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "ともっこは、昔話「桃太郎」のお供（犬・猿・雉）をモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。",
+    "claimIds": ["pk-tomo-work", "pk-tomo-myth"]
   },
   "motifs": [
     {

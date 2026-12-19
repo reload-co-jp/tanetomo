@@ -10,7 +10,9 @@
     "claimIds": ["gow-kratos-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "クレイトスは、クラトス（力）の名前を借りた作品独自のキャラクター。",
+    "claimIds": ["gow-kratos-work", "gow-kratos-myth"]
   },
   "motifs": [
     {

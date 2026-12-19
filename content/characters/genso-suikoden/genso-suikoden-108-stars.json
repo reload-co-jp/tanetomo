@@ -11,7 +11,14 @@
     "claimIds": ["gs-108-work"]
   },
   "relation": {
-    "type": "motif"
+    "type": "motif",
+    "text": "設定「108星」は、『水滸伝』の百八の魔星を設定・世界観のモチーフとして取り入れた作品独自の設定。ほかに、設定・世界観「名を刻んだ石碣」も取り入れられている。",
+    "claimIds": [
+      "gs-108-work",
+      "gs-108-work-scale",
+      "gs-108-myth-demons",
+      "gs-108-myth-stone"
+    ]
   },
   "nameOrigin": {
     "text": "『水滸伝』で梁山泊に集う天罡星三十六人・地煞星七十二人、あわせて百八人の好漢から。",

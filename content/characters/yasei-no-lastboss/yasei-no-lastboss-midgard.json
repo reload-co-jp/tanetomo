@@ -13,7 +13,9 @@
     "claimIds": ["lb-mg-work"]
   },
   "relation": {
-    "type": "namesake"
+    "type": "namesake",
+    "text": "設定「ミズガルズ」は、ミズガルズ（北欧神話）の名前を借りた作品独自の設定。",
+    "claimIds": ["lb-mg-work", "lb-myth-midgard"]
   },
   "motifs": [
     {

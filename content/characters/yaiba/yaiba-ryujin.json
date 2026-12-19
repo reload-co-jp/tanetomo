@@ -13,7 +13,9 @@
     "claimIds": ["yb-ryujin-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "龍神は、『竹取物語』の龍の首の玉の話をモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": ["yb-ryujin-work", "yb-ryujin-myth"]
   },
   "motifs": [
     {

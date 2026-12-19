@@ -10,7 +10,9 @@
     "claimIds": ["h2-pr-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、エピソード「ゼウスによる幽閉」、性格「ゼウスと知恵を競う」。",
+    "claimIds": ["h2-pr-work", "h2-pr-myth-chain", "h2-pr-myth-mecone"]
   },
   "nameOrigin": {
     "text": "ギリシャ神話のティタン、プロメテウスがモデル。",

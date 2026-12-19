@@ -10,7 +10,18 @@
     "claimIds": ["fsn-berserker-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "バーサーカーは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（英雄）」、能力「十二の功業」、性格「ヘラがもたらした狂気」。",
+    "claimIds": [
+      "fsn-berserker-work",
+      "fsn-berserker-myth-parents",
+      "fsn-berserker-work-godhand",
+      "fsn-berserker-myth-pythia",
+      "fsn-berserker-myth-twelve",
+      "fsn-berserker-myth-immortal",
+      "fsn-berserker-work-madness",
+      "fsn-berserker-myth-madness"
+    ]
   },
   "nameOrigin": {
     "text": "真名「ヘラクレス」は、ギリシャ神話を代表する英雄ヘラクレスに由来する。",

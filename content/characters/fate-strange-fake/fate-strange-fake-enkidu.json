@@ -10,7 +10,15 @@
     "claimIds": ["fsf-en-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "エルキドゥは、メソポタミア神話のエンキドゥ本人として登場する。作品に取り入れられているのは、設定・世界観「神々が造った者」、能力「獣とともに」、エピソード「シャムハトとの出会い」、エピソード「ギルガメシュとの決闘」。",
+    "claimIds": [
+      "fsf-en-work",
+      "fsf-en-myth-creation",
+      "fsf-en-myth-beasts",
+      "fsf-en-myth-woman",
+      "fsf-en-myth-wrestle"
+    ]
   },
   "nameOrigin": {
     "text": "『ギルガメシュ叙事詩』でギルガメシュの友となるエンキドゥがモデル。Fateシリーズでは「エルキドゥ」と表記される。",

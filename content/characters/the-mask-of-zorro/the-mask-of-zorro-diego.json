@@ -10,7 +10,9 @@
     "claimIds": ["moz-dg-work", "moz-dg-work-mentor"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ドン・ディエゴ・デ・ラ・ベガは、『怪傑ゾロ』のゾロ本人として登場する。作品に取り入れられているのは、立場・役割「覆面の剣士ゾロ」、エピソード「正体の露見」。",
+    "claimIds": ["moz-dg-work", "moz-dg-myth-sergeant", "moz-dg-myth-mask"]
   },
   "nameOrigin": {
     "text": "ジョンストン・マッカリー『カピストラーノの呪い』で、ゾロの正体として描かれるドン・ディエゴ・ベガから。",

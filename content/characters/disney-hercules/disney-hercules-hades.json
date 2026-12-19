@@ -10,7 +10,15 @@
     "claimIds": ["dh-hades-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」、エピソード「ティタン（タイタン族）」。",
+    "claimIds": [
+      "dh-hades-work",
+      "dh-hades-myth-kids",
+      "dh-hades-myth-lot",
+      "dh-hades-work-titans",
+      "dh-hades-myth-titans"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の冥界の王ハデスそのもの。",

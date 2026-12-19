@@ -10,7 +10,14 @@
     "claimIds": ["mt-he-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘラは、北欧神話のヘル本人として登場する。作品に取り入れられているのは、立場・役割「死者の国の女王ヘル」、外見「際立つ姿」、エピソード「ラグナロクとスルト」。",
+    "claimIds": [
+      "mt-he-work",
+      "mt-he-myth-hel",
+      "mt-he-work-ragnarok",
+      "mt-he-myth-ragnarok"
+    ]
   },
   "nameOrigin": {
     "text": "北欧神話で死者の国を支配する女神ヘルがモデル。",

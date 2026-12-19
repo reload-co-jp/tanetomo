@@ -10,7 +10,14 @@
     "claimIds": ["ygt-ys-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "源義経は、日本の伝説の源義経本人として登場する。作品に取り入れられているのは、設定・世界観「鞍馬の牛若」、筋立て・展開「兄・頼朝との対立」。",
+    "claimIds": [
+      "ygt-ys-work",
+      "ygt-ys-work-names",
+      "ygt-ys-myth-kurama",
+      "ygt-ys-myth-koromo"
+    ]
   },
   "nameOrigin": {
     "text": "源平の争乱で活躍した武将・源義経そのもの。",

@@ -10,7 +10,14 @@
     "claimIds": ["ror-odin-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、名前「オーディン（万物の父）」、外見「片目」、外見「フギンとムニン」。",
+    "claimIds": [
+      "ror-odin-work",
+      "ror-odin-myth-chief",
+      "ror-odin-myth-eye",
+      "ror-odin-myth-ravens"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の最高神オーディンそのもの。",

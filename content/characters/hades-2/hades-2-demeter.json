@@ -10,7 +10,9 @@
     "claimIds": ["h2-dem-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "デメテルは、ギリシャ神話のデメテル本人として登場する。作品に取り入れられているのは、立場・役割「実りの女神」。",
+    "claimIds": ["h2-dem-work", "h2-dem-myth-famine"]
   },
   "motifs": [
     {

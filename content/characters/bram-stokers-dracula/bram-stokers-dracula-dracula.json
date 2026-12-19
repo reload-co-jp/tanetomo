@@ -10,7 +10,14 @@
     "claimIds": ["bsd-dr-work", "bsd-dr-work-mina"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ドラキュラ伯爵は、『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。作品に取り入れられているのは、設定・世界観「トルコと戦った武将」、エピソード「ロンドンへの移住」。",
+    "claimIds": [
+      "bsd-dr-work",
+      "bsd-dr-myth-turk",
+      "bsd-dr-work-mina",
+      "bsd-dr-myth-mirror"
+    ]
   },
   "nameOrigin": {
     "text": "ブラム・ストーカー『吸血鬼ドラキュラ』の伯爵から。本作ではワラキア公ヴラド・ドラキュラと同一人物とされる。",

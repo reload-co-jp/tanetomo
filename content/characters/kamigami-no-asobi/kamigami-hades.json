@@ -10,7 +10,14 @@
     "claimIds": ["kami-hades-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ハデス・アイドネウスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「冥府の神ハデス」、性格「忌み嫌われる神」。",
+    "claimIds": [
+      "kami-hades-work",
+      "kami-hades-myth-lot",
+      "kami-hades-myth-name",
+      "kami-hades-myth-hated"
+    ]
   },
   "motifs": [
     {

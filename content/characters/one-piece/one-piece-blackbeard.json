@@ -10,7 +10,9 @@
     "claimIds": ["op-bb-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "マーシャル・D・ティーチは、「黒ひげ」ティーチをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["op-bb-work", "op-bb-work-name", "op-bb-myth-beard"]
   },
   "nameOrigin": {
     "text": "モデルは、実在したイギリスの海賊「黒髭」エドワード・ティーチ。",

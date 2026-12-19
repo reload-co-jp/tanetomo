@@ -11,7 +11,9 @@
     "claimIds": ["sy-gyu-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "事件「牛魔王蘇生実験」は、『西遊記』の牛魔王と哪吒太子の話をモデルにした作品独自の事件で、おもに筋立て・展開の面で元ネタを踏まえている。ほかに、筋立て・展開「西天取経の旅」も取り入れられている。",
+    "claimIds": ["sy-gyu-work", "sy-gyu-myth"]
   },
   "motifs": [
     {

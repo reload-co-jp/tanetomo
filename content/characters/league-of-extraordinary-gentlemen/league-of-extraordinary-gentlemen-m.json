@@ -10,7 +10,9 @@
     "claimIds": ["lxg-m-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "M（モリアーティ教授）は、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、立場・役割「犯罪界の黒幕」、筋立て・展開「ホームズの宿敵」。",
+    "claimIds": ["lxg-m-work", "lxg-m-myth-napoleon", "lxg-m-myth-falls"]
   },
   "motifs": [
     {

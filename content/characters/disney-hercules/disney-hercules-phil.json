@@ -10,7 +10,13 @@
     "claimIds": ["dh-phil-work"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "フィルは、ギリシャ神話のピロクテテスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": [
+      "dh-phil-work",
+      "dh-phil-myth-pyre",
+      "dh-phil-myth-pyre-variant"
+    ]
   },
   "nameOrigin": {
     "text": "本名「ピロクテテス」は、ヘラクレスの火葬の薪に火をつけた人物として伝わるピロクテテスと同じ名である。",

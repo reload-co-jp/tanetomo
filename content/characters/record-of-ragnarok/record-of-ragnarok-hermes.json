@@ -10,7 +10,17 @@
     "claimIds": ["ror-hermes-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、立場・役割「ゼウスの伝令」、性格「いたずら者」、エピソード「竪琴の発明」。",
+    "claimIds": [
+      "ror-hermes-work",
+      "ror-hermes-myth-birth",
+      "ror-hermes-myth-herald",
+      "ror-hermes-work-trick",
+      "ror-hermes-myth-cattle",
+      "ror-hermes-work-violin",
+      "ror-hermes-myth-lyre"
+    ]
   },
   "nameOrigin": {
     "text": "名前はギリシャ神話の神々の使者ヘルメスそのもの。",

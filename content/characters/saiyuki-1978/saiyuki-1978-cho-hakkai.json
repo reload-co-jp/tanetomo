@@ -10,7 +10,9 @@
     "claimIds": ["sy78-hk-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "猪八戒は、中国神話の猪八戒本人として登場する。作品に取り入れられているのは、性格「大食いで女好き」、称号・肩書き「天蓬元帥」。",
+    "claimIds": ["sy78-hk-work", "sy78-hk-myth-end", "sy78-hk-myth-origin"]
   },
   "motifs": [
     {

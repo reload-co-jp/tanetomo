@@ -10,7 +10,9 @@
     "claimIds": ["lxg-nm-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ネモ船長は、『海底二万里』のネモ船長本人として登場する。作品に取り入れられているのは、設定・世界観「ノーチラス号」。",
+    "claimIds": ["lxg-nm-work", "lxg-nm-myth-nautilus"]
   },
   "motifs": [
     {

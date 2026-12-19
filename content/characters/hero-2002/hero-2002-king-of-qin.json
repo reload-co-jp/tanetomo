@@ -10,7 +10,14 @@
     "claimIds": ["hero-qn-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "秦王は、史実の始皇帝本人として登場する。作品に取り入れられているのは、エピソード「刺客に狙われる秦王」、称号・肩書き「天下統一と『皇帝』」。",
+    "claimIds": [
+      "hero-qn-work",
+      "hero-qn-myth-jingke",
+      "hero-qn-work-tianxia",
+      "hero-qn-myth-title"
+    ]
   },
   "nameOrigin": {
     "text": "戦国時代の秦の王・政、のちに中国を統一して始皇帝と称した人物から。",

@@ -10,7 +10,13 @@
     "claimIds": ["da-aladdin-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "アラジンは、『千夜一夜物語』のアラジン本人として登場する。作品に取り入れられているのは、名前「アラジンと魔法のランプ」、エピソード「王女との結婚」。",
+    "claimIds": [
+      "da-aladdin-work",
+      "da-aladdin-myth-lamp",
+      "da-aladdin-myth-princess"
+    ]
   },
   "motifs": [
     {

@@ -10,7 +10,9 @@
     "claimIds": ["dh-meg-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "メガラは、ギリシャ神話のメガラ（ヘラクレスの最初の妻）本人として登場する。作品に取り入れられているのは、名前「メガラ（ヘラクレスの最初の妻）」。",
+    "claimIds": ["dh-meg-work", "dh-meg-myth-wife", "dh-meg-myth-madness"]
   },
   "nameOrigin": {
     "text": "名前は、原典でヘラクレスの最初の妻とされるメガラと同じである。",

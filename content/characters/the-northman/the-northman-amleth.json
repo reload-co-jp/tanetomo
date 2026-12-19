@@ -10,7 +10,14 @@
     "claimIds": ["nm-am-work", "nm-am-work-iceland"]
   },
   "relation": {
-    "type": "model"
+    "type": "model",
+    "text": "アムレートは、『ハムレット』の王子ハムレットとその原型の伝承をモデルにした作品独自のキャラクターで、おもに筋立て・展開の面で元ネタを踏まえている。ほかに、エピソード「オーディンのワタリガラス」も取り入れられている。",
+    "claimIds": [
+      "nm-am-work",
+      "nm-am-myth-ghost",
+      "nm-am-work-ravens",
+      "nm-am-myth-ravens"
+    ]
   },
   "nameOrigin": {
     "text": "サクソ・グラマティクス『デンマーク人の事績』のアムレートの伝説から。この伝説はシェイクスピア『ハムレット』の源流とされる。",

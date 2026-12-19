@@ -10,7 +10,14 @@
     "claimIds": ["rgn-mg-work"]
   },
   "relation": {
-    "type": "reincarnation"
+    "type": "reincarnation",
+    "text": "マグネは、北欧神話のトールの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「雷神トールの生まれ変わり」、名前「トールの息子マグニ」。",
+    "claimIds": [
+      "rgn-mg-work",
+      "rgn-mg-myth-strong",
+      "rgn-mg-work-laurits",
+      "rgn-mg-myth-magni"
+    ]
   },
   "nameOrigin": {
     "text": "トールの息子の名マグニを思わせる名前で、本人はトールの生まれ変わりとされる。",

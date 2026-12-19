@@ -10,7 +10,9 @@
     "claimIds": ["fgo-nero-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ネロ・クラウディウスは、史実のネロ本人として登場する。作品に取り入れられているのは、名前「ローマ皇帝ネロ」、武器・道具「黄金宮（ドムス・アウレア）」。",
+    "claimIds": ["fgo-nero-work", "fgo-nero-myth-stage", "fgo-nero-myth-domus"]
   },
   "motifs": [
     {

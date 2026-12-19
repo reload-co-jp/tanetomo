@@ -10,7 +10,14 @@
     "claimIds": ["sq57-sq-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "雪の女王は、『アンデルセン童話』の雪の女王本人として登場する。作品に取り入れられているのは、エピソード「カイを連れ去る」、武器・道具「心を凍らせる鏡のかけら」。",
+    "claimIds": [
+      "sq57-sq-work-kai",
+      "sq57-sq-myth-queen",
+      "sq57-sq-work",
+      "sq57-sq-myth-mirror"
+    ]
   },
   "nameOrigin": {
     "text": "アンデルセン『雪の女王』の雪の女王から。",

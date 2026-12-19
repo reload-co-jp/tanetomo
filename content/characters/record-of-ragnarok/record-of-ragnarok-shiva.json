@@ -10,7 +10,15 @@
     "claimIds": ["ror-shiva-work", "ror-shiva-work-body"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "シヴァは、インド神話のシヴァ本人として登場する。作品に取り入れられているのは、外見「三つの目」、設定・世界観「ルドラ」、性格「踊りの王」。",
+    "claimIds": [
+      "ror-shiva-work-look",
+      "ror-shiva-myth-eyes",
+      "ror-shiva-work-rudra",
+      "ror-shiva-myth-rudra",
+      "ror-shiva-work-dance"
+    ]
   },
   "nameOrigin": {
     "text": "名前はヒンドゥー教の三大神の一柱、シヴァに由来する。",

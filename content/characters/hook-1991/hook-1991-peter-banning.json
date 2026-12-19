@@ -10,7 +10,14 @@
     "claimIds": ["hk91-pb-work"]
   },
   "relation": {
-    "type": "same"
+    "type": "same",
+    "text": "ピーター・バニングは、『ピーター・パン』のピーター・パン本人として登場する。作品に取り入れられているのは、名前「ピーター・パンの正体」、エピソード「生まれてすぐ逃げ出した」。",
+    "claimIds": [
+      "hk91-pb-work",
+      "hk91-pb-myth-one",
+      "hk91-pb-work-memory",
+      "hk91-pb-myth-ran"
+    ]
   },
   "motifs": [
     {
