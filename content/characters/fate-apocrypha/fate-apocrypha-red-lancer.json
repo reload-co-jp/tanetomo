@@ -9,6 +9,9 @@
     "text": "赤の陣営のランサー。肉体と一体化したような黄金の鎧をまとう青年で、真名はインドの叙事詩『マハーバーラタ』の大英雄カルナ。慎ましくも誇り高く、敵であってもその技量を称える。",
     "claimIds": ["fapo-karna-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名は『マハーバーラタ』の英雄カルナ。太陽神スーリヤとクンティーの子である。",
     "claimIds": ["fapo-karna-work", "fapo-karna-myth-birth"]

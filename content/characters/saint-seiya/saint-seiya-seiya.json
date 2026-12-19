@@ -9,6 +9,9 @@
     "text": "『聖闘士星矢』の主人公。女神アテナを守る聖闘士（セイント）の一人。",
     "claimIds": ["ss-seiya-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "title",

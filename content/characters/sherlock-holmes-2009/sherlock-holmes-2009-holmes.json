@@ -9,6 +9,9 @@
     "text": "ロンドンの私立探偵。相棒のワトソン医師とともにブラックウッド卿の連続殺人を阻止し、その後ブラックウッドが起こす超自然的な事件の数々を、科学と仕掛けによるものだと推理で暴いていく。",
     "claimIds": ["sh09-hl-work", "sh09-hl-work-reveal"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "アーサー・コナン・ドイルの名探偵シャーロック・ホームズから。",
     "claimIds": ["sh09-hl-work", "sh09-hl-myth-quote"]

@@ -10,6 +10,9 @@
     "text": "覇道十二星天の一人で、「牡牛」の座を与えられたミノタウロス。本名はアステリオス。",
     "claimIds": ["lb-taurus-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "name",

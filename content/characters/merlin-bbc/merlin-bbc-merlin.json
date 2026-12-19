@@ -9,6 +9,9 @@
     "text": "生まれつき強大な魔力をもつ若き魔法使い。キャメロットの宮廷侍医ガイウスのもとに身を寄せ、王子アーサーの命を救ったことで彼の召使いとなる。魔法が禁じられた国で、正体を隠したままアーサーを守り続ける。",
     "claimIds": ["mbbc-mr-work", "mbbc-mr-work-gift"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "アーサー王伝説の魔術師マーリンから。",
     "claimIds": ["mbbc-mr-work", "mbbc-mr-myth-birth"]

@@ -9,6 +9,9 @@
     "text": "政府の特務機関に所属する大佐。シータと同じくラピュタ王家の血を引き、ラピュタの力を手中に収めて新たなラピュタ王として全世界に君臨しようとする。",
     "claimIds": ["laputa-muska-work"]
   },
+  "relation": {
+    "type": "namesake"
+  },
   "motifs": [
     {
       "aspect": "setting",

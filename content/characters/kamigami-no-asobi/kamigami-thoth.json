@@ -9,6 +9,9 @@
     "text": "エジプトの知恵の神トト。学園の教師で、アヌビスの言葉を理解できる唯一の存在。",
     "claimIds": ["kami-thoth-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,9 @@
     "text": "物語の語り手。ゼウスによって岩に縛られているティタン。テュポンに敗れて助けを求めに来たゼウスと賭けをし、予知の力でフィニクスの物語を語る。",
     "claimIds": ["ifr-pr-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話のティタン、プロメテウスから。",
     "claimIds": ["ifr-pr-work", "ifr-pr-myth-chain"]

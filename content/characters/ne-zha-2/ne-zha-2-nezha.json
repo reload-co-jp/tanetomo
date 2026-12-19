@@ -9,6 +9,9 @@
     "text": "主人公。陳塘関の総兵・李靖の息子で、天地の気を凝縮した秘宝「混元珠」の片割れ「魔丸」の転生体。魔王になる宿命を背負い、前作の最後で天の雷に打たれて肉体を失ったが、師の太乙真人に魂を守られた。",
     "claimIds": ["nz2-nezha-work", "nz2-nezha-work-lotus"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『封神演義』で、李靖の三男として陳塘関に生まれた少年神・哪吒。",
     "claimIds": ["nz2-nezha-myth-birth"]

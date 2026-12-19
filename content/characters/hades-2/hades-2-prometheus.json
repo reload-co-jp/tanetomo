@@ -9,6 +9,9 @@
     "text": "クロノスの軍勢を率いてオリュンポス山を攻めるティタン。自分を幽閉したオリュンポスの神々への復讐を望んでいる。",
     "claimIds": ["h2-pr-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話のティタン、プロメテウスがモデル。",
     "claimIds": ["h2-pr-work", "h2-pr-myth-chain"]

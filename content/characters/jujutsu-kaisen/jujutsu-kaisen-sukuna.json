@@ -9,6 +9,9 @@
     "text": "「呪いの王」と呼ばれる存在。千年以上前の平安時代に最強の呪術師として恐れられ、その力は20本の指の形の呪物に分けて封じられていた。主人公・虎杖悠仁が指を飲み込んだことで、虎杖の体に宿る。",
     "claimIds": ["jjk-sukuna-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前と姿は、『日本書紀』に記された飛騨の人物・宿儺に由来する。",
     "claimIds": ["jjk-sukuna-work-origin", "jjk-sukuna-myth"]

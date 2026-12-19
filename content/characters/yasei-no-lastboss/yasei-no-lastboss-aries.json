@@ -9,6 +9,9 @@
     "text": "覇道十二星天の一人で、「牡羊」の座を与えられた世にも珍しい「虹色羊」。人の姿にもなれる。",
     "claimIds": ["lb-aries-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "originNoun": "神話",
   "motifs": [
     {

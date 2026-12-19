@@ -9,6 +9,9 @@
     "text": "海で暮らす魚の女の子。宗介と出会い、その血をなめたことで人間に近づく力を得る。人間になることを強く望み、宗介のもとへやってくる。",
     "claimIds": ["ponyo-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "role",

@@ -9,6 +9,9 @@
     "text": "人魚の王女。上海の造船所で働く青年ステファンに求婚し、人間と人魚の初めての結婚をする。",
     "claimIds": ["chao-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,9 @@
     "text": "ガリアを平定したローマの将軍。元老院の保守派と対立して内戦を起こし、独裁官の地位に上りつめる。野心家だが真意は見えにくく、敗れた敵には寛大にふるまう。",
     "claimIds": ["rome-cs-work", "rome-cs-work-character"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "共和政ローマの将軍・政治家ガイウス・ユリウス・カエサルそのもの。",
     "claimIds": ["rome-cs-work", "rome-cs-myth-rubicon"]

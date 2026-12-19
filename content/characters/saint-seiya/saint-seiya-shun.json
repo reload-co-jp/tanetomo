@@ -9,6 +9,9 @@
     "text": "アテナを守る聖闘士の一人で、アンドロメダ星座の聖衣をまとう。",
     "claimIds": ["ss-shun-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "title",

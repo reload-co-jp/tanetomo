@@ -9,6 +9,9 @@
     "text": "ラグナロクに神側の闘士として出場する「冥界の王」。ゼウス、ポセイドン、アダマスらギリシャ四兄弟の長兄とされる。",
     "claimIds": ["ror-hades-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の冥界の王ハデスそのもの。",
     "claimIds": ["ror-hades-work", "ror-hades-myth-lot"]

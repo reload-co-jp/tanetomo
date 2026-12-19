@@ -9,6 +9,9 @@
     "text": "高校生探偵・明智吾郎の怪盗としてのコードネーム。表向きのペルソナはロビン・フッドだが、もう一つの真のペルソナとして、北欧神話の神ロキを宿している。",
     "claimIds": ["p5-crow-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

@@ -9,6 +9,9 @@
     "text": "ヘファイストス・ファミリアを率いる女神で、ヘスティアの神友。",
     "claimIds": ["dm-hephaistos-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の鍛冶の神ヘパイストス（ヘファイストス）に由来する。",
     "claimIds": ["dm-hephaistos-work", "dm-hephaistos-myth-forge"]

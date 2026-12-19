@@ -10,6 +10,9 @@
     "text": "北条家に仕える信濃国諏訪の領主で、諏訪大社の神官。現人神として敬われ、未来が見えるとされる。鎌倉を逃れた時行を保護し、2年後に天を揺るがす英雄になると予言する。",
     "claimIds": ["nw-yorishige-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

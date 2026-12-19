@@ -9,6 +9,9 @@
     "text": "石から生まれた猿で、斉天大聖を名乗る。天界から追放されて500年後に三蔵法師の弟子となり、天竺への取経の旅に加わる。短気だが明るく人情味あふれる性格。",
     "claimIds": ["sy78-sg-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『西遊記』の主人公・孫悟空から。",
     "claimIds": ["sy78-sg-work", "sy78-sg-myth-stone"]

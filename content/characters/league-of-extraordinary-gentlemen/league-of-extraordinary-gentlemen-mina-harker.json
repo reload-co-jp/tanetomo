@@ -9,6 +9,9 @@
     "text": "化学者で格闘術の達人。ドラキュラ伯爵から受けた不死と吸血鬼の力を持ち続けている。同盟のメンバーで、かつてドリアン・グレイの恋人だった。",
     "claimIds": ["lxg-mh-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "ability",

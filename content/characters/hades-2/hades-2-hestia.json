@@ -9,6 +9,9 @@
     "text": "オリュンポスの神の一柱で、炉の女神。メリノエに敵を焼き焦がす炎の力を授ける。",
     "claimIds": ["h2-hes-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

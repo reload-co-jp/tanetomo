@@ -9,6 +9,9 @@
     "text": "百年戦争でフランスに勝利をもたらした「聖女」。廃棄物として黒王軍に加わっている。魔女として貶められ、火刑による苦痛に満ちた最期を遂げたことから、狂気と憎悪をにじませ、炎を操る。",
     "claimIds": ["dft-ja-work", "dft-ja-work-fire"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "百年戦争でオルレアンの包囲を解き、のちに火刑に処されたジャンヌ・ダルクそのもの。",
     "claimIds": ["dft-ja-work", "dft-ja-myth-death"]

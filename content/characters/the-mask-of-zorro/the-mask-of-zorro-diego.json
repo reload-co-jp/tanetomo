@@ -9,6 +9,9 @@
     "text": "初代ゾロ。1821年に正体をモンテロに見破られて妻を失い、20年間投獄される。脱獄後、盗賊の青年アレハンドロを弟子として鍛え、やがてゾロの名を彼に受け継がせる。",
     "claimIds": ["moz-dg-work", "moz-dg-work-mentor"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ジョンストン・マッカリー『カピストラーノの呪い』で、ゾロの正体として描かれるドン・ディエゴ・ベガから。",
     "claimIds": ["moz-dg-work", "moz-dg-myth-mask"]

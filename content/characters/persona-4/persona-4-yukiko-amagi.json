@@ -9,6 +9,9 @@
     "text": "主人公のクラスメート。全国的に有名な老舗旅館「天城屋旅館」の一人娘で、次期女将。",
     "claimIds": ["p4-yukiko-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

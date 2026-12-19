@@ -9,6 +9,9 @@
     "text": "ラグナロクに神側の闘士として出場する、ギリシャ神話の半神半人。「不屈の闘神」と呼ばれる。",
     "claimIds": ["ror-heracles-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の英雄ヘラクレスそのもの。",
     "claimIds": ["ror-heracles-work", "ror-heracles-myth-birth"]

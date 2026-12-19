@@ -9,6 +9,9 @@
     "text": "主人公のクラスメイトで弓道部の少女。明るく勝気な性格。父親は10年前の研究所の爆発事故で亡くなっている。",
     "claimIds": ["p3-yukari-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

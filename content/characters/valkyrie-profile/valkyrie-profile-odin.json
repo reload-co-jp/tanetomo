@@ -9,6 +9,9 @@
     "text": "アース神族の王。未来を語る「ユーミルの首」から神々の黄昏が近いことを聞かされ、ヴァン神族との最終戦争に備えて、戦乙女レナスに英雄の魂を集めさせる。",
     "claimIds": ["vp-od-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "北欧神話の主神オーディンから。",
     "claimIds": ["vp-od-work", "vp-od-myth-chief"]

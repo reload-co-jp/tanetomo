@@ -9,6 +9,9 @@
     "text": "本作の主人公である名もなき若い猿。孫悟空の死後、花果山の長老猿に送り出され、悟空の力が宿った宝具を集める旅に出る。旅の終わりに、自分こそが悟空の「心」を受け継ぐ後継者だと知らされる。",
     "claimIds": ["bmw-do-work", "bmw-do-work-end"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "nameOrigin": {
     "text": "モデルは『西遊記』の孫悟空。天命人は悟空そのものではなく、悟空の跡を継ぐ者として描かれる。",
     "claimIds": ["bmw-do-work", "bmw-do-myth-birth"]

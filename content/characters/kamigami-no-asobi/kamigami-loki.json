@@ -9,6 +9,9 @@
     "text": "北欧のいたずら好きの神。バルドルの幼なじみの親友で、トールとも行動をともにする。",
     "claimIds": ["kami-loki-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "personality",

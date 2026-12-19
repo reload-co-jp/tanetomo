@@ -9,6 +9,9 @@
     "text": "北欧神話最強とうたわれる戦神で、「雷の狂戦士」の異名をもつ雷神。ラグナロク第1回戦で呂布奉先と戦い、勝利した。",
     "claimIds": ["ror-thor-work", "ror-thor-work-round"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は北欧神話の雷神トールそのもの。",
     "claimIds": ["ror-thor-work", "ror-thor-myth-strong"]

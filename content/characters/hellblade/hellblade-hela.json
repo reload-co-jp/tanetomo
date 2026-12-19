@@ -9,6 +9,9 @@
     "text": "死者の国ヘルヘイムを支配する女神。セヌアは、恋人ディリオンの魂をヘラから取り戻すためにヘルヘイムへ向かう。",
     "claimIds": ["hb-he-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "北欧神話で死者の国を治める女神ヘルから。",
     "claimIds": ["hb-he-work", "hb-he-myth-rule"]

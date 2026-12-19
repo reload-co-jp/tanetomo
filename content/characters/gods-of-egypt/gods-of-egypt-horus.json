@@ -9,6 +9,9 @@
     "text": "オシリスとイシスの息子で、天空の神。戴冠式の日に叔父セトに父を殺され、自身も両目を奪われて王位を追われる。人間の盗賊ベックの助けを借り、セトから王位を取り戻すために戦う。",
     "claimIds": ["goe-ho-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "エジプト神話の天空神ホルスから。",
     "claimIds": ["goe-ho-work", "goe-ho-myth-win"]

@@ -9,6 +9,9 @@
     "text": "マケドニアの王。父フィリッポス2世の暗殺後に王位を継ぎ、ペルシア帝国への遠征でダレイオス3世を破り、インドまで進軍する。ホメロスの英雄アキレウスに自らを重ね、親友ヘファイスティオンをパトロクロスになぞらえる。",
     "claimIds": ["ax04-ax-work", "ax04-ax-work-achilles"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "マケドニアの王アレクサンドロス3世（大王）そのもの。",
     "claimIds": ["ax04-ax-work", "ax04-ax-myth-achilles"]

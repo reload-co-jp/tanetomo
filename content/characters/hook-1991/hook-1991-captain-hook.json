@@ -9,6 +9,9 @@
     "text": "ネバーランドの海賊の町を支配する海賊船長。宿敵ピーター・パンとの最後の戦いを望み、大人になったピーターの子どもたちをさらう。",
     "claimIds": ["hk91-ch-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

@@ -9,6 +9,9 @@
     "text": "「スパルタ最強の叛逆者」と呼ばれるスパルタ王。ラグナロク第9回戦でアポロンと戦い、敗れて消滅した。",
     "claimIds": ["ror-le-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は、テルモピュライの戦いで戦死したスパルタ王レオニダスそのもの。",
     "claimIds": ["ror-le-work", "ror-le-myth-300"]

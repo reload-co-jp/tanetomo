@@ -9,6 +9,9 @@
     "text": "死者の国の神で、ゼウスの弟。運命の三女神の予言を受け、タイタン族を使ってオリンポスを乗っ取ろうとたくらむ。",
     "claimIds": ["dh-hades-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の冥界の王ハデスそのもの。",
     "claimIds": ["dh-hades-work", "dh-hades-myth-lot"]

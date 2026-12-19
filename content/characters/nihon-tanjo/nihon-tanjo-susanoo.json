@@ -9,6 +9,9 @@
     "text": "劇中劇として描かれる神代の英雄。天照大神の弟で、乱暴を重ねて天岩戸の騒動を引き起こす。のちに八岐大蛇を退治する。主演の三船敏郎が、主人公の日本武尊と二役で演じた。",
     "claimIds": ["nt59-su-work", "nt59-su-work-orochi"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

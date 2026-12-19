@@ -14,6 +14,9 @@
     "text": "伏黒恵が使う、禪院家相伝の術式。手で作った影絵を実体化させ、玉犬・鵺・大蛇・蝦蟇・満象・脱兎・貫牛・円鹿などの十種の式神を呼び出す。",
     "claimIds": ["jjk-ts-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "nameOrigin": {
     "text": "術式名の「十種」は、『先代旧事本紀』に記された十種神宝（とくさのかんだから）と同じ語である。",
     "claimIds": ["jjk-ts-work", "jjk-ts-myth", "jjk-ts-cmp"]

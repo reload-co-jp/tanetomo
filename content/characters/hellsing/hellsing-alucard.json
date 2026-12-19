@@ -9,6 +9,9 @@
     "text": "ヘルシング機関に仕える吸血鬼で、当主インテグラ・ヘルシングを主人とする。その正体は、かつてエイブラハム・ヴァン・ヘルシングに敗れたドラキュラ伯爵である。名の「アーカード（Alucard）」は「Dracula」を逆さに綴ったもの。",
     "claimIds": ["hs-alucard-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

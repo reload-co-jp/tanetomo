@@ -9,6 +9,9 @@
     "text": "『ドラゴンボール』の主人公。サイヤ人で、本名はカカロット。育ての親の孫悟飯に名づけられた。強い相手と戦うことを好む、まっすぐで能天気な性格。",
     "claimIds": ["db-goku-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "名前の由来は、中国の伝奇小説『西遊記』の孫悟空。",
     "claimIds": ["db-goku-work-name", "db-goku-myth-name"]

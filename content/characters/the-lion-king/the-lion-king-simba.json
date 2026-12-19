@@ -9,6 +9,9 @@
     "text": "プライド・ランドの王ムファサの息子。叔父スカーの罠で父を失い、その死を自分のせいだと思い込まされて王国を去る。成長したのち、父の霊に導かれて故郷に戻り、スカーと対決する。",
     "claimIds": ["tlk-si-work", "tlk-si-work-ghost"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "plot",

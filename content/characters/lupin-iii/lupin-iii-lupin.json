@@ -9,6 +9,9 @@
     "text": "主人公の大泥棒。フランスの怪盗アルセーヌ・ルパンの孫とされ、変装と大胆な盗みで世界中のお宝を狙う。",
     "claimIds": ["lupin-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "motifs": [
     {
       "aspect": "name",

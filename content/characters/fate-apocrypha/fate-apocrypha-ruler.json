@@ -9,6 +9,9 @@
     "text": "聖杯大戦の審判として大聖杯に召喚された15体目のサーヴァント。真名は「オルレアンの乙女」ジャンヌ・ダルク。フランス人の少女レティシアの体に憑依する形で現界した。",
     "claimIds": ["fapo-jeanne-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名は、百年戦争でフランスを救った少女ジャンヌ・ダルク。",
     "claimIds": ["fapo-jeanne-work", "fapo-jeanne-myth-voices"]

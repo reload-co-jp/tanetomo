@@ -9,6 +9,9 @@
     "text": "本作の主人公。既存の概念にとらわれない破格の発想と才覚をもつ英傑で、虐殺も粛清もいとわぬ覇業から「乱世の奸雄」と評される。才能があれば出自や経歴に関係なく人を用いる。",
     "claimIds": ["stk-cc-work", "stk-cc-work-talent"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "後漢末の武将・政治家で、魏の基礎を築いた曹操（字は孟徳）そのもの。",
     "claimIds": ["stk-cc-work", "stk-cc-myth-talent"]

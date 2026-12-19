@@ -9,6 +9,9 @@
     "text": "日本の月の神ツクヨミ。めったに表情を変えない物静かな神で、結衣の言葉を熱心にメモに取る。弟の戸塚尊（スサノオ）とともに学園に呼ばれる。",
     "claimIds": ["kami-tsukito-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

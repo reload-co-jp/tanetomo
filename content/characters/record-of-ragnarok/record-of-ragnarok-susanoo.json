@@ -9,6 +9,9 @@
     "text": "神々の代表の一柱で、日本の神。ラグナロク第10回戦で新選組の剣士・沖田総司と剣を交え、敗れた。",
     "claimIds": ["ror-susanoo-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

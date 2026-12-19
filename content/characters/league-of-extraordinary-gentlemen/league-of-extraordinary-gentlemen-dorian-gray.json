@@ -9,6 +9,9 @@
     "text": "呪われた肖像画によって不死となった剣の達人。ミナのかつての恋人で、同盟に加わるが、じつは「M」と通じていた裏切り者。",
     "claimIds": ["lxg-dg-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "ability",

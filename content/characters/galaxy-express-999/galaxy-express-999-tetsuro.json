@@ -9,6 +9,9 @@
     "text": "主人公の少年。機械の体をただでくれるというアンドロメダの星を目指し、謎の美女メーテルとともに宇宙を走る列車999号に乗って旅をする。",
     "claimIds": ["ge-tetsuro-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "setting",

@@ -12,6 +12,9 @@
     "text": "剣道道場の娘で、刃が居候する峰家のヒロイン。峰家の初代は浦島太郎で、さやかは乙姫の血を引く「龍の巫女」であることが物語の中盤に判明し、月の女帝かぐやに狙われる。",
     "claimIds": ["yb-sayaka-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "motifs": [
     {
       "aspect": "role",

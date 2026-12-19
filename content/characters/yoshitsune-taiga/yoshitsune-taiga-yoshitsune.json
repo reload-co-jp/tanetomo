@@ -9,6 +9,9 @@
     "text": "本作の主人公。幼名は牛若、のちに遮那王。平清盛と親子のようなつながりをもちながら、源氏の武将として平家と戦う。武家政権を打ち立てようとする兄・頼朝との葛藤に苦しむ。",
     "claimIds": ["ygt-ys-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "源平の争乱で活躍した武将・源義経そのもの。",
     "claimIds": ["ygt-ys-work", "ygt-ys-myth-kurama"]

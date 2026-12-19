@@ -9,6 +9,9 @@
     "text": "怪物たちを擁する犯罪組織《夜宴》の首魁。",
     "claimIds": ["ugmf-moriarty-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

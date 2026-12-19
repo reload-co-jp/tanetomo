@@ -9,6 +9,9 @@
     "text": "エジプトの共同統治者の女王。快楽を好む人物として描かれ、弟を退けるためカエサルを誘惑して援助と保護を得ようとする。カエサルの死後はマルクス・アントニウスの庇護を求める。",
     "claimIds": ["romehbo-cl-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

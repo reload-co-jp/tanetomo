@@ -9,6 +9,9 @@
     "text": "ヒロイン。クライマーの女子高生で、父から学んだサバイバル技術で生き抜いてきた。「おにごっこ」の会場でアリスと出会い、ともに生きる決意をする。",
     "claimIds": ["aib-usagi-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "nameOrigin": {
     "text": "本名は宇佐木柚葉（うさぎ ゆずは）。原作でアリスを不思議の国へ導く白ウサギにちなむ。",
     "claimIds": ["aib-usagi-work", "aib-names-usagi"]

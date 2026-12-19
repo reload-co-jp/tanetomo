@@ -9,6 +9,9 @@
     "text": "孫悟空のかつての旅の仲間。黄眉に金のシンバル（金鐃）に閉じこめられていたが、天命人に助け出されて宝具集めの旅に加わる。蜘蛛の妖怪たちの住む地では、かつての恋人と再会する。",
     "claimIds": ["bmw-zb-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『西遊記』で三蔵法師に従った弟子、猪八戒そのもの。",
     "claimIds": ["bmw-zb-work", "bmw-zb-myth-origin"]

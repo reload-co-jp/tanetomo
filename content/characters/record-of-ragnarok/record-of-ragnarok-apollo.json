@@ -9,6 +9,9 @@
     "text": "神々の代表の一柱。ラグナロク第9回戦でスパルタ王レオニダスと戦い、勝利した。神器は「アルテミスの糸」。",
     "claimIds": ["ror-apollo-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

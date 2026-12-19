@@ -9,6 +9,9 @@
     "text": "DIOの館を守る「番鳥」で、スタンド使いのハヤブサ。館に近寄る者を容赦なく襲い、一度敵と見なした相手は殺すまで追い続ける。",
     "claimIds": ["jj-petshop-work", "jj-petshop-work-nine"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

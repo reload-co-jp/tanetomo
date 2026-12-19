@@ -10,6 +10,9 @@
     "text": "木ノ葉隠れの里の「伝説の三忍」の一人で、蝦蟇を口寄せする忍。ナルトの師となる。",
     "claimIds": ["nrjr-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「児雷也」から。",
     "claimIds": ["nrjr-myth", "nrjr-work-origin"]

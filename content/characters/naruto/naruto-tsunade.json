@@ -10,6 +10,9 @@
     "text": "「伝説の三忍」の一人で、蛞蝓を口寄せする医療忍者。のちに五代目火影となり、サクラの師となる。",
     "claimIds": ["nrts-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「綱手」から。",
     "claimIds": ["nrts-myth", "nrts-work-origin"]

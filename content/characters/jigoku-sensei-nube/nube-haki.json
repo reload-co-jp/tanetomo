@@ -11,6 +11,9 @@
     "text": "鬼三兄妹の長男で、巨大な体躯の赤鬼。ぬ〜べ〜の「鬼の手」はこの鬼を左手に封印したもの。弟の絶鬼は青鬼、妹は眠鬼。",
     "claimIds": ["nb-haki-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "appearance",

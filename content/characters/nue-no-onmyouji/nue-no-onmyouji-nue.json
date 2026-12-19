@@ -9,6 +9,9 @@
     "text": "学校に封印されていた強大な妖怪で、美しい若い女性（夜島沙鵺子）の姿をしている。主人公の夜島学郎と契約を結ぶ。",
     "claimIds": ["nue-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

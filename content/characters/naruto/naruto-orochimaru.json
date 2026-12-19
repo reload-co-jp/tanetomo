@@ -10,6 +10,9 @@
     "text": "「伝説の三忍」の一人で、蛇を口寄せし、蛇にまつわる術を多く使う忍。不老不死を求めて禁術に手を染め、木ノ葉隠れの里を抜けた。",
     "claimIds": ["nror-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「大蛇丸」から。",
     "claimIds": ["nror-myth", "nror-work-origin"]

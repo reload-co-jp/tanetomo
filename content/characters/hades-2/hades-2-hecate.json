@@ -9,6 +9,9 @@
     "text": "メリノエの師となる魔女の女神。クロノスが冥界を乗っ取ったとき、生まれたばかりのメリノエを連れてエレボスの十字路（クロスロード）へ逃れ、クロノスを倒せるよう育てあげる。",
     "claimIds": ["h2-he-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の女神ヘカテがモデル。",
     "claimIds": ["h2-he-work", "h2-he-myth-honor"]

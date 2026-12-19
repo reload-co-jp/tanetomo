@@ -9,6 +9,9 @@
     "text": "オリュンポスの神の一柱で、主人公メリノエに力（恩恵）を授ける。冬と収穫の女神として、敵を凍えさせる冷気の力を与える。",
     "claimIds": ["h2-dem-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

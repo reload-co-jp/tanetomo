@@ -9,6 +9,9 @@
     "text": "作中で女神アテナとされる少女。聖闘士たちが守るべき存在として描かれる。",
     "claimIds": ["ss-saori-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "motifs": [
     {
       "aspect": "role",

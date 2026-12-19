@@ -9,6 +9,9 @@
     "text": "三蔵法師の弟子のひとりで、天蓬元帥の位にあった豚の妖怪。西田敏行が演じ、大食いで女性にめっぽう弱いが愛嬌のあるキャラクターとして人気を集めた。",
     "claimIds": ["sy78-hk-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "personality",

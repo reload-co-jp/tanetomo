@@ -9,6 +9,9 @@
     "text": "ヘラクレスが率いる傭兵団の一員で、アルゴスの王から予言者になった男。囚われたヘラクレスに、自分自身を信じるよう励ます。",
     "claimIds": ["hc14-am-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

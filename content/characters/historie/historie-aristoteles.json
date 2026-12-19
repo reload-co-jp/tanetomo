@@ -10,6 +10,9 @@
     "text": "ペルシアにスパイ容疑で追われる哲学者で、旅の途中のエウメネスと知り合う。フィリッポスの友人で、マケドニアで「ミエザの学校」を開く。",
     "claimIds": ["hs-aristotle-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

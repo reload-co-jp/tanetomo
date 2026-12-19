@@ -11,6 +11,9 @@
     "text": "マケドニアの隻眼の王。商人「アンティゴノス」を名乗ってカルディアを訪れ、エウメネスの弁舌と機略を認めて家臣に召し抱える。のちにアッタロスの姪エウリュディケを第7王妃に迎える。",
     "claimIds": ["hs-philip-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "appearance",

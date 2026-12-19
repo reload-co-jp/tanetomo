@@ -11,6 +11,9 @@
     "text": "江戸初期の剣豪・宮本武蔵その人。作中では死なずに生きていて400歳。天狗岳で雷神剣を見守り続けてきた人物で、刃に剣を教える師となる。",
     "claimIds": ["yb-musashi-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

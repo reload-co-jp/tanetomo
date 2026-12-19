@@ -9,6 +9,9 @@
     "text": "アレンデール王国の王女で、のちの女王。生まれつき雪や氷を生み出す魔法の力をもつ。幼いころ魔法で妹アナを傷つけてしまい、それ以来力を隠して孤独に暮らす。",
     "claimIds": ["frozen-elsa-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "ability",

@@ -10,6 +10,9 @@
     "text": "フライパン山に住む大男で、チチの父親。亀仙人の2番弟子にあたる。火の精が落ちてきて住む山が火だるまになり、困っていたところに悟空たちが現れる。",
     "claimIds": ["dbgm-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "名前は『西遊記』に登場する大力の妖魔・牛魔王から取られている。",
     "claimIds": ["dbgm-work-origin"]

@@ -9,6 +9,9 @@
     "text": "秦の若き王。中華の統一を志し、主人公・信の助けを得て、王位を奪った異母弟・成蟜から玉座を取り戻す。",
     "claimIds": ["kd-eisei-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

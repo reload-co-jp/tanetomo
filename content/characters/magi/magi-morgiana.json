@@ -9,6 +9,9 @@
     "text": "ヒロイン。狩猟民族ファナリスの出身で、元は奴隷だったがアリババに救われ、彼の眷族となる。",
     "claimIds": ["magi-morgiana-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」に登場する女奴隷モルジアナにちなむ。",
     "claimIds": ["magi-morgiana-work", "magi-names-morgiana"]

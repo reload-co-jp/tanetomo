@@ -9,6 +9,9 @@
     "text": "パリの街に暮らす、心やさしいロマの若い女性。道化祭で群衆にさらし者にされたカジモドを救い、ロマを迫害する判事フロローに堂々と立ち向かう。",
     "claimIds": ["hb96-es-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

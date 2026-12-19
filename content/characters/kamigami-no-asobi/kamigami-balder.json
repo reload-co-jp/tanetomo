@@ -9,6 +9,9 @@
     "text": "北欧の光の神。誰からも愛される美しい神だが、感情が乱れると目覚める「破壊神」の力を秘めている。ロキとは幼なじみの親友。",
     "claimIds": ["kami-balder-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

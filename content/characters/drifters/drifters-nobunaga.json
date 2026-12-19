@@ -9,6 +9,9 @@
     "text": "戦国時代に第六天魔王を自称し、「天下布武」を掲げて戦った英傑。本能寺の変ののち異世界に流れ着いた「漂流者（ドリフターズ）」のひとりで、島津豊久を「王」に立て、自らは参謀と汚れ役を引き受ける。",
     "claimIds": ["dft-on-work", "dft-on-work-king"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "戦国大名・織田信長そのもの。",
     "claimIds": ["dft-on-work", "dft-on-myth-honnoji"]

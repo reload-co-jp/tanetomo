@@ -8,6 +8,9 @@
     "text": "現代風のギリシャ世界をオリュンポスから支配する、気まぐれで残酷な神々の王。額に現れた小さなしわを、運命の女神たちから告げられた予言の「線」ではないかとおびえ、しだいに疑心暗鬼に陥っていく。",
     "claimIds": ["kaos-zeus-work", "kaos-zeus-work-prophecy"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

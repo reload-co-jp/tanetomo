@@ -9,6 +9,9 @@
     "text": "崑崙山の道士で、宝貝人間。本体は太乙真人が作った宝貝「霊珠」で、乾坤圏・風火輪・混天綾などの宝貝を身につけて戦う。",
     "claimIds": ["hs-nz-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "setting",

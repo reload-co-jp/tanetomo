@@ -11,6 +11,9 @@
     "text": "天下一のサムライを目指す主人公。雷神の力が宿る魔剣「雷神剣」を抜いたことで冒険が始まり、宮本武蔵に剣を学ぶ。原作終盤で、スサノオの血を引くことが明らかになる。",
     "claimIds": ["yb-yaiba-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "motifs": [
     {
       "aspect": "role",

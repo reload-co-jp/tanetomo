@@ -9,6 +9,9 @@
     "text": "フィンランド系の学校・継続高校の戦車道チームの隊長で、BT-42の車長。チューリップハットをかぶり、哲学的な話し方をする、つかみどころのない人物。",
     "claimIds": ["gup-mika-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "setting",

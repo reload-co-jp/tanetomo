@@ -9,6 +9,9 @@
     "text": "赤の陣営のバーサーカー。全身に数え切れないほどの傷跡をもつ巨漢の戦士で、常に微笑みを浮かべ、敵の攻撃をあえて受けてから反撃する。「圧政者に立ち向かう」という本能だけで動く狂戦士。",
     "claimIds": ["fapo-spa-work", "fapo-spa-work-tyrant"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名は、ローマに反乱を起こしたトラキア出身の剣闘士スパルタクス。",
     "claimIds": ["fapo-spa-work", "fapo-spa-myth-revolt"]

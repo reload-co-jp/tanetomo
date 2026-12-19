@@ -9,6 +9,9 @@
     "text": "主人公マグネの異父弟で、巨人族の一家ユトゥル家の長ヴィダルの実の息子。いたずらの神ロキの生まれ変わりとして描かれる。",
     "claimIds": ["rgnf-la-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "motifs": [
     {
       "aspect": "role",

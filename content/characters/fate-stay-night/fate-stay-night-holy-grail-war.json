@@ -10,6 +10,9 @@
     "text": "地方都市・冬木市に数十年に一度現れるとされる、持ち主のあらゆる願いを叶える「聖杯」をめぐる争い。7人の魔術師（マスター）が7騎の使い魔（サーヴァント）と契約して戦い、聖杯を手にできるのはただ一組だけとされる。",
     "claimIds": ["fsn-hgw-official", "fsn-hgw-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "setting",

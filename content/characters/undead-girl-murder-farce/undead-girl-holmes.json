@@ -9,6 +9,9 @@
     "text": "ロンドンの名探偵。相棒のワトソンとともに登場し、ルパンが狙う黒ダイヤの警護に、輪堂鴉夜とともに雇われる。",
     "claimIds": ["ugmf-holmes-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

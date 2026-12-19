@@ -9,6 +9,9 @@
     "text": "インド神話の破壊と創造の神で、「宇宙の破壊神」と呼ばれる。印度神界の絶対神として1116柱の頂点に立つ。武器を使わず自らの体で戦い、第5回戦で雷電為右衛門と対戦した。",
     "claimIds": ["ror-shiva-work", "ror-shiva-work-body"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はヒンドゥー教の三大神の一柱、シヴァに由来する。",
     "claimIds": ["ror-shiva-work", "ror-shiva-myth-rudra"]

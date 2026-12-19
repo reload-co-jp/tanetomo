@@ -9,6 +9,9 @@
     "text": "「明智探偵事務所」の主である探偵。元傭兵で、推理力と身体能力は抜群だが、無精な性格であまり仕事をしない。怪人二十面相とは過去に因縁がある。",
     "claimIds": ["trk-ak-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "personality",

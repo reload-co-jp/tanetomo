@@ -9,6 +9,9 @@
     "text": "本作の主人公で、戦乙女（ワルキューレ）13姉妹の長姉。人類に「終末」を与える神々の決議に待ったをかけ、ラグナロクの開催を提唱する。",
     "claimIds": ["ror-brunhilde-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は北欧の英雄詩に登場する戦乙女ブリュンヒルドに由来する。",
     "claimIds": ["ror-brunhilde-work", "ror-brunhilde-myth-defy"]

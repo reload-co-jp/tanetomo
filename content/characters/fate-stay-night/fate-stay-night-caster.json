@@ -9,6 +9,9 @@
     "text": "魔術師（キャスター）のクラスで召喚されたサーヴァント。真名はメディア。",
     "claimIds": ["fsn-caster-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名「メディア」は、ギリシャ神話のコルキスの王女で魔女のメディアに由来する。",
     "claimIds": ["fsn-caster-work", "fsn-caster-myth-witch"]

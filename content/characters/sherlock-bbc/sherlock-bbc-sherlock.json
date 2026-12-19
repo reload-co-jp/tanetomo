@@ -9,6 +9,9 @@
     "text": "現代のロンドンに住む「顧問探偵」。卓越した観察と推理で事件を解く。アフガニスタン帰りの元軍医ジョン・ワトソンと、ベーカー街221Bで同居する。",
     "claimIds": ["sb-sherlock-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

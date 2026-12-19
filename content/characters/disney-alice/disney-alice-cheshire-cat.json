@@ -9,6 +9,9 @@
     "text": "森でアリスの前に現れる、にやにや笑いの猫。姿を消したり現したりしながら、アリスに帽子屋たちのもとを訪ねるよう勧め、のちにはハートの女王の迷路へ導く。クロッケーの場では女王にいたずらをし、その罪がアリスにかぶせられる。",
     "claimIds": ["dal-cc-work", "dal-cc-work-queen"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ルイス・キャロル『不思議の国のアリス』のチェシャ猫から。",
     "claimIds": ["dal-cc-work", "dal-cc-myth-mad"]

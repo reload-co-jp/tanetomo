@@ -9,6 +9,9 @@
     "text": "もう一人の主人公。東海竜王敖光の息子で、混元珠の片割れ「霊珠」の転生体。優しく上品な美少年で、氷の力を操る。宿敵となる運命の哪吒と親友になった。",
     "claimIds": ["nz2-ab-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『封神演義』の東海竜王敖光の三男（三太子）、敖丙。",
     "claimIds": ["nz2-ab-myth-death"]

@@ -9,6 +9,9 @@
     "text": "冥王ハーデスが本拠とする楽園。冥界での戦いの末にたどり着いた星矢たちの前に、ハーデスの側近である双子の神ヒュプノスとタナトスが立ちはだかる。",
     "claimIds": ["ss-ely-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "place",

@@ -9,6 +9,9 @@
     "text": "ヘラクレスの前に現れた謎の美女。実は死んだ恋人を救うためにハデスに魂を売り、その手下として働いていた。",
     "claimIds": ["dh-meg-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は、原典でヘラクレスの最初の妻とされるメガラと同じである。",
     "claimIds": ["dh-meg-work", "dh-meg-myth-wife"]

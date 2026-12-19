@@ -10,6 +10,9 @@
     "text": "覇道十二星天の一人で、「魚」の座を与えられている。本名はエロス。意思を持つ魔法で、龍のプロトタイプとされる。",
     "claimIds": ["lb-pisces-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "originNoun": "神話",
   "motifs": [
     {

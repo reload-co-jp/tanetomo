@@ -9,6 +9,9 @@
     "text": "冥界の王として、物語終盤の敵として登場する。",
     "claimIds": ["ss-hades-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデス（ハーデース）の名を用いている。",
     "claimIds": ["ss-hades-work", "ss-hades-myth-lot"]

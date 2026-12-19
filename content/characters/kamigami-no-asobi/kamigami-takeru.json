@@ -9,6 +9,9 @@
     "text": "日本の神スサノオ。短気で荒っぽいが情に厚い。兄の戸塚月人（ツクヨミ）を慕っている。",
     "claimIds": ["kami-takeru-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

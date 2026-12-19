@@ -9,6 +9,9 @@
     "text": "うずまきナルトの親友でありライバル。写輪眼をもつうちは一族の末裔で、兄イタチへの復讐を誓い、第二部では里を抜けた抜け忍となる。",
     "claimIds": ["n-sasuke-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

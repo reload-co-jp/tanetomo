@@ -10,6 +10,9 @@
     "text": "ルーラーのサーヴァント。Lostbelt No.3「人智統合真国 シン」で、中国異聞帯の王として登場する。異聞帯のクリプター芥ヒナコに、サーヴァント項羽を下賜した。",
     "claimIds": ["fgo-qsh-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "title",

@@ -9,6 +9,9 @@
     "text": "「諮問探偵」を名乗る探偵。ウィリアムの仕組む事件を追いながら、彼の友人であり好敵手となる。",
     "claimIds": ["mp-sherlock-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

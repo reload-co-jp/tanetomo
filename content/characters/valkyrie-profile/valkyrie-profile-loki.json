@@ -9,6 +9,9 @@
     "text": "アース神族の一員で、ひそかにオーディンを倒して王となる野望を進める神。秘宝ドラゴンオーブを奪い、ヴァン神族の王スルトとオーディンを討って、神界を滅ぼしていく。",
     "claimIds": ["vp-lk-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "personality",

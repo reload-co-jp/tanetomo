@@ -9,6 +9,9 @@
     "text": "狂戦士（バーサーカー）のクラスで召喚されたサーヴァント。真名はヘラクレス。",
     "claimIds": ["fsn-berserker-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名「ヘラクレス」は、ギリシャ神話を代表する英雄ヘラクレスに由来する。",
     "claimIds": ["fsn-berserker-work", "fsn-berserker-myth-parents"]

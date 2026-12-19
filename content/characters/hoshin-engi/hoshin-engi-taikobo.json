@@ -9,6 +9,9 @@
     "text": "本作の主人公。元始天尊の直弟子で、周の軍師。うつけ者を装っているが崑崙一の頭脳をもつ策士で、風を操る宝貝「打神鞭」を武器とする。",
     "claimIds": ["hs-tk-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,9 @@
     "text": "オリュンポスの神の一柱で、海の神。メリノエに敵を押し流す波の力を授ける。",
     "claimIds": ["h2-pos-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

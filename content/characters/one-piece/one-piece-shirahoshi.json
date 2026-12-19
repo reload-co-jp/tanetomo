@@ -9,6 +9,9 @@
     "text": "リュウグウ王国の王女で、「人魚姫」と称される人魚。古代兵器「ポセイドン」の名を継ぐ存在。",
     "claimIds": ["op-shirahoshi-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "title",

@@ -9,6 +9,9 @@
     "text": "エジプトの神アヌビス。人見知りで、トトにしか理解できない独特の言葉を話す。",
     "claimIds": ["kami-anubis-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

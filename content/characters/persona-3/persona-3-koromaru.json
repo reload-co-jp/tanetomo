@@ -9,6 +9,9 @@
     "text": "人の言葉を理解するアルビノの柴犬。飼い主の神主を事故で亡くしたのち、神社に現れたシャドウとの戦いでペルソナ能力に目覚め、学生寮で飼われることになる。",
     "claimIds": ["p3-koro-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

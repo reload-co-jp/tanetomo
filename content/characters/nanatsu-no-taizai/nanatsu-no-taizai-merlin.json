@@ -9,6 +9,9 @@
     "text": "〈七つの大罪〉の一員〈暴食の罪（ボア・シン）〉。印となる獣は豚。強大な魔力「無限」をもつ魔術師で、〈七つの大罪〉解散後はキャメロットに身を寄せ、アーサー王の側近として仕えている。",
     "claimIds": ["nnt-mr-work", "nnt-mr-work-arthur"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "アーサー王伝説の魔術師マーリンから。作中では「マーリン」は本名ではなく、本当の名は人間には発音できないとされる。",
     "claimIds": ["nnt-mr-work", "nnt-mr-myth-birth"]

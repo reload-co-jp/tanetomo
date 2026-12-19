@@ -9,6 +9,9 @@
     "text": "オリュンポスの神々の王。メリノエに雷の力を授ける。",
     "claimIds": ["h2-zeus-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "weapon",

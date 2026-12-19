@@ -9,6 +9,9 @@
     "text": "白いドレスを着た虚ろな瞳の少女。真名はヴィクター・フランケンシュタインが生み出した人造人間。言葉は失っているが冷静で思慮深く、聖杯への願いは「自分と同じ存在の伴侶を得ること」。",
     "claimIds": ["fapo-fran-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "真名は、メアリー・シェリーの小説でヴィクター・フランケンシュタインが作り出した名もない人造人間。",
     "claimIds": ["fapo-fran-work", "fapo-fran-myth-name"]

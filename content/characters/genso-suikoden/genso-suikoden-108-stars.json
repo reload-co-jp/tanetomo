@@ -10,6 +10,9 @@
     "text": "主人公の仲間になる108人のキャラクター。その名前は石版に記されていく。",
     "claimIds": ["gs-108-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "nameOrigin": {
     "text": "『水滸伝』で梁山泊に集う天罡星三十六人・地煞星七十二人、あわせて百八人の好漢から。",
     "claimIds": ["gs-108-work", "gs-108-myth-stone"]

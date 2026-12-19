@@ -9,6 +9,9 @@
     "text": "本作の主人公である白い狼。百年前、英雄イザナギとともにヤマタノオロチと戦った白野威（しらぬい）の像に宿って復活し、失った十三の「筆しらべ」の力を集めながら旅をする。",
     "claimIds": ["okm-am-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は太陽神・天照大神から。タイトルの「大神」は、天照大神であることと狼であることを掛けている。",
     "claimIds": ["okm-am-work-name", "okm-am-myth-birth"]

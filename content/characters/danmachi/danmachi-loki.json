@@ -9,6 +9,9 @@
     "text": "ロキ・ファミリアの主神で、朱色の瞳と髪をもつ女神。エセ関西弁で話す無類の酒好き。団長フィン・ディムナは最初の眷族。",
     "claimIds": ["dm-loki-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキに由来する。",
     "claimIds": ["dm-loki-work", "dm-loki-myth-loki"]

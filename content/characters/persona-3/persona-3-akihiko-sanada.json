@@ -9,6 +9,9 @@
     "text": "月光館学園の3年生で、ボクシング部の主将。幼いころ孤児院の火災で妹を亡くし、それ以来、力を求め続けている。荒垣真次郎とは同じ孤児院で育った幼なじみ。",
     "claimIds": ["p3-akihiko-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

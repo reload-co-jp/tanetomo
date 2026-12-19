@@ -9,6 +9,9 @@
     "text": "ゼウスとアルゴス王アクリシオスの妃ダナエのあいだに生まれた半神。海に流されたのち漁師に拾われて育ち、育ての家族をハデスに奪われる。クラーケンからアンドロメダとアルゴスを救うため、メデューサの首を求めて旅をする。",
     "claimIds": ["cot-pe-work-birth", "cot-pe-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の英雄ペルセウスから。",
     "claimIds": ["cot-pe-work-birth", "cot-pe-myth-birth"]

@@ -10,6 +10,9 @@
     "text": "宮本武蔵の永遠のライバル。鬼丸によって蘇らされ、どこまでも伸びる妖刀「物干し竿」を操る。",
     "claimIds": ["yb-kojiro-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "weapon",

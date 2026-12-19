@@ -9,6 +9,9 @@
     "text": "エッダの町に戻ってきた高校生。雷神トールの生まれ変わりであることを知り、町を汚染し支配する巨人の一家ユートゥル家に立ち向かう。",
     "claimIds": ["rgn-mg-work"]
   },
+  "relation": {
+    "type": "reincarnation"
+  },
   "nameOrigin": {
     "text": "トールの息子の名マグニを思わせる名前で、本人はトールの生まれ変わりとされる。",
     "claimIds": ["rgn-mg-work", "rgn-mg-myth-magni"]

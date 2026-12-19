@@ -9,6 +9,9 @@
     "text": "ローマ皇帝。ふるまいはしだいに常軌を逸していき、ローマに火を放ったうえでその罪をキリスト教徒に着せ、彼らを捕らえて競技場で虐殺させる。",
     "claimIds": ["qv51-nr-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ローマ帝国第5代皇帝ネロそのもの。",
     "claimIds": ["qv51-nr-work", "qv51-nr-myth-fire"]

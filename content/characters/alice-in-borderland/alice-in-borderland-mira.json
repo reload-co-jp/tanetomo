@@ -9,6 +9,9 @@
     "text": "「ハートのQ」を名乗る国民で、精神科医にして脳科学者。人の心をもてあそぶ「げぇむ」を好み、「くろっけぇ」でアリスと対決する。",
     "claimIds": ["aib-mira-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "nameOrigin": {
     "text": "本名は加納未来（かのう みら）。「ハートのクイーン」として、原作のハートの女王にあたる。",
     "claimIds": ["aib-mira-work"]

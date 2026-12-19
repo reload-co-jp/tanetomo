@@ -9,6 +9,9 @@
     "text": "経歴などすべてが不明の犯罪者で、変装の達人。何かと明智を挑発し、大がかりな事件を起こすが、人は殺さない主義を貫いている。",
     "claimIds": ["trk-nj-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "ability",

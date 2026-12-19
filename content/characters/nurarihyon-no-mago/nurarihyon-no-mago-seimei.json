@@ -9,6 +9,9 @@
     "text": "千年前の平安時代に、自らの理想とする世をつくるため反抗する妖怪の大半を滅ぼした存在で、「鵺」と呼ばれる。母は京妖怪を率いる羽衣狐で、子孫の陰陽師一族・御門院家が、晴明の復活と妖怪の粛清「清浄」をもくろむ。",
     "claimIds": ["nrh-sm-work", "nrh-sm-work-mikado"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "平安時代の陰陽師・安倍晴明と、源頼政に退治されたと伝わる怪物・鵺を組み合わせている。",
     "claimIds": ["nrh-sm-work", "nrh-sm-myth-seimei", "nrh-sm-myth-nue"]

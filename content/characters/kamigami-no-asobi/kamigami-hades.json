@@ -9,6 +9,9 @@
     "text": "ギリシャの冥府の神。ゼウスの兄。自分に近づくと不幸になると信じており、他者から距離を置いている。",
     "claimIds": ["kami-hades-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

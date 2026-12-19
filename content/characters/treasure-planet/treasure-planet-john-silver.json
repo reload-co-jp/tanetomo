@@ -9,6 +9,9 @@
     "text": "RLSレガシー号のコック。体の一部を機械に置き換えたサイボーグで、変身する不思議な生き物モーフを連れている。正体は、船の乗っ取りをたくらむ海賊たちの首謀者。",
     "claimIds": ["tp-js-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "appearance",

@@ -9,6 +9,9 @@
     "text": "ラグナロクに神側の闘士として出場するギリシャ神話の最高神。「全宇宙の父（ゴッドファーザー・オブ・コスモス）」と呼ばれる。",
     "claimIds": ["ror-zeus-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の最高神ゼウスそのもの。",
     "claimIds": ["ror-zeus-work", "ror-zeus-myth-kids"]

@@ -9,6 +9,9 @@
     "text": "シャドウ制圧を目的に桐条グループが製作した、少女型の戦闘用ロボット。自我を与えられているためペルソナを召喚できる。",
     "claimIds": ["p3-aigis-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,9 @@
     "text": "平安京の陰陽師。源博雅の依頼を受け、都を滅ぼそうとする陰陽頭・道尊の呪詛を打ち破る。続編『陰陽師II』では、スサノオを蘇らせようとする出雲族の長・幻角と対決する。",
     "claimIds": ["onm-sm-work", "onm-sm-work2"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "平安時代中期に実在した陰陽師、安倍晴明そのもの。のちの説話で、式神を使い呪いを見破る名人として語られた。",
     "claimIds": ["onm-sm-work", "onm-sm-myth-kazan"]

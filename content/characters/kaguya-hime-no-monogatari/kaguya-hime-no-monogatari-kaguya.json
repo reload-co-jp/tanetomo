@@ -9,6 +9,9 @@
     "text": "光るタケノコの中から現れ、翁と媼に育てられた姫。山里で捨丸たち木地師の子どもと野山を駆けて育つが、都に移って高貴な姫君として暮らすことになる。実は月から地上におろされた者だった。",
     "claimIds": ["kgy-kg-work", "kgy-kg-work-moon"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『竹取物語』のかぐや姫そのもの。原作と同じく斎部秋田が「なよたけのかぐや姫」と名づける。",
     "claimIds": ["kgy-kg-work-name", "kgy-kg-myth-name"]

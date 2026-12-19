@@ -9,6 +9,9 @@
     "text": "「海賊女帝」の異名をもつ九蛇海賊団の船長で、アマゾン・リリーの皇帝。「ゴルゴン三姉妹」の長女。",
     "claimIds": ["op-boa-hancock-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "title",

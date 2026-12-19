@@ -12,6 +12,9 @@
     "text": "刃に「龍神の玉」を授ける存在。もとは平安時代、かぐやの要求で龍神の玉を探しに出かけた殿上人の侍で、玉の力でかぐやを退けた。",
     "claimIds": ["yb-ryujin-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "episode",

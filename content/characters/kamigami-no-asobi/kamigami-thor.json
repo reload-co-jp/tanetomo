@@ -9,6 +9,9 @@
     "text": "北欧の雷神。寡黙で冷静な性格で、ロキやバルドルとともに行動する。",
     "claimIds": ["kami-thor-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

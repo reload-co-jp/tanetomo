@@ -9,6 +9,9 @@
     "text": "衆合地獄の花街でぼったくり妓楼「花割烹狐御前」を営む絶世の美女。その正体は、古代インドや中国で王を誘惑して国を傾け、日本で玉藻の前と名を変えた九尾の狐。",
     "claimIds": ["hzk-dj-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "殷の紂王を惑わしたとされる妃・妲己から。本作でも「紂王ほどの男性はいない」と語る。",
     "claimIds": ["hzk-dj-work-zhou", "hzk-dj-myth-fox"]

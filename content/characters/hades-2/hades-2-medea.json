@@ -9,6 +9,9 @@
     "text": "地上のエピュラで出会う魔女。メリノエを助け、敵に呪いをかける力を授ける。",
     "claimIds": ["h2-medea-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "ability",

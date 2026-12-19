@@ -9,6 +9,9 @@
     "text": "フランスの怪盗。ロンドンで、フィリアス・フォッグが所有する80カラットの人工の黒いダイヤモンド「最後から二番目の夜」を狙う。",
     "claimIds": ["ugmf-lupin-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

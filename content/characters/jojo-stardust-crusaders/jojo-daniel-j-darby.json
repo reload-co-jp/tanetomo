@@ -9,6 +9,9 @@
     "text": "ギャンブル勝負に敗れた者の魂を奪うスタンド使い。生まれついてのギャンブラーを自称するイカサマの達人で、スタンド「オシリス神」を使う。",
     "claimIds": ["jj-darby-work", "jj-darby-work-nine"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

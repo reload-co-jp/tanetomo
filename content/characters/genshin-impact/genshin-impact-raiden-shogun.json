@@ -10,6 +10,9 @@
     "text": "七神の一柱で、稲妻を治める雷神。「永遠」を理想に掲げ、日常の政務は自らと同じ姿の人形「雷電将軍」に任せている。",
     "claimIds": ["gi-rs-work"]
   },
+  "relation": {
+    "type": "namesake"
+  },
   "nameOrigin": {
     "text": "神名「バアル」は、魔術書『ゴエティア』の第1の霊バエル（Bael）と同じ名である。",
     "claimIds": ["gi-rs-work-name", "gi-rs-myth", "gi-rs-cmp"]

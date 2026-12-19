@@ -9,6 +9,9 @@
     "text": "地上のエピュラなどに現れる英雄。メリノエとともに怪物と戦う。",
     "claimIds": ["h2-heracles-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

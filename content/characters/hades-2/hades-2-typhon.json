@@ -9,6 +9,9 @@
     "text": "「すべての怪物の父」。クロノスの軍勢とともにオリュンポス山を攻め、倒されても何度でもよみがえる。山頂（サミット）で待つ最後の敵。",
     "claimIds": ["h2-ty-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の怪物テュポン（テュポエウス）がモデル。",
     "claimIds": ["h2-ty-work", "h2-ty-myth-birth"]

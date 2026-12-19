@@ -9,6 +9,9 @@
     "text": "三銃士とともにダ・ヴィンチの設計図を盗み出したのち、彼らを裏切ってバッキンガム公に売り渡した女スパイ。のちにリシュリュー枢機卿の手先となり、王妃アンヌを陥れる陰謀に加わる。",
     "claimIds": ["tm11-ml-work", "tm11-ml-work-richelieu"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "アレクサンドル・デュマ『三銃士』の悪女ミレディから。",
     "claimIds": ["tm11-ml-work", "tm11-ml-myth-brand"]

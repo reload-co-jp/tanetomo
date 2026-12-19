@@ -9,6 +9,9 @@
     "text": "銀色の髪と瞳をもち、神々のなかでも随一の美貌をもつ美の女神。フレイヤ・ファミリアの主神で、主人公ベルに強く執着する。",
     "claimIds": ["dm-freya-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は北欧神話の女神フレイヤに由来する。",
     "claimIds": ["dm-freya-work", "dm-freya-myth-renowned"]

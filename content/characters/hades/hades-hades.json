@@ -9,6 +9,9 @@
     "text": "冥界の王で、主人公ザグレウスの父。地上への脱出は不可能だと言い放ち、冥界の怪物たちを差し向けて息子の脱出を阻む。館ではペルセポネの名を口にすることを禁じている。",
     "claimIds": ["hds-ha-work", "hds-ha-work-persephone"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデスから。",
     "claimIds": ["hds-ha-work", "hds-ha-myth-lot"]

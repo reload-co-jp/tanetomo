@@ -9,6 +9,9 @@
     "text": "ラグナロクに神側の闘士として出場する海の神。「大海の暴君」「海のゼウス（ゼウス・エナリオス）」と呼ばれる、ゼウスの兄の一人。",
     "claimIds": ["ror-poseidon-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の海の神ポセイドンそのもの。",
     "claimIds": ["ror-poseidon-work", "ror-poseidon-myth-lot"]

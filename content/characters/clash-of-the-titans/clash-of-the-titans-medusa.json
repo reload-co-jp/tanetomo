@@ -9,6 +9,9 @@
     "text": "冥界に棲むゴルゴン。その首が、海の怪物クラーケンを倒す武器になると明かされ、ペルセウスたちはその神殿に乗り込む。",
     "claimIds": ["cot10-me-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

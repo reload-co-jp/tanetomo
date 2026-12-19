@@ -9,6 +9,9 @@
     "text": "アマゾン族の女王ヒッポリタの娘で、隠された島セミッシラで育った王女。外の世界の大戦の陰に戦争の神アレスがいると信じ、「神殺し」の剣とヘスティアの縄を携えて島を出る。",
     "claimIds": ["ww-di-work", "ww-di-work-ares"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "setting",

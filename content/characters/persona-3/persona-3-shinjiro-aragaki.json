@@ -9,6 +9,9 @@
     "text": "月光館学園の3年生で、真田の幼なじみ。ぶっきらぼうだが情に厚く、動物好きで料理が得意。ペルソナを制御する劇薬を服用しながら戦う。",
     "claimIds": ["p3-shinji-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

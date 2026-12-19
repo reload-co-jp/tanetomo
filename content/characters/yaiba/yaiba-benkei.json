@@ -11,6 +11,9 @@
     "text": "源義経の家来だった豪傑。鬼丸が牛を媒介に魂を呼び込んで蘇らせた。実力はかなりのものだが頭は悪く、伝説の玉を探して玉の形のものを99個も集める。",
     "claimIds": ["yb-benkei-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

@@ -11,6 +11,9 @@
     "text": "怪盗団のメンバーで、大企業オクムラフーズの社長令嬢。怪盗の衣装はフランスの銃士のような服に羽根つき帽子。最初のペルソナはミレディ。",
     "claimIds": ["p5-haru-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

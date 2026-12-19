@@ -10,6 +10,9 @@
     "text": "九蛇海賊団の一員で、ボア・ハンコックの妹。「ゴルゴン三姉妹」の三女。ヘビヘビの実 モデル“キングコブラ”の能力者で、キングコブラや半人半蛇の姿に変身する。",
     "claimIds": ["op-marigold-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "nameOrigin": {
     "text": "「ゴルゴン三姉妹」という呼び名は、ギリシャ神話のゴルゴン（ステンノ・エウリュアレ・メデューサ）にもとづく。",
     "claimIds": ["op-marigold-work-origin", "op-marigold-myth"]

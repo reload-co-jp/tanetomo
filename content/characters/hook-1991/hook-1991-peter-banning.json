@@ -9,6 +9,9 @@
     "text": "仕事に追われる弁護士。家族との約束を破ってばかりいる。じつはその正体はピーター・パンで、子どものころの記憶をなくしていた。",
     "claimIds": ["hk91-pb-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

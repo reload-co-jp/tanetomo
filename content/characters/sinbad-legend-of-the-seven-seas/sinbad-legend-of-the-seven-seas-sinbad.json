@@ -9,6 +9,9 @@
     "text": "手下を率いる海賊。幼なじみの王子プロテウスが守る「平和の書」を盗もうとするが、女神エリスに罪を着せられ、身代わりの人質となったプロテウスのため、書を取り戻す航海に出る。",
     "claimIds": ["sb03-sb-work", "sb03-sb-work-eris"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "『千夜一夜物語』の船乗りシンドバッドから。",
     "claimIds": ["sb03-sb-work", "sb03-sb-myth-voyage"]

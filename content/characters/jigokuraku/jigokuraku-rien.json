@@ -9,6 +9,9 @@
     "text": "島の中心「蓬莱」に住む天仙たちの長。天仙は、かつて徐福が造り出した人造の仙人である。",
     "claimIds": ["jgr-rien-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "setting",

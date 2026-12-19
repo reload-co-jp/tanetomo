@@ -9,6 +9,9 @@
     "text": "一連の事件のきっかけを作った「すべての元凶」。ふだんはガソリンスタンドの店員の姿で正体を隠しており、主人公たちにテレビの中に入る力を与えた。",
     "claimIds": ["p4-izanami-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "motifs": [
     {
       "aspect": "name",

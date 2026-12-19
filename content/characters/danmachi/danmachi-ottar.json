@@ -9,6 +9,9 @@
     "text": "女神フレイヤの眷族「フレイヤ・ファミリア」の団長で、フレイヤの右腕。レベル7に達した、迷宮都市オラリオで最高位の冒険者。",
     "claimIds": ["dm-ottar-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

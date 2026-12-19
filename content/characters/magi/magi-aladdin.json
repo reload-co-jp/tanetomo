@@ -9,6 +9,9 @@
     "text": "主人公。巨大なジン「ウーゴくん」が宿る笛を持つ少年で、創世の魔法使い「マギ」の一人。",
     "claimIds": ["magi-aladdin-work"]
   },
+  "relation": {
+    "type": "model"
+  },
   "nameOrigin": {
     "text": "「アラジンと魔法のランプ」の主人公アラジンにちなむ。",
     "claimIds": ["magi-aladdin-work", "magi-names-aladdin"]

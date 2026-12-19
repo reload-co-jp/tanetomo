@@ -9,6 +9,9 @@
     "text": "主人公のクラスメイトで、特別課外活動部のメンバー。お調子者のムードメーカー。ペルソナは「魔術師」のアルカナのヘルメスで、のちにトリスメギストスに変わる。",
     "claimIds": ["p3-junpei-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

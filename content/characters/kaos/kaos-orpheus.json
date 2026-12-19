@@ -8,6 +8,9 @@
     "text": "人間の歌い手で、エウリュディケ（リディ）の夫。事故で死んだ妻を取り戻すため、ゼウスの息子ディオニュソスの導きで冥界へ下る。",
     "claimIds": ["kaos-or-work-death", "kaos-or-work-descent"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

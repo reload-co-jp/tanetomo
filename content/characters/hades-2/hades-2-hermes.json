@@ -9,6 +9,9 @@
     "text": "オリュンポスの神々の使者。メリノエに素早さを高める力を授ける。",
     "claimIds": ["h2-hermes-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

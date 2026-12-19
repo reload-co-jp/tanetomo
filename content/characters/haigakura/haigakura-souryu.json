@@ -9,6 +9,9 @@
     "text": "九つの顔をもつ水の邪神で、龍神。顔だけでなく体も九つあり、九人いる。共工の腹心で、かつて渾沌と結託して四凶を解き放った。",
     "claimIds": ["hg-sr-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "name",

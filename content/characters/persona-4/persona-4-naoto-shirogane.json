@@ -9,6 +9,9 @@
     "text": "主人公の一学年下の後輩。警察組織に深く関わる探偵一族の五代目で、「探偵王子」の愛称でメディアにも知られる。",
     "claimIds": ["p4-naoto-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "ability",

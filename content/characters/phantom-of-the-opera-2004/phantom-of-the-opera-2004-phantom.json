@@ -9,6 +9,9 @@
     "text": "オペラ座の地下に住む仮面の男。「オペラ座の幽霊」として劇場を恐れさせる一方、「音楽の天使」としてクリスティーヌに歌を教え、彼女に執着する。",
     "claimIds": ["po04-ph-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "episode",

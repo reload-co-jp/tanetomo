@@ -9,6 +9,9 @@
     "text": "シャドウを用心棒として雇う謎めいた詐欺師。その正体は、移民とともにアメリカへ渡り力を失った北欧神話の主神オーディンで、各地の古い神々を集めて新しい神々との戦いに備えようとしている。",
     "claimIds": ["amg-wd-work", "amg-wd-work-tree"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "英語の Wednesday（水曜日）は「ウォドン（オーディン）の日」に由来し、名前そのものが正体を示している。",
     "claimIds": ["amg-wd-work", "amg-wd-myth-chief"]

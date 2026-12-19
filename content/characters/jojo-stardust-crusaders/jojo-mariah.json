@@ -9,6 +9,9 @@
     "text": "ルクソールでジョースター一行を迎え撃ったスタンド使いの女性。相手を磁石にして自滅に追い込む戦法をとる。",
     "claimIds": ["jj-mariah-work", "jj-mariah-work-nine"]
   },
+  "relation": {
+    "type": "namesake"
+  },
   "motifs": [
     {
       "aspect": "ability",

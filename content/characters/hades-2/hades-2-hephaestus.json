@@ -9,6 +9,9 @@
     "text": "オリュンポスの神の一柱で、鍛冶の神。メリノエに爆発を起こす力を授ける。",
     "claimIds": ["h2-heph-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "motifs": [
     {
       "aspect": "role",

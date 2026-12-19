@@ -9,6 +9,9 @@
     "text": "潜水艦ノーチラス号の船長で、海洋生物学者。ネオ・アトランティス打倒とガーゴイルへの復讐に心血を注ぐ。その正体はナディアの父で、かつてのタルテソス王国の国王。",
     "claimIds": ["nadia-nemo-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前は、ノーチラス号とともにヴェルヌの小説に登場するネモ船長から。",
     "claimIds": ["nadia-nemo-work-name"]

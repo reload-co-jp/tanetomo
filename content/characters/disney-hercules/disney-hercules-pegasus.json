@@ -9,6 +9,9 @@
     "text": "ヘラクレスの誕生祝いにゼウスが雲から作った天馬。話せないが、身ぶりで意思を伝える。",
     "claimIds": ["dh-pegasus-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の天馬ペガサス（ペガソス）に由来する。",
     "claimIds": ["dh-pegasus-work", "dh-pegasus-myth-birth"]

@@ -9,6 +9,9 @@
     "text": "ヘルメス・ファミリアを率いる男神。団長はアスフィ・アル・アンドロメダ。",
     "claimIds": ["dm-hermes-work"]
   },
+  "relation": {
+    "type": "same"
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の神々の使者ヘルメスに由来する。",
     "claimIds": ["dm-hermes-work", "dm-hermes-myth-herald"]

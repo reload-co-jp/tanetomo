@@ -9,6 +9,9 @@
     "text": "尾獣の一体「九尾の妖狐」。強大なチャクラをもつ巨大な狐で、うずまきナルトの体内に封印されている。当初は人間を憎んでいたが、のちにナルトと心を通わせる。",
     "claimIds": ["naruto-kurama-work"]
   },
+  "relation": {
+    "type": "motif"
+  },
   "motifs": [
     {
       "aspect": "appearance",
