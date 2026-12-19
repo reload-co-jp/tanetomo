@@ -639,6 +639,7 @@ export const validateContent = (
     }
     checkEvidence("description", character.description, true)
     checkEvidence("nameOrigin", character.nameOrigin, true)
+    checkEvidence("relation", character.relation, !!character.relation?.text)
     character.motifs.forEach((motif, i) => {
       if (motif.figureId && !figures.has(motif.figureId))
         error(
@@ -669,6 +670,7 @@ export const validateContent = (
       [
         ...linksInText(character.description.text, "description"),
         ...linksInText(character.nameOrigin?.text ?? "", "nameOrigin"),
+        ...linksInText(character.relation?.text ?? "", "relation"),
         ...character.motifs.flatMap((m, i) => [
           ...linksInText(m.inWork.text, `motifs[${i}].inWork`),
           ...linksInText(m.inMyth?.text ?? "", `motifs[${i}].inMyth`),

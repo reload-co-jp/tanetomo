@@ -103,6 +103,7 @@ export const buildSearchIndex = (): SearchEntry[] => [
       ].filter(Boolean),
       body: [
         c.nameOrigin?.text ?? "",
+        c.relation?.text ?? "",
         ...c.motifs.flatMap((m) => [m.inWork.text, m.inMyth?.text ?? ""]),
         ...c.comparison.map((x) => x.text),
       ]

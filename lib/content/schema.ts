@@ -364,6 +364,23 @@ export const motifAspects = {
   plot: "筋立て・展開",
 } as const
 
+/**
+ * 元ネタとの関係の種類（キャラクター・設定・事件が元ネタをどう扱っているか）
+ * - same: 原典の人物・存在そのものとして登場する（例: 作品に登場する天照大神）
+ * - reincarnation: 原典の人物の転生・子孫・継承者などとして登場する
+ * - model: 原典の人物を下敷きにした別の人物・存在（モデル）
+ * - motif: 原典の一部の要素（能力・武器・エピソードなど）を取り入れた創作
+ * - namesake: 名前・呼び名だけを借りている
+ */
+export const originRelations = {
+  same: "原典の人物そのもの",
+  reincarnation: "転生・子孫・継承者",
+  model: "モデル",
+  motif: "モチーフ（要素の借用）",
+  namesake: "名前のみ借用",
+} as const
+export type OriginRelation = keyof typeof originRelations
+
 /** 本文と根拠（claimIds）の組 */
 const evidenceText = z.object({
   text: z.string().min(1),
@@ -385,6 +402,20 @@ export const characterSchema = z.object({
   description: evidenceText,
   /** 名前の由来（確認できる範囲で。未確認なら省略） */
   nameOrigin: evidenceText.optional(),
+  /**
+   * 元ネタとの関係（任意）。type で関係の種類を、text で「元ネタのどこを、
+   * どう使っているか」を説明する。使われている設定（名前・能力など）は
+   * motifs の aspect から自動で集計して表示する
+   */
+  relation: z
+    .object({
+      type: z.enum(
+        Object.keys(originRelations) as [OriginRelation, ...OriginRelation[]]
+      ),
+      text: z.string().min(1).optional(),
+      claimIds: ids,
+    })
+    .optional(),
   /**
    * 元ネタの呼び方（例: 「仏典」）。元ネタの人物（figureId）がないモチーフで
    * 「原典の〇〇では」「〇〇の元ネタは？△△の〇〇」に使う。省略時は「神話」
