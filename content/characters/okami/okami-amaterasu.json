@@ -5,23 +5,35 @@
   "reading": "あまてらす",
   "alternativeNames": ["大神アマテラス", "白野威"],
   "workId": "okami",
+  "hook": {
+    "text": "太陽神・天照大神。その名を持つ主人公は、白い体に赤い隈取りの狼だ。神話で天照大御神が岩屋にこもると、世界は夜ばかりになった。このゲームでは、太陽を呼び出して夜を昼に変える「光明」が、彼女の失わなかった唯一の力。しかも神話では戦いに加わらなかったヤマタノオロチと、真正面から戦う。",
+    "claimIds": [
+      "okm-am-work-name",
+      "okm-am-myth-iwato",
+      "okm-am-work-sun",
+      "okm-am-cmp-sun",
+      "okm-am-cmp-orochi"
+    ]
+  },
   "description": {
     "text": "本作の主人公である白い狼。百年前、英雄イザナギとともにヤマタノオロチと戦った白野威（しらぬい）の像に宿って復活し、失った十三の「筆しらべ」の力を集めながら旅をする。",
     "claimIds": ["okm-am-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アマテラスは、日本神話の天照大御神本人として登場する。作品に取り入れられているのは、名前「天照大神（太陽神）」、能力「太陽を呼ぶ力（光明）」、武器・道具「三種の神器（鏡・勾玉・剣）」、エピソード「ヤマタノオロチとの戦い」。",
+    "text": "『古事記』などに語られる太陽神・天照大御神本人として登場する。原典の天照大御神はイザナギの左の目から生まれた女神で、本作でも「慈母」と呼ばれるが、姿は白い狼として描かれる。神が獣の姿で現れる点は原典になく、タイトルの「大神／狼」の掛け言葉から生まれた設定といえる。天照大御神が石屋戸にこもると世界が闇に包まれたという神話は、太陽を呼び出して夜を昼に変える筆しらべ「光明」や、闇に覆われた国を太陽神が再び照らす物語全体の骨組みと重なる。武器とする鏡・勾玉・剣も、石屋戸の神話やオロチの尾から出た大刀に由来する。一方、原典でオロチを退治するのはスサノオひとりだが、本作ではアマテラス自身がオロチと戦う主役になっている。",
     "claimIds": [
-      "okm-am-work-name",
       "okm-am-myth-birth",
-      "okm-am-work-sun",
+      "okm-am-work-name",
+      "okm-am-cmp-wolf",
       "okm-am-myth-iwato",
+      "okm-am-work-sun",
+      "okm-am-cmp-sun",
       "okm-am-work-weapons",
       "okm-am-myth-sword",
-      "okm-am-work",
+      "okm-am-myth-orochi",
       "okm-am-work-orochi",
-      "okm-am-myth-orochi"
+      "okm-am-cmp-orochi"
     ]
   },
   "nameOrigin": {

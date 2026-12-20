@@ -5,14 +5,23 @@
   "reading": "たけばゆかり",
   "alternativeNames": [],
   "workId": "persona-3",
+  "hook": {
+    "text": "ギリシャ神話のイオと、エジプトの女神イシス。まったく別の神話の存在が、なぜひとりのペルソナとしてつながるのか。答えは古代ギリシャの歴史家ヘロドトスの記録にある。牝牛の角をもつイシスの像は、ギリシャ人が描くイオとまったく同じだ、と。",
+    "claimIds": ["p3-yukari-work-persona", "p3-yukari-myth", "p3-yukari-cmp"]
+  },
   "description": {
     "text": "主人公のクラスメイトで弓道部の少女。明るく勝気な性格。父親は10年前の研究所の爆発事故で亡くなっている。",
     "claimIds": ["p3-yukari-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "岳羽ゆかりは、イオ→イシスを能力のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["p3-yukari-work-persona", "p3-yukari-myth"]
+    "text": "ペルソナに、ギリシャ神話のイオとエジプトの女神イシスのモチーフが使われている。ゆかりのペルソナはイオから、エジプトの女神イシスへと変化する。一見別の神話の存在だが、ヘロドトスは、イシスの像は牝牛の角をもつ女性の姿で、ギリシャ人がイオを描くのとまったく同じだと記しており、古代からこの二柱は結びつけて考えられてきた。弓道部の明るく勝気な少女という人物像は作品独自のものである。",
+    "claimIds": [
+      "p3-yukari-work-persona",
+      "p3-yukari-myth",
+      "p3-yukari-cmp",
+      "p3-yukari-work"
+    ]
   },
   "motifs": [
     {

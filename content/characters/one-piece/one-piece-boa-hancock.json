@@ -5,22 +5,34 @@
   "reading": "ぼあ・はんこっく",
   "alternativeNames": ["海賊女帝", "ハンコック"],
   "workId": "one-piece",
+  "hook": {
+    "text": "見た者を石に変える怪物ゴルゴン。その中でもメデューサは、もとは髪の美しさで知られ、多くの求婚者がいた美女だったという。「海賊女帝」ボア・ハンコックの能力は、自分に「見惚れた」者を石にする力。原典の「見ると石になる」と「メデューサの美しさ」が、ひとつに結びついている。",
+    "claimIds": [
+      "op-boa-hancock-myth-stone",
+      "op-boa-hancock-myth-beauty",
+      "op-boa-hancock-work-stone",
+      "op-boa-hancock-cmp-beauty"
+    ]
+  },
   "description": {
     "text": "「海賊女帝」の異名をもつ九蛇海賊団の船長で、アマゾン・リリーの皇帝。「ゴルゴン三姉妹」の長女。",
     "claimIds": ["op-boa-hancock-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ボア・ハンコックは、ゴルゴン三姉妹を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「見た者を石に変える力」、エピソード「『ゴルゴンの呪い』」も取り入れられている。",
+    "text": "ギリシャ神話のゴルゴン三姉妹、とくにメデューサをモチーフにしている。原典のゴルゴンはステンノ・エウリュアレ・メデューサの三姉妹で、見た者を石に変えたとされ、オウィディウスはメデューサがもともと美しさで知られていたと語る。ハンコックは「ゴルゴン三姉妹」の長女で、自分に見惚れた者を石化させる能力は、見ることによる石化とメデューサの美しさという二つの要素を結びつけたものと読める。また、メデューサが怪物となったのは女神の罰によるとされるが、作品では背中の天竜人の紋章を隠すため「ゴルゴンの呪い」と偽る形で、この発想が使われている。原典で唯一死すべき存在で名前も最後に挙げられるメデューサにあたる役回りを、作品では長女に置いている点は独自の組み替えである。",
     "claimIds": [
-      "op-boa-hancock-work",
       "op-boa-hancock-myth-sisters",
-      "op-boa-hancock-myth-mortal",
-      "op-boa-hancock-work-stone",
       "op-boa-hancock-myth-stone",
       "op-boa-hancock-myth-beauty",
+      "op-boa-hancock-work",
+      "op-boa-hancock-work-stone",
+      "op-boa-hancock-cmp-beauty",
+      "op-boa-hancock-myth-punish",
       "op-boa-hancock-work-curse",
-      "op-boa-hancock-myth-punish"
+      "op-boa-hancock-cmp-curse",
+      "op-boa-hancock-myth-mortal",
+      "op-boa-hancock-cmp-order"
     ]
   },
   "motifs": [

@@ -5,26 +5,37 @@
   "reading": "しょかつこうめい",
   "alternativeNames": ["諸葛亮孔明", "孔明"],
   "workId": "paripi-koumei",
+  "hook": {
+    "text": "五丈原で病に倒れ、「次は戦のない平和な時代に生まれたい」と願った蜀の軍師、諸葛亮孔明。目覚めると、そこはハロウィンの渋谷だった。綸巾に鶴氅、羽扇という「いかにも孔明」な姿のせいで、周りからはコスプレイヤー扱い。そんな天才軍師が、歌手を目指す少女の軍師になる。",
+    "claimIds": [
+      "pk-zl-work",
+      "pk-zl-myth-appearance",
+      "pk-zl-work-name",
+      "pk-zl-cmp-appearance"
+    ]
+  },
   "description": {
     "text": "五丈原で病死した蜀の軍師諸葛亮が、若い姿でハロウィンの渋谷に転生した姿。歌手を目指す月見英子の歌に心を打たれ、彼女の軍師（マネージャー）になる。",
     "claimIds": ["pk-zl-work"]
   },
   "relation": {
     "type": "same",
-    "text": "諸葛孔明は、三国志の諸葛亮本人として登場する。作品に取り入れられているのは、名前「諸葛亮（蜀の丞相）」、外見「綸巾・鶴氅・羽扇」、エピソード「五丈原での死」、立場・役割「主君劉備と三顧の礼」。",
+    "text": "三国時代の蜀の軍師・諸葛亮（字は孔明）本人が転生した姿として描かれる。正史では、孔明は五丈原で司馬懿と対峙したのち陣中で病没し、作品もこの死から物語を始める。綸巾・鶴氅・羽扇という姿や、空城の計、奇門遁甲といった計略は『三国志演義』の描写を踏まえ、作品はそれを現代の渋谷に持ち込んで、コスプレと思われる笑いや、現代の作戦への応用に使っている。三国志の三顧の礼では主君の劉備が三度足を運んで孔明を迎えるが、作品では孔明の方が英子の歌に心を打たれ、自分から軍師を買って出るという形に、主従の出会い方を逆にしている。転生した孔明が最初に口にする名が司馬懿なのは、死後も木像で司馬懿を退かせた演義の因縁を受けたものと読める。",
     "claimIds": [
-      "pk-zl-work-name",
       "pk-zl-myth-name",
-      "pk-zl-myth-appearance",
-      "pk-zl-work",
-      "pk-zl-work-sima",
       "pk-zl-myth-death",
-      "pk-zl-myth-statue",
-      "pk-zl-work-liubei",
-      "pk-zl-myth-threevisits",
-      "pk-zl-work-tactics",
+      "pk-zl-work",
+      "pk-zl-myth-appearance",
+      "pk-zl-work-name",
+      "pk-zl-cmp-appearance",
       "pk-zl-myth-wind",
-      "pk-zl-myth-emptyfort"
+      "pk-zl-myth-emptyfort",
+      "pk-zl-work-tactics",
+      "pk-zl-myth-threevisits",
+      "pk-zl-cmp-visits",
+      "pk-zl-myth-statue",
+      "pk-zl-work-sima",
+      "pk-zl-cmp-sima"
     ]
   },
   "nameOrigin": {

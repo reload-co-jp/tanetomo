@@ -6,21 +6,30 @@
   "reading": "ぼあ・さんだーそにあ",
   "alternativeNames": ["ゴルゴン三姉妹"],
   "workId": "one-piece",
+  "hook": {
+    "text": "見た者を石に変え、蛇の髪をもつ怪物ゴルゴン。神話では、蛇の髪はメデューサの特徴として語られる。ところが『ONE PIECE』のゴルゴン三姉妹で、蛇そのものに変身するのは妹たちだ。次女サンダーソニアの能力は、ヘビヘビの実 モデル“アナコンダ”。巨大な大蛇にも、半人半蛇の姿にもなる。",
+    "claimIds": [
+      "op-sandersonia-myth-stone",
+      "op-sandersonia-work",
+      "op-sandersonia-cmp"
+    ]
+  },
   "description": {
     "text": "九蛇海賊団の一員で、ボア・ハンコックの妹。「ゴルゴン三姉妹」の次女。ヘビヘビの実 モデル“アナコンダ”の能力者で、アナコンダや半人半蛇の姿に変身する。",
     "claimIds": ["op-sandersonia-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ボア・サンダーソニアは、ゴルゴン三姉妹を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、外見「蛇の姿」、エピソード「天竜人の奴隷」も取り入れられている。",
+    "text": "ギリシャ神話のゴルゴン三姉妹をモチーフにしている。原典のゴルゴンはステンノ、エウリュアレ、メデューサの三姉妹で、メデューサだけが死すべき存在だった。作品はハンコック・サンダーソニア・マリーゴールドを「ゴルゴン三姉妹」と呼ぶ構図をそのまま借り、メデューサにあたる役回りを長女ハンコックに、不死の姉二人にあたる位置を妹たちに与えている。蛇の髪はメデューサの特徴だが、作品ではサンダーソニアら妹たちが蛇そのものに変身する能力をもつ。また、女神の罰で怪物の姿に変えられたメデューサと、天竜人に売られ意に反して悪魔の実を食べさせられた三姉妹は、望まずに「怪物」の力を与えられた点で重なる。",
     "claimIds": [
-      "op-sandersonia-work",
-      "op-sandersonia-work-origin",
       "op-sandersonia-myth",
       "op-sandersonia-myth-mortal",
+      "op-sandersonia-work-origin",
+      "op-sandersonia-work",
       "op-sandersonia-myth-stone",
+      "op-sandersonia-myth-punish",
       "op-sandersonia-work-slave",
-      "op-sandersonia-myth-punish"
+      "op-sandersonia-cmp"
     ]
   },
   "nameOrigin": {
