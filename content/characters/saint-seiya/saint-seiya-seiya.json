@@ -5,18 +5,30 @@
   "reading": "せいや",
   "alternativeNames": [],
   "workId": "saint-seiya",
+  "hook": {
+    "text": "メデューサの首が切り落とされたとき、その体から生まれた翼ある馬ペガソス。英雄ベレロポンは、女神アテナから授かった黄金の手綱で、このペガソスを手なずけた。アテナとペガサス。その縁は、神話の時代から続いている。『聖闘士星矢』の主人公は、アテナを守るペガサスの聖闘士だ。",
+    "claimIds": [
+      "ss-seiya-myth-birth",
+      "ss-seiya-myth-bridle",
+      "ss-seiya-cmp-athena",
+      "ss-seiya-work-pegasus"
+    ]
+  },
   "description": {
     "text": "『聖闘士星矢』の主人公。女神アテナを守る聖闘士（セイント）の一人。",
     "claimIds": ["ss-seiya-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "星矢は、ペガサス（天馬）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "text": "聖衣に、ギリシャ神話の天馬ペガソスのモチーフが使われている。原典のペガソスは、ペルセウスがメデューサの首を切り落としたときに生まれた翼ある馬で、のちに英雄ベレロポンを乗せてキマイラ退治に加わり、最後はゼウスの館で雷鳴と稲妻を運ぶ存在になった。原典のペガソスは英雄を背に乗せる「馬」で英雄そのものではないが、作品では天馬の名を冠した戦士として主人公に結びつけられている。また、ベレロポンはアテナから授かった黄金の手綱でペガソスを手なずけており、アテナを守るペガサスの聖闘士という作品の構図と重なる。",
     "claimIds": [
-      "ss-seiya-work-pegasus",
       "ss-seiya-myth-birth",
       "ss-seiya-myth-bellerophon",
-      "ss-seiya-myth-zeus"
+      "ss-seiya-myth-zeus",
+      "ss-seiya-work-pegasus",
+      "ss-seiya-cmp-horse",
+      "ss-seiya-myth-bridle",
+      "ss-seiya-cmp-athena"
     ]
   },
   "motifs": [

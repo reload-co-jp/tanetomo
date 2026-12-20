@@ -5,14 +5,18 @@
   "reading": "しゃーろっく・ほーむず",
   "alternativeNames": ["ホームズ"],
   "workId": "undead-girl-murder-farce",
+  "hook": {
+    "text": "「諮問探偵」シャーロック・ホームズ。原作の彼が推理で挑んだのは、あくまで人間の犯罪だった。この世界に怪物はいない。ところが『アンデッドガール・マーダーファルス』のホームズは、怪物が実在する世界にいる。しかも隣に並ぶのは、怪物専門の探偵だ。",
+    "claimIds": ["ugmf-holmes-myth", "ugmf-holmes-work", "ugmf-holmes-cmp"]
+  },
   "description": {
     "text": "ロンドンの名探偵。相棒のワトソンとともに登場し、ルパンが狙う黒ダイヤの警護に、輪堂鴉夜とともに雇われる。",
     "claimIds": ["ugmf-holmes-work"]
   },
   "relation": {
     "type": "same",
-    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」。",
-    "claimIds": ["ugmf-holmes-work", "ugmf-holmes-myth"]
+    "text": "コナン・ドイルのシャーロック・ホームズ本人として登場する。原作のホームズは『緋色の研究』で自分を「諮問探偵」だと説明した、推理で事件を解く名探偵で、作品でも相棒のワトソンとともに登場する。一方、原典のホームズは怪物の存在しない世界の探偵だが、作品は彼を怪物が実在する世界に置き、ルパンが狙う黒ダイヤの警護に、怪物専門の探偵・輪堂鴉夜と並んで雇われる人物として描いている。",
+    "claimIds": ["ugmf-holmes-myth", "ugmf-holmes-work", "ugmf-holmes-cmp"]
   },
   "motifs": [
     {

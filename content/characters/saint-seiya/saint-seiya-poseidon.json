@@ -5,14 +5,29 @@
   "reading": "ぽせいどん",
   "alternativeNames": [],
   "workId": "saint-seiya",
+  "hook": {
+    "text": "アッティカの地をめぐって女神アテナと争い、敗れると怒って平野を水浸しにした。ゼウスに命じられれば「自分はゼウスと同等の名誉をもつ」と言い返した。ギリシャ神話のポセイドンは、最高神にも従わない誇り高い海の神だ。『聖闘士星矢』で彼がアテナと対立するのも、神話を知れば納得の配役である。",
+    "claimIds": [
+      "ss-poseidon-myth-attica",
+      "ss-poseidon-myth-pride",
+      "ss-poseidon-cmp-pride",
+      "ss-poseidon-work"
+    ]
+  },
   "description": {
     "text": "海を支配する神として登場し、アテナと対立する。",
     "claimIds": ["ss-poseidon-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、名前「ポセイドン（海の神）」。",
-    "claimIds": ["ss-poseidon-work", "ss-poseidon-myth-sea"]
+    "text": "ギリシャ神話の海の神ポセイドン本人として登場する。原典のポセイドンはクロノスとレアの子で、ゼウス・ハデスの兄弟であり、三兄弟がくじで世界を分けたとき海を自分の領分として得た。作品も海を支配する神としてアテナと敵対するが、アテナとの対立は原典にも見られ、アポロドロスによれば、ポセイドンはアッティカの地をめぐってアテナと争い、敗れると怒って平野を水浸しにした。また『イリアス』のポセイドンは、ゼウスの命令に「自分はゼウスと同等の名誉をもつ」と反発しており、最高神にも従わない誇り高い神という性格は、作品の敵役としての造形とも重なる。",
+    "claimIds": [
+      "ss-poseidon-myth-sea",
+      "ss-poseidon-work",
+      "ss-poseidon-myth-attica",
+      "ss-poseidon-myth-pride",
+      "ss-poseidon-cmp-pride"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の海の神ポセイドンの名を、そのまま用いている。",

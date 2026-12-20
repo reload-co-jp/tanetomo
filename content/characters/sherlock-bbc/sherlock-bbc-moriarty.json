@@ -5,17 +5,27 @@
   "reading": "じむ・もりあーてぃ",
   "alternativeNames": ["モリアーティ"],
   "workId": "sherlock-bbc",
+  "hook": {
+    "text": "ロンドンの悪事の大半を陰で操る「犯罪界のナポレオン」。原作のモリアーティは老練な数学教授だった。ところが現代版『SHERLOCK』のジム・モリアーティは、若く芝居がかった「顧問犯罪者」。それでも、最後の対決の舞台はやはり「ライヘンバッハ」と名づけられている。",
+    "claimIds": [
+      "sb-moriarty-myth-napoleon",
+      "sb-moriarty-work",
+      "sb-moriarty-cmp",
+      "sb-moriarty-myth-reichenbach"
+    ]
+  },
   "description": {
     "text": "シャーロックの宿敵。自らを「コンサルティング・クリミナル（顧問犯罪者）」と称し、犯罪者たちに手口を提供する。第2シリーズ最終話「ライヘンバッハ・ヒーロー」でシャーロックと最後の対決をする。",
     "claimIds": ["sb-moriarty-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ジム・モリアーティは、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、立場・役割「犯罪界のナポレオン」、エピソード「ライヘンバッハの滝」。",
+    "text": "コナン・ドイルのシャーロック・ホームズ・シリーズに登場するモリアーティ本人を、現代に置き換えた人物として描かれる。原作のホームズはモリアーティを、ロンドンの悪事の大半を陰で操る「犯罪界のナポレオン」と呼び、二人はライヘンバッハの滝で対決して、ともに滝壺に消えたとされた。ドラマのモリアーティも犯罪を陰で操る黒幕で、最終対決のエピソード名に「ライヘンバッハ」の名を冠するなど、対決の骨組みは原作から受け継いでいる。一方、原作の老練な数学教授は、若く芝居がかった「顧問犯罪者」として描き変えられている。",
     "claimIds": [
-      "sb-moriarty-work",
       "sb-moriarty-myth-napoleon",
-      "sb-moriarty-myth-reichenbach"
+      "sb-moriarty-myth-reichenbach",
+      "sb-moriarty-work",
+      "sb-moriarty-cmp"
     ]
   },
   "motifs": [

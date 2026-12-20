@@ -5,14 +5,28 @@
   "reading": "はーです",
   "alternativeNames": ["ハデス"],
   "workId": "saint-seiya",
+  "hook": {
+    "text": "「地の下に住む、無慈悲な心の強きハデス」。ヘシオドスはそう歌った。だがギリシャ神話のハデスは、悪の化身ではない。ゼウス、ポセイドンとの三兄弟でくじを引き、「霧深い闇」の世界を得た神だ。その冥界の王が、『聖闘士星矢』では物語終盤、アテナと聖闘士たちの前に敵として立ちはだかる。",
+    "claimIds": [
+      "ss-hades-myth-pitiless",
+      "ss-hades-myth-lot",
+      "ss-hades-cmp-not-evil",
+      "ss-hades-work"
+    ]
+  },
   "description": {
     "text": "冥界の王として、物語終盤の敵として登場する。",
     "claimIds": ["ss-hades-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ハーデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」。",
-    "claimIds": ["ss-hades-work", "ss-hades-myth-pitiless", "ss-hades-myth-lot"]
+    "text": "ギリシャ神話の冥界の王ハデス本人として登場する。原典のハデスはクロノスとレアの子で、ゼウス・ポセイドンの兄弟であり、『神統記』では「無慈悲な心の強きハデス」と形容され、『イリアス』では三兄弟のくじ引きで「霧深い闇」の世界を得たとされる。作品は冥界の王という立場を受け継ぎ、アテナと聖闘士たちに敵対する物語終盤の敵として描いている。ただし原典のハデスは恐れられる神ではあっても悪の化身として描かれているわけではなく、世界の分割も兄弟の対等なくじ引きとして語られている。",
+    "claimIds": [
+      "ss-hades-myth-pitiless",
+      "ss-hades-myth-lot",
+      "ss-hades-work",
+      "ss-hades-cmp-not-evil"
+    ]
   },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデス（ハーデース）の名を用いている。",

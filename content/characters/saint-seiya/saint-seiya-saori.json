@@ -5,18 +5,29 @@
   "reading": "きど さおり",
   "alternativeNames": ["アテナ"],
   "workId": "saint-seiya",
+  "hook": {
+    "text": "ゴルゴンの首を据えたアイギスを身につけ、自ら戦場に臨む。ペルセウスやベレロポンら英雄たちに手を貸す。ギリシャ神話のアテナは、戦いの女神だった。その化身とされる少女・城戸沙織は、逆に聖闘士たちが命をかけて守る存在。守る女神から、守られる女神へ。関係の向きが反転している。",
+    "claimIds": [
+      "ss-saori-myth-aegis",
+      "ss-saori-myth-perseus",
+      "ss-saori-work",
+      "ss-saori-cmp-protect"
+    ]
+  },
   "description": {
     "text": "作中で女神アテナとされる少女。聖闘士たちが守るべき存在として描かれる。",
     "claimIds": ["ss-saori-work"]
   },
   "relation": {
     "type": "reincarnation",
-    "text": "城戸沙織は、ギリシャ神話のアテナの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「アテナ（戦いの女神）」。",
+    "text": "ギリシャ神話の女神アテナとされる少女として登場する。原典のアテナはゼウスの娘で戦いの女神であり、『イリアス』ではアイギスを身につけて自ら戦場に臨み、ペルセウスのメデューサ退治やベレロポンによるペガソスの捕獲を助けるなど、英雄の助力者として登場することが多い。作品では、アテナは「聖闘士たちが命をかけて守る女神」として位置づけられ、守る側と守られる側の関係が強調されている。海の神ポセイドンとの対立は原典にも対応し、アポロドロスによれば、アッティカの地をめぐってアテナとポセイドンが争い、神々の裁定でアテナのものとされた。",
     "claimIds": [
-      "ss-saori-work",
       "ss-saori-myth-aegis",
       "ss-saori-myth-perseus",
-      "ss-saori-myth-bridle"
+      "ss-saori-myth-bridle",
+      "ss-saori-work",
+      "ss-saori-cmp-protect",
+      "ss-saori-myth-attica"
     ]
   },
   "motifs": [
