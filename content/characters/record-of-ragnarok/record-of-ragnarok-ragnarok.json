@@ -6,20 +6,30 @@
   "reading": "らぐなろく",
   "alternativeNames": ["神VS人類最終闘争"],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神と人類、代表13人ずつによる一対一の決闘。それが『終末のワルキューレ』の「ラグナロク」だ。ところが北欧神話のラグナロクで神々と戦うのは、人類ではなく巨人や怪物たち。オーディンもトールも倒れ、最後は炎が世界を焼き尽くす、文字どおりの「神々の運命」なのだ。",
+    "claimIds": [
+      "ror-ragnarok-work",
+      "ror-ragnarok-myth-host",
+      "ror-ragnarok-myth-battle",
+      "ror-ragnarok-myth-fire",
+      "ror-ragnarok-cmp"
+    ]
+  },
   "description": {
     "text": "人類の滅亡を決めた神々の決議に戦乙女ブリュンヒルデが待ったをかけて開かれる、神々と人類の代表13人ずつが一対一で戦う「神VS人類最終闘争」。",
     "claimIds": ["ror-ragnarok-work"]
   },
   "relation": {
     "type": "model",
-    "text": "事件「ラグナロク」は、ラグナロク（神々の運命）をモデルにした作品独自の事件で、おもに名前の面で元ネタを踏まえている。ほかに、筋立て・展開「神々と敵対者の最終決戦」も取り入れられている。",
+    "text": "北欧神話の終末の戦い「ラグナロク（神々の運命）」から、名前と「神々の最終決戦」という骨組みを借りた作品独自の事件。原典のラグナロクでは、神々と巨人・怪物たちが入り乱れて戦い、神々の多くが倒れて世界が炎に包まれる。作品は戦う相手を人類に、形式を代表同士の一対一の決闘に置き換えている。",
     "claimIds": [
       "ror-ragnarok-work",
       "ror-ragnarok-myth-what",
-      "ror-ragnarok-myth-winter",
       "ror-ragnarok-myth-host",
       "ror-ragnarok-myth-battle",
-      "ror-ragnarok-myth-fire"
+      "ror-ragnarok-myth-fire",
+      "ror-ragnarok-cmp"
     ]
   },
   "nameOrigin": {

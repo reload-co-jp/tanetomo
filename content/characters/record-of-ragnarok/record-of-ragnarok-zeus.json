@@ -5,20 +5,31 @@
   "reading": "ぜうす",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神話で「神々と人間の父」とうたわれた最高神が、象徴の雷霆を手にせず、肉体ひとつで「全人類の父」アダムと拳を交える。原典を知れば、この一戦が「父」と「父」の対決として組み立てられていることに気づくはずだ。",
+    "claimIds": [
+      "ror-zeus-myth-kids",
+      "ror-zeus-myth-cyclopes",
+      "ror-zeus-work-fist",
+      "ror-zeus-work-round",
+      "ror-zeus-cmp-father"
+    ]
+  },
   "description": {
     "text": "ラグナロクに神側の闘士として出場するギリシャ神話の最高神。「全宇宙の父（ゴッドファーザー・オブ・コスモス）」と呼ばれる。",
     "claimIds": ["ror-zeus-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、名前「ゼウス（神々の王）」、武器・道具「雷霆（らいてい）」。",
+    "text": "ギリシャ神話のゼウス本人として登場し、名前と「最高神」という立場は原典そのまま。作品は、ヘシオドスの「神々と人間の父」という呼び方を「全宇宙の父」へ膨らませ、「全人類の父」アダムとの対戦に結びつけている。一方、原典のゼウスを象徴する雷霆は使わず、武器を持たずに肉体で戦う闘士へと描き変えている。",
     "claimIds": [
       "ror-zeus-work",
-      "ror-zeus-work-round",
       "ror-zeus-myth-kids",
-      "ror-zeus-myth-lot",
+      "ror-zeus-cmp-father",
+      "ror-zeus-work-round",
+      "ror-zeus-myth-cyclopes",
       "ror-zeus-work-fist",
-      "ror-zeus-myth-cyclopes"
+      "ror-zeus-cmp-weapon"
     ]
   },
   "nameOrigin": {

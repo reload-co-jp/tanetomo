@@ -5,17 +5,27 @@
   "reading": "あぽろん",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "『イリアス』で「銀の弓の神」と呼ばれ、九日にわたって疫病の矢をギリシャ軍に降らせたアポロン。ところが『終末のワルキューレ』の彼が手にする神器は、弓ではなく「糸」だ。その名に刻まれているのは、ともに生まれた双子のアルテミス。弓の神から弓を取り上げた作品の狙いとは。",
+    "claimIds": [
+      "ror-apollo-myth-bow",
+      "ror-apollo-work",
+      "ror-apollo-myth-twin",
+      "ror-apollo-cmp"
+    ]
+  },
   "description": {
     "text": "神々の代表の一柱。ラグナロク第9回戦でスパルタ王レオニダスと戦い、勝利した。神器は「アルテミスの糸」。",
     "claimIds": ["ror-apollo-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アポロンは、ギリシャ神話のアポロン本人として登場する。作品に取り入れられているのは、名前「光明神アポロン」、武器・道具「アルテミスの糸」。",
+    "text": "ギリシャ神話のアポロン本人として登場する。名前と神としての素性は原典どおりだが、原典のアポロンを象徴する弓矢は神器に採られていない。代わりに、レトから同時に生まれた双子アルテミスの名を冠した「糸」を神器とし、「弓の神」のイメージから少しずらした形で原典の家族関係を取り込んでいる。",
     "claimIds": [
       "ror-apollo-work",
       "ror-apollo-myth-bow",
-      "ror-apollo-myth-twin"
+      "ror-apollo-myth-twin",
+      "ror-apollo-cmp"
     ]
   },
   "motifs": [

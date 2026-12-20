@@ -5,19 +5,27 @@
   "reading": "ぶりゅんひるで",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神々が下した「人類滅亡」の決議に、ただ一人待ったをかけた戦乙女。無謀な反逆に見えるが、北欧神話のブリュンヒルドもまた、最高神オーディンの意に背いて罰を受けた戦乙女だった。神に逆らう彼女の気質は、原典の時点ですでに描かれていたのだ。",
+    "claimIds": [
+      "ror-brunhilde-work",
+      "ror-brunhilde-myth-defy",
+      "ror-brunhilde-cmp-defy"
+    ]
+  },
   "description": {
     "text": "本作の主人公で、戦乙女（ワルキューレ）13姉妹の長姉。人類に「終末」を与える神々の決議に待ったをかけ、ラグナロクの開催を提唱する。",
     "claimIds": ["ror-brunhilde-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ブリュンヒルデは、北欧神話のブリュンヒルド本人として登場する。作品に取り入れられているのは、名前「ブリュンヒルド（オーディンに背いた戦乙女）」、立場・役割「戦乙女（ワルキューレ）」。",
+    "text": "北欧神話のブリュンヒルド本人として登場し、名前と「戦乙女」という素性を原典から受け継いでいる。『古エッダ』でオーディンの意に背いて罰を受けた逸話は、作品で神々の決議に異を唱え、人類の側に立つ姿と重ねて読める。一方、戦場で死ぬ者と勝者を定めるという原典の戦乙女の役目は、作品では闘士とともに戦い、自ら武器に変わる役へと描き変えられている。",
     "claimIds": [
       "ror-brunhilde-work",
-      "ror-brunhilde-myth-defy",
-      "ror-brunhilde-myth-sleep",
       "ror-brunhilde-work-valkyrie",
-      "ror-brunhilde-myth-valkyrie"
+      "ror-brunhilde-myth-defy",
+      "ror-brunhilde-myth-valkyrie",
+      "ror-brunhilde-cmp-defy"
     ]
   },
   "nameOrigin": {

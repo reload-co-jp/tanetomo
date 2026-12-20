@@ -5,20 +5,31 @@
   "reading": "はです",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "ゼウスやポセイドンの兄にして「冥界の王」。作品の設定には意外なほど神話の系譜が生きている。けれど原典でハデスがキュクロプスから授かったのは、槍ではなく「兜」だった。始皇帝と死闘を演じた長兄は、神話の何を受け継ぎ、何を作り変えたのか。",
+    "claimIds": [
+      "ror-hades-work",
+      "ror-hades-myth-kids",
+      "ror-hades-myth-cyclopes",
+      "ror-hades-work-bident",
+      "ror-hades-work-round"
+    ]
+  },
   "description": {
     "text": "ラグナロクに神側の闘士として出場する「冥界の王」。ゼウス、ポセイドン、アダマスらギリシャ四兄弟の長兄とされる。",
     "claimIds": ["ror-hades-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」、武器・道具「キュクロプスの兜」。",
+    "text": "ギリシャ神話のハデス本人として登場する。「冥界の王」という立場と、ゼウスやポセイドンより先に生まれた兄という位置づけは、ヘシオドスの系譜とくじ引きの逸話を踏まえている。ただし兄弟の一人アダマスは作品独自の存在。武器も、原典でキュクロプスから授かった兜ではなく、ポセイドンの三叉の矛と並ぶような二叉の槍に置き換えられている。",
     "claimIds": [
       "ror-hades-work",
-      "ror-hades-work-round",
       "ror-hades-myth-kids",
       "ror-hades-myth-lot",
+      "ror-hades-cmp-brothers",
+      "ror-hades-myth-cyclopes",
       "ror-hades-work-bident",
-      "ror-hades-myth-cyclopes"
+      "ror-hades-cmp-weapon"
     ]
   },
   "nameOrigin": {

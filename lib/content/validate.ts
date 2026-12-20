@@ -637,6 +637,7 @@ export const validateContent = (
           error(f, `${label}: 存在しない claim「${claimId}」を参照しています`)
       }
     }
+    checkEvidence("hook", character.hook, true)
     checkEvidence("description", character.description, true)
     checkEvidence("nameOrigin", character.nameOrigin, true)
     checkEvidence("relation", character.relation, !!character.relation?.text)
@@ -668,6 +669,7 @@ export const validateContent = (
     checkLinks(
       f,
       [
+        ...linksInText(character.hook?.text ?? "", "hook"),
         ...linksInText(character.description.text, "description"),
         ...linksInText(character.nameOrigin?.text ?? "", "nameOrigin"),
         ...linksInText(character.relation?.text ?? "", "relation"),

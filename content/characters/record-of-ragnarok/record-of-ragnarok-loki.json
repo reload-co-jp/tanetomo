@@ -5,14 +5,30 @@
   "reading": "ろき",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "少年のような顔で神々をからかい、姿を変えて相手を翻弄する狡知の神ロキ。だが北欧神話を知る人ほど、彼が「神側の闘士」として出場していることに驚くはずだ。原典のラグナロクで、ロキは巨人の側につき、神々と戦うのだから。",
+    "claimIds": [
+      "ror-loki-work",
+      "ror-loki-work-round",
+      "ror-loki-myth-ragnarok",
+      "ror-loki-cmp-side"
+    ]
+  },
   "description": {
     "text": "北欧神話の狡知の神で、変身能力をもつ。飄々とした少年のような風貌で、変身や言動でほかの神々をからかう。第11回戦でシモ・ヘイヘと戦い、消滅した。",
     "claimIds": ["ror-loki-work", "ror-loki-work-round"]
   },
   "relation": {
     "type": "same",
-    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「狡知の神」、能力「変身」。",
-    "claimIds": ["ror-loki-work", "ror-loki-myth-loki", "ror-loki-myth-salmon"]
+    "text": "北欧神話のロキ本人として登場する。「悪だくみの張本人」と呼ばれる狡知の性格と、鮭に姿を変えて逃げた逸話に見られる変身の力を、原典から受け継いでいる。一方、原典のラグナロクでは巨人の側について神々と戦うロキが、作品のラグナロクでは神側の闘士として人類と戦う。この陣営の入れ替わりが、原典との大きな違いになっている。",
+    "claimIds": [
+      "ror-loki-work",
+      "ror-loki-myth-loki",
+      "ror-loki-myth-salmon",
+      "ror-loki-myth-ragnarok",
+      "ror-loki-work-round",
+      "ror-loki-cmp-side"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキそのもの。",

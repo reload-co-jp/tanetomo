@@ -398,6 +398,12 @@ export const characterSchema = z.object({
   reading: z.string().optional(),
   alternativeNames: z.array(z.string()).default([]),
   workId: id,
+  /**
+   * 導入（任意）。検索などで初めてページに来た読者向けの「つかみ」。
+   * 作品と原典のギャップや意外な共通点を、問いかけや対比で示す。
+   * ページ冒頭に表示する。煽りは表現だけにとどめ、内容は claimIds の主張の範囲で書く
+   */
+  hook: evidenceText.optional(),
   /** 作品内での位置づけ（作品の設定＝CREATIVE として表示） */
   description: evidenceText,
   /** 名前の由来（確認できる範囲で。未確認なら省略） */

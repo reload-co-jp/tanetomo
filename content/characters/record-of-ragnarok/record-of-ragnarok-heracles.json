@@ -5,24 +5,35 @@
   "reading": "へらくれす",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神の側に立ちながら、人類の滅亡には反対する。そんな矛盾を抱えた「不屈の闘神」の立ち位置は、神話を読むと腑に落ちる。ヘラクレスは人間の母から生まれ、難業を果たして神々の一員となった英雄なのだ。そして作品は、その「十二の難業」を、体を蝕む罪の刺青へと反転させた。",
+    "claimIds": [
+      "ror-heracles-work",
+      "ror-heracles-myth-birth",
+      "ror-heracles-myth-deified",
+      "ror-heracles-cmp-between",
+      "ror-heracles-work-labors",
+      "ror-heracles-cmp-labors"
+    ]
+  },
   "description": {
     "text": "ラグナロクに神側の闘士として出場する、ギリシャ神話の半神半人。「不屈の闘神」と呼ばれる。",
     "claimIds": ["ror-heracles-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（半神の英雄）」、武器・道具「棍棒」、能力「十二の難業」。",
+    "text": "ギリシャ神話のヘラクレス本人として登場する。ゼウスと人間の女性の子という出自、原典でネメアから切り出した棍棒、十二の難業という代表的な要素をまとめて取り込んでいる。ただし難業の意味は逆向きで、原典では子殺しの罪を償い不死へ至る道だったものが、作品では刺青が全身を覆うと消滅してしまう代償として描かれる。人間と神の両方に属する出自は、神側でありながら人類の滅亡に反対する立ち位置にもつながっている。",
     "claimIds": [
       "ror-heracles-work",
-      "ror-heracles-work-round",
       "ror-heracles-myth-birth",
-      "ror-heracles-myth-deified",
       "ror-heracles-work-club",
       "ror-heracles-myth-club",
-      "ror-heracles-work-labors",
       "ror-heracles-myth-madness",
       "ror-heracles-myth-labors",
-      "ror-heracles-myth-twelve"
+      "ror-heracles-myth-twelve",
+      "ror-heracles-work-labors",
+      "ror-heracles-cmp-labors",
+      "ror-heracles-cmp-between"
     ]
   },
   "nameOrigin": {

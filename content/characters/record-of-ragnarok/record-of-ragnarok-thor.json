@@ -5,18 +5,32 @@
   "reading": "とーる",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "「神々と人間のなかで最も強い」。北欧神話がそう語る雷神トールが、ラグナロク第1回戦の幕を開ける。相手は三国志最強の呂布奉先。そして彼がふだん身に着ける鉄の手袋には、神話を踏まえたひとひねりが隠されている。",
+    "claimIds": [
+      "ror-thor-myth-strong",
+      "ror-thor-work-round",
+      "ror-thor-work-weapon",
+      "ror-thor-myth-treasures",
+      "ror-thor-cmp-gloves"
+    ]
+  },
   "description": {
     "text": "北欧神話最強とうたわれる戦神で、「雷の狂戦士」の異名をもつ雷神。ラグナロク第1回戦で呂布奉先と戦い、勝利した。",
     "claimIds": ["ror-thor-work", "ror-thor-work-round"]
   },
   "relation": {
     "type": "same",
-    "text": "トールは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「トール（最強の神）」、武器・道具「ミョルニルと鉄の手袋」。",
+    "text": "北欧神話のトール本人として登場する。「最も強い神」という評判と、槌ミョルニル・鉄の手袋という持ち物は原典どおり。ただし鉄の手袋の役割は、原典の「槌を握るのに欠かせない道具」から「強すぎる握力から目覚める前の槌を守る道具」へと読みかえられている。また、原典のラグナロクでは大蛇と相討ちのように倒れるトールが、作品のラグナロクでは初戦を勝利で飾る。",
     "claimIds": [
       "ror-thor-work",
       "ror-thor-myth-strong",
       "ror-thor-work-weapon",
-      "ror-thor-myth-treasures"
+      "ror-thor-myth-treasures",
+      "ror-thor-cmp-gloves",
+      "ror-thor-myth-ragnarok",
+      "ror-thor-work-round",
+      "ror-thor-cmp-ragnarok"
     ]
   },
   "nameOrigin": {

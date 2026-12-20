@@ -5,24 +5,34 @@
   "reading": "りょふほうせん",
   "alternativeNames": ["呂布"],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "「人中に呂布あり、馬中に赤兎あり」。三国志最強とうたわれた武人は、なぜ自ら敗北を選んだのか。『三国志演義』の呂布は、白門楼で縄をゆるめてくれと頼み、曹操に仕えたいと申し出た末に処刑された男だった。作品はその最期を、強すぎて退屈した孤高の武人の物語へと塗り替えている。",
+    "claimIds": [
+      "ror-lb-myth-tiger",
+      "ror-lb-work-past",
+      "ror-lb-myth-death",
+      "ror-lb-cmp-death"
+    ]
+  },
   "description": {
     "text": "「中華最強の武人」とうたわれる三國時代の武将。人類側の第1回戦の闘士としてトールと戦い、敗れた。",
     "claimIds": ["ror-lb-work", "ror-lb-work-round"]
   },
   "relation": {
     "type": "same",
-    "text": "呂布奉先は、三国志の呂布本人として登場する。作品に取り入れられているのは、名前「呂布（三国志最強の武人）」、武器・道具「方天画戟」、エピソード「赤兎馬」、エピソード「白門楼での最期」。",
+    "text": "三国志の呂布本人として登場する。「人中に呂布あり」とうたわれた武勇、方天画戟、愛馬の赤兎、白門楼での最期と、『三国志演義』の代表的な要素をひととおり取り込んでいる。ただし描き方は大きく変わり、演義で命乞いの末に処刑される最期は「自ら選んだ敗北」に、養父を裏切る代価であり破滅のきっかけでもあった赤兎は「死後も駆けつける相棒」に読みかえられている。",
     "claimIds": [
       "ror-lb-work",
-      "ror-lb-work-past",
       "ror-lb-myth-tiger",
-      "ror-lb-myth-name",
       "ror-lb-work-weapon",
       "ror-lb-myth-halberd",
-      "ror-lb-work-round",
       "ror-lb-myth-redhare",
       "ror-lb-myth-capture",
-      "ror-lb-myth-death"
+      "ror-lb-work-round",
+      "ror-lb-myth-death",
+      "ror-lb-work-past",
+      "ror-lb-cmp-death",
+      "ror-lb-cmp-redhare"
     ]
   },
   "nameOrigin": {

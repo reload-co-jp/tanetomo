@@ -153,6 +153,13 @@ const characterDescription = (character: Character, work?: Work) => {
 }
 
 const styles = css`
+  .t-char__hook {
+    margin-top: 16px;
+    max-width: 40em;
+    font-size: 1.05rem;
+    line-height: 2;
+    color: ${color.ink};
+  }
   .t-char__lead {
     font-family: ${font.display};
     font-size: 1.05rem;
@@ -292,6 +299,11 @@ const Page = async ({ params }: Props) => {
         eyebrow={`${entryKinds[character.kind].en}${work ? ` · ${work.title}` : ""}`}
         title={`${character.name}の元ネタ`}
       >
+        {character.hook && (
+          <p className="t-char__hook">
+            <EvidenceText value={character.hook} claims={claims} />
+          </p>
+        )}
         <p className="t-char__lead" style={{ marginTop: 12 }}>
           『{work?.title}』の
           {character.kind !== "character" && `${kindLabel(character)}`}
