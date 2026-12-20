@@ -7,24 +7,39 @@
   "workId": "fate-stay-night",
   "seoTitle": "セイバー（アルトリア）の元ネタは？アーサー王伝説との違いを原典で解説",
   "seoDescription": "『Fate/stay night』のセイバーの真名はアルトリア・ペンドラゴン、つまりアーサー王。石に刺さった選定の剣、湖の乙女のエクスカリバー、鞘とアヴァロンを、マロリー『アーサー王の死』の原典と比べて解説します。",
+  "hook": {
+    "text": "伝説の騎士王アーサーが、少女だった。選定の剣を抜いたその日から成長が止まり、少女の身のまま男性の王として生きてきたのだという。マロリーの『アーサー王の死』を読むと、作品が伝説をどこまで生かし、どこで大胆に飛躍したかが見えてくる。石の剣「カリバーン」、湖の乙女の剣エクスカリバー、そして鞘「アヴァロン」。",
+    "claimIds": [
+      "fsn-sa-work",
+      "fsn-sa-work-name",
+      "fsn-sa-myth-birth",
+      "fsn-sa-cmp-gender",
+      "fsn-sa-cmp-swords",
+      "fsn-sa-cmp-avalon"
+    ]
+  },
   "description": {
     "text": "聖杯戦争で主人公・衛宮士郎に召喚された、剣士（セイバー）のクラスのサーヴァント。少女の姿をした騎士で、王としてふるまう。",
     "claimIds": ["fsn-sa-work"]
   },
   "relation": {
     "type": "same",
-    "text": "セイバーは、アーサー王伝説のアーサー王本人として登場する。作品に取り入れられているのは、名前「アーサー王（ブリテンの王）」、武器・道具「石に刺さった剣（選定の剣）」、武器・道具「エクスカリバー（湖の乙女の剣）」、武器・道具「エクスカリバーの鞘とアヴァロン」。",
+    "text": "アーサー王伝説のアーサー王本人として登場する。石に刺さった選定の剣、湖の乙女から授かったエクスカリバー、身につける者の傷を癒やす鞘と、マロリーの描く王の持ち物を宝具として受け継いでいる。一方、ユーサー王の息子だった王を少女とし、折れた剣を石の剣「カリバーン」と定め、鞘に王が最後に向かった地「アヴァロン」の名を与えるなど、原典の空白や別々の話を結びつけて独自の設定にしている。",
     "claimIds": [
+      "fsn-sa-work",
       "fsn-sa-work-name",
-      "fsn-sa-work-excalibur",
       "fsn-sa-myth-birth",
+      "fsn-sa-cmp-gender",
       "fsn-sa-work-caliburn",
       "fsn-sa-myth-stone",
       "fsn-sa-myth-broken",
+      "fsn-sa-cmp-swords",
+      "fsn-sa-work-excalibur",
       "fsn-sa-myth-lake",
       "fsn-sa-work-avalon",
       "fsn-sa-myth-morgan",
-      "fsn-sa-myth-avilion"
+      "fsn-sa-myth-avilion",
+      "fsn-sa-cmp-avalon"
     ]
   },
   "nameOrigin": {

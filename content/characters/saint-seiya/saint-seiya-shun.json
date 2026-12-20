@@ -5,19 +5,30 @@
   "reading": "しゅん",
   "alternativeNames": ["アンドロメダ瞬"],
   "workId": "saint-seiya",
+  "hook": {
+    "text": "母の高慢の罰として、海の怪物の生贄に岩へ縛りつけられたエチオピアの王女アンドロメダ。その足かせの跡は、後世まで岩に残っていたという伝承さえある。『聖闘士星矢』の瞬がまとうアンドロメダの聖衣には、鎖が備わっている。王女を縛めた鎖が、ここでは戦うための武器になった。",
+    "claimIds": [
+      "ss-shun-myth-cause",
+      "ss-shun-myth-bound",
+      "ss-shun-myth-fetters",
+      "ss-shun-work-chain",
+      "ss-shun-cmp-chain"
+    ]
+  },
   "description": {
     "text": "アテナを守る聖闘士の一人で、アンドロメダ星座の聖衣をまとう。",
     "claimIds": ["ss-shun-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "瞬は、アンドロメダ（エチオピアの王女）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。ほかに、武器・道具「鎖（縛められた王女）」も取り入れられている。",
+    "text": "聖衣に、ギリシャ神話のアンドロメダのモチーフが使われている。原典のアンドロメダはエチオピア王ケペウスの娘で、母カッシオペイアがネレイスたちよりも美しいと誇ったため、ポセイドンが送った海の怪物の生贄として岩に縛りつけられ、英雄ペルセウスに救われた。瞬はアンドロメダ星座の聖衣をまとい、聖衣に備わった鎖を武器として戦う。原典で王女を縛めていた鎖が、作品では聖闘士が戦うための武器として描かれている。なお、アンドロメダを救ったペルセウスはメデューサの首を取った帰りで、その物語はメデューサやペガサスの物語と一続きになっている。",
     "claimIds": [
-      "ss-shun-work",
       "ss-shun-myth-cause",
       "ss-shun-myth-bound",
+      "ss-shun-myth-rescue",
+      "ss-shun-work",
       "ss-shun-work-chain",
-      "ss-shun-myth-fetters"
+      "ss-shun-cmp-chain"
     ]
   },
   "motifs": [

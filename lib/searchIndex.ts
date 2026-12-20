@@ -102,6 +102,7 @@ export const buildSearchIndex = (): SearchEntry[] => [
         ...getMotifFigures(c).flatMap((f) => [f.name, ...f.alternativeNames]),
       ].filter(Boolean),
       body: [
+        c.hook?.text ?? "",
         c.nameOrigin?.text ?? "",
         c.relation?.text ?? "",
         ...c.motifs.flatMap((m) => [m.inWork.text, m.inMyth?.text ?? ""]),

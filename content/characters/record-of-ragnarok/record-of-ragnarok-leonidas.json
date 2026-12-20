@@ -5,18 +5,31 @@
   "reading": "れおにだす",
   "alternativeNames": ["レオニダス王"],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神の祭りの禁を破り、アポロン像を叩き壊して単身出陣する王。『終末のワルキューレ』のレオニダスは「スパルタ最強の叛逆者」だ。だがヘロドトスが伝えるテルモピュライの王は、アポロンの神託を知りながら、死を覚悟して踏みとどまった人物だった。同じ神託が、なぜ神への憎しみに変わったのか。",
+    "claimIds": [
+      "ror-le-work-past",
+      "ror-le-work",
+      "ror-le-myth-oracle",
+      "ror-le-cmp-oracle",
+      "ror-le-cmp-revolt"
+    ]
+  },
   "description": {
     "text": "「スパルタ最強の叛逆者」と呼ばれるスパルタ王。ラグナロク第9回戦でアポロンと戦い、敗れて消滅した。",
     "claimIds": ["ror-le-work"]
   },
   "relation": {
     "type": "same",
-    "text": "レオニダスは、史実のレオニダス本人として登場する。作品に取り入れられているのは、名前「レオニダス（スパルタ王）」、エピソード「カルネイア祭と出陣」、エピソード「アポロンの神託」。",
+    "text": "スパルタ王レオニダス本人として登場し、テルモピュライの戦いで三百人の兵とともに戦死したという史実を下敷きにしている。ただし作品は、ヘロドトスでは本隊に先立って送り出された先遣隊だった出陣を、カルネイア祭の禁を破った王の単身出陣に描き直した。さらに、レオニダスが死を覚悟する理由となったデルポイの神託を、神託を下したアポロンへの憎しみの理由に読みかえ、「神への反逆者」という人物像をつくっている。",
     "claimIds": [
+      "ror-le-work",
       "ror-le-work-past",
       "ror-le-myth-300",
       "ror-le-myth-carneia",
-      "ror-le-myth-oracle"
+      "ror-le-cmp-revolt",
+      "ror-le-myth-oracle",
+      "ror-le-cmp-oracle"
     ]
   },
   "nameOrigin": {

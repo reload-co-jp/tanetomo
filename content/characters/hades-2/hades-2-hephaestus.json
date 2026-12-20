@@ -5,14 +5,18 @@
   "reading": "へぱいすとす",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "鍛冶の神ヘパイストスがメリノエに授けるのは、なんと「爆発」の力。神話の彼は、青銅の館で鞴（ふいご）と金床と槌をふるい、英雄アキレウスの盾と武具を鍛えあげた職人の神だった。炉の火と槌の一撃が、ゲームでは爆発に変わっている。",
+    "claimIds": ["h2-heph-work", "h2-heph-myth-forge", "h2-heph-cmp"]
+  },
   "description": {
     "text": "オリュンポスの神の一柱で、鍛冶の神。メリノエに爆発を起こす力を授ける。",
     "claimIds": ["h2-heph-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘパイストスは、ギリシャ神話のヘパイストス本人として登場する。作品に取り入れられているのは、立場・役割「鍛冶の神」。",
-    "claimIds": ["h2-heph-work", "h2-heph-myth-forge"]
+    "text": "ギリシャ神話の鍛冶の神ヘパイストス本人として登場する。原典ではアキレウスの武具を作った鍛冶の神だが、作品では武具を作る役ではなく、爆発の力の授け手となっている。",
+    "claimIds": ["h2-heph-work", "h2-heph-myth-forge", "h2-heph-cmp"]
   },
   "motifs": [
     {

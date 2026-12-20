@@ -5,18 +5,28 @@
   "reading": "あらがきしんじろう",
   "alternativeNames": [],
   "workId": "persona-3",
+  "hook": {
+    "text": "双子の神ディオスクロイのうち、先に命を落としたのはカストルだった。残されたポリュデウケスは、兄弟が死んだままでは不死などいらないと拒んだという。荒垣真次郎のペルソナはカストール。そして幼なじみ・真田明彦のペルソナはポリデュークス。神話の結末は、二人の運命にもそのまま重なっていく。",
+    "claimIds": [
+      "p3-shinji-myth-death",
+      "p3-shinji-myth-share",
+      "p3-shinji-work-persona",
+      "p3-shinji-cmp"
+    ]
+  },
   "description": {
     "text": "月光館学園の3年生で、真田の幼なじみ。ぶっきらぼうだが情に厚く、動物好きで料理が得意。ペルソナを制御する劇薬を服用しながら戦う。",
     "claimIds": ["p3-shinji-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "荒垣真次郎は、カストルを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "text": "ペルソナに、ギリシャ神話の双子ディオスクロイのカストルのモチーフが使われている。カストルは双子のポリュデウケスとともにディオスクロイと呼ばれたが、争いの中でイダスに殺され、ポリュデウケスは兄弟が死んだままでは不死を受け取らないと拒んだ。作品でも、カストールをペルソナとする荒垣が物語の途中で敵対するペルソナ使いに撃たれて命を落とし、ポリデュークスをペルソナとする幼なじみの真田が残される。双子の神話の結末が、二人の幼なじみの運命と重なる配役になっている。",
     "claimIds": [
+      "p3-shinji-myth-death",
+      "p3-shinji-myth-share",
       "p3-shinji-work-persona",
       "p3-shinji-work-death",
-      "p3-shinji-myth-death",
-      "p3-shinji-myth-share"
+      "p3-shinji-cmp"
     ]
   },
   "motifs": [

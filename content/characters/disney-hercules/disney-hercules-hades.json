@@ -5,19 +5,31 @@
   "reading": "はです",
   "alternativeNames": [],
   "workId": "disney-hercules",
+  "hook": {
+    "text": "オリンポス乗っ取りをたくらむ「ゼウスの弟」ハデス。ディズニー屈指の悪役だが、神話のハデスはゼウスの兄で、ゼウスに反逆したという話もない。それどころかティタンとの戦いでは、ゼウスの側で戦っているのだ。",
+    "claimIds": [
+      "dh-hades-work",
+      "dh-hades-myth-kids",
+      "dh-hades-cmp-elder",
+      "dh-hades-myth-titans",
+      "dh-hades-cmp-villain"
+    ]
+  },
   "description": {
     "text": "死者の国の神で、ゼウスの弟。運命の三女神の予言を受け、タイタン族を使ってオリンポスを乗っ取ろうとたくらむ。",
     "claimIds": ["dh-hades-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「ハデス（冥界の王）」、エピソード「ティタン（タイタン族）」。",
+    "text": "ギリシャ神話の冥界の神ハデス本人として登場する。死者の国の神という立場や、ティタンとの因縁は原典を踏まえている。ただし、ゼウスの「弟」とする点はゼウスより先に生まれた兄とする原典の系譜と異なり、ティタンを解き放ってオリンポスを奪おうとする悪役という人物像も、ティタンとの戦いでゼウスの側に立った原典とは逆の、作品独自の設定である。",
     "claimIds": [
       "dh-hades-work",
       "dh-hades-myth-kids",
       "dh-hades-myth-lot",
+      "dh-hades-cmp-elder",
+      "dh-hades-myth-titans",
       "dh-hades-work-titans",
-      "dh-hades-myth-titans"
+      "dh-hades-cmp-villain"
     ]
   },
   "nameOrigin": {

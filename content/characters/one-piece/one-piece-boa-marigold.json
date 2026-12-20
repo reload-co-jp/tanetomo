@@ -6,21 +6,31 @@
   "reading": "ぼあ・まりーごーるど",
   "alternativeNames": ["ゴルゴン三姉妹"],
   "workId": "one-piece",
+  "hook": {
+    "text": "ゴルゴン三姉妹のうち、不死だったのは姉の二人。首を取られたのは末妹のメデューサだった。『ONE PIECE』の「ゴルゴン三姉妹」では、その順番が入れ替わる。メデューサにあたるのは長女ハンコック。そして三女マリーゴールドは、キングコブラや半人半蛇に変身して、ゴルゴンの「蛇」の要素を引き受けている。",
+    "claimIds": [
+      "op-marigold-myth-mortal",
+      "op-marigold-work",
+      "op-marigold-work-origin",
+      "op-marigold-cmp"
+    ]
+  },
   "description": {
     "text": "九蛇海賊団の一員で、ボア・ハンコックの妹。「ゴルゴン三姉妹」の三女。ヘビヘビの実 モデル“キングコブラ”の能力者で、キングコブラや半人半蛇の姿に変身する。",
     "claimIds": ["op-marigold-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ボア・マリーゴールドは、ゴルゴン三姉妹を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、外見「蛇の姿」、エピソード「天竜人の奴隷」も取り入れられている。",
+    "text": "ギリシャ神話のゴルゴン三姉妹をモチーフにしている。原典のゴルゴンはステンノ、エウリュアレ、メデューサの三姉妹で、メデューサだけが死すべき存在だった。作品はハンコック・サンダーソニア・マリーゴールドを「ゴルゴン三姉妹」と呼ぶ構図をそのまま借り、メデューサにあたる役回りを長女ハンコックに、不死の姉二人にあたる位置を妹たちに与えている。蛇の髪はメデューサの特徴だが、作品ではマリーゴールドら妹たちが蛇そのものに変身する能力をもつ。また、女神の罰で怪物の姿に変えられたメデューサと、天竜人に売られ意に反して悪魔の実を食べさせられた三姉妹は、望まずに「怪物」の力を与えられた点で重なる。",
     "claimIds": [
-      "op-marigold-work",
-      "op-marigold-work-origin",
       "op-marigold-myth",
       "op-marigold-myth-mortal",
+      "op-marigold-work-origin",
+      "op-marigold-work",
       "op-marigold-myth-stone",
+      "op-marigold-myth-punish",
       "op-marigold-work-slave",
-      "op-marigold-myth-punish"
+      "op-marigold-cmp"
     ]
   },
   "nameOrigin": {

@@ -5,14 +5,18 @@
   "reading": "でめてる",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "実りの女神デメテルが、なぜ「冬」と「冷気」の力を授けるのか。その理由は、娘を奪われた母の怒りにある。神話のデメテルは、娘ペルセポネに再会するまで大地に実りをもたらさないと誓ったのだ。",
+    "claimIds": ["h2-dem-work", "h2-dem-myth-famine", "h2-dem-cmp"]
+  },
   "description": {
     "text": "オリュンポスの神の一柱で、主人公メリノエに力（恩恵）を授ける。冬と収穫の女神として、敵を凍えさせる冷気の力を与える。",
     "claimIds": ["h2-dem-work"]
   },
   "relation": {
     "type": "same",
-    "text": "デメテルは、ギリシャ神話のデメテル本人として登場する。作品に取り入れられているのは、立場・役割「実りの女神」。",
-    "claimIds": ["h2-dem-work", "h2-dem-myth-famine"]
+    "text": "ギリシャ神話の実りの女神デメテル本人として登場する。娘ペルセポネを奪われ、大地の実りを止めると誓った原典の逸話が、作品で彼女が冬と冷気の力をもつことの背景になっている。",
+    "claimIds": ["h2-dem-work", "h2-dem-myth-famine", "h2-dem-cmp"]
   },
   "motifs": [
     {

@@ -5,17 +5,22 @@
   "reading": "とと・かどぅけうす",
   "alternativeNames": ["トト"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "エジプトの知恵の神トトの名前に、なぜギリシャの神ヘルメスの杖「カドゥケウス」が添えられているのか。答えは古代の人々の信仰にある。ギリシャ人はトトをヘルメスと同じ神とみなし、プルタルコスもトトをヘルメスの名で呼んでいたのだ。",
+    "claimIds": ["kami-thoth-work", "kami-thoth-myth-hermes", "kami-thoth-cmp"]
+  },
   "description": {
     "text": "エジプトの知恵の神トト。学園の教師で、アヌビスの言葉を理解できる唯一の存在。",
     "claimIds": ["kami-thoth-work"]
   },
   "relation": {
     "type": "same",
-    "text": "トト・カドゥケウスは、エジプト神話のトト本人として登場する。作品に取り入れられているのは、名前「知恵の神トト」、名前「カドゥケウス」。",
+    "text": "エジプト神話の知恵の神トト本人として登場する。心臓の計量の結果を記録する書記の神という原典の姿を、生徒の神々を教える教師として受け継いでいる。名前の後半にヘルメスの杖「カドゥケウス」の名をもつのは、古代にトトとヘルメスが同一視されたことを踏まえていると考えられる。",
     "claimIds": [
       "kami-thoth-work",
       "kami-thoth-myth-scribe",
-      "kami-thoth-myth-hermes"
+      "kami-thoth-myth-hermes",
+      "kami-thoth-cmp"
     ]
   },
   "motifs": [

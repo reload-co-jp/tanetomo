@@ -5,14 +5,29 @@
   "reading": "あまぎゆきこ",
   "alternativeNames": [],
   "workId": "persona-4",
+  "hook": {
+    "text": "弟の乱暴を恐れて天の石屋にこもり、世界を闇に沈めた太陽の女神、天照大御神。老舗旅館の跡取りとして生まれ、運命に縛られる苦しみを抱えた天城雪子のペルソナは、そのアマテラスへと進化する。閉ざされた戸を開いて外へ出ることで、光を取り戻す物語として。",
+    "claimIds": [
+      "p4-yukiko-myth",
+      "p4-yukiko-work",
+      "p4-yukiko-work-persona",
+      "p4-yukiko-work-castle",
+      "p4-yukiko-cmp"
+    ]
+  },
   "description": {
     "text": "主人公のクラスメート。全国的に有名な老舗旅館「天城屋旅館」の一人娘で、次期女将。",
     "claimIds": ["p4-yukiko-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "天城雪子は、天照大御神を能力のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["p4-yukiko-work-persona", "p4-yukiko-myth"]
+    "text": "ペルソナに、日本神話の天照大御神のモチーフが使われている。天照大御神は高天原を治める太陽の女神で、弟スサノオの乱暴を恐れて天の石屋にこもり、世界は闇に包まれた。雪子のペルソナはコノハナサクヤから、アマテラス、さらにスメオオミカミへと進化する。雪子の心を映したテレビの中の世界には「生まれつき運命が決められて束縛されている」という苦悩が反映されており、閉じこもった石屋の戸を開いて世界に光を取り戻す神話と重ねて読むこともできる。",
+    "claimIds": [
+      "p4-yukiko-myth",
+      "p4-yukiko-work-persona",
+      "p4-yukiko-work-castle",
+      "p4-yukiko-cmp"
+    ]
   },
   "motifs": [
     {

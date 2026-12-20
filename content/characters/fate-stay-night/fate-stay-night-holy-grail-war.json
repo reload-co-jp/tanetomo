@@ -6,14 +6,29 @@
   "reading": "せいはいせんそう",
   "alternativeNames": [],
   "workId": "fate-stay-night",
+  "hook": {
+    "text": "あらゆる願いを叶える「聖杯」を、7組の魔術師とサーヴァントが殺し合って奪い合う。この物騒な儀式の元ネタは、アーサー王伝説の聖杯探索だ。騎士たちが追い求め、ごく一部の清らかな者しか目にできなかった神聖な器が、作品では「願望機」に変わっている。",
+    "claimIds": [
+      "fsn-hgw-official",
+      "fsn-hgw-work",
+      "fsn-hgw-myth",
+      "fsn-hgw-cmp"
+    ]
+  },
   "description": {
     "text": "地方都市・冬木市に数十年に一度現れるとされる、持ち主のあらゆる願いを叶える「聖杯」をめぐる争い。7人の魔術師（マスター）が7騎の使い魔（サーヴァント）と契約して戦い、聖杯を手にできるのはただ一組だけとされる。",
     "claimIds": ["fsn-hgw-official", "fsn-hgw-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "設定「聖杯戦争」は、聖杯（サングリアル）を設定・世界観のモチーフとして取り入れた作品独自の設定。",
-    "claimIds": ["fsn-hgw-official", "fsn-hgw-myth", "fsn-hgw-myth-heal"]
+    "text": "アーサー王伝説の聖杯をモチーフにした作品独自の設定。「望むものを与える器」「多くの者が求めるが手にできるのはわずか」という点は、マロリーが描く聖杯探索と共通する。一方、心の清らかさで資格が決まる神聖な器だった聖杯を、作品は魔術師たちが殺し合いで奪い合う「願望機」として描いている。",
+    "claimIds": [
+      "fsn-hgw-official",
+      "fsn-hgw-work",
+      "fsn-hgw-myth",
+      "fsn-hgw-myth-heal",
+      "fsn-hgw-cmp"
+    ]
   },
   "motifs": [
     {

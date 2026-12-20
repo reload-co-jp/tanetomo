@@ -4,19 +4,29 @@
   "name": "オルフェウス",
   "reading": "おるふぇうす",
   "workId": "kaos",
+  "hook": {
+    "text": "死んだ妻を取り戻すため、冥界へ下った歌い手オルフェウス。神話では、地上に出る直前に振り返ってしまったせいで、妻は再び冥界へ消える。だがNetflixの『カオス』は、もっと残酷な答えを用意した。冥界で再会した妻リディは、夫との再会を喜ばなかったのだ。",
+    "claimIds": [
+      "kaos-or-work-descent",
+      "kaos-or-myth-descent",
+      "kaos-or-work-end",
+      "kaos-or-cmp"
+    ]
+  },
   "description": {
     "text": "人間の歌い手で、エウリュディケ（リディ）の夫。事故で死んだ妻を取り戻すため、ゼウスの息子ディオニュソスの導きで冥界へ下る。",
     "claimIds": ["kaos-or-work-death", "kaos-or-work-descent"]
   },
   "relation": {
     "type": "same",
-    "text": "オルフェウスは、ギリシャ神話のオルフェウス本人として登場する。作品に取り入れられているのは、エピソード「冥界下り」、立場・役割「ディオニュソスとの関わり」。",
+    "text": "ギリシャ神話の歌い手オルフェウス本人として登場する。死んだ妻を取り戻すため冥界へ下るという原典の筋を受け継ぎ、のちにオルフェウスを死に追いやる信女たちの神ディオニュソスが、作品では冥界下りの導き手になっている。原典では振り返ったことが失敗の原因だが、作品では妻の側がすでに愛を失っており、「取り戻せなかった愛」を「終わっていた愛」として描き直している。",
     "claimIds": [
       "kaos-or-work-death",
       "kaos-or-work-descent",
-      "kaos-or-work-end",
       "kaos-or-myth-descent",
-      "kaos-or-myth-death"
+      "kaos-or-myth-death",
+      "kaos-or-work-end",
+      "kaos-or-cmp"
     ]
   },
   "motifs": [

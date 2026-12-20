@@ -5,20 +5,32 @@
   "reading": "ふれいや",
   "alternativeNames": [],
   "workId": "danmachi",
+  "hook": {
+    "text": "モンスターも神さえも虜にする、銀の髪の美の女神フレイヤ。主人公ベルへの執着は常軌を逸している。その本拠の名は「戦いの野」。北欧神話のフレイヤは、天の住まい「フォールクヴァング（軍勢の野）」で、戦場に倒れた戦士の半分を迎え入れる女神だった。",
+    "claimIds": [
+      "dm-freya-work",
+      "dm-freya-work-charm",
+      "dm-freya-work-home",
+      "dm-freya-myth-folkvangr",
+      "dm-freya-cmp-home"
+    ]
+  },
   "description": {
     "text": "銀色の髪と瞳をもち、神々のなかでも随一の美貌をもつ美の女神。フレイヤ・ファミリアの主神で、主人公ベルに強く執着する。",
     "claimIds": ["dm-freya-work"]
   },
   "relation": {
     "type": "same",
-    "text": "フレイヤは、北欧神話のフレイヤ本人として登場する。作品に取り入れられているのは、名前「フレイヤ（愛と美の女神）」、設定・世界観「フォールクヴァング（軍勢の野）」。",
+    "text": "北欧神話のフレイヤ本人として登場する。女神たちのなかで最も名高く、恋の願いを聞き届けるという原典の「美」と「恋」の性格は、他者を虜にする魅了の力として描かれている。ファミリアの本拠「戦いの野」も、原典でフレイヤが戦死者を迎える住まいフォールクヴァングと重なる名である。",
     "claimIds": [
       "dm-freya-work",
-      "dm-freya-work-charm",
       "dm-freya-myth-renowned",
       "dm-freya-myth-love",
+      "dm-freya-work-charm",
+      "dm-freya-cmp-charm",
       "dm-freya-work-home",
-      "dm-freya-myth-folkvangr"
+      "dm-freya-myth-folkvangr",
+      "dm-freya-cmp-home"
     ]
   },
   "nameOrigin": {

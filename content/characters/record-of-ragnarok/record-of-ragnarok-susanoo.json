@@ -5,17 +5,26 @@
   "reading": "すさのおのみこと",
   "alternativeNames": ["スサノヲ"],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "ヤマタノオロチを酒で酔わせ、十拳剣で斬り散らした日本神話の荒ぶる神・須佐之男命。その剣の神が闘技場で向き合うのは、新選組の天才剣士・沖田総司だ。大蛇を斬った神の剣と、人類の剣技。勝ったのは人類だった。",
+    "claimIds": [
+      "ror-susanoo-myth-orochi",
+      "ror-susanoo-work",
+      "ror-susanoo-cmp"
+    ]
+  },
   "description": {
     "text": "神々の代表の一柱で、日本の神。ラグナロク第10回戦で新選組の剣士・沖田総司と剣を交え、敗れた。",
     "claimIds": ["ror-susanoo-work"]
   },
   "relation": {
     "type": "same",
-    "text": "須佐之男命は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、名前「建速須佐之男命」、武器・道具「十拳剣」。",
+    "text": "日本神話の須佐之男命本人として登場する。伊耶那岐命の禊から生まれた建速須佐之男命という名に加え、ヤマタノオロチを十拳剣で斬った剣の神という原典の姿が、剣士・沖田総司との剣技の勝負という役どころに生かされている。",
     "claimIds": [
       "ror-susanoo-work",
       "ror-susanoo-myth-birth",
-      "ror-susanoo-myth-orochi"
+      "ror-susanoo-myth-orochi",
+      "ror-susanoo-cmp"
     ]
   },
   "motifs": [

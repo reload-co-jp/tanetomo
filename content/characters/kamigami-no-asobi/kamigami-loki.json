@@ -5,14 +5,18 @@
   "reading": "ろき・れーゔぁていん",
   "alternativeNames": ["ロキ"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "いたずら好きで周りを振り回すけれど、親友バルドルを大切にするロキ。だが北欧神話のロキのいたずらは、笑い話では済まない。神々を窮地に陥れては悪知恵で救い出す狡知の神は、ついにはバルドルの死を招いてしまうのだ。",
+    "claimIds": ["kami-loki-work", "kami-loki-myth-trick", "kami-loki-cmp"]
+  },
   "description": {
     "text": "北欧のいたずら好きの神。バルドルの幼なじみの親友で、トールとも行動をともにする。",
     "claimIds": ["kami-loki-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ロキ・レーヴァテインは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「トリックスター」。",
-    "claimIds": ["kami-loki-work", "kami-loki-myth-trick"]
+    "text": "北欧神話のロキ本人として登場する。神々を窮地に陥れては救い出す狡知の神という原典の性格を、いたずら好きのトリックスターとして受け継いでいる。一方、原典ではいたずらの域を超えてバルドルの死を招くロキを、作品ではバルドルを大切にする親友として描いている。",
+    "claimIds": ["kami-loki-work", "kami-loki-myth-trick", "kami-loki-cmp"]
   },
   "motifs": [
     {

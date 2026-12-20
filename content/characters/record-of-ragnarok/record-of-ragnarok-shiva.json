@@ -5,19 +5,31 @@
   "reading": "しゔぁ",
   "alternativeNames": ["宇宙の破壊神"],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "印度神界1116柱の頂点に立つ「宇宙の破壊神」。その隣には、幼なじみの相棒・暴風神ルドラがいた。ところが『マハーバーラタ』には「彼はルドラであり、シヴァである」とある。原典では同じ一柱の神だった二つの名を、作品は二人の親友に分けて描いているのだ。",
+    "claimIds": [
+      "ror-shiva-work",
+      "ror-shiva-work-rudra",
+      "ror-shiva-myth-rudra",
+      "ror-shiva-cmp-rudra"
+    ]
+  },
   "description": {
     "text": "インド神話の破壊と創造の神で、「宇宙の破壊神」と呼ばれる。印度神界の絶対神として1116柱の頂点に立つ。武器を使わず自らの体で戦い、第5回戦で雷電為右衛門と対戦した。",
     "claimIds": ["ror-shiva-work", "ror-shiva-work-body"]
   },
   "relation": {
     "type": "same",
-    "text": "シヴァは、インド神話のシヴァ本人として登場する。作品に取り入れられているのは、外見「三つの目」、設定・世界観「ルドラ」、性格「踊りの王」。",
+    "text": "インド神話のシヴァ本人として登場する。三つの目をもつ姿は『マハーバーラタ』の描写を、「踊りの王」を目指した過去は舞踏神ナタラージャとしてのシヴァを踏まえている。一方、原典では同じ神の別名であるルドラを、作品は幼なじみの別の神として登場させ、シヴァが頂点に立つまでの物語の相棒に据えている。",
     "claimIds": [
+      "ror-shiva-work",
       "ror-shiva-work-look",
       "ror-shiva-myth-eyes",
+      "ror-shiva-work-dance",
+      "ror-shiva-cmp-dance",
       "ror-shiva-work-rudra",
       "ror-shiva-myth-rudra",
-      "ror-shiva-work-dance"
+      "ror-shiva-cmp-rudra"
     ]
   },
   "nameOrigin": {

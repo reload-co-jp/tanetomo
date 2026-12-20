@@ -5,17 +5,23 @@
   "reading": "くろのらんさー",
   "alternativeNames": ["ヴラド三世"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "オスマン帝国の侵攻を幾度も退けた護国の英雄。それなのに世界は彼を「吸血鬼ドラキュラ」と呼ぶ。ヴラド三世が聖杯に願うのは、汚された名誉の回復だ。ブラム・ストーカーの小説が実在の領主に貼りつけた吸血鬼の名を、英雄本人が憎んでいる。",
+    "claimIds": ["fapo-vlad-work", "fapo-vlad-myth-turk", "fapo-vlad-cmp"]
+  },
   "description": {
     "text": "黒の陣営のリーダー。真名は「串刺し公」と恐れられたワラキアの領主ヴラド三世で、オスマン帝国の侵攻を幾度も退けた護国の英雄。聖杯への願いは、「吸血鬼ドラキュラ」として汚された自らの名誉の回復。",
     "claimIds": ["fapo-vlad-work"]
   },
   "relation": {
     "type": "same",
-    "text": "黒のランサーは、『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。作品に取り入れられているのは、能力「吸血鬼ドラキュラ」。",
+    "text": "ワラキア公ヴラド三世本人として登場する。オスマン帝国と戦った護国の英雄という史実の姿に、ストーカーの小説の吸血鬼ドラキュラのイメージが重ねられている。作品は、小説によって押しつけられた吸血鬼の名を英雄本人が忌み嫌い、名誉の回復を願うという形で、史実と創作のずれそのものをキャラクターの動機にしている。",
     "claimIds": [
+      "fapo-vlad-work",
       "fapo-vlad-work-legend",
       "fapo-vlad-myth-mirror",
-      "fapo-vlad-myth-turk"
+      "fapo-vlad-myth-turk",
+      "fapo-vlad-cmp"
     ]
   },
   "motifs": [

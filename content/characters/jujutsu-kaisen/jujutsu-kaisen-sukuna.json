@@ -5,18 +5,28 @@
   "reading": "りょうめんすくな",
   "alternativeNames": ["宿儺", "呪いの王"],
   "workId": "jujutsu-kaisen",
+  "hook": {
+    "text": "二つの顔に、四本の腕。「呪いの王」両面宿儺の異形の姿は、実は『日本書紀』に記されている。一つの体に互いに反対を向く二つの顔をもち、四本の手で弓矢を使ったという怪人だ。そして手が四本なら、指は二十本。作中で宿儺の力が封じられた「20本の指」の数とぴたりと合う。",
+    "claimIds": [
+      "jjk-sukuna-work-form",
+      "jjk-sukuna-myth",
+      "jjk-sukuna-cmp-fingers"
+    ]
+  },
   "description": {
     "text": "「呪いの王」と呼ばれる存在。千年以上前の平安時代に最強の呪術師として恐れられ、その力は20本の指の形の呪物に分けて封じられていた。主人公・虎杖悠仁が指を飲み込んだことで、虎杖の体に宿る。",
     "claimIds": ["jjk-sukuna-work"]
   },
   "relation": {
     "type": "same",
-    "text": "両面宿儺は、日本神話の両面宿儺本人として登場する。作品に取り入れられているのは、外見「二つの顔、四本の腕」、立場・役割「朝廷に従わぬ者」。",
+    "text": "『日本書紀』の両面宿儺本人として登場する。二つの顔と四本の腕という異形の姿は原典の記述をそのまま受け継ぎ、力が封じられた「20本の指」という数もこの姿と対応する。朝廷に逆らって討たれた「賊」という『日本書紀』の側面を強調して「呪いの王」としているが、地元の飛騨には寺を開いた英雄として語る伝承もある。",
     "claimIds": [
+      "jjk-sukuna-work",
       "jjk-sukuna-work-form",
       "jjk-sukuna-myth",
-      "jjk-sukuna-work",
-      "jjk-sukuna-myth-defeat"
+      "jjk-sukuna-cmp-fingers",
+      "jjk-sukuna-myth-defeat",
+      "jjk-sukuna-cmp-hida"
     ]
   },
   "nameOrigin": {

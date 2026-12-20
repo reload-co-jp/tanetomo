@@ -5,18 +5,30 @@
   "reading": "おーでぃん",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "眼帯に、両肩の二羽のワタリガラス。その姿は神話どおりの最高神オーディンだ。だが彼は、このラグナロクを「我が宿願」と語る。原典のオーディンにとってラグナロクとは、フェンリル狼に呑まれて最期を迎える運命の戦いだったはずなのに。",
+    "claimIds": [
+      "ror-odin-work",
+      "ror-odin-myth-eye",
+      "ror-odin-myth-ravens",
+      "ror-odin-myth-ragnarok",
+      "ror-odin-cmp-wish"
+    ]
+  },
   "description": {
     "text": "北欧の最高神。眼帯をつけ、両肩にワタリガラスのフギンとムニンを乗せている。今回のラグナロクを「我が宿願」と語るなど、独自の思惑をもつ。",
     "claimIds": ["ror-odin-work"]
   },
   "relation": {
     "type": "same",
-    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、名前「オーディン（万物の父）」、外見「片目」、外見「フギンとムニン」。",
+    "text": "北欧神話のオーディン本人として登場する。最高神という立場、ミーミルの泉で片目を差し出した逸話を踏まえた眼帯、肩にとまるフギンとムニンは、原典の描写をほぼそのまま取り込んでいる。一方、原典では自らの死に終わる運命の戦いであるラグナロクを「宿願」と呼ぶ点は作品独自の設定で、オーディンの思惑は原典から離れたところに置かれている。",
     "claimIds": [
       "ror-odin-work",
       "ror-odin-myth-chief",
       "ror-odin-myth-eye",
-      "ror-odin-myth-ravens"
+      "ror-odin-myth-ravens",
+      "ror-odin-myth-ragnarok",
+      "ror-odin-cmp-wish"
     ]
   },
   "nameOrigin": {

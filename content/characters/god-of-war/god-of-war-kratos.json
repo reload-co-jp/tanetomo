@@ -5,14 +5,18 @@
   "reading": "くれいとす",
   "alternativeNames": ["クラトス"],
   "workId": "god-of-war-2018",
+  "hook": {
+    "text": "ギリシャの神々を次々と葬ってきた復讐の戦士、クレイトス。皮肉なことに、その名の元になったギリシャの神クラトスは、「力」を擬人化した神で、いつもゼウスのそばに控えていた。ゼウスに仕える神の名をもつ男が、ゼウスに刃を向けたことになる。",
+    "claimIds": ["gow-kratos-work", "gow-kratos-myth", "gow-kratos-cmp"]
+  },
   "description": {
     "text": "ギリシャの神々への復讐を果たしたのち、北欧の地へ流れ着いた戦士。妻フェイを亡くし、その遺言を果たすため息子アトレウスと旅に出る。寡黙で苛烈な戦士として描かれる。",
     "claimIds": ["gow-kratos-work"]
   },
   "relation": {
     "type": "namesake",
-    "text": "クレイトスは、クラトス（力）の名前を借りた作品独自のキャラクター。",
-    "claimIds": ["gow-kratos-work", "gow-kratos-myth"]
+    "text": "ギリシャ神話の「力」の擬人神クラトスの名を借りた主人公。原典のクラトスはつねにゼウスに仕える神だが、作品のクレイトスはゼウスをはじめギリシャの神々に復讐を果たした戦士であり、名前の由来とは正反対の立場にいる。人物像そのものは作品独自のものである。",
+    "claimIds": ["gow-kratos-work", "gow-kratos-myth", "gow-kratos-cmp"]
   },
   "motifs": [
     {

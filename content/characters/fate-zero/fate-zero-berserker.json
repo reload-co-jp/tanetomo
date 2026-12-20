@@ -5,18 +5,27 @@
   "reading": "ばーさーかー",
   "alternativeNames": ["ランスロット"],
   "workId": "fate-zero",
+  "hook": {
+    "text": "黒い霧に包まれ、セイバーに執拗に襲いかかる狂戦士。その正体は、円卓の騎士ランスロットだ。彼を狂気に追いやったのは、王への罪悪感だった。伝説では、ランスロットと王妃グィネヴィアの関係が明るみに出たことが、円卓崩壊の引き金になっている。",
+    "claimIds": [
+      "fz-lancelot-work",
+      "fz-lancelot-work-guilt",
+      "fz-lancelot-myth-fall"
+    ]
+  },
   "description": {
     "text": "第四次聖杯戦争で間桐雁夜が召喚したサーヴァント。黒い霧に包まれた狂戦士で、真名は円卓の騎士ランスロット。手にしたものを自分の宝具にする能力をもち、セイバー（アルトリア）に激しい執着を見せる。",
     "claimIds": ["fz-lancelot-work"]
   },
   "relation": {
     "type": "same",
-    "text": "バーサーカーは、アーサー王伝説のランスロット本人として登場する。作品に取り入れられているのは、名前「湖の騎士ランスロット」、エピソード「王妃との関係と円卓の崩壊」。",
+    "text": "アーサー王伝説の湖の騎士ランスロット本人として登場する。王妃グィネヴィアとの関係が明かされてアーサーと戦い、その隙にモードレッドが王位を奪ったという原典の筋を踏まえ、作品は王を裏切った罪の意識と、セイバーに裁かれたいという願いを、狂化したサーヴァントの姿として描いている。",
     "claimIds": [
       "fz-lancelot-work",
       "fz-lancelot-myth-ban",
       "fz-lancelot-work-guilt",
-      "fz-lancelot-myth-fall"
+      "fz-lancelot-myth-fall",
+      "fz-lancelot-cmp"
     ]
   },
   "motifs": [

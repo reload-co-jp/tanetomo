@@ -5,19 +5,27 @@
   "reading": "ぷろめてうす",
   "alternativeNames": [],
   "workId": "immortals-fenyx-rising",
+  "hook": {
+    "text": "岩に縛られたティタンが、神々の王ゼウスと賭けをする。人間の英雄が怪物テュポンを倒せたら、自分を解き放て、と。神話のプロメテウスは、ゼウスに逆らって人間に火を与え、鎖で縛られて鷲に肝臓を食われ続けた神だった。そんな彼が、ふたたび人間の側に賭けるのだ。",
+    "claimIds": [
+      "ifr-pr-work",
+      "ifr-pr-myth-mecone",
+      "ifr-pr-myth-chain",
+      "ifr-pr-cmp-1"
+    ]
+  },
   "description": {
     "text": "物語の語り手。ゼウスによって岩に縛られているティタン。テュポンに敗れて助けを求めに来たゼウスと賭けをし、予知の力でフィニクスの物語を語る。",
     "claimIds": ["ifr-pr-work"]
   },
   "relation": {
     "type": "same",
-    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、設定・世界観「ゼウスによる罰」、能力「先見の力」、設定・世界観「テュポンの封印」。",
+    "text": "ギリシャ神話のティタン、プロメテウス本人として登場する。ゼウスに縛られた囚われの身と、知恵でゼウスと張り合い人間に火を与えた原典の対立を受け継ぎ、作品では予知の力で人間の英雄の物語を語ることで、プロメテウスが再び人間の側に立つ構図になっている。",
     "claimIds": [
       "ifr-pr-work",
       "ifr-pr-myth-chain",
       "ifr-pr-myth-mecone",
-      "ifr-pr-work-typhon",
-      "ifr-pr-myth-typhon"
+      "ifr-pr-cmp-1"
     ]
   },
   "nameOrigin": {

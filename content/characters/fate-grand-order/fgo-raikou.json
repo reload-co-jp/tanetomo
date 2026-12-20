@@ -5,17 +5,22 @@
   "reading": "みなもとのらいこう",
   "alternativeNames": ["バーサーカー", "頼光"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "鬼退治の英雄、源頼光が、慈愛あふれる「母」の姿で現れる。しかもその内には「牛の鬼」が潜んでいる。突飛な設定に見えるが、元ネタを知ると唸らされる。『太平記』で頼光が斬ったのは、頼光の母に化けて現れた牛鬼だったのだ。",
+    "claimIds": ["fgo-raikou-work", "fgo-raikou-myth-ushioni", "fgo-raikou-cmp"]
+  },
   "description": {
     "text": "バーサーカーのサーヴァント。平安時代の武将・源頼光が、慈愛に満ちた母性的な女性の姿で現界した。その内には牛頭天王・丑御前と結びつけられた「鬼」の側面を秘めている。",
     "claimIds": ["fgo-raikou-work"]
   },
   "relation": {
     "type": "same",
-    "text": "源頼光は、日本の伝説の源頼光本人として登場する。作品に取り入れられているのは、名前「源頼光」、設定・世界観「牛鬼と母」。",
+    "text": "平安時代の武将・源頼光本人として登場する。頼光四天王を率いる源氏の大将という立場や、鬼切の太刀の逸話は『太平記』などの説話を踏まえている。「母」と「牛の鬼（丑御前）」の二つの顔をもつという作品独自の設定は、頼光が母に化けた牛鬼を斬った『太平記』の説話と響き合っている。",
     "claimIds": [
       "fgo-raikou-work",
       "fgo-raikou-myth-onikiri",
-      "fgo-raikou-myth-ushioni"
+      "fgo-raikou-myth-ushioni",
+      "fgo-raikou-cmp"
     ]
   },
   "motifs": [

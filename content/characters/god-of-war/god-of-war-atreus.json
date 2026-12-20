@@ -5,14 +5,23 @@
   "reading": "あとれうす",
   "alternativeNames": ["ロキ"],
   "workId": "god-of-war-2018",
+  "hook": {
+    "text": "亡き母の遺灰を撒くため、父クレイトスと旅をする少年アトレウス。旅の終わりに明かされるのは、母が彼につけた本当の名だった。「ロキ」。巨人の血を引きながら神々の側にいる、北欧神話きってのトリックスターの名である。",
+    "claimIds": ["gow-atreus-work", "gow-atreus-work-loki", "gow-atreus-myth"]
+  },
   "description": {
     "text": "クレイトスと、北欧の地で迎えた妻フェイの息子。亡き母の遺灰を九界で一番高い山から撒くため、父とともに旅をする。旅の終わりに、母がつけた本当の名が「ロキ」であることが明かされる。",
     "claimIds": ["gow-atreus-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アトレウスは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、名前「ロキ」。",
-    "claimIds": ["gow-atreus-work-loki", "gow-atreus-myth"]
+    "text": "北欧神話のロキとして明かされる少年。巨人の子でありながらアース神族に数えられる原典のロキの「巨人の血を引く神」という出自を、巨人の母と神の父をもつ少年という設定に置き換えている。母の名「フェイ」と、原典のロキの母「ラウフェイ」の響きの近さも興味深い。",
+    "claimIds": [
+      "gow-atreus-work",
+      "gow-atreus-work-loki",
+      "gow-atreus-myth",
+      "gow-atreus-cmp"
+    ]
   },
   "motifs": [
     {

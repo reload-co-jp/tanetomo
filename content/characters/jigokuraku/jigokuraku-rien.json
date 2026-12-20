@@ -5,14 +5,23 @@
   "reading": "りえん",
   "alternativeNames": ["天仙"],
   "workId": "jigokuraku",
+  "hook": {
+    "text": "不老不死の仙薬を求めて、始皇帝の命で海へ出た方士・徐福。童男童女数千人を連れて船出した彼は、『史記』の記録からそのまま姿を消す。『地獄楽』は、その行方を大胆に描いた。徐福は仙人の島にたどり着き、自ら仙人を造り出していたのだ。その天仙たちの長が、蓮である。",
+    "claimIds": ["jgr-rien-myth-xufu", "jgr-rien-work", "jgr-rien-cmp"]
+  },
   "description": {
     "text": "島の中心「蓬莱」に住む天仙たちの長。天仙は、かつて徐福が造り出した人造の仙人である。",
     "claimIds": ["jgr-rien-work"]
   },
   "relation": {
     "type": "model",
-    "text": "蓮は、『史記』の徐福と蓬莱の伝承をモデルにした作品独自のキャラクターで、おもに設定・世界観の面で元ネタを踏まえている。ほかに、立場・役割「不老不死の探求」も取り入れられている。",
-    "claimIds": ["jgr-rien-work", "jgr-rien-myth-xufu", "jgr-rien-work-premise"]
+    "text": "徐福伝説をモデルにした、作品独自の天仙の長。海中に仙人の住む三神山があると上書し、仙人を探しに海へ出た徐福の伝承と、始皇帝の不老不死の探求を下敷きにしている。作品は、記録から消えた徐福が仙人の島「蓬莱」にたどり着き、自ら仙人を造り出したという物語を想像している。",
+    "claimIds": [
+      "jgr-rien-work",
+      "jgr-rien-work-premise",
+      "jgr-rien-myth-xufu",
+      "jgr-rien-cmp"
+    ]
   },
   "motifs": [
     {

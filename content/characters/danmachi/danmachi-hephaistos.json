@@ -5,20 +5,32 @@
   "reading": "へふぁいすとす",
   "alternativeNames": [],
   "workId": "danmachi",
+  "hook": {
+    "text": "眼帯をつけた赤髪の女神が、親友ヘスティアに頼み込まれて一本のナイフを打つ。神話のヘパイストスは男神だ。けれどこの場面、原典を知る人ならピンとくるはずだ。女神テティスの願いを受け、英雄アキレウスのために武具を鍛えた、あの鍛冶の神の物語と同じ構図なのだから。",
+    "claimIds": [
+      "dm-hephaistos-work-smith",
+      "dm-hephaistos-work-knife",
+      "dm-hephaistos-cmp-gender",
+      "dm-hephaistos-myth-forge",
+      "dm-hephaistos-cmp-request"
+    ]
+  },
   "description": {
     "text": "ヘファイストス・ファミリアを率いる女神で、ヘスティアの神友。",
     "claimIds": ["dm-hephaistos-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘファイストスは、ギリシャ神話のヘパイストス本人として登場する。作品に取り入れられているのは、名前「ヘパイストス（鍛冶の神）」、武器・道具「神々と英雄の武具づくり」。",
+    "text": "ギリシャ神話の鍛冶の神ヘパイストス本人として登場する。比類ない鍛冶の腕と、神々や英雄のために武具を作る役どころは原典を踏まえており、ヘスティアの頼みでベルのためにナイフを作る構図は、テティスの願いでアキレウスの武具を作った挿話と重なる。一方、原典の「足の曲がった」男神は、作品では眼帯をつけた赤髪の女神に描き変えられている。",
     "claimIds": [
       "dm-hephaistos-work",
       "dm-hephaistos-work-smith",
-      "dm-hephaistos-myth-house",
       "dm-hephaistos-myth-forge",
+      "dm-hephaistos-myth-heracles",
       "dm-hephaistos-work-knife",
-      "dm-hephaistos-myth-heracles"
+      "dm-hephaistos-cmp-request",
+      "dm-hephaistos-myth-house",
+      "dm-hephaistos-cmp-gender"
     ]
   },
   "nameOrigin": {

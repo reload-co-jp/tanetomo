@@ -5,18 +5,28 @@
   "reading": "まーりん",
   "alternativeNames": ["キャスター", "花の魔術師"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "アーサーを王に育てた「花の魔術師」マーリン。軽薄な笑顔の彼は、世界の果ての塔に閉じ込められたまま世界を眺めているという。この幽閉にも元ネタがある。伝説のマーリンは、恋した湖の乙女に魔法を教え尽くし、その魔法で岩の下に封じられてしまったのだ。",
+    "claimIds": [
+      "fgo-merlin-work",
+      "fgo-merlin-work-tower",
+      "fgo-merlin-myth-nimue",
+      "fgo-merlin-cmp"
+    ]
+  },
   "description": {
     "text": "キャスターのサーヴァント。アーサー王を導いた宮廷魔術師で、「花の魔術師」を名乗る。夢魔と人間の混血で、冠位（グランド）の資格をもつ魔術師とされ、宝具「永久に閉ざされた理想郷（ガーデン・オブ・アヴァロン）」で味方を癒やす。",
     "claimIds": ["fgo-merlin-work"]
   },
   "relation": {
     "type": "same",
-    "text": "マーリンは、アーサー王伝説のマーリン本人として登場する。作品に取り入れられているのは、立場・役割「アーサー王の導き手」、エピソード「幽閉」。",
+    "text": "アーサー王伝説の魔術師マーリン本人として登場する。ユーサー王の子を引き取って騎士エクターに預けたという、アーサーを導く役どころは原典を踏まえている。湖の乙女ニミュエに岩の下へ封じ込められた最期は「アヴァロンの塔への幽閉」に翻案され、夢魔との混血という設定も、マーリンを夢魔の子とする中世の伝承を踏まえたものと考えられる。",
     "claimIds": [
       "fgo-merlin-work",
       "fgo-merlin-myth-birth",
       "fgo-merlin-work-tower",
-      "fgo-merlin-myth-nimue"
+      "fgo-merlin-myth-nimue",
+      "fgo-merlin-cmp"
     ]
   },
   "motifs": [

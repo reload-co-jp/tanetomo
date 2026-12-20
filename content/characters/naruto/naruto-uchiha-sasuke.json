@@ -5,21 +5,33 @@
   "reading": "うちはさすけ",
   "alternativeNames": [],
   "workId": "naruto",
+  "hook": {
+    "text": "サスケの左目には「天照」が宿る。『古事記』で天照大御神が生まれたのも、イザナギの左の目からだった。そして右目の術は「加具土命」。神話のカグツチは、生まれたとたん母イザナミを焼き殺した、制御できない火の神だ。ところが作品では、その名の術がむしろ黒炎を「制御」する力になっている。",
+    "claimIds": [
+      "n-sasuke-work-eyes",
+      "n-sasuke-myth-left",
+      "n-sasuke-cmp-left",
+      "n-sasuke-myth-kagutsuchi",
+      "n-sasuke-cmp-kagutsuchi"
+    ]
+  },
   "description": {
     "text": "うずまきナルトの親友でありライバル。写輪眼をもつうちは一族の末裔で、兄イタチへの復讐を誓い、第二部では里を抜けた抜け忍となる。",
     "claimIds": ["n-sasuke-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "うちはサスケは、天照大御神を能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「カグツチ（火の神）」、能力「須佐之男命」、武器・道具「草薙剣」も取り入れられている。",
+    "text": "人物そのものは作品独自の忍だが、術や武器の名に日本神話のモチーフが使われている。左目に宿る「天照」は、天照大御神がイザナギの左目から生まれたという『古事記』の記述と一致する。右目の「炎遁・加具土命」は火の神カグツチの名だが、生まれて母を焼いた制御できない火という原典のイメージとは逆に、黒炎を制御する術とされている。第三の力「須佐能乎」は須佐之男命の名で、サスケが持つ「草薙の剣」も、スサノオが斬ったヤマタノオロチの尾から出てきた大刀の名である。",
     "claimIds": [
+      "n-sasuke-work",
       "n-sasuke-work-eyes",
       "n-sasuke-myth-left",
+      "n-sasuke-cmp-left",
       "n-sasuke-myth-kagutsuchi",
+      "n-sasuke-cmp-kagutsuchi",
       "n-sasuke-work-susanoo",
       "n-sasuke-myth-orochi",
-      "n-sasuke-work-kusanagi",
-      "n-sasuke-myth-yamatotakeru"
+      "n-sasuke-work-kusanagi"
     ]
   },
   "motifs": [

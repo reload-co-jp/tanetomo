@@ -5,14 +5,29 @@
   "reading": "ろき",
   "alternativeNames": [],
   "workId": "danmachi",
+  "hook": {
+    "text": "エセ関西弁で酒をあおる、朱髪の女神ロキ。かつては天界で神々に殺し合いをさせようとした、筋金入りのトリックスターだ。北欧神話のロキも「悪だくみの張本人」と呼ばれた神。ただし原典のロキは、男神である。",
+    "claimIds": [
+      "dm-loki-work",
+      "dm-loki-work-trickster",
+      "dm-loki-myth-loki",
+      "dm-loki-cmp-gender"
+    ]
+  },
   "description": {
     "text": "ロキ・ファミリアの主神で、朱色の瞳と髪をもつ女神。エセ関西弁で話す無類の酒好き。団長フィン・ディムナは最初の眷族。",
     "claimIds": ["dm-loki-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「トリックスター」。",
-    "claimIds": ["dm-loki-work-trickster", "dm-loki-myth-loki"]
+    "text": "北欧神話のロキ本人として登場する。神々を窮地に陥れては策で救い出すという原典のトリックスターの性格を受け継ぎ、天界の騒乱の種だったロキが下界ではファミリアを率いる主神になっている姿は、この両面性と重ねて読める。一方、原典の男神は作品では女神として描かれている。",
+    "claimIds": [
+      "dm-loki-work",
+      "dm-loki-work-trickster",
+      "dm-loki-myth-loki",
+      "dm-loki-cmp-two",
+      "dm-loki-cmp-gender"
+    ]
   },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキに由来する。",

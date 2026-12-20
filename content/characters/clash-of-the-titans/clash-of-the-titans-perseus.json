@@ -5,20 +5,31 @@
   "reading": "ぺるせうす",
   "alternativeNames": [],
   "workId": "clash-of-the-titans",
+  "hook": {
+    "text": "メデューサの首を手に、天馬にまたがって怪物から姫を救う。ペルセウスの冒険は神話そのままに見える。だが、この物語の黒幕は神話とは違う。神話でアンドロメダを生贄に求めたのは海神ポセイドンだが、映画では冥界の王ハデスに置き換えられているのだ。",
+    "claimIds": [
+      "cot-pe-work-kraken",
+      "cot-pe-myth-andromeda",
+      "cot-pe-work",
+      "cot-pe-cmp-1"
+    ]
+  },
   "description": {
     "text": "ゼウスとアルゴス王アクリシオスの妃ダナエのあいだに生まれた半神。海に流されたのち漁師に拾われて育ち、育ての家族をハデスに奪われる。クラーケンからアンドロメダとアルゴスを救うため、メデューサの首を求めて旅をする。",
     "claimIds": ["cot-pe-work-birth", "cot-pe-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ペルセウスは、ギリシャ神話のペルセウス本人として登場する。作品に取り入れられているのは、エピソード「箱に入れて海へ流される」、エピソード「メデューサ退治」、エピソード「アンドロメダの救出」。",
+    "text": "ギリシャ神話のペルセウス本人として登場する。母とともに箱に入れられ海に流される誕生、盾に映してメデューサの首を斬る退治、アンドロメダの救出と、原典の主な筋をそのまま踏まえている。一方、母子を流したアクリシオスを父ではなく母ダナエの夫とし、アンドロメダを生贄に求めた神をポセイドンからハデスに替えるなど、人物の関係は作り直されている。",
     "claimIds": [
       "cot-pe-work-birth",
       "cot-pe-myth-birth",
       "cot-pe-work",
       "cot-pe-myth-medusa",
       "cot-pe-work-kraken",
-      "cot-pe-myth-andromeda"
+      "cot-pe-myth-andromeda",
+      "cot-pe-cmp-1",
+      "cot-pe-cmp-2"
     ]
   },
   "nameOrigin": {

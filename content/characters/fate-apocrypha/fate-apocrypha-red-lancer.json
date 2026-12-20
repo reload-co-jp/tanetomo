@@ -5,20 +5,33 @@
   "reading": "あかのらんさー",
   "alternativeNames": ["カルナ"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "生まれながらに身につけていた黄金の鎧。それを自らの体から切り剝がし、神インドラに差し出した英雄がいる。『マハーバーラタ』のカルナだ。その代わりに得たのが、一度だけ必ず敵を倒す槍。ところが『Fate』のカルナは、鎧と槍の両方を手にしている。",
+    "claimIds": [
+      "fapo-karna-work",
+      "fapo-karna-myth-birth",
+      "fapo-karna-myth-armor",
+      "fapo-karna-work-shakti",
+      "fapo-karna-cmp-armor"
+    ]
+  },
   "description": {
     "text": "赤の陣営のランサー。肉体と一体化したような黄金の鎧をまとう青年で、真名はインドの叙事詩『マハーバーラタ』の大英雄カルナ。慎ましくも誇り高く、敵であってもその技量を称える。",
     "claimIds": ["fapo-karna-work"]
   },
   "relation": {
     "type": "same",
-    "text": "赤のランサーは、インド神話のカルナ本人として登場する。作品に取り入れられているのは、外見「生まれながらの鎧と耳飾り」、武器・道具「インドラの槍」、武器・道具「ブラフマーストラ」。",
+    "text": "『マハーバーラタ』の英雄カルナ本人として登場する。生まれながらの鎧と耳飾り、インドラの槍、師から授かったブラフマーストラと、原典の主な持ち物がそのまま宝具になっている。ただし原典では、鎧と引き換えに槍を得て、呪いでブラフマーストラの使い方を忘れたことが最期につながる。作品は鎧と槍をともに持たせ、宝具名「梵天よ、我を呪え」でその呪いを思わせる。",
     "claimIds": [
+      "fapo-karna-work",
       "fapo-karna-work-armor",
       "fapo-karna-myth-birth",
       "fapo-karna-work-shakti",
       "fapo-karna-myth-armor",
+      "fapo-karna-cmp-armor",
       "fapo-karna-work-brahma",
-      "fapo-karna-myth-death"
+      "fapo-karna-myth-death",
+      "fapo-karna-cmp-curse"
     ]
   },
   "nameOrigin": {

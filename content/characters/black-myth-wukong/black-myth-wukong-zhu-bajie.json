@@ -5,21 +5,31 @@
   "reading": "ちょはっかい",
   "alternativeNames": ["八戒"],
   "workId": "black-myth-wukong",
+  "hook": {
+    "text": "原作では女妖怪の水浴びに飛び込んでふざけ回った、色好みの猪八戒。その彼が『黒神話：悟空』では、かつての恋人である蜘蛛の妖怪の最期を見届け、黙って背を向ける。如来に「色情がまだ消えていない」と言われた男の性分が、悲恋の物語に描き直されている。",
+    "claimIds": [
+      "bmw-zb-myth-spider",
+      "bmw-zb-work-spider",
+      "bmw-zb-myth-end",
+      "bmw-zb-cmp-spider"
+    ]
+  },
   "description": {
     "text": "孫悟空のかつての旅の仲間。黄眉に金のシンバル（金鐃）に閉じこめられていたが、天命人に助け出されて宝具集めの旅に加わる。蜘蛛の妖怪たちの住む地では、かつての恋人と再会する。",
     "claimIds": ["bmw-zb-work"]
   },
   "relation": {
     "type": "same",
-    "text": "猪八戒は、中国神話の猪八戒本人として登場する。作品に取り入れられているのは、名前「天蓬元帥」、エピソード「金鐃に閉じこめられる」、エピソード「盤糸洞の蜘蛛の妖怪」、性格「色情と食欲」。",
+    "text": "『西遊記』の猪八戒本人として、悟空の旧友の立場で登場する。黄眉大王の金鐃に閉じこめられる場面は、原作では悟空の出来事だったものを、悟空のいない後日談として八戒に引き継がせている。盤糸洞の蜘蛛の妖怪も、原作でからかう相手だった女たちを八戒のかつての恋人に変え、「色情」という原作の性格を悲恋として描き直している。",
     "claimIds": [
       "bmw-zb-work",
       "bmw-zb-myth-origin",
       "bmw-zb-myth-cymbals",
-      "bmw-zb-work-spider",
+      "bmw-zb-cmp-cymbals",
       "bmw-zb-myth-spider",
-      "bmw-zb-myth-hundred",
-      "bmw-zb-myth-end"
+      "bmw-zb-myth-end",
+      "bmw-zb-work-spider",
+      "bmw-zb-cmp-spider"
     ]
   },
   "nameOrigin": {

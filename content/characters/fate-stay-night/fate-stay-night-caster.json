@@ -5,22 +5,32 @@
   "reading": "きゃすたー",
   "alternativeNames": ["メディア"],
   "workId": "fate-stay-night",
+  "hook": {
+    "text": "あらゆる魔術の契約を断ち切る短剣「破戒すべき全ての符（ルールブレイカー）」。この宝具をもつのが「裏切りの魔女」メディアなのは、偶然ではない。神話のメディアは、結婚の誓いと引き換えに父を裏切り、やがて夫イアソンにその誓いを破られて、恐ろしい復讐に走った女性なのだから。",
+    "claimIds": [
+      "fsn-caster-work-rulebreaker",
+      "fsn-caster-myth-oath",
+      "fsn-caster-myth-corinth",
+      "fsn-caster-cmp-oath"
+    ]
+  },
   "description": {
     "text": "魔術師（キャスター）のクラスで召喚されたサーヴァント。真名はメディア。",
     "claimIds": ["fsn-caster-work"]
   },
   "relation": {
     "type": "same",
-    "text": "キャスターは、ギリシャ神話のメディア本人として登場する。作品に取り入れられているのは、名前「メディア（コルキスの魔女）」、武器・道具「誓いと裏切り」。",
+    "text": "ギリシャ神話のコルキスの王女メディア本人として登場する。薬によって人を守り、竜を眠らせる「魔女」という原典の性格が魔術師のクラスに反映されている。契約を打ち破る宝具は、イアソンとの誓いで父を裏切り、その誓いが破られて復讐に向かうという、誓いと裏切りに彩られた原典の物語と重ねて読める。",
     "claimIds": [
       "fsn-caster-work",
       "fsn-caster-myth-family",
       "fsn-caster-myth-witch",
       "fsn-caster-myth-drugs",
+      "fsn-caster-cmp-witch",
       "fsn-caster-work-rulebreaker",
       "fsn-caster-myth-oath",
-      "fsn-caster-myth-brother",
-      "fsn-caster-myth-corinth"
+      "fsn-caster-myth-corinth",
+      "fsn-caster-cmp-oath"
     ]
   },
   "nameOrigin": {

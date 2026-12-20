@@ -6,14 +6,28 @@
   "reading": "らぴゅた",
   "alternativeNames": ["天空の城"],
   "workId": "laputa",
+  "hook": {
+    "text": "空に浮かぶ島から、地上を支配する。反抗する町があれば、上空にとどまって日光と雨をさえぎり、石を落とす。これは映画の話ではない。『ガリヴァー旅行記』に出てくる空飛ぶ島ラピュータの王のやり方だ。映画が借りたのは名前だけとされる。それでも「天空から地上を支配した城」という伝説は、原作の島と不思議なほど重なっている。",
+    "claimIds": [
+      "laputa-laputa-myth",
+      "laputa-laputa-work",
+      "laputa-laputa-work-name",
+      "laputa-laputa-cmp"
+    ]
+  },
   "description": {
     "text": "空に浮かぶ伝説の城。かつて高度な科学力で天空から地上を支配したとされ、シータとパズーが目指し、王家の血を引くムスカがその力を狙う。",
     "claimIds": ["laputa-laputa-work"]
   },
   "relation": {
     "type": "namesake",
-    "text": "設定「ラピュタ」は、空飛ぶ島ラピュータの名前を借りた作品独自の設定。",
-    "claimIds": ["laputa-laputa-work", "laputa-laputa-myth"]
+    "text": "名前は『ガリヴァー旅行記』に登場する空飛ぶ島ラピュータから借りたもので、映画側では名前以外の関連はないとされる。原作のラピュータは巨大な天然磁石の力で浮かび、王は地上の国を治め、反抗する町の上空に島をとどめて日光と雨をさえぎったり石を落としたりして罰した。映画の「かつて天空から地上を支配した伝説の城」という設定は、この「空から地上を支配する」という点で原作と共通している。そのうえで、高度な科学力の城、王家の血筋、シータとパズーの冒険といった要素は映画独自のものである。",
+    "claimIds": [
+      "laputa-laputa-work-name",
+      "laputa-laputa-myth",
+      "laputa-laputa-work",
+      "laputa-laputa-cmp"
+    ]
   },
   "nameOrigin": {
     "text": "「ラピュタ」の名は、スウィフトの『ガリヴァー旅行記』に登場する空飛ぶ島の王国から採られた。",

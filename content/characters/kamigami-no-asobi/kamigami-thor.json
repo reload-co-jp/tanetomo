@@ -5,17 +5,22 @@
   "reading": "とーる・めぎんぎゃるず",
   "alternativeNames": ["トール"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "寡黙で冷静な雷神トール。北欧神話の怒りっぽく豪快なトールとは、まるで正反対の性格だ。けれどその名には、神話のトールの「宝」が刻まれている。「メギンギャルズ」。締めると神の力が半分増すという、トールの力帯の名である。",
+    "claimIds": ["kami-thor-work", "kami-thor-myth-belt", "kami-thor-cmp"]
+  },
   "description": {
     "text": "北欧の雷神。寡黙で冷静な性格で、ロキやバルドルとともに行動する。",
     "claimIds": ["kami-thor-work"]
   },
   "relation": {
     "type": "same",
-    "text": "トール・メギンギャルズは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「雷神トール」、名前「力帯メギンギャルズ」。",
+    "text": "北欧神話の雷神トール本人として登場する。名前の後半はトールの三つの宝の一つ、力帯メギンギャルズに由来する。原典のトールは神々と人間のなかで最も強く、怒りっぽく豪快な神として語られることが多いが、作品の寡黙なトールはその印象とは対照的である。",
     "claimIds": [
       "kami-thor-work",
       "kami-thor-myth-strong",
-      "kami-thor-myth-belt"
+      "kami-thor-myth-belt",
+      "kami-thor-cmp"
     ]
   },
   "motifs": [

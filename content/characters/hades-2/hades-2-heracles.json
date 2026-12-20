@@ -5,14 +5,18 @@
   "reading": "へらくれす",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "地上で怪物と戦うメリノエの前に、頼れる助っ人が現れる。ヘラクレスだ。矢も通じない不死身のネメアの獅子を、棍棒で追い詰めて絞め殺した英雄。怪物退治の専門家ほど、心強い味方はいない。",
+    "claimIds": ["h2-heracles-work", "h2-heracles-myth-lion", "h2-heracles-cmp"]
+  },
   "description": {
     "text": "地上のエピュラなどに現れる英雄。メリノエとともに怪物と戦う。",
     "claimIds": ["h2-heracles-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、立場・役割「怪物退治の英雄」。",
-    "claimIds": ["h2-heracles-work", "h2-heracles-myth-lion"]
+    "text": "ギリシャ神話の英雄ヘラクレス本人として登場する。ネメアの獅子をはじめ数々の怪物を退治した原典の姿を受け継ぎ、作品でも怪物と戦う助っ人としてメリノエとともに戦う。",
+    "claimIds": ["h2-heracles-work", "h2-heracles-myth-lion", "h2-heracles-cmp"]
   },
   "motifs": [
     {

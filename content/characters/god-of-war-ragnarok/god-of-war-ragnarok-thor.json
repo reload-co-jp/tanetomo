@@ -5,20 +5,26 @@
   "reading": "とーる",
   "alternativeNames": ["雷神トール"],
   "workId": "god-of-war-ragnarok",
+  "hook": {
+    "text": "神話のトールは、ラグナロクでミズガルズの大蛇を倒し、九歩進んでその毒に倒れる。最強の雷神らしい壮絶な最期だ。だが『ゴッド・オブ・ウォー ラグナロク』のトールの命を奪うのは、大蛇ではない。実の父、オーディンなのだ。",
+    "claimIds": ["gwr-th-myth-ragnarok", "gwr-th-work-end", "gwr-th-cmp-death"]
+  },
   "description": {
     "text": "アース神族の雷神で、オーディンの長男。前作でクレイトスたちに殺されたバルドルの異母兄であり、モーディとマグニの父。槌ミョルニルで巨人を殺してきたが、父オーディンにはいつも見下されている。",
     "claimIds": ["gwr-th-work"]
   },
   "relation": {
     "type": "same",
-    "text": "トールは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「オーディンの長子トール」、武器・道具「槌ミョルニル」、エピソード「ミズガルズの大蛇との戦い」、立場・役割「息子たちとミョルニルの継承」。",
+    "text": "北欧神話の雷神トール本人として登場する。オーディンの長子で巨人の血を引くこと、巨人の頭蓋を砕いてきた槌ミョルニル、ミズガルズの大蛇との対決と、原典の要素を受け継いでいる。一方、大蛇と相討ちになる原典の最期は父オーディンに殺される父子の対立の結末に変えられ、ミョルニルも原典の息子たちではなく娘スルーズが手にする。",
     "claimIds": [
       "gwr-th-work",
       "gwr-th-myth-birth",
       "gwr-th-myth-treasures",
       "gwr-th-work-end",
       "gwr-th-myth-ragnarok",
-      "gwr-th-myth-after"
+      "gwr-th-cmp-death",
+      "gwr-th-myth-after",
+      "gwr-th-cmp-heir"
     ]
   },
   "nameOrigin": {

@@ -5,17 +5,22 @@
   "reading": "あらじん",
   "alternativeNames": [],
   "workId": "disney-aladdin",
+  "hook": {
+    "text": "ランプの魔人が叶える願いは「3つ」。誰もが知っているこのルール、実は原典の『アラジン』にはない。原典の魔人は回数の制限なく願いを叶え、アラジン自身も中国の町に住む仕立屋の息子だった。ディズニーは、おなじみの物語をどこまで作り変えたのか。",
+    "claimIds": ["da-aladdin-work", "da-aladdin-cmp", "da-aladdin-myth-lamp"]
+  },
   "description": {
     "text": "主人公。アグラバーの町で盗みをして暮らす貧しい青年。魔法のランプを手に入れ、3つの願いをかなえるランプの魔人ジーニーの力で王子に化け、王女ジャスミンに近づく。",
     "claimIds": ["da-aladdin-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アラジンは、『千夜一夜物語』のアラジン本人として登場する。作品に取り入れられているのは、名前「アラジンと魔法のランプ」、エピソード「王女との結婚」。",
+    "text": "物語の主人公アラジン本人として登場する。洞窟から魔法のランプを持ち出し、魔神の力で王女に求婚するという筋は原典を踏まえている。一方、「3つの願い」という制限や、陽気なジーニーとの友情は映画独自の要素で、原典の魔神は回数の制限なく願いを叶える。",
     "claimIds": [
       "da-aladdin-work",
       "da-aladdin-myth-lamp",
-      "da-aladdin-myth-princess"
+      "da-aladdin-myth-princess",
+      "da-aladdin-cmp"
     ]
   },
   "motifs": [

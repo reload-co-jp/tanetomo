@@ -5,14 +5,26 @@
   "reading": "もりあーてぃきょうじゅ",
   "alternativeNames": ["モリアーティ"],
   "workId": "undead-girl-murder-farce",
+  "hook": {
+    "text": "ロンドンの悪事の大半を陰で操る「犯罪界のナポレオン」、モリアーティ教授。ホームズ最大の宿敵が率いる犯罪組織は、この作品で、とんでもないものを抱え込んだ。怪物たちだ。人ならざる者を擁する組織《夜宴》。その首魁として、モリアーティは暗躍する。",
+    "claimIds": [
+      "ugmf-moriarty-myth",
+      "ugmf-moriarty-work",
+      "ugmf-moriarty-cmp"
+    ]
+  },
   "description": {
     "text": "怪物たちを擁する犯罪組織《夜宴》の首魁。",
     "claimIds": ["ugmf-moriarty-work"]
   },
   "relation": {
     "type": "same",
-    "text": "モリアーティ教授は、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、名前「犯罪界のナポレオン」。",
-    "claimIds": ["ugmf-moriarty-work", "ugmf-moriarty-myth"]
+    "text": "コナン・ドイルのシャーロック・ホームズ・シリーズに登場するモリアーティ教授本人として描かれる。原作のホームズはモリアーティを、ロンドンの悪事の大半を陰で操る「犯罪界のナポレオン」と呼ぶ。作品は、犯罪組織の首領という原典の立場をそのまま受け継ぎつつ、怪物たちを擁する犯罪組織《夜宴》の首魁として描いている。",
+    "claimIds": [
+      "ugmf-moriarty-myth",
+      "ugmf-moriarty-work",
+      "ugmf-moriarty-cmp"
+    ]
   },
   "motifs": [
     {

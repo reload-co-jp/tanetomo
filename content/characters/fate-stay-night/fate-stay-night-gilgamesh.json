@@ -7,21 +7,33 @@
   "workId": "fate-stay-night",
   "seoTitle": "ギルガメッシュ（Fate/stay night）の元ネタは？ギルガメシュ・エンキドゥの神話",
   "seoDescription": "『Fate/stay night』ギルガメッシュの元ネタはギルガメシュ・エンキドゥ・マルドゥク。存在するはずのない8人目のサーヴァント。前回の聖杯戦争のアーチャーで、そのまま現界し続けている。",
+  "hook": {
+    "text": "「この世のすべては我のもの」と言い放つ英雄王ギルガメッシュ。彼が好んで使う「天の鎖」の真名は、エルキドゥ。叙事詩で彼の唯一の友だった男の名だ。そして最強の一撃「エヌマ・エリシュ」は、実はギルガメシュ叙事詩とは別の、バビロニアの創世神話の題名である。",
+    "claimIds": [
+      "fsn-gil-work",
+      "fsn-gil-work-chain",
+      "fsn-gil-cmp-chain",
+      "fsn-gil-work-ea",
+      "fsn-gil-cmp-ee"
+    ]
+  },
   "description": {
     "text": "存在するはずのない8人目のサーヴァント。前回の聖杯戦争のアーチャーで、そのまま現界し続けている。「王」を自称し、この世のすべては自分の所有物だと言ってはばからない。",
     "claimIds": ["fsn-gil-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ギルガメッシュは、メソポタミア神話のギルガメシュ本人として登場する。作品に取り入れられているのは、名前「ギルガメシュ（ウルクの王）」、武器・道具「エンキドゥ（天の鎖）」、武器・道具「エヌマ・エリシュ」。",
+    "text": "『ギルガメシュ叙事詩』のウルクの王ギルガメシュ本人として登場する。三分の二が神という出自は神性のスキルに、無二の友エンキドゥは神を律する宝具「天の鎖」の名に取り込まれ、神々の牡牛を倒して死を定められた友の物語と重ねて読める。最強の宝具には、天と地を切り分けるバビロニアの創世神話『エヌマ・エリシュ』の名をあてている。",
     "claimIds": [
       "fsn-gil-work-origin",
       "fsn-gil-myth-king",
       "fsn-gil-work-chain",
       "fsn-gil-myth-enkidu",
       "fsn-gil-myth-bull",
+      "fsn-gil-cmp-chain",
       "fsn-gil-work-ea",
-      "fsn-gil-myth-ee"
+      "fsn-gil-myth-ee",
+      "fsn-gil-cmp-ee"
     ]
   },
   "nameOrigin": {

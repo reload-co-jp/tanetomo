@@ -5,23 +5,35 @@
   "reading": "らいだー",
   "alternativeNames": ["メドゥーサ"],
   "workId": "fate-stay-night",
+  "hook": {
+    "text": "真名はメドゥーサ。視線ひとつで相手を石に変え、天馬ペガサスを駆る。だが神話を読むと、この組み合わせには驚かされる。ペガサスは、ペルセウスにメドゥーサの首が斬られたとき、その体から生まれた天馬なのだ。彼女は、わが子ともいえる天馬にまたがっていることになる。",
+    "claimIds": [
+      "fsn-rider-work",
+      "fsn-rider-work-eyes",
+      "fsn-rider-work-pegasus",
+      "fsn-rider-myth-pegasus",
+      "fsn-rider-cmp-mother"
+    ]
+  },
   "description": {
     "text": "騎兵（ライダー）のクラスで召喚されたサーヴァント。真名はメドゥーサ。",
     "claimIds": ["fsn-rider-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ライダーは、ギリシャ神話のメデューサ本人として登場する。作品に取り入れられているのは、名前「メデューサ（ゴルゴン）」、能力「石化の力」、武器・道具「ペガサス（天馬）と黄金の手綱」。",
+    "text": "ギリシャ神話のゴルゴン、メドゥーサ本人として登場する。石化の力はゴルゴンが「見た者を石に変えた」という原典を踏まえるが、作品では視線そのものが相手を石化させる形に向きが変わっている。天馬ペガサスと黄金の手綱、宝具名「ベルレフォーン」は、ペガソスを手なずけた英雄ベレロポンの物語に由来し、メドゥーサから生まれた天馬を彼女自身が駆るという組み合わせは作品独自のものである。",
     "claimIds": [
       "fsn-rider-work",
       "fsn-rider-myth-gorgon",
       "fsn-rider-myth-mortal",
       "fsn-rider-work-eyes",
       "fsn-rider-myth-stone",
-      "fsn-rider-myth-shield",
+      "fsn-rider-cmp-gaze",
       "fsn-rider-work-pegasus",
       "fsn-rider-myth-pegasus",
-      "fsn-rider-myth-bridle"
+      "fsn-rider-myth-bridle",
+      "fsn-rider-cmp-bellerophon",
+      "fsn-rider-cmp-mother"
     ]
   },
   "nameOrigin": {

@@ -5,17 +5,23 @@
   "reading": "ぺがさす",
   "alternativeNames": [],
   "workId": "disney-hercules",
+  "hook": {
+    "text": "ゼウスが雲をこねて作った、ヘラクレスの誕生祝いの天馬ペガサス。かわいらしい誕生秘話だが、神話のペガサスの生まれは壮絶だ。ペルセウスがメデューサの首を斬り落としたとき、その体から飛び出したのである。",
+    "claimIds": ["dh-pegasus-work", "dh-pegasus-myth-birth"]
+  },
   "description": {
     "text": "ヘラクレスの誕生祝いにゼウスが雲から作った天馬。話せないが、身ぶりで意思を伝える。",
     "claimIds": ["dh-pegasus-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ペガサスは、ギリシャ神話のペガサス本人として登場する。作品に取り入れられているのは、名前「ペガサス（天馬）」。",
+    "text": "ギリシャ神話の天馬ペガサス本人として登場する。メデューサの体から生まれた原典とは生まれ方が異なり、作品ではゼウスが雲から作った天馬とされる。一方、英雄ベレロポンを乗せて怪物を倒し、ゼウスの館で雷鳴と稲妻を運んだ原典の「英雄を乗せる天馬」「ゼウスに仕える天馬」という性格は受け継がれている。",
     "claimIds": [
       "dh-pegasus-work",
       "dh-pegasus-myth-birth",
-      "dh-pegasus-myth-zeus"
+      "dh-pegasus-myth-zeus",
+      "dh-pegasus-myth-bellerophon",
+      "dh-pegasus-cmp"
     ]
   },
   "nameOrigin": {

@@ -5,18 +5,28 @@
   "reading": "じゃんぬ・だるく",
   "alternativeNames": [],
   "workId": "drifters",
+  "hook": {
+    "text": "「この世の全てが燃えて落ちればいい」。炎を操り、兵士を虐殺する聖女ジャンヌ・ダルク。だが裁判記録に残る史実のジャンヌは、剣より旗を好み、「一人も殺したことはない」と語った少女だった。火刑の記憶が、聖女を憎悪の炎に変えた。",
+    "claimIds": [
+      "dft-ja-work",
+      "dft-ja-myth-banner",
+      "dft-ja-myth-death",
+      "dft-ja-cmp-1"
+    ]
+  },
   "description": {
     "text": "百年戦争でフランスに勝利をもたらした「聖女」。廃棄物として黒王軍に加わっている。魔女として貶められ、火刑による苦痛に満ちた最期を遂げたことから、狂気と憎悪をにじませ、炎を操る。",
     "claimIds": ["dft-ja-work", "dft-ja-work-fire"]
   },
   "relation": {
     "type": "same",
-    "text": "ジャンヌ・ダルクは、史実のジャンヌ・ダルク本人として登場する。作品に取り入れられているのは、エピソード「火刑による最期」、能力「炎の能力」。",
+    "text": "史実のジャンヌ・ダルク本人として登場する。1431年にルーアンで火刑に処された最期が、作品では人物像の出発点になっており、その記憶が炎の能力と憎しみに変えられている。一方、裁判で一人も殺したことはないと述べた史実のジャンヌに対し、作品では兵士を虐殺する側に回っている。",
     "claimIds": [
       "dft-ja-work",
       "dft-ja-myth-death",
       "dft-ja-work-fire",
-      "dft-ja-myth-banner"
+      "dft-ja-myth-banner",
+      "dft-ja-cmp-1"
     ]
   },
   "nameOrigin": {

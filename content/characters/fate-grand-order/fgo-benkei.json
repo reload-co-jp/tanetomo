@@ -5,18 +5,27 @@
   "reading": "むさしぼうべんけい",
   "alternativeNames": ["ランサー", "常陸坊海尊"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "無数の矢を受けながら、薙刀を杖に立ったまま死んだ武蔵坊弁慶。主君への忠義の象徴だ。ところがFGOの「弁慶」の正体は、弁慶ではない。衣川の合戦の朝、山寺へ参詣に出ていて戦いに居合わせなかった家臣、常陸坊海尊なのだ。",
+    "claimIds": [
+      "fgo-benkei-myth-death",
+      "fgo-benkei-work",
+      "fgo-benkei-myth-kaison"
+    ]
+  },
   "description": {
     "text": "ランサーのサーヴァント。源義経に仕えた荒法師・武蔵坊弁慶として現界するが、その正体は、主君の最期の戦いに居合わせなかった家臣・常陸坊海尊が弁慶を名乗っている姿である。",
     "claimIds": ["fgo-benkei-work"]
   },
   "relation": {
     "type": "same",
-    "text": "武蔵坊弁慶は、日本の伝説の武蔵坊弁慶本人として登場する。作品に取り入れられているのは、名前「武蔵坊弁慶」、エピソード「衣川の立ち往生」、立場・役割「常陸坊海尊」。",
+    "text": "名前と姿は武蔵坊弁慶だが、真名は常陸坊海尊というサーヴァント。『義経記』で衣川の合戦の最期まで主君を守り立ち往生した弁慶と、その場にいなかった海尊という対照を一人に重ね、主君とともに死ねなかった悔恨から「弁慶を演じる海尊」という人物を作り出している。",
     "claimIds": [
       "fgo-benkei-work",
       "fgo-benkei-myth-swords",
       "fgo-benkei-myth-death",
-      "fgo-benkei-myth-kaison"
+      "fgo-benkei-myth-kaison",
+      "fgo-benkei-cmp"
     ]
   },
   "motifs": [

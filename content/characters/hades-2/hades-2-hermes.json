@@ -5,14 +5,18 @@
   "reading": "へるめす",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "オリュンポスの神々の多くは、冥界の王女メリノエとは縁遠い。だがヘルメスは別だ。神話のヘルメスは、ゼウスから「自分と冥界の神々の伝令」に任じられた神。天と冥界を行き来する俊足の使者が、冥界の王女に速さの力を授ける。",
+    "claimIds": ["h2-hermes-work", "h2-hermes-myth-herald", "h2-hermes-cmp"]
+  },
   "description": {
     "text": "オリュンポスの神々の使者。メリノエに素早さを高める力を授ける。",
     "claimIds": ["h2-hermes-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、立場・役割「神々の使者」。",
-    "claimIds": ["h2-hermes-work", "h2-hermes-myth-herald"]
+    "text": "ギリシャ神話の伝令神ヘルメス本人として登場する。俊足の使者として速さにかかわる力を与える役どころは、オリュンポスと冥界を行き来する伝令という原典の姿にふさわしい。",
+    "claimIds": ["h2-hermes-work", "h2-hermes-myth-herald", "h2-hermes-cmp"]
   },
   "motifs": [
     {

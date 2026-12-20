@@ -5,18 +5,29 @@
   "reading": "すかーれっと",
   "alternativeNames": [],
   "workId": "hateshinaki-scarlet",
+  "hook": {
+    "text": "叔父クローディアスに父王を殺され、復讐を誓う王家の子。これはシェイクスピアの『ハムレット』の筋書きだ。『果てしなきスカーレット』は、その主人公を王女に変えた。そしてハムレットが「旅人が一人として帰ってこない未知の国」と恐れた死後の世界を、スカーレットは実際に旅することになる。",
+    "claimIds": [
+      "hs-scarlet-work",
+      "hs-scarlet-myth-ghost",
+      "hs-scarlet-myth-country",
+      "hs-scarlet-cmp"
+    ]
+  },
   "description": {
     "text": "主人公の王女。父の国王アムレットは、弟（スカーレットの叔父）クローディアスに反逆の罪を着せられて処刑された。復讐を誓うが、舞踏会で毒を盛られて昏睡に陥り、「死者の国」で目覚める。",
     "claimIds": ["hs-scarlet-work"]
   },
   "relation": {
     "type": "model",
-    "text": "スカーレットは、『ハムレット』の王子ハムレットをモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。ほかに、設定・世界観「死者の国」、エピソード「毒による結末」も取り入れられている。",
+    "text": "シェイクスピアの『ハムレット』の主人公をモデルにした人物。叔父クローディアスに父王を殺され復讐を誓う骨組みと、毒による結末は原作を踏まえ、父王の名「アムレット」もハムレット伝説の古い主人公名を思わせる。一方、主人公を王女に変え、ハムレットが恐れた「帰らぬ者の国」を実際に旅させる点は作品独自の展開である。",
     "claimIds": [
       "hs-scarlet-work",
       "hs-scarlet-myth-ghost",
+      "hs-scarlet-myth-end",
+      "hs-scarlet-cmp-name",
       "hs-scarlet-myth-country",
-      "hs-scarlet-myth-end"
+      "hs-scarlet-cmp"
     ]
   },
   "motifs": [

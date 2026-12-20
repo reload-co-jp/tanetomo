@@ -4,19 +4,30 @@
   "name": "プロメテウス",
   "reading": "ぷろめてうす",
   "workId": "kaos",
+  "hook": {
+    "text": "崖に鎖でつながれたまま、何年もかけてゼウスを倒す計画を練り続けてきたティタン、プロメテウス。神話の彼は、最後にはヘラクレスに救われ、ゼウスとの対立も収まる。だがNetflixの『カオス』で、彼が最後に座るのは、ゼウスの玉座だ。",
+    "claimIds": [
+      "kaos-pr-work",
+      "kaos-pr-work-plan",
+      "kaos-pr2-myth-chain",
+      "kaos-pr-work-freed",
+      "kaos-pr-cmp"
+    ]
+  },
   "description": {
     "text": "物語の語り手。ゼウスに逆らった罰で崖に鎖でつながれているティタン神。長い年月をかけて、予言と三人の人間を利用してゼウスを倒す計画を進めてきた。",
     "claimIds": ["kaos-pr-work", "kaos-pr-work-plan"]
   },
   "relation": {
     "type": "same",
-    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、エピソード「鎖につながれたティタン」、性格「ゼウスと知恵比べをする者」。",
+    "text": "ギリシャ神話のティタン、プロメテウス本人として登場する。ゼウスに逆らって鎖につながれた罰と、メコネでゼウスを欺き火を盗んだ知恵比べの性格は原典を踏まえている。原典ではヘラクレスに救われてゼウスとの対立も収まるが、作品は知恵でゼウスを出し抜く性格を推し進め、自らゼウスの玉座を奪う反逆者として描いている。",
     "claimIds": [
       "kaos-pr-work",
-      "kaos-pr-work-freed",
-      "kaos-pr2-myth-chain",
       "kaos-pr-work-plan",
-      "kaos-pr-myth-trick"
+      "kaos-pr2-myth-chain",
+      "kaos-pr-myth-trick",
+      "kaos-pr-work-freed",
+      "kaos-pr-cmp"
     ]
   },
   "motifs": [

@@ -5,18 +5,23 @@
   "reading": "あーかーど",
   "alternativeNames": ["ドラキュラ伯爵"],
   "workId": "hellsing",
+  "hook": {
+    "text": "「Alucard」を逆さに読むと「Dracula」。ヘルシング機関最強の吸血鬼アーカードの正体は、あのドラキュラ伯爵その人だ。しかも彼が忠誠を誓う主人は、ヘルシング家の当主。ブラム・ストーカーの原作で、ドラキュラを追い詰め滅ぼしたヴァン・ヘルシングの一族なのだ。",
+    "claimIds": ["hs-alucard-work", "hs-alucard-myth-vh", "hs-alucard-cmp"]
+  },
   "description": {
     "text": "ヘルシング機関に仕える吸血鬼で、当主インテグラ・ヘルシングを主人とする。その正体は、かつてエイブラハム・ヴァン・ヘルシングに敗れたドラキュラ伯爵である。名の「アーカード（Alucard）」は「Dracula」を逆さに綴ったもの。",
     "claimIds": ["hs-alucard-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アーカードは、『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。作品に取り入れられているのは、名前「ドラキュラ伯爵」、能力「鏡に映らない吸血鬼」、立場・役割「ヴァン・ヘルシング」。",
+    "text": "ストーカーの小説『吸血鬼ドラキュラ』のドラキュラ伯爵本人として登場する。トルコと戦った武将という出自や鏡に映らない不死の吸血鬼という原作の姿を受け継ぎ、名前も「Dracula」を逆さに綴っている。原作でドラキュラを滅ぼしたヴァン・ヘルシングの一族に、ドラキュラ自身が仕えているという逆転が作品の核になっている。",
     "claimIds": [
       "hs-alucard-work",
       "hs-alucard-myth-voivode",
       "hs-alucard-myth-mirror",
-      "hs-alucard-myth-vh"
+      "hs-alucard-myth-vh",
+      "hs-alucard-cmp"
     ]
   },
   "motifs": [

@@ -5,21 +5,32 @@
   "reading": "へるめす",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "ゼウスが戦いに臨むたび、燕尾服の執事がバイオリンを奏でる。ただの演出に見えるこの場面、元ネタを知ると見え方が変わる。神話のヘルメスは、揺りかごを抜け出してアポロンの牛を盗み、亀の甲羅で竪琴まで発明してみせた神なのだ。",
+    "claimIds": [
+      "ror-hermes-work",
+      "ror-hermes-work-violin",
+      "ror-hermes-myth-cattle",
+      "ror-hermes-myth-lyre",
+      "ror-hermes-cmp-music"
+    ]
+  },
   "description": {
     "text": "オリュンポス12神の一柱で、伝令神。燕尾服を着た美青年の姿で、父ゼウスの執事として仕えている。",
     "claimIds": ["ror-hermes-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、立場・役割「ゼウスの伝令」、性格「いたずら者」、エピソード「竪琴の発明」。",
+    "text": "ギリシャ神話のヘルメス本人として登場する。原典の「ゼウスの伝令」は作品で「ゼウスの執事」に置き換えられ、主神に仕える役どころが引き継がれている。揺りかごを抜け出して牛を盗み、しらを切ったいたずら者ぶりは「狡猾な曲者」という性格に、竪琴を発明した逸話はバイオリンを奏でる姿に、それぞれ形を変えて取り込まれている。",
     "claimIds": [
       "ror-hermes-work",
-      "ror-hermes-myth-birth",
       "ror-hermes-myth-herald",
-      "ror-hermes-work-trick",
+      "ror-hermes-cmp-servant",
       "ror-hermes-myth-cattle",
+      "ror-hermes-work-trick",
+      "ror-hermes-myth-lyre",
       "ror-hermes-work-violin",
-      "ror-hermes-myth-lyre"
+      "ror-hermes-cmp-music"
     ]
   },
   "nameOrigin": {

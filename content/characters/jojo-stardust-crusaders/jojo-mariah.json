@@ -5,14 +5,23 @@
   "reading": "まらいあ",
   "alternativeNames": [],
   "workId": "jojo-stardust-crusaders",
+  "hook": {
+    "text": "コンセントの姿をしたスタンド「バステト女神」。触れた相手を磁石に変え、じわじわと自滅に追い込む。だが元ネタのバステトは、ブバスティスの町で崇められた猫の女神。死んだ猫はこの町に運ばれ、ミイラにされたという。磁力ともコンセントとも、まるで縁がない。",
+    "claimIds": ["jj-mariah-work-bastet", "jj-mariah-myth", "jj-mariah-cmp"]
+  },
   "description": {
     "text": "ルクソールでジョースター一行を迎え撃ったスタンド使いの女性。相手を磁石にして自滅に追い込む戦法をとる。",
     "claimIds": ["jj-mariah-work", "jj-mariah-work-nine"]
   },
   "relation": {
     "type": "namesake",
-    "text": "マライアは、バステトの名前を借りた作品独自のキャラクター。",
-    "claimIds": ["jj-mariah-work-bastet", "jj-mariah-myth"]
+    "text": "エジプト神話の女神バステトの名をスタンド名に借りた人物。原典のバステトは猫と結びついた女神であり、磁力やコンセントとの関係は見られないため、名前のみを借りた設定と考えられる。",
+    "claimIds": [
+      "jj-mariah-work",
+      "jj-mariah-work-bastet",
+      "jj-mariah-myth",
+      "jj-mariah-cmp"
+    ]
   },
   "motifs": [
     {

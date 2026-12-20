@@ -5,14 +5,30 @@
   "reading": "じょん・うぃっく",
   "alternativeNames": ["バーバ・ヤガー"],
   "workId": "john-wick",
+  "hook": {
+    "text": "その名を聞いただけで、ロシアン・マフィアが震え上がる殺し屋。裏社会での異名は「バーバ・ヤガー」。ロシアの民話で、森の奥の人骨の垣根に囲まれた家に住み、人を食らうと恐れられた魔女の名だ。だが民話のバーバ・ヤガーには、もう一つの顔がある。",
+    "claimIds": [
+      "jw-work-baba-yaga",
+      "jw-myth-forest",
+      "jw-myth-fence",
+      "jw-cmp-tester"
+    ]
+  },
   "description": {
     "text": "引退した伝説の殺し屋。亡き妻が遺した犬をロシアン・マフィアのボスの息子に殺されたことで、裏社会に戻り復讐を果たそうとする。",
     "claimIds": ["jw-work"]
   },
   "relation": {
     "type": "namesake",
-    "text": "ジョン・ウィックは、バーバ・ヤガー（異名）の名前を借りた作品独自のキャラクター。",
-    "claimIds": ["jw-work-baba-yaga", "jw-myth-forest", "jw-myth-fence"]
+    "text": "ロシア民話の魔女バーバ・ヤガーの名を異名として借りた人物。作品はこの名を、裏社会の人々が震え上がる存在の代名詞として用いており、人を食らうと恐れられ、誰も近づけない森の魔女という民話の姿と重なる。民話のバーバ・ヤガーは、試練を越えた者には報いる存在としても描かれる。",
+    "claimIds": [
+      "jw-work",
+      "jw-work-baba-yaga",
+      "jw-myth-forest",
+      "jw-cmp-name",
+      "jw-myth-fire",
+      "jw-cmp-tester"
+    ]
   },
   "nameOrigin": {
     "text": "本名ではなく異名。かつて裏社会で「バーバ・ヤガー」と呼ばれて恐れられていた。バーバ・ヤガーはロシア民話の森の魔女の名である。",

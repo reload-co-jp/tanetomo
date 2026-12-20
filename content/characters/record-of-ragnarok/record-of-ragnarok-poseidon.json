@@ -5,21 +5,30 @@
   "reading": "ぽせいどん",
   "alternativeNames": [],
   "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "「海のゼウス」。弟の名を冠して呼ばれる、ゼウスの兄。兄がなぜ弟の名で呼ばれるのか。その呼び名は、神話の「くじ引き」と重ねて読める。ティタンに勝った兄弟が世界を分け合ったとき、ポセイドンが得たのは海、天空を得て神々の王となったのはゼウスだった。",
+    "claimIds": [
+      "ror-poseidon-work",
+      "ror-poseidon-myth-kids",
+      "ror-poseidon-myth-lot",
+      "ror-poseidon-cmp-zeus"
+    ]
+  },
   "description": {
     "text": "ラグナロクに神側の闘士として出場する海の神。「大海の暴君」「海のゼウス（ゼウス・エナリオス）」と呼ばれる、ゼウスの兄の一人。",
     "claimIds": ["ror-poseidon-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、名前「ポセイドン（海の神）」、武器・道具「三叉の矛（トライデント）」。",
+    "text": "ギリシャ神話のポセイドン本人として登場する。海の神であること、ゼウスの兄であること、キュクロプスから授かった三叉の矛を武器にすることは、いずれも原典をそのまま踏まえている。「海のゼウス」という呼び名は、兄弟のくじ引きで海を得たポセイドンと、神々の王となった弟ゼウスとの関係を映したものと読める。",
     "claimIds": [
       "ror-poseidon-work",
-      "ror-poseidon-work-round",
       "ror-poseidon-myth-kids",
       "ror-poseidon-myth-lot",
       "ror-poseidon-work-trident",
       "ror-poseidon-myth-cyclopes",
-      "ror-poseidon-myth-trident"
+      "ror-poseidon-myth-trident",
+      "ror-poseidon-cmp-zeus"
     ]
   },
   "nameOrigin": {

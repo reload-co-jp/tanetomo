@@ -5,17 +5,27 @@
   "reading": "しゃーろっく・ほーむず",
   "alternativeNames": ["シャーロック"],
   "workId": "moriarty-the-patriot",
+  "hook": {
+    "text": "「諮問探偵」。『緋色の研究』でホームズ自身が名乗ったこの肩書きを、本作のシャーロックもそのまま掲げる。原典では、ライヘンバッハの滝でモリアーティとともに滝壺に消えた宿敵どうし。ところが本作の二人は、互いを理解し合う友人であり、好敵手なのだ。",
+    "claimIds": [
+      "mp-sherlock-myth-consult",
+      "mp-sherlock-work",
+      "mp-sherlock-myth-reichenbach",
+      "mp-sherlock-cmp"
+    ]
+  },
   "description": {
     "text": "「諮問探偵」を名乗る探偵。ウィリアムの仕組む事件を追いながら、彼の友人であり好敵手となる。",
     "claimIds": ["mp-sherlock-work"]
   },
   "relation": {
     "type": "same",
-    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」、エピソード「ライヘンバッハの対決」。",
+    "text": "コナン・ドイルのシャーロック・ホームズ本人として登場する。『緋色の研究』でホームズが自分を「諮問探偵」と称したように、本作のシャーロックも諮問探偵を名乗る。原典の「最後の事件」では、ホームズとモリアーティはライヘンバッハの滝で対決し、ともに滝壺に消えたとされた。本作もモリアーティとの対決を物語の山場とするが、宿敵どうしだった二人を、互いを理解し合う友人であり好敵手として描き変えている。",
     "claimIds": [
-      "mp-sherlock-work",
       "mp-sherlock-myth-consult",
-      "mp-sherlock-myth-reichenbach"
+      "mp-sherlock-work",
+      "mp-sherlock-myth-reichenbach",
+      "mp-sherlock-cmp"
     ]
   },
   "motifs": [

@@ -5,18 +5,29 @@
   "reading": "えどがわこなん",
   "alternativeNames": ["工藤新一"],
   "workId": "detective-conan",
+  "hook": {
+    "text": "「不可能なものを消去して残ったものは、いかにありそうになくても真実だ」。江戸川コナンが好んで口にするこの言葉は、シャーロック・ホームズが『四つの署名』で語ったものだ。名前はホームズの生みの親コナン・ドイルから。だがホームズ物語のどこにもない仕掛けが、コナンにはある。",
+    "claimIds": [
+      "dc-conan-work-holmes",
+      "dc-conan-myth-quote",
+      "dc-conan-work-name",
+      "dc-conan-cmp"
+    ]
+  },
   "description": {
     "text": "主人公。黒ずくめの男たちに毒薬を飲まされ、子どもの姿になった高校生探偵・工藤新一の仮の名。シャーロック・ホームズの大ファン。",
     "claimIds": ["dc-conan-work-name", "dc-conan-work-holmes"]
   },
   "relation": {
     "type": "motif",
-    "text": "江戸川コナンは、コナン・ドイル（ホームズの作者）を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、性格「シャーロック・ホームズの推理」も取り入れられている。",
+    "text": "シャーロック・ホームズとその作者コナン・ドイルをモチーフにした人物。名前はドイルから取られ、ホームズの推理の原則を好きな言葉に挙げるなど、ホームズへの敬愛が人物像の芯になっている。一方、子どもの姿のため大人に推理を聞いてもらえず、眠らせた毛利小五郎の口を借りて推理を語るという仕掛けは、ホームズ物語にない作品独自のものである。",
     "claimIds": [
       "dc-conan-work-name",
       "dc-conan-myth-doyle",
       "dc-conan-work-holmes",
-      "dc-conan-myth-quote"
+      "dc-conan-myth-quote",
+      "dc-conan-work-voice",
+      "dc-conan-cmp"
     ]
   },
   "nameOrigin": {

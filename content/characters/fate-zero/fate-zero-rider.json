@@ -5,23 +5,30 @@
   "reading": "らいだー",
   "alternativeNames": ["イスカンダル", "征服王"],
   "workId": "fate-zero",
+  "hook": {
+    "text": "初戦でいきなり真名を名乗り、敵のサーヴァントを家臣に誘う豪快な大男、イスカンダル。その正体はアレクサンドロス大王だ。『イリアス』を肌身離さず持ち歩くのも、史実どおり。プルタルコスによれば、大王は『イリアス』の写本を短剣とともに枕の下に置いて眠ったという。",
+    "claimIds": ["fz-ri-work", "fz-ri-work-iliad", "fz-ri-myth-iliad"]
+  },
   "description": {
     "text": "第四次聖杯戦争で、魔術師見習いのウェイバー・ベルベットに召喚された騎兵（ライダー）のクラスのサーヴァント。豪放磊落な大男で、初戦で自ら真名を名乗り、ほかのサーヴァントを自分の軍門に誘う。",
     "claimIds": ["fz-ri-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ライダーは、史実のアレクサンドロス大王本人として登場する。作品に取り入れられているのは、名前「アレクサンドロス大王（マケドニア王）」、武器・道具「ゴルディオンの結び目」、能力「ヘタイロイ（王の仲間たち）」、性格「『イリアス』の愛読者」。",
+    "text": "マケドニアのアレクサンドロス大王本人として登場する。ゴルディオンの結び目を断ち切った逸話にちなむ戦車の宝具、遠征をともにした「仲間たち」と愛馬ブケファラスを呼び出す宝具、『イリアス』への傾倒と、プルタルコスの伝える逸話を多く取り込んでいる。ガンジス川を前に兵に進軍を拒まれた王が、再び世界征服の夢を追うという構図とも読める。",
     "claimIds": [
-      "fz-ri-work-wish",
-      "fz-ri-myth-bucephalas",
+      "fz-ri-work",
       "fz-ri-work-chariot",
       "fz-ri-myth-gordian",
+      "fz-ri-cmp-gordian",
       "fz-ri-work-army",
       "fz-ri-myth-companions",
+      "fz-ri-myth-bucephalas",
       "fz-ri-work-iliad",
       "fz-ri-myth-iliad",
-      "fz-ri-myth-achilles"
+      "fz-ri-work-wish",
+      "fz-ri-myth-ganges",
+      "fz-ri-cmp-dream"
     ]
   },
   "nameOrigin": {

@@ -5,17 +5,29 @@
   "reading": "しらほし",
   "alternativeNames": ["しらほし姫", "人魚姫"],
   "workId": "one-piece",
+  "hook": {
+    "text": "海の神ポセイドンが戦車で波の上を駆けると、海の獣たちが主を知って深みから現れ、戯れた。『イリアス』の一場面だ。リュウグウ王国の人魚姫しらほしが継ぐ名も「ポセイドン」。海王類と会話し、世界を滅ぼしかねない力として、古代兵器の名で呼ばれている。",
+    "claimIds": [
+      "op-shirahoshi-myth-beasts",
+      "op-shirahoshi-work",
+      "op-shirahoshi-work-poseidon",
+      "op-shirahoshi-cmp-beasts"
+    ]
+  },
   "description": {
     "text": "リュウグウ王国の王女で、「人魚姫」と称される人魚。古代兵器「ポセイドン」の名を継ぐ存在。",
     "claimIds": ["op-shirahoshi-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "しらほしは、ポセイドン（海の神）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "text": "古代兵器「ポセイドン」の名を、ギリシャ神話の海の神ポセイドンから借りている。原典のポセイドンはクロノスとレアの子で、くじ引きで海を自分の領分として得た神で、『イリアス』では海の獣たちが主を知って集まってくる姿が描かれる。作品では、海王類と会話し協力を得る力が「ポセイドン」と名づけられており、海の生き物との結びつきという点が共通する。一方、原典のポセイドンは海を支配する男神そのものだが、作品ではその名が兵器の呼び名として、人魚の王女が受け継ぐものとされている。",
     "claimIds": [
-      "op-shirahoshi-work-poseidon",
       "op-shirahoshi-myth-lot",
-      "op-shirahoshi-myth-beasts"
+      "op-shirahoshi-myth-beasts",
+      "op-shirahoshi-work-poseidon",
+      "op-shirahoshi-work-noah",
+      "op-shirahoshi-cmp-beasts",
+      "op-shirahoshi-cmp-name"
     ]
   },
   "motifs": [

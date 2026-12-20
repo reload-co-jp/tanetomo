@@ -5,18 +5,29 @@
   "reading": "おだのぶなが",
   "alternativeNames": ["織田前右府", "ノブ"],
   "workId": "drifters",
+  "hook": {
+    "text": "「人間五十年、下天の内をくらぶれば、夢幻の如くなり」。桶狭間の前にそう舞った信長は、本能寺で49年の生涯を閉じた。『ドリフターズ』の信長は、まさにその「五十年」を失った男として異世界に流れ着く。そして自ら王になるのではなく、島津豊久を王に立てる。",
+    "claimIds": [
+      "dft-on-myth-atsumori",
+      "dft-on-work",
+      "dft-on-myth-honnoji",
+      "dft-on-work-king",
+      "dft-on-cmp-1"
+    ]
+  },
   "description": {
     "text": "戦国時代に第六天魔王を自称し、「天下布武」を掲げて戦った英傑。本能寺の変ののち異世界に流れ着いた「漂流者（ドリフターズ）」のひとりで、島津豊久を「王」に立て、自らは参謀と汚れ役を引き受ける。",
     "claimIds": ["dft-on-work", "dft-on-work-king"]
   },
   "relation": {
     "type": "same",
-    "text": "織田信長は、史実の織田信長本人として登場する。作品に取り入れられているのは、エピソード「本能寺の変」、性格「人生五十年」。",
+    "text": "織田信長本人として、本能寺の変から異世界に流れ着いた姿で登場する。本能寺で自害した史実の最期と、敦盛の「人間五十年」を舞って桶狭間に出陣した『信長公記』の逸話が、人物像の土台になっている。作品は、その50年を失った衝撃から自分には君主の資格がないと感じ、豊久を王に立てて参謀に回る信長を描いている。",
     "claimIds": [
       "dft-on-work",
       "dft-on-myth-honnoji",
+      "dft-on-myth-atsumori",
       "dft-on-work-king",
-      "dft-on-myth-atsumori"
+      "dft-on-cmp-1"
     ]
   },
   "nameOrigin": {

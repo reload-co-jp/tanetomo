@@ -5,18 +5,29 @@
   "reading": "えるさ",
   "alternativeNames": [],
   "workId": "frozen",
+  "hook": {
+    "text": "氷の城にひとりこもる雪の女王、エルサ。元ネタのアンデルセン『雪の女王』では、女王は少年カイを連れ去る冷たい敵役だった。それでも『アナと雪の女王』は、原作のいちばん大切なものを手放していない。凍りついた心を溶かすのは、愛だということだ。",
+    "claimIds": [
+      "frozen-elsa-work-castle",
+      "frozen-elsa-myth-queen",
+      "frozen-elsa-myth-tears",
+      "frozen-elsa-cmp"
+    ]
+  },
   "description": {
     "text": "アレンデール王国の王女で、のちの女王。生まれつき雪や氷を生み出す魔法の力をもつ。幼いころ魔法で妹アナを傷つけてしまい、それ以来力を隠して孤独に暮らす。",
     "claimIds": ["frozen-elsa-work"]
   },
   "relation": {
     "type": "model",
-    "text": "エルサは、アンデルセンの『雪の女王』をモデルにした作品独自のキャラクターで、おもに能力の面で元ネタを踏まえている。ほかに、エピソード「凍った心を溶かす愛」も取り入れられている。",
+    "text": "アンデルセンの『雪の女王』をモデルにした人物。氷と雪の宮殿に住む女王という姿を受け継ぎつつ、原作の敵役を、力を恐れて孤独に生きる主人公の一人に描き変えている。一方、ゲルダの涙がカイの心臓の氷を溶かすという原作の結末は、アナの自己犠牲が凍った心を溶かす姉妹の物語として受け継がれている。",
     "claimIds": [
+      "frozen-elsa-work",
       "frozen-elsa-work-castle",
       "frozen-elsa-myth-queen",
       "frozen-elsa-work-love",
-      "frozen-elsa-myth-tears"
+      "frozen-elsa-myth-tears",
+      "frozen-elsa-cmp"
     ]
   },
   "motifs": [
