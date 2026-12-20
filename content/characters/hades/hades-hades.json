@@ -5,18 +5,27 @@
   "reading": "はです",
   "alternativeNames": [],
   "workId": "hades",
+  "hook": {
+    "text": "脱出は不可能だ、と息子を冷たく突き放す冥界の王ハデス。館では妻ペルセポネの名を口にすることさえ禁じている。その確執の始まりは、神話のザクロの種にさかのぼる。冥界の果実を口にしたペルセポネは、一年のうち三分の一を冥界で過ごさなければならなくなったのだ。",
+    "claimIds": [
+      "hds-ha-work",
+      "hds-ha-work-persephone",
+      "hds-ha-myth-pomegranate"
+    ]
+  },
   "description": {
     "text": "冥界の王で、主人公ザグレウスの父。地上への脱出は不可能だと言い放ち、冥界の怪物たちを差し向けて息子の脱出を阻む。館ではペルセポネの名を口にすることを禁じている。",
     "claimIds": ["hds-ha-work", "hds-ha-work-persephone"]
   },
   "relation": {
     "type": "same",
-    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、立場・役割「冥界の王」、エピソード「ペルセポネとザクロ」。",
+    "text": "ギリシャ神話の冥界の王ハデス本人として登場する。くじで冥界の支配を割り当てられた王という立場と、ペルセポネとザクロの種の逸話は原典を踏まえている。作品は、ゼウスの了承のもとでペルセポネを連れ去るという神話の筋を、ゼウスがペルセポネをハデスに「与えた」という形に描き直し、冥界と神々の確執の発端にしている。",
     "claimIds": [
       "hds-ha-work",
       "hds-ha-myth-lot",
       "hds-ha-work-persephone",
-      "hds-ha-myth-pomegranate"
+      "hds-ha-myth-pomegranate",
+      "hds-ha-cmp-1"
     ]
   },
   "nameOrigin": {

@@ -5,14 +5,18 @@
   "reading": "ぜうす",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "メリノエに雷の力を授ける神々の王ゼウス。その雷にはちゃんと出どころがある。ティタンとの戦いの際、キュクロプスたちがゼウスに雷鳴と稲妻と雷霆を贈ったのだ。以来、雷はゼウスを象徴する武器になった。",
+    "claimIds": ["h2-zeus-work", "h2-zeus-myth-bolt", "h2-zeus-cmp"]
+  },
   "description": {
     "text": "オリュンポスの神々の王。メリノエに雷の力を授ける。",
     "claimIds": ["h2-zeus-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、武器・道具「雷霆」。",
-    "claimIds": ["h2-zeus-work", "h2-zeus-myth-bolt"]
+    "text": "ギリシャ神話の神々の王ゼウス本人として登場する。作品で授ける雷の力は、ティタンとの戦いでキュクロプスから贈られ、ゼウスの武器となった雷霆にもとづいている。",
+    "claimIds": ["h2-zeus-work", "h2-zeus-myth-bolt", "h2-zeus-cmp"]
   },
   "motifs": [
     {

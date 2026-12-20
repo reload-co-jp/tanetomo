@@ -5,21 +5,32 @@
   "reading": "おーでぃん",
   "alternativeNames": ["全父オーディン"],
   "workId": "god-of-war-ragnarok",
+  "hook": {
+    "text": "北欧神話のオーディンは、ラグナロクでフェンリル狼に呑まれる運命を知りながら、その戦いの先頭に立った。だが『ゴッド・オブ・ウォー ラグナロク』のオーディンは違う。死の運命から逃れるためなら、嘘も裏切りも厭わない。片目を失った理由さえ、「知恵」ではなく「終末を防ぐ答え」を求めたためだった。",
+    "claimIds": [
+      "gwr-od-myth-ragnarok",
+      "gwr-od-work",
+      "gwr-od-cmp-fate",
+      "gwr-od-cmp-eye"
+    ]
+  },
   "description": {
     "text": "アスガルドの王で、九つの世界の「全父」。本作の主な敵。病的な嘘つきで人を操り、ラグナロクで自分が死ぬ運命を避けるためなら手段を選ばない。",
     "claimIds": ["gwr-od-work"]
   },
   "relation": {
     "type": "same",
-    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、外見「片目」、能力「ワタリガラス」、エピソード「ラグナロク」、立場・役割「フレイヤとの関係」。",
+    "text": "北欧神話のオーディン本人として登場する。片目、フギンとムニンをはじめとするワタリガラス、ラグナロクとの因縁と、原典の主な要素を受け継いでいる。ただし作品は、運命の戦いに向かう原典の主神を、死の運命を避けるために嘘と策略を重ねる悪役に描き変え、片目を失った理由もその目的に結びつけた。また、原典ではオーズの妻であるフレイヤを元妻とし、フリッグの役割と一つにまとめている。",
     "claimIds": [
       "gwr-od-work",
       "gwr-od-myth-eye",
       "gwr-od-myth-ravens",
-      "gwr-od-work-end",
       "gwr-od-myth-ragnarok",
+      "gwr-od-cmp-fate",
+      "gwr-od-cmp-eye",
       "gwr-od-work-freya",
-      "gwr-od-myth-frigg"
+      "gwr-od-myth-frigg",
+      "gwr-od-cmp-freya"
     ]
   },
   "nameOrigin": {

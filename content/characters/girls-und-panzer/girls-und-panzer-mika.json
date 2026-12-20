@@ -5,17 +5,27 @@
   "reading": "みか",
   "alternativeNames": [],
   "workId": "girls-und-panzer",
+  "hook": {
+    "text": "戦車の中でもカンテレを弾き、哲学的な言葉で相手を煙に巻く継続高校の隊長ミカ。その手にある楽器には、フィンランドの叙事詩『カレワラ』の物語が宿っている。老賢者ワイナミョイネンが巨大なカワカマスの顎の骨から作り、奏でれば森の獣も空の鳥も聴き入った、最初のカンテレだ。",
+    "claimIds": [
+      "gup-mika-work",
+      "gup-mika-work-kantele",
+      "gup-mika-myth-kantele",
+      "gup-mika-myth-play"
+    ]
+  },
   "description": {
     "text": "フィンランド系の学校・継続高校の戦車道チームの隊長で、BT-42の車長。チューリップハットをかぶり、哲学的な話し方をする、つかみどころのない人物。",
     "claimIds": ["gup-mika-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ミカは、『カレワラ』に登場する楽器カンテレを設定・世界観のモチーフとして取り入れた作品独自のキャラクター。",
+    "text": "神話の人物の名をもつキャラクターではないが、手にするカンテレが『カレワラ』とつながる。原典ではワイナミョイネンが作り出し、その音色で獣や鳥を魅了した楽器であり、つねにカンテレを奏で、言葉で人を煙に巻くミカの姿は、音楽で人を魅了する「歌い手」ワイナミョイネンと重ねて楽しむことができる。",
     "claimIds": [
       "gup-mika-work-kantele",
       "gup-mika-myth-kantele",
-      "gup-mika-myth-play"
+      "gup-mika-myth-play",
+      "gup-mika-cmp"
     ]
   },
   "motifs": [

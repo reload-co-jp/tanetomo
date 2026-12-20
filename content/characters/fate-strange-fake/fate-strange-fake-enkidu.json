@@ -5,19 +5,30 @@
   "reading": "えるきどぅ",
   "alternativeNames": ["ランサー"],
   "workId": "fate-strange-fake",
+  "hook": {
+    "text": "男とも女とも取れる柔和な風貌で、獣の言葉を解する英雄王の友、エルキドゥ。『ギルガメシュ叙事詩』でも、エンキドゥは獣とともに草を食み、水場で水を飲む野人として生まれた。そして一人の女との出会いで獣に去られ、代わりに知恵を得る。作品はこの場面をほぼそのまま受け継ぎながら、ある一点だけを変えている。",
+    "claimIds": [
+      "fsf-en-work",
+      "fsf-en-myth-beasts",
+      "fsf-en-myth-woman",
+      "fsf-en-cmp-beasts"
+    ]
+  },
   "description": {
     "text": "偽りの聖杯戦争で銀狼の合成獣に召喚された槍兵（ランサー）のサーヴァント。男とも女とも取れる柔和な風貌で、獣の言葉を理解する。英雄王ギルガメッシュの唯一無二の友。",
     "claimIds": ["fsf-en-work"]
   },
   "relation": {
     "type": "same",
-    "text": "エルキドゥは、メソポタミア神話のエンキドゥ本人として登場する。作品に取り入れられているのは、設定・世界観「神々が造った者」、能力「獣とともに」、エピソード「シャムハトとの出会い」、エピソード「ギルガメシュとの決闘」。",
+    "text": "『ギルガメシュ叙事詩』のエンキドゥ本人として登場する。ギルガメシュと張り合う者として神々に造られたこと、聖娼との出会いで力と引き換えに知恵を得たこと、決闘の末にギルガメシュの友になったことは、原典をほぼそのまま踏まえている。作品は神々の意図を「神造兵器」と言い換え、原典で失われたはずの獣とのつながりを残している点が特徴である。",
     "claimIds": [
       "fsf-en-work",
       "fsf-en-myth-creation",
-      "fsf-en-myth-beasts",
+      "fsf-en-cmp-weapon",
       "fsf-en-myth-woman",
-      "fsf-en-myth-wrestle"
+      "fsf-en-myth-beasts",
+      "fsf-en-myth-wrestle",
+      "fsf-en-cmp-beasts"
     ]
   },
   "nameOrigin": {

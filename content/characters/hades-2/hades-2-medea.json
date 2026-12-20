@@ -5,14 +5,18 @@
   "reading": "めでぃあ",
   "alternativeNames": [],
   "workId": "hades-2",
+  "hook": {
+    "text": "呪いの魔術を授ける地上の魔女メディア。神話の彼女も筋金入りの魔女だ。英雄イアソンに一日のあいだ火にも鉄にも傷つかなくなる薬を与え、金羊毛を守る竜を薬で眠らせた。魔女修行中のメリノエにとって、これ以上の先輩はいない。",
+    "claimIds": ["h2-medea-work", "h2-medea-myth-drug", "h2-medea-cmp"]
+  },
   "description": {
     "text": "地上のエピュラで出会う魔女。メリノエを助け、敵に呪いをかける力を授ける。",
     "claimIds": ["h2-medea-work"]
   },
   "relation": {
     "type": "same",
-    "text": "メディアは、ギリシャ神話のメディア本人として登場する。作品に取り入れられているのは、能力「薬と魔術」。",
-    "claimIds": ["h2-medea-work", "h2-medea-myth-drug"]
+    "text": "ギリシャ神話のコルキスの王女メディア本人として登場する。薬と魔術にたけた原典の魔女の姿を受け継ぎ、作品では魔女の修行をするメリノエの協力者として、呪いの力を授ける。",
+    "claimIds": ["h2-medea-work", "h2-medea-myth-drug", "h2-medea-cmp"]
   },
   "motifs": [
     {

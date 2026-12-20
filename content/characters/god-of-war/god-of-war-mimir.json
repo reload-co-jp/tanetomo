@@ -5,14 +5,23 @@
   "reading": "みーみる",
   "alternativeNames": [],
   "workId": "god-of-war-2018",
+  "hook": {
+    "text": "自分の首を切り落とせ。そう頼んで、首だけの姿でクレイトス親子の旅に加わる「知の巨人」ミーミル。突拍子もない設定だが、北欧神話の詩「巫女の予言」には、ラグナロクを前にオーディンが「ミームの首」に耳を傾ける場面がうたわれている。首だけで知恵を語るミーミルは、原典にいるのだ。",
+    "claimIds": ["gow-mimir-work", "gow-mimir-myth-head", "gow-mimir-cmp"]
+  },
   "description": {
     "text": "かつてオーディンの助言者で、自らを「知の巨人」と呼ぶ。オーディンを裏切った疑いで罰を受けていたが、クレイトスに自らの首を切り落とさせ、首だけの姿で蘇生して旅に同行する。",
     "claimIds": ["gow-mimir-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ミーミルは、北欧神話のミーミル本人として登場する。作品に取り入れられているのは、設定・世界観「ミーミルの首」。",
-    "claimIds": ["gow-mimir-work", "gow-mimir-myth-well", "gow-mimir-myth-head"]
+    "text": "北欧神話のミーミル本人として登場する。世界樹の根元の知恵の泉の番人という原典の姿を、「知の巨人」を名乗る助言者として受け継ぎ、首だけになって知恵を語る姿は、オーディンが「ミームの首」に助言を求めるという原典の描写に由来する。作品では、首の相手がオーディンからクレイトス親子に替わっている。",
+    "claimIds": [
+      "gow-mimir-work",
+      "gow-mimir-myth-well",
+      "gow-mimir-myth-head",
+      "gow-mimir-cmp"
+    ]
   },
   "motifs": [
     {

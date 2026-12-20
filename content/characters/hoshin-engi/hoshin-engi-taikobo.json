@@ -5,18 +5,32 @@
   "reading": "たいこうぼう",
   "alternativeNames": ["呂望", "伏羲"],
   "workId": "hoshin-engi",
+  "hook": {
+    "text": "釣りをしながら主君に見いだされた老賢者、太公望。藤崎竜の『封神演義』では、彼はうつけ者を装った卑怯上等の策士として描かれる。そして物語の終盤、彼の正体が明かされる。中国神話で八卦を作ったとされる太古の帝王、伏羲だ。時代も性格もまるで違う二人が、作品の中で一つになる。",
+    "claimIds": [
+      "hs-tk-myth-shiji",
+      "hs-tk-work",
+      "hs-tk-work-fuxi",
+      "hs-tk-myth-fuxi",
+      "hs-tk-cmp-fuxi"
+    ]
+  },
   "description": {
     "text": "本作の主人公。元始天尊の直弟子で、周の軍師。うつけ者を装っているが崑崙一の頭脳をもつ策士で、風を操る宝貝「打神鞭」を武器とする。",
     "claimIds": ["hs-tk-work"]
   },
   "relation": {
     "type": "same",
-    "text": "太公望は、中国神話の太公望本人として登場する。作品に取り入れられているのは、名前「太公望呂尚」、設定・世界観「伏羲」。",
+    "text": "周の軍師・太公望呂尚本人として登場する。主君に見いだされる知略の人という原典の姿を、兵法の祖とされた伝承とあわせ、卑怯な手も使う策士としてギャグを交えて誇張している。さらに、原典では時代も性格もまったく別の存在である伏羲を主人公の正体に据え、殷周革命の物語を中国神話の始まりにまで結びつけている。",
     "claimIds": [
+      "hs-tk-work",
       "hs-tk-work-origin",
       "hs-tk-myth-shiji",
+      "hs-tk-myth-strategy",
+      "hs-tk-cmp-strategy",
       "hs-tk-work-fuxi",
-      "hs-tk-myth-fuxi"
+      "hs-tk-myth-fuxi",
+      "hs-tk-cmp-fuxi"
     ]
   },
   "motifs": [

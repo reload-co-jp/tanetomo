@@ -5,18 +5,23 @@
   "reading": "ばるどる",
   "alternativeNames": ["見知らぬ男"],
   "workId": "god-of-war-2018",
+  "hook": {
+    "text": "どんな攻撃も通じない、不死身の男バルドル。だが彼はその体を呪い、母を憎んでいる。母の魔法の代償に、痛みも快さも何ひとつ感じられなくなったからだ。北欧神話でも、母は息子を守るために万物に誓いを立てさせた。ただ一つ、ヤドリギを除いて。",
+    "claimIds": ["gow-baldur-work", "gow-baldur-myth-oath", "gow-baldur-cmp"]
+  },
   "description": {
     "text": "物語の序盤にクレイトスの家を訪れる「見知らぬ男」で、オーディンの息子。母フレイヤの魔法によってどんな攻撃にも傷つかない体を得たが、その代償に痛みも快さも何ひとつ感じられなくなり、母を憎んでいる。",
     "claimIds": ["gow-baldur-work"]
   },
   "relation": {
     "type": "same",
-    "text": "バルドルは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、能力「傷つかない体」、エピソード「ヤドリギ」。",
+    "text": "北欧神話のバルドル本人として登場する。母の力で何ものにも傷つかない体になり、ヤドリギによってその守りが破られるという原典の筋を受け継いでいる。作品は、母が息子を守るために万物に誓わせた原典の「母の守り」を、息子から感覚を奪う呪いとして描き、母子の対立の原因にしている。",
     "claimIds": [
       "gow-baldur-work",
       "gow-baldur-myth-oath",
       "gow-baldur-work-mistletoe",
-      "gow-baldur-myth-death"
+      "gow-baldur-myth-death",
+      "gow-baldur-cmp"
     ]
   },
   "motifs": [

@@ -5,14 +5,28 @@
   "reading": "ほしのてつろう",
   "alternativeNames": ["鉄郎"],
   "workId": "galaxy-express-999",
+  "hook": {
+    "text": "少年が謎めいた同行者とともに、銀河を走る列車で旅をする。『銀河鉄道999』のこの骨組みには、はっきりとした元ネタがある。『銀河鉄道の夜』だ。ジョバンニとカムパネルラが「ほんとうのさいわい」を問いながら旅したように、鉄郎もまた、生きることの意味を問いながら終着駅を目指す。",
+    "claimIds": [
+      "ge-tetsuro-work",
+      "ge-tetsuro-myth",
+      "ge-tetsuro-work-origin",
+      "ge-tetsuro-cmp"
+    ]
+  },
   "description": {
     "text": "主人公の少年。機械の体をただでくれるというアンドロメダの星を目指し、謎の美女メーテルとともに宇宙を走る列車999号に乗って旅をする。",
     "claimIds": ["ge-tetsuro-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "星野鉄郎は、『銀河鉄道の夜』の銀河を走る鉄道を設定・世界観のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「旅の連れとの別れ」も取り入れられている。",
-    "claimIds": ["ge-tetsuro-work", "ge-tetsuro-work-origin", "ge-tetsuro-myth"]
+    "text": "『銀河鉄道の夜』の銀河を走る鉄道の旅をモチーフにした人物。少年が謎めいた同行者と銀河の鉄道で旅をし、生きることの意味を問うという骨格を受け継いでいる。作品は、鉄道の細部を日本の国鉄に、旅の目的を「機械の体」を得ることに置き換えている。",
+    "claimIds": [
+      "ge-tetsuro-work",
+      "ge-tetsuro-work-origin",
+      "ge-tetsuro-myth",
+      "ge-tetsuro-cmp"
+    ]
   },
   "motifs": [
     {
