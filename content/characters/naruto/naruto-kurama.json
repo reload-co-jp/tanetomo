@@ -5,17 +5,27 @@
   "reading": "くらま",
   "alternativeNames": ["九尾", "九尾の妖狐"],
   "workId": "naruto",
+  "hook": {
+    "text": "狐のような姿で九本の尾をもち、赤子のような声で鳴いて、人を食う。中国の古典『山海経』は、九尾の狐をそう記した。『封神演義』では、千年を生きた狐が妲己の体を借りて王を惑わし、国を傾ける。恐るべき妖狐の系譜に連なる九喇嘛は、やがてナルトと心を通わせる相棒になる。",
+    "claimIds": [
+      "naruto-kurama-myth-shanhaijing",
+      "naruto-kurama-myth-daji",
+      "naruto-kurama-work",
+      "naruto-kurama-cmp"
+    ]
+  },
   "description": {
     "text": "尾獣の一体「九尾の妖狐」。強大なチャクラをもつ巨大な狐で、うずまきナルトの体内に封印されている。当初は人間を憎んでいたが、のちにナルトと心を通わせる。",
     "claimIds": ["naruto-kurama-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "九喇嘛は、九尾の狐を外見のモチーフとして取り入れた作品独自のキャラクター。ほかに、立場・役割「人に災いをもたらす妖狐」も取り入れられている。",
+    "text": "中国の古典に語られる九尾の狐をモチーフにしている。『山海経』は、青丘の山に狐のような姿で九本の尾をもち、人を食う獣がいると記し、『封神演義』では千年狐狸が妲己の体を借りて紂王を惑わした。作品の九喇嘛も九本の尾をもつ巨大な狐で、里を襲った災厄として恐れられた存在であり、人に災いをもたらす妖狐という原典のイメージを受け継いでいる。一方、作品は人々に恐れられた妖狐を、ナルトの体内に封印され、やがて主人公と心を通わせる相棒へと描き変えている。尾獣という設定は作品独自のものである。",
     "claimIds": [
-      "naruto-kurama-work",
       "naruto-kurama-myth-shanhaijing",
-      "naruto-kurama-myth-daji"
+      "naruto-kurama-myth-daji",
+      "naruto-kurama-work",
+      "naruto-kurama-cmp"
     ]
   },
   "motifs": [

@@ -5,14 +5,23 @@
   "reading": "るぱんさんせい",
   "alternativeNames": ["アルセーヌ・ルパン三世"],
   "workId": "lupin-iii",
+  "hook": {
+    "text": "祖父は、偽名で客船に乗りこみ、乗客にまぎれて正体を隠した伝説の怪盗アルセーヌ・ルパン。その孫を名乗る男が、変装と大胆な盗みで世界中のお宝を狙う。ただし、紳士的だった祖父とは少し毛色が違う。より軽妙で、ハードボイルドな相棒たちと組む泥棒。それがルパン三世だ。",
+    "claimIds": ["lupin-myth-arrest", "lupin-work", "lupin-cmp"]
+  },
   "description": {
     "text": "主人公の大泥棒。フランスの怪盗アルセーヌ・ルパンの孫とされ、変装と大胆な盗みで世界中のお宝を狙う。",
     "claimIds": ["lupin-work"]
   },
   "relation": {
     "type": "reincarnation",
-    "text": "ルパン三世は、『アルセーヌ・ルパン』のアルセーヌ・ルパンの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、名前「アルセーヌ・ルパン」、能力「変装の名人」。",
-    "claimIds": ["lupin-work", "lupin-myth-arrest", "lupin-myth-cagliostro"]
+    "text": "モーリス・ルブランの怪盗アルセーヌ・ルパンの孫という設定のキャラクターである。偽名や変装で正体を隠すという原典のルパンの特徴を受け継ぎ、ルパン三世も変装を得意とする。一方、原典のルパンが紳士的な怪盗として描かれるのに対し、ルパン三世はより軽妙で、ハードボイルドな相棒たちと組む泥棒として描き変えられている。",
+    "claimIds": [
+      "lupin-work",
+      "lupin-myth-arrest",
+      "lupin-myth-cagliostro",
+      "lupin-cmp"
+    ]
   },
   "motifs": [
     {

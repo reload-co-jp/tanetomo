@@ -5,20 +5,32 @@
   "reading": "うちはいたち",
   "alternativeNames": [],
   "workId": "naruto",
+  "hook": {
+    "text": "イザナギが禊で左の目を洗うと天照大御神が、右の目を洗うと月読命が生まれた。同じ禊から生まれた須佐之男命とあわせて『古事記』の三貴子と呼ばれる。うちはイタチの三つの術「月読」「天照」「須佐能乎」は、この三柱の神の名にそろって対応している。しかも、彼が十拳剣で封じた相手は「大蛇丸」だった。",
+    "claimIds": [
+      "n-itachi-myth-three",
+      "n-itachi-myth-tsukuyomi",
+      "n-itachi-cmp-three",
+      "n-itachi-work-totsuka",
+      "n-itachi-cmp-orochi"
+    ]
+  },
   "description": {
     "text": "木ノ葉隠れの抜け忍で、うちはサスケの兄。一族を滅ぼして里を抜け「暁」に加わったが、それは里とサスケを守るための任務だった。万華鏡写輪眼の開眼者で、作中最強クラスの忍の一人。",
     "claimIds": ["n-itachi-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "うちはイタチは、月読命（ツクヨミ）を能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「天照大御神」、武器・道具「須佐之男命と十拳剣」も取り入れられている。",
+    "text": "人物そのものは作品独自の忍だが、術の名に日本神話の神々のモチーフが使われている。「月読」「天照」「須佐能乎」という三つの術の名は、『古事記』でイザナギの禊から生まれた三貴子、月読命・天照大御神・須佐之男命にそろって対応する。また、須佐能乎に備わる霊剣・十拳剣で大蛇丸を封じる場面は、須佐之男命が十拳剣でヤマタノオロチを斬った神話と重なる。ただし原典の十拳剣は特定の一振りの名ではなく、「拳十個分の長さの剣」を指す一般的な呼び方である。一族を滅ぼして里を抜けたのは里とサスケを守るための任務だった、という人物の物語は作品独自のものである。",
     "claimIds": [
-      "n-itachi-work-tsukuyomi",
+      "n-itachi-work",
       "n-itachi-myth-tsukuyomi",
-      "n-itachi-work-amaterasu",
       "n-itachi-myth-three",
+      "n-itachi-cmp-three",
       "n-itachi-work-totsuka",
-      "n-itachi-myth-orochi"
+      "n-itachi-myth-orochi",
+      "n-itachi-myth-kagutsuchi",
+      "n-itachi-cmp-orochi"
     ]
   },
   "motifs": [

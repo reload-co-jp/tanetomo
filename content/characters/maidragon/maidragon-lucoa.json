@@ -5,18 +5,33 @@
   "reading": "けつぁるこあとる（るこあ）",
   "alternativeNames": ["ルコア", "エヘカトル"],
   "workId": "maidragon",
+  "hook": {
+    "text": "山も水平線もまたいでなお伸びる、途方もなく長い「羽毛ある蛇」。温和で心優しいルコアの正体は、神ケツァルコアトルだ。伝承の神は、老人に化けた魔術師に酒を飲まされ、国を去った。作中の彼女も「神の座を追われた元神」。ちなみに、お酒は強いらしい。",
+    "claimIds": [
+      "md-lucoa-work-form",
+      "md-lucoa-myth-wind",
+      "md-lucoa-myth-fall",
+      "md-lucoa-work-past",
+      "md-lucoa-work-sake",
+      "md-lucoa-cmp-sake"
+    ]
+  },
   "description": {
     "text": "異世界のドラゴンで、愛称はルコア。カテゴリとしては「元神」にあたり、トールの古くからの友人。温和で心優しく、ドラゴン同士の勢力争いには関わらない「傍観勢」に属する。",
     "claimIds": ["md-lucoa-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ケツァルコアトル（ルコア）は、アステカ神話のケツァルコアトル本人として登場する。作品に取り入れられているのは、外見「羽毛ある蛇」、立場・役割「神の座を追われた文化神」。",
+    "text": "神ケツァルコアトル本人がドラゴンとして登場する。ケツァルコアトルは「羽毛ある蛇」を意味する名の神で、作品のドラゴンとしての姿も名前の意味どおりの羽毛ある蛇である。サアグンの記録では、トゥーラで崇められていたケツァルコアトルは老人に化けた魔術師に酒を飲まされて酔い、国を去った。「神の座を追われた元神」という作品の設定はこの伝承と重なり、作中で示唆される妹との過去も、酔ったケツァルコアトルが姉妹と一夜を過ごしたという別の伝承を踏まえたものと考えられる。一方、酒で失敗した原典の神に対し、作品のルコアは「お酒は強い」とされている。トールの古くからの友人で、ドラゴンの勢力争いに関わらない「傍観勢」という立ち位置は作品独自のものである。",
     "claimIds": [
-      "md-lucoa-work-form",
       "md-lucoa-myth-wind",
+      "md-lucoa-work-form",
+      "md-lucoa-myth-fall",
       "md-lucoa-work-past",
-      "md-lucoa-myth-fall"
+      "md-lucoa-cmp-fall",
+      "md-lucoa-work-sake",
+      "md-lucoa-cmp-sake",
+      "md-lucoa-work"
     ]
   },
   "nameOrigin": {

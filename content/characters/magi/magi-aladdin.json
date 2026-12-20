@@ -5,14 +5,18 @@
   "reading": "あらじん",
   "alternativeNames": [],
   "workId": "magi",
+  "hook": {
+    "text": "ランプをこすると現れて、願いを叶えるジン。アラジンの物語を、ジンの側から描き直したら？『マギ』のアラジンは、ランプではなく笛を持ち、その中に巨大なジン「ウーゴくん」が宿っている。そして二人は、主人と僕ではなく、友だちなのだ。",
+    "claimIds": ["magi-aladdin-myth", "magi-aladdin-work", "magi-aladdin-cmp"]
+  },
   "description": {
     "text": "主人公。巨大なジン「ウーゴくん」が宿る笛を持つ少年で、創世の魔法使い「マギ」の一人。",
     "claimIds": ["magi-aladdin-work"]
   },
   "relation": {
     "type": "model",
-    "text": "アラジンは、『千夜一夜物語』のアラジンをモデルにした作品独自のキャラクターで、おもに武器・道具の面で元ネタを踏まえている。",
-    "claimIds": ["magi-aladdin-work", "magi-aladdin-myth"]
+    "text": "名前と「ジンを従える少年」という骨格を、アラジンの物語から借りている。原作のアラジンは地下の洞窟から持ち出したランプをこすると現れるジンの力で、富と姫を手に入れる。作品では、ジンはランプではなく笛に宿り、原作のアラジンがジンに願いを命じる主人であるのに対して、アラジンとウーゴくんは友人のような関係として描き変えられている。創世の魔法使い「マギ」の一人という設定は作品独自のものである。",
+    "claimIds": ["magi-aladdin-myth", "magi-aladdin-work", "magi-aladdin-cmp"]
   },
   "nameOrigin": {
     "text": "「アラジンと魔法のランプ」の主人公アラジンにちなむ。",

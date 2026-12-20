@@ -5,14 +5,26 @@
   "reading": "もるじあな",
   "alternativeNames": [],
   "workId": "magi",
+  "hook": {
+    "text": "アリババの物語で、本当のヒーローは誰か。壺に隠れた盗賊たちと首領を倒し、主人の命を救った女奴隷、モルジアナだ。『マギ』は、この関係をひっくり返した。奴隷だったモルジアナを救うのはアリババ。救われた彼女は、アリババの眷族として戦う。",
+    "claimIds": [
+      "magi-morgiana-myth",
+      "magi-morgiana-work",
+      "magi-morgiana-cmp"
+    ]
+  },
   "description": {
     "text": "ヒロイン。狩猟民族ファナリスの出身で、元は奴隷だったがアリババに救われ、彼の眷族となる。",
     "claimIds": ["magi-morgiana-work"]
   },
   "relation": {
     "type": "model",
-    "text": "モルジアナは、『千夜一夜物語』のモルジアナをモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。",
-    "claimIds": ["magi-morgiana-work", "magi-morgiana-myth"]
+    "text": "名前と「奴隷の身分」を、アリババの物語に登場する女奴隷モルジアナから借りている。原作のモルジアナはアリババの家の女奴隷で、壺に隠れた盗賊たちと首領を倒して主人の命を救い、その功績で自由の身となる。作品ではアリババが奴隷のモルジアナを救い、彼女がアリババに仕えて戦うという形で、二人の関係が逆向きに組み替えられている。狩猟民族ファナリスの出身という設定は作品独自のものである。",
+    "claimIds": [
+      "magi-morgiana-myth",
+      "magi-morgiana-work",
+      "magi-morgiana-cmp"
+    ]
   },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」に登場する女奴隷モルジアナにちなむ。",

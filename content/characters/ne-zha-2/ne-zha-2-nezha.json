@@ -5,22 +5,33 @@
   "reading": "なた",
   "alternativeNames": ["ナタ"],
   "workId": "ne-zha-2",
+  "hook": {
+    "text": "竜王の息子を打ち殺し、筋を抜き取る。父に責められれば、骨肉を父母に返して死ぬ。『封神演義』の哪吒は、とんでもなく荒々しい少年神だ。そこから蓮の花でよみがえるという筋を、この映画も受け継いでいる。ただし、殺したはずの竜王の息子・敖丙は、ここでは無二の親友になっている。",
+    "claimIds": [
+      "nz2-nezha-myth-aobing",
+      "nz2-nezha-myth-lotus",
+      "nz2-nezha-work-lotus",
+      "nz2-nezha-work-friend",
+      "nz2-nezha-cmp-friend"
+    ]
+  },
   "description": {
     "text": "主人公。陳塘関の総兵・李靖の息子で、天地の気を凝縮した秘宝「混元珠」の片割れ「魔丸」の転生体。魔王になる宿命を背負い、前作の最後で天の雷に打たれて肉体を失ったが、師の太乙真人に魂を守られた。",
     "claimIds": ["nz2-nezha-work", "nz2-nezha-work-lotus"]
   },
   "relation": {
     "type": "same",
-    "text": "哪吒は、中国神話の哪吒本人として登場する。作品に取り入れられているのは、設定・世界観「霊珠の化身」、エピソード「蓮の化身として再生」、立場・役割「竜王の子・敖丙との関係」。",
+    "text": "『封神演義』の哪吒本人として描かれる。原典の哪吒は霊珠子の化身として生まれ、敖丙を殺した責めを負って骨肉を父母に返して死に、太乙真人によって蓮花の化身としてよみがえる。作品も太乙真人が秘宝「七色宝蓮」の力で肉体を再構築するという形で、蓮による再生と太乙真人の役割を受け継いでいる。一方、混元珠が魔丸と霊珠に分かれ、哪吒が魔丸の転生体とされる設定は作品独自のもので、原典には登場しない。また、原典で哪吒が殺してしまう敖丙をもう一人の主人公で無二の親友として描き、原典では関係がよくない両親との間に深い家族愛を描いている点も、作品の大きな改変である。",
     "claimIds": [
-      "nz2-nezha-work",
-      "nz2-nezha-work-pearl",
       "nz2-nezha-myth-birth",
-      "nz2-nezha-work-lotus",
       "nz2-nezha-myth-lotus",
+      "nz2-nezha-work-lotus",
+      "nz2-nezha-work-pearl",
+      "nz2-nezha-work",
+      "nz2-nezha-myth-aobing",
       "nz2-nezha-work-friend",
-      "nz2-nezha-work-share",
-      "nz2-nezha-myth-aobing"
+      "nz2-nezha-cmp-friend",
+      "nz2-nezha-work-family"
     ]
   },
   "nameOrigin": {

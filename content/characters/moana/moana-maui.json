@@ -5,22 +5,38 @@
   "reading": "まうい",
   "alternativeNames": [],
   "workId": "moana",
+  "hook": {
+    "text": "海から島を釣り上げた。太陽を縄で捕まえ、昼を長くした。火の女神から火を奪い、人間に与えた。全身のタトゥーに刻まれたマウイの自慢話は、ディズニーの創作ではない。どれもマオリの伝承に語られる、トリックスターの半神の「本当の」武勇伝なのだ。",
+    "claimIds": [
+      "mo-maui-work-deeds",
+      "mo-maui-myth-fish",
+      "mo-maui-myth-sun",
+      "mo-maui-myth-fire",
+      "mo-maui-cmp-deeds",
+      "mo-maui-cmp-trickster"
+    ]
+  },
   "description": {
     "text": "風と海を司る半神。神に与えられた釣り針でどんな生き物にも姿を変えられる。かつては人間のために偉業を重ねた英雄だったが、女神テ・フィティの「心」を盗んだことで釣り針を失い、千年のあいだ島に閉じ込められていた。",
     "claimIds": ["mo-maui-work"]
   },
   "relation": {
     "type": "same",
-    "text": "マウイは、ポリネシア神話のマウイ本人として登場する。作品に取り入れられているのは、エピソード「島を釣り上げた英雄」、武器・道具「魔法の釣り針」、能力「鳥への変身」。",
+    "text": "マオリの伝承に語られる半神マウイ本人として登場する。作品のマウイが自慢する、島を引き揚げ、昼を長くし、火を人間に与えたという偉業は、マオリの伝承で魔法の釣り針で陸地を釣り上げ、太陽を罠で捕らえて歩みを遅らせ、火の女神マフイカから火を手に入れたマウイの物語と重なる。魔法の釣り針や鳥への変身も伝承から受け継いだ要素である。いたずら好きのトリックスターという伝承のマウイ像は、作品では自信家で調子のよい性格として明るく描き直されている。女神テ・フィティの「心」を盗んで千年閉じ込められていたという筋は作品独自のもので、死を滅ぼそうとして命を落とした伝承のマウイと、人間のために「心」を盗んだという動機が響き合う。",
     "claimIds": [
       "mo-maui-work-deeds",
       "mo-maui-myth-fish",
       "mo-maui-myth-sun",
       "mo-maui-myth-fire",
-      "mo-maui-work",
+      "mo-maui-cmp-deeds",
       "mo-maui-myth-hook",
+      "mo-maui-myth-birds",
       "mo-maui-work-hawk",
-      "mo-maui-myth-birds"
+      "mo-maui-cmp-trickster",
+      "mo-maui-work",
+      "mo-maui-myth-death",
+      "mo-maui-work-heart",
+      "mo-maui-cmp-death"
     ]
   },
   "nameOrigin": {
