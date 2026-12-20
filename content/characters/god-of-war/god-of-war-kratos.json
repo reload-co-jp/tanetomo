@@ -9,6 +9,11 @@
     "text": "ギリシャの神々への復讐を果たしたのち、北欧の地へ流れ着いた戦士。妻フェイを亡くし、その遺言を果たすため息子アトレウスと旅に出る。寡黙で苛烈な戦士として描かれる。",
     "claimIds": ["gow-kratos-work"]
   },
+  "relation": {
+    "type": "namesake",
+    "text": "クレイトスは、クラトス（力）の名前を借りた作品独自のキャラクター。",
+    "claimIds": ["gow-kratos-work", "gow-kratos-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,16 @@
     "text": "劇中劇として描かれる神代の英雄。天照大神の弟で、乱暴を重ねて天岩戸の騒動を引き起こす。のちに八岐大蛇を退治する。主演の三船敏郎が、主人公の日本武尊と二役で演じた。",
     "claimIds": ["nt59-su-work", "nt59-su-work-orochi"]
   },
+  "relation": {
+    "type": "same",
+    "text": "須佐之男命は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、エピソード「八岐大蛇退治」、エピソード「天岩戸のきっかけ」。",
+    "claimIds": [
+      "nt59-su-work-orochi",
+      "nt59-su-myth-orochi",
+      "nt59-su-work",
+      "nt59-su-myth-weep"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

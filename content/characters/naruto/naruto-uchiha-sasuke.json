@@ -9,6 +9,19 @@
     "text": "うずまきナルトの親友でありライバル。写輪眼をもつうちは一族の末裔で、兄イタチへの復讐を誓い、第二部では里を抜けた抜け忍となる。",
     "claimIds": ["n-sasuke-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "うちはサスケは、天照大御神を能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「カグツチ（火の神）」、能力「須佐之男命」、武器・道具「草薙剣」も取り入れられている。",
+    "claimIds": [
+      "n-sasuke-work-eyes",
+      "n-sasuke-myth-left",
+      "n-sasuke-myth-kagutsuchi",
+      "n-sasuke-work-susanoo",
+      "n-sasuke-myth-orochi",
+      "n-sasuke-work-kusanagi",
+      "n-sasuke-myth-yamatotakeru"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

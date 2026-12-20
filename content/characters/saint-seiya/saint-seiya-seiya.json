@@ -9,6 +9,16 @@
     "text": "『聖闘士星矢』の主人公。女神アテナを守る聖闘士（セイント）の一人。",
     "claimIds": ["ss-seiya-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "星矢は、ペガサス（天馬）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "ss-seiya-work-pegasus",
+      "ss-seiya-myth-birth",
+      "ss-seiya-myth-bellerophon",
+      "ss-seiya-myth-zeus"
+    ]
+  },
   "motifs": [
     {
       "aspect": "title",

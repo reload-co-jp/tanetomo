@@ -9,6 +9,16 @@
     "text": "本作の主人公。カルディアの実力者ヒエロニュモスの養子として育つが、スキタイ人の拾い子という出自が暴露されて奴隷に落ちる。のちにフィリッポス2世に見いだされ、マケドニアの書記官となる。",
     "claimIds": ["hs-eumenes-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "エウメネスは、史書に伝わるカルディアのエウメネス本人として登場する。作品に取り入れられているのは、エピソード「カルディアのエウメネス（史実）」、立場・役割「書記官」。",
+    "claimIds": [
+      "hs-eumenes-work",
+      "hs-eumenes-philip",
+      "hs-eumenes-myth-origin",
+      "hs-eumenes-myth-secretary"
+    ]
+  },
   "originNoun": "史書",
   "motifs": [
     {

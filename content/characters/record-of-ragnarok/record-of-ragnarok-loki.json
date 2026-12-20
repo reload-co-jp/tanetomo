@@ -9,6 +9,11 @@
     "text": "北欧神話の狡知の神で、変身能力をもつ。飄々とした少年のような風貌で、変身や言動でほかの神々をからかう。第11回戦でシモ・ヘイヘと戦い、消滅した。",
     "claimIds": ["ror-loki-work", "ror-loki-work-round"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ロキは、北欧神話のロキ本人として登場する。作品に取り入れられているのは、性格「狡知の神」、能力「変身」。",
+    "claimIds": ["ror-loki-work", "ror-loki-myth-loki", "ror-loki-myth-salmon"]
+  },
   "nameOrigin": {
     "text": "名前は北欧神話の神ロキそのもの。",
     "claimIds": ["ror-loki-work", "ror-loki-myth-loki"]

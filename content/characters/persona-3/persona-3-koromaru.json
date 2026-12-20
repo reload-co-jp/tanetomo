@@ -9,6 +9,11 @@
     "text": "人の言葉を理解するアルビノの柴犬。飼い主の神主を事故で亡くしたのち、神社に現れたシャドウとの戦いでペルソナ能力に目覚め、学生寮で飼われることになる。",
     "claimIds": ["p3-koro-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "コロマルは、ケルベロスを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p3-koro-work-persona", "p3-koro-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

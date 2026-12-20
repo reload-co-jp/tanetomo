@@ -9,6 +9,17 @@
     "text": "槍兵のサーヴァント。紅い魔槍を持ち、高い瞬発力と白兵戦の能力を備える。真名はケルト神話の大英雄クー・フーリン。死力を尽くした戦いを求めて召喚に応じた。",
     "claimIds": ["fsn-lancer-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ランサーは、ケルト神話のクー・フーリン本人として登場する。作品に取り入れられているのは、武器・道具「ゲイ・ボルグ」、設定・世界観「師スカアハ」。",
+    "claimIds": [
+      "fsn-lancer-work-gaebolg",
+      "fsn-lancer-myth-unique",
+      "fsn-lancer-myth-ferdiad",
+      "fsn-lancer-work-rune",
+      "fsn-lancer-myth-scathach"
+    ]
+  },
   "nameOrigin": {
     "text": "真名はアイルランドの英雄クー・フーリン。「クランの猛犬」を意味する名で、少年時代に鍛冶師クランの番犬を殺し、代わりに自分が番犬になると申し出たことに由来する。",
     "claimIds": ["fsn-lancer-work", "fsn-lancer-myth-name"]

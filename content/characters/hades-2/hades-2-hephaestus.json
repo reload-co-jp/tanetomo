@@ -9,6 +9,11 @@
     "text": "オリュンポスの神の一柱で、鍛冶の神。メリノエに爆発を起こす力を授ける。",
     "claimIds": ["h2-heph-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘパイストスは、ギリシャ神話のヘパイストス本人として登場する。作品に取り入れられているのは、立場・役割「鍛冶の神」。",
+    "claimIds": ["h2-heph-work", "h2-heph-myth-forge"]
+  },
   "motifs": [
     {
       "aspect": "role",

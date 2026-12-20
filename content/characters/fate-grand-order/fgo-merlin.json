@@ -9,6 +9,16 @@
     "text": "キャスターのサーヴァント。アーサー王を導いた宮廷魔術師で、「花の魔術師」を名乗る。夢魔と人間の混血で、冠位（グランド）の資格をもつ魔術師とされ、宝具「永久に閉ざされた理想郷（ガーデン・オブ・アヴァロン）」で味方を癒やす。",
     "claimIds": ["fgo-merlin-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "マーリンは、アーサー王伝説のマーリン本人として登場する。作品に取り入れられているのは、立場・役割「アーサー王の導き手」、エピソード「幽閉」。",
+    "claimIds": [
+      "fgo-merlin-work",
+      "fgo-merlin-myth-birth",
+      "fgo-merlin-work-tower",
+      "fgo-merlin-myth-nimue"
+    ]
+  },
   "motifs": [
     {
       "aspect": "role",

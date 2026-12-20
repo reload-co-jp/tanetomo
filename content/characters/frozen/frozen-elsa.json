@@ -9,6 +9,16 @@
     "text": "アレンデール王国の王女で、のちの女王。生まれつき雪や氷を生み出す魔法の力をもつ。幼いころ魔法で妹アナを傷つけてしまい、それ以来力を隠して孤独に暮らす。",
     "claimIds": ["frozen-elsa-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "エルサは、アンデルセンの『雪の女王』をモデルにした作品独自のキャラクターで、おもに能力の面で元ネタを踏まえている。ほかに、エピソード「凍った心を溶かす愛」も取り入れられている。",
+    "claimIds": [
+      "frozen-elsa-work-castle",
+      "frozen-elsa-myth-queen",
+      "frozen-elsa-work-love",
+      "frozen-elsa-myth-tears"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

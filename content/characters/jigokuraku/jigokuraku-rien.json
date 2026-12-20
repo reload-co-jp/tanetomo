@@ -9,6 +9,11 @@
     "text": "島の中心「蓬莱」に住む天仙たちの長。天仙は、かつて徐福が造り出した人造の仙人である。",
     "claimIds": ["jgr-rien-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "蓮は、『史記』の徐福と蓬莱の伝承をモデルにした作品独自のキャラクターで、おもに設定・世界観の面で元ネタを踏まえている。ほかに、立場・役割「不老不死の探求」も取り入れられている。",
+    "claimIds": ["jgr-rien-work", "jgr-rien-myth-xufu", "jgr-rien-work-premise"]
+  },
   "motifs": [
     {
       "aspect": "setting",

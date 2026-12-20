@@ -9,6 +9,11 @@
     "text": "一連の事件のきっかけを作った「すべての元凶」。ふだんはガソリンスタンドの店員の姿で正体を隠しており、主人公たちにテレビの中に入る力を与えた。",
     "claimIds": ["p4-izanami-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "イザナミは、イザナミ（伊耶那美命）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["p4-izanami-work-final", "p4-izanami-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

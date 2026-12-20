@@ -9,6 +9,11 @@
     "text": "ウェンズデイが集める古い神々のひとりで、スラヴの闇の神。光の神ベロボグの双子の兄弟とされる。ゾーリャ三姉妹とともに暮らしている。",
     "claimIds": ["amg-cz-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "チェルノボグは、スラヴ神話のチェルノボグ本人として登場する。作品に取り入れられているのは、名前「黒い神」。",
+    "claimIds": ["amg-cz-work", "amg-cz-myth-black"]
+  },
   "motifs": [
     {
       "aspect": "name",

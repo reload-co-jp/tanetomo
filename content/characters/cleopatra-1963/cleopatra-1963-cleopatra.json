@@ -9,6 +9,16 @@
     "text": "プトレマイオス朝エジプトの女王。弟プトレマイオス13世との王位争いで都を追われていたが、カエサルを説得して王位を取り戻す。カエサルの死後はアントニウスと結ばれ、ローマのオクタウィアヌスと対立する。",
     "claimIds": ["cl63-cl-work", "cl63-cl-work-antony"]
   },
+  "relation": {
+    "type": "same",
+    "text": "クレオパトラは、史実のクレオパトラ本人として登場する。作品に取り入れられているのは、エピソード「カエサルとの出会い」、エピソード「タルソスの御座船」。",
+    "claimIds": [
+      "cl63-cl-work",
+      "cl63-cl-myth-carpet",
+      "cl63-cl-work-antony",
+      "cl63-cl-myth-barge"
+    ]
+  },
   "nameOrigin": {
     "text": "プトレマイオス朝最後の女王クレオパトラ7世そのもの。",
     "claimIds": ["cl63-cl-work", "cl63-cl-myth-carpet"]

@@ -9,6 +9,16 @@
     "text": "潜水艦ノーチラス号の船長。文明社会から意図的に身を引き、海の恵みだけで暮らしている。かつて囚人として捕らわれ、ある国に妻と息子を拷問で殺された過去をもち、戦争のための軍需船を沈めていく。",
     "claimIds": ["tl54-nm-work", "tl54-nm-work-past"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ネモ船長は、『海底二万里』のネモ船長本人として登場する。作品に取り入れられているのは、設定・世界観「陸を捨てた船長」、エピソード「家族を奪われた過去」。",
+    "claimIds": [
+      "tl54-nm-work",
+      "tl54-nm-myth-nautilus",
+      "tl54-nm-work-past",
+      "tl54-nm-myth-dakkar"
+    ]
+  },
   "nameOrigin": {
     "text": "ジュール・ヴェルヌ『海底二万里』のネモ船長から。",
     "claimIds": ["tl54-nm-work", "tl54-nm-myth-nautilus"]

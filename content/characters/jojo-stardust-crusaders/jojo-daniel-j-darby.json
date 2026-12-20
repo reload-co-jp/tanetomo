@@ -9,6 +9,15 @@
     "text": "ギャンブル勝負に敗れた者の魂を奪うスタンド使い。生まれついてのギャンブラーを自称するイカサマの達人で、スタンド「オシリス神」を使う。",
     "claimIds": ["jj-darby-work", "jj-darby-work-nine"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ダニエル・J・ダービーは、オシリスを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "jj-darby-work-osiris",
+      "jj-darby-myth-osiris",
+      "jj-darby-myth-judge"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

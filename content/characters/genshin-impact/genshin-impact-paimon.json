@@ -10,6 +10,11 @@
     "text": "主人公の旅人とともにテイワットを旅する案内役・相棒。",
     "claimIds": ["gi-pm-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "パイモンは、ソロモン72柱の悪魔パイモンを名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["gi-pm-work", "gi-pm-myth"]
+  },
   "nameOrigin": {
     "text": "名前は、魔術書『ゴエティア』に記されたソロモン72柱の悪魔の一体と同じである。",
     "claimIds": ["gi-pm-myth", "gi-pm-cmp"]

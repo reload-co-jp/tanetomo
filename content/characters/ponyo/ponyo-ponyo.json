@@ -9,6 +9,16 @@
     "text": "海で暮らす魚の女の子。宗介と出会い、その血をなめたことで人間に近づく力を得る。人間になることを強く望み、宗介のもとへやってくる。",
     "claimIds": ["ponyo-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "ポニョは、アンデルセンの『人魚姫』をモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。ほかに、エピソード「泡になる運命」も取り入れられている。",
+    "claimIds": [
+      "ponyo-work",
+      "ponyo-myth-wish",
+      "ponyo-work-foam",
+      "ponyo-myth-foam"
+    ]
+  },
   "motifs": [
     {
       "aspect": "role",

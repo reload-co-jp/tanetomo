@@ -9,6 +9,16 @@
     "text": "陳塘関の将軍・李靖と殷夫人の息子。霊珠の生まれ変わりとなるはずが、申公豹の策略で魔丸の化身として生まれ、三年後に天雷で滅ぼされる運命を背負う。太乙真人のもとで修行し、竜王の息子・敖丙と友情を結ぶ。",
     "claimIds": ["nz19-nz-work", "nz19-nz-work-aobing"]
   },
+  "relation": {
+    "type": "same",
+    "text": "哪吒は、中国神話の哪吒本人として登場する。作品に取り入れられているのは、設定・世界観「霊珠子の化身」、エピソード「東海竜王の三太子・敖丙」。",
+    "claimIds": [
+      "nz19-nz-work",
+      "nz19-nz-myth-birth",
+      "nz19-nz-work-aobing",
+      "nz19-nz-myth-aobing"
+    ]
+  },
   "nameOrigin": {
     "text": "『封神演義』などに登場する少年神・哪吒から。",
     "claimIds": ["nz19-nz-work", "nz19-nz-myth-birth"]

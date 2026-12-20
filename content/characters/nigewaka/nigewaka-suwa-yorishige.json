@@ -10,6 +10,11 @@
     "text": "北条家に仕える信濃国諏訪の領主で、諏訪大社の神官。現人神として敬われ、未来が見えるとされる。鎌倉を逃れた時行を保護し、2年後に天を揺るがす英雄になると予言する。",
     "claimIds": ["nw-yorishige-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "諏訪頼重は、『太平記』の諏訪三河守本人として登場する。作品に取り入れられているのは、エピソード「諏訪三河守」。",
+    "claimIds": ["nw-yorishige-work", "nw-yorishige-rise", "nw-yorishige-end"]
+  },
   "motifs": [
     {
       "aspect": "episode",

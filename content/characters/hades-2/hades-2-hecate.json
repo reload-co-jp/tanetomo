@@ -9,6 +9,16 @@
     "text": "メリノエの師となる魔女の女神。クロノスが冥界を乗っ取ったとき、生まれたばかりのメリノエを連れてエレボスの十字路（クロスロード）へ逃れ、クロノスを倒せるよう育てあげる。",
     "claimIds": ["h2-he-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘカテは、ギリシャ神話のヘカテ本人として登場する。作品に取り入れられているのは、立場・役割「若者を育てる女神」、設定・世界観「大地・海・天にまたがる力」。",
+    "claimIds": [
+      "h2-he-work",
+      "h2-he-myth-nurse",
+      "h2-he-work-boss",
+      "h2-he-myth-honor"
+    ]
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の女神ヘカテがモデル。",
     "claimIds": ["h2-he-work", "h2-he-myth-honor"]

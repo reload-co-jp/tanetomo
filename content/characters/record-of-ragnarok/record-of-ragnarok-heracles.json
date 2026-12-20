@@ -9,6 +9,22 @@
     "text": "ラグナロクに神側の闘士として出場する、ギリシャ神話の半神半人。「不屈の闘神」と呼ばれる。",
     "claimIds": ["ror-heracles-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（半神の英雄）」、武器・道具「棍棒」、能力「十二の難業」。",
+    "claimIds": [
+      "ror-heracles-work",
+      "ror-heracles-work-round",
+      "ror-heracles-myth-birth",
+      "ror-heracles-myth-deified",
+      "ror-heracles-work-club",
+      "ror-heracles-myth-club",
+      "ror-heracles-work-labors",
+      "ror-heracles-myth-madness",
+      "ror-heracles-myth-labors",
+      "ror-heracles-myth-twelve"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の英雄ヘラクレスそのもの。",
     "claimIds": ["ror-heracles-work", "ror-heracles-myth-birth"]

@@ -9,6 +9,11 @@
     "text": "隣町の神社に祀られる九尾の狐。山神とはライバル関係にある。眷属に黒狐のツムギがいる。",
     "claimIds": ["ku-tenko-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "『山海経』などに記された九尾の狐を下敷きにしている。使われているのは九本の尾をもつ狐という姿で、神社に祀られる神格であることや山神とのライバル関係は作品独自の設定。",
+    "claimIds": ["ku-tenko-work", "ku-tenko-myth", "ku-tenko-cmp"]
+  },
   "motifs": [
     {
       "aspect": "appearance",

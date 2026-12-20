@@ -9,6 +9,16 @@
     "text": "第四次聖杯戦争で間桐雁夜が召喚したサーヴァント。黒い霧に包まれた狂戦士で、真名は円卓の騎士ランスロット。手にしたものを自分の宝具にする能力をもち、セイバー（アルトリア）に激しい執着を見せる。",
     "claimIds": ["fz-lancelot-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "バーサーカーは、アーサー王伝説のランスロット本人として登場する。作品に取り入れられているのは、名前「湖の騎士ランスロット」、エピソード「王妃との関係と円卓の崩壊」。",
+    "claimIds": [
+      "fz-lancelot-work",
+      "fz-lancelot-myth-ban",
+      "fz-lancelot-work-guilt",
+      "fz-lancelot-myth-fall"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

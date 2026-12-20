@@ -11,6 +11,11 @@
     "text": "怪盗団のメンバーで、大企業オクムラフーズの社長令嬢。怪盗の衣装はフランスの銃士のような服に羽根つき帽子。最初のペルソナはミレディ。",
     "claimIds": ["p5-haru-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ノワールは、ミレディを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p5-haru-work", "p5-haru-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

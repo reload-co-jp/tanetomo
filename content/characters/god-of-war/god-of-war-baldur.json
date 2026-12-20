@@ -9,6 +9,16 @@
     "text": "物語の序盤にクレイトスの家を訪れる「見知らぬ男」で、オーディンの息子。母フレイヤの魔法によってどんな攻撃にも傷つかない体を得たが、その代償に痛みも快さも何ひとつ感じられなくなり、母を憎んでいる。",
     "claimIds": ["gow-baldur-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "バルドルは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、能力「傷つかない体」、エピソード「ヤドリギ」。",
+    "claimIds": [
+      "gow-baldur-work",
+      "gow-baldur-myth-oath",
+      "gow-baldur-work-mistletoe",
+      "gow-baldur-myth-death"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

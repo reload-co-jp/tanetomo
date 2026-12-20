@@ -9,6 +9,16 @@
     "text": "景行天皇の皇子・小椎命。勇猛すぎる性格を父に警戒されて熊曽征伐を命じられ、女装の計略で熊曽を討ち取り、日本武尊の名を得る。倭姫から草薙の剣と袋を授けられて東国へ向かう。",
     "claimIds": ["nt59-yt-work", "nt59-yt-work-sword"]
   },
+  "relation": {
+    "type": "same",
+    "text": "日本武尊は、日本神話のヤマトタケル本人として登場する。作品に取り入れられているのは、エピソード「女装して熊曽を討つ」、武器・道具「草薙の剣と袋」。",
+    "claimIds": [
+      "nt59-yt-work",
+      "nt59-yt-myth-kumaso",
+      "nt59-yt-work-sword",
+      "nt59-yt-myth-fire"
+    ]
+  },
   "nameOrigin": {
     "text": "『古事記』の倭建命、『日本書紀』の日本武尊から。",
     "claimIds": ["nt59-yt-work", "nt59-yt-myth-kumaso"]

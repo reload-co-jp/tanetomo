@@ -9,6 +9,16 @@
     "text": "ローマの補助軍に加わっていたトラキア人。指揮官グラベルへの反乱の罪で捕らえられ、カプアの剣闘士養成所の主バティアトゥスのもとで剣闘士となり、「スパルタクス」の名を与えられる。のちにバティアトゥスの家に反旗を翻す。",
     "claimIds": ["spz-sp-work", "spz-sp-work-name"]
   },
+  "relation": {
+    "type": "same",
+    "text": "スパルタクスは、史実のスパルタクス本人として登場する。作品に取り入れられているのは、エピソード「ローマ軍の兵士から剣闘士へ」、場所・地名「カプアのバティアトゥスの養成所」。",
+    "claimIds": [
+      "spz-sp-work",
+      "spz-sp-myth-soldier",
+      "spz-sp-work-name",
+      "spz-sp-myth-revolt"
+    ]
+  },
   "nameOrigin": {
     "text": "紀元前73年に奴隷反乱を率いたトラキア人の剣闘士スパルタクスから。作中では、本当の名を知らないバティアトゥスがこの名をつける。",
     "claimIds": ["spz-sp-work-name", "spz-sp-myth-revolt"]

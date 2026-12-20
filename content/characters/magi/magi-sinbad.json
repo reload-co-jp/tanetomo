@@ -9,6 +9,11 @@
     "text": "シンドリア王国の国王。七体のジンを従える、複数の迷宮の攻略者。",
     "claimIds": ["magi-sinbad-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "シンドバッドは、『千夜一夜物語』の船乗りシンドバッドをモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": ["magi-sinbad-work", "magi-sinbad-myth"]
+  },
   "nameOrigin": {
     "text": "『千夜一夜物語』の船乗りシンドバッドにちなむ。",
     "claimIds": ["magi-sinbad-work", "magi-names-sinbad"]

@@ -9,6 +9,15 @@
     "text": "エジプトの共同統治者の女王。快楽を好む人物として描かれ、弟を退けるためカエサルを誘惑して援助と保護を得ようとする。カエサルの死後はマルクス・アントニウスの庇護を求める。",
     "claimIds": ["romehbo-cl-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "クレオパトラは、史実のクレオパトラ本人として登場する。作品に取り入れられているのは、エピソード「カエサルとの出会い」、エピソード「アントニウスとの結びつき」。",
+    "claimIds": [
+      "romehbo-cl-work",
+      "romehbo-cl-myth-carpet",
+      "romehbo-cl-myth-barge"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

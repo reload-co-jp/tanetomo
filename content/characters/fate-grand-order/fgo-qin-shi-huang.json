@@ -10,6 +10,11 @@
     "text": "ルーラーのサーヴァント。Lostbelt No.3「人智統合真国 シン」で、中国異聞帯の王として登場する。異聞帯のクリプター芥ヒナコに、サーヴァント項羽を下賜した。",
     "claimIds": ["fgo-qsh-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "始皇帝は、史実の始皇帝本人として登場する。作品に取り入れられているのは、称号・肩書き「中国最初の皇帝」、立場・役割「項羽との関係」。",
+    "claimIds": ["fgo-qsh-work", "fgo-qsh-myth-title", "fgo-qsh-myth-xiangyu"]
+  },
   "motifs": [
     {
       "aspect": "title",

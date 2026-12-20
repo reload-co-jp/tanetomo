@@ -9,6 +9,11 @@
     "text": "オインゴボインゴ兄弟の弟。兄以外とは口もきけないほど内気だが、スタンド「トト神」の予言は絶対だという点だけは確信をもって語る。",
     "claimIds": ["jj-boingo-work", "jj-boingo-work-nine"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ボインゴは、トト（トート）を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["jj-boingo-work-thoth", "jj-boingo-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

@@ -9,6 +9,22 @@
     "text": "「中華最強の武人」とうたわれる三國時代の武将。人類側の第1回戦の闘士としてトールと戦い、敗れた。",
     "claimIds": ["ror-lb-work", "ror-lb-work-round"]
   },
+  "relation": {
+    "type": "same",
+    "text": "呂布奉先は、三国志の呂布本人として登場する。作品に取り入れられているのは、名前「呂布（三国志最強の武人）」、武器・道具「方天画戟」、エピソード「赤兎馬」、エピソード「白門楼での最期」。",
+    "claimIds": [
+      "ror-lb-work",
+      "ror-lb-work-past",
+      "ror-lb-myth-tiger",
+      "ror-lb-myth-name",
+      "ror-lb-work-weapon",
+      "ror-lb-myth-halberd",
+      "ror-lb-work-round",
+      "ror-lb-myth-redhare",
+      "ror-lb-myth-capture",
+      "ror-lb-myth-death"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は後漢末の武将、呂布（字は奉先）そのもの。",
     "claimIds": ["ror-lb-work", "ror-lb-myth-name"]

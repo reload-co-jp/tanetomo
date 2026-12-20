@@ -11,6 +11,11 @@
     "text": "江戸初期の剣豪・宮本武蔵その人。作中では死なずに生きていて400歳。天狗岳で雷神剣を見守り続けてきた人物で、刃に剣を教える師となる。",
     "claimIds": ["yb-musashi-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "宮本武蔵は、史実の宮本武蔵本人として登場する。作品に取り入れられているのは、名前「宮本武蔵（史実）」、エピソード「巌流島の決闘」。",
+    "claimIds": ["yb-musashi-work", "yb-musashi-gorin", "yb-musashi-kokura"]
+  },
   "motifs": [
     {
       "aspect": "name",

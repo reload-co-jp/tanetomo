@@ -9,6 +9,21 @@
     "text": "騎兵（ライダー）のクラスで召喚されたサーヴァント。真名はメドゥーサ。",
     "claimIds": ["fsn-rider-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ライダーは、ギリシャ神話のメデューサ本人として登場する。作品に取り入れられているのは、名前「メデューサ（ゴルゴン）」、能力「石化の力」、武器・道具「ペガサス（天馬）と黄金の手綱」。",
+    "claimIds": [
+      "fsn-rider-work",
+      "fsn-rider-myth-gorgon",
+      "fsn-rider-myth-mortal",
+      "fsn-rider-work-eyes",
+      "fsn-rider-myth-stone",
+      "fsn-rider-myth-shield",
+      "fsn-rider-work-pegasus",
+      "fsn-rider-myth-pegasus",
+      "fsn-rider-myth-bridle"
+    ]
+  },
   "nameOrigin": {
     "text": "真名「メドゥーサ」は、ギリシャ神話のゴルゴン三姉妹の一人メデューサ（メドゥーサ）に由来する。",
     "claimIds": ["fsn-rider-work", "fsn-rider-myth-gorgon"]

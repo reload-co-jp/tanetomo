@@ -9,6 +9,15 @@
     "text": "尾獣の一体「九尾の妖狐」。強大なチャクラをもつ巨大な狐で、うずまきナルトの体内に封印されている。当初は人間を憎んでいたが、のちにナルトと心を通わせる。",
     "claimIds": ["naruto-kurama-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "九喇嘛は、九尾の狐を外見のモチーフとして取り入れた作品独自のキャラクター。ほかに、立場・役割「人に災いをもたらす妖狐」も取り入れられている。",
+    "claimIds": [
+      "naruto-kurama-work",
+      "naruto-kurama-myth-shanhaijing",
+      "naruto-kurama-myth-daji"
+    ]
+  },
   "motifs": [
     {
       "aspect": "appearance",

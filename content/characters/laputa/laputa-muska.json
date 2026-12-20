@@ -9,6 +9,11 @@
     "text": "政府の特務機関に所属する大佐。シータと同じくラピュタ王家の血を引き、ラピュタの力を手中に収めて新たなラピュタ王として全世界に君臨しようとする。",
     "claimIds": ["laputa-muska-work"]
   },
+  "relation": {
+    "type": "namesake",
+    "text": "ムスカは、空飛ぶ島ラピュータの名前を借りた作品独自のキャラクター。",
+    "claimIds": ["laputa-muska-work", "laputa-muska-myth"]
+  },
   "motifs": [
     {
       "aspect": "setting",

@@ -9,6 +9,16 @@
     "text": "アーチャーのサーヴァント。メソポタミアの女神イシュタルが、人間の少女の体を依り代にした「疑似サーヴァント」として現界した。第七特異点「絶対魔獣戦線バビロニア」で登場し、天舟マアンナに乗って空を駆ける。",
     "claimIds": ["fgo-ish-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "イシュタルは、メソポタミア神話のイシュタル本人として登場する。作品に取り入れられているのは、名前「愛と戦いの女神イシュタル」、エピソード「天の牡牛」。",
+    "claimIds": [
+      "fgo-ish-work",
+      "fgo-ish-myth-proposal",
+      "fgo-ish-work-gil",
+      "fgo-ish-myth-bull"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

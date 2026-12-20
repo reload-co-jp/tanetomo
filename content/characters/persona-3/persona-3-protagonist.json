@@ -11,6 +11,16 @@
     "text": "月光館学園に転入してきた高校2年生。名前はプレイヤーが自由に付けられ、劇場版では結城理という名前が設定されている。複数のペルソナを付け替えられる「ワイルド」の能力をもつ。",
     "claimIds": ["p3-hero-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "主人公（結城理）は、オルフェウスを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "p3-hero-work-orpheus",
+      "p3-hero-work-seal",
+      "p3-hero-myth-descent",
+      "p3-hero-myth-look"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

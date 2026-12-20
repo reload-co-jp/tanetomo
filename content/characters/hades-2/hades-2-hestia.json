@@ -9,6 +9,11 @@
     "text": "オリュンポスの神の一柱で、炉の女神。メリノエに敵を焼き焦がす炎の力を授ける。",
     "claimIds": ["h2-hes-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘスティアは、ギリシャ神話のヘスティア本人として登場する。作品に取り入れられているのは、立場・役割「炉の女神」。",
+    "claimIds": ["h2-hes-work", "h2-hes-myth-hearth"]
+  },
   "motifs": [
     {
       "aspect": "role",

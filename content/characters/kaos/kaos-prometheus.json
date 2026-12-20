@@ -8,6 +8,17 @@
     "text": "物語の語り手。ゼウスに逆らった罰で崖に鎖でつながれているティタン神。長い年月をかけて、予言と三人の人間を利用してゼウスを倒す計画を進めてきた。",
     "claimIds": ["kaos-pr-work", "kaos-pr-work-plan"]
   },
+  "relation": {
+    "type": "same",
+    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、エピソード「鎖につながれたティタン」、性格「ゼウスと知恵比べをする者」。",
+    "claimIds": [
+      "kaos-pr-work",
+      "kaos-pr-work-freed",
+      "kaos-pr2-myth-chain",
+      "kaos-pr-work-plan",
+      "kaos-pr-myth-trick"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

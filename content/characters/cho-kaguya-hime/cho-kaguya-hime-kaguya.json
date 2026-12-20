@@ -9,6 +9,15 @@
     "text": "主人公。月から地上にやって来た少女で、ヒロインの酒寄彩葉と出会う。仮想空間「ツクヨミ」でライバー（配信者）として活動する。",
     "claimIds": ["ck-kaguya-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "かぐやは、かぐや姫をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、設定・世界観「仮想空間『ツクヨミ』」も取り入れられている。",
+    "claimIds": [
+      "ck-kaguya-work",
+      "ck-kaguya-myth-moon",
+      "ck-kaguya-myth-tsukuyomi"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

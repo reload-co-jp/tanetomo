@@ -9,6 +9,16 @@
     "text": "北欧の最高神。眼帯をつけ、両肩にワタリガラスのフギンとムニンを乗せている。今回のラグナロクを「我が宿願」と語るなど、独自の思惑をもつ。",
     "claimIds": ["ror-odin-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "オーディンは、北欧神話のオーディン本人として登場する。作品に取り入れられているのは、名前「オーディン（万物の父）」、外見「片目」、外見「フギンとムニン」。",
+    "claimIds": [
+      "ror-odin-work",
+      "ror-odin-myth-chief",
+      "ror-odin-myth-eye",
+      "ror-odin-myth-ravens"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は北欧神話の最高神オーディンそのもの。",
     "claimIds": ["ror-odin-work", "ror-odin-myth-chief"]

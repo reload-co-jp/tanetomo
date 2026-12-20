@@ -11,6 +11,11 @@
     "text": "刃のライバル。家に代々伝わる魔剣「風神剣」に宿る風神に呑まれて鬼となり、頭に2本の角が生えて「魔王鬼丸」を名乗る。八鬼や黒鬼を従え、国会議事堂を鬼丸城に変えて日本を支配しようとする。",
     "claimIds": ["yb-onimaru-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "鬼丸猛は、鬼の姿で描かれてきた風神を武器・道具のモチーフとして取り入れた作品独自のキャラクター。ほかに、外見「鬼」も取り入れられている。",
+    "claimIds": ["yb-onimaru-work", "yb-onimaru-fujin", "yb-onimaru-oni"]
+  },
   "motifs": [
     {
       "aspect": "weapon",

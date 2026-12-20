@@ -9,6 +9,11 @@
     "text": "オリュンポスの神々の王。メリノエに雷の力を授ける。",
     "claimIds": ["h2-zeus-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、武器・道具「雷霆」。",
+    "claimIds": ["h2-zeus-work", "h2-zeus-myth-bolt"]
+  },
   "motifs": [
     {
       "aspect": "weapon",

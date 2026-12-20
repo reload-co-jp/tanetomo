@@ -9,6 +9,11 @@
     "text": "もう一人の主人公。元バルバッド第三王子で、アラジンに導かれて第7迷宮「アモン」を攻略する。",
     "claimIds": ["magi-alibaba-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "アリババ・サルージャは、『千夜一夜物語』のアリババをモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": ["magi-alibaba-work", "magi-alibaba-myth"]
+  },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」の主人公アリババにちなむ。",
     "claimIds": ["magi-alibaba-work", "magi-names-alibaba"]

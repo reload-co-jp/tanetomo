@@ -9,6 +9,15 @@
     "text": "主人公。アグラバーの町で盗みをして暮らす貧しい青年。魔法のランプを手に入れ、3つの願いをかなえるランプの魔人ジーニーの力で王子に化け、王女ジャスミンに近づく。",
     "claimIds": ["da-aladdin-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "アラジンは、『千夜一夜物語』のアラジン本人として登場する。作品に取り入れられているのは、名前「アラジンと魔法のランプ」、エピソード「王女との結婚」。",
+    "claimIds": [
+      "da-aladdin-work",
+      "da-aladdin-myth-lamp",
+      "da-aladdin-myth-princess"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

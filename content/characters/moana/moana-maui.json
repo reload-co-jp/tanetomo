@@ -9,6 +9,20 @@
     "text": "風と海を司る半神。神に与えられた釣り針でどんな生き物にも姿を変えられる。かつては人間のために偉業を重ねた英雄だったが、女神テ・フィティの「心」を盗んだことで釣り針を失い、千年のあいだ島に閉じ込められていた。",
     "claimIds": ["mo-maui-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "マウイは、ポリネシア神話のマウイ本人として登場する。作品に取り入れられているのは、エピソード「島を釣り上げた英雄」、武器・道具「魔法の釣り針」、能力「鳥への変身」。",
+    "claimIds": [
+      "mo-maui-work-deeds",
+      "mo-maui-myth-fish",
+      "mo-maui-myth-sun",
+      "mo-maui-myth-fire",
+      "mo-maui-work",
+      "mo-maui-myth-hook",
+      "mo-maui-work-hawk",
+      "mo-maui-myth-birds"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は、ポリネシア各地で語られる半神の英雄マウイに由来する。",
     "claimIds": ["mo-maui-name"]

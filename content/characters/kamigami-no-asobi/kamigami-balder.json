@@ -9,6 +9,16 @@
     "text": "北欧の光の神。誰からも愛される美しい神だが、感情が乱れると目覚める「破壊神」の力を秘めている。ロキとは幼なじみの親友。",
     "claimIds": ["kami-balder-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "バルドル・フリングホルニは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、名前「光の神バルドル」、名前「フリングホルニ」、立場・役割「ロキとの関係」。",
+    "claimIds": [
+      "kami-balder-work",
+      "kami-balder-myth-light",
+      "kami-balder-myth-ship",
+      "kami-balder-myth-loki"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

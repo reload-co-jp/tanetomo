@@ -9,6 +9,15 @@
     "text": "神々の代表の一柱で、日本の神。ラグナロク第10回戦で新選組の剣士・沖田総司と剣を交え、敗れた。",
     "claimIds": ["ror-susanoo-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "須佐之男命は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、名前「建速須佐之男命」、武器・道具「十拳剣」。",
+    "claimIds": [
+      "ror-susanoo-work",
+      "ror-susanoo-myth-birth",
+      "ror-susanoo-myth-orochi"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

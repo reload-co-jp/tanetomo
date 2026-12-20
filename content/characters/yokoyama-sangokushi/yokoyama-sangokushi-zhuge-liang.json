@@ -9,6 +9,18 @@
     "text": "蜀の丞相で、劉備の死後は物語後半の主人公。荊州の草庵に隠れ住んでいたが、劉備に三顧の礼で迎えられて「天下三分の計」を説き、のちに北伐を繰り返して五丈原で没する。",
     "claimIds": ["yks-zl-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "諸葛亮は、三国志の諸葛亮本人として登場する。作品に取り入れられているのは、称号・肩書き「伏竜（臥龍）」、エピソード「三顧の礼」、外見「羽扇と四輪車」。",
+    "claimIds": [
+      "yks-zl-work-fukuryu",
+      "yks-zl-myth-name",
+      "yks-zl-work",
+      "yks-zl-myth-visits",
+      "yks-zl-work-fan",
+      "yks-zl-myth-look"
+    ]
+  },
   "nameOrigin": {
     "text": "三国時代の蜀の丞相・諸葛亮（字は孔明）そのもの。作中では主に字の「孔明」で呼ばれる。",
     "claimIds": ["yks-zl-work-fukuryu", "yks-zl-myth-name"]

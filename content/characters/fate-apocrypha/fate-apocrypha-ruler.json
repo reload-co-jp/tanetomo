@@ -9,6 +9,19 @@
     "text": "聖杯大戦の審判として大聖杯に召喚された15体目のサーヴァント。真名は「オルレアンの乙女」ジャンヌ・ダルク。フランス人の少女レティシアの体に憑依する形で現界した。",
     "claimIds": ["fapo-jeanne-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ルーラーは、史実のジャンヌ・ダルク本人として登場する。作品に取り入れられているのは、武器・道具「白い旗」、称号・肩書き「ラ・ピュセル（乙女）」、立場・役割「神の声を聞く少女」。",
+    "claimIds": [
+      "fapo-jeanne-work-flag",
+      "fapo-jeanne-myth-banner",
+      "fapo-jeanne-work-pucelle",
+      "fapo-jeanne-myth-pucelle",
+      "fapo-jeanne-myth-death",
+      "fapo-jeanne-work",
+      "fapo-jeanne-myth-voices"
+    ]
+  },
   "nameOrigin": {
     "text": "真名は、百年戦争でフランスを救った少女ジャンヌ・ダルク。",
     "claimIds": ["fapo-jeanne-work", "fapo-jeanne-myth-voices"]

@@ -12,6 +12,11 @@
     "text": "物語の舞台となる世界の名。オンラインRPG『エクスゲートオンライン』の200年後にあたる世界で、主人公ルファスはここで覇道十二星天を探す旅に出る。ヘルヘイム、ヴァナヘイムといった土地もある。",
     "claimIds": ["lb-mg-work"]
   },
+  "relation": {
+    "type": "namesake",
+    "text": "設定「ミズガルズ」は、ミズガルズ（北欧神話）の名前を借りた作品独自の設定。",
+    "claimIds": ["lb-mg-work", "lb-myth-midgard"]
+  },
   "motifs": [
     {
       "aspect": "name",

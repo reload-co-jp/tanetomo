@@ -9,6 +9,11 @@
     "text": "主人公の一学年下の後輩。警察組織に深く関わる探偵一族の五代目で、「探偵王子」の愛称でメディアにも知られる。",
     "claimIds": ["p4-naoto-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "白鐘直斗は、ヤマトタケルを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p4-naoto-work-persona", "p4-naoto-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

@@ -12,6 +12,11 @@
     "text": "かぐやに仕える将軍ツキカゲの弟で、色黒のウサギ。かぐやのかつての右腕だったが、かぐやが眠っている間に月を乗っ取ろうと反乱を起こして囚われていた。初代龍神に右目を奪われたことを恨み、刃を狙う。",
     "claimIds": ["yb-gekko-work", "yb-gekko-s2"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ゲッコーは、仏教説話の月の兎を外見のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["yb-gekko-work", "yb-gekko-myth"]
+  },
   "motifs": [
     {
       "aspect": "appearance",

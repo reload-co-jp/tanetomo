@@ -9,6 +9,17 @@
     "text": "物語の語り手。ゼウスによって岩に縛られているティタン。テュポンに敗れて助けを求めに来たゼウスと賭けをし、予知の力でフィニクスの物語を語る。",
     "claimIds": ["ifr-pr-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "プロメテウスは、ギリシャ神話のプロメテウス本人として登場する。作品に取り入れられているのは、設定・世界観「ゼウスによる罰」、能力「先見の力」、設定・世界観「テュポンの封印」。",
+    "claimIds": [
+      "ifr-pr-work",
+      "ifr-pr-myth-chain",
+      "ifr-pr-myth-mecone",
+      "ifr-pr-work-typhon",
+      "ifr-pr-myth-typhon"
+    ]
+  },
   "nameOrigin": {
     "text": "ギリシャ神話のティタン、プロメテウスから。",
     "claimIds": ["ifr-pr-work", "ifr-pr-myth-chain"]

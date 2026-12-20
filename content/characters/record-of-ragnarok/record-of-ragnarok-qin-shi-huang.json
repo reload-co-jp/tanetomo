@@ -9,6 +9,19 @@
     "text": "春秋戦国時代の戦乱を終わらせ、中華を初めて統一した「始まりの王」。人類側の第7回戦の闘士として冥界の王ハデスと戦い、死闘の末に勝利した。",
     "claimIds": ["ror-qsh-work", "ror-qsh-work-round"]
   },
+  "relation": {
+    "type": "same",
+    "text": "始皇帝は、史実の始皇帝本人として登場する。作品に取り入れられているのは、称号・肩書き「『皇帝』と『朕』」、エピソード「趙での人質時代」、能力「蚩尤」。",
+    "claimIds": [
+      "ror-qsh-work",
+      "ror-qsh-myth-title",
+      "ror-qsh-work-past",
+      "ror-qsh-myth-birth",
+      "ror-qsh-myth-changping",
+      "ror-qsh-work-chiyou",
+      "ror-qsh-myth-chiyou"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は秦の始皇帝そのもの。自ら「始皇帝」と号した。",
     "claimIds": ["ror-qsh-work", "ror-qsh-myth-title"]

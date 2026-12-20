@@ -9,6 +9,19 @@
     "text": "ラグナロクに神側の闘士として出場する海の神。「大海の暴君」「海のゼウス（ゼウス・エナリオス）」と呼ばれる、ゼウスの兄の一人。",
     "claimIds": ["ror-poseidon-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、名前「ポセイドン（海の神）」、武器・道具「三叉の矛（トライデント）」。",
+    "claimIds": [
+      "ror-poseidon-work",
+      "ror-poseidon-work-round",
+      "ror-poseidon-myth-kids",
+      "ror-poseidon-myth-lot",
+      "ror-poseidon-work-trident",
+      "ror-poseidon-myth-cyclopes",
+      "ror-poseidon-myth-trident"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の海の神ポセイドンそのもの。",
     "claimIds": ["ror-poseidon-work", "ror-poseidon-myth-lot"]

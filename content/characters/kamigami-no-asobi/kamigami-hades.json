@@ -9,6 +9,16 @@
     "text": "ギリシャの冥府の神。ゼウスの兄。自分に近づくと不幸になると信じており、他者から距離を置いている。",
     "claimIds": ["kami-hades-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ハデス・アイドネウスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「冥府の神ハデス」、性格「忌み嫌われる神」。",
+    "claimIds": [
+      "kami-hades-work",
+      "kami-hades-myth-lot",
+      "kami-hades-myth-name",
+      "kami-hades-myth-hated"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

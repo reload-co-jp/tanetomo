@@ -9,6 +9,15 @@
     "text": "八十神高校に転入してきた高校2年生。名前はプレイヤーが自由に付けられ、アニメ版では鳴上悠という名前が設定されている。複数のペルソナを付け替えられる「ワイルド」の能力をもつ。",
     "claimIds": ["p4-hero-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "主人公（鳴上悠）は、イザナギを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "p4-hero-work-izanagi",
+      "p4-hero-myth-izanagi",
+      "p4-hero-myth-yomi"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

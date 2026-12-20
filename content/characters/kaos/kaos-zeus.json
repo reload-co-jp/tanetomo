@@ -8,6 +8,18 @@
     "text": "現代風のギリシャ世界をオリュンポスから支配する、気まぐれで残酷な神々の王。額に現れた小さなしわを、運命の女神たちから告げられた予言の「線」ではないかとおびえ、しだいに疑心暗鬼に陥っていく。",
     "claimIds": ["kaos-zeus-work", "kaos-zeus-work-prophecy"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、エピソード「王座を脅かす予言」、立場・役割「プロメテウスへの罰」。",
+    "claimIds": [
+      "kaos-zeus-work-prophecy",
+      "kaos-zeus-work-fates",
+      "kaos-zeus-myth-metis",
+      "kaos-zeus-myth-cronus",
+      "kaos-zeus-work",
+      "kaos-pr-myth-chain"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

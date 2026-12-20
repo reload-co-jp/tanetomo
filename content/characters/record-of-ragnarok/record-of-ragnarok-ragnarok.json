@@ -10,6 +10,18 @@
     "text": "人類の滅亡を決めた神々の決議に戦乙女ブリュンヒルデが待ったをかけて開かれる、神々と人類の代表13人ずつが一対一で戦う「神VS人類最終闘争」。",
     "claimIds": ["ror-ragnarok-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "事件「ラグナロク」は、ラグナロク（神々の運命）をモデルにした作品独自の事件で、おもに名前の面で元ネタを踏まえている。ほかに、筋立て・展開「神々と敵対者の最終決戦」も取り入れられている。",
+    "claimIds": [
+      "ror-ragnarok-work",
+      "ror-ragnarok-myth-what",
+      "ror-ragnarok-myth-winter",
+      "ror-ragnarok-myth-host",
+      "ror-ragnarok-myth-battle",
+      "ror-ragnarok-myth-fire"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は北欧神話で神々と巨人たちが戦う終末「ラグナロク（神々の運命）」に由来する。",
     "claimIds": ["ror-ragnarok-work", "ror-ragnarok-myth-what"]

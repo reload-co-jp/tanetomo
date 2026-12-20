@@ -1,4 +1,10 @@
-import { entryKinds, type Character, type EntryKind } from "./content/schema"
+import {
+  entryKinds,
+  motifAspects,
+  originRelations,
+  type Character,
+  type EntryKind,
+} from "./content/schema"
 
 /** 種類の表示名（キャラクター・設定・事件） */
 export const kindLabel = (entry: Pick<Character, "kind">) =>
@@ -27,3 +33,15 @@ export const groupByKind = <T extends Pick<Character, "kind">>(entries: T[]) =>
       entries: entries.filter((e) => e.kind === kind),
     }))
     .filter((g) => g.entries.length > 0)
+
+/** 元ネタとの関係の表示名（未指定なら undefined） */
+export const relationLabel = (entry: Pick<Character, "relation">) =>
+  entry.relation ? originRelations[entry.relation.type] : undefined
+
+/**
+ * 使われている設定。motifs の aspect を重複なく、モチーフの順に並べた表示名
+ * （例: ["名前", "能力", "エピソード"]）
+ */
+export const usedAspects = (entry: Pick<Character, "motifs">) => [
+  ...new Set(entry.motifs.map((m) => motifAspects[m.aspect])),
+]

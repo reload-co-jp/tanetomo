@@ -9,6 +9,11 @@
     "text": "かつてオーディンの助言者で、自らを「知の巨人」と呼ぶ。オーディンを裏切った疑いで罰を受けていたが、クレイトスに自らの首を切り落とさせ、首だけの姿で蘇生して旅に同行する。",
     "claimIds": ["gow-mimir-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ミーミルは、北欧神話のミーミル本人として登場する。作品に取り入れられているのは、設定・世界観「ミーミルの首」。",
+    "claimIds": ["gow-mimir-work", "gow-mimir-myth-well", "gow-mimir-myth-head"]
+  },
   "motifs": [
     {
       "aspect": "setting",

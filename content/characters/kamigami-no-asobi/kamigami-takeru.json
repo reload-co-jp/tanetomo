@@ -9,6 +9,16 @@
     "text": "日本の神スサノオ。短気で荒っぽいが情に厚い。兄の戸塚月人（ツクヨミ）を慕っている。",
     "claimIds": ["kami-takeru-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "戸塚尊は、日本神話のスサノオ本人として登場する。作品に取り入れられているのは、名前「須佐之男命」、性格「荒ぶる神」。",
+    "claimIds": [
+      "kami-takeru-work",
+      "kami-takeru-name",
+      "kami-takeru-myth-orochi",
+      "kami-takeru-myth-rampage"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

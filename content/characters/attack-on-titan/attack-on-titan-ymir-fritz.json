@@ -9,6 +9,18 @@
     "text": "ユミルの民の祖先で、始祖の巨人の巨人化能力者。もとは古代エルディアの奴隷で、約1820年前に「大地の悪魔」と契約して巨人の力を得たと伝えられる。",
     "claimIds": ["aot-ymir-fritz-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "始祖ユミルは、ユミル（巨人の祖）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「切り分けられた体」も取り入れられている。",
+    "claimIds": [
+      "aot-ymir-fritz-work",
+      "aot-ymir-fritz-work-people",
+      "aot-ymir-fritz-myth-origin",
+      "aot-ymir-fritz-work-death",
+      "aot-ymir-fritz-myth-slain",
+      "aot-ymir-fritz-myth-body"
+    ]
+  },
   "nameOrigin": {
     "text": "北欧神話には、霜の巨人たちの祖である原初の巨人「ユミル」が登場する。作品の「ユミル」との名前の一致は指摘されることがあるが、作者がこれを参照したことを示す公式な記述は確認できていない。",
     "claimIds": ["aot-ymir-fritz-myth-origin", "aot-ymir-fritz-cmp-name"]

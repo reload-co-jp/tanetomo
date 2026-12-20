@@ -10,6 +10,16 @@
     "text": "「伝説の三忍」の一人で、蛇を口寄せし、蛇にまつわる術を多く使う忍。不老不死を求めて禁術に手を染め、木ノ葉隠れの里を抜けた。",
     "claimIds": ["nror-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "大蛇丸は、児雷也豪傑譚の大蛇丸をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、能力「蝦蟇・蛇・蛞蝓の三すくみ」も取り入れられている。",
+    "claimIds": [
+      "nror-work",
+      "nror-myth",
+      "nror-work-sannin",
+      "nror-myth-sansukumi"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「大蛇丸」から。",
     "claimIds": ["nror-myth", "nror-work-origin"]

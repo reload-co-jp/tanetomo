@@ -9,6 +9,16 @@
     "text": "ランサーのサーヴァント。源義経に仕えた荒法師・武蔵坊弁慶として現界するが、その正体は、主君の最期の戦いに居合わせなかった家臣・常陸坊海尊が弁慶を名乗っている姿である。",
     "claimIds": ["fgo-benkei-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "武蔵坊弁慶は、日本の伝説の武蔵坊弁慶本人として登場する。作品に取り入れられているのは、名前「武蔵坊弁慶」、エピソード「衣川の立ち往生」、立場・役割「常陸坊海尊」。",
+    "claimIds": [
+      "fgo-benkei-work",
+      "fgo-benkei-myth-swords",
+      "fgo-benkei-myth-death",
+      "fgo-benkei-myth-kaison"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

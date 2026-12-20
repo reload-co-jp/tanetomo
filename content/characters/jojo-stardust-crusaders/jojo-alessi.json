@@ -9,6 +9,11 @@
     "text": "子どものような弱い者をいじめることに快楽を覚える陰湿なスタンド使い。スタンド「セト神」で相手を幼児に戻し、相対的に有利な立場をとる。",
     "claimIds": ["jj-alessi-work", "jj-alessi-work-nine"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "アレッシーは、セトを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["jj-alessi-work-set", "jj-alessi-myth", "jj-alessi-myth-eye"]
+  },
   "motifs": [
     {
       "aspect": "ability",

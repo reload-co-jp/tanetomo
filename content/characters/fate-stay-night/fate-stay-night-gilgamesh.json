@@ -11,6 +11,19 @@
     "text": "存在するはずのない8人目のサーヴァント。前回の聖杯戦争のアーチャーで、そのまま現界し続けている。「王」を自称し、この世のすべては自分の所有物だと言ってはばからない。",
     "claimIds": ["fsn-gil-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ギルガメッシュは、メソポタミア神話のギルガメシュ本人として登場する。作品に取り入れられているのは、名前「ギルガメシュ（ウルクの王）」、武器・道具「エンキドゥ（天の鎖）」、武器・道具「エヌマ・エリシュ」。",
+    "claimIds": [
+      "fsn-gil-work-origin",
+      "fsn-gil-myth-king",
+      "fsn-gil-work-chain",
+      "fsn-gil-myth-enkidu",
+      "fsn-gil-myth-bull",
+      "fsn-gil-work-ea",
+      "fsn-gil-myth-ee"
+    ]
+  },
   "nameOrigin": {
     "text": "古代メソポタミアの『ギルガメシュ叙事詩』の主人公、ウルクの王ギルガメシュ。作中では「人類最古の英雄王」とされる。",
     "claimIds": ["fsn-gil-work-origin", "fsn-gil-myth-king"]

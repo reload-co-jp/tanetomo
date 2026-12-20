@@ -9,6 +9,15 @@
     "text": "エジプトの知恵の神トト。学園の教師で、アヌビスの言葉を理解できる唯一の存在。",
     "claimIds": ["kami-thoth-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "トト・カドゥケウスは、エジプト神話のトト本人として登場する。作品に取り入れられているのは、名前「知恵の神トト」、名前「カドゥケウス」。",
+    "claimIds": [
+      "kami-thoth-work",
+      "kami-thoth-myth-scribe",
+      "kami-thoth-myth-hermes"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

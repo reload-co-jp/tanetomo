@@ -10,6 +10,11 @@
     "text": "ぬ〜べ〜のライバルである400歳の妖狐。妖狐としては最上位にあたる。人間に化ける「人化の術」を完成させるため、自分に最も適した髑髏を求めている。名前の由来は玉藻前。",
     "claimIds": ["nb-tamamo-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "玉藻京介は、九尾の狐（玉藻前）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["nb-tamamo-work", "nb-tamamo-myth"]
+  },
   "nameOrigin": {
     "text": "名前の由来は、美女に化けた妖狐として知られる玉藻前とされる。",
     "claimIds": ["nb-tamamo-name"]

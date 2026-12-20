@@ -9,6 +9,16 @@
     "text": "三蔵一行の一人。大地の気から生まれた「異端」の存在で、金色の瞳をもつ。妖力を抑える金鈷（頭の輪）をつけ、五百年のあいだ岩牢に閉じこめられていたところを三蔵に連れ出された。",
     "claimIds": ["sy-goku-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "孫悟空は、『西遊記』の孫悟空をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「五百年の幽閉」、外見「頭の輪」も取り入れられている。",
+    "claimIds": [
+      "sy-goku-work",
+      "sy-goku-myth-stone",
+      "sy-goku-myth-mountain",
+      "sy-goku-myth-band"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

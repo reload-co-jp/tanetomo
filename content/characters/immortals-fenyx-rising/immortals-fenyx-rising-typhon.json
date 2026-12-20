@@ -9,6 +9,16 @@
     "text": "ゼウスによって長いあいだ山の下に封じられていた怪物。脱出してオリュンポスの神々を襲い、その神としての力を奪う。人間の世界とタルタロスのあいだの壁を壊し、世界を自分の思うままに作り変えようとする。",
     "claimIds": ["ifr-ty-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "テュポンは、ギリシャ神話のテュポン本人として登場する。作品に取り入れられているのは、エピソード「ゼウスとの戦い」、外見「神々をおびやかす怪物」。",
+    "claimIds": [
+      "ifr-ty-work",
+      "ifr-ty-myth-defeat",
+      "ifr-ty-work-heroes",
+      "ifr-ty-myth-birth"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

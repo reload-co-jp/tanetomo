@@ -9,6 +9,11 @@
     "text": "黒ひげ海賊団の船長（のち提督）で、四皇のひとり。通称「黒ひげ」。元は白ひげ海賊団の2番隊隊員で、「海賊王」という野望のためには手段を選ばない。悪魔の実「ヤミヤミの実」の能力者。",
     "claimIds": ["op-bb-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "マーシャル・D・ティーチは、「黒ひげ」ティーチをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["op-bb-work", "op-bb-work-name", "op-bb-myth-beard"]
+  },
   "nameOrigin": {
     "text": "モデルは、実在したイギリスの海賊「黒髭」エドワード・ティーチ。",
     "claimIds": ["op-bb-work-name", "op-bb-myth-beard"]

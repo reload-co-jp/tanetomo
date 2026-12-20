@@ -9,6 +9,16 @@
     "text": "主人公。黒ずくめの男たちに毒薬を飲まされ、子どもの姿になった高校生探偵・工藤新一の仮の名。シャーロック・ホームズの大ファン。",
     "claimIds": ["dc-conan-work-name", "dc-conan-work-holmes"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "江戸川コナンは、コナン・ドイル（ホームズの作者）を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、性格「シャーロック・ホームズの推理」も取り入れられている。",
+    "claimIds": [
+      "dc-conan-work-name",
+      "dc-conan-myth-doyle",
+      "dc-conan-work-holmes",
+      "dc-conan-myth-quote"
+    ]
+  },
   "nameOrigin": {
     "text": "蘭に名前を聞かれたとき、本棚で目に入った江戸川乱歩とアーサー・コナン・ドイルの名前を合わせて名乗った。ドイルはシャーロック・ホームズの作者。",
     "claimIds": ["dc-conan-work-name", "dc-conan-myth-doyle"]

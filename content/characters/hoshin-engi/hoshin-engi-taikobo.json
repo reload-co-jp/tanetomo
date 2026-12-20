@@ -9,6 +9,16 @@
     "text": "本作の主人公。元始天尊の直弟子で、周の軍師。うつけ者を装っているが崑崙一の頭脳をもつ策士で、風を操る宝貝「打神鞭」を武器とする。",
     "claimIds": ["hs-tk-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "太公望は、中国神話の太公望本人として登場する。作品に取り入れられているのは、名前「太公望呂尚」、設定・世界観「伏羲」。",
+    "claimIds": [
+      "hs-tk-work-origin",
+      "hs-tk-myth-shiji",
+      "hs-tk-work-fuxi",
+      "hs-tk-myth-fuxi"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

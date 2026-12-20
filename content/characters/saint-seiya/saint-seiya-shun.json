@@ -9,6 +9,17 @@
     "text": "アテナを守る聖闘士の一人で、アンドロメダ星座の聖衣をまとう。",
     "claimIds": ["ss-shun-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "瞬は、アンドロメダ（エチオピアの王女）を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。ほかに、武器・道具「鎖（縛められた王女）」も取り入れられている。",
+    "claimIds": [
+      "ss-shun-work",
+      "ss-shun-myth-cause",
+      "ss-shun-myth-bound",
+      "ss-shun-work-chain",
+      "ss-shun-myth-fetters"
+    ]
+  },
   "motifs": [
     {
       "aspect": "title",

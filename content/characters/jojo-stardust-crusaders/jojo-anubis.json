@@ -9,6 +9,11 @@
     "text": "自我をもつ三日月刀に宿った特殊なスタンド。本体は500年前の刀鍛冶ですでに故人。刀を抜いた者を「新しい本体」として操り、戦うほど相手の動きを覚えて強くなる。",
     "claimIds": ["jj-anubis-work", "jj-anubis-work-nine"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "アヌビス神は、アヌビスを名前のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["jj-anubis-work-blade", "jj-anubis-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

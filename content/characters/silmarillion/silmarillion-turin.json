@@ -9,6 +9,15 @@
     "text": "人間の英雄フーリンの息子。父がモルゴスに呪われたことで、一族は数々の不幸に見舞われる。呪いに抗おうとするたびに、周囲と自らに破滅をもたらす悲劇の英雄。",
     "claimIds": ["sil-turin-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "トゥーリン・トゥランバールは、クッレルヴォをモデルにした作品独自のキャラクターで、おもにエピソードの面で元ネタを踏まえている。",
+    "claimIds": [
+      "sil-turin-work-end",
+      "sil-turin-myth-sister",
+      "sil-turin-myth-sword"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

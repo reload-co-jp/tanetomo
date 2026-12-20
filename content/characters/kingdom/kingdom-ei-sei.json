@@ -9,6 +9,15 @@
     "text": "秦の若き王。中華の統一を志し、主人公・信の助けを得て、王位を奪った異母弟・成蟜から玉座を取り戻す。",
     "claimIds": ["kd-eisei-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "嬴政は、史実の始皇帝本人として登場する。作品に取り入れられているのは、名前「秦王政（始皇帝）」、エピソード「成蟜の反乱」。",
+    "claimIds": [
+      "kd-eisei-work",
+      "kd-eisei-myth-emperor",
+      "kd-eisei-myth-chengjiao"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

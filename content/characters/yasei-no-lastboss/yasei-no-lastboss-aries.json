@@ -9,6 +9,11 @@
     "text": "覇道十二星天の一人で、「牡羊」の座を与えられた世にも珍しい「虹色羊」。人の姿にもなれる。",
     "claimIds": ["lb-aries-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "アリエスは、牡羊座の由来とされる金羊毛の牡羊を称号・肩書きのモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["lb-aries-work", "lb-aries-myth"]
+  },
   "originNoun": "神話",
   "motifs": [
     {

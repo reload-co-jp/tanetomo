@@ -10,6 +10,16 @@
     "text": "木ノ葉隠れの里の「伝説の三忍」の一人で、蝦蟇を口寄せする忍。ナルトの師となる。",
     "claimIds": ["nrjr-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "自来也は、児雷也豪傑譚の児雷也をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、能力「蝦蟇・蛇・蛞蝓の三すくみ」も取り入れられている。",
+    "claimIds": [
+      "nrjr-work",
+      "nrjr-myth",
+      "nrjr-work-sannin",
+      "nrjr-myth-sansukumi"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「児雷也」から。",
     "claimIds": ["nrjr-myth", "nrjr-work-origin"]

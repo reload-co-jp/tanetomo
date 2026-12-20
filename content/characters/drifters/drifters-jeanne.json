@@ -9,6 +9,16 @@
     "text": "百年戦争でフランスに勝利をもたらした「聖女」。廃棄物として黒王軍に加わっている。魔女として貶められ、火刑による苦痛に満ちた最期を遂げたことから、狂気と憎悪をにじませ、炎を操る。",
     "claimIds": ["dft-ja-work", "dft-ja-work-fire"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ジャンヌ・ダルクは、史実のジャンヌ・ダルク本人として登場する。作品に取り入れられているのは、エピソード「火刑による最期」、能力「炎の能力」。",
+    "claimIds": [
+      "dft-ja-work",
+      "dft-ja-myth-death",
+      "dft-ja-work-fire",
+      "dft-ja-myth-banner"
+    ]
+  },
   "nameOrigin": {
     "text": "百年戦争でオルレアンの包囲を解き、のちに火刑に処されたジャンヌ・ダルクそのもの。",
     "claimIds": ["dft-ja-work", "dft-ja-myth-death"]

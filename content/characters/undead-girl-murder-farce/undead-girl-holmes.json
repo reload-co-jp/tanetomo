@@ -9,6 +9,11 @@
     "text": "ロンドンの名探偵。相棒のワトソンとともに登場し、ルパンが狙う黒ダイヤの警護に、輪堂鴉夜とともに雇われる。",
     "claimIds": ["ugmf-holmes-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」。",
+    "claimIds": ["ugmf-holmes-work", "ugmf-holmes-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,11 @@
     "text": "東京の各地に出現した邪神。主人公の同級生・樹島サホリを狙い、復讐の念に囚われたサホリはラフムを受け入れて、自分をいじめていた女生徒たちを殺害してしまう。",
     "claimIds": ["smt5-lahmu-work"]
   },
+  "relation": {
+    "type": "namesake",
+    "text": "ラフムは、ラフムの名前を借りた作品独自のキャラクター。",
+    "claimIds": ["smt5-lahmu-work", "smt5-lahmu-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

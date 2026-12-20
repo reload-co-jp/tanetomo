@@ -9,6 +9,16 @@
     "text": "本作のヒロインにしてラスボス。金鰲島出身の仙女で殷の皇后。正体は1500年生きた狐の妖怪仙人で、宝貝「傾世元禳」による誘惑の術で紂王をたぶらかす。",
     "claimIds": ["hs-dj-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "妲己は、中国神話の妲己本人として登場する。作品に取り入れられているのは、立場・役割「妲己（千年狐狸精）」、設定・世界観「女媧の命」。",
+    "claimIds": [
+      "hs-dj-work-body",
+      "hs-dj-myth-fox",
+      "hs-dj-work-nuwa",
+      "hs-dj-myth-nuwa"
+    ]
+  },
   "motifs": [
     {
       "aspect": "role",

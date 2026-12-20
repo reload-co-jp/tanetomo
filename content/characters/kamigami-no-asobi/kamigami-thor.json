@@ -9,6 +9,15 @@
     "text": "北欧の雷神。寡黙で冷静な性格で、ロキやバルドルとともに行動する。",
     "claimIds": ["kami-thor-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "トール・メギンギャルズは、北欧神話のトール本人として登場する。作品に取り入れられているのは、名前「雷神トール」、名前「力帯メギンギャルズ」。",
+    "claimIds": [
+      "kami-thor-work",
+      "kami-thor-myth-strong",
+      "kami-thor-myth-belt"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

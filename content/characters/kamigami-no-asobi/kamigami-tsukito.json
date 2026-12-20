@@ -9,6 +9,11 @@
     "text": "日本の月の神ツクヨミ。めったに表情を変えない物静かな神で、結衣の言葉を熱心にメモに取る。弟の戸塚尊（スサノオ）とともに学園に呼ばれる。",
     "claimIds": ["kami-tsukito-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "戸塚月人は、日本神話の月読命本人として登場する。作品に取り入れられているのは、名前「月読命」。",
+    "claimIds": ["kami-tsukito-work", "kami-tsukito-myth-birth"]
+  },
   "motifs": [
     {
       "aspect": "name",

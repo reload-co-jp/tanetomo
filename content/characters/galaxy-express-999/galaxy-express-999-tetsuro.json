@@ -9,6 +9,11 @@
     "text": "主人公の少年。機械の体をただでくれるというアンドロメダの星を目指し、謎の美女メーテルとともに宇宙を走る列車999号に乗って旅をする。",
     "claimIds": ["ge-tetsuro-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "星野鉄郎は、『銀河鉄道の夜』の銀河を走る鉄道を設定・世界観のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「旅の連れとの別れ」も取り入れられている。",
+    "claimIds": ["ge-tetsuro-work", "ge-tetsuro-work-origin", "ge-tetsuro-myth"]
+  },
   "motifs": [
     {
       "aspect": "setting",

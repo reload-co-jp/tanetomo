@@ -10,6 +10,11 @@
     "text": "「ぬ〜べ〜のフィアンセ」を自称する雪女。岩手県出身。一度は山の神によって、伝説通りの冷酷な雪女の人格を吹き込まれてぬ〜べ〜と敵対する。",
     "claimIds": ["nb-yukime-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ゆきめは、怪談に語られる雪女本人として登場する。作品に取り入れられているのは、名前「雪女」。",
+    "claimIds": ["nb-yukime-work", "nb-yukime-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,16 @@
     "text": "月光館学園の3年生で、真田の幼なじみ。ぶっきらぼうだが情に厚く、動物好きで料理が得意。ペルソナを制御する劇薬を服用しながら戦う。",
     "claimIds": ["p3-shinji-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "荒垣真次郎は、カストルを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": [
+      "p3-shinji-work-persona",
+      "p3-shinji-work-death",
+      "p3-shinji-myth-death",
+      "p3-shinji-myth-share"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

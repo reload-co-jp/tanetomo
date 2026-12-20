@@ -9,6 +9,20 @@
     "text": "魔術師（キャスター）のクラスで召喚されたサーヴァント。真名はメディア。",
     "claimIds": ["fsn-caster-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "キャスターは、ギリシャ神話のメディア本人として登場する。作品に取り入れられているのは、名前「メディア（コルキスの魔女）」、武器・道具「誓いと裏切り」。",
+    "claimIds": [
+      "fsn-caster-work",
+      "fsn-caster-myth-family",
+      "fsn-caster-myth-witch",
+      "fsn-caster-myth-drugs",
+      "fsn-caster-work-rulebreaker",
+      "fsn-caster-myth-oath",
+      "fsn-caster-myth-brother",
+      "fsn-caster-myth-corinth"
+    ]
+  },
   "nameOrigin": {
     "text": "真名「メディア」は、ギリシャ神話のコルキスの王女で魔女のメディアに由来する。",
     "claimIds": ["fsn-caster-work", "fsn-caster-myth-witch"]

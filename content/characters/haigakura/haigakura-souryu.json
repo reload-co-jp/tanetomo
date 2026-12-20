@@ -9,6 +9,11 @@
     "text": "九つの顔をもつ水の邪神で、龍神。顔だけでなく体も九つあり、九人いる。共工の腹心で、かつて渾沌と結託して四凶を解き放った。",
     "claimIds": ["hg-sr-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "相柳は、中国神話の相柳本人として登場する。作品に取り入れられているのは、名前「相柳」。",
+    "claimIds": ["hg-sr-work", "hg-sr-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

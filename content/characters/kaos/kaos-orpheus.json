@@ -8,6 +8,17 @@
     "text": "人間の歌い手で、エウリュディケ（リディ）の夫。事故で死んだ妻を取り戻すため、ゼウスの息子ディオニュソスの導きで冥界へ下る。",
     "claimIds": ["kaos-or-work-death", "kaos-or-work-descent"]
   },
+  "relation": {
+    "type": "same",
+    "text": "オルフェウスは、ギリシャ神話のオルフェウス本人として登場する。作品に取り入れられているのは、エピソード「冥界下り」、立場・役割「ディオニュソスとの関わり」。",
+    "claimIds": [
+      "kaos-or-work-death",
+      "kaos-or-work-descent",
+      "kaos-or-work-end",
+      "kaos-or-myth-descent",
+      "kaos-or-myth-death"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

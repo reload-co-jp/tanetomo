@@ -9,6 +9,15 @@
     "text": "現代のロンドンに住む「顧問探偵」。卓越した観察と推理で事件を解く。アフガニスタン帰りの元軍医ジョン・ワトソンと、ベーカー街221Bで同居する。",
     "claimIds": ["sb-sherlock-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "シャーロック・ホームズは、『シャーロック・ホームズ』のシャーロック・ホームズ本人として登場する。作品に取り入れられているのは、名前「諮問探偵」、立場・役割「ワトソンとの出会い」。",
+    "claimIds": [
+      "sb-sherlock-work",
+      "sb-sherlock-myth-consult",
+      "sb-sherlock-myth-watson"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

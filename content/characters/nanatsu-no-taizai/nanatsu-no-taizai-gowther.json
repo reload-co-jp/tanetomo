@@ -10,6 +10,16 @@
     "text": "〈七つの大罪〉の一員で〈色欲の罪（ゴート・シン）〉。右胸に山羊の印をもつ。人の心に入りこみ記憶や精神を操る魔力「侵入（インベイション）」を使う。感情に乏しく、人の心の機微がわからない。正体は、同じ名をもつ魔神族の魔術士ゴウセルが作り出した人形である。",
     "claimIds": ["nnt-gw-work", "nnt-gw-work-doll"]
   },
+  "relation": {
+    "type": "model",
+    "text": "ゴウセルは、サー・ゴウザーをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、筋立て・展開「罪と贖い」も取り入れられている。",
+    "claimIds": [
+      "nnt-gw-work-doll",
+      "nnt-gw-myth-birth",
+      "nnt-gw-work",
+      "nnt-gw-myth-penance"
+    ]
+  },
   "nameOrigin": {
     "text": "中英語のロマンス『サー・ゴウザー』（Sir Gowther）の主人公と同じ名である。",
     "claimIds": ["nnt-gw-myth-birth", "nnt-gw-cmp"]

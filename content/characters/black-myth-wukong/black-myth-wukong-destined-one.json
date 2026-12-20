@@ -9,6 +9,21 @@
     "text": "本作の主人公である名もなき若い猿。孫悟空の死後、花果山の長老猿に送り出され、悟空の力が宿った宝具を集める旅に出る。旅の終わりに、自分こそが悟空の「心」を受け継ぐ後継者だと知らされる。",
     "claimIds": ["bmw-do-work", "bmw-do-work-end"]
   },
+  "relation": {
+    "type": "reincarnation",
+    "text": "天命人は、中国神話の孫悟空の転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、設定・世界観「孫悟空の後継者」、武器・道具「伸び縮みする棒」、能力「変化の術」、エピソード「二郎真君との戦い」。",
+    "claimIds": [
+      "bmw-do-work",
+      "bmw-do-myth-birth",
+      "bmw-do-myth-buddha",
+      "bmw-do-work-staff",
+      "bmw-do-myth-staff",
+      "bmw-do-myth-72",
+      "bmw-do-work-end",
+      "bmw-do-myth-erlang",
+      "bmw-do-myth-circlet"
+    ]
+  },
   "nameOrigin": {
     "text": "モデルは『西遊記』の孫悟空。天命人は悟空そのものではなく、悟空の跡を継ぐ者として描かれる。",
     "claimIds": ["bmw-do-work", "bmw-do-myth-birth"]

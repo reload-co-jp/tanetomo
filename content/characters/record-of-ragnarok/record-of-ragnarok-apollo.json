@@ -9,6 +9,15 @@
     "text": "神々の代表の一柱。ラグナロク第9回戦でスパルタ王レオニダスと戦い、勝利した。神器は「アルテミスの糸」。",
     "claimIds": ["ror-apollo-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "アポロンは、ギリシャ神話のアポロン本人として登場する。作品に取り入れられているのは、名前「光明神アポロン」、武器・道具「アルテミスの糸」。",
+    "claimIds": [
+      "ror-apollo-work",
+      "ror-apollo-myth-bow",
+      "ror-apollo-myth-twin"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

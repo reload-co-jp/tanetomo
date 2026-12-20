@@ -9,6 +9,11 @@
     "text": "世界政府の最高権力者「五老星」の一人で、「法務武神」。二対の巨大な牙をもつ大猪「封豨」に変身する能力をもち、その牙は刃に変化する。ルフィの「ギア5」の攻撃も通用しないほどの耐久力をもつ。",
     "claimIds": ["op-warcury-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "トップマン・ウォーキュリー聖は、封豨を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["op-warcury-work", "op-warcury-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

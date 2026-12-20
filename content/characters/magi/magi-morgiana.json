@@ -9,6 +9,11 @@
     "text": "ヒロイン。狩猟民族ファナリスの出身で、元は奴隷だったがアリババに救われ、彼の眷族となる。",
     "claimIds": ["magi-morgiana-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "モルジアナは、『千夜一夜物語』のモルジアナをモデルにした作品独自のキャラクターで、おもに立場・役割の面で元ネタを踏まえている。",
+    "claimIds": ["magi-morgiana-work", "magi-morgiana-myth"]
+  },
   "nameOrigin": {
     "text": "「アリババと40人の盗賊」に登場する女奴隷モルジアナにちなむ。",
     "claimIds": ["magi-morgiana-work", "magi-names-morgiana"]

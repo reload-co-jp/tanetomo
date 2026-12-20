@@ -11,6 +11,15 @@
     "text": "月に住む「月星人」を率いる月の女帝。1000年前の平安時代に地球侵略のため日本へやって来た征服者で、初代龍神に撃退された。現代に目覚め、龍の巫女の血を引くさやかを狙う。",
     "claimIds": ["yb-kaguya-work", "yb-kaguya-s2"]
   },
+  "relation": {
+    "type": "same",
+    "text": "かぐやは、日本の伝説のかぐや姫本人として登場する。作品に取り入れられているのは、名前「かぐや姫（竹取物語）」、エピソード「かぐや姫の難題」。",
+    "claimIds": [
+      "yb-kaguya-work",
+      "yb-kaguya-myth-treasures",
+      "yb-kaguya-myth-moon"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

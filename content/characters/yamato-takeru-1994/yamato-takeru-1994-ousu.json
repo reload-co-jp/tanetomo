@@ -9,6 +9,17 @@
     "text": "大王ケイコウの双子の王子の弟。不吉として捨てられたが、ヤマトヒメに育てられる。母と兄殺しの罪を着せられてクマソ討伐に向かい、のちに月の神ツクヨミが変身したヤマタノオロチと戦う。",
     "claimIds": ["ym94-os-work", "ym94-os-work-orochi"]
   },
+  "relation": {
+    "type": "same",
+    "text": "オウスは、日本神話のヤマトタケル本人として登場する。作品に取り入れられているのは、エピソード「女装してクマソを討つ」、設定・世界観「叔母ヤマトヒメ」、エピソード「ヤマタノオロチとの戦い」。",
+    "claimIds": [
+      "ym94-os-work",
+      "ym94-os-myth-kumaso",
+      "ym94-os-work-orochi",
+      "ym94-os-myth-sword",
+      "ym94-os-myth-orochi"
+    ]
+  },
   "nameOrigin": {
     "text": "『古事記』で倭建命の幼名とされる小碓命（おうすのみこと）から。",
     "claimIds": ["ym94-os-work", "ym94-os-myth-kumaso"]

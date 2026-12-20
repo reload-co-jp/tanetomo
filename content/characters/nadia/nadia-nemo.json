@@ -9,6 +9,16 @@
     "text": "潜水艦ノーチラス号の船長で、海洋生物学者。ネオ・アトランティス打倒とガーゴイルへの復讐に心血を注ぐ。その正体はナディアの父で、かつてのタルテソス王国の国王。",
     "claimIds": ["nadia-nemo-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ネモは、『海底二万里』のネモ船長本人として登場する。作品に取り入れられているのは、名前「ネモ船長とノーチラス号」、設定・世界観「王の素性」。",
+    "claimIds": [
+      "nadia-nemo-work-name",
+      "nadia-nemo-myth-nautilus",
+      "nadia-nemo-work",
+      "nadia-nemo-myth-dakkar"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は、ノーチラス号とともにヴェルヌの小説に登場するネモ船長から。",
     "claimIds": ["nadia-nemo-work-name"]

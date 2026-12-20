@@ -9,6 +9,16 @@
     "text": "生まれつき強大な魔力をもつ若き魔法使い。キャメロットの宮廷侍医ガイウスのもとに身を寄せ、王子アーサーの命を救ったことで彼の召使いとなる。魔法が禁じられた国で、正体を隠したままアーサーを守り続ける。",
     "claimIds": ["mbbc-mr-work", "mbbc-mr-work-gift"]
   },
+  "relation": {
+    "type": "same",
+    "text": "マーリンは、アーサー王伝説のマーリン本人として登場する。作品に取り入れられているのは、立場・役割「アーサーを守る魔術師」、エピソード「王の側近としての予言」。",
+    "claimIds": [
+      "mbbc-mr-work-gift",
+      "mbbc-mr-myth-birth",
+      "mbbc-mr-work-friend",
+      "mbbc-mr-myth-warn"
+    ]
+  },
   "nameOrigin": {
     "text": "アーサー王伝説の魔術師マーリンから。",
     "claimIds": ["mbbc-mr-work", "mbbc-mr-myth-birth"]

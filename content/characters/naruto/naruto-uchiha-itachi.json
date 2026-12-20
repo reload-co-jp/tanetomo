@@ -9,6 +9,18 @@
     "text": "木ノ葉隠れの抜け忍で、うちはサスケの兄。一族を滅ぼして里を抜け「暁」に加わったが、それは里とサスケを守るための任務だった。万華鏡写輪眼の開眼者で、作中最強クラスの忍の一人。",
     "claimIds": ["n-itachi-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "うちはイタチは、月読命（ツクヨミ）を能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「天照大御神」、武器・道具「須佐之男命と十拳剣」も取り入れられている。",
+    "claimIds": [
+      "n-itachi-work-tsukuyomi",
+      "n-itachi-myth-tsukuyomi",
+      "n-itachi-work-amaterasu",
+      "n-itachi-myth-three",
+      "n-itachi-work-totsuka",
+      "n-itachi-myth-orochi"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

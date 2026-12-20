@@ -2,7 +2,7 @@ import { Link } from "@/components/common/Link"
 import { stripInline } from "@/lib/content/text"
 import { motifAspects, type Character } from "@/lib/content/schema"
 import { getFiguresByIds, getWorksByIds } from "@/lib/content/repository"
-import { kindLabel } from "@/lib/entryKind"
+import { kindLabel, relationLabel, usedAspects } from "@/lib/entryKind"
 import { paths } from "@/lib/site"
 import { css, Style } from "@/lib/styles/css"
 import { winCss } from "@/lib/styles/global"
@@ -115,6 +115,16 @@ export const OriginSummary = ({
             <dd>{stripInline(character.nameOrigin.text)}</dd>
           </div>
         )}
+        {character.relation && (
+          <div style={{ display: "contents" }}>
+            <dt>元ネタとの関係</dt>
+            <dd>{relationLabel(character)}</dd>
+          </div>
+        )}
+        <div style={{ display: "contents" }}>
+          <dt>使われている設定</dt>
+          <dd>{usedAspects(character).join("・")}</dd>
+        </div>
         {character.motifs.map((motif, i) => {
           const figure = motif.figureId
             ? getFiguresByIds([motif.figureId])[0]

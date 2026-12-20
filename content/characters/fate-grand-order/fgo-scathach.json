@@ -9,6 +9,11 @@
     "text": "ランサーのサーヴァント。影の国の女王で、クー・フーリンに槍の技を教えた師。長く生きすぎて死ねなくなった存在とされ、死を望んでいる。2本の魔槍ゲイ・ボルグを操る。",
     "claimIds": ["fgo-sca-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "スカサハは、ケルト神話のスカアハ本人として登場する。作品に取り入れられているのは、立場・役割「クー・フーリンの師」、武器・道具「ゲイ・ボルグ」。",
+    "claimIds": ["fgo-sca-work", "fgo-sca-myth-teacher", "fgo-sca-myth-gaebolg"]
+  },
   "motifs": [
     {
       "aspect": "role",

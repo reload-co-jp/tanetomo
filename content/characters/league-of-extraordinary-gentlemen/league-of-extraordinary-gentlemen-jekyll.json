@@ -9,6 +9,11 @@
     "text": "自らの体で実験を重ねた末に二重人格となった科学者。ハイドの姿のときは、怪力と頑丈な体をもち、暴力を好む。パリで捕らえられ、罪の恩赦と引きかえに同盟に加わる。",
     "claimIds": ["lxg-jk-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ジキル博士／ハイド氏は、『ジキル博士とハイド氏』のジキル博士本人として登場する。作品に取り入れられているのは、能力「変身の薬」。",
+    "claimIds": ["lxg-jk-work", "lxg-jk-myth-potion", "lxg-jk-myth-carew"]
+  },
   "motifs": [
     {
       "aspect": "ability",

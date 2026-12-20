@@ -9,6 +9,15 @@
     "text": "『ペルソナ4』の主人公（アニメ版では鳴上悠）のクラスメートで、デパート「ジュネス」八十稲羽店の店長の息子。陽気で面倒見のよいムードメーカーで、主人公とともに最初にテレビの中の世界へ入る相棒的な存在。花村陽介自身は主人公ではない。",
     "claimIds": ["p4-yosuke-work", "p4-yosuke-hero"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "花村陽介は、スサノオを能力のモチーフとして取り入れた作品独自のキャラクター。ほかに、能力「児雷也（ジライヤ）」も取り入れられている。",
+    "claimIds": [
+      "p4-yosuke-work-jiraiya",
+      "p4-yosuke-myth",
+      "p4-yosuke-jiraiya-myth"
+    ]
+  },
   "motifs": [
     {
       "aspect": "ability",

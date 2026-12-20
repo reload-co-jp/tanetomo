@@ -10,6 +10,11 @@
     "text": "宮本武蔵の永遠のライバル。鬼丸によって蘇らされ、どこまでも伸びる妖刀「物干し竿」を操る。",
     "claimIds": ["yb-kojiro-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "佐々木小次郎は、史実の佐々木小次郎本人として登場する。作品に取り入れられているのは、武器・道具「長い太刀（物干し竿）」、名前「岩流小次郎」。",
+    "claimIds": ["yb-kojiro-work", "yb-kojiro-nitenki", "yb-kojiro-name"]
+  },
   "motifs": [
     {
       "aspect": "weapon",

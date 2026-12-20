@@ -9,6 +9,11 @@
     "text": "九界を旅するクレイトス親子を助ける「森の魔女」。その正体はヴァン神族の女神で、オーディンに追放された妻であり、敵として現れる神バルドルの母だった。",
     "claimIds": ["gow-freya-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "フレイヤは、北欧神話のフレイヤ本人として登場する。作品に取り入れられているのは、名前「フレイヤ」、立場・役割「フリッグ（バルドルの母）」。",
+    "claimIds": ["gow-freya-work", "gow-freya-myth", "gow-freya-myth-frigg"]
+  },
   "motifs": [
     {
       "aspect": "name",

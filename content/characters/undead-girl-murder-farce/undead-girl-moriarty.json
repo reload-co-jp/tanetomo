@@ -9,6 +9,11 @@
     "text": "怪物たちを擁する犯罪組織《夜宴》の首魁。",
     "claimIds": ["ugmf-moriarty-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "モリアーティ教授は、『シャーロック・ホームズ』のモリアーティ教授本人として登場する。作品に取り入れられているのは、名前「犯罪界のナポレオン」。",
+    "claimIds": ["ugmf-moriarty-work", "ugmf-moriarty-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

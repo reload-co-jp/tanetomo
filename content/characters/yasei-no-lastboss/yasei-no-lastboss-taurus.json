@@ -10,6 +10,11 @@
     "text": "覇道十二星天の一人で、「牡牛」の座を与えられたミノタウロス。本名はアステリオス。",
     "claimIds": ["lb-taurus-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "タウルスは、ギリシャ神話のミノタウロスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "claimIds": ["lb-taurus-work", "lb-taurus-myth"]
+  },
   "motifs": [
     {
       "aspect": "name",

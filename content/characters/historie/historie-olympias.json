@@ -10,6 +10,16 @@
     "text": "フィリッポス2世の第4王妃で、アレクサンドロスの実母。策略と剣技に長け、王宮でヘビを飼っている。息子に化粧をさせてあざを消し、もう一つの人格を育てた。",
     "claimIds": ["hs-olympias-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "オリュンピアスは、史書に伝わる王妃オリュンピアス本人として登場する。作品に取り入れられているのは、エピソード「蛇を扱う王妃」、立場・役割「フィリッポス暗殺の黒幕とされる王妃」。",
+    "claimIds": [
+      "hs-olympias-work",
+      "hs-olympias-myth-serpents",
+      "hs-olympias-plot",
+      "hs-olympias-myth-blame"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

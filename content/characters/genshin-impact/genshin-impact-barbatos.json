@@ -10,6 +10,11 @@
     "text": "七神の一柱で、風の国モンドを加護する風神。",
     "claimIds": ["gi-bb-work"]
   },
+  "relation": {
+    "type": "namesake",
+    "text": "バルバトスは、ソロモン72柱の悪魔バルバトスの名前を借りた作品独自のキャラクター。",
+    "claimIds": ["gi-bb-work", "gi-bb-myth"]
+  },
   "nameOrigin": {
     "text": "名前は、魔術書『ゴエティア』に記されたソロモン72柱の悪魔の一体と同じである。",
     "claimIds": ["gi-bb-myth", "gi-bb-cmp"]

@@ -9,6 +9,11 @@
     "text": "エジプトの神アヌビス。人見知りで、トトにしか理解できない独特の言葉を話す。",
     "claimIds": ["kami-anubis-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "アヌビス・マアトは、エジプト神話のアヌビス本人として登場する。作品に取り入れられているのは、名前「死者の神アヌビス」、名前「真理の女神マアト」。",
+    "claimIds": ["kami-anubis-work", "kami-anubis-myth-scale"]
+  },
   "motifs": [
     {
       "aspect": "name",

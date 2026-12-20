@@ -9,6 +9,15 @@
     "text": "バーサーカーのサーヴァント。秦末に「西楚の覇王」を名乗った項羽が、人馬一体の異形の姿で現界した。妻の虞美人（虞美人も別のサーヴァントとして登場する）とともに描かれる。",
     "claimIds": ["fgo-xiangyu-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "項羽は、史実の項羽本人として登場する。作品に取り入れられているのは、名前「西楚の覇王」、エピソード「垓下の歌と虞美人」。",
+    "claimIds": [
+      "fgo-xiangyu-work",
+      "fgo-xiangyu-myth-hegemon",
+      "fgo-xiangyu-myth-gaixia"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

@@ -9,6 +9,24 @@
     "text": "五丈原で病死した蜀の軍師諸葛亮が、若い姿でハロウィンの渋谷に転生した姿。歌手を目指す月見英子の歌に心を打たれ、彼女の軍師（マネージャー）になる。",
     "claimIds": ["pk-zl-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "諸葛孔明は、三国志の諸葛亮本人として登場する。作品に取り入れられているのは、名前「諸葛亮（蜀の丞相）」、外見「綸巾・鶴氅・羽扇」、エピソード「五丈原での死」、立場・役割「主君劉備と三顧の礼」。",
+    "claimIds": [
+      "pk-zl-work-name",
+      "pk-zl-myth-name",
+      "pk-zl-myth-appearance",
+      "pk-zl-work",
+      "pk-zl-work-sima",
+      "pk-zl-myth-death",
+      "pk-zl-myth-statue",
+      "pk-zl-work-liubei",
+      "pk-zl-myth-threevisits",
+      "pk-zl-work-tactics",
+      "pk-zl-myth-wind",
+      "pk-zl-myth-emptyfort"
+    ]
+  },
   "nameOrigin": {
     "text": "モデルは三国時代に蜀の丞相を務めた諸葛亮。拱手の姿勢で「姓は諸葛、名は亮、字は孔明」と名乗る。",
     "claimIds": ["pk-zl-work-name", "pk-zl-myth-name"]

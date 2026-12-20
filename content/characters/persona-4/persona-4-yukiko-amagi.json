@@ -9,6 +9,11 @@
     "text": "主人公のクラスメート。全国的に有名な老舗旅館「天城屋旅館」の一人娘で、次期女将。",
     "claimIds": ["p4-yukiko-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "天城雪子は、天照大御神を能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p4-yukiko-work-persona", "p4-yukiko-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

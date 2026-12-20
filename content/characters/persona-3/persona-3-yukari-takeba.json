@@ -9,6 +9,11 @@
     "text": "主人公のクラスメイトで弓道部の少女。明るく勝気な性格。父親は10年前の研究所の爆発事故で亡くなっている。",
     "claimIds": ["p3-yukari-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "岳羽ゆかりは、イオ→イシスを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["p3-yukari-work-persona", "p3-yukari-myth"]
+  },
   "motifs": [
     {
       "aspect": "ability",

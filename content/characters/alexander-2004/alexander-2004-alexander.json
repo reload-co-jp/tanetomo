@@ -9,6 +9,16 @@
     "text": "マケドニアの王。父フィリッポス2世の暗殺後に王位を継ぎ、ペルシア帝国への遠征でダレイオス3世を破り、インドまで進軍する。ホメロスの英雄アキレウスに自らを重ね、親友ヘファイスティオンをパトロクロスになぞらえる。",
     "claimIds": ["ax04-ax-work", "ax04-ax-work-achilles"]
   },
+  "relation": {
+    "type": "same",
+    "text": "アレクサンドロスは、史実のアレクサンドロス大王本人として登場する。作品に取り入れられているのは、性格「アキレウスへのあこがれ」、称号・肩書き「ゼウスの子」。",
+    "claimIds": [
+      "ax04-ax-work-achilles",
+      "ax04-ax-myth-achilles",
+      "ax04-ax-work",
+      "ax04-ax-myth-amun"
+    ]
+  },
   "nameOrigin": {
     "text": "マケドニアの王アレクサンドロス3世（大王）そのもの。",
     "claimIds": ["ax04-ax-work", "ax04-ax-myth-achilles"]

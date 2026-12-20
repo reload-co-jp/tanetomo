@@ -9,6 +9,16 @@
     "text": "バティアトゥスの剣闘士養成所のガリア人剣闘士。最初は見下されていた新入りから、ガンニクスに次ぐ名声をもつ剣闘士にのしあがる。のちにスパルタクスとともに養成所への反乱に加わる。",
     "claimIds": ["spz-cx-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "クリクススは、史実のクリクスス本人として登場する。作品に取り入れられているのは、立場・役割「ガリア人の剣闘士」、エピソード「スパルタクスとの共闘」。",
+    "claimIds": [
+      "spz-cx-work",
+      "spz-cx-myth-lieutenant",
+      "spz-cx-work-revolt",
+      "spz-cx-myth-death"
+    ]
+  },
   "motifs": [
     {
       "aspect": "role",

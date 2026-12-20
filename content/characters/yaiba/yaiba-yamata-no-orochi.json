@@ -11,6 +11,11 @@
     "text": "原作最終章の敵。かつてスサノオに大地へ封印された太古の魔物で、人間の邪気を吸って巨大化し、日本列島そのものがオロチと化していた。鬼丸によって復活させられる。",
     "claimIds": ["yb-orochi-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヤマタノオロチは、日本神話のヤマタノオロチ本人として登場する。作品に取り入れられているのは、名前「八俣遠呂智（ヤマタノオロチ）」、エピソード「スサノオのオロチ退治」。",
+    "claimIds": ["yb-orochi-work", "yb-orochi-myth-body", "yb-orochi-myth-slay"]
+  },
   "motifs": [
     {
       "aspect": "name",

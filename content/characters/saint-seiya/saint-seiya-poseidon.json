@@ -9,6 +9,11 @@
     "text": "海を支配する神として登場し、アテナと対立する。",
     "claimIds": ["ss-poseidon-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、名前「ポセイドン（海の神）」。",
+    "claimIds": ["ss-poseidon-work", "ss-poseidon-myth-sea"]
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の海の神ポセイドンの名を、そのまま用いている。",
     "claimIds": ["ss-poseidon-work", "ss-poseidon-myth-sea"]

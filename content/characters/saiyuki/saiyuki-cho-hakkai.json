@@ -9,6 +9,16 @@
     "text": "三蔵一行の一人。穏やかな物腰の青年で、白竜（ハクリュウ）が変身したジープを運転する。もとは猪悟能という人間だったが、愛する女性・花喃を妖怪に奪われ、多くの妖怪を殺してその血を浴び、妖怪となった。",
     "claimIds": ["sy-hakkai-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "猪八戒は、『西遊記』の猪八戒をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「女性をめぐる過去」も取り入れられている。",
+    "claimIds": [
+      "sy-hakkai-work",
+      "sy-hakkai-work-name",
+      "sy-hakkai-myth-name",
+      "sy-hakkai-myth-origin"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

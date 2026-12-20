@@ -10,6 +10,19 @@
     "text": "九蛇海賊団の一員で、ボア・ハンコックの妹。「ゴルゴン三姉妹」の次女。ヘビヘビの実 モデル“アナコンダ”の能力者で、アナコンダや半人半蛇の姿に変身する。",
     "claimIds": ["op-sandersonia-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ボア・サンダーソニアは、ゴルゴン三姉妹を名前のモチーフとして取り入れた作品独自のキャラクター。ほかに、外見「蛇の姿」、エピソード「天竜人の奴隷」も取り入れられている。",
+    "claimIds": [
+      "op-sandersonia-work",
+      "op-sandersonia-work-origin",
+      "op-sandersonia-myth",
+      "op-sandersonia-myth-mortal",
+      "op-sandersonia-myth-stone",
+      "op-sandersonia-work-slave",
+      "op-sandersonia-myth-punish"
+    ]
+  },
   "nameOrigin": {
     "text": "「ゴルゴン三姉妹」という呼び名は、ギリシャ神話のゴルゴン（ステンノ・エウリュアレ・メデューサ）にもとづく。",
     "claimIds": ["op-sandersonia-work-origin", "op-sandersonia-myth"]

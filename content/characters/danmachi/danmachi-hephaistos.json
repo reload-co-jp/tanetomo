@@ -9,6 +9,18 @@
     "text": "ヘファイストス・ファミリアを率いる女神で、ヘスティアの神友。",
     "claimIds": ["dm-hephaistos-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘファイストスは、ギリシャ神話のヘパイストス本人として登場する。作品に取り入れられているのは、名前「ヘパイストス（鍛冶の神）」、武器・道具「神々と英雄の武具づくり」。",
+    "claimIds": [
+      "dm-hephaistos-work",
+      "dm-hephaistos-work-smith",
+      "dm-hephaistos-myth-house",
+      "dm-hephaistos-myth-forge",
+      "dm-hephaistos-work-knife",
+      "dm-hephaistos-myth-heracles"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の鍛冶の神ヘパイストス（ヘファイストス）に由来する。",
     "claimIds": ["dm-hephaistos-work", "dm-hephaistos-myth-forge"]

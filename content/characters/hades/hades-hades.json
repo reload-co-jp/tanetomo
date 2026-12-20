@@ -9,6 +9,16 @@
     "text": "冥界の王で、主人公ザグレウスの父。地上への脱出は不可能だと言い放ち、冥界の怪物たちを差し向けて息子の脱出を阻む。館ではペルセポネの名を口にすることを禁じている。",
     "claimIds": ["hds-ha-work", "hds-ha-work-persephone"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ハデスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、立場・役割「冥界の王」、エピソード「ペルセポネとザクロ」。",
+    "claimIds": [
+      "hds-ha-work",
+      "hds-ha-myth-lot",
+      "hds-ha-work-persephone",
+      "hds-ha-myth-pomegranate"
+    ]
+  },
   "nameOrigin": {
     "text": "ギリシャ神話の冥界の王ハデスから。",
     "claimIds": ["hds-ha-work", "hds-ha-myth-lot"]

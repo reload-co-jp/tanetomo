@@ -11,6 +11,11 @@
     "text": "鬼三兄妹の長男で、巨大な体躯の赤鬼。ぬ〜べ〜の「鬼の手」はこの鬼を左手に封印したもの。弟の絶鬼は青鬼、妹は眠鬼。",
     "claimIds": ["nb-haki-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "覇鬼は、民間伝承の赤鬼・青鬼を外見のモチーフとして取り入れた作品独自のキャラクター。",
+    "claimIds": ["nb-haki-work", "nb-haki-myth"]
+  },
   "motifs": [
     {
       "aspect": "appearance",

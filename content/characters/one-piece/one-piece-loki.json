@@ -9,6 +9,11 @@
     "text": "巨人族の国エルバフの王子で、ハラルド王の息子。悪魔の実「リュウリュウの実 幻獣種 モデル“ニーズヘッグ”」の能力者で、大槌「ラグニル」を武器とする。",
     "claimIds": ["op-loki-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "ロキは、北欧神話のロキをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、能力「竜ニーズヘッグ」も取り入れられている。",
+    "claimIds": ["op-loki-work", "op-loki-myth-giant", "op-loki-myth-nidhogg"]
+  },
   "motifs": [
     {
       "aspect": "name",

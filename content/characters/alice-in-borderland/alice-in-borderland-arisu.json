@@ -9,6 +9,16 @@
     "text": "主人公。人のいない「今際の国」に迷い込み、命がけの「げぇむ」に挑む青年。挫折と再起を繰り返しながら、国の謎に迫っていく。",
     "claimIds": ["aib-arisu-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "アリスは、『不思議の国のアリス』のアリスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「夢からの帰還」も取り入れられている。",
+    "claimIds": [
+      "aib-arisu-work",
+      "aib-arisu-myth-hole",
+      "aib-arisu-work-end",
+      "aib-arisu-myth-wake"
+    ]
+  },
   "nameOrigin": {
     "text": "本名は有栖良平（ありす りょうへい）。作中の多くの人物と同じく『不思議の国のアリス』にちなむ名前で、主人公アリスにあたる。",
     "claimIds": ["aib-arisu-work", "aib-names"]

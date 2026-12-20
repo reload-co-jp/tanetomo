@@ -9,6 +9,16 @@
     "text": "セネガルからの移民の一人息子で、プロの泥棒。父が富豪ペレグリニに首飾り盗難の罪を着せられて獄中で命を絶った25年後、父から贈られたアルセーヌ・ルパンの本に触発されて、父の汚名をすすぎペレグリニ家に復讐しようとする。",
     "claimIds": ["lpn-as-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "アサン・ディオプは、怪盗紳士ルパンを性格のモチーフとして取り入れた作品独自のキャラクター。ほかに、名前「ラウールという名」も取り入れられている。",
+    "claimIds": [
+      "lpn-as-work",
+      "lpn-as-myth-arrest",
+      "lpn-as-work-raoul",
+      "lpn-as-myth-raoul"
+    ]
+  },
   "motifs": [
     {
       "aspect": "personality",

@@ -9,6 +9,19 @@
     "text": "本作の主人公。ゼウスの息子として生まれたが、ハデスの部下に人間になる薬を飲まされ、人間界で羊飼いの夫婦に育てられる。神に戻るため「本当のヒーロー」を目指す。",
     "claimIds": ["dh-hercules-work", "dh-hercules-work-potion"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（ゼウスの子）」、エピソード「人間から神へ」。",
+    "claimIds": [
+      "dh-hercules-work",
+      "dh-hercules-work-mother",
+      "dh-hercules-myth-birth",
+      "dh-hercules-myth-snakes",
+      "dh-hercules-work-hero",
+      "dh-hercules-myth-labors",
+      "dh-hercules-myth-ascend"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の英雄ヘラクレスそのもの。",
     "claimIds": ["dh-hercules-work", "dh-hercules-myth-birth"]

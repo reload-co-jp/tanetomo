@@ -9,6 +9,11 @@
     "text": "潜水艦ノーチラス号の船長で、すぐれた剣士であり科学者。同盟に加わり、ノーチラス号で仲間たちをヴェネツィアへ運ぶ。",
     "claimIds": ["lxg-nm-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ネモ船長は、『海底二万里』のネモ船長本人として登場する。作品に取り入れられているのは、設定・世界観「ノーチラス号」。",
+    "claimIds": ["lxg-nm-work", "lxg-nm-myth-nautilus"]
+  },
   "motifs": [
     {
       "aspect": "setting",

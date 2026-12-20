@@ -9,6 +9,17 @@
     "text": "稀代の大陰陽師で、主人公・昌浩の祖父。80歳近いがとても元気で、天狐・葛の葉を母にもち、稀に見る霊力の強さを誇る。配下の十二神将を朋友と呼ぶ。",
     "claimIds": ["sho-sm-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "安倍晴明は、日本の伝説の安倍晴明本人として登場する。作品に取り入れられているのは、能力「式神を使う陰陽師」、エピソード「道摩法師との対決」。",
+    "claimIds": [
+      "sho-sm-work",
+      "sho-sm-work-rikon",
+      "sho-sm-myth-kazan",
+      "sho-sm-work-shoshi",
+      "sho-sm-myth-doma"
+    ]
+  },
   "nameOrigin": {
     "text": "平安時代の陰陽師・安倍晴明そのもの。",
     "claimIds": ["sho-sm-work", "sho-sm-myth-kazan"]

@@ -10,6 +10,16 @@
     "text": "「伝説の三忍」の一人で、蛞蝓を口寄せする医療忍者。のちに五代目火影となり、サクラの師となる。",
     "claimIds": ["nrts-work"]
   },
+  "relation": {
+    "type": "model",
+    "text": "綱手は、児雷也豪傑譚の綱手をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、能力「蝦蟇・蛇・蛞蝓の三すくみ」も取り入れられている。",
+    "claimIds": [
+      "nrts-work",
+      "nrts-myth",
+      "nrts-work-sannin",
+      "nrts-myth-sansukumi"
+    ]
+  },
   "nameOrigin": {
     "text": "名前は、江戸時代の合巻『児雷也豪傑譚』の登場人物「綱手」から。",
     "claimIds": ["nrts-myth", "nrts-work-origin"]

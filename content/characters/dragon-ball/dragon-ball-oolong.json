@@ -9,6 +9,15 @@
     "text": "変身術を使うブタ。悟空たちと出会う前は村を脅して娘たちをさらっていたが、悟空とブルマにこらしめられて仲間になる。作者の鳥山明は、初期の登場人物の多くを『西遊記』をもとに作っており、ウーロンは猪八戒にあたる。",
     "claimIds": ["db-oolong-work"]
   },
+  "relation": {
+    "type": "motif",
+    "text": "ウーロンは、猪八戒を外見のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「村の娘をめぐる騒動」も取り入れられている。",
+    "claimIds": [
+      "db-oolong-work",
+      "db-oolong-myth-origin",
+      "db-oolong-myth-gao"
+    ]
+  },
   "motifs": [
     {
       "aspect": "appearance",

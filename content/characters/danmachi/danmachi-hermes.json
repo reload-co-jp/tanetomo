@@ -9,6 +9,16 @@
     "text": "ヘルメス・ファミリアを率いる男神。団長はアスフィ・アル・アンドロメダ。",
     "claimIds": ["dm-hermes-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、性格「策略家」、立場・役割「神々の伝令」。",
+    "claimIds": [
+      "dm-hermes-work-scheme",
+      "dm-hermes-myth-cattle",
+      "dm-hermes-work-ouranos",
+      "dm-hermes-myth-herald"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の神々の使者ヘルメスに由来する。",
     "claimIds": ["dm-hermes-work", "dm-hermes-myth-herald"]

@@ -37,7 +37,12 @@ import {
 } from "@/lib/content/repository"
 import { stripInline } from "@/lib/content/text"
 import { characterTile } from "@/lib/characterTile"
-import { kindLabel, kindsLabel } from "@/lib/entryKind"
+import {
+  kindLabel,
+  kindsLabel,
+  relationLabel,
+  usedAspects,
+} from "@/lib/entryKind"
 import { JsonLd } from "@/components/seo/JsonLd"
 import {
   buildMetadata,
@@ -216,6 +221,25 @@ const styles = css`
     max-height: min(60vh, 480px);
     margin-inline: 0;
   }
+  .t-relation {
+    display: grid;
+    grid-template-columns: 8em 1fr;
+    max-width: 40em;
+    font-size: 0.95rem;
+    border-top: 1px solid ${color.border};
+    margin-bottom: 12px;
+  }
+  .t-relation dt,
+  .t-relation dd {
+    padding: 8px 0;
+    border-bottom: 1px solid ${color.border};
+    line-height: 1.7;
+  }
+  .t-relation dt {
+    color: ${color.accentDeep};
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
   .t-compare {
     padding-left: 1.4em;
     max-width: 40em;
@@ -307,6 +331,50 @@ const Page = async ({ params }: Props) => {
               </p>
             </Section>
           )}
+
+          <Section
+            title="元ネタとの関係・使われている設定"
+            en="Relation"
+            id="relation"
+          >
+            <dl className="t-relation">
+              {character.relation && (
+                <>
+                  <dt>元ネタとの関係</dt>
+                  <dd>{relationLabel(character)}</dd>
+                </>
+              )}
+              {motifFigures.length > 0 && (
+                <>
+                  <dt>元ネタの人物</dt>
+                  <dd>
+                    {motifFigures.map((f, i) => (
+                      <span key={f.id}>
+                        {i > 0 && "、"}
+                        <Link href={paths.figure(f.slug)}>{f.name}</Link>
+                      </span>
+                    ))}
+                  </dd>
+                </>
+              )}
+              <dt>使われている設定</dt>
+              <dd>
+                {usedAspects(character).join("・")}（
+                <Link href="#motifs-title">モチーフの詳細</Link>）
+              </dd>
+            </dl>
+            {character.relation?.text && (
+              <p className="t-char__block">
+                <EvidenceText
+                  value={{
+                    text: character.relation.text,
+                    claimIds: character.relation.claimIds,
+                  }}
+                  claims={claims}
+                />
+              </p>
+            )}
+          </Section>
 
           <AdSlot slot={site.adSlots.inArticle} variant="in-article" />
 

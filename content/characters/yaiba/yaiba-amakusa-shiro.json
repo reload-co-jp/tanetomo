@@ -11,6 +11,16 @@
     "text": "「島原の乱」の首謀者。鬼丸が狐を媒介に魂を呼び込んで蘇らせた。阿蘇山で刃と化け合戦を繰り広げ、本性の九尾の狐の姿で刃を苦しめる。",
     "claimIds": ["yb-amakusa-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "天草四郎時貞は、史実の天草四郎本人として登場する。作品に取り入れられているのは、名前「天草四郎（島原の乱）」、外見「九尾の狐」。",
+    "claimIds": [
+      "yb-amakusa-work",
+      "yb-amakusa-hist1",
+      "yb-amakusa-hist2",
+      "yb-amakusa-nine"
+    ]
+  },
   "motifs": [
     {
       "aspect": "name",

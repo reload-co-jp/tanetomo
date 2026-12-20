@@ -10,6 +10,11 @@
     "text": "ペルシアにスパイ容疑で追われる哲学者で、旅の途中のエウメネスと知り合う。フィリッポスの友人で、マケドニアで「ミエザの学校」を開く。",
     "claimIds": ["hs-aristotle-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "アリストテレスは、史書に伝わる哲学者アリストテレス本人として登場する。作品に取り入れられているのは、エピソード「ミエザの学校」。",
+    "claimIds": ["hs-aristotle-work", "hs-aristotle-myth"]
+  },
   "motifs": [
     {
       "aspect": "episode",

@@ -9,6 +9,11 @@
     "text": "オリュンポスの神の一柱で、海の神。メリノエに敵を押し流す波の力を授ける。",
     "claimIds": ["h2-pos-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ポセイドンは、ギリシャ神話のポセイドン本人として登場する。作品に取り入れられているのは、立場・役割「海の神」。",
+    "claimIds": ["h2-pos-work", "h2-pos-myth-lot"]
+  },
   "motifs": [
     {
       "aspect": "role",

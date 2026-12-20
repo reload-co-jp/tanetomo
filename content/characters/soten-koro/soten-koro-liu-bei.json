@@ -9,6 +9,11 @@
     "text": "非常に長い腕と大きな耳をもち、江戸っ子のべらんめえ口調で話す男。昼は草鞋を売り、夜は侠の頭として民を助けていた。関羽・張飛と義兄弟の契りを交わし、徒手空拳から天下を狙う。",
     "claimIds": ["stk-lb-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "劉備は、三国志の劉備本人として登場する。作品に取り入れられているのは、外見「大きな耳」、エピソード「義兄弟の契り」。",
+    "claimIds": ["stk-lb-work", "stk-lb-myth-ears", "stk-lb-myth-oath"]
+  },
   "motifs": [
     {
       "aspect": "appearance",

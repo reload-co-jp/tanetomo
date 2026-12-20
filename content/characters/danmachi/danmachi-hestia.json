@@ -9,6 +9,18 @@
     "text": "主人公ベル・クラネルが所属するヘスティア・ファミリアの主神。物語開始時、ファミリアの眷族はベル一人だけだった。",
     "claimIds": ["dm-hestia-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "ヘスティアは、ギリシャ神話のヘスティア本人として登場する。作品に取り入れられているのは、名前「ヘスティア（炉の女神）」、性格「求婚を拒んだ処女神」。",
+    "claimIds": [
+      "dm-hestia-work",
+      "dm-hestia-work-hearth",
+      "dm-hestia-myth-kids",
+      "dm-hestia-myth-hearth",
+      "dm-hestia-work-virgin",
+      "dm-hestia-myth-virgin"
+    ]
+  },
   "nameOrigin": {
     "text": "名前はギリシャ神話の炉（かまど）の女神ヘスティアに由来する。",
     "claimIds": ["dm-hestia-work-hearth", "dm-hestia-myth-kids"]

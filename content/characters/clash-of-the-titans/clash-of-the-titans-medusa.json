@@ -9,6 +9,16 @@
     "text": "冥界に棲むゴルゴン。その首が、海の怪物クラーケンを倒す武器になると明かされ、ペルセウスたちはその神殿に乗り込む。",
     "claimIds": ["cot10-me-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "メデューサは、ギリシャ神話のメデューサ本人として登場する。作品に取り入れられているのは、エピソード「盾に映して首を斬る」、能力「石に変える首」。",
+    "claimIds": [
+      "cot10-me-work",
+      "cot10-me-myth-shield",
+      "cot10-me-work-kraken",
+      "cot10-me-myth-stone"
+    ]
+  },
   "motifs": [
     {
       "aspect": "episode",

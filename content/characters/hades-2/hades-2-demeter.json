@@ -9,6 +9,11 @@
     "text": "オリュンポスの神の一柱で、主人公メリノエに力（恩恵）を授ける。冬と収穫の女神として、敵を凍えさせる冷気の力を与える。",
     "claimIds": ["h2-dem-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "デメテルは、ギリシャ神話のデメテル本人として登場する。作品に取り入れられているのは、立場・役割「実りの女神」。",
+    "claimIds": ["h2-dem-work", "h2-dem-myth-famine"]
+  },
   "motifs": [
     {
       "aspect": "role",

@@ -9,6 +9,16 @@
     "text": "赤のアサシンのマスターで、聖堂教会から派遣された監督役を兼ねる若い神父。その正体は人間ではなく、第三次聖杯戦争で召喚されたルーラーのサーヴァント、天草四郎時貞。60年にわたって次の聖杯戦争を待ち続け、聖杯による「全人類の救済」を願う。",
     "claimIds": ["fapo-sk-work"]
   },
+  "relation": {
+    "type": "same",
+    "text": "シロウ・コトミネは、史実の天草四郎本人として登場する。作品に取り入れられているのは、名前「天草四郎時貞」、能力「奇跡を成した両腕」。",
+    "claimIds": [
+      "fapo-sk-work",
+      "fapo-sk-myth-hatto",
+      "fapo-sk-work-arms",
+      "fapo-sk-myth-death"
+    ]
+  },
   "nameOrigin": {
     "text": "真名は、島原・天草一揆の総大将となった天草四郎時貞。",
     "claimIds": ["fapo-sk-work", "fapo-sk-myth-hatto"]

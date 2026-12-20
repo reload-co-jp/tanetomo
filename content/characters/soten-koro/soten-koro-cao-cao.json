@@ -9,6 +9,16 @@
     "text": "本作の主人公。既存の概念にとらわれない破格の発想と才覚をもつ英傑で、虐殺も粛清もいとわぬ覇業から「乱世の奸雄」と評される。才能があれば出自や経歴に関係なく人を用いる。",
     "claimIds": ["stk-cc-work", "stk-cc-work-talent"]
   },
+  "relation": {
+    "type": "same",
+    "text": "曹操は、三国志の曹操本人として登場する。作品に取り入れられているのは、称号・肩書き「乱世の奸雄」、性格「唯才是挙（才能による登用）」。",
+    "claimIds": [
+      "stk-cc-work",
+      "stk-cc-myth-kanyu",
+      "stk-cc-work-talent",
+      "stk-cc-myth-talent"
+    ]
+  },
   "nameOrigin": {
     "text": "後漢末の武将・政治家で、魏の基礎を築いた曹操（字は孟徳）そのもの。",
     "claimIds": ["stk-cc-work", "stk-cc-myth-talent"]

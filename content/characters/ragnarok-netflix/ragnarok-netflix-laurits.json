@@ -9,6 +9,11 @@
     "text": "主人公マグネの異父弟で、巨人族の一家ユトゥル家の長ヴィダルの実の息子。いたずらの神ロキの生まれ変わりとして描かれる。",
     "claimIds": ["rgnf-la-work"]
   },
+  "relation": {
+    "type": "reincarnation",
+    "text": "ラウリッツ・セイエルは、北欧神話のロキの転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、立場・役割「巨人の血を引くいたずら者」。",
+    "claimIds": ["rgnf-la-work", "rgnf-la-myth-origin"]
+  },
   "motifs": [
     {
       "aspect": "role",
