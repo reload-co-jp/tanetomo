@@ -5,14 +5,29 @@
   "reading": "あれっしー",
   "alternativeNames": [],
   "workId": "jojo-stardust-crusaders",
+  "hook": {
+    "text": "影に触れた相手を子どもに戻してしまうスタンド「セト神」。弱い者いじめを好むアレッシーの能力だ。元ネタのエジプト神話のセトは、兄オシリスを謀殺して王位を奪い、成長途上の甥ホルスと王位を争って、その目を奪った神だった。",
+    "claimIds": [
+      "jj-alessi-work",
+      "jj-alessi-work-set",
+      "jj-alessi-myth",
+      "jj-alessi-myth-eye"
+    ]
+  },
   "description": {
     "text": "子どものような弱い者をいじめることに快楽を覚える陰湿なスタンド使い。スタンド「セト神」で相手を幼児に戻し、相対的に有利な立場をとる。",
     "claimIds": ["jj-alessi-work", "jj-alessi-work-nine"]
   },
   "relation": {
     "type": "motif",
-    "text": "アレッシーは、セトを能力のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["jj-alessi-work-set", "jj-alessi-myth", "jj-alessi-myth-eye"]
+    "text": "エジプト神話のセトをスタンド名のモチーフにした人物。原典のセトは、若い甥ホルスを相手に王位を争った年長者の神である。弱い者を狙うアレッシーの人物像と、子どもに戻した相手を襲う能力には、若きホルスを脅かすセトのイメージを重ねて読むこともできる。",
+    "claimIds": [
+      "jj-alessi-work",
+      "jj-alessi-work-set",
+      "jj-alessi-myth",
+      "jj-alessi-myth-eye",
+      "jj-alessi-cmp"
+    ]
   },
   "motifs": [
     {

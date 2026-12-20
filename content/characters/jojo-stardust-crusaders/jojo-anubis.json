@@ -5,14 +5,23 @@
   "reading": "あぬびすしん",
   "alternativeNames": [],
   "workId": "jojo-stardust-crusaders",
+  "hook": {
+    "text": "持ち主を次々に乗り換え、戦うたびに相手の動きを覚えて強くなる妖刀。宿るスタンドの名は「アヌビス神」。だが元ネタのアヌビスは、剣をとって戦う神ではない。ジャッカルの頭をもち、死者の心臓を量る天秤に立ち会う、墓とミイラづくりの神なのだ。",
+    "claimIds": ["jj-anubis-work", "jj-anubis-myth", "jj-anubis-cmp"]
+  },
   "description": {
     "text": "自我をもつ三日月刀に宿った特殊なスタンド。本体は500年前の刀鍛冶ですでに故人。刀を抜いた者を「新しい本体」として操り、戦うほど相手の動きを覚えて強くなる。",
     "claimIds": ["jj-anubis-work", "jj-anubis-work-nine"]
   },
   "relation": {
     "type": "motif",
-    "text": "アヌビス神は、アヌビスを名前のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["jj-anubis-work-blade", "jj-anubis-myth"]
+    "text": "エジプト神話のアヌビスをスタンド名と姿のモチーフにしたスタンド。半人半獣の姿は、ジャッカルの頭で表される原典のアヌビスを受け継いでいる。一方、死者を守り冥界へ導く神である原典に対し、「持ち主を乗り換えていく妖刀」という性格は作品独自の設定である。",
+    "claimIds": [
+      "jj-anubis-work",
+      "jj-anubis-work-blade",
+      "jj-anubis-myth",
+      "jj-anubis-cmp"
+    ]
   },
   "motifs": [
     {

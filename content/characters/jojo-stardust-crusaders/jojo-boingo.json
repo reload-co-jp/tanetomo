@@ -5,14 +5,23 @@
   "reading": "ぼいんご",
   "alternativeNames": [],
   "workId": "jojo-stardust-crusaders",
+  "hook": {
+    "text": "本に浮かび上がる漫画が、ごく近い未来を予言する。しかもその内容は、絶対に覆らない。スタンド「トト神」の名の由来は、エジプト神話の書物の神トトだ。トトは死者の裁判で、心臓の計量の結果を書き記す神々の書記だった。書かれたことは、動かない。",
+    "claimIds": ["jj-boingo-work-thoth", "jj-boingo-myth", "jj-boingo-cmp"]
+  },
   "description": {
     "text": "オインゴボインゴ兄弟の弟。兄以外とは口もきけないほど内気だが、スタンド「トト神」の予言は絶対だという点だけは確信をもって語る。",
     "claimIds": ["jj-boingo-work", "jj-boingo-work-nine"]
   },
   "relation": {
     "type": "motif",
-    "text": "ボインゴは、トト（トート）を能力のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["jj-boingo-work-thoth", "jj-boingo-myth"]
+    "text": "エジプト神話の書物の神トトをスタンド名のモチーフにした人物。原典のトトは裁きの結果を「書き記す」神であり、本に描かれた漫画が未来を確定させるという「トト神」の能力は、書かれたことが動かぬ記録になるという書記の神のイメージと結びつけて読める。",
+    "claimIds": [
+      "jj-boingo-work",
+      "jj-boingo-work-thoth",
+      "jj-boingo-myth",
+      "jj-boingo-cmp"
+    ]
   },
   "motifs": [
     {

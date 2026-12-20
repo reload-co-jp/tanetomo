@@ -4,20 +4,30 @@
   "name": "ゼウス",
   "reading": "ぜうす",
   "workId": "kaos",
+  "hook": {
+    "text": "額に現れた一本のしわに、神々の王ゼウスがおびえている。それが王座を失う予言の「線」ではないかと。滑稽に見えるが、これはギリシャ神話の王たちの宿命だ。ゼウスの父クロノスは、子に倒される予言を恐れてわが子を呑み込み、ゼウス自身も、王となる息子を産むと定められた女神メティスを呑み込んだのだから。",
+    "claimIds": [
+      "kaos-zeus-work",
+      "kaos-zeus-work-prophecy",
+      "kaos-zeus-myth-cronus",
+      "kaos-zeus-myth-metis",
+      "kaos-zeus-cmp-prophecy"
+    ]
+  },
   "description": {
     "text": "現代風のギリシャ世界をオリュンポスから支配する、気まぐれで残酷な神々の王。額に現れた小さなしわを、運命の女神たちから告げられた予言の「線」ではないかとおびえ、しだいに疑心暗鬼に陥っていく。",
     "claimIds": ["kaos-zeus-work", "kaos-zeus-work-prophecy"]
   },
   "relation": {
     "type": "same",
-    "text": "ゼウスは、ギリシャ神話のゼウス本人として登場する。作品に取り入れられているのは、エピソード「王座を脅かす予言」、立場・役割「プロメテウスへの罰」。",
+    "text": "ギリシャ神話の神々の王ゼウス本人として登場する。子に王座を奪われる予言を恐れるという筋は、クロノスからゼウスへと受け継がれる『神統記』の王権交代の物語と重なり、プロメテウスを鎖でつないで罰する姿も原典を踏まえている。作品はこれを、老いに怯える現代的な権力者の姿として描いている。",
     "claimIds": [
+      "kaos-zeus-work",
       "kaos-zeus-work-prophecy",
-      "kaos-zeus-work-fates",
       "kaos-zeus-myth-metis",
       "kaos-zeus-myth-cronus",
-      "kaos-zeus-work",
-      "kaos-pr-myth-chain"
+      "kaos-pr-myth-chain",
+      "kaos-zeus-cmp-prophecy"
     ]
   },
   "motifs": [

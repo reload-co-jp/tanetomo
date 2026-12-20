@@ -5,16 +5,20 @@
   "reading": "かぐやひめ",
   "alternativeNames": ["なよたけのかぐや姫", "タケノコ"],
   "workId": "kaguya-hime-no-monogatari",
+  "hook": {
+    "text": "天の羽衣を着せられた者は、地上の思いをすべて忘れる。『竹取物語』のかぐや姫は、羽衣をまとった瞬間に翁を悲しむ心さえ消え、静かに月へ昇っていった。映画『かぐや姫の物語』も、その筋を受け継いでいる。ただひとつ、原作にない一瞬を加えて。地球を振り返った姫の目には、涙が浮かんでいた。",
+    "claimIds": ["kgy-kg-myth-moon", "kgy-kg-work-moon", "kgy-kg-cmp-tears"]
+  },
   "description": {
     "text": "光るタケノコの中から現れ、翁と媼に育てられた姫。山里で捨丸たち木地師の子どもと野山を駆けて育つが、都に移って高貴な姫君として暮らすことになる。実は月から地上におろされた者だった。",
     "claimIds": ["kgy-kg-work", "kgy-kg-work-moon"]
   },
   "relation": {
     "type": "same",
-    "text": "かぐや姫は、日本の伝説のかぐや姫本人として登場する。作品に取り入れられているのは、名前「なよ竹のかぐや姫」、外見「竹から生まれ、すぐに育つ」、エピソード「五人の公達の求婚」、エピソード「御門の前で消える」。",
+    "text": "『竹取物語』のかぐや姫本人として登場する。光る竹から生まれてすぐに育つこと、「なよ竹のかぐや姫」という名、五人の公達への難題、帝の前で姿を消す場面、天の羽衣を着て月へ帰る結末と、原典の筋をほぼそのまま踏まえている。一方、野山を駆け回る姫の性格や捨丸たちとの暮らしは映画の創作で、帝に不死の薬を残す場面を省き、地上の暮らしへの思いに焦点を絞っている。",
     "claimIds": [
-      "kgy-kg-work-name",
       "kgy-kg-work",
+      "kgy-kg-work-name",
       "kgy-kg-myth-name",
       "kgy-kg-myth-birth",
       "kgy-kg-work-suitors",
@@ -22,7 +26,12 @@
       "kgy-kg-work-mikado",
       "kgy-kg-myth-mikado",
       "kgy-kg-work-moon",
-      "kgy-kg-myth-moon"
+      "kgy-kg-myth-moon",
+      "kgy-kg-cmp-tears",
+      "kgy-kg-myth-fuji",
+      "kgy-kg-cmp-fuji",
+      "kgy-kg-work-omit",
+      "kgy-kg-cmp-character"
     ]
   },
   "nameOrigin": {

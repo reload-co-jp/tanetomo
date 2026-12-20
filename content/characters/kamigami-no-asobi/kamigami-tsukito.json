@@ -5,14 +5,26 @@
   "reading": "とつかつきと",
   "alternativeNames": ["ツクヨミ"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "めったに表情を変えない、物静かな月の神ツクヨミ。そのキャラクター像は、意外なほど原典に忠実かもしれない。『古事記』の月読命は、伊耶那岐命の右目から生まれて夜を治めるよう命じられたあと、ほとんど何も語られない「沈黙の神」なのだ。",
+    "claimIds": [
+      "kami-tsukito-work",
+      "kami-tsukito-myth-birth",
+      "kami-tsukito-cmp"
+    ]
+  },
   "description": {
     "text": "日本の月の神ツクヨミ。めったに表情を変えない物静かな神で、結衣の言葉を熱心にメモに取る。弟の戸塚尊（スサノオ）とともに学園に呼ばれる。",
     "claimIds": ["kami-tsukito-work"]
   },
   "relation": {
     "type": "same",
-    "text": "戸塚月人は、日本神話の月読命本人として登場する。作品に取り入れられているのは、名前「月読命」。",
-    "claimIds": ["kami-tsukito-work", "kami-tsukito-myth-birth"]
+    "text": "日本神話の月読命本人として登場する。名前の「月人」は、伊耶那岐命の右目から生まれ夜の食国を治めるよう命じられた月の神であることを表す。『古事記』の月読命は誕生の場面以外にほとんど物語がなく、感情をあらわさない作品のツクヨミ像は、その「語られない神」という性格を反映しているとも読める。",
+    "claimIds": [
+      "kami-tsukito-work",
+      "kami-tsukito-myth-birth",
+      "kami-tsukito-cmp"
+    ]
   },
   "motifs": [
     {

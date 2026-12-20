@@ -5,18 +5,23 @@
   "reading": "はです・あいどねうす",
   "alternativeNames": ["ハデス"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "自分に近づくと不幸になる。そう信じて、ひとり距離を置く冥府の神ハデス。神話のハデスは不幸をもたらす神ではない。けれど『イリアス』には、こんな言葉が残っている。ハデスはなだめることも屈服させることもできず、それゆえ人間に最も憎まれる神だ、と。",
+    "claimIds": ["kami-hades-work", "kami-hades-myth-hated", "kami-hades-cmp"]
+  },
   "description": {
     "text": "ギリシャの冥府の神。ゼウスの兄。自分に近づくと不幸になると信じており、他者から距離を置いている。",
     "claimIds": ["kami-hades-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ハデス・アイドネウスは、ギリシャ神話のハデス本人として登場する。作品に取り入れられているのは、名前「冥府の神ハデス」、性格「忌み嫌われる神」。",
+    "text": "ギリシャ神話の冥府の神ハデス本人として登場する。くじで闇の世界を得たゼウスの兄という原典の位置づけに加え、名前の後半には『デメテル讃歌』に見えるハデスの別名「アイドネウス」を用いている。原典のハデスは不幸をもたらす神ではないが、「人間に最も憎まれる神」という評は、作品の孤独なハデス像と通じている。",
     "claimIds": [
       "kami-hades-work",
       "kami-hades-myth-lot",
       "kami-hades-myth-name",
-      "kami-hades-myth-hated"
+      "kami-hades-myth-hated",
+      "kami-hades-cmp"
     ]
   },
   "motifs": [

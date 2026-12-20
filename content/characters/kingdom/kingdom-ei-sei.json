@@ -5,17 +5,22 @@
   "reading": "えいせい",
   "alternativeNames": ["政"],
   "workId": "kingdom",
+  "hook": {
+    "text": "中華統一を志す若き秦王・嬴政。のちの始皇帝である。『キングダム』の物語は、異母弟・成蟜に王位を奪われるクーデターから始まる。ところが『史記』がこの成蟜の反乱について記しているのは、わずか一行。歴史の一行が、壮大な物語の幕開けになっている。",
+    "claimIds": ["kd-eisei-work", "kd-eisei-myth-chengjiao", "kd-eisei-cmp"]
+  },
   "description": {
     "text": "秦の若き王。中華の統一を志し、主人公・信の助けを得て、王位を奪った異母弟・成蟜から玉座を取り戻す。",
     "claimIds": ["kd-eisei-work"]
   },
   "relation": {
     "type": "same",
-    "text": "嬴政は、史実の始皇帝本人として登場する。作品に取り入れられているのは、名前「秦王政（始皇帝）」、エピソード「成蟜の反乱」。",
+    "text": "秦王政（のちの始皇帝）本人として登場する。天下を統一して「皇帝」を号したという史実の姿が、中華統一を目指す王という人物像の芯になっている。『史記』ではわずか一行で記される異母弟・成蟜の反乱を、作品は物語の発端として大きくふくらませている。",
     "claimIds": [
       "kd-eisei-work",
       "kd-eisei-myth-emperor",
-      "kd-eisei-myth-chengjiao"
+      "kd-eisei-myth-chengjiao",
+      "kd-eisei-cmp"
     ]
   },
   "motifs": [

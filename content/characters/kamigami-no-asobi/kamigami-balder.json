@@ -5,18 +5,28 @@
   "reading": "ばるどる・ふりんぐほるに",
   "alternativeNames": ["バルドル"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "誰からも愛される光の神バルドルと、その幼なじみの親友ロキ。仲睦まじい二人だが、北欧神話を知る人はひやりとするはずだ。神話でバルドルを死に追いやったのは、ほかならぬロキなのだから。しかもバルドルの名に添えられた「フリングホルニ」は、彼の亡骸を火葬した船の名である。",
+    "claimIds": [
+      "kami-balder-work",
+      "kami-balder-myth-loki",
+      "kami-balder-myth-ship",
+      "kami-balder-cmp"
+    ]
+  },
   "description": {
     "text": "北欧の光の神。誰からも愛される美しい神だが、感情が乱れると目覚める「破壊神」の力を秘めている。ロキとは幼なじみの親友。",
     "claimIds": ["kami-balder-work"]
   },
   "relation": {
     "type": "same",
-    "text": "バルドル・フリングホルニは、北欧神話のバルドル本人として登場する。作品に取り入れられているのは、名前「光の神バルドル」、名前「フリングホルニ」、立場・役割「ロキとの関係」。",
+    "text": "北欧神話の光の神バルドル本人として登場する。光が射すほど美しく輝かしいという原典の姿を受け継ぎ、名前にはバルドルの葬送の船「フリングホルニ」の名を添えている。一方、原典でバルドルを死に追いやるロキを、作品では幼なじみの親友としている。",
     "claimIds": [
       "kami-balder-work",
       "kami-balder-myth-light",
       "kami-balder-myth-ship",
-      "kami-balder-myth-loki"
+      "kami-balder-myth-loki",
+      "kami-balder-cmp"
     ]
   },
   "motifs": [

@@ -5,17 +5,28 @@
   "reading": "だにえる・じぇい・だーびー",
   "alternativeNames": ["ダービー兄"],
   "workId": "jojo-stardust-crusaders",
+  "hook": {
+    "text": "勝負に負けた者の魂を奪い、コインに変えてしまうギャンブラー、ダービー。そのスタンドの名は「オシリス神」。エジプト神話のオシリスは、冥界の玉座に座り、死者の心臓を天秤にかけて魂の行方を裁く王だった。",
+    "claimIds": [
+      "jj-darby-work",
+      "jj-darby-work-osiris",
+      "jj-darby-myth-judge",
+      "jj-darby-cmp"
+    ]
+  },
   "description": {
     "text": "ギャンブル勝負に敗れた者の魂を奪うスタンド使い。生まれついてのギャンブラーを自称するイカサマの達人で、スタンド「オシリス神」を使う。",
     "claimIds": ["jj-darby-work", "jj-darby-work-nine"]
   },
   "relation": {
     "type": "motif",
-    "text": "ダニエル・J・ダービーは、オシリスを能力のモチーフとして取り入れた作品独自のキャラクター。",
+    "text": "エジプト神話の冥界の王オシリスをスタンド名のモチーフにした人物。原典のオシリスは弟セトに殺されたのち冥界の王となり、死者の裁判を主宰する。勝負の結果によって魂を取り立てる「オシリス神」の能力は、死者の魂の行方を決める神というイメージと重なる。",
     "claimIds": [
+      "jj-darby-work",
       "jj-darby-work-osiris",
       "jj-darby-myth-osiris",
-      "jj-darby-myth-judge"
+      "jj-darby-myth-judge",
+      "jj-darby-cmp"
     ]
   },
   "motifs": [

@@ -5,14 +5,26 @@
   "reading": "あぬびす・まあと",
   "alternativeNames": ["アヌビス"],
   "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "人見知りで、トトにしかわからない言葉を話すアヌビス。そのフルネーム「アヌビス・マアト」には、エジプト神話の名場面が隠れている。死者の心臓を天秤で量る審判の場。アヌビスが立ち会うその天秤で、心臓と比べられるのが、真理の女神マアトの羽根なのだ。",
+    "claimIds": [
+      "kami-anubis-work",
+      "kami-anubis-myth-scale",
+      "kami-anubis-cmp"
+    ]
+  },
   "description": {
     "text": "エジプトの神アヌビス。人見知りで、トトにしか理解できない独特の言葉を話す。",
     "claimIds": ["kami-anubis-work"]
   },
   "relation": {
     "type": "same",
-    "text": "アヌビス・マアトは、エジプト神話のアヌビス本人として登場する。作品に取り入れられているのは、名前「死者の神アヌビス」、名前「真理の女神マアト」。",
-    "claimIds": ["kami-anubis-work", "kami-anubis-myth-scale"]
+    "text": "エジプト神話の死者の神アヌビス本人として登場する。名前の後半「マアト」は、アヌビスが立ち会う心臓の計量で心臓と比べられる羽根の持ち主、真理の女神の名であり、原典の審判の場面にちなむ組み合わせになっている。",
+    "claimIds": [
+      "kami-anubis-work",
+      "kami-anubis-myth-scale",
+      "kami-anubis-cmp"
+    ]
   },
   "motifs": [
     {
