@@ -5,14 +5,18 @@
   "reading": "ちゃお",
   "alternativeNames": [],
   "workId": "chao",
+  "hook": {
+    "text": "人間に恋をした人魚の王女。ここまでは誰もが知るアンデルセンの『人魚姫』だ。けれど原作の人魚姫は、王子と結ばれることなく泡になって消えた。『ChaO』の人魚チャオは、自分から求婚し、そのまま結婚してしまう。",
+    "claimIds": ["chao-work", "chao-myth-end", "chao-cmp"]
+  },
   "description": {
     "text": "人魚の王女。上海の造船所で働く青年ステファンに求婚し、人間と人魚の初めての結婚をする。",
     "claimIds": ["chao-work"]
   },
   "relation": {
     "type": "model",
-    "text": "チャオは、アンデルセンの『人魚姫』をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「人間との結婚」も取り入れられている。",
-    "claimIds": ["chao-work", "chao-myth-soul", "chao-myth-end"]
+    "text": "アンデルセンの『人魚姫』をモデルにした人物。人間の青年に恋をする人魚の王女という基本の設定を受け継ぎつつ、王子と結ばれずに泡となる原作の結末を裏返し、人魚の側から求婚して結婚したあとの生活を描いている。",
+    "claimIds": ["chao-work", "chao-myth-soul", "chao-myth-end", "chao-cmp"]
   },
   "motifs": [
     {

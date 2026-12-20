@@ -5,17 +5,22 @@
   "reading": "あかのせいばー",
   "alternativeNames": ["モードレッド"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "アーサー王を討った叛逆の騎士モードレッド。伝説では王位を奪った大罪人だ。だが『Fate』のモードレッドが掲げる宝具の名は「我が麗しき父への叛逆」。叛逆の奥にあったのは、父に認められたいという思いだった。",
+    "claimIds": ["fa-mordred-work", "fa-mordred-myth-camlann", "fa-mordred-cmp"]
+  },
   "description": {
     "text": "「赤」の陣営のセイバー。真名は円卓の騎士モードレッド。女性扱いされることを嫌い、父であるアーサー王に後継者として認められることを望んでいる。宝具は「我が麗しき父への叛逆（クラレント・ブラッドアーサー）」。",
     "claimIds": ["fa-mordred-work"]
   },
   "relation": {
     "type": "same",
-    "text": "赤のセイバーは、アーサー王伝説のモードレッド本人として登場する。作品に取り入れられているのは、名前「叛逆の騎士モードレッド」、エピソード「カムランの戦い」。",
+    "text": "アーサー王伝説の円卓の騎士モードレッド本人として登場する。アーサーがそれと知らずに異父姉とのあいだにもうけた子であることや、最後の戦いで父と刺し違えた叛逆者という原典の姿を受け継いでいる。作品はその叛逆の動機を「父に認められたい」という思いとして描き直し、モードレッドを女性の騎士としている。",
     "claimIds": [
       "fa-mordred-work",
       "fa-mordred-myth-birth",
-      "fa-mordred-myth-camlann"
+      "fa-mordred-myth-camlann",
+      "fa-mordred-cmp"
     ]
   },
   "motifs": [

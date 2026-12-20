@@ -5,14 +5,18 @@
   "reading": "ぼーしや",
   "alternativeNames": ["弾間剛"],
   "workId": "alice-in-borderland",
+  "hook": {
+    "text": "偽りの希望を掲げて人々を集め、「ビーチ」に君臨した男、ボーシヤ。名前の元ネタは、あの「いかれた帽子屋」だ。時間とけんかして、永遠に6時のまま終わらないお茶会を続ける住人。出口の見えない楽園は、そのお茶会の写し絵かもしれない。",
+    "claimIds": ["aib-boshiya-work", "aib-boshiya-myth", "aib-boshiya-cmp"]
+  },
   "description": {
     "text": "滞在者たちの拠点「ビーチ」を築いた支配者。「今際の国を出国する手段」という偽りの希望を掲げて人々を率いたが、やがて独裁者と化していく。",
     "claimIds": ["aib-boshiya-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ボーシヤは、『不思議の国のアリス』の帽子屋を名前のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["aib-boshiya-work", "aib-boshiya-myth"]
+    "text": "『不思議の国のアリス』の帽子屋を名前のモチーフにした人物。原作の帽子屋は時間が止まったまま終わらないお茶会を続けており、いつまで続くかわからない日々を人々が過ごす「ビーチ」は、その狂ったお茶会を思わせる。人々を率いる支配者という立場は作品独自の設定。",
+    "claimIds": ["aib-boshiya-work", "aib-boshiya-myth", "aib-boshiya-cmp"]
   },
   "nameOrigin": {
     "text": "本名は弾間剛（だんま たける）。父の店を継いだことから商店街で「帽子屋（ボーシヤ）」とあだ名された。原作の帽子屋にちなむ。",

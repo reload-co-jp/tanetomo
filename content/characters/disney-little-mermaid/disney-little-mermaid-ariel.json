@@ -5,14 +5,28 @@
   "reading": "ありえる",
   "alternativeNames": [],
   "workId": "disney-little-mermaid",
+  "hook": {
+    "text": "声と引き換えに人間の足を手に入れ、王子と結ばれる人魚アリエル。だがアンデルセンの原作の人魚姫は、王子を別の姫に奪われ、海に身を投げて泡になる。しかも彼女が本当に求めていたのは、王子の愛だけではなかった。人間がもつ「死後も滅びない魂」だったのだ。",
+    "claimIds": [
+      "dlm-ariel-work",
+      "dlm-ariel-myth-end",
+      "dlm-ariel-myth-soul",
+      "dlm-ariel-cmp"
+    ]
+  },
   "description": {
     "text": "主人公。海の王トリトンの末娘の人魚で、人間の世界に憧れている。王子エリックに恋をし、海の魔女アースラに声を差し出して人間の足を得る。最後はアースラを倒し、エリックと結ばれる。",
     "claimIds": ["dlm-ariel-work"]
   },
   "relation": {
     "type": "model",
-    "text": "アリエルは、アンデルセンの『人魚姫』をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「声と引き換えの足」も取り入れられている。",
-    "claimIds": ["dlm-ariel-work", "dlm-ariel-myth-soul", "dlm-ariel-myth-end"]
+    "text": "アンデルセンの『人魚姫』をモデルにした人物。人間の王子に恋をする海の王の末娘であることや、魔女に声を差し出して人間の足を得る筋は原作を踏まえている。一方、泡となって消える原作の結末は恋が実る結末に改められ、人魚姫が求めた「不滅の魂」というテーマも映画にはない。",
+    "claimIds": [
+      "dlm-ariel-work",
+      "dlm-ariel-myth-soul",
+      "dlm-ariel-myth-end",
+      "dlm-ariel-cmp"
+    ]
   },
   "motifs": [
     {

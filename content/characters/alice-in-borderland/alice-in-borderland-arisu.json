@@ -5,18 +5,28 @@
   "reading": "ありす",
   "alternativeNames": ["有栖良平"],
   "workId": "alice-in-borderland",
+  "hook": {
+    "text": "見知らぬ世界に迷い込み、奇妙なルールに振り回され、最後に「目を覚ます」。命がけの「げぇむ」が続く『今際の国のアリス』は、実はルイス・キャロルの『不思議の国のアリス』と同じ骨組みをもっている。ただし作品は、その「夢」を、生と死の境目に置き換えた。",
+    "claimIds": [
+      "aib-arisu-work",
+      "aib-arisu-myth-wake",
+      "aib-arisu-work-end",
+      "aib-arisu-cmp"
+    ]
+  },
   "description": {
     "text": "主人公。人のいない「今際の国」に迷い込み、命がけの「げぇむ」に挑む青年。挫折と再起を繰り返しながら、国の謎に迫っていく。",
     "claimIds": ["aib-arisu-work"]
   },
   "relation": {
     "type": "model",
-    "text": "アリスは、『不思議の国のアリス』のアリスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「夢からの帰還」も取り入れられている。",
+    "text": "『不思議の国のアリス』の主人公をモデルにした人物。名前に加え、異世界に迷い込んで奇妙な出来事に翻弄され、最後に目覚めるという原作の構造を取り込んでいる。作品は、原作の結末にある「夢」を、隕石落下で臨死状態にあった人々が経験した世界に置き換えている。",
     "claimIds": [
       "aib-arisu-work",
       "aib-arisu-myth-hole",
+      "aib-arisu-myth-wake",
       "aib-arisu-work-end",
-      "aib-arisu-myth-wake"
+      "aib-arisu-cmp"
     ]
   },
   "nameOrigin": {

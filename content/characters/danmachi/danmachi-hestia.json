@@ -5,20 +5,30 @@
   "reading": "へすてぃあ",
   "alternativeNames": [],
   "workId": "danmachi",
+  "hook": {
+    "text": "眷族はたったひとり、ベル・クラネルだけ。弱小ファミリアの主神ヘスティアは、神話ではゼウスから「家の中心」の座を与えられた炉の女神だった。しかもポセイドンとアポロンの求婚をはねつけ、生涯処女を誓った女神。そんな彼女が、ひとりの少年に恋をしている。",
+    "claimIds": [
+      "dm-hestia-work",
+      "dm-hestia-myth-hearth",
+      "dm-hestia-myth-virgin",
+      "dm-hestia-cmp-love"
+    ]
+  },
   "description": {
     "text": "主人公ベル・クラネルが所属するヘスティア・ファミリアの主神。物語開始時、ファミリアの眷族はベル一人だけだった。",
     "claimIds": ["dm-hestia-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘスティアは、ギリシャ神話のヘスティア本人として登場する。作品に取り入れられているのは、名前「ヘスティア（炉の女神）」、性格「求婚を拒んだ処女神」。",
+    "text": "ギリシャ神話の炉の女神ヘスティア本人として登場する。「家の中心」に座を与えられた女神という原典の性格は、ただ一人の眷族ベルを支えるファミリアの主神という姿と重ねて読める。「三大処女神」という作中の設定も、アプロディテの力が及ばない三柱の女神という原典を踏まえている。一方で、ベルに強い好意を寄せる姿は作品独自の味つけである。",
     "claimIds": [
       "dm-hestia-work",
       "dm-hestia-work-hearth",
-      "dm-hestia-myth-kids",
       "dm-hestia-myth-hearth",
+      "dm-hestia-cmp-home",
       "dm-hestia-work-virgin",
-      "dm-hestia-myth-virgin"
+      "dm-hestia-myth-virgin",
+      "dm-hestia-cmp-love"
     ]
   },
   "nameOrigin": {

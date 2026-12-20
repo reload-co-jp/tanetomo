@@ -5,18 +5,28 @@
   "reading": "かじもど",
   "alternativeNames": [],
   "workId": "disney-hunchback",
+  "hook": {
+    "text": "エスメラルダを抱えて大聖堂の塔へ駆け上がり、「聖域だ！」と叫ぶ。カジモドの最大の見せ場は、ユゴーの原作にもある名場面だ。けれど原作のカジモドは、最後まで報われない愛を貫く悲劇の人。ディズニー版は、その結末を大きく変えている。",
+    "claimIds": [
+      "hb96-qm-work-sanctuary",
+      "hb96-qm-myth-sanctuary",
+      "hb96-qm-cmp-1"
+    ]
+  },
   "description": {
     "text": "ノートルダム大聖堂の心やさしい鐘つき。生まれつき背中が曲がった姿で、育ての親フロローに外の世界は残酷だと言い聞かされ、鐘楼に閉じこもって暮らしている。",
     "claimIds": ["hb96-qm-work"]
   },
   "relation": {
     "type": "same",
-    "text": "カジモドは、『ノートルダム・ド・パリ』のカジモド本人として登場する。作品に取り入れられているのは、名前「カジモドという名」、エピソード「『聖域だ！』」。",
+    "text": "ユゴーの原作のカジモド本人として登場する。フロロに引き取られて名づけられた生い立ちや、エスメラルダを救い出して「聖域だ！」と叫ぶ場面は原作を踏まえている。一方、エスメラルダへの報われない愛を貫く原作の悲劇は、二人の恋を祝福し、英雄として外の世界へ踏み出す結末に改められている。",
     "claimIds": [
       "hb96-qm-work-birth",
       "hb96-qm-myth-name",
       "hb96-qm-work-sanctuary",
-      "hb96-qm-myth-sanctuary"
+      "hb96-qm-myth-sanctuary",
+      "hb96-qm-work-end",
+      "hb96-qm-cmp-1"
     ]
   },
   "motifs": [

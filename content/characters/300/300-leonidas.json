@@ -5,23 +5,26 @@
   "reading": "れおにだす",
   "alternativeNames": ["レオニダス王", "レオニダス1世"],
   "workId": "300",
+  "hook": {
+    "text": "服従を迫るペルシアの使者を、底なしの穴へ投げ込む王。映画『300』を象徴するこの場面、実はヘロドトスの記録ではレオニダスの行いではない。使者を井戸に投げ込んだのは、一代前のダレイオスの時代の話なのだ。史実のテルモピュライを、映画はどう組み替えたのか。",
+    "claimIds": ["s3-le-work-herald", "s3-le-myth-herald", "s3-le-cmp-herald"]
+  },
   "description": {
     "text": "スパルタの王。ペルシアの使者を殺して服従を拒み、エフォロイに出兵を禁じられながらも300人の兵を率いて「灼熱の門（テルモピュライ）」でペルシア軍を迎え撃ち、全員で戦死する。",
     "claimIds": ["s3-le-work", "s3-le-work-herald"]
   },
   "relation": {
     "type": "same",
-    "text": "レオニダスは、史実のレオニダス本人として登場する。作品に取り入れられているのは、エピソード「使者を穴に投げ込む」、立場・役割「300人の兵」、エピソード「裏切り者エフィアルテス」、エピソード「最期」。",
+    "text": "スパルタ王レオニダス本人として登場し、300人の兵を率いてテルモピュライで戦死したというヘロドトスの記録を下敷きにしている。ただし映画は、ダレイオスの代の使者の逸話をレオニダス自身の行いとし、正式な先遣隊だった出陣を「禁を押し切った出兵」に、褒美目当てだったエフィアルテスの裏切りを「従軍を拒まれた恨み」に描き変え、服従を拒む反骨の王の物語に組み立て直している。",
     "claimIds": [
-      "s3-le-work-herald",
-      "s3-le-myth-herald",
       "s3-le-work",
       "s3-le-myth-300",
+      "s3-le-myth-herald",
+      "s3-le-cmp-herald",
       "s3-le-myth-carneia",
-      "s3-le-work-ephialtes",
+      "s3-le-cmp-carneia",
       "s3-le-myth-ephialtes",
-      "s3-le-work-death",
-      "s3-le-myth-death"
+      "s3-le-cmp-ephialtes"
     ]
   },
   "nameOrigin": {

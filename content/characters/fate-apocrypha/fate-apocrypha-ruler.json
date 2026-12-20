@@ -5,21 +5,33 @@
   "reading": "るーらー",
   "alternativeNames": ["ジャンヌ・ダルク"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "剣ではなく、旗を振るって戦う聖女。ゲームらしい演出に見えるが、これは史実そのままだ。裁判記録のジャンヌは、剣より旗のほうがずっと好きで、誰も殺さないように自ら旗を掲げたと語っている。そして彼女のもう一つの宝具「紅蓮の聖女」は、火刑に処された最期を思わせる。",
+    "claimIds": [
+      "fapo-jeanne-work-flag",
+      "fapo-jeanne-myth-banner",
+      "fapo-jeanne-cmp-flag",
+      "fapo-jeanne-work-pucelle",
+      "fapo-jeanne-cmp-fire"
+    ]
+  },
   "description": {
     "text": "聖杯大戦の審判として大聖杯に召喚された15体目のサーヴァント。真名は「オルレアンの乙女」ジャンヌ・ダルク。フランス人の少女レティシアの体に憑依する形で現界した。",
     "claimIds": ["fapo-jeanne-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ルーラーは、史実のジャンヌ・ダルク本人として登場する。作品に取り入れられているのは、武器・道具「白い旗」、称号・肩書き「ラ・ピュセル（乙女）」、立場・役割「神の声を聞く少女」。",
+    "text": "史実のジャンヌ・ダルク本人として登場する。旗を武器とし守りの力を宿す宝具は、剣より旗を好んだという裁判記録の言葉と重なり、「乙女（ラ・ピュセル）」の呼び名や神の声を聞いた少女という史実も取り込まれている。一方、自らを滅ぼす炎の宝具「紅蓮の聖女」は火刑の最期を宝具に変えたものと読めるが、炎を武器にする点は作品の創作である。",
     "claimIds": [
+      "fapo-jeanne-work",
       "fapo-jeanne-work-flag",
       "fapo-jeanne-myth-banner",
-      "fapo-jeanne-work-pucelle",
+      "fapo-jeanne-cmp-flag",
       "fapo-jeanne-myth-pucelle",
+      "fapo-jeanne-myth-voices",
+      "fapo-jeanne-work-pucelle",
       "fapo-jeanne-myth-death",
-      "fapo-jeanne-work",
-      "fapo-jeanne-myth-voices"
+      "fapo-jeanne-cmp-fire"
     ]
   },
   "nameOrigin": {

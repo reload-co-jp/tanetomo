@@ -5,19 +5,33 @@
   "reading": "らんさー",
   "alternativeNames": ["クー・フーリン"],
   "workId": "fate-stay-night",
+  "hook": {
+    "text": "「刺し穿つ死棘の槍」。放たれる前から「心臓に命中した」という結果が決まっている、因果逆転の魔槍ゲイ・ボルク。だがケルト神話のゲイ・ボルグの恐ろしさは別のところにある。足の指で投げ放たれ、体内に入ると穂先が二十四に分かれるのだ。",
+    "claimIds": [
+      "fsn-lancer-work",
+      "fsn-lancer-work-gaebolg",
+      "fsn-lancer-myth-ferdiad",
+      "fsn-lancer-cmp-spear"
+    ]
+  },
   "description": {
     "text": "槍兵のサーヴァント。紅い魔槍を持ち、高い瞬発力と白兵戦の能力を備える。真名はケルト神話の大英雄クー・フーリン。死力を尽くした戦いを求めて召喚に応じた。",
     "claimIds": ["fsn-lancer-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ランサーは、ケルト神話のクー・フーリン本人として登場する。作品に取り入れられているのは、武器・道具「ゲイ・ボルグ」、設定・世界観「師スカアハ」。",
+    "text": "ケルト神話の英雄クー・フーリン本人として登場する。自分だけがもつ技ゲイ・ボルグ、師スカアハのもとでの修業といった原典の要素を受け継いでいる。ゲイ・ボルグの「因果を逆転させて必ず心臓を貫く」という性質は作品独自の解釈で、「戦闘続行」のスキルは、石柱に体を結びつけて立ったまま死んだ原典の最期と重ねて読める。",
     "claimIds": [
+      "fsn-lancer-work",
       "fsn-lancer-work-gaebolg",
       "fsn-lancer-myth-unique",
       "fsn-lancer-myth-ferdiad",
+      "fsn-lancer-cmp-spear",
       "fsn-lancer-work-rune",
-      "fsn-lancer-myth-scathach"
+      "fsn-lancer-myth-scathach",
+      "fsn-lancer-myth-death",
+      "fsn-lancer-work-survive",
+      "fsn-lancer-cmp-death"
     ]
   },
   "nameOrigin": {

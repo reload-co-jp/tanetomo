@@ -5,20 +5,33 @@
   "reading": "しそゆみる",
   "alternativeNames": ["ユミル・フリッツ"],
   "workId": "attack-on-titan",
+  "hook": {
+    "text": "すべての巨人の始まりにいた少女、ユミル。その名は偶然ではない。北欧神話のユミルもまた、霜の巨人すべての祖だった。そして神話のユミルは殺され、その体から大地と海と天が作られる。『進撃の巨人』の始祖ユミルの亡骸もまた、切り刻まれ、次の世代へと受け継がれていく。",
+    "claimIds": [
+      "aot-ymir-fritz-work",
+      "aot-ymir-fritz-myth-origin",
+      "aot-ymir-fritz-myth-body",
+      "aot-ymir-fritz-work-death",
+      "aot-ymir-fritz-cmp-body"
+    ]
+  },
   "description": {
     "text": "ユミルの民の祖先で、始祖の巨人の巨人化能力者。もとは古代エルディアの奴隷で、約1820年前に「大地の悪魔」と契約して巨人の力を得たと伝えられる。",
     "claimIds": ["aot-ymir-fritz-work"]
   },
   "relation": {
     "type": "model",
-    "text": "始祖ユミルは、ユミル（巨人の祖）をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、エピソード「切り分けられた体」も取り入れられている。",
+    "text": "北欧神話の原初の巨人ユミルをモデルにした人物。「巨人の一族の祖」という位置づけと、死後に体が切り分けられて次の世界や世代のもとになるという構図を、原典から取り込んでいる。一方、原典のユミルが邪悪な霜の巨人の祖として語られるのに対し、作品のユミルは舌を抜かれた奴隷の少女として描かれ、人物像は大きく異なる。",
     "claimIds": [
-      "aot-ymir-fritz-work",
       "aot-ymir-fritz-work-people",
       "aot-ymir-fritz-myth-origin",
+      "aot-ymir-fritz-cmp-ancestor",
+      "aot-ymir-fritz-myth-body",
       "aot-ymir-fritz-work-death",
-      "aot-ymir-fritz-myth-slain",
-      "aot-ymir-fritz-myth-body"
+      "aot-ymir-fritz-cmp-body",
+      "aot-ymir-fritz-myth-evil",
+      "aot-ymir-fritz-work-slave",
+      "aot-ymir-fritz-cmp-diff"
     ]
   },
   "nameOrigin": {

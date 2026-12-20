@@ -5,17 +5,27 @@
   "reading": "かぐや",
   "alternativeNames": [],
   "workId": "cho-kaguya-hime",
+  "hook": {
+    "text": "月から来た少女が、仮想空間でライバーになる。突飛に見える組み合わせだが、元ネタをたどると筋が通っている。月へ帰った『竹取物語』のかぐや姫と、夜を治める月の神ツクヨミ。かつて求婚者たちを引きつけた姫は、いまや配信で人々の注目を集めている。",
+    "claimIds": [
+      "ck-kaguya-work",
+      "ck-kaguya-myth-moon",
+      "ck-kaguya-myth-tsukuyomi",
+      "ck-kaguya-cmp"
+    ]
+  },
   "description": {
     "text": "主人公。月から地上にやって来た少女で、ヒロインの酒寄彩葉と出会う。仮想空間「ツクヨミ」でライバー（配信者）として活動する。",
     "claimIds": ["ck-kaguya-work"]
   },
   "relation": {
     "type": "model",
-    "text": "かぐやは、かぐや姫をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、設定・世界観「仮想空間『ツクヨミ』」も取り入れられている。",
+    "text": "『竹取物語』のかぐや姫をモデルにした人物。「月から来た姫」という設定と名前を受け継ぎ、活動の場となる仮想空間には月の神ツクヨミの名を組み合わせている。原典で多くの求婚者を引きつけたかぐや姫は、作品では配信者として人々の注目を集める存在に置き換えられている。",
     "claimIds": [
       "ck-kaguya-work",
       "ck-kaguya-myth-moon",
-      "ck-kaguya-myth-tsukuyomi"
+      "ck-kaguya-myth-tsukuyomi",
+      "ck-kaguya-cmp"
     ]
   },
   "motifs": [

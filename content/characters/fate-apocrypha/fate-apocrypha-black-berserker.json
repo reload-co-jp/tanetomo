@@ -5,18 +5,29 @@
   "reading": "くろのばーさーかー",
   "alternativeNames": ["フランケンシュタイン"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "白いドレスの可憐な少女。その真名は、フランケンシュタインの怪物だ。原作の怪物は醜い大男として描かれる。それでも、彼女の願いと宝具の名を見れば、メアリー・シェリーの原作を読んだ人はうなるはずだ。「伴侶がほしい」。そして「ブラステッド・ツリー（雷に打たれた木）」。",
+    "claimIds": [
+      "fapo-fran-work",
+      "fapo-fran-work-tree",
+      "fapo-fran-myth-bride",
+      "fapo-fran-myth-oak",
+      "fapo-fran-cmp"
+    ]
+  },
   "description": {
     "text": "白いドレスを着た虚ろな瞳の少女。真名はヴィクター・フランケンシュタインが生み出した人造人間。言葉は失っているが冷静で思慮深く、聖杯への願いは「自分と同じ存在の伴侶を得ること」。",
     "claimIds": ["fapo-fran-work"]
   },
   "relation": {
     "type": "same",
-    "text": "黒のバーサーカーは、『フランケンシュタイン』のフランケンシュタインの怪物本人として登場する。作品に取り入れられているのは、性格「伴侶を求める怪物」、武器・道具「雷に打たれた木」。",
+    "text": "メアリー・シェリーの小説『フランケンシュタイン』の怪物本人として登場する。原作の醜い大男は可憐な少女の姿に変えられているが、自分と同じ存在の伴侶を求める願いや、ヴィクターが電気に魅せられるきっかけとなった雷に打たれた木を名にもつ宝具は、原作の重要な場面をそのまま踏まえている。",
     "claimIds": [
       "fapo-fran-work",
       "fapo-fran-myth-bride",
       "fapo-fran-work-tree",
-      "fapo-fran-myth-oak"
+      "fapo-fran-myth-oak",
+      "fapo-fran-cmp"
     ]
   },
   "nameOrigin": {

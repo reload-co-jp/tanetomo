@@ -5,17 +5,26 @@
   "reading": "こうう",
   "alternativeNames": ["バーサーカー"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "「力は山を抜き、気は世を蓋う」。四面を楚の歌に囲まれた垓下で、覇王・項羽は寵愛する虞美人を前にそう歌った。覇王と寵姫の別れの場面だ。FGOの項羽と虞美人の物語は、この垓下の歌を下敷きにしている。ただし項羽の姿は、人馬一体の異形である。",
+    "claimIds": [
+      "fgo-xiangyu-myth-gaixia",
+      "fgo-xiangyu-work",
+      "fgo-xiangyu-cmp"
+    ]
+  },
   "description": {
     "text": "バーサーカーのサーヴァント。秦末に「西楚の覇王」を名乗った項羽が、人馬一体の異形の姿で現界した。妻の虞美人（虞美人も別のサーヴァントとして登場する）とともに描かれる。",
     "claimIds": ["fgo-xiangyu-work"]
   },
   "relation": {
     "type": "same",
-    "text": "項羽は、史実の項羽本人として登場する。作品に取り入れられているのは、名前「西楚の覇王」、エピソード「垓下の歌と虞美人」。",
+    "text": "秦末の「西楚の覇王」項羽本人として登場する。鼎を持ち上げるほどの力をもち秦を滅ぼした覇王という人物像と、垓下で虞美人を前に歌った別れの場面が、作品の二人の関係の下敷きになっている。人馬一体の姿は作品独自の造形である。",
     "claimIds": [
       "fgo-xiangyu-work",
       "fgo-xiangyu-myth-hegemon",
-      "fgo-xiangyu-myth-gaixia"
+      "fgo-xiangyu-myth-gaixia",
+      "fgo-xiangyu-cmp"
     ]
   },
   "motifs": [

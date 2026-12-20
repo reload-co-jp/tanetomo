@@ -5,14 +5,28 @@
   "reading": "ねろ・くらうでぃうす",
   "alternativeNames": ["セイバー"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "暴君ネロが、華やかな少女の姿で歌い、演じる。大胆すぎるアレンジに見えるが、芸術好きは史実どおりだ。スエトニウスによれば、ネロは歌と竪琴に熱中して自ら舞台に立った。宝具の「黄金劇場」の名も、ネロが大火ののちに建てた黄金の館（ドムス・アウレア）から取られている。",
+    "claimIds": [
+      "fgo-nero-work",
+      "fgo-nero-myth-stage",
+      "fgo-nero-myth-domus",
+      "fgo-nero-cmp"
+    ]
+  },
   "description": {
     "text": "セイバーのサーヴァント。ローマ帝国第5代皇帝ネロが、華やかな少女の姿で現界した。芸術を愛する皇帝として、宝具「招き蕩う黄金劇場（アエストゥス・ドムス・アウレア）」で自らの劇場を出現させる。",
     "claimIds": ["fgo-nero-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ネロ・クラウディウスは、史実のネロ本人として登場する。作品に取り入れられているのは、名前「ローマ皇帝ネロ」、武器・道具「黄金宮（ドムス・アウレア）」。",
-    "claimIds": ["fgo-nero-work", "fgo-nero-myth-stage", "fgo-nero-myth-domus"]
+    "text": "ローマ皇帝ネロ本人として登場する。歌や竪琴に熱中し自ら舞台に立ったという史料の姿を、芸術を愛する皇帝という人物像の芯にし、宝具名にはネロが実際に建てた黄金宮の名を用いている。一方、暴君として知られるネロを明るい皇帝として描き、性別も変えている点は作品独自である。",
+    "claimIds": [
+      "fgo-nero-work",
+      "fgo-nero-myth-stage",
+      "fgo-nero-myth-domus",
+      "fgo-nero-cmp"
+    ]
   },
   "motifs": [
     {

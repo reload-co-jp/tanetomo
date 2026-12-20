@@ -5,14 +5,18 @@
   "reading": "ちぇるのぼぐ",
   "alternativeNames": [],
   "workId": "american-gods",
+  "hook": {
+    "text": "光の神ベロボグと対をなす、スラヴの闇の神チェルノボグ。もっともらしい二神一対だが、実は12世紀の記録に残るのは「黒い神」の名だけ。対になる「白い神」は、後世の研究者が推定した神なのだ。",
+    "claimIds": ["amg-cz-work", "amg-cz-myth-black", "amg-cz-cmp-1"]
+  },
   "description": {
     "text": "ウェンズデイが集める古い神々のひとりで、スラヴの闇の神。光の神ベロボグの双子の兄弟とされる。ゾーリャ三姉妹とともに暮らしている。",
     "claimIds": ["amg-cz-work"]
   },
   "relation": {
     "type": "same",
-    "text": "チェルノボグは、スラヴ神話のチェルノボグ本人として登場する。作品に取り入れられているのは、名前「黒い神」。",
-    "claimIds": ["amg-cz-work", "amg-cz-myth-black"]
+    "text": "スラヴの「黒い神」チェルノボグ本人として登場する。名前は12世紀のヘルモルトの年代記に見える「ツェルネボク（黒い神）」に由来する。一方、光の神ベロボグと双子の一対とする設定は、後世の研究者による推定の説を取り入れたもので、同時代の記録には見られない。",
+    "claimIds": ["amg-cz-work", "amg-cz-myth-black", "amg-cz-cmp-1"]
   },
   "motifs": [
     {

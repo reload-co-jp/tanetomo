@@ -5,17 +5,22 @@
   "reading": "うーろん",
   "alternativeNames": [],
   "workId": "dragon-ball",
+  "hook": {
+    "text": "変身術で村を脅し、娘たちをさらっていたブタ、ウーロン。この登場の仕方には、れっきとした元ネタがある。『西遊記』の猪八戒も、人の姿に化けて高老荘の娘を妻にしていたところを悟空に見破られ、一行に加わったのだ。",
+    "claimIds": ["db-oolong-work", "db-oolong-myth-gao", "db-oolong-cmp"]
+  },
   "description": {
     "text": "変身術を使うブタ。悟空たちと出会う前は村を脅して娘たちをさらっていたが、悟空とブルマにこらしめられて仲間になる。作者の鳥山明は、初期の登場人物の多くを『西遊記』をもとに作っており、ウーロンは猪八戒にあたる。",
     "claimIds": ["db-oolong-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "ウーロンは、猪八戒を外見のモチーフとして取り入れた作品独自のキャラクター。ほかに、エピソード「村の娘をめぐる騒動」も取り入れられている。",
+    "text": "『西遊記』の猪八戒をモチーフにした人物。ブタの姿で化ける術を使う点に加え、村の娘をめぐる騒動で主人公たちと出会い仲間に加わるという流れは、高老荘の八戒の話と重なる。天蓬元帥が豚の胎に宿ったという八戒の来歴は取り入れられていない。",
     "claimIds": [
       "db-oolong-work",
       "db-oolong-myth-origin",
-      "db-oolong-myth-gao"
+      "db-oolong-myth-gao",
+      "db-oolong-cmp"
     ]
   },
   "motifs": [

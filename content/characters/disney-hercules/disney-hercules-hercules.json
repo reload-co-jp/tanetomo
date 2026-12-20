@@ -5,21 +5,32 @@
   "reading": "へらくれす",
   "alternativeNames": ["ハーク"],
   "workId": "disney-hercules",
+  "hook": {
+    "text": "神の子として生まれ、人間として育ち、神に戻るために「本当のヒーロー」を目指す。ディズニーのヘラクレスは、神話とは道筋が逆だ。神話のヘラクレスは人間の母から生まれ、難業を果たして死の床から天に昇った「人間から神になった」英雄。しかも、作品で母とされる女神ヘラは、神話では赤子の彼に大蛇を送り込んだ張本人である。",
+    "claimIds": [
+      "dh-hercules-work-hero",
+      "dh-hercules-myth-birth",
+      "dh-hercules-myth-ascend",
+      "dh-hercules-work-mother",
+      "dh-hercules-myth-snakes"
+    ]
+  },
   "description": {
     "text": "本作の主人公。ゼウスの息子として生まれたが、ハデスの部下に人間になる薬を飲まされ、人間界で羊飼いの夫婦に育てられる。神に戻るため「本当のヒーロー」を目指す。",
     "claimIds": ["dh-hercules-work", "dh-hercules-work-potion"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘラクレスは、ギリシャ神話のヘラクレス本人として登場する。作品に取り入れられているのは、名前「ヘラクレス（ゼウスの子）」、エピソード「人間から神へ」。",
+    "text": "ギリシャ神話のヘラクレス本人として登場する。ゼウスの子であることや、試練を経て神々の一員となる結末は原典と共通する。一方、原典で母はアルクメネ、ヘラは彼を憎む存在だったが、作品は母をヘラとして「生まれながらの神」とし、「人間から神になる」原典の物語を「神から人間になり、また神に戻る」物語に組み直している。",
     "claimIds": [
       "dh-hercules-work",
       "dh-hercules-work-mother",
       "dh-hercules-myth-birth",
       "dh-hercules-myth-snakes",
-      "dh-hercules-work-hero",
       "dh-hercules-myth-labors",
-      "dh-hercules-myth-ascend"
+      "dh-hercules-myth-ascend",
+      "dh-hercules-work-hero",
+      "dh-hercules-cmp-arc"
     ]
   },
   "nameOrigin": {

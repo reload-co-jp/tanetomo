@@ -5,14 +5,23 @@
   "reading": "すかさは",
   "alternativeNames": ["ランサー"],
   "workId": "fate-grand-order",
+  "hook": {
+    "text": "影の国の女王にして、英雄クー・フーリンに槍を教えた師、スカサハ。彼女は長く生きすぎて死ねなくなり、死を望んでいるという。ケルトの伝承でも、クー・フーリンとその親友フェル・ディアドは、ともに彼女のもとで戦いの技を学んだ。そして、親友にはなくクー・フーリンだけがもっていた技が、ゲイ・ボルグだった。",
+    "claimIds": ["fgo-sca-work", "fgo-sca-myth-teacher", "fgo-sca-myth-gaebolg"]
+  },
   "description": {
     "text": "ランサーのサーヴァント。影の国の女王で、クー・フーリンに槍の技を教えた師。長く生きすぎて死ねなくなった存在とされ、死を望んでいる。2本の魔槍ゲイ・ボルグを操る。",
     "claimIds": ["fgo-sca-work"]
   },
   "relation": {
     "type": "same",
-    "text": "スカサハは、ケルト神話のスカアハ本人として登場する。作品に取り入れられているのは、立場・役割「クー・フーリンの師」、武器・道具「ゲイ・ボルグ」。",
-    "claimIds": ["fgo-sca-work", "fgo-sca-myth-teacher", "fgo-sca-myth-gaebolg"]
+    "text": "ケルト神話の女戦士スカアハ本人として登場する。クー・フーリンらに武芸を教えた師という原典の姿を受け継ぎ、クー・フーリンだけがもつ技とされたゲイ・ボルグを、作品では師であるスカサハ自身が2本携える宝具としている。「死ねない女王」という設定は作品で加えられたものである。",
+    "claimIds": [
+      "fgo-sca-work",
+      "fgo-sca-myth-teacher",
+      "fgo-sca-myth-gaebolg",
+      "fgo-sca-cmp"
+    ]
   },
   "motifs": [
     {

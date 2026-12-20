@@ -5,23 +5,33 @@
   "reading": "てんめいじん",
   "alternativeNames": ["Destined One"],
   "workId": "black-myth-wukong",
+  "hook": {
+    "text": "孫悟空は、すでに死んでいる。『黒神話：悟空』の主人公は、悟空その人ではなく、名もなき一匹の猿だ。伸び縮みする棒を振るい、七十二の変化を思わせる術で姿を変え、悟空の力の欠片を集める旅に出る。旅の果てに待つのは、悟空を縛り続けた「緊箍児」をかぶるかどうかという選択だった。",
+    "claimIds": [
+      "bmw-do-work",
+      "bmw-do-work-staff",
+      "bmw-do-myth-72",
+      "bmw-do-work-end",
+      "bmw-do-cmp-circlet"
+    ]
+  },
   "description": {
     "text": "本作の主人公である名もなき若い猿。孫悟空の死後、花果山の長老猿に送り出され、悟空の力が宿った宝具を集める旅に出る。旅の終わりに、自分こそが悟空の「心」を受け継ぐ後継者だと知らされる。",
     "claimIds": ["bmw-do-work", "bmw-do-work-end"]
   },
   "relation": {
     "type": "reincarnation",
-    "text": "天命人は、中国神話の孫悟空の転生・子孫・継承者という位置づけで描かれる。作品に取り入れられているのは、設定・世界観「孫悟空の後継者」、武器・道具「伸び縮みする棒」、能力「変化の術」、エピソード「二郎真君との戦い」。",
+    "text": "『西遊記』の孫悟空の後継者として登場する。如意金箍棒に似た伸び縮みする棒、変化の術、二郎真君との因縁、緊箍児と、悟空を象徴する要素を受け継いでいる。作品は取経の旅の後日談として、原作では仏になると消えたはずの緊箍児を悟空の敗因に置き、天命人にそれをかぶるかどうかを選ばせることで、悟空を縛った輪を「自由」の問題として問い直している。",
     "claimIds": [
       "bmw-do-work",
-      "bmw-do-myth-birth",
-      "bmw-do-myth-buddha",
       "bmw-do-work-staff",
       "bmw-do-myth-staff",
       "bmw-do-myth-72",
-      "bmw-do-work-end",
       "bmw-do-myth-erlang",
-      "bmw-do-myth-circlet"
+      "bmw-do-cmp-erlang",
+      "bmw-do-myth-buddha",
+      "bmw-do-work-end",
+      "bmw-do-cmp-circlet"
     ]
   },
   "nameOrigin": {

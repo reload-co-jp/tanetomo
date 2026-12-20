@@ -5,18 +5,32 @@
   "reading": "へるめす",
   "alternativeNames": [],
   "workId": "danmachi",
+  "hook": {
+    "text": "飄々とした笑顔の裏で策をめぐらせ、ついにはヘスティアがさらわれる事件まで引き起こす男神ヘルメス。だが神話を知れば驚くには当たらない。生まれたばかりで揺りかごを抜け出して牛を盗み、ゼウスの前でもしらを切った神なのだから。そして彼の眷族の団長の名は「アンドロメダ」。ここにも神話の糸がつながっている。",
+    "claimIds": [
+      "dm-hermes-work-scheme",
+      "dm-hermes-myth-cattle",
+      "dm-hermes-work",
+      "dm-hermes-cmp-andromeda"
+    ]
+  },
   "description": {
     "text": "ヘルメス・ファミリアを率いる男神。団長はアスフィ・アル・アンドロメダ。",
     "claimIds": ["dm-hermes-work"]
   },
   "relation": {
     "type": "same",
-    "text": "ヘルメスは、ギリシャ神話のヘルメス本人として登場する。作品に取り入れられているのは、性格「策略家」、立場・役割「神々の伝令」。",
+    "text": "ギリシャ神話のヘルメス本人として登場する。盗みと言い逃れで知られるいたずら者でありながら、ゼウスの伝令として神々の秩序の中で働くという原典の二面性を、策略家でありながら上位の神の命で動く姿として受け継いでいる。ファミリアの団長が「アンドロメダ」の名をもつのも、ヘルメスがペルセウスを助け、そのペルセウスがアンドロメダを救ったという神話とつながる。",
     "claimIds": [
+      "dm-hermes-work",
       "dm-hermes-work-scheme",
       "dm-hermes-myth-cattle",
+      "dm-hermes-myth-herald",
       "dm-hermes-work-ouranos",
-      "dm-hermes-myth-herald"
+      "dm-hermes-cmp-trick",
+      "dm-hermes-myth-perseus",
+      "dm-hermes-myth-andromeda",
+      "dm-hermes-cmp-andromeda"
     ]
   },
   "nameOrigin": {

@@ -5,19 +5,29 @@
   "reading": "あかのばーさーかー",
   "alternativeNames": ["スパルタクス"],
   "workId": "fate-apocrypha",
+  "hook": {
+    "text": "微笑みながら敵の攻撃をすべて受け止め、「圧政者」に向かって突き進む狂戦士スパルタクス。話がまったく通じない彼だが、プルタルコスが描いた実像は正反対だ。勇敢で力強いだけでなく、賢明で穏やかな指導者だったというのだから。",
+    "claimIds": [
+      "fapo-spa-work",
+      "fapo-spa-work-tyrant",
+      "fapo-spa-myth-character",
+      "fapo-spa-cmp-character"
+    ]
+  },
   "description": {
     "text": "赤の陣営のバーサーカー。全身に数え切れないほどの傷跡をもつ巨漢の戦士で、常に微笑みを浮かべ、敵の攻撃をあえて受けてから反撃する。「圧政者に立ち向かう」という本能だけで動く狂戦士。",
     "claimIds": ["fapo-spa-work", "fapo-spa-work-tyrant"]
   },
   "relation": {
     "type": "same",
-    "text": "赤のバーサーカーは、史実のスパルタクス本人として登場する。作品に取り入れられているのは、立場・役割「剣闘士の反乱」、武器・道具「剣闘士の剣と格闘」、性格「スパルタクスの人柄」。",
+    "text": "剣闘士の反乱を率いたスパルタクス本人として登場する。圧政に立ち向かう姿勢、剣闘士の剣と格闘で戦う姿は、カプアの剣闘士たちと脱走し反乱を率いた史実を踏まえている。一方、知恵と穏やかさを備えた指導者というプルタルコスの描写に対し、作品は「圧政への反抗」の一点を極端に押し広げ、話の通じない狂戦士として描いている。",
     "claimIds": [
       "fapo-spa-work-tyrant",
       "fapo-spa-myth-revolt",
       "fapo-spa-myth-death",
       "fapo-spa-work-weapon",
-      "fapo-spa-myth-character"
+      "fapo-spa-myth-character",
+      "fapo-spa-cmp-character"
     ]
   },
   "nameOrigin": {

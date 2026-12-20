@@ -5,14 +5,18 @@
   "reading": "ちしや",
   "alternativeNames": ["苣屋駿太郎"],
   "workId": "alice-in-borderland",
+  "hook": {
+    "text": "自分の命すら賭け金にして、涼しい顔で勝ち続ける医大生チシヤ。彼は「今際の国」を「皆がよく知る童話の世界」と呼ぶ。その名の元ネタは、アリスに「ここではみんな狂ってるのさ」と笑いかけた、あのチェシャ猫だ。",
+    "claimIds": ["aib-chishiya-work", "aib-chishiya-myth"]
+  },
   "description": {
     "text": "医大生。驚異的な頭脳と、自分の命さえ顧みない駆け引きで強敵に勝ち続ける。他人の命にも自分の命にも価値を見いださない、つかみどころのない人物。",
     "claimIds": ["aib-chishiya-work"]
   },
   "relation": {
     "type": "motif",
-    "text": "チシヤは、『不思議の国のアリス』のチェシャ猫を性格のモチーフとして取り入れた作品独自のキャラクター。",
-    "claimIds": ["aib-chishiya-work", "aib-chishiya-myth"]
+    "text": "『不思議の国のアリス』のチェシャ猫を名前と性格のモチーフにした人物。原作のチェシャ猫は、不思議の国の住人でありながらその仕組みを外から眺めるような態度でアリスに語りかける。作品のチシヤが、この世界を「童話」として俯瞰して語る姿は、その立ち位置と重なる。",
+    "claimIds": ["aib-chishiya-work", "aib-chishiya-myth", "aib-chishiya-cmp"]
   },
   "nameOrigin": {
     "text": "本名は苣屋駿太郎（ちしや しゅんたろう）。原作のチェシャ猫にちなむ名前と考えられる。",

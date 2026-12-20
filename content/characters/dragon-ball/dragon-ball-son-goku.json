@@ -5,21 +5,33 @@
   "reading": "そんごくう",
   "alternativeNames": ["カカロット"],
   "workId": "dragon-ball",
+  "hook": {
+    "text": "如意棒に筋斗雲、そして尻尾。『ドラゴンボール』の主人公は、その名のとおり『西遊記』の孫悟空から生まれた。だが筋斗雲には、原典にないルールがある。「清らかな心の持ち主しか乗れない」。天界で大暴れした原典の悟空とは、なんとも対照的だ。",
+    "claimIds": [
+      "db-goku-work-name",
+      "db-goku-work-staff",
+      "db-goku-work-cloud",
+      "db-goku-myth-cloud",
+      "db-goku-cmp-cloud"
+    ]
+  },
   "description": {
     "text": "『ドラゴンボール』の主人公。サイヤ人で、本名はカカロット。育ての親の孫悟飯に名づけられた。強い相手と戦うことを好む、まっすぐで能天気な性格。",
     "claimIds": ["db-goku-work"]
   },
   "relation": {
     "type": "model",
-    "text": "孫悟空は、『西遊記』の孫悟空をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、武器・道具「如意金箍棒」、能力「觔斗雲」も取り入れられている。",
+    "text": "『西遊記』の孫悟空をモデルにした人物。名前、自在に伸び縮みする如意棒、筋斗雲という原典の代表的な要素を受け継いでいる。一方、術として身につける原典の觔斗雲に「清らかな心でないと乗れない」という条件を加え、石から生まれた猿という出自も、尻尾をもち大猿に変身する宇宙人というSF的な設定に置き換えている。",
     "claimIds": [
       "db-goku-work-name",
-      "db-goku-work-tail",
       "db-goku-myth-name",
       "db-goku-work-staff",
       "db-goku-myth-staff",
       "db-goku-work-cloud",
-      "db-goku-myth-cloud"
+      "db-goku-myth-cloud",
+      "db-goku-cmp-cloud",
+      "db-goku-work-tail",
+      "db-goku-cmp-monkey"
     ]
   },
   "nameOrigin": {

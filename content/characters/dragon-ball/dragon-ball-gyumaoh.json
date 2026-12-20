@@ -6,19 +6,30 @@
   "reading": "ぎゅうまおう",
   "alternativeNames": [],
   "workId": "dragon-ball",
+  "hook": {
+    "text": "悟空の義父になる、気のいい大男・牛魔王。だが元ネタの『西遊記』では、孫悟空と互角に渡り合い、最後は天界の軍勢に鼻に縄を通されて引き立てられる大妖魔だ。燃えさかる山の火をどう消すか、という筋まで原典と同じなのに、敵味方はすっかり入れ替わっている。",
+    "claimIds": [
+      "dbgm-work",
+      "dbgm-myth-fan",
+      "dbgm-myth-defeat",
+      "dbgm-work-fire",
+      "dbgm-cmp"
+    ]
+  },
   "description": {
     "text": "フライパン山に住む大男で、チチの父親。亀仙人の2番弟子にあたる。火の精が落ちてきて住む山が火だるまになり、困っていたところに悟空たちが現れる。",
     "claimIds": ["dbgm-work"]
   },
   "relation": {
     "type": "model",
-    "text": "牛魔王は、『西遊記』の牛魔王をモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。ほかに、場所・地名「火焔山」、エピソード「天界の軍勢に降伏」も取り入れられている。",
+    "text": "『西遊記』の牛魔王をモデルにした人物。名前に加え、燃える山の火をどう消すかという火焔山の筋立てを取り込んでいる。ただし原典で火を消すのは芭蕉扇だが、作品ではかめはめ波が山ごと吹き飛ばす。また、悟空と争い天界の軍勢に捕らえられる原典の敵役は、悟空の義父となる人のよい父親に描き変えられ、立場が逆転している。",
     "claimIds": [
+      "dbgm-work",
       "dbgm-work-origin",
       "dbgm-myth-fan",
       "dbgm-work-fire",
-      "dbgm-work",
-      "dbgm-myth-defeat"
+      "dbgm-myth-defeat",
+      "dbgm-cmp"
     ]
   },
   "nameOrigin": {

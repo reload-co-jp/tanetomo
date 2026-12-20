@@ -5,17 +5,28 @@
   "reading": "ふぃる",
   "alternativeNames": ["ピロクテテス"],
   "workId": "disney-hercules",
+  "hook": {
+    "text": "数々のヒーローを育てたヤギ男のトレーナー、フィル。その本名「ピロクテテス」は、神話ではヘラクレスの最期にかかわる名だ。伝承では、火葬の薪に登ったヘラクレスに誰も火をつけようとしないなか、火をつけて弓を託されたのがピロクテテスだとされる。英雄を「見送った者」が、作品では英雄を「育てた者」になっている。",
+    "claimIds": [
+      "dh-phil-work",
+      "dh-phil-myth-pyre",
+      "dh-phil-myth-pyre-variant",
+      "dh-phil-cmp-role"
+    ]
+  },
   "description": {
     "text": "本名ピロクテテス。半人半獣のヤギ人間サテュロスで、数多くのヒーローを育てた敏腕トレーナー。ヘラクレスの師となる。",
     "claimIds": ["dh-phil-work"]
   },
   "relation": {
     "type": "model",
-    "text": "フィルは、ギリシャ神話のピロクテテスをモデルにした作品独自のキャラクターで、おもに名前の面で元ネタを踏まえている。",
+    "text": "ヘラクレスの火葬に立ち会い弓を受け継いだと伝わるピロクテテスをモデルにした人物。名前とヘラクレスとの深いかかわりは原典から借りているが、英雄の最期を見送る者という役割は、英雄を育てる師へと描き直されている。また、原典のピロクテテスは人間で、半人半獣のサテュロスとする姿は作品独自の設定である。",
     "claimIds": [
       "dh-phil-work",
       "dh-phil-myth-pyre",
-      "dh-phil-myth-pyre-variant"
+      "dh-phil-myth-pyre-variant",
+      "dh-phil-cmp-role",
+      "dh-phil-cmp-satyr"
     ]
   },
   "nameOrigin": {
