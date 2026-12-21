@@ -1,5 +1,14 @@
 [
   {
+    "id": "dorothy-cyclone",
+    "title": "竜巻と銀の靴",
+    "mythologyIds": ["wonderful-wizard-of-oz"],
+    "figureIds": ["dorothy-gale"],
+    "summary": "カンザスの大草原でヘンリーおじさん、エムおばさん、犬のトトと暮らすドロシーは、竜巻に家ごと巻き上げられ、見知らぬ国に運ばれる。家が落ちた先はマンチキンの国で、その下敷きになって東の悪い魔女が死んでいた。北の魔女は、魔女の足もとに残った銀の靴をドロシーに与え、額にキスをして守りのしるしを残し、黄色いれんがの道をたどってエメラルドの都のオズに会いに行くよう教える。",
+    "sourceIds": ["baum-wonderful-wizard-of-oz"],
+    "sourceLocation": "『オズの魔法使い』第1〜2章"
+  },
+  {
     "id": "wicked-witch-melts",
     "title": "バケツの水と西の魔女",
     "mythologyIds": ["wonderful-wizard-of-oz"],

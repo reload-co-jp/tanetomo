@@ -1,0 +1,111 @@
+{
+  "id": "wizard-of-oz-1939-wicked-witch",
+  "slug": "wizard-of-oz-1939-wicked-witch",
+  "name": "西の悪い魔女",
+  "reading": "にしのわるいまじょ",
+  "alternativeNames": ["西の魔女"],
+  "workId": "wizard-of-oz-1939",
+  "hook": {
+    "text": "緑色の顔に黒いとんがり帽子、ほうきに乗って高笑いする魔女。世界でいちばん有名な魔女の姿は、この映画で生まれた。ボームの原作の西の悪い魔女は、望遠鏡のような片目を持ち、暗闇を恐れる魔女で、肌の色はどこにも書かれていない。",
+    "claimIds": ["wo-ww-work", "wo-ww-myth-eye", "wo-ww-myth-green"]
+  },
+  "description": {
+    "text": "東の悪い魔女の妹。ルビーの靴を奪おうとドロシーをつけ狙い、翼のあるサルたちを差し向けて彼女を城に捕らえる。",
+    "claimIds": ["wo-ww-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ボーム『オズの魔法使い』の西の悪い魔女本人を描いた人物である。翼のあるサルを操ってドロシーを城に捕らえ、魔法の靴を狙い、最後はドロシーに水をかけられて溶けてしまう、という筋は原作を受け継いでいる。一方、原作の特徴である望遠鏡のような片目は描かれず、代わりに緑色の肌とほうきが与えられた。この映画の姿が、のちの『ウィキッド』などに受け継がれる西の魔女のイメージになった。",
+    "claimIds": [
+      "wo-ww-work",
+      "wo-ww-myth-eye",
+      "wo-ww-myth-melt",
+      "wo-ww-myth-green"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "緑色の肌",
+      "inWork": {
+        "text": "マーガレット・ハミルトンが演じる西の悪い魔女は、緑色の肌でほうきを持つ。",
+        "claimIds": ["wo-ww-work", "wo-ww-myth-green"]
+      },
+      "inMyth": {
+        "text": "原作には肌の色の記述はない。書かれている特徴は、望遠鏡のように遠くまで見える片目である。",
+        "claimIds": ["wo-ww-myth-eye", "wo-ww-myth-green"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "水で溶ける",
+      "inWork": {
+        "text": "魔女がかかしの腕に火をつけると、ドロシーはかかしにバケツの水をかけ、その水を浴びた魔女は溶けて消える。",
+        "claimIds": ["wo-ww-work"]
+      },
+      "inMyth": {
+        "text": "原作では、魔女に銀の靴の片方を奪われて怒ったドロシーが、魔女にバケツの水を浴びせ、魔女は溶けてしまう。",
+        "claimIds": ["wo-ww-myth-melt"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でも映画でも、魔女は水を浴びて溶ける。原作のドロシーは、靴を奪われた怒りから魔女に直接水をかけるが、映画のドロシーは、燃えるかかしを助けようとして、意図せず魔女に水をかけてしまう。ドロシーの無垢さを保つ変更といえる。",
+      "claimIds": ["wo-ww-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wo-ww-work",
+      "text": "西の悪い魔女は東の悪い魔女の妹で、ルビーの靴を狙ってドロシーに復讐を誓う。翼のあるサルにドロシーを城へさらわせ、救出に来た仲間たちを追いつめると、かかしの腕に火をつける。ドロシーがかかしにかけたバケツの水を浴びた魔女は、溶けて消える。魔女は緑色の肌で、マーガレット・ハミルトンが演じた。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「The Wizard of Oz」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wo-ww-myth-eye",
+      "text": "西の悪い魔女は目がひとつしかなかったが、その目は望遠鏡のように遠くまで見通せた。魔女は金の帽子の魔力で翼のあるサルたちを呼び、ドロシーたちを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "wo-ww-myth-melt",
+      "text": "西の悪い魔女はドロシーの銀の靴の片方を奪った。怒ったドロシーがバケツの水を浴びせると、魔女は溶けてしまった。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "wo-ww-myth-green",
+      "text": "原作には西の悪い魔女の肌の色の記述はない。緑色の肌は1939年の映画でマーガレット・ハミルトンが演じた魔女から始まり、のちの作品に受け継がれた。",
+      "classification": "fact",
+      "sourceIds": [
+        "baum-wonderful-wizard-of-oz",
+        "wikipedia-en-wicked-witch-of-the-west"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『オズの魔法使い』第12章（原作の記述）、Wikipedia 英語版「Wicked Witch of the West」の映画化の節",
+      "note": "原作に肌の色の記述がないことは本文で確認した。1939年の映画で緑色の肌が導入されたことは Wikipedia の記述によるもので、映画の制作資料は確認していない。"
+    },
+    {
+      "id": "wo-ww-cmp-1",
+      "text": "原作のドロシーは靴を奪われた怒りから魔女に直接水をかけるが、映画のドロシーは燃えるかかしを助けようとして意図せず魔女に水をかける。ドロシーの無垢さを保つ変更といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-wizard-of-oz-1939",
+    "baum-wonderful-wizard-of-oz",
+    "wikipedia-en-wicked-witch-of-the-west"
+  ],
+  "articleIds": []
+}

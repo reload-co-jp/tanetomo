@@ -16,8 +16,8 @@
       "text": "オズの国は東西南北の4つの国に分かれ、それぞれを魔女が治めています。東と西の魔女は悪い魔女、北と南の魔女は良い魔女です。1939年のミュージカル映画が広く知られているため、緑色の肌の魔女や「ルビーの靴」を思い浮かべる人も多いでしょう。しかし原作では、ドロシーがはくのは「銀の靴」で、西の悪い魔女の肌の色も書かれていません。タネトモでは、原作の章を示して、作品のキャラクターの元ネタとなった場面を紹介します。"
     }
   ],
-  "figureIds": ["wicked-witch-of-the-west", "glinda"],
-  "storyIds": ["wicked-witch-melts", "glinda-silver-shoes"],
+  "figureIds": ["dorothy-gale", "wicked-witch-of-the-west", "glinda"],
+  "storyIds": ["dorothy-cyclone", "wicked-witch-melts", "glinda-silver-shoes"],
   "sourceIds": ["baum-wonderful-wizard-of-oz"],
   "kind": "literature",
   "order": 46

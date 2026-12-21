@@ -1265,5 +1265,30 @@
     "publishedPeriod": "2009〜2014年（GA文庫、ライトノベル）、2012〜2015年（テレビアニメ）",
     "publisher": "SBクリエイティブ",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「這いよれ! ニャル子さん」の記述でも確認している。"
+  },
+  {
+    "id": "work-wizard-of-oz-1939",
+    "title": "オズの魔法使（1939年の映画）",
+    "author": "ヴィクター・フレミング（監督）",
+    "type": "work",
+    "publishedPeriod": "1939年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 英語版「The Wizard of Oz」の記述でも確認している。"
+  },
+  {
+    "id": "work-tangled",
+    "title": "塔の上のラプンツェル",
+    "author": "ネイサン・グレノ、バイロン・ハワード（監督）",
+    "type": "work",
+    "publishedPeriod": "2010年（米国公開）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 英語版「Tangled」の記述でも確認している。"
+  },
+  {
+    "id": "work-demonbane",
+    "title": "斬魔大聖デモンベイン",
+    "author": "ニトロプラス（原作）、鋼屋ジン（シナリオ）",
+    "type": "work",
+    "publishedPeriod": "2003年（PC版）、2006年（テレビアニメ）",
+    "publisher": "ニトロプラス",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「斬魔大聖デモンベイン」の記述でも確認している。"
   }
 ]

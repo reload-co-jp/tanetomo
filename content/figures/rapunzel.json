@@ -1,0 +1,75 @@
+{
+  "id": "rapunzel",
+  "slug": "rapunzel",
+  "name": "ラプンツェル",
+  "reading": "らぷんつぇる",
+  "originalName": "Rapunzel",
+  "romanized": "Rapunzel",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["塔の娘"],
+  "mythologyIds": ["grimm-fairy-tales"],
+  "description": "グリム童話「ラプンツェル」（KHM 12）の主人公。生まれてすぐ魔女に引き取られ、12歳で森の中の扉のない塔に閉じこめられる。20エレ（エレは昔の長さの単位）も下へ届く金色の長い髪を窓からたらし、それを伝って魔女や王子が塔に上る。名前は、母が魔女の庭から盗ませて食べた野菜ラプンツェル（キキョウ科の植物）に由来する。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前は野菜から"
+    },
+    {
+      "type": "paragraph",
+      "text": "子どもを待ち望んでいた妻は、隣の魔女の庭に植わったラプンツェル（キキョウ科の野菜）が食べたくてたまらなくなり、夫に盗んでこさせます。見つかった夫は、生まれる子を渡すことを条件に許され、魔女は生まれた娘をラプンツェルと名づけて連れ去りました。",
+      "claimIds": ["fg-rapunzel-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "扉のない塔"
+    },
+    {
+      "type": "paragraph",
+      "text": "12歳になると、ラプンツェルは森の中の、階段も扉もなく、てっぺんに小さな窓がひとつあるだけの塔に閉じこめられます。魔女が「ラプンツェル、ラプンツェル、髪をたらしておくれ」と呼ぶと、ラプンツェルは金を紡いだような長い髪を窓の鉤に巻きつけて下へたらし、魔女はそれを伝って上りました。",
+      "claimIds": ["fg-rapunzel-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "涙で開いた目"
+    },
+    {
+      "type": "paragraph",
+      "text": "王子との逢い引きを知られたラプンツェルは、髪を切られて荒れ野に追放されます。塔から飛び降りて茨で目を失った王子は、数年さまよった末に、双子を育てて暮らすラプンツェルと再会しました。ラプンツェルの2粒の涙が王子の目をぬらすと、王子の目は再び見えるようになりました。",
+      "claimIds": ["fg-rapunzel-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-rapunzel-1",
+      "text": "妻が魔女の庭のラプンツェル（野菜）を欲しがり、夫が盗んだ。見つかった夫は生まれる子を渡す約束をさせられ、魔女は生まれた娘をラプンツェルと名づけて連れ去った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "fg-rapunzel-2",
+      "text": "ラプンツェルは12歳で、森の中の階段も扉もない塔に閉じこめられた。魔女が「ラプンツェル、ラプンツェル、髪をたらしておくれ」と呼ぶと、ラプンツェルは金を紡いだような長い髪を窓の鉤に巻いて20エレ下へたらし、魔女はそれを伝って上った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "fg-rapunzel-3",
+      "text": "魔女はラプンツェルの髪を切って荒れ野に追放した。塔から飛び降りた王子は茨で目を失ったが、数年後に荒れ野で双子と暮らすラプンツェルと再会し、彼女の2粒の涙で目が再び見えるようになった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    }
+  ],
+  "relatedFigureIds": ["dame-gothel"],
+  "relatedStoryIds": ["rapunzel-let-down-your-hair"],
+  "articleIds": [],
+  "sourceIds": ["grimm-household-tales"]
+}
