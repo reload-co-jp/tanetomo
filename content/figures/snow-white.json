@@ -1,0 +1,75 @@
+{
+  "id": "snow-white",
+  "slug": "snow-white",
+  "name": "白雪姫",
+  "reading": "しらゆきひめ",
+  "originalName": "Schneewittchen",
+  "romanized": "Schneewittchen",
+  "alternativeNames": ["スノーホワイト"],
+  "type": "fictional",
+  "roles": ["王女"],
+  "mythologyIds": ["grimm-fairy-tales"],
+  "description": "グリム童話（KHM 53）の主人公の王女。雪のように白い肌、血のように赤い頬、黒檀のように黒い髪を持つ。美しさをねたむ継母に3度命を狙われ、毒りんごで息絶えたように見えたが、ガラスの棺を運ぶ家来がつまずいた拍子に、のどから毒りんごのかけらが飛び出して生き返る。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "雪と血と黒檀"
+    },
+    {
+      "type": "paragraph",
+      "text": "雪の降る冬の日、窓辺で縫い物をしていた王妃は、針で指を刺し、雪の上に3滴の血を落としました。王妃は、雪のように白く、血のように赤く、窓枠の黒檀のように黒い子がほしいと願い、やがて生まれた娘は白雪姫と名づけられます。王妃は娘が生まれるとまもなく亡くなりました。",
+      "claimIds": ["fg-snow-white-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "3度の襲撃"
+    },
+    {
+      "type": "paragraph",
+      "text": "継母の妃は、物売りの老婆に化けて小人の家を3度訪れます。1度目は胸ひもできつく締め上げ、2度目は毒の櫛を髪に挿し、3度目は半分だけ毒を仕込んだりんごを食べさせました。最初の2度は小人たちが助けましたが、毒りんごを食べた白雪姫は息を吹き返しませんでした。",
+      "claimIds": ["fg-snow-white-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "キスではなく、つまずき"
+    },
+    {
+      "type": "paragraph",
+      "text": "ガラスの棺に眠る白雪姫を見た王子は、小人たちから棺をゆずり受けます。家来が棺を担いで運ぶ途中、木の根につまずいた衝撃で、のどにつかえていた毒りんごのかけらが飛び出し、白雪姫は目を覚ましました。原作には、王子のキスで目覚める場面はありません。",
+      "claimIds": ["fg-snow-white-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-snow-white-1",
+      "text": "王妃は針で指を刺して雪の上に血を落とし、雪のように白く、血のように赤く、黒檀のように黒い子を願った。生まれた娘は白雪姫と名づけられ、王妃は娘が生まれると亡くなった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "fg-snow-white-2",
+      "text": "継母の妃は老婆に化けて3度小人の家を訪れ、胸ひも、毒の櫛、毒りんごで白雪姫を殺そうとした。最初の2度は小人たちが助けたが、毒りんごのときは生き返らなかった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "fg-snow-white-3",
+      "text": "王子の家来がガラスの棺を担いで運ぶ途中、木の根につまずいた衝撃で、毒りんごのかけらが白雪姫ののどから飛び出し、白雪姫は生き返った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    }
+  ],
+  "relatedFigureIds": ["snow-white-queen"],
+  "relatedStoryIds": ["mirror-on-the-wall", "snow-white-glass-coffin"],
+  "articleIds": [],
+  "sourceIds": ["grimm-household-tales"]
+}

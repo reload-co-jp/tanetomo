@@ -1,0 +1,128 @@
+{
+  "id": "nyaruko-nyaruko",
+  "slug": "nyaruko-nyaruko",
+  "name": "ニャル子",
+  "reading": "にゃるこ",
+  "alternativeNames": ["ニャルラトホテプ", "八坂ニャルラトホテプ"],
+  "workId": "nyaruko",
+  "hook": {
+    "text": "「いつもニコニコあなたの隣に這いよる混沌」。銀髪の美少女ニャル子が名乗る「這い寄る混沌」は、ラヴクラフトがナイアルラトホテップにつけた呼び名だ。ただし原典のナイアルラトホテップは、エジプトから現れたファラオのような浅黒い男で、彼の行く先々で世界は悪夢に沈んでいった。",
+    "claimIds": ["nk-ny-work", "nk-ny-myth-chaos", "nk-ny-myth-egypt"]
+  },
+  "description": {
+    "text": "本作のヒロイン。見た目は銀髪の美少女だが、正体は宇宙人の種族ニャルラトホテプの一員。惑星保護機構から派遣され、宇宙人に狙われる八坂真尋の護衛として八坂家に住みつく。",
+    "claimIds": ["nk-ny-work"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ラヴクラフトが生んだナイアルラトホテップの名前と呼び名を借りたキャラクターである。本作では「ニャルラトホテプ」は宇宙人の種族名で、ニャル子は、小説に記録されたニャルラトホテプとは別人とされる。原典から受け継いでいるのは、「這い寄る混沌」という呼び名や、人間の姿で人間に近づく神という性格である。原典のナイアルラトホテップが、ファラオのような男の姿で人々を惑わせ、世界を崩壊へ導いた不吉な存在だったのに対し、ニャル子は真尋を守る護衛で、陽気でにぎやかなヒロインとして描かれている。",
+    "claimIds": [
+      "nk-ny-work",
+      "nk-ny-work-world",
+      "nk-ny-myth-egypt",
+      "nk-ny-myth-chaos"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "nyarlathotep",
+      "label": "ニャルラトホテプ",
+      "inWork": {
+        "text": "本作の「ニャルラトホテプ」は宇宙人の種族名で、ニャル子はその一個体。ニャル子は、小説に記録されたニャルラトホテプとは別人で、「自分はあれほど性格悪くない」と言う。",
+        "claimIds": ["nk-ny-work", "nk-ny-work-world"]
+      },
+      "inMyth": {
+        "text": "ナイアルラトホテップは、ラヴクラフトの散文詩「ナイアルラトホテップ」（1920年）で初めて登場した。",
+        "claimIds": ["nk-ny-myth-egypt"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "nyarlathotep",
+      "label": "這い寄る混沌",
+      "inWork": {
+        "text": "ニャル子は「いつもニコニコあなたの隣に這いよる混沌」と名乗る。",
+        "claimIds": ["nk-ny-work"]
+      },
+      "inMyth": {
+        "text": "散文詩「ナイアルラトホテップ」の冒頭で、語り手は「ナイアルラトホテップ……這い寄る混沌……」とつぶやく。",
+        "claimIds": ["nk-ny-myth-chaos"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "nyarlathotep",
+      "label": "人の姿と顔のない神",
+      "inWork": {
+        "text": "ニャル子の見た目は銀髪の美少女だが、種族の特性として姿を自在に変えられ、本人いわく千の顔を持つ。",
+        "claimIds": ["nk-ny-work"]
+      },
+      "inMyth": {
+        "text": "原典のナイアルラトホテップは、エジプトから現れた、ファラオのような浅黒く痩せた男の姿で人々の前に現れた。「壁の中の鼠」では「狂える顔のない神」と呼ばれる。",
+        "claimIds": ["nk-ny-myth-egypt", "nk-ny-myth-faceless"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のナイアルラトホテップは、人間の姿で近づき、人々から安らぎを奪っていく不吉な存在だった。ニャル子も人間の姿で真尋の隣に「這い寄って」くるが、その目的は真尋を守ることで、恐怖ではなく騒動を持ち込む。人間に近づく神という骨格を残したまま、恐怖をラブコメに反転させている。",
+      "claimIds": ["nk-ny-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nk-ny-work",
+      "text": "ニャル子は本作のヒロインで、見た目は銀髪の美少女だが、正体はクトゥルフ神話の「無貌の神」ニャルラトホテプである。種族の特性として姿を自在に変えられ、本人いわく千の顔を持つ。惑星保護機構から派遣され、宇宙人に狙われる八坂真尋の護衛となる。原作では「いつもニコニコあなたの隣に這いよる混沌」と名乗る。",
+      "classification": "creative",
+      "sourceIds": ["work-nyaruko"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「這いよれ! ニャル子さん」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "nk-ny-work-world",
+      "text": "本作では、クトゥルフ神話は地球を訪れた宇宙人がラヴクラフトやダーレスと接触した結果生まれたものとされる。「ニャルラトホテプ」は種族名で、ニャル子は小説に記録されたニャルラトホテプとは別人であり、ニャル子は「自分はあれほど性格悪くない」と言う。",
+      "classification": "creative",
+      "sourceIds": ["work-nyaruko"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「這いよれ! ニャル子さん」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "nk-ny-myth-egypt",
+      "text": "ナイアルラトホテップはエジプトから現れた、古い土着の血を引くファラオのような浅黒い男で、奇妙な装置を買い集め、電気や心理学といった科学を語り、力の実演を見せながら文明国を巡った。彼が行く先々で人々は安らぎを失った。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」"
+    },
+    {
+      "id": "nk-ny-myth-chaos",
+      "text": "散文詩「ナイアルラトホテップ」で、語り手は「Nyarlathotep . . . the crawling chaos」（ナイアルラトホテップ……這い寄る混沌）とつぶやく。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」冒頭"
+    },
+    {
+      "id": "nk-ny-myth-faceless",
+      "text": "「壁の中の鼠」では、ナイアルラトホテップは地球の中心の洞窟で盲目にわめく「狂える顔のない神（the mad faceless god）」として語られる。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-rats-in-the-walls"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「壁の中の鼠」結末近く（地下の洞窟の場面）"
+    },
+    {
+      "id": "nk-ny-cmp-1",
+      "text": "原典のナイアルラトホテップは人間の姿で近づき、人々から安らぎを奪う不吉な存在だった。ニャル子も人間の姿で真尋に近づくが、目的は真尋を守ることであり、人間に近づく神という骨格を残したまま、恐怖をラブコメに反転させている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-nyaruko",
+    "lovecraft-nyarlathotep",
+    "lovecraft-rats-in-the-walls"
+  ],
+  "articleIds": []
+}

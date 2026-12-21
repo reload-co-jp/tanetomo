@@ -1,0 +1,124 @@
+{
+  "id": "disney-snow-white-snow-white",
+  "slug": "disney-snow-white-snow-white",
+  "name": "白雪姫",
+  "reading": "しらゆきひめ",
+  "alternativeNames": ["スノーホワイト"],
+  "workId": "disney-snow-white",
+  "hook": {
+    "text": "毒りんごで眠りについた白雪姫を、王子のキスが目覚めさせる。誰もが知るこの結末は、実はグリム童話にはない。原作の白雪姫が生き返るのは、ガラスの棺を運ぶ家来が木の根につまずいたからだった。継母が仕掛けた罠も、原作では毒りんごだけではない。",
+    "claimIds": ["sw-sw-work-end", "sw-sw-myth-stumble", "sw-sw-myth-three"]
+  },
+  "description": {
+    "text": "美しさをねたむ継母の女王に召使いとして働かされている王女。猟師に逃がされて森へ逃げ込み、7人の小人たちの家で暮らす。",
+    "claimIds": ["sw-sw-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話「白雪姫」（KHM 53）の主人公本人を描いた人物である。継母の妃に命を狙われ、猟師に逃がされて小人たちの家に身を寄せ、毒りんごで息絶えたようになってガラスの棺に納められる、という筋は原作を受け継いでいる。一方で、原作では継母が胸ひも、毒の櫛、毒りんごと3度襲いかかるのを、本作は毒りんごの1度にまとめた。また、原作では家来のつまずきで毒りんごのかけらが飛び出して生き返るのに対し、本作は「真実の愛のキス」で眠りが解ける結末に変えている。",
+    "claimIds": [
+      "sw-sw-work",
+      "sw-sw-work-end",
+      "sw-sw-myth-three",
+      "sw-sw-myth-stumble"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "snow-white",
+      "label": "毒りんご",
+      "inWork": {
+        "text": "物売りの老婆に化けた女王が、小人たちの留守に毒りんごを届け、白雪姫は一口かじって死んだような眠りに落ちる。",
+        "claimIds": ["sw-sw-work-end"]
+      },
+      "inMyth": {
+        "text": "原作の継母は老婆に化けて3度小人の家を訪れ、胸ひも、毒の櫛、毒りんごで白雪姫を殺そうとした。最初の2度は小人たちが助けたが、毒りんごのときは生き返らなかった。",
+        "claimIds": ["sw-sw-myth-three"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "snow-white",
+      "label": "目覚め",
+      "inWork": {
+        "text": "小人たちは白雪姫を埋めることができず、森のガラスの棺に寝かせて見守る。翌年の春、訪れた王子のキスで眠りの呪いが解け、白雪姫は目を覚ます。",
+        "claimIds": ["sw-sw-work-end"]
+      },
+      "inMyth": {
+        "text": "原作でも、小人たちは白雪姫をガラスの棺に入れて山の上に置いた。棺をゆずり受けた王子の家来が、運ぶ途中で木の根につまずき、その衝撃で毒りんごのかけらが白雪姫ののどから飛び出して、白雪姫は生き返った。",
+        "claimIds": ["sw-sw-myth-stumble"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "snow-white",
+      "label": "雪と血と黒檀",
+      "inWork": {
+        "text": "白雪姫は、魔法の鏡が女王よりも美しいと告げるほどの美しさを持つ王女として描かれる。",
+        "claimIds": ["sw-sw-work"]
+      },
+      "inMyth": {
+        "text": "原作の白雪姫は、雪のように白く、血のように赤く、黒檀のように黒い子をという亡き母の願いどおりに生まれ、白雪姫と名づけられた。",
+        "claimIds": ["sw-sw-myth-birth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の白雪姫は、継母の3度の罠に3度ともかかってしまう、幼く無防備な少女だった。本作は、襲撃を毒りんごの1度にまとめ、目覚めを家来のつまずきという偶然から「真実の愛のキス」に置き換えた。この変更によって、白雪姫の物語は、王子との恋で結ばれる物語として広く知られるようになった。",
+      "claimIds": ["sw-sw-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "sw-sw-work",
+      "text": "幼くして両親を亡くした王女白雪姫は、美しさに嫉妬する継母の女王に、下働きの召使いとして働かされていた。魔法の鏡が白雪姫をいちばん美しいと告げると、女王は猟師に白雪姫を殺すよう命じる。猟師に逃がされた白雪姫は、森の動物たちに導かれて7人の小人たちの家にたどり着き、そこで暮らす。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Snow White and the Seven Dwarfs (film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "sw-sw-work-end",
+      "text": "物売りの老婆に化けた女王は、食べた者を「眠り死」に落とす毒りんごを作り、小人たちの留守に白雪姫に食べさせる。小人たちは眠る白雪姫を埋めることができず、森のガラスの棺に寝かせて見守った。翌年の春、白雪姫のもとを訪れた王子がキスをすると呪いが解け、白雪姫は目を覚ます。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Snow White and the Seven Dwarfs (film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "sw-sw-myth-birth",
+      "text": "王妃は雪のように白く、血のように赤く、黒檀のように黒い子を願い、生まれた娘は白雪姫と名づけられた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-sw-myth-three",
+      "text": "継母の妃は老婆に化けて3度小人の家を訪れ、胸ひも、毒の櫛、毒りんごで白雪姫を殺そうとした。最初の2度は小人たちが助けたが、毒りんごのときは生き返らなかった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-sw-myth-stumble",
+      "text": "小人たちは白雪姫をガラスの棺に入れて山の上に置いた。棺をゆずり受けた王子の家来が運ぶ途中で木の根につまずき、その衝撃で毒りんごのかけらが白雪姫ののどから飛び出して、白雪姫は生き返った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-sw-cmp-1",
+      "text": "原作の白雪姫は継母の3度の罠に3度ともかかる。本作は襲撃を毒りんごの1度にまとめ、目覚めを家来のつまずきから「真実の愛のキス」に置き換えた。これにより、白雪姫の物語は王子との恋で結ばれる物語として広く知られるようになった。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-disney-snow-white", "grimm-household-tales"],
+  "articleIds": []
+}

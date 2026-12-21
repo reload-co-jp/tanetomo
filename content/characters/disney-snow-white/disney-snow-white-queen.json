@@ -1,0 +1,125 @@
+{
+  "id": "disney-snow-white-queen",
+  "slug": "disney-snow-white-queen",
+  "name": "女王",
+  "reading": "じょおう",
+  "alternativeNames": ["悪い女王", "継母", "物売りの老婆"],
+  "workId": "disney-snow-white",
+  "hook": {
+    "text": "「鏡よ鏡、世界でいちばん美しいのは誰？」。毒りんごを手に笑う老婆に化け、最後は雷に打たれた崖から落ちる女王。グリム童話の継母は、もっと恐ろしい最期を迎える。白雪姫の婚礼に招かれ、真っ赤に焼けた鉄の靴をはかされて、死ぬまで踊らされたのだ。",
+    "claimIds": ["sw-qn-work", "sw-qn-work-end", "sw-qn-myth-shoes"]
+  },
+  "description": {
+    "text": "白雪姫の継母で、王国を治める女王。魔法の鏡に毎日「いちばん美しいのは誰か」と問いかけ、白雪姫が自分より美しいと知って命を狙う。",
+    "claimIds": ["sw-qn-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話「白雪姫」（KHM 53）の継母の妃本人を描いた人物である。真実を告げる鏡に美しさを問い、白雪姫のほうが美しいと知って猟師に殺害を命じ、心臓を持ち帰らせようとする筋は原作のとおり。老婆に化けて毒りんごを届ける場面も原作から受け継いでいる。一方で、原作では3度の変装と襲撃を繰り返し、最後は白雪姫の婚礼で焼けた鉄の靴をはかされて踊り死ぬのに対し、本作は魔法の薬で老婆に化け、小人たちに追われて崖から落ちる最期に変えている。",
+    "claimIds": [
+      "sw-qn-work",
+      "sw-qn-work-end",
+      "sw-qn-myth-mirror",
+      "sw-qn-myth-heart",
+      "sw-qn-myth-shoes"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "snow-white-queen",
+      "label": "魔法の鏡",
+      "inWork": {
+        "text": "女王は毎日、魔法の鏡に「いちばん美しいのは誰か」と問いかける。長年、鏡は女王だと答えてきたが、ある日、白雪姫だと告げる。",
+        "claimIds": ["sw-qn-work"]
+      },
+      "inMyth": {
+        "text": "原作の妃も、真実を答える鏡に誰がいちばん美しいかを問いかけていた。はじめは妃だと答えた鏡は、白雪姫が7歳になると白雪姫のほうが美しいと答えた。",
+        "claimIds": ["sw-qn-myth-mirror"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "snow-white-queen",
+      "label": "猟師と心臓",
+      "inWork": {
+        "text": "女王は猟師に、白雪姫を殺し、証拠として心臓を宝石箱に入れて持ち帰るよう命じる。のちに、猟師が持ち帰ったのが豚の心臓だったと知って激怒する。",
+        "claimIds": ["sw-qn-work", "sw-qn-work-end"]
+      },
+      "inMyth": {
+        "text": "原作の妃も猟師に心臓を持ち帰るよう命じた。猟師は白雪姫を逃がしてイノシシの子の心臓を持ち帰り、妃はそれを白雪姫の心臓だと思って食べた。",
+        "claimIds": ["sw-qn-myth-heart"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "snow-white-queen",
+      "label": "女王の最期",
+      "inWork": {
+        "text": "白雪姫に毒りんごを食べさせた女王は、小人たちに崖へ追いつめられる。岩を落とそうとしたところに雷が落ち、女王は崖から転落して死ぬ。",
+        "claimIds": ["sw-qn-work-end"]
+      },
+      "inMyth": {
+        "text": "原作の妃は、生き返った白雪姫の婚礼に招かれ、火で焼いた鉄の靴をはかされて、倒れて死ぬまで踊らされた。",
+        "claimIds": ["sw-qn-myth-shoes"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の継母は、白雪姫の心臓だと思ったものを食べ、3度も自ら手を下しに行く執念深い人物で、最後は婚礼の場で罰を受ける。本作は、襲撃を毒りんごの1度にまとめ、最期も雷による転落という天罰に近い形に改めた。罰を与えるのが人間ではなくなったことで、子ども向けの物語としての残酷さが和らげられている。",
+      "claimIds": ["sw-qn-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "sw-qn-work",
+      "text": "女王は白雪姫の継母で、白雪姫の美しさが自分を上回ることを恐れ、白雪姫を召使いとして働かせていた。女王は毎日魔法の鏡に誰がいちばん美しいかを問い、長年、鏡は女王だと答えてきた。鏡が白雪姫だと答えると、女王は猟師に白雪姫を森で殺し、証拠として心臓を宝石箱に入れて持ち帰るよう命じた。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Snow White and the Seven Dwarfs (film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "sw-qn-work-end",
+      "text": "白雪姫が生きていると知った女王は、猟師が持ち帰ったのが豚の心臓だったことに激怒する。魔法の薬で物売りの老婆に化け、毒りんごで白雪姫を眠らせるが、小人たちに崖へ追いつめられ、岩を落とそうとしたところに雷が落ちて転落死する。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Snow White and the Seven Dwarfs (film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "sw-qn-myth-mirror",
+      "text": "妃が鏡に誰がいちばん美しいかを問うと、はじめは妃だと答えたが、白雪姫が7歳になると白雪姫のほうが美しいと答えた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-qn-myth-heart",
+      "text": "妃は猟師に白雪姫を殺して心臓を持ち帰るよう命じた。猟師は白雪姫を逃がしてイノシシの子の心臓を持ち帰り、妃はそれを白雪姫の心臓だと思って食べた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-qn-myth-shoes",
+      "text": "白雪姫の婚礼に招かれた妃は、火で焼いた鉄の靴をはかされ、倒れて死ぬまで踊らされた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "sw-qn-cmp-1",
+      "text": "原作の継母は3度自ら白雪姫を襲い、最後は婚礼の場で罰を受ける。本作は襲撃を毒りんごの1度にまとめ、最期を雷による転落に改めた。罰を与えるのが人間ではなくなったことで、残酷さが和らげられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-disney-snow-white", "grimm-household-tales"],
+  "articleIds": []
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dorothy-cyclone",
+    "title": "竜巻と銀の靴",
+    "mythologyIds": ["wonderful-wizard-of-oz"],
+    "figureIds": ["dorothy-gale"],
+    "summary": "カンザスの大草原でヘンリーおじさん、エムおばさん、犬のトトと暮らすドロシーは、竜巻に家ごと巻き上げられ、見知らぬ国に運ばれる。家が落ちた先はマンチキンの国で、その下敷きになって東の悪い魔女が死んでいた。北の魔女は、魔女の足もとに残った銀の靴をドロシーに与え、額にキスをして守りのしるしを残し、黄色いれんがの道をたどってエメラルドの都のオズに会いに行くよう教える。",
+    "sourceIds": ["baum-wonderful-wizard-of-oz"],
+    "sourceLocation": "『オズの魔法使い』第1〜2章"
+  },
+  {
+    "id": "wicked-witch-melts",
+    "title": "バケツの水と西の魔女",
+    "mythologyIds": ["wonderful-wizard-of-oz"],
+    "figureIds": ["wicked-witch-of-the-west"],
+    "summary": "西の悪い魔女は、魔法の力をもつドロシーの銀の靴をほしがっていた。魔女は暗闇を恐れて夜の部屋には入れず、それ以上に水を恐れていた。そこで台所の床に見えない鉄の棒を置いてドロシーを転ばせ、脱げた片方の靴を奪う。怒ったドロシーがそばにあったバケツの水を浴びせると、魔女は悲鳴をあげ、茶色の砂糖のように溶けて消えてしまった。",
+    "sourceIds": ["baum-wonderful-wizard-of-oz"],
+    "sourceLocation": "『オズの魔法使い』第12章"
+  },
+  {
+    "id": "glinda-silver-shoes",
+    "title": "グリンダと銀の靴",
+    "mythologyIds": ["wonderful-wizard-of-oz"],
+    "figureIds": ["glinda"],
+    "summary": "大魔法使いオズが気球で去ってしまったあと、ドロシーたちは南の国を治める良い魔女グリンダを訪ねる。ルビーの玉座に座るグリンダは、赤い髪に白い服の美しい魔女だった。グリンダは、ドロシーがずっとはいていた銀の靴には、かかとを3回打ち合わせて命じれば、世界のどこへでも3歩で運んでくれる力があると教える。",
+    "sourceIds": ["baum-wonderful-wizard-of-oz"],
+    "sourceLocation": "『オズの魔法使い』第23章"
+  }
+]

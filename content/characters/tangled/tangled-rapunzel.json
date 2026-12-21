@@ -1,0 +1,129 @@
+{
+  "id": "tangled-rapunzel",
+  "slug": "tangled-rapunzel",
+  "name": "ラプンツェル",
+  "reading": "らぷんつぇる",
+  "alternativeNames": [],
+  "workId": "tangled",
+  "hook": {
+    "text": "魔法の金髪で傷を癒やし、最後は涙で愛する人をよみがえらせるラプンツェル。グリム童話のラプンツェルの髪に魔法の力はない。けれども涙の奇跡は原作にもある。荒れ野で再会した王子の、茨でつぶれた目を治したのは、ラプンツェルの2粒の涙だった。",
+    "claimIds": [
+      "tg-rp-work",
+      "tg-rp-work-end",
+      "tg-rp-myth-tower",
+      "tg-rp-myth-tears"
+    ]
+  },
+  "description": {
+    "text": "コロナ王国の行方不明の王女。魔法の花の力を宿した長い金髪を持ち、育ての親ゴーテルに森の塔で育てられた。毎年誕生日の夜に空に浮かぶ灯りを見に行くことを夢見ている。",
+    "claimIds": ["tg-rp-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話「ラプンツェル」（KHM 12）の主人公本人を描いた人物である。生まれてすぐ実の親から引き離され、魔女ゴテルに森の扉のない塔で育てられ、その長い髪をはしごにして塔に出入りする、という骨組みは原作を受け継いでいる。原作の髪は魔女や王子が上るためのものにすぎないが、本作では、髪そのものに癒やしの魔法が宿り、ゴーテルが彼女を閉じこめる理由になった。また、原作のラプンツェルは野菜を盗んだ代償として渡された農夫の娘だが、本作では王国の王女とされている。",
+    "claimIds": [
+      "tg-rp-work",
+      "tg-rp-work-end",
+      "tg-rp-myth-birth",
+      "tg-rp-myth-tower"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "rapunzel",
+      "label": "長い金髪",
+      "inWork": {
+        "text": "ラプンツェルの金色の髪には、魔法の花の癒やしと若返りの力が宿っている。髪を切ると、髪は茶色になり魔法を失う。",
+        "claimIds": ["tg-rp-work", "tg-rp-work-end"]
+      },
+      "inMyth": {
+        "text": "原作のラプンツェルの髪は、金を紡いだような長い髪で、窓から20エレ下までたらして、魔女や王子が塔に上るはしごになった。",
+        "claimIds": ["tg-rp-myth-tower"]
+      }
+    },
+    {
+      "aspect": "place",
+      "figureId": "rapunzel",
+      "label": "森の塔",
+      "inWork": {
+        "text": "ゴーテルは赤ん坊のラプンツェルをさらい、森の中に隠された塔で育てる。ラプンツェルは18歳になるまで一度も塔を出たことがない。",
+        "claimIds": ["tg-rp-work"]
+      },
+      "inMyth": {
+        "text": "原作のラプンツェルは12歳で、森の中の、階段も扉もない塔に閉じこめられた。",
+        "claimIds": ["tg-rp-myth-tower"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "rapunzel",
+      "label": "癒やしの涙",
+      "inWork": {
+        "text": "ゴーテルに刺され、ラプンツェルの腕の中で息絶えたユージーンは、彼女の涙に宿った花の魔法でよみがえる。",
+        "claimIds": ["tg-rp-work-end"]
+      },
+      "inMyth": {
+        "text": "原作では、塔から落ちて茨で目を失った王子が、数年後に荒れ野でラプンツェルと再会し、彼女の2粒の涙で目が再び見えるようになった。",
+        "claimIds": ["tg-rp-myth-tears"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でも本作でも、ラプンツェルを救うのは髪ではなく涙である。本作は髪に魔法を与えたうえで、その髪を切ることで魔法が失われ、残った涙が奇跡を起こすという順序にした。原作の結末の小さな奇跡を、物語全体の伏線として組み立て直している。",
+      "claimIds": ["tg-rp-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "tg-rp-work",
+      "text": "太陽のしずくから生まれた癒やしの花で、コロナ王国の病の王妃が救われ、生まれた王女ラプンツェルの金色の髪に花の魔法が宿る。ゴーテルは赤ん坊のラプンツェルをさらい、森の中に隠された塔で、自分の若さを保つために育てた。国王夫妻は毎年ラプンツェルの誕生日に、娘の帰りを願って灯りを空に放つ。ラプンツェルは18歳の誕生日を前に、その灯りを見に行きたいと願う。",
+      "classification": "creative",
+      "sourceIds": ["work-tangled"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Tangled」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "tg-rp-work-end",
+      "text": "塔に来たユージーン（フリン・ライダー）はゴーテルに刺される。ラプンツェルが彼を癒やそうとすると、ユージーンはラプンツェルの髪を切り、髪は茶色になって魔法を失う。ラプンツェルの腕の中で息絶えたかに見えたユージーンは、彼女の涙に宿った花の魔法でよみがえる。",
+      "classification": "creative",
+      "sourceIds": ["work-tangled"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Tangled」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "tg-rp-myth-birth",
+      "text": "原作のラプンツェルは、母が欲しがった魔女の庭の野菜ラプンツェルを父が盗んだ代償に、生まれてすぐ魔女に渡され、ラプンツェルと名づけられた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tg-rp-myth-tower",
+      "text": "原作のラプンツェルは12歳で森の中の階段も扉もない塔に閉じこめられ、金を紡いだような長い髪を窓から20エレ下までたらして、魔女や王子を塔に上らせた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tg-rp-myth-tears",
+      "text": "塔から飛び降りて茨で目を失った王子は、数年後に荒れ野でラプンツェルと再会し、彼女の2粒の涙で目が再び見えるようになった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tg-rp-cmp-1",
+      "text": "原作でも本作でも、ラプンツェルを救うのは髪ではなく涙である。本作は髪に魔法を与え、その髪を切って魔法を失わせたうえで涙が奇跡を起こす順序にし、原作の結末の奇跡を物語全体の伏線として組み立て直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-tangled", "grimm-household-tales"],
+  "articleIds": []
+}

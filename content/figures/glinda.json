@@ -1,0 +1,57 @@
+{
+  "id": "glinda",
+  "slug": "glinda",
+  "name": "グリンダ",
+  "reading": "ぐりんだ",
+  "originalName": "Glinda",
+  "romanized": "Glinda",
+  "alternativeNames": ["南の良い魔女", "良い魔女グリンダ"],
+  "type": "fictional",
+  "roles": ["魔女", "南の国の支配者"],
+  "mythologyIds": ["wonderful-wizard-of-oz"],
+  "description": "ボームの小説『オズの魔法使い』（1900年）に登場する、オズの国の南の地を治める良い魔女。オズの魔女のなかで最も力が強いとされ、物語の終わりに、ドロシーの銀の靴にカンザスへ帰る力があることを教える。原作では「南の魔女」だが、1939年の映画では「北の良い魔女」と同じ役にまとめられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "南の国の良い魔女"
+    },
+    {
+      "type": "paragraph",
+      "text": "グリンダは、南のクワドリングの国を治める魔女です。エメラルドの都の兵士は、グリンダはすべての魔女のなかで最も力が強く、誰にでも親切で、長い年月を生きながら若さを保つ美しい女性だとドロシーに語ります。",
+      "claimIds": ["fg-glinda-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "銀の靴の秘密"
+    },
+    {
+      "type": "paragraph",
+      "text": "ルビーの玉座に座るグリンダは、赤い髪を肩に垂らし、白い服を着ていました。カンザスに帰りたいと願うドロシーに、グリンダは、ドロシーがずっとはいていた銀の靴には、かかとを3回打ち合わせて命じれば、世界のどこへでも運んでくれる力があると教えます。",
+      "claimIds": ["fg-glinda-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-glinda-1",
+      "text": "グリンダは南の魔女で、クワドリングの国を治めている。エメラルドの都の兵士は、グリンダはすべての魔女のなかで最も力が強く、誰にでも親切で、長い年月を生きながら若さを保つ美しい女性だと語った。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第18章"
+    },
+    {
+      "id": "fg-glinda-2",
+      "text": "グリンダはルビーの玉座に座り、赤い髪で白い服を着ていた。グリンダはドロシーに、銀の靴はかかとを3回打ち合わせて命じれば、世界のどこへでも3歩で運んでくれると教えた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第23章"
+    }
+  ],
+  "relatedFigureIds": ["dorothy-gale", "wicked-witch-of-the-west"],
+  "relatedStoryIds": ["glinda-silver-shoes"],
+  "articleIds": [],
+  "sourceIds": ["baum-wonderful-wizard-of-oz"]
+}

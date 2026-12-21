@@ -1,0 +1,120 @@
+{
+  "id": "wicked-2024-glinda",
+  "slug": "wicked-2024-glinda",
+  "name": "グリンダ",
+  "reading": "ぐりんだ",
+  "alternativeNames": [
+    "ガリンダ",
+    "ガリンダ・アップランド",
+    "良い魔女グリンダ"
+  ],
+  "workId": "wicked-2024",
+  "hook": {
+    "text": "原作『オズの魔法使い』のグリンダは、物語の終わりにだけ登場し、ドロシーに家へ帰る方法を教える「南の良い魔女」だった。本作のグリンダは、のちの悪い魔女エルファバと寮で同室になった、人気者のお嬢さま。あの「良い魔女」にも、悪い魔女と過ごした学生時代があった。",
+    "claimIds": ["wk-gl-work", "wk-gl-myth-south", "wk-gl-myth-shoes"]
+  },
+  "description": {
+    "text": "シズ大学の人気者の学生で、本名はガリンダ・アップランド。寮でエルファバと同室になり、反目しながらも友情を育てる。物語の冒頭では「良い魔女グリンダ」として、西の悪い魔女の死を人々に告げる。",
+    "claimIds": ["wk-gl-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ボーム『オズの魔法使い』の良い魔女グリンダ本人を、若き日の姿から描き直した人物である。原作のグリンダは、南のクワドリングの国を治める、オズで最も力の強い魔女で、物語の終わりにドロシーに銀の靴の秘密を教える役回りだった。1939年の映画では、原作の「北の良い魔女」と同じ役にまとめられている。本作は「良い魔女」という肩書きを受け継ぎながら、その彼女が西の悪い魔女と学生時代の友人だったという、原作にはない関係を軸にしている。",
+    "claimIds": [
+      "wk-gl-work",
+      "wk-gl-myth-south",
+      "wk-gl-myth-shoes",
+      "wk-gl-myth-film"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "glinda",
+      "label": "良い魔女",
+      "inWork": {
+        "text": "物語の冒頭、グリンダは「良い魔女グリンダ」としてマンチキンの国の人々の前に現れ、西の悪い魔女の死を祝う人々に、悪い魔女の生い立ちを語る。",
+        "claimIds": ["wk-gl-work"]
+      },
+      "inMyth": {
+        "text": "原作のグリンダは南の魔女で、クワドリングの国を治めている。すべての魔女のなかで最も力が強く、誰にでも親切な美しい女性とされる。1939年の映画では、原作の「北の良い魔女」とひとつの役にまとめられた。",
+        "claimIds": ["wk-gl-myth-south", "wk-gl-myth-film"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "glinda",
+      "label": "主人公を導く者",
+      "inWork": {
+        "text": "グリンダはエルファバとともにエメラルドの都に招かれるが、オズに逆らって逃げるエルファバから一緒に来るよう誘われても、あとに残ることを選ぶ。",
+        "claimIds": ["wk-gl-work-end"]
+      },
+      "inMyth": {
+        "text": "原作のグリンダは、カンザスに帰りたいと願うドロシーに、銀の靴はかかとを3回打ち合わせて命じれば、世界のどこへでも運んでくれると教えた。",
+        "claimIds": ["wk-gl-myth-shoes"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のグリンダは、物語の終わりに解決策を示すために登場する、完成された「良い魔女」だった。本作は、その彼女を、人気や評判を気にする等身大の学生として描き、西の悪い魔女との友情と別れを通して、「良い」とされる側の選択を問いかけている。",
+      "claimIds": ["wk-gl-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wk-gl-work",
+      "text": "物語の冒頭、良い魔女グリンダは、西の悪い魔女の死を祝うマンチキンの国の人々の前に現れ、悪い魔女の生い立ちを語る。学生時代の彼女はガリンダ・アップランドという人気者で、シズ大学の寮でエルファバと同室になり、反目しながらも友情を育てた。のちに、名前を正しく発音できなかった動物の教授ディラモンドへの連帯から「グリンダ」と名乗るようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-wicked-2024"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Wicked (2024 film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wk-gl-work-end",
+      "text": "グリンダはエルファバとともにエメラルドの都に招かれ、オズと面会する。オズに逆らって逃げるエルファバから一緒に来るよう誘われるが、グリンダはあとに残ることを選び、ふたりは別れる。",
+      "classification": "creative",
+      "sourceIds": ["work-wicked-2024"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Wicked (2024 film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wk-gl-myth-south",
+      "text": "グリンダは南の魔女で、クワドリングの国を治めている。エメラルドの都の兵士は、グリンダはすべての魔女のなかで最も力が強く、誰にでも親切で、長い年月を生きながら若さを保つ美しい女性だと語った。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第18章"
+    },
+    {
+      "id": "wk-gl-myth-shoes",
+      "text": "グリンダはドロシーに、銀の靴はかかとを3回打ち合わせて命じれば、世界のどこへでも3歩で運んでくれると教えた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第23章"
+    },
+    {
+      "id": "wk-gl-myth-film",
+      "text": "1939年の映画では、グリンダは原作の「北の良い魔女」とひとつの役にまとめられ、「北の良い魔女」とされた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-glinda"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版「Glinda」",
+      "note": "Wikipedia の記述によるもので、映画本編・制作資料は確認していない。"
+    },
+    {
+      "id": "wk-gl-cmp-1",
+      "text": "原作のグリンダは、物語の終わりに解決策を示すために登場する「良い魔女」だった。本作は、彼女を人気や評判を気にする学生として描き、西の悪い魔女との友情と別れを通して、「良い」とされる側の選択を描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-wicked-2024",
+    "baum-wonderful-wizard-of-oz",
+    "wikipedia-en-glinda"
+  ],
+  "articleIds": []
+}

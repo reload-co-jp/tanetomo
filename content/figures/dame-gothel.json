@@ -1,0 +1,57 @@
+{
+  "id": "dame-gothel",
+  "slug": "dame-gothel",
+  "name": "ゴテルばあさん",
+  "reading": "ごてるばあさん",
+  "originalName": "Frau Gothel",
+  "romanized": "Frau Gothel",
+  "alternativeNames": ["ゴーテル", "ラプンツェルの魔女"],
+  "type": "fictional",
+  "roles": ["魔女", "養い親"],
+  "mythologyIds": ["grimm-fairy-tales"],
+  "description": "グリム童話「ラプンツェル」（KHM 12）で、ラプンツェルを引き取って育てる魔女。誰もが恐れる強い力を持ち、ラプンツェルを森の塔に閉じこめて世間から隔てる。ラプンツェルからは「ゴテルばあさん」と呼ばれる。王子との仲を知ると、ラプンツェルの髪を切って荒れ野に追放した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "母親のように世話をする"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゴテルは、高い塀に囲まれた庭を持ち、誰もが恐れる力の強い魔女でした。野菜を盗んだ夫を許す条件として生まれる子を求め、「その子は大切にして、母親のように世話をしよう」と約束します。",
+      "claimIds": ["fg-dame-gothel-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "世間から隔てた娘"
+    },
+    {
+      "type": "paragraph",
+      "text": "ラプンツェルがうっかり「ゴテルばあさん、どうしてあなたは王子さまより重いの」と口をすべらせると、魔女は「おまえを世間から隔てておいたのに、だましたね」と怒り、ラプンツェルの髪を切り落として荒れ野へ追放しました。そして切った髪を窓の鉤にかけて王子を誘い、塔に上った王子を待ち受けます。",
+      "claimIds": ["fg-dame-gothel-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dame-gothel-1",
+      "text": "魔女は誰もが恐れる強い力を持ち、高い塀に囲まれた庭を持っていた。野菜を盗んだ夫に、生まれる子を渡すことを条件とし、その子を大切にして母親のように世話をすると言った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "fg-dame-gothel-2",
+      "text": "ラプンツェルが「ゴテルばあさん」と呼びかけて王子のことを口にすると、魔女は世間から隔てておいたのにだましたと怒り、ラプンツェルの髪を切って荒れ野に追放した。切った髪を窓の鉤にかけて王子を塔に上らせた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    }
+  ],
+  "relatedFigureIds": ["rapunzel"],
+  "relatedStoryIds": ["rapunzel-let-down-your-hair"],
+  "articleIds": [],
+  "sourceIds": ["grimm-household-tales"]
+}

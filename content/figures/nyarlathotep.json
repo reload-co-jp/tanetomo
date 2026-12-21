@@ -1,0 +1,79 @@
+{
+  "id": "nyarlathotep",
+  "slug": "nyarlathotep",
+  "name": "ナイアルラトホテップ",
+  "reading": "ないあるらとほてっぷ",
+  "originalName": "Nyarlathotep",
+  "romanized": "Nyarlathotep",
+  "alternativeNames": [
+    "ニャルラトホテプ",
+    "ナイアーラトテップ",
+    "這い寄る混沌"
+  ],
+  "type": "fictional",
+  "roles": ["神", "這い寄る混沌"],
+  "mythologyIds": ["cthulhu-mythos"],
+  "description": "ラヴクラフトの散文詩「ナイアルラトホテップ」（1920年）で初めて登場した存在。エジプトから現れたファラオのような浅黒い男の姿で、奇妙な装置の実演によって人々を惑わせ、世界を崩壊へ導く。「這い寄る混沌」の呼び名で知られ、のちの作品では「顔のない神」とも呼ばれる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エジプトから来た男"
+    },
+    {
+      "type": "paragraph",
+      "text": "ナイアルラトホテップは、エジプトから現れました。古い土着の血を引き、ファラオのような姿をした、浅黒く痩せた不吉な男です。ガラスや金属の奇妙な装置を買い集め、電気や心理学といった科学を語り、見る者を絶句させる力の実演をしながら文明国を巡りました。彼が行く先々で、人々は安らぎを失いました。",
+      "claimIds": ["fg-nyarlathotep-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "這い寄る混沌"
+    },
+    {
+      "type": "paragraph",
+      "text": "散文詩の冒頭、語り手は「ナイアルラトホテップ……這い寄る混沌……」とつぶやきます。この「這い寄る混沌」という言葉は、のちにナイアルラトホテップの代名詞になりました。",
+      "claimIds": ["fg-nyarlathotep-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "顔のない神"
+    },
+    {
+      "type": "paragraph",
+      "text": "短編「壁の中の鼠」（1924年）の結末近くでは、ナイアルラトホテップは、地球の中心の洞窟で、ふたりの白痴の笛吹きの調べに合わせて盲目にわめく「狂える顔のない神」として名前だけが語られます。",
+      "claimIds": ["fg-nyarlathotep-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nyarlathotep-1",
+      "text": "ナイアルラトホテップはエジプトから現れた、古い土着の血を引くファラオのような浅黒い男で、ガラスや金属の奇妙な装置を買い集め、電気や心理学といった科学を語り、力の実演を見せながら文明国を巡った。彼が行く先々で人々は安らぎを失った。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」"
+    },
+    {
+      "id": "fg-nyarlathotep-2",
+      "text": "散文詩「ナイアルラトホテップ」で、語り手は「Nyarlathotep . . . the crawling chaos」（ナイアルラトホテップ……這い寄る混沌）とつぶやく。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」冒頭"
+    },
+    {
+      "id": "fg-nyarlathotep-3",
+      "text": "「壁の中の鼠」では、ナイアルラトホテップは地球の中心の洞窟で、ふたりの白痴の笛吹きの調べに合わせて盲目にわめく「狂える顔のない神（the mad faceless god）」として語られる。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-rats-in-the-walls"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「壁の中の鼠」結末近く（地下の洞窟の場面）"
+    }
+  ],
+  "relatedFigureIds": ["cthulhu"],
+  "relatedStoryIds": ["nyarlathotep-came-out-of-egypt"],
+  "articleIds": [],
+  "sourceIds": ["lovecraft-nyarlathotep", "lovecraft-rats-in-the-walls"]
+}

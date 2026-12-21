@@ -1,0 +1,113 @@
+{
+  "id": "wizard-of-oz-1939-glinda",
+  "slug": "wizard-of-oz-1939-glinda",
+  "name": "グリンダ",
+  "reading": "ぐりんだ",
+  "alternativeNames": ["北の良い魔女"],
+  "workId": "wizard-of-oz-1939",
+  "hook": {
+    "text": "シャボン玉に乗って現れ、ドロシーにルビーの靴をはかせる「北の良い魔女」グリンダ。だが原作のグリンダは南の魔女で、登場するのは物語の終わり近くになってからだ。物語の最初にドロシーを迎え、靴を授けたのは、名前のない北の魔女だった。",
+    "claimIds": [
+      "wo-gl-work",
+      "wo-gl-myth-north",
+      "wo-gl-myth-south",
+      "wo-gl-film"
+    ]
+  },
+  "description": {
+    "text": "オズの国の良い魔女。マンチキンの国に落ちたドロシーをシャボン玉に乗って迎え、ルビーの靴をはかせて、エメラルドの都へ行くよう導く。",
+    "claimIds": ["wo-gl-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ボーム『オズの魔法使い』の良い魔女グリンダを描いた人物だが、原作の「北の魔女」の役割もあわせ持っている。原作では、オズに着いたドロシーを迎えて東の魔女の銀の靴を与え、額にキスをして送り出すのは名前のない北の魔女で、南の魔女グリンダは物語の終わりに、靴で家に帰る方法を教える。映画は、このふたりをひとつの役にまとめ、グリンダを最初と最後の両方に登場させた。",
+    "claimIds": [
+      "wo-gl-work",
+      "wo-gl-myth-north",
+      "wo-gl-myth-south",
+      "wo-gl-film"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "glinda",
+      "label": "北の良い魔女",
+      "inWork": {
+        "text": "グリンダは北の良い魔女として登場し、シャボン玉に乗ってマンチキンの国に現れる。",
+        "claimIds": ["wo-gl-work", "wo-gl-film"]
+      },
+      "inMyth": {
+        "text": "原作のグリンダは南の魔女で、クワドリングの国を治める。ドロシーを最初に迎えたのは、名前のない北の魔女だった。",
+        "claimIds": ["wo-gl-myth-south", "wo-gl-myth-north"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "glinda",
+      "label": "帰り道を教える",
+      "inWork": {
+        "text": "旅の終わりに、グリンダは、ドロシーは初めからルビーの靴で帰る力を持っていたが、それを自分で見つける必要があったのだと告げる。",
+        "claimIds": ["wo-gl-work"]
+      },
+      "inMyth": {
+        "text": "原作のグリンダも、銀の靴のかかとを3回打ち合わせて命じれば、世界のどこへでも運んでくれるとドロシーに教えた。",
+        "claimIds": ["wo-gl-myth-south"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作では、物語の始まりと終わりで、ドロシーを導く良い魔女が別人だった。映画はふたりをグリンダにまとめ、旅の最初から答えを知っていた導き手として描いた。「自分で見つける必要があった」という言葉は、原作にはない映画独自の教訓になっている。",
+      "claimIds": ["wo-gl-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wo-gl-work",
+      "text": "良い魔女グリンダはシャボン玉に乗ってマンチキンの国に現れ、ドロシーの家が東の悪い魔女を殺したことを告げる。西の悪い魔女が来る前に、東の魔女のルビーの靴を魔法でドロシーの足に移し、エメラルドの都のオズを訪ねるよう教える。旅の終わりには、ドロシーは初めから靴で帰る力を持っていたが、それを自分で見つける必要があったのだと告げる。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「The Wizard of Oz」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wo-gl-myth-north",
+      "text": "原作では、マンチキンの国でドロシーを迎えたのは北の魔女で、残った銀の靴をドロシーに与え、額にキスをして守りのしるしを残した。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第2章"
+    },
+    {
+      "id": "wo-gl-myth-south",
+      "text": "原作のグリンダは南の魔女でクワドリングの国を治めており、物語の終わりにドロシーに、銀の靴のかかとを3回打ち合わせて命じれば世界のどこへでも運んでくれると教えた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第18章、第23章"
+    },
+    {
+      "id": "wo-gl-film",
+      "text": "1939年の映画では、グリンダは原作の「北の良い魔女」とひとつの役にまとめられ、「北の良い魔女」とされた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-glinda"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版「Glinda」",
+      "note": "Wikipedia の記述によるもので、映画本編・制作資料は確認していない。"
+    },
+    {
+      "id": "wo-gl-cmp-1",
+      "text": "原作では物語の始まりと終わりでドロシーを導く良い魔女が別人だった。映画はふたりをグリンダにまとめ、最初から答えを知っていた導き手として描いた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-wizard-of-oz-1939",
+    "baum-wonderful-wizard-of-oz",
+    "wikipedia-en-glinda"
+  ],
+  "articleIds": []
+}

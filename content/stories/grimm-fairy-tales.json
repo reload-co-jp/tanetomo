@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mirror-on-the-wall",
+    "title": "鏡よ、壁の鏡",
+    "mythologyIds": ["grimm-fairy-tales"],
+    "figureIds": ["snow-white", "snow-white-queen"],
+    "summary": "雪のように白く、血のように赤く、黒檀のように黒い髪の娘を望んだ王妃は、願いどおりの娘を産んで亡くなった。王が迎えた新しい妃は、美しさで誰にも負けたくない高慢な女で、問いかけると真実を答える不思議な鏡を持っていた。白雪姫が7歳になったとき、鏡は「白雪姫のほうがもっと美しい」と答える。妃は猟師に、白雪姫を森で殺して心臓を持ち帰るよう命じた。",
+    "sourceIds": ["grimm-household-tales"],
+    "sourceLocation": "KHM 53「白雪姫」"
+  },
+  {
+    "id": "snow-white-glass-coffin",
+    "title": "ガラスの棺",
+    "mythologyIds": ["grimm-fairy-tales"],
+    "figureIds": ["snow-white", "snow-white-queen"],
+    "summary": "継母に毒りんごを食べさせられた白雪姫を、7人の小人たちは暗い土に埋めることができず、透きとおったガラスの棺に入れて山の上に置いた。通りかかった王子が棺をゆずり受け、家来に担がせて運ばせると、家来が木の根につまずいた拍子に、白雪姫ののどから毒りんごのかけらが飛び出し、白雪姫は生き返る。ふたりの婚礼に招かれた継母は、真っ赤に焼けた鉄の靴をはかされ、倒れて死ぬまで踊らされた。",
+    "sourceIds": ["grimm-household-tales"],
+    "sourceLocation": "KHM 53「白雪姫」"
+  },
+  {
+    "id": "rapunzel-let-down-your-hair",
+    "title": "ラプンツェル、髪をたらしておくれ",
+    "mythologyIds": ["grimm-fairy-tales"],
+    "figureIds": ["rapunzel", "dame-gothel"],
+    "summary": "魔女の庭のラプンツェル（野菜）を盗んだ代償に、夫婦は生まれた娘を魔女に渡す。ラプンツェルと名づけられた娘は、12歳で森の中の、階段も扉もない塔に閉じこめられ、魔女は「ラプンツェル、ラプンツェル、髪をたらしておくれ」と呼んで、長い金色の髪を伝って塔に上った。歌声にひかれた王子も同じ方法で塔に通うようになるが、それを知った魔女はラプンツェルの髪を切って荒れ野に追放し、塔から飛び降りた王子は茨で目をつぶしてしまう。数年後、荒れ野でふたりは再会し、ラプンツェルの涙が王子の目を治した。",
+    "sourceIds": ["grimm-household-tales"],
+    "sourceLocation": "KHM 12「ラプンツェル」"
+  }
+]

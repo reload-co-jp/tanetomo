@@ -1,0 +1,116 @@
+{
+  "id": "tangled-mother-gothel",
+  "slug": "tangled-mother-gothel",
+  "name": "マザー・ゴーテル",
+  "reading": "まざー・ごーてる",
+  "alternativeNames": ["ゴーテル"],
+  "workId": "tangled",
+  "hook": {
+    "text": "ラプンツェルを「お母さま」と呼ばせ、外の世界は怖いところだと言い聞かせて塔に閉じこめるゴーテル。その名は、グリム童話でラプンツェルが魔女を呼んだ「ゴテルばあさん」から取られている。原作の魔女もまた、「母親のように世話をする」と約束して赤ん坊を引き取っていた。",
+    "claimIds": ["tg-mg-work", "tg-mg-myth-mother", "tg-mg-myth-name"]
+  },
+  "description": {
+    "text": "ラプンツェルの育ての親。魔法の花の力で何百年も若さを保ってきたが、花の力がラプンツェルの髪に移ると、彼女をさらって森の塔で育てる。",
+    "claimIds": ["tg-mg-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話「ラプンツェル」の魔女ゴテルを描いた人物である。名前、赤ん坊を実の親から引き取って母親代わりに育てること、森の塔に閉じこめて世間から隔てること、ラプンツェルの髪を伝って塔に上ることは、原作を受け継いでいる。原作の魔女は、野菜を盗んだ夫婦との取引で正式に子を引き取るが、本作のゴーテルは王女をさらう誘拐犯で、髪に宿った若返りの魔法を独り占めするという、原作にはない動機が与えられている。",
+    "claimIds": [
+      "tg-mg-work",
+      "tg-mg-work-end",
+      "tg-mg-myth-mother",
+      "tg-mg-myth-name"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "dame-gothel",
+      "label": "ゴテル",
+      "inWork": {
+        "text": "育ての親の名前はゴーテル。ラプンツェルは彼女を母と信じている。",
+        "claimIds": ["tg-mg-work"]
+      },
+      "inMyth": {
+        "text": "原作のラプンツェルは、自分を育てた魔女を「ゴテルばあさん」と呼ぶ。",
+        "claimIds": ["tg-mg-myth-name"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "dame-gothel",
+      "label": "偽りの母",
+      "inWork": {
+        "text": "ゴーテルは赤ん坊の王女をさらい、自分の若さを保つために、外の世界は危険だと言い聞かせて塔で育てる。",
+        "claimIds": ["tg-mg-work"]
+      },
+      "inMyth": {
+        "text": "原作の魔女は、生まれる子を渡すことを条件に夫を許し、その子を大切にして母親のように世話をすると言った。ラプンツェルが王子と通じていると知ると、世間から隔てておいたのにだましたと怒った。",
+        "claimIds": ["tg-mg-myth-mother", "tg-mg-myth-name"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "dame-gothel",
+      "label": "切られた髪",
+      "inWork": {
+        "text": "ユージーンがラプンツェルの髪を切ると、魔法を失ったゴーテルは急速に老い、塔から落ちて塵となる。",
+        "claimIds": ["tg-mg-work-end"]
+      },
+      "inMyth": {
+        "text": "原作では、魔女自身がラプンツェルの髪を切り、荒れ野へ追放した。そして切った髪で王子を塔におびき寄せた。",
+        "claimIds": ["tg-mg-myth-name"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作では、髪を切るのは魔女の側で、ラプンツェルを罰するための行為だった。本作では、髪を切るのはユージーンで、それがラプンツェルを解放し、同時にゴーテルを滅ぼす。原作の「髪を切る」場面の意味を、罰から解放へと反転させている。",
+      "claimIds": ["tg-mg-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "tg-mg-work",
+      "text": "ゴーテルは何百年も、太陽のしずくから生まれた魔法の花の力で若さを保っていた。花がコロナ王国の王妃の治療に使われ、その力が王女ラプンツェルの髪に宿ると、ゴーテルは赤ん坊のラプンツェルをさらい、森の中に隠された塔で、外の世界は危険だと言い聞かせて育てた。",
+      "classification": "creative",
+      "sourceIds": ["work-tangled"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Tangled」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "tg-mg-work-end",
+      "text": "ゴーテルは塔に来たユージーンを短剣で刺す。ユージーンがラプンツェルの髪を切ると、髪は魔法を失い、ゴーテルは急速に老いて塔から落ち、塵となって消える。",
+      "classification": "creative",
+      "sourceIds": ["work-tangled"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Tangled」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "tg-mg-myth-mother",
+      "text": "原作の魔女は、野菜を盗んだ夫を許す条件として生まれる子を求め、その子を大切にして母親のように世話をすると言った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tg-mg-myth-name",
+      "text": "ラプンツェルは魔女を「ゴテルばあさん」と呼んだ。王子のことを知った魔女は、世間から隔てておいたのにだましたと怒り、ラプンツェルの髪を切って荒れ野に追放し、切った髪で王子を塔におびき寄せた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tg-mg-cmp-1",
+      "text": "原作では髪を切るのは魔女で、ラプンツェルを罰する行為だった。本作では髪を切るのはユージーンで、それがラプンツェルを解放し、ゴーテルを滅ぼす。髪を切る場面の意味が罰から解放へ反転している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-tangled", "grimm-household-tales"],
+  "articleIds": []
+}

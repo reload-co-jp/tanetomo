@@ -1,0 +1,118 @@
+{
+  "id": "wizard-of-oz-1939-dorothy",
+  "slug": "wizard-of-oz-1939-dorothy",
+  "name": "ドロシー・ゲイル",
+  "reading": "どろしー・げいる",
+  "alternativeNames": ["ドロシー"],
+  "workId": "wizard-of-oz-1939",
+  "hook": {
+    "text": "ルビーの靴のかかとを3回打ち鳴らし、「おうちがいちばん」と唱えるドロシー。だがボームの原作で、ドロシーがはいていたのは銀の靴だった。しかも原作のオズの国は夢ではない。ドロシーは帰り着いたカンザスで、エムおばさんに「オズの国から帰ってきたの」と告げている。",
+    "claimIds": [
+      "wo-dg-work-end",
+      "wo-dg-myth-shoes",
+      "wo-dg-myth-home",
+      "wo-dg-ruby"
+    ]
+  },
+  "description": {
+    "text": "カンザスの農場でおじさん、おばさんと暮らす少女。愛犬トトを守ろうと家出した日に竜巻に巻き込まれ、オズの国へ運ばれる。",
+    "claimIds": ["wo-dg-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ボーム『オズの魔法使い』の主人公ドロシー本人を描いた人物である。竜巻で家ごとオズの国に運ばれ、家の下敷きになった東の悪い魔女の靴を受け継ぎ、かかし、ブリキの木こり、ライオンとともにエメラルドの都をめざす筋は原作を受け継いでいる。一方、靴の色は銀からルビーに変えられ、旅の終わりには、オズの国が夢だったかのように、自分のベッドで目を覚ます結末になっている。",
+    "claimIds": [
+      "wo-dg-work",
+      "wo-dg-work-end",
+      "wo-dg-myth-shoes",
+      "wo-dg-myth-home",
+      "wo-dg-ruby"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "dorothy-gale",
+      "label": "魔法の靴",
+      "inWork": {
+        "text": "家の下敷きになった東の悪い魔女のルビーの靴を、グリンダが魔法でドロシーの足にはかせ、決して脱がないよう言い聞かせる。",
+        "claimIds": ["wo-dg-work"]
+      },
+      "inMyth": {
+        "text": "原作でドロシーが受け継ぐのは銀の靴で、北の魔女から与えられた。銀からルビーへの変更は、映画の制作段階で、カラー撮影を生かすために行われた。",
+        "claimIds": ["wo-dg-myth-shoes", "wo-dg-ruby"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "dorothy-gale",
+      "label": "帰郷",
+      "inWork": {
+        "text": "ドロシーはかかとを3回打ち鳴らして「おうちがいちばん」と唱え、カンザスの自分のベッドで目を覚ます。エムおばさんは、悪い夢を見ていたのだと言う。",
+        "claimIds": ["wo-dg-work-end"]
+      },
+      "inMyth": {
+        "text": "原作のドロシーも銀の靴のかかとを3回打ち合わせて帰るが、オズの国は夢ではなく、ドロシーはエムおばさんに「オズの国から帰ってきた」と告げる。",
+        "claimIds": ["wo-dg-myth-home"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作では、オズの国は実在する魔法の国で、ドロシーは本当にそこを旅して帰ってくる。映画は、オズの住人とカンザスの人々を重ね、夢から覚める結末にすることで、「おうちがいちばん」という家族のもとへ帰る物語として印象づけている。",
+      "claimIds": ["wo-dg-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wo-dg-work",
+      "text": "ドロシー・ゲイルはカンザスの農場でヘンリーおじさん、エムおばさんと暮らす。愛犬トトを守るため家出した日、竜巻に家ごと巻き上げられてマンチキンの国に落ち、家の下敷きになって東の悪い魔女が死ぬ。良い魔女グリンダは魔女のルビーの靴を魔法でドロシーの足にはかせ、脱がないよう告げる。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「The Wizard of Oz」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wo-dg-work-end",
+      "text": "旅の終わりに、グリンダはドロシーが初めからルビーの靴でカンザスへ帰る力を持っていたと告げる。ドロシーはかかとを3回打ち鳴らして「おうちがいちばん（There's no place like home）」と唱え、カンザスの自分のベッドで目を覚ます。エムおばさんは悪い夢を見ていたのだと言う。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「The Wizard of Oz」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wo-dg-myth-shoes",
+      "text": "東の悪い魔女が家の下敷きになって死ぬと、北の魔女は残った銀の靴をドロシーに与えた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第2章"
+    },
+    {
+      "id": "wo-dg-myth-home",
+      "text": "グリンダは、銀の靴のかかとを3回打ち合わせて命じれば望む場所へ運んでくれると教えた。ドロシーはカンザスへ帰り、エムおばさんに「オズの国から帰ってきた」と告げた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第23〜24章"
+    },
+    {
+      "id": "wo-dg-ruby",
+      "text": "原作でドロシーがはくのは銀の靴だが、1939年の映画では、脚本家ノエル・ラングレーによって制作前の段階でルビーの靴に変えられた。テクニカラーの撮影を生かすためだった。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz", "work-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『オズの魔法使い』第2章（原作の記述）、Wikipedia 英語版「The Wizard of Oz」のルビーの靴の節",
+      "note": "原作の記述は本文で確認した。映画での変更の経緯は Wikipedia の記述によるもので、制作資料は確認していない。"
+    },
+    {
+      "id": "wo-dg-cmp-1",
+      "text": "原作のオズの国は実在する魔法の国で、ドロシーは本当にそこを旅する。映画はオズの住人とカンザスの人々を重ね、夢から覚める結末にすることで、家族のもとへ帰る物語として印象づけている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-wizard-of-oz-1939", "baum-wonderful-wizard-of-oz"],
+  "articleIds": []
+}

@@ -1,0 +1,79 @@
+{
+  "id": "dorothy-gale",
+  "slug": "dorothy-gale",
+  "name": "ドロシー",
+  "reading": "どろしー",
+  "originalName": "Dorothy",
+  "romanized": "Dorothy",
+  "alternativeNames": ["ドロシー・ゲイル"],
+  "type": "fictional",
+  "roles": ["少女", "旅人"],
+  "mythologyIds": ["wonderful-wizard-of-oz"],
+  "description": "ボームの小説『オズの魔法使い』（1900年）の主人公。カンザスの大草原で暮らす少女で、竜巻に家ごと運ばれてオズの国にやって来る。東の悪い魔女の銀の靴をはき、かかし、ブリキの木こり、臆病なライオンとともにエメラルドの都をめざす。原作の靴は銀で、「ルビーの靴」は1939年の映画で生まれたもの。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "カンザスから来た少女"
+    },
+    {
+      "type": "paragraph",
+      "text": "ドロシーは、カンザスの灰色の大草原で、農夫のヘンリーおじさん、エムおばさん、小さな黒い犬のトトと暮らしていました。ある日、竜巻が家ごとドロシーとトトを巻き上げ、遠くへ運んでいきます。",
+      "claimIds": ["fg-dorothy-gale-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "銀の靴"
+    },
+    {
+      "type": "paragraph",
+      "text": "家が落ちたのはマンチキンの国で、その下敷きになって東の悪い魔女が死んでいました。北の魔女は、魔女の足もとに残った銀の靴をドロシーに与え、額にキスをして、誰も彼女を傷つけられない守りのしるしを残します。",
+      "claimIds": ["fg-dorothy-gale-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "家へ帰る"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語の終わりに、ドロシーは良い魔女グリンダから、銀の靴のかかとを3回打ち合わせれば望む場所へ行けると教わり、カンザスへ帰ります。銀の靴は空を飛ぶ途中で脱げ、砂漠のどこかへ失われてしまいました。",
+      "claimIds": ["fg-dorothy-gale-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dorothy-gale-1",
+      "text": "ドロシーはカンザスの大草原で、農夫のヘンリーおじさん、エムおばさん、黒い小犬のトトと暮らしていた。竜巻が家ごとドロシーとトトを運び去った。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第1章"
+    },
+    {
+      "id": "fg-dorothy-gale-2",
+      "text": "ドロシーの家はマンチキンの国に落ち、東の悪い魔女を下敷きにして殺した。北の魔女は残った銀の靴をドロシーに与え、額にキスをして守りのしるしを残した。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第2章"
+    },
+    {
+      "id": "fg-dorothy-gale-3",
+      "text": "グリンダは、銀の靴のかかとを3回打ち合わせて命じれば望む場所へ運んでくれると教えた。ドロシーはカンザスへ帰ったが、銀の靴は空を飛ぶ途中で脱げ、砂漠で失われた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第23〜24章"
+    }
+  ],
+  "relatedFigureIds": ["glinda", "wicked-witch-of-the-west"],
+  "relatedStoryIds": [
+    "dorothy-cyclone",
+    "wicked-witch-melts",
+    "glinda-silver-shoes"
+  ],
+  "articleIds": [],
+  "sourceIds": ["baum-wonderful-wizard-of-oz"]
+}

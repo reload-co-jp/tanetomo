@@ -1,0 +1,28 @@
+{
+  "id": "grimm-fairy-tales",
+  "slug": "grimm-fairy-tales",
+  "name": "グリム童話",
+  "reading": "ぐりむどうわ",
+  "region": "ドイツ",
+  "period": "1812〜1815年刊行（初版）、1857年（決定版）",
+  "description": "ヤーコプとヴィルヘルムのグリム兄弟が、ドイツの昔話を集めて編んだ童話集『子どもと家庭のメルヒェン集』。白雪姫、ラプンツェル、赤ずきん、ヘンゼルとグレーテル、灰かぶり（シンデレラ）など、アニメや映画の元になった話を数多く含む。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "グリム童話は、言語学者のグリム兄弟が、聞き取りや書物をもとにドイツ語圏の昔話を集め、1812年から刊行した童話集です。兄弟は版を重ねるたびに話を入れ替え、文章にも手を入れました。現在よく読まれているのは、1857年の決定版（第7版）にもとづくものです。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ディズニー映画などで知られる結末は、原作とは違うことがあります。たとえば白雪姫は、原作では王子のキスで目覚めるのではありません。タネトモでは、話の番号（KHM）と題を示して、作品のキャラクターの元ネタとなった場面を紹介します。"
+    }
+  ],
+  "figureIds": ["snow-white", "snow-white-queen", "rapunzel", "dame-gothel"],
+  "storyIds": [
+    "mirror-on-the-wall",
+    "snow-white-glass-coffin",
+    "rapunzel-let-down-your-hair"
+  ],
+  "sourceIds": ["grimm-household-tales"],
+  "kind": "literature",
+  "order": 47
+}

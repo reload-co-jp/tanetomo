@@ -1,0 +1,107 @@
+{
+  "id": "demonbane-naia",
+  "slug": "demonbane-naia",
+  "name": "ナイア",
+  "reading": "ないあ",
+  "alternativeNames": ["ナイアルラトホテップ", "這い寄る混沌"],
+  "workId": "demonbane",
+  "hook": {
+    "text": "眼鏡をかけた古本屋の女主人。九郎の前にふらりと現れては意味深な言葉を残して去っていく彼女の正体は、すべての黒幕「這い寄る混沌」ナイアルラトホテップ。原典のナイアルラトホテップもまた、エジプトから来た男として人々の前に現れ、世界を崩壊へと導いた。",
+    "claimIds": ["db-ny-work", "db-ny-myth-egypt", "db-ny-myth-chaos"]
+  },
+  "description": {
+    "text": "眼鏡をかけた古本屋の女主人。たびたび大十字九郎の前に現れ、意味深な言葉を残して去っていく謎の人物。",
+    "claimIds": ["db-ny-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ラヴクラフトが生んだナイアルラトホテップ本人を、古本屋の女主人の姿で登場させた人物である。原典のナイアルラトホテップは、エジプトから現れたファラオのような男の姿で人々の前に現れ、驚くべき実演で人々を惹きつけながら、世界を悪夢と崩壊へ導いた。本作のナイアも、人間の姿で主人公に近づき、助言めいた言葉を残しながら、物語全体を裏で操る黒幕として描かれている。「無貌の神」「這い寄る混沌」という呼び名も原典から受け継いでいる。",
+    "claimIds": [
+      "db-ny-work",
+      "db-ny-myth-egypt",
+      "db-ny-myth-chaos",
+      "db-ny-myth-faceless"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "nyarlathotep",
+      "label": "這い寄る混沌",
+      "inWork": {
+        "text": "ナイアの正体は、無貌の神・這い寄る混沌ナイアルラトホテップである。",
+        "claimIds": ["db-ny-work"]
+      },
+      "inMyth": {
+        "text": "散文詩「ナイアルラトホテップ」の冒頭で、語り手は「ナイアルラトホテップ……這い寄る混沌……」とつぶやく。「壁の中の鼠」では「狂える顔のない神」と呼ばれる。",
+        "claimIds": ["db-ny-myth-chaos", "db-ny-myth-faceless"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "nyarlathotep",
+      "label": "人の姿の黒幕",
+      "inWork": {
+        "text": "ナイアは古本屋の女主人として九郎の前に現れ、意味深な言葉を残して去る。物語のすべての黒幕である。",
+        "claimIds": ["db-ny-work"]
+      },
+      "inMyth": {
+        "text": "原典のナイアルラトホテップは、エジプトから現れたファラオのような浅黒い男で、科学を語り力の実演を見せながら文明国を巡った。彼が行く先々で人々は安らぎを失った。",
+        "claimIds": ["db-ny-myth-egypt"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のナイアルラトホテップは、人間の姿で人々を惹きつけ、気づかぬうちに世界を崩壊へ導く存在だった。本作は、その性格を、主人公に知識を授けるようでいて裏で物語を操る古本屋の女主人に置き換えた。魔導書をめぐる物語で、書物を扱う古本屋という姿を与えている点も、作品の題材とよくかみ合っている。",
+      "claimIds": ["db-ny-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "db-ny-work",
+      "text": "ナイアは眼鏡をかけた古本屋の女主人で、たびたび九郎の前に現れては意味深な言葉を残して去っていく謎の人物。マスターテリオンとも浅からぬ関係がある。その正体は無貌の神・這い寄る混沌ナイアルラトホテップで、すべての黒幕である。",
+      "classification": "creative",
+      "sourceIds": ["work-demonbane"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「斬魔大聖デモンベイン」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "db-ny-myth-egypt",
+      "text": "ナイアルラトホテップはエジプトから現れた、古い土着の血を引くファラオのような浅黒い男で、奇妙な装置を買い集め、電気や心理学といった科学を語り、力の実演を見せながら文明国を巡った。彼が行く先々で人々は安らぎを失った。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」"
+    },
+    {
+      "id": "db-ny-myth-chaos",
+      "text": "散文詩「ナイアルラトホテップ」で、語り手は「Nyarlathotep . . . the crawling chaos」（ナイアルラトホテップ……這い寄る混沌）とつぶやく。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」冒頭"
+    },
+    {
+      "id": "db-ny-myth-faceless",
+      "text": "「壁の中の鼠」では、ナイアルラトホテップは地球の中心の洞窟で盲目にわめく「狂える顔のない神（the mad faceless god）」として語られる。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-rats-in-the-walls"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「壁の中の鼠」結末近く（地下の洞窟の場面）"
+    },
+    {
+      "id": "db-ny-cmp-1",
+      "text": "原典のナイアルラトホテップは人間の姿で人々を惹きつけ、世界を崩壊へ導く存在だった。本作はその性格を、主人公に近づき裏で物語を操る古本屋の女主人に置き換え、魔導書をめぐる物語にふさわしい姿を与えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-demonbane",
+    "lovecraft-nyarlathotep",
+    "lovecraft-rats-in-the-walls"
+  ],
+  "articleIds": []
+}
