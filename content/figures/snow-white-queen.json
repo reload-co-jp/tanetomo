@@ -1,0 +1,73 @@
+{
+  "id": "snow-white-queen",
+  "slug": "snow-white-queen",
+  "name": "白雪姫の継母（妃）",
+  "reading": "しらゆきひめのままはは",
+  "alternativeNames": ["悪い妃", "女王"],
+  "type": "fictional",
+  "roles": ["王妃", "継母"],
+  "mythologyIds": ["grimm-fairy-tales"],
+  "description": "グリム童話「白雪姫」（KHM 53）で、白雪姫の父王の後妻となった妃。真実を答える鏡に「この国でいちばん美しいのは誰か」と問い続け、白雪姫のほうが美しいと告げられると、猟師に殺させようとし、自ら老婆に化けて3度命を狙う。最後は白雪姫の婚礼で、焼けた鉄の靴をはかされて死ぬまで踊らされる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鏡よ、壁の鏡"
+    },
+    {
+      "type": "paragraph",
+      "text": "妃は美しいけれど高慢で、美しさで誰かに負けることに耐えられない女でした。不思議な鏡に「鏡よ、壁の鏡、この国でいちばん美しいのは誰？」と問いかけると、鏡は「お妃さま、あなたです」と答え、妃は満足していました。しかし白雪姫が7歳になったとき、鏡は白雪姫のほうが美しいと答えます。",
+      "claimIds": ["fg-snow-white-queen-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "猟師と心臓"
+    },
+    {
+      "type": "paragraph",
+      "text": "妃は猟師に、白雪姫を森で殺し、しるしとして心臓を持ち帰るよう命じました。白雪姫を哀れんだ猟師は逃がしてやり、代わりにイノシシの子の心臓を持ち帰ります。妃はそれを料理番に塩で調理させて食べ、白雪姫の心臓を食べたと思いこみました。",
+      "claimIds": ["fg-snow-white-queen-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "焼けた鉄の靴"
+    },
+    {
+      "type": "paragraph",
+      "text": "白雪姫と王子の婚礼に招かれた妃は、そこで白雪姫に気づき、怒りと恐れで立ちすくみます。火にかけてあった鉄の靴が運び込まれ、妃はその真っ赤に焼けた靴をはかされて、倒れて死ぬまで踊らされました。",
+      "claimIds": ["fg-snow-white-queen-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-snow-white-queen-1",
+      "text": "妃は美しいが高慢で、美しさで誰にも負けたくなかった。鏡に誰がいちばん美しいかを問うと、はじめは妃だと答えたが、白雪姫が7歳になると白雪姫のほうが美しいと答えた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "fg-snow-white-queen-2",
+      "text": "妃は猟師に白雪姫を殺して心臓を持ち帰るよう命じた。猟師は白雪姫を逃がしてイノシシの子の心臓を持ち帰り、妃はそれを白雪姫の心臓だと思って食べた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "fg-snow-white-queen-3",
+      "text": "白雪姫の婚礼に招かれた妃は、火で焼いた鉄の靴をはかされ、倒れて死ぬまで踊らされた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    }
+  ],
+  "relatedFigureIds": ["snow-white"],
+  "relatedStoryIds": ["mirror-on-the-wall", "snow-white-glass-coffin"],
+  "articleIds": [],
+  "sourceIds": ["grimm-household-tales"]
+}

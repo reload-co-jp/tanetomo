@@ -1,0 +1,133 @@
+{
+  "id": "wicked-2024-elphaba",
+  "slug": "wicked-2024-elphaba",
+  "name": "エルファバ",
+  "reading": "えるふぁば",
+  "alternativeNames": ["エルファバ・スロップ", "西の悪い魔女"],
+  "workId": "wicked-2024",
+  "hook": {
+    "text": "緑色の肌、黒いとんがり帽子、ほうきで空を飛ぶ魔女。誰もが思い浮かべる「西の悪い魔女」の姿だが、ボームの原作には、魔女の肌の色はひとことも書かれていない。原作の魔女は、望遠鏡のような片目を持ち、暗闇と水を恐れる魔女だった。本作は、のちに「悪い魔女」と呼ばれる少女エルファバの側から、その名の由来を語り直す。",
+    "claimIds": ["wk-el-work", "wk-el-myth-eye", "wk-el-myth-green"]
+  },
+  "description": {
+    "text": "生まれつき緑色の肌を持つ少女。強い魔法の力を秘め、シズ大学でマダム・モリブルから特別に魔法を学ぶ。大魔法使いオズのもとで働くことを夢見ている。",
+    "claimIds": ["wk-el-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ボーム『オズの魔法使い』の「西の悪い魔女」本人を、主人公として描き直した人物である。原作の魔女は、望遠鏡のように遠くまで見える片目を持ち、西の国のウィンキーたちを奴隷にし、翼のあるサルを操る悪役で、最後はドロシーにバケツの水を浴びせられて溶けてしまう。本作は、1939年の映画で生まれた緑色の肌を受け継ぎ、それを生まれつきの差別の理由として物語の中心に置いた。さらに、翼のあるサルや「悪い魔女」という呼び名が、どのようにして彼女と結びつけられたのかを、彼女の側から描いている。",
+    "claimIds": [
+      "wk-el-work",
+      "wk-el-work-end",
+      "wk-el-myth-eye",
+      "wk-el-myth-melt",
+      "wk-el-myth-green"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "緑色の肌",
+      "inWork": {
+        "text": "エルファバは、母が旅の男から渡された緑の薬を飲んだために、緑色の肌で生まれたとされる。その肌のせいで、生まれたときから疎まれてきた。",
+        "claimIds": ["wk-el-work"]
+      },
+      "inMyth": {
+        "text": "原作には、西の悪い魔女の肌の色の記述はない。緑色の肌は1939年の映画で生まれ、のちの作品に受け継がれた。原作で書かれている特徴は、望遠鏡のように遠くまで見える片目である。",
+        "claimIds": ["wk-el-myth-green", "wk-el-myth-eye"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "翼のあるサル",
+      "inWork": {
+        "text": "エルファバが魔導書グリマリーの浮遊の呪文を唱えると、オズの宮殿の衛兵のサルたちに翼が生えてしまう。オズとモリブルは、そのサルたちを密偵として使おうと喜ぶ。",
+        "claimIds": ["wk-el-work-end"]
+      },
+      "inMyth": {
+        "text": "原作の西の悪い魔女は、金の帽子の魔力で翼のあるサルたちを呼び出し、ドロシーたちを捕らえさせた。",
+        "claimIds": ["wk-el-myth-eye"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "西の悪い魔女",
+      "inWork": {
+        "text": "オズの正体と動物たちへの迫害を知ったエルファバは、魔導書を奪って逃げ出す。モリブルはオズじゅうに彼女を告発し、エルファバはほうきに浮遊の呪文をかけて西へ飛び去る。",
+        "claimIds": ["wk-el-work-end"]
+      },
+      "inMyth": {
+        "text": "原作の西の悪い魔女は、西の国を支配し、そこに住むウィンキーたちを奴隷にしていた。暗闇と水を恐れ、ドロシーにバケツの水を浴びせられて溶けてしまう。",
+        "claimIds": ["wk-el-myth-melt"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の西の悪い魔女は、なぜ悪いのかが語られない、純粋な敵役だった。本作は、緑の肌、翼のあるサル、「悪い魔女」という呼び名など、のちに魔女の特徴となるものが、どのようにして彼女に結びつけられたのかを描き、悪役の側から物語を語り直している。",
+      "claimIds": ["wk-el-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wk-el-work",
+      "text": "エルファバ・スロップは、母メリーナが旅の男から渡された緑の薬を飲んだために、緑色の肌で生まれた。肌の色と、思わず暴発させてしまう魔法の力のために疎まれてきた。シズ大学で魔法学の学部長マダム・モリブルに見いだされ、特別に魔法を教わることになる。夢は大魔法使いオズのもとで働くことだった。",
+      "classification": "creative",
+      "sourceIds": ["work-wicked-2024"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Wicked (2024 film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wk-el-work-end",
+      "text": "エメラルドの都に招かれたエルファバは、魔導書グリマリーの浮遊の呪文を唱え、宮殿の衛兵のサルたちに翼を生やしてしまう。オズが魔力を持たないただの人間で、動物たちへの迫害の黒幕だと知ったエルファバは、魔導書を奪って逃げる。モリブルはオズじゅうに彼女を告発し、エルファバはほうきに浮遊の呪文をかけて西へ飛び去る。",
+      "classification": "creative",
+      "sourceIds": ["work-wicked-2024"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「Wicked (2024 film)」の記述で確認。作品本編での確認はしていない。"
+    },
+    {
+      "id": "wk-el-myth-eye",
+      "text": "西の悪い魔女は目がひとつしかなかったが、その目は望遠鏡のように遠くまで見通せた。魔女はオオカミ、カラス、ハチを差し向け、最後に金の帽子の魔力で翼のあるサルたちを呼んでドロシーたちを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "wk-el-myth-melt",
+      "text": "西の悪い魔女は西の国を支配し、ウィンキーたちを奴隷にしていた。魔女は暗闇を恐れ、それ以上に水を恐れており、ドロシーにバケツの水を浴びせられて溶けてしまった。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "wk-el-myth-green",
+      "text": "原作には西の悪い魔女の肌の色の記述はない。緑色の肌は1939年の映画でマーガレット・ハミルトンが演じた魔女から始まり、グレゴリー・マグワイアの小説『ウィキッド』（1995年）やそのミュージカル版などに受け継がれた。",
+      "classification": "fact",
+      "sourceIds": [
+        "baum-wonderful-wizard-of-oz",
+        "wikipedia-en-wicked-witch-of-the-west"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『オズの魔法使い』第12章（原作の記述）、Wikipedia 英語版「Wicked Witch of the West」の映画化の節",
+      "note": "原作に肌の色の記述がないことは本文で確認した。1939年の映画で緑色の肌が導入されたことは Wikipedia の記述によるもので、映画の制作資料は確認していない。"
+    },
+    {
+      "id": "wk-el-cmp-1",
+      "text": "原作の西の悪い魔女は、なぜ悪いのかが語られない敵役だった。本作は、緑の肌、翼のあるサル、「悪い魔女」という呼び名が、どのようにして彼女に結びつけられたのかを描き、悪役の側から物語を語り直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-wicked-2024",
+    "baum-wonderful-wizard-of-oz",
+    "wikipedia-en-wicked-witch-of-the-west"
+  ],
+  "articleIds": []
+}

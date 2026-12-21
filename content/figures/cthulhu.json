@@ -1,0 +1,75 @@
+{
+  "id": "cthulhu",
+  "slug": "cthulhu",
+  "name": "クトゥルフ",
+  "reading": "くとぅるふ",
+  "originalName": "Cthulhu",
+  "romanized": "Cthulhu",
+  "alternativeNames": ["クトゥルー", "大いなるクトゥルフ"],
+  "type": "fictional",
+  "roles": ["旧支配者の大祭司"],
+  "mythologyIds": ["cthulhu-mythos"],
+  "description": "ラヴクラフトの短編「クトゥルフの呼び声」（1928年）に登場する太古の存在。タコのような頭に鱗のある体と翼を持つ姿で像に刻まれ、海底の都ルルイエで死んだように眠りながら、よみがえる時を待っている。その名は、のちに「クトゥルフ神話」という呼び名にもなった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "タコと竜と人間の戯画"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語の語り手は、亡き大叔父の遺品の中に、奇怪な怪物を刻んだ粘土の浮き彫りを見つけます。それはタコと竜と人間の戯画を同時に思わせる姿で、触手の生えた柔らかな頭が、鱗におおわれた体にのり、背には未発達な翼がついていました。",
+      "claimIds": ["fg-cthulhu-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "死せるクトゥルフ夢見るままに待ちいたり"
+    },
+    {
+      "type": "paragraph",
+      "text": "ルグラース警部が捕らえた信者たちによれば、大祭司クトゥルフは海の底の都ルルイエの暗い館にいて、星がしかるべき位置に来たとき、よみがえって再び地上を支配するといいます。信者たちが唱える呪文「ふんぐるい むぐるうなふ くとぅるう るるいえ うがふなぐる ふたぐん」は、「ルルイエの館にて、死せるクトゥルフ夢見るままに待ちいたり」という意味でした。",
+      "claimIds": ["fg-cthulhu-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "浮上したルルイエ"
+    },
+    {
+      "type": "paragraph",
+      "text": "1925年、南太平洋で地震とともにルルイエが海上に浮かび上がり、上陸した船乗りたちの前にクトゥルフが姿を現します。生き残った航海士ヨハンセンは、船を全速でクトゥルフに突っ込ませて逃れますが、裂けたクトゥルフの体はもとの形に戻りはじめていました。",
+      "claimIds": ["fg-cthulhu-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-cthulhu-1",
+      "text": "粘土の浮き彫りに刻まれた怪物は、タコと竜と人間の戯画を同時に思わせる姿で、触手の生えた柔らかな頭が鱗のある体にのり、未発達な翼がついていた。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-call-of-cthulhu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「クトゥルフの呼び声」第1章「粘土の中の恐怖」"
+    },
+    {
+      "id": "fg-cthulhu-2",
+      "text": "信者たちは、大祭司クトゥルフが海底の都ルルイエの館にいて、星がしかるべき位置に来たときによみがえり地上を支配すると語った。呪文「Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn」は「ルルイエの館にて、死せるクトゥルフ夢見るままに待ちいたり」という意味だった。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-call-of-cthulhu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「クトゥルフの呼び声」第2章「ルグラース警部の話」"
+    },
+    {
+      "id": "fg-cthulhu-3",
+      "text": "地震とともに浮上したルルイエでクトゥルフが姿を現し、航海士ヨハンセンは船をクトゥルフに突っ込ませて逃れたが、裂けたクトゥルフの体はもとの形に戻りはじめていた。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-call-of-cthulhu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「クトゥルフの呼び声」第3章「海からの狂気」"
+    }
+  ],
+  "relatedFigureIds": ["nyarlathotep"],
+  "relatedStoryIds": ["call-of-cthulhu-cult"],
+  "articleIds": [],
+  "sourceIds": ["lovecraft-call-of-cthulhu"]
+}

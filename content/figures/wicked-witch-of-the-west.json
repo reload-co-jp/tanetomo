@@ -1,0 +1,82 @@
+{
+  "id": "wicked-witch-of-the-west",
+  "slug": "wicked-witch-of-the-west",
+  "name": "西の悪い魔女",
+  "reading": "にしのわるいまじょ",
+  "originalName": "Wicked Witch of the West",
+  "romanized": "Wicked Witch of the West",
+  "alternativeNames": ["西の魔女"],
+  "type": "fictional",
+  "roles": ["魔女", "西の国の支配者"],
+  "mythologyIds": ["wonderful-wizard-of-oz"],
+  "description": "ボームの小説『オズの魔法使い』（1900年）に登場する、オズの国の西の地を支配する悪い魔女。望遠鏡のように遠くまで見える片目を持ち、ウィンキーたちを奴隷にしている。暗闇と水を恐れ、最後はドロシーにバケツの水を浴びせられて溶けてしまう。緑色の肌の姿は1939年の映画で生まれたもので、原作には書かれていない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "望遠鏡のような片目"
+    },
+    {
+      "type": "paragraph",
+      "text": "西の悪い魔女には目がひとつしかありませんでしたが、その目は望遠鏡のように遠くまで見通すことができました。自分の国に入ってきたドロシーたちを城の戸口から見つけた魔女は、オオカミやカラス、ハチを次々に差し向け、最後には金の帽子の魔力で翼のあるサルたちを呼び出してドロシーたちを捕らえます。",
+      "claimIds": ["fg-wicked-witch-of-the-west-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "水を恐れた魔女"
+    },
+    {
+      "type": "paragraph",
+      "text": "魔女はドロシーの銀の靴をほしがっていましたが、暗闇が怖くて夜の部屋には入れず、それ以上に水を恐れていました。見えない鉄の棒でドロシーを転ばせて片方の靴を奪った魔女は、怒ったドロシーにバケツの水を浴びせられ、茶色の砂糖のように溶けてしまいます。",
+      "claimIds": ["fg-wicked-witch-of-the-west-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "緑の肌はどこから来たか"
+    },
+    {
+      "type": "paragraph",
+      "text": "原作には、西の悪い魔女の肌の色は書かれていません。緑色の肌は、1939年の映画で魔女を演じたマーガレット・ハミルトンの扮装から生まれ、のちの小説やミュージカル『ウィキッド』にも受け継がれました。",
+      "claimIds": ["fg-wicked-witch-of-the-west-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-wicked-witch-of-the-west-1",
+      "text": "西の悪い魔女は目がひとつしかなかったが、その目は望遠鏡のように遠くまで見通せた。魔女はオオカミ、カラス、ハチを差し向け、最後に金の帽子の魔力で翼のあるサルたちを呼んでドロシーたちを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "fg-wicked-witch-of-the-west-2",
+      "text": "西の悪い魔女は暗闇を恐れ、それ以上に水を恐れていた。ドロシーの銀の靴の片方を奪った魔女は、ドロシーにバケツの水を浴びせられて溶けてしまった。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "fg-wicked-witch-of-the-west-3",
+      "text": "原作には西の悪い魔女の肌の色の記述はない。緑色の肌は1939年の映画でマーガレット・ハミルトンが演じた魔女から始まり、グレゴリー・マグワイアの小説『ウィキッド』（1995年）やそのミュージカル版などに受け継がれた。",
+      "classification": "fact",
+      "sourceIds": [
+        "baum-wonderful-wizard-of-oz",
+        "wikipedia-en-wicked-witch-of-the-west"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『オズの魔法使い』第12章（原作の記述）、Wikipedia 英語版「Wicked Witch of the West」の映画化の節",
+      "note": "原作に肌の色の記述がないことは本文で確認した。1939年の映画で緑色の肌が導入されたことは Wikipedia の記述によるもので、映画の制作資料は確認していない。"
+    }
+  ],
+  "relatedFigureIds": ["glinda"],
+  "relatedStoryIds": ["wicked-witch-melts"],
+  "articleIds": [],
+  "sourceIds": [
+    "baum-wonderful-wizard-of-oz",
+    "wikipedia-en-wicked-witch-of-the-west"
+  ]
+}

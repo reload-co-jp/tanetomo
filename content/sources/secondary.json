@@ -425,5 +425,27 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "玉藻京介の設定（400歳の妖狐、人化の術と髑髏、名前の由来が玉藻前であること、九尾の狐との関係）の確認に使用。原作での照合は未実施。",
     "reliability": "general"
+  },
+  {
+    "id": "wikipedia-en-wicked-witch-of-the-west",
+    "title": "Wicked Witch of the West（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月21日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Wicked_Witch_of_the_West",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "1939年の映画で西の悪い魔女に緑色の肌が与えられ、その後の作品に受け継がれたことの確認に使用。原作の本文に緑色の肌の記述がないことは、タネトモで原作の本文を確認した。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-en-glinda",
+    "title": "Glinda（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月21日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Glinda",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "1939年の映画で、グリンダが原作の「北の良い魔女」とひとつの役にまとめられ、「北の良い魔女」とされたことの確認に使用。",
+    "reliability": "general"
   }
 ]

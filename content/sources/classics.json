@@ -1345,5 +1345,61 @@
     "url": "https://www.gutenberg.org/files/1210/1210-h/1210-h.htm",
     "urlLabel": "Project Gutenberg（英語原文）",
     "notes": "小泉八雲が日本の古い怪談・伝承を英語で再話した作品集。「雪女（Yuki-Onna）」は、序文で武蔵国西多摩郡調布村の農夫から聞いた話とされる。箇所は話の題で示す。"
+  },
+  {
+    "id": "baum-wonderful-wizard-of-oz",
+    "title": "オズの魔法使い",
+    "originalTitle": "The Wonderful Wizard of Oz",
+    "author": "L・フランク・ボーム",
+    "type": "primary",
+    "publishedPeriod": "1900年",
+    "url": "https://www.gutenberg.org/ebooks/55",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "竜巻でカンザスからオズの国へ運ばれた少女ドロシーが、かかし、ブリキの木こり、臆病なライオンとともにエメラルドの都をめざす児童小説。挿絵は W・W・デンスロウ。箇所は章番号で示す。"
+  },
+  {
+    "id": "grimm-household-tales",
+    "title": "グリム童話集（子どもと家庭のメルヒェン集）",
+    "originalTitle": "Kinder- und Hausmärchen",
+    "author": "ヤーコプ・グリム、ヴィルヘルム・グリム",
+    "type": "translation",
+    "translator": "Margaret Hunt（英訳, 1884年）",
+    "publishedPeriod": "1812〜1815年（初版）、1857年（決定版）",
+    "url": "https://www.gutenberg.org/ebooks/5314",
+    "urlLabel": "Project Gutenberg（Margaret Hunt 英訳）",
+    "notes": "グリム兄弟がドイツの昔話を集めて編んだ童話集。版を重ねるごとに話の入れ替えや文章の手直しが行われた。箇所は話の番号（KHM）と題で示し、本文の確認には決定版にもとづく Margaret Hunt の英訳を用いた。邦訳に金田鬼一訳（岩波文庫）などがある。"
+  },
+  {
+    "id": "lovecraft-call-of-cthulhu",
+    "title": "クトゥルフの呼び声",
+    "originalTitle": "The Call of Cthulhu",
+    "author": "H・P・ラヴクラフト",
+    "type": "primary",
+    "publishedPeriod": "1928年（『ウィアード・テールズ』1928年2月号）",
+    "url": "https://www.gutenberg.org/ebooks/68283",
+    "urlLabel": "Project Gutenberg（英語原文）",
+    "notes": "亡くなった大叔父の遺稿をもとに、語り手が太古の存在クトゥルフを崇める教団と、海底都市ルルイエの浮上をめぐる事件をたどる短編。「1 粘土の中の恐怖」「2 ルグラース警部の話」「3 海からの狂気」の3章からなり、箇所は章で示す。"
+  },
+  {
+    "id": "lovecraft-nyarlathotep",
+    "title": "ナイアルラトホテップ",
+    "originalTitle": "Nyarlathotep",
+    "author": "H・P・ラヴクラフト",
+    "type": "primary",
+    "publishedPeriod": "1920年（『ユナイテッド・アマチュア』1920年11月号）",
+    "url": "https://en.wikisource.org/wiki/The_United_Amateur/November_1920/Nyarlathotep",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "エジプトから現れた謎の男ナイアルラトホテップが、奇妙な装置の実演で人々を惑わせ、世界が崩れていくさまを語り手が回想する散文詩。ナイアルラトホテップが初めて登場する作品。日本語の表記は「ニャルラトホテプ」「ナイアーラトテップ」など訳によって異なる。"
+  },
+  {
+    "id": "lovecraft-rats-in-the-walls",
+    "title": "壁の中の鼠",
+    "originalTitle": "The Rats in the Walls",
+    "author": "H・P・ラヴクラフト",
+    "type": "primary",
+    "publishedPeriod": "1924年（『ウィアード・テールズ』1924年3月号）",
+    "url": "https://www.hplovecraft.com/writings/texts/fiction/rw.aspx",
+    "urlLabel": "The H. P. Lovecraft Archive（英語原文）",
+    "notes": "先祖の館を修復して移り住んだ語り手が、壁の中を走る鼠の音に導かれて、館の地下に隠された一族の秘密にたどり着く短編。章立てはなく、箇所は場面で示す。"
   }
 ]
