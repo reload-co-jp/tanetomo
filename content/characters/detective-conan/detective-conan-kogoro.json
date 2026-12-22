@@ -1,0 +1,107 @@
+{
+  "id": "detective-conan-kogoro",
+  "slug": "detective-conan-kogoro",
+  "name": "毛利小五郎",
+  "reading": "もうり こごろう",
+  "alternativeNames": ["眠りの小五郎"],
+  "workId": "detective-conan",
+  "hook": {
+    "text": "「眠りの小五郎」の名は、伝説の名探偵からもらったもの。「小五郎」は江戸川乱歩の明智小五郎に由来する。ただし、名探偵なのは名前だけ。実際に謎を解いているのは、小五郎を眠らせたコナンである。乱歩の名をもつ少年が小五郎を操るのだから、よくできた話だ。",
+    "claimIds": [
+      "detective-conan-kogoro-work-1",
+      "detective-conan-kogoro-work-2",
+      "detective-conan-kogoro-myth-nijumenso"
+    ]
+  },
+  "description": {
+    "text": "元刑事の私立探偵で、蘭の父。探偵としての腕はいまひとつだが、コナンが麻酔銃と変声機を使って成り代わり事件を解くため、「眠りの小五郎」として全国に名を知られている。",
+    "claimIds": [
+      "detective-conan-kogoro-work-1",
+      "detective-conan-kogoro-work-2"
+    ]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "江戸川乱歩が生んだ名探偵・明智小五郎から「小五郎」の名を借りている。姓の「毛利」はモーリス・ルブランに由来する。推理の才能まで受け継いでいないところが笑いどころで、人物像は作品独自のもの。",
+    "claimIds": [
+      "detective-conan-kogoro-work-1",
+      "detective-conan-kogoro-work-2",
+      "detective-conan-kogoro-myth-nijumenso",
+      "detective-conan-kogoro-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "akechi-kogoro",
+      "label": "明智小五郎",
+      "inWork": {
+        "text": "「小五郎」の名は明智小五郎に由来する。",
+        "claimIds": ["detective-conan-kogoro-work-1"]
+      },
+      "inMyth": {
+        "text": "乱歩の『怪人二十面相』は、怪盗二十面相と日本一の名探偵明智小五郎との知恵比べの物語で、明智には小林芳雄という少年助手がいる。",
+        "claimIds": ["detective-conan-kogoro-myth-nijumenso"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "akechi-kogoro",
+      "label": "名探偵と少年",
+      "inWork": {
+        "text": "コナンが小五郎になりすまして推理を披露し、小五郎は名探偵として有名になる。",
+        "claimIds": ["detective-conan-kogoro-work-2"]
+      },
+      "inMyth": {
+        "text": "明智小五郎には、小林芳雄という少年助手がいる。",
+        "claimIds": ["detective-conan-kogoro-myth-nijumenso"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "名探偵を少年が助けるという明智と小林少年の形が、小五郎とコナンでは逆転している。推理するのは少年で、大人の探偵は眠っている。名前の由来を知ると、この逆転がいっそうおかしい。",
+      "claimIds": [
+        "detective-conan-kogoro-cmp",
+        "detective-conan-kogoro-work-1",
+        "detective-conan-kogoro-work-2",
+        "detective-conan-kogoro-myth-nijumenso"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "detective-conan-kogoro-work-1",
+      "text": "毛利小五郎の氏名は、姓がモーリス・ルブラン、名が明智小五郎に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-detective-conan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「毛利小五郎」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "detective-conan-kogoro-work-2",
+      "text": "小五郎は元刑事の探偵。コナンが腕時計型麻酔銃と蝶ネクタイ型変声機を使い、小五郎になりすまして事件を解決してきたため、「眠りの小五郎」と呼ばれて全国的に有名になった。",
+      "classification": "creative",
+      "sourceIds": ["work-detective-conan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「毛利小五郎」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "detective-conan-kogoro-myth-nijumenso",
+      "text": "『怪人二十面相』は、怪盗二十面相と日本一の名探偵明智小五郎との知恵比べの物語であり、明智には小林芳雄という少年助手がいる。",
+      "classification": "fact",
+      "sourceIds": ["rampo-kaijin-nijumenso"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『怪人二十面相』はしがき"
+    },
+    {
+      "id": "detective-conan-kogoro-cmp",
+      "text": "名探偵と少年助手の関係が逆転していると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-detective-conan", "rampo-kaijin-nijumenso"],
+  "articleIds": []
+}

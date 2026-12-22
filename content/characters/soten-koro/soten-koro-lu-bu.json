@@ -1,0 +1,104 @@
+{
+  "id": "soten-koro-lu-bu",
+  "slug": "soten-koro-lu-bu",
+  "name": "呂布",
+  "reading": "りょふ",
+  "alternativeNames": ["奉先"],
+  "workId": "soten-koro",
+  "hook": {
+    "text": "ドレッドヘアーの武人が、本気で「龍」になろうとしている。『蒼天航路』の呂布は、戦うことそのものが生きる理由。『三国志演義』で「人中に呂布あり、馬中に赤兎あり」とうたわれた最強の男を、作品は純粋すぎる戦士として描いた。",
+    "claimIds": [
+      "soten-koro-lu-bu-work-1",
+      "soten-koro-lu-bu-myth-tiger",
+      "soten-koro-lu-bu-myth-ge"
+    ]
+  },
+  "description": {
+    "text": "ドレッドヘアーが特徴の、超人的な武勇を誇る武人。龍になることをめざし、曹操から「純粋戦士」と評される。貂蝉や陳宮など、自分が認めた相手には人間味をのぞかせる。",
+    "claimIds": ["soten-koro-lu-bu-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "後漢末の武将・呂布本人として登場する。並ぶ者のない武勇は史書や『三国志演義』を踏まえている。龍になろうとする願いと、戦いだけを存在の目的とする純粋さは作品独自の人物像である。",
+    "claimIds": [
+      "soten-koro-lu-bu-work-1",
+      "soten-koro-lu-bu-myth-tiger",
+      "soten-koro-lu-bu-myth-ge",
+      "soten-koro-lu-bu-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "lu-bu",
+      "label": "並ぶ者のない武勇",
+      "inWork": {
+        "text": "超人的な武勇を誇り、矛や剣、双戟、方天画戟を使う。",
+        "claimIds": ["soten-koro-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』は「人中に呂布あり、馬中に赤兎あり」とたたえ、張飛・関羽・劉備の三人に囲まれても倒れなかったと語る。",
+        "claimIds": ["soten-koro-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "lu-bu",
+      "label": "方天画戟",
+      "inWork": {
+        "text": "おもな武器は矛と剣で、方天画戟も扱う。",
+        "claimIds": ["soten-koro-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』の呂布は、方天画戟を手にして登場する。",
+        "claimIds": ["soten-koro-lu-bu-myth-ge"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "裏切りを重ねた武将という通説に対し、作品は「戦う以外に自分を見つけられなかった男」という理解を示す。劉備に「哀しい男」と言わせるところに、敗者への目配りが表れている。",
+      "claimIds": [
+        "soten-koro-lu-bu-cmp",
+        "soten-koro-lu-bu-work-1",
+        "soten-koro-lu-bu-myth-tiger",
+        "soten-koro-lu-bu-myth-ge"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "soten-koro-lu-bu-work-1",
+      "text": "呂布はドレッドヘアーが特徴の武人。超人的な武勇を誇り、「龍」になることをめざす。曹操から「純粋戦士」、劉備から「哀しい男」と評される。武器はおもに矛と剣で、双戟や方天画戟も扱う。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "soten-koro-lu-bu-myth-tiger",
+      "text": "『三国志演義』第5回は、赤兎馬にまたがる呂布を「人中呂布、馬中赤兔」と称え、張飛・関羽・劉備の三人に囲まれても呂布を倒せなかったと語る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "soten-koro-lu-bu-myth-ge",
+      "text": "『三国志演義』の呂布は方天画戟を手にして登場する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第3回"
+    },
+    {
+      "id": "soten-koro-lu-bu-cmp",
+      "text": "裏切り者という通説を、純粋な戦士の悲しさとして読みかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-soten-koro", "sanguo-yanyi"],
+  "articleIds": []
+}

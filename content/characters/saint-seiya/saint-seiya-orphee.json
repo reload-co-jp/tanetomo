@@ -1,0 +1,115 @@
+{
+  "id": "saint-seiya-orphee",
+  "slug": "saint-seiya-orphee",
+  "name": "琴座のオルフェ",
+  "reading": "ことざのおるふぇ",
+  "alternativeNames": ["ライラのオルフェ"],
+  "workId": "saint-seiya",
+  "hook": {
+    "text": "毒蛇に噛まれて死んだ恋人を取り戻すため、琴の名手が冥界へ下る。条件はただ一つ、地上に出るまで振り返らないこと。琴座の聖闘士オルフェの悲劇は、ギリシャ神話のオルフェウスとほぼ同じ筋をたどる。ただし、彼が振り返ってしまったのは敵の罠のせいだった。",
+    "claimIds": [
+      "saint-seiya-orphee-work-1",
+      "saint-seiya-orphee-work-2",
+      "saint-seiya-orphee-myth-down",
+      "saint-seiya-orphee-myth-look"
+    ]
+  },
+  "description": {
+    "text": "琴座の白銀聖闘士。毒蛇に噛まれて死んだ恋人ユリティースを生き返らせようと冥界に乗り込むが、敵の計略で失敗し、聖闘士の務めを捨てて姿を消した。",
+    "claimIds": ["saint-seiya-orphee-work-1", "saint-seiya-orphee-work-2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "竪琴の名手オルフェウスをモデルにしており、名前、琴、恋人を追う冥界下りまで、神話の筋をほぼそのまま受け継いでいる。変わっているのは失敗の理由で、ハーデスの配下ファラオの計略が加えられた。",
+    "claimIds": [
+      "saint-seiya-orphee-work-1",
+      "saint-seiya-orphee-work-2",
+      "saint-seiya-orphee-myth-down",
+      "saint-seiya-orphee-myth-look",
+      "saint-seiya-orphee-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "orpheus",
+      "label": "冥界下り",
+      "inWork": {
+        "text": "死んだ恋人ユリティースを取り戻そうと、自ら冥界へ乗り込む。",
+        "claimIds": ["saint-seiya-orphee-work-1"]
+      },
+      "inMyth": {
+        "text": "エウリュディケが毒蛇に嚙まれて死ぬと、オルフェウスは冥界に下り、竪琴を奏でて妻を返してほしいと歌った。",
+        "claimIds": ["saint-seiya-orphee-myth-down"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "orpheus",
+      "label": "振り返ってはならない",
+      "inWork": {
+        "text": "地上まであと一歩のところで、冥闘士ファラオの計略によって振り返ってしまう。恋人の体は岩と化した。",
+        "claimIds": ["saint-seiya-orphee-work-2"]
+      },
+      "inMyth": {
+        "text": "地上に出るまで振り返ってはならないという条件を破ってオルフェウスが振り返ると、エウリュディケは冥界に引き戻された。",
+        "claimIds": ["saint-seiya-orphee-myth-look"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のオルフェウスは自分から振り返ってしまう。作品は敵の罠を加えることで、悲劇の責任を本人の弱さから敵の悪意へ移した。恋人が消えずに岩となって冥界に残る点も、物語が続くための工夫といえる。",
+      "claimIds": [
+        "saint-seiya-orphee-cmp",
+        "saint-seiya-orphee-work-1",
+        "saint-seiya-orphee-work-2",
+        "saint-seiya-orphee-myth-down",
+        "saint-seiya-orphee-myth-look"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "saint-seiya-orphee-work-1",
+      "text": "琴座の白銀聖闘士オルフェは、毒蛇に噛まれて死んだ恋人ユリティースを蘇生させるため、自ら冥界へ乗り込んだ。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-orphee-work-2",
+      "text": "ハーデスから「地上へ出るまで後ろを振り返ってはならない」と条件をつけられたが、あと一歩のところで冥闘士ファラオの計略にかかって振り返り、ユリティースの体は岩と化した。オルフェは聖闘士の務めを放棄して聖域から姿を消した。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-orphee-myth-down",
+      "text": "エウリュディケが毒蛇に嚙まれて死ぬと、オルフェウスは冥界に下り、ペルセポネとプルートの前で竪琴を奏でて妻を返してほしいと歌った。亡霊たちも涙を流した。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.1–49"
+    },
+    {
+      "id": "saint-seiya-orphee-myth-look",
+      "text": "地上に出るまで振り返ってはならないという条件を破り、オルフェウスが振り返ると、エウリュディケは冥界に引き戻された。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.50–63"
+    },
+    {
+      "id": "saint-seiya-orphee-cmp",
+      "text": "振り返った理由を、本人の不安から敵の計略に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-saint-seiya", "ovid-metamorphoses"],
+  "articleIds": []
+}

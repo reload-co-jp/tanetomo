@@ -1,0 +1,94 @@
+{
+  "id": "nurarihyon-no-mago-hagoromo-gitsune",
+  "slug": "nurarihyon-no-mago-hagoromo-gitsune",
+  "name": "羽衣狐",
+  "reading": "はごろもぎつね",
+  "alternativeNames": ["信田の狐"],
+  "workId": "nurarihyon-no-mago",
+  "hook": {
+    "text": "羽衣のように「人間」をまとう狐。羽衣狐は人の体を次々に乗り換え、転生するたびに尾を一本ずつ増やして、九尾の妖狐になった。古い書物の『山海経』に記された九尾の狐は、人を食う獣である。人に化けて世を支配する大妖怪へは、ずいぶんと長い道のりがある。",
+    "claimIds": [
+      "nurarihyon-no-mago-hagoromo-gitsune-work-1",
+      "nurarihyon-no-mago-hagoromo-gitsune-work-2",
+      "nurarihyon-no-mago-hagoromo-gitsune-myth-fox"
+    ]
+  },
+  "description": {
+    "text": "京妖怪を統べる狐の大妖怪。幼い人間を依代にして取り憑き、世の負の感情を吸って成長する転生妖怪で、奴良組の仇敵。悲願は、わが子・安倍晴明を産むこと。",
+    "claimIds": [
+      "nurarihyon-no-mago-hagoromo-gitsune-work-1",
+      "nurarihyon-no-mago-hagoromo-gitsune-work-2"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "九本の尾をもつ妖狐という姿を、九尾の狐の伝承から借りている。人間を「衣」としてまとい、転生のたびに尾が増えるという仕組みは作品独自の設定。安倍晴明の母である「信田の狐」の伝説も重ねられている。",
+    "claimIds": [
+      "nurarihyon-no-mago-hagoromo-gitsune-work-1",
+      "nurarihyon-no-mago-hagoromo-gitsune-work-2",
+      "nurarihyon-no-mago-hagoromo-gitsune-myth-fox",
+      "nurarihyon-no-mago-hagoromo-gitsune-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "nine-tailed-fox",
+      "label": "九本の尾",
+      "inWork": {
+        "text": "転生するたびに尾が一本ずつ増え、いまは九本の尾をもつ。巨大な尾を軽く振るだけで相手を圧倒する。",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-work-1"]
+      },
+      "inMyth": {
+        "text": "『山海経』は、青丘の山に狐のような姿で九本の尾をもち、赤子のような声で鳴いて人を食う獣がいると記す。",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-myth-fox"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "最古の記録では人を食う獣だった九尾の狐を、作品は、わが子を産むために転生を重ねる「母」として描いている。尾の数が転生の回数を示すという設定が、九本の尾に物語を与えている。",
+      "claimIds": [
+        "nurarihyon-no-mago-hagoromo-gitsune-cmp",
+        "nurarihyon-no-mago-hagoromo-gitsune-work-1",
+        "nurarihyon-no-mago-hagoromo-gitsune-work-2",
+        "nurarihyon-no-mago-hagoromo-gitsune-myth-fox"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nurarihyon-no-mago-hagoromo-gitsune-work-1",
+      "text": "羽衣狐は京妖怪を統べる狐の大妖怪。幼い人間を依代にして取り憑く転生妖怪で、転生のたびに尾が一本増え、現在は九尾の狐となっている。人間という「衣」を羽織ることが呼び名の由来とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-nurarihyon-no-mago"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ぬらりひょんの孫の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "nurarihyon-no-mago-hagoromo-gitsune-work-2",
+      "text": "羽衣狐は「信田の狐」とされ、安倍晴明を産むことを悲願とする。奴良リクオの父・鯉伴を殺した、奴良組の仇敵である。",
+      "classification": "creative",
+      "sourceIds": ["work-nurarihyon-no-mago"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ぬらりひょんの孫の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "nurarihyon-no-mago-hagoromo-gitsune-myth-fox",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『山海経』南山経（青丘之山）"
+    },
+    {
+      "id": "nurarihyon-no-mago-hagoromo-gitsune-cmp",
+      "text": "九尾の狐の姿に、転生と母の執念という物語を加えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-nurarihyon-no-mago", "shanhaijing"],
+  "articleIds": []
+}

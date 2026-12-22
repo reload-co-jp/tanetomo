@@ -1,0 +1,77 @@
+{
+  "id": "magi-focalor",
+  "slug": "magi-focalor",
+  "name": "フォカロル",
+  "reading": "ふぉかろる",
+  "alternativeNames": [],
+  "workId": "magi",
+  "hook": {
+    "text": "シンドバッドの右手首で光る銀の腕輪。そこに宿るジン、フォカロルは竜巻を呼び起こす。魔術書『ゴエティア』のフォカロルも、風と海を支配する霊だった。船を沈める恐ろしい力の持ち主が、海の国の王に力を貸しているのだから、心強い話だ。",
+    "claimIds": ["magi-focalor-work-1", "magi-focalor-myth-wind"]
+  },
+  "description": {
+    "text": "シンドバッドに従う五番目のジン。支配と服従のジンで、右手首の銀の腕輪に宿り、竜巻を起こす力を与える。",
+    "claimIds": ["magi-focalor-work-1"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『ゴエティア』の第41の霊フォカロルから、名前と風を操る力を借りている。人を溺れさせ軍船を沈めるという原典の恐ろしい務めは、王の武器としての竜巻に置きかえられている。",
+    "claimIds": [
+      "magi-focalor-work-1",
+      "magi-focalor-myth-wind",
+      "magi-focalor-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "focalor",
+      "label": "風を支配する力",
+      "inWork": {
+        "text": "竜巻を呼び起こす力をもつ。",
+        "claimIds": ["magi-focalor-work-1"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』のフォカロルは人を殺して水に沈め、軍船を転覆させる。風と海を支配する。",
+        "claimIds": ["magi-focalor-myth-wind"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のフォカロルは船乗りの敵である。その力が、もとは船乗りの物語の主人公であるシンドバッドの味方になっている。二つの原典を知っていると楽しめる組み合わせといえる。",
+      "claimIds": [
+        "magi-focalor-cmp",
+        "magi-focalor-work-1",
+        "magi-focalor-myth-wind"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "magi-focalor-work-1",
+      "text": "フォカロルは支配と服従のジンで、シンドバッドの五番目のジン。竜巻を起こす力をもち、シンドバッドが右手首にはめた銀の腕輪に宿る。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "magi-focalor-myth-wind",
+      "text": "フォカロルは人を殺して水に沈め、軍船を転覆させる。風と海を支配するが、術者が命じれば人にも物にも害を加えない。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "magi-focalor-cmp",
+      "text": "船を沈める霊が、船乗りシンドバッドに由来する人物の力になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-magi", "goetia"],
+  "articleIds": []
+}

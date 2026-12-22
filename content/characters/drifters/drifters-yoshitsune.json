@@ -1,0 +1,102 @@
+{
+  "id": "drifters-yoshitsune",
+  "slug": "drifters-yoshitsune",
+  "name": "源義経",
+  "reading": "みなもとのよしつね",
+  "alternativeNames": ["源九郎判官義経"],
+  "workId": "drifters",
+  "hook": {
+    "text": "抜かれた剣をかわしたかと思えば、次の瞬間にはその剣の上に立っている。『ドリフターズ』の義経は、「面白そうなほう」に味方する気まぐれな美青年だ。人間離れした身軽さには元ネタがある。『義経記』の義経は、九尺の塀へひらりと飛び上がり、弁慶を手玉に取った。",
+    "claimIds": [
+      "drifters-yoshitsune-work-1",
+      "drifters-yoshitsune-work-2",
+      "drifters-yoshitsune-myth-jump",
+      "drifters-yoshitsune-myth-koromo"
+    ]
+  },
+  "description": {
+    "text": "平安時代末期の武将。長い髪に細身の美しい若者の姿で、黒王の軍に加わっているが、漂流者と廃棄物のうち面白そうなほうにつくと語る。人間と化け物の戦争を楽しんでいる。",
+    "claimIds": ["drifters-yoshitsune-work-1", "drifters-yoshitsune-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "源平合戦の英雄・源義経本人として登場する。超人的な身軽さは『義経記』などの伝説を踏まえている。悲劇の英雄という一般的な印象に対し、戦いを面白がる気まぐれな性格は作品独自のもの。",
+    "claimIds": [
+      "drifters-yoshitsune-work-1",
+      "drifters-yoshitsune-work-2",
+      "drifters-yoshitsune-myth-jump",
+      "drifters-yoshitsune-myth-koromo",
+      "drifters-yoshitsune-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "minamoto-no-yoshitsune",
+      "label": "人間離れした身軽さ",
+      "inWork": {
+        "text": "抜かれた剣を瞬時にかわし、その剣の上に乗る離れ業を見せる。",
+        "claimIds": ["drifters-yoshitsune-work-2"]
+      },
+      "inMyth": {
+        "text": "『義経記』では、五条の天神で若者（義経）が身軽に九尺の築地へ飛び上がり、弁慶の太刀を取り上げた。",
+        "claimIds": ["drifters-yoshitsune-myth-jump"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説の義経は、裏切られて最期を迎える悲運の人として同情を集めてきた。作品は身軽さと戦の才だけを取り出し、同情をよせつけない危うい天才として描きなおしている。",
+      "claimIds": [
+        "drifters-yoshitsune-cmp",
+        "drifters-yoshitsune-work-1",
+        "drifters-yoshitsune-work-2",
+        "drifters-yoshitsune-myth-jump",
+        "drifters-yoshitsune-myth-koromo"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "drifters-yoshitsune-work-1",
+      "text": "源義経は平安時代末期の武将で、長い髪に細身の美少年の姿。黒王軍に加わっているが、漂流者か廃棄物か面白そうなほうにつくと語り、人間と化け物の戦争を楽しんでいる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ドリフターズ (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-yoshitsune-work-2",
+      "text": "十月機関の背後に現れた際、抜かれた剣を瞬時にかわし、その剣の上に乗るという離れ業を見せる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ドリフターズ (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-yoshitsune-myth-jump",
+      "text": "五条の天神で若者（義経）は身軽に九尺の築地へ飛び上がり、弁慶の太刀を取り上げた。翌晩、清水寺で再び敗れた弁慶は義経の家来となった。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第三「弁慶洛中にて人の太刀を奪ひ取る事」「弁慶義経に君臣の契約申す事」"
+    },
+    {
+      "id": "drifters-yoshitsune-myth-koromo",
+      "text": "奥州の藤原泰衡に裏切られ、義経のいる衣川の館に大軍が押し寄せた。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」"
+    },
+    {
+      "id": "drifters-yoshitsune-cmp",
+      "text": "悲運の英雄を、危うい天才として描きなおしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-drifters", "gikeiki"],
+  "articleIds": []
+}

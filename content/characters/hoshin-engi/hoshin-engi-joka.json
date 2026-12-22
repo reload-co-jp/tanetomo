@@ -1,0 +1,115 @@
+{
+  "id": "hoshin-engi-joka",
+  "slug": "hoshin-engi-joka",
+  "name": "女媧",
+  "reading": "じょか",
+  "alternativeNames": ["歴史の道標"],
+  "workId": "hoshin-engi",
+  "hook": {
+    "text": "妲己を裏で操っていた、本当の黒幕。その正体は女媧だった。突飛に見えて、原典をよく読んだ筋立てだ。小説『封神演義』でも、狐の妖怪を紂王のもとへ送り込んだのは女神・女媧。きっかけは、紂王が寄せた無礼な詩への怒りだった。",
+    "claimIds": [
+      "hoshin-engi-joka-work-1",
+      "hoshin-engi-joka-work-2",
+      "hoshin-engi-joka-myth-curse",
+      "hoshin-engi-joka-myth-sky"
+    ]
+  },
+  "description": {
+    "text": "「歴史の道標」と呼ばれる、「最初の人」の中心人物。最強の力をもつ物語の黒幕で、妲己を配下にして王朝を滅ぼさせてきた。",
+    "claimIds": ["hoshin-engi-joka-work-1", "hoshin-engi-joka-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "中国神話の女神・女媧本人として登場する。妲己を使って殷を滅ぼすという役割は『封神演義』を踏まえている。世界を修復した創造の女神を、歴史を思いどおりに導こうとする最後の敵へ読みかえた点が作品独自。",
+    "claimIds": [
+      "hoshin-engi-joka-work-1",
+      "hoshin-engi-joka-work-2",
+      "hoshin-engi-joka-myth-curse",
+      "hoshin-engi-joka-myth-sky",
+      "hoshin-engi-joka-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "nuwa",
+      "label": "妲己を操る者",
+      "inWork": {
+        "text": "妲己を配下にし、王に悪政を行わせて王朝を衰えさせる。",
+        "claimIds": ["hoshin-engi-joka-work-1", "hoshin-engi-joka-work-2"]
+      },
+      "inMyth": {
+        "text": "原典では、紂王に詩で辱められた女媧が三匹の妖怪を呼び、紂王の心を惑わして殷を滅ぼすよう命じた。",
+        "claimIds": ["hoshin-engi-joka-myth-curse"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "nuwa",
+      "label": "太古の女神",
+      "inWork": {
+        "text": "はるか昔から存在する「最初の人」の中心で、最強の力をもつ。",
+        "claimIds": ["hoshin-engi-joka-work-1"]
+      },
+      "inMyth": {
+        "text": "『淮南子』によれば、天の柱が崩れたとき、女媧は五色の石を練って青天を補い、大亀の脚で四方の柱を立てた。",
+        "claimIds": ["hoshin-engi-joka-myth-sky"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の女媧は妖怪を遣わすものの、物語の表舞台には長くとどまらない。作品は「そもそも妲己を送り込んだのは誰か」という点をふくらませ、世界を直した女神を、歴史をやり直させる黒幕に変えている。",
+      "claimIds": [
+        "hoshin-engi-joka-cmp",
+        "hoshin-engi-joka-work-1",
+        "hoshin-engi-joka-work-2",
+        "hoshin-engi-joka-myth-curse",
+        "hoshin-engi-joka-myth-sky"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hoshin-engi-joka-work-1",
+      "text": "女媧は「歴史の道標」と呼ばれ、「最初の人」の中心で最強の力をもつ。物語の黒幕である。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hoshin-engi-joka-work-2",
+      "text": "妲己は末喜を名乗っていた時代に女媧と出会って配下となり、その指示どおりに王朝を衰退させるため、王に悪政を行わせていた。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hoshin-engi-joka-myth-curse",
+      "text": "紂王に詩で辱められた女媧は軒轅墳の三妖（千年狐狸精・九頭雉雞精・玉石琵琶精）を呼び、紂王の心を惑わして殷を滅ぼすよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第1回"
+    },
+    {
+      "id": "hoshin-engi-joka-myth-sky",
+      "text": "太古、四方の天の柱が崩れ、九州が裂けた。そこで女媧は五色の石を練って青天を補い、大亀の脚を断って四方の柱を立てた。",
+      "classification": "fact",
+      "sourceIds": ["huainanzi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『淮南子』覧冥訓"
+    },
+    {
+      "id": "hoshin-engi-joka-cmp",
+      "text": "妲己を遣わした原典の女媧の役割を、物語全体の黒幕に広げている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hoshin-engi", "fengshen-yanyi", "huainanzi"],
+  "articleIds": []
+}

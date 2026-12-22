@@ -1,0 +1,104 @@
+{
+  "id": "kamigami-apollon",
+  "slug": "kamigami-apollon",
+  "name": "アポロン・アガナ・ベレア",
+  "reading": "あぽろん・あがな・べれあ",
+  "alternativeNames": [],
+  "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "生徒会長は太陽の神。明るく陽気な学園のムードメーカーで、詰めが甘くてよくドジを踏む。親しみやすいこのアポロンだが、『イリアス』の彼は、怒れば九日にわたって陣営に疫病の矢を射かける、恐ろしい「銀の弓の神」だった。",
+    "claimIds": [
+      "kamigami-apollon-work-1",
+      "kamigami-apollon-myth-twin",
+      "kamigami-apollon-myth-bow"
+    ]
+  },
+  "description": {
+    "text": "ギリシャ神話の太陽神で、「箱庭」の学園の生徒会長。楽天的で陽気なムードメーカーで、眉目秀麗だが、詰めが甘くドジをすることもある。",
+    "claimIds": ["kamigami-apollon-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話の神アポロン本人として登場する。ゼウスの子という血筋と、美しい青年という姿は原典を踏まえている。人なつこい生徒会長という性格は作品独自のもの。",
+    "claimIds": [
+      "kamigami-apollon-work-1",
+      "kamigami-apollon-myth-twin",
+      "kamigami-apollon-myth-bow",
+      "kamigami-apollon-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "apollo",
+      "label": "ゼウスの子",
+      "inWork": {
+        "text": "ゼウスが作った学園に招かれた、ギリシャ神話の太陽神。",
+        "claimIds": ["kamigami-apollon-work-1"]
+      },
+      "inMyth": {
+        "text": "ヘシオドスは、レトがゼウスとの間に、天の子らのうち最も美しいアポロンとアルテミスを産んだと語る。",
+        "claimIds": ["kamigami-apollon-myth-twin"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "apollo",
+      "label": "陽気さと恐ろしさ",
+      "inWork": {
+        "text": "楽天的で陽気な性格で、学園のムードメーカーになっている。",
+        "claimIds": ["kamigami-apollon-work-1"]
+      },
+      "inMyth": {
+        "text": "『イリアス』のアポロンは祈りに応えて下り、九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+        "claimIds": ["kamigami-apollon-myth-bow"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のアポロンは、人間にとって恵みにも災いにもなる近寄りがたい神である。作品は「太陽」の明るい面を性格の中心に置き、人間と友だちになろうとする神に仕立てている。",
+      "claimIds": [
+        "kamigami-apollon-cmp",
+        "kamigami-apollon-work-1",
+        "kamigami-apollon-myth-twin",
+        "kamigami-apollon-myth-bow"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kamigami-apollon-work-1",
+      "text": "アポロン・アガナ・ベレアはギリシャ神話の太陽神。楽天的かつ陽気な性格の学園のムードメーカーで、生徒会長を務める。眉目秀麗だが詰めが甘く、ドジをすることもある。",
+      "classification": "creative",
+      "sourceIds": ["work-kamigami-no-asobi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「神々の悪戯」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "kamigami-apollon-myth-twin",
+      "text": "レトはアイギスをもつゼウスと交わって、天の子らのうち最も美しいアポロンと、矢を喜ぶアルテミスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』918–920行"
+    },
+    {
+      "id": "kamigami-apollon-myth-bow",
+      "text": "クリュセスが「銀の弓の神」アポロンに祈ると、アポロンはオリュンポスから下り、九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.37–52"
+    },
+    {
+      "id": "kamigami-apollon-cmp",
+      "text": "恐ろしい神の、明るい面を性格の中心に置いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-kamigami-no-asobi", "hesiod-theogony", "homer-iliad"],
+  "articleIds": []
+}

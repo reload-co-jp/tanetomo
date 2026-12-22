@@ -1,0 +1,115 @@
+{
+  "id": "fate-zero-saber",
+  "slug": "fate-zero-saber",
+  "name": "セイバー",
+  "reading": "せいばー",
+  "alternativeNames": ["アルトリア・ペンドラゴン", "アーサー王"],
+  "workId": "fate-zero",
+  "hook": {
+    "text": "アーサー王は少女だった。その彼女が、現代の日本で車やバイクを乗りこなす。大胆な設定だが、剣と鞘にはきちんと元ネタがある。マロリーの物語でマーリンは、剣よりも鞘のほうが十倍も値打ちがあると王に教えた。作品でも、失われた鞘が大きな鍵をにぎる。",
+    "claimIds": [
+      "fate-zero-saber-work-1",
+      "fate-zero-saber-work-2",
+      "fate-zero-saber-myth-lake",
+      "fate-zero-saber-myth-stone"
+    ]
+  },
+  "description": {
+    "text": "衛宮切嗣に召喚された剣士のサーヴァント。真名はアルトリア・ペンドラゴンで、アーサー王その人。滅びゆく故国を救うために聖杯を求め、正々堂々の戦いを望むが、手段を選ばない切嗣とはわかり合えない。",
+    "claimIds": ["fate-zero-saber-work-1", "fate-zero-saber-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "アーサー王伝説のアーサー本人として登場し、性別は女性に変えられている。聖剣エクスカリバーと、傷を防ぐ魔法の鞘は原典を踏まえている。王としての治世をやり直したいという願いは作品独自のもの。",
+    "claimIds": [
+      "fate-zero-saber-work-1",
+      "fate-zero-saber-work-2",
+      "fate-zero-saber-myth-lake",
+      "fate-zero-saber-myth-stone",
+      "fate-zero-saber-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "arthur",
+      "label": "エクスカリバーと鞘",
+      "inWork": {
+        "text": "光の斬撃を放つ聖剣「約束された勝利の剣（エクスカリバー）」をもつ。生前に失った鞘「全て遠き理想郷（アヴァロン）」には傷を癒やす力がある。",
+        "claimIds": ["fate-zero-saber-work-2"]
+      },
+      "inMyth": {
+        "text": "アーサーは湖の乙女から剣エクスカリバーを授かった。マーリンは、鞘は剣の十倍の値打ちがあり、身につけていれば血を失うことはないと教えた。",
+        "claimIds": ["fate-zero-saber-myth-lake"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "arthur",
+      "label": "ブリテンの王",
+      "inWork": {
+        "text": "滅びに瀕した故国を救うため、聖杯を求めて戦う。",
+        "claimIds": ["fate-zero-saber-work-1"]
+      },
+      "inMyth": {
+        "text": "石と鉄床に刺さった剣には、これを抜く者こそイングランドの正しい王だと記されており、アーサーがそれを抜いた。",
+        "claimIds": ["fate-zero-saber-myth-stone"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "剣よりも鞘に価値があるという原典の一節を、作品は鞘を召喚の触媒にすることで物語の仕掛けに変えている。勝利の象徴である剣と、失われた守りの鞘の対比が、王の悲劇を際立たせている。",
+      "claimIds": [
+        "fate-zero-saber-cmp",
+        "fate-zero-saber-work-1",
+        "fate-zero-saber-work-2",
+        "fate-zero-saber-myth-lake",
+        "fate-zero-saber-myth-stone"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fate-zero-saber-work-1",
+      "text": "セイバーは切嗣が召喚したサーヴァントで、真名はアルトリア・ペンドラゴン。アーサー王が実は少女だったという設定で、滅びに瀕した故国を救うために聖杯をめざす。真っ向勝負を求め、切嗣とは相容れない。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-zero"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「Fate/Zero」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "fate-zero-saber-work-2",
+      "text": "宝具は、刀身を見えなくする「風王結界」と、光の斬撃を放つ聖剣「約束された勝利の剣（エクスカリバー）」。召喚の触媒となった「全て遠き理想郷（アヴァロン）」は生前に失った鞘で、回復の力をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-zero"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「Fate/Zero」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "fate-zero-saber-myth-lake",
+      "text": "アーサーはマーリンに導かれた湖で、湖の乙女から剣（エクスカリバー）を授かった。マーリンは、鞘は剣の十倍の値打ちがあり、身につけているかぎりどれほど傷ついても血を失わないと告げた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第25章"
+    },
+    {
+      "id": "fate-zero-saber-myth-stone",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "fate-zero-saber-cmp",
+      "text": "剣と鞘をめぐる原典の一節を、物語の仕掛けに生かしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-zero", "malory-morte-darthur"],
+  "articleIds": []
+}

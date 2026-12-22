@@ -1,0 +1,104 @@
+{
+  "id": "naruto-kaguya",
+  "slug": "naruto-kaguya",
+  "name": "大筒木カグヤ",
+  "reading": "おおつつき かぐや",
+  "alternativeNames": ["卯の女神"],
+  "workId": "naruto",
+  "hook": {
+    "text": "チャクラの始まりにして、忍の世界の最後の敵。その名はカグヤ。『竹取物語』のかぐや姫は、迎えに来た天人とともに月へ帰っていった。一方、大筒木カグヤは月に「封印」された存在だ。月へ行くという同じ結末が、美しい別れから、わが子との死闘の果てへと変わっている。",
+    "claimIds": [
+      "naruto-kaguya-work-1",
+      "naruto-kaguya-work-2",
+      "naruto-kaguya-myth-moon"
+    ]
+  },
+  "description": {
+    "text": "ハゴロモとハムラの母で、神樹の実を食べて絶大な力を得た存在。「卯の女神」とあがめられたが、やがて恐れられて「鬼」と呼ばれ、二人の息子に月へ封印された。第四次忍界大戦の終盤に復活する。",
+    "claimIds": ["naruto-kaguya-work-1", "naruto-kaguya-work-2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "かぐや姫の名と、月と結びついた結末を借りている。「卯の女神」という呼び名と兎の姿も月を思わせる。人々を支配した力や、わが子への独占欲は作品独自の設定で、性格や役割は原典から大きく離れている。",
+    "claimIds": [
+      "naruto-kaguya-work-1",
+      "naruto-kaguya-work-2",
+      "naruto-kaguya-myth-moon",
+      "naruto-kaguya-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "kaguya-hime",
+      "label": "かぐや姫",
+      "inWork": {
+        "text": "チャクラの起源となった女性の名。月の兎を思わせる「卯の女神」の呼び名をもち、十尾と化すと巨大な兎の姿になる。",
+        "claimIds": ["naruto-kaguya-work-1"]
+      },
+      "inMyth": {
+        "text": "『竹取物語』のかぐや姫は、自分は月の都の人だと明かした。",
+        "claimIds": ["naruto-kaguya-myth-moon"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "kaguya-hime",
+      "label": "月への結末",
+      "inWork": {
+        "text": "チャクラを取り戻そうとして息子のハゴロモとハムラと戦い、敗れて月に封印される。",
+        "claimIds": ["naruto-kaguya-work-2"]
+      },
+      "inMyth": {
+        "text": "八月十五日、帝が送った二千人の兵も戦う心を失い、かぐや姫は迎えに来た天人とともに月へ帰った。",
+        "claimIds": ["naruto-kaguya-myth-moon"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "月は、かぐや姫にとっては帰る場所で、大筒木カグヤにとっては閉じ込められる場所である。原典の「月へ去る」筋を「月に封じられる」と裏返し、別れの物語を復活を待つ敵の物語に変えている。",
+      "claimIds": [
+        "naruto-kaguya-cmp",
+        "naruto-kaguya-work-1",
+        "naruto-kaguya-work-2",
+        "naruto-kaguya-myth-moon"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "naruto-kaguya-work-1",
+      "text": "大筒木カグヤはハゴロモとハムラの母。神樹の実を食べて得た力で乱世を治め、「卯の女神」とあがめられたが、人々を支配して「鬼」と恐れられた。十尾と化すと巨大な兎の姿になる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "naruto-kaguya-work-2",
+      "text": "カグヤは息子たちに分かれたチャクラを取り戻そうと戦い、敗れて月に封印された。第四次忍界大戦の終盤に、マダラを触媒にして復活する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "naruto-kaguya-myth-moon",
+      "text": "かぐや姫は自らを月の都の人だと明かした。八月十五日、帝の使いとして二千人の人が竹取の翁の家に遣わされたが、人々は戦う心を失い、姫は迎えに来た天人とともに月へ帰った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』かぐや姫の昇天"
+    },
+    {
+      "id": "naruto-kaguya-cmp",
+      "text": "月へ去る結末を、月への封印に読みかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-naruto", "taketori-monogatari"],
+  "articleIds": []
+}

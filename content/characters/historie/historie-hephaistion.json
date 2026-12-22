@@ -1,0 +1,91 @@
+{
+  "id": "historie-hephaistion",
+  "slug": "historie-hephaistion",
+  "name": "ヘファイスティオン",
+  "reading": "へふぁいすてぃおん",
+  "alternativeNames": [],
+  "workId": "historie",
+  "hook": {
+    "text": "大王の生涯の親友は、大王自身の中にいた。『ヒストリエ』のヘファイスティオンは、王子アレクサンドロスの心にひそむ、もう一つの人格である。史実の二人の結びつきはあまりに強く、親友が死んだとき、大王は悲しみのあまり町の城壁まで取り壊させたという。",
+    "claimIds": [
+      "historie-hephaistion-work-1",
+      "historie-hephaistion-myth-friend",
+      "historie-hephaistion-myth-death"
+    ]
+  },
+  "description": {
+    "text": "王子アレクサンドロスの心の奥にひそむ、凶暴な別人格。母オリュンピアスが、幼い息子に「心の友」として与えたことで生まれた。",
+    "claimIds": ["historie-hephaistion-work-1"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "アレクサンドロス大王の親友ヘファイスティオンをモデルにしている。史実では別の人物である友人を、作品は大王のもう一つの人格に変えた。名前と「だれよりも近い存在」という関係だけが受け継がれている。",
+    "claimIds": [
+      "historie-hephaistion-work-1",
+      "historie-hephaistion-myth-friend",
+      "historie-hephaistion-myth-death",
+      "historie-hephaistion-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "hephaestion",
+      "label": "大王の無二の友",
+      "inWork": {
+        "text": "幼いアレクサンドロスに「心の友」として与えられた、もう一つの人格。",
+        "claimIds": ["historie-hephaistion-work-1"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、アレクサンドロスはヘファイスティオンを「アレクサンドロスを愛する者」と呼んだ。",
+        "claimIds": ["historie-hephaistion-myth-friend"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "親友を失った大王の悲しみは、史書が伝えるなかでも度を越している。「二人は文字どおり一つだった」と考えれば、その激しさにも納得がいく。史書のすき間に大胆な仮説を差し込んだ設定と読める。",
+      "claimIds": [
+        "historie-hephaistion-cmp",
+        "historie-hephaistion-work-1",
+        "historie-hephaistion-myth-friend",
+        "historie-hephaistion-myth-death"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "historie-hephaistion-work-1",
+      "text": "アレクサンドロス王子の精神の深層には、凶暴な別人格「ヘファイスティオン」がひそんでいる。母オリュンピアスが、衝撃を受ける幼い息子に「心の友を授ける」と言って手鏡を差し出したことで誕生した。",
+      "classification": "creative",
+      "sourceIds": ["work-historie"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ヒストリエ」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "historie-hephaistion-myth-friend",
+      "text": "アレクサンドロスは、ヘファイスティオンを「アレクサンドロスを愛する者（フィラレクサンドロス）」、クラテロスを「王を愛する者（フィロバシレウス）」と呼んでいた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 47章"
+    },
+    {
+      "id": "historie-hephaistion-myth-death",
+      "text": "ヘファイスティオンがエクバタナで熱病により死ぬと、アレクサンドロスは悲嘆のあまり医師グラウキアスを磔にし、喪のしるしとして馬やラバのたてがみを切らせ、近隣の町の城壁を取り壊させた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 72章"
+    },
+    {
+      "id": "historie-hephaistion-cmp",
+      "text": "史実の深い友情を、一人の中の二つの人格に置きかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-historie", "plutarch-lives"],
+  "articleIds": []
+}

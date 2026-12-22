@@ -1,0 +1,77 @@
+{
+  "id": "danmachi-demeter",
+  "slug": "danmachi-demeter",
+  "name": "デメテル",
+  "reading": "でめてる",
+  "alternativeNames": [],
+  "workId": "danmachi",
+  "hook": {
+    "text": "迷宮都市の食卓を支えているのは、豊穣の女神のファミリアだ。オラリオ周辺の農場のほとんどを営み、街の食料を一手に担うデメテル。もし彼女が仕事を投げ出したら、街は飢えてしまう。それを本当にやってのけたのが、ギリシャ神話のデメテルである。",
+    "claimIds": ["danmachi-demeter-work-1", "danmachi-demeter-myth-famine"]
+  },
+  "description": {
+    "text": "豊穣の女神。そのファミリアはオラリオ周辺の農場の多くを所有し、街の食料の大半を供給している。大らかな性格で、だれからも憎まれない女神とされる。",
+    "claimIds": ["danmachi-demeter-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話の豊穣の女神デメテル本人として登場する。実りをつかさどるという役割は、農場を営むファミリアという形で受け継がれている。娘を奪われて怒る原典の激しさに対し、作品では大らかな性格が前に出ている。",
+    "claimIds": [
+      "danmachi-demeter-work-1",
+      "danmachi-demeter-myth-famine",
+      "danmachi-demeter-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "demeter",
+      "label": "豊穣の女神",
+      "inWork": {
+        "text": "ファミリアが農場を営み、街の食料の大半を供給する。",
+        "claimIds": ["danmachi-demeter-work-1"]
+      },
+      "inMyth": {
+        "text": "『デメテル讃歌』のデメテルは、娘を自分の目で見るまで、大地に実りをもたらさないと誓った。",
+        "claimIds": ["danmachi-demeter-myth-famine"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典では、女神が仕事を拒むと世界が飢える。作品のデメテルは街の食料庫であり、その重みは変わっていない。ただし、力の示し方は「止める」ことではなく「届ける」ことになっている。",
+      "claimIds": [
+        "danmachi-demeter-cmp",
+        "danmachi-demeter-work-1",
+        "danmachi-demeter-myth-famine"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "danmachi-demeter-work-1",
+      "text": "デメテルは豊穣の女神で、そのファミリアはオラリオ周辺の農場の多くを所有し、街の食料の大半を供給している。大らかな心をもち、だれも彼女に敵意を抱けないとロキは語る。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Is It Wrong to Try to Pick Up Girls in a Dungeon? characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "danmachi-demeter-myth-famine",
+      "text": "デメテルは、娘を自分の目で見るまでオリュンポスに足を踏み入れず、大地に実りをもたらさないと誓った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-demeter"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『デメテル讃歌』331–333行"
+    },
+    {
+      "id": "danmachi-demeter-cmp",
+      "text": "実りを握る女神の重みを、食料を届ける組織として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-danmachi", "homeric-hymn-demeter"],
+  "articleIds": []
+}
