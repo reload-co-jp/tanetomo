@@ -1,0 +1,149 @@
+{
+  "id": "fgo-tezcatlipoca",
+  "slug": "fgo-tezcatlipoca",
+  "name": "テスカトリポカ",
+  "reading": "てすかとりぽか",
+  "alternativeNames": ["アサシン"],
+  "workId": "fate-grand-order",
+  "hook": {
+    "text": "戦争の種をまいて育つのを待つ、まるで武器商人のようなアステカの神。近代兵器を「いいオモチャ」と愛でるのに、銃の腕前はからっきし。冗談のようなキャラクターだが、16世紀の記録に残るテスカトリポカもまた、地上で人々をけしかけ、戦争を起こす神だった。",
+    "claimIds": [
+      "fgo-tezcatlipoca-work-war",
+      "fgo-tezcatlipoca-work-gun",
+      "fgo-tezcatlipoca-myth-war"
+    ]
+  },
+  "description": {
+    "text": "アサシンのサーヴァント。戦いと魔術、夜と支配などを司る、アステカ世界の地上でもっとも有力な神。完璧主義でやや皮肉屋、おしゃべり好きで、「英雄はいらない。欲しいのは戦士だけだ」と語る。",
+    "claimIds": ["fgo-tezcatlipoca-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "アステカの神テスカトリポカ本人として登場する。争いを引き起こす神という性格と、どこにでもいる全能の神という位置づけは、サアグンが記録した信仰を踏まえている。近代兵器の愛好や武器商人のような振る舞いは、争いの神を現代に置きなおした作品独自の描写である。",
+    "claimIds": [
+      "fgo-tezcatlipoca-work",
+      "fgo-tezcatlipoca-work-war",
+      "fgo-tezcatlipoca-work-gun",
+      "fgo-tezcatlipoca-myth-war",
+      "fgo-tezcatlipoca-myth-almighty",
+      "fgo-tezcatlipoca-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "tezcatlipoca",
+      "label": "争いを起こす神",
+      "inWork": {
+        "text": "生存競争こそ世界を安定させる秩序だと考え、いつも「戦いの種」を探しては、それが育つのを楽しみにしている。",
+        "claimIds": ["fgo-tezcatlipoca-work-war"]
+      },
+      "inMyth": {
+        "text": "サアグンによれば、テスカトリポカは地上を歩くとき戦争や敵意、不和を引き起こし、人々を互いにけしかけて戦わせると恐れられた。",
+        "claimIds": ["fgo-tezcatlipoca-myth-war"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "tezcatlipoca",
+      "label": "全能の神",
+      "inWork": {
+        "text": "黒曜石に映る太陽によって未来を見通し、この世にあるものごとの流れを操る「全能神の権能」をもつ。",
+        "claimIds": ["fgo-tezcatlipoca-work-power"]
+      },
+      "inMyth": {
+        "text": "別名ティトラカワンとして「全能の神」と呼びかけられ、目に見えず、人々の心の秘密を知っていると語られた。",
+        "claimIds": ["fgo-tezcatlipoca-myth-almighty"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "tezcatlipoca",
+      "label": "ケツァルコアトルとの因縁",
+      "inWork": {
+        "text": "ケツァル・コアトルのライバルとされ、彼女をからかうのが大好きな一面をもつ。",
+        "claimIds": ["fgo-tezcatlipoca-work-rival"]
+      },
+      "inMyth": {
+        "text": "老人に化けてトゥーラのケツァルコアトルを訪ね、薬と称して酒を飲ませ、国を去る決意をさせた。",
+        "claimIds": ["fgo-tezcatlipoca-myth-quetzalcoatl"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の「争いをけしかける神」を、作品は現代の武器商人のイメージに重ねている。銃は苦手で、結局は手斧やジャガーの爪に頼るという落ちまでついている。",
+      "claimIds": ["fgo-tezcatlipoca-cmp", "fgo-tezcatlipoca-work-gun"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-tezcatlipoca-work",
+      "text": "テスカトリポカはアサシンのサーヴァント。戦いと魔術、夜と支配などを司る、アステカ世界の地上でもっとも有力な神。完璧主義でやや皮肉屋、おしゃべり好きで、「英雄はいらない。欲しいのは戦士だけだ」と語る。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tezcatlipoca-work-war",
+      "text": "生存競争を世界を安定させる秩序と捉え、たえず「戦いの種」を探す。その在り方は、二つの都市国家に武器を与えて戦争を待つ武器商人にたとえられる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tezcatlipoca-work-gun",
+      "text": "近代兵器を「いいオモチャ」として愛でるが、使うのは下手で、手斧やジャガー化した爪、超自然現象で戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tezcatlipoca-work-power",
+      "text": "黒曜石に映し出される太陽によって未来を見通し、万象の流れを操作する全能神の権能をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tezcatlipoca-work-rival",
+      "text": "ケツァル・コアトルのライバルで、彼女をからかうのが大好きな一面をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tezcatlipoca-myth-war",
+      "text": "テスカトリポカは目に見えない真の神とされ、天にも地にも冥界にもいて、地上を歩くときは戦争・敵意・不和を引き起こし、人々を互いにけしかけて戦わせると恐れられた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第1書第3章"
+    },
+    {
+      "id": "fgo-tezcatlipoca-myth-almighty",
+      "text": "ティトラカワン（テスカトリポカの別名）は目に見えず、闇や風のようで、人々の心の秘密を知るとされ、「全能の神」と呼びかけられた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第3書第2章"
+    },
+    {
+      "id": "fgo-tezcatlipoca-myth-quetzalcoatl",
+      "text": "ティトラカワンは白髪の老人に化けて病のケツァルコアトルを訪ね、薬と称してリュウゼツランの酒を飲ませた。ケツァルコアトルは酔って泣き、国を去ることを決めた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第3書第4章"
+    },
+    {
+      "id": "fgo-tezcatlipoca-cmp",
+      "text": "争いをけしかける原典の神を、作品は現代の武器商人のイメージに重ねて描いていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-grand-order", "sahagun-historia"],
+  "articleIds": []
+}

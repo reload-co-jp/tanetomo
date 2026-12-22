@@ -1,0 +1,117 @@
+{
+  "id": "fgo-marie-antoinette",
+  "slug": "fgo-marie-antoinette",
+  "name": "マリー・アントワネット",
+  "reading": "まりー・あんとわねっと",
+  "alternativeNames": ["ライダー"],
+  "workId": "fate-grand-order",
+  "hook": {
+    "text": "「ヴィヴ・ラ・フランス！」と歌うように呼びかける、きらきらの王妃さま。革命で命を奪われたはずの彼女は、誰のことも憎まないという。しかも「ブリオッシュは美味しいわ」とさらり。「お菓子を食べればいい」の逸話を思わせる一言だが、もとの話を書いたルソーは、発言者の名を明かしていない。",
+    "claimIds": [
+      "fgo-marie-work",
+      "fgo-marie-work-brioche",
+      "fgo-marie-myth-guillotine",
+      "fgo-marie-myth-brioche"
+    ]
+  },
+  "description": {
+    "text": "ライダーのサーヴァント。フランス王ルイ16世の妃で、「高貴による支配」を象徴する存在とされる。人々に愛される偶像（アイドル）であることを喜び、「ヴィヴ・ラ・フランス」のかけ声とともに、誰にでも分けへだてなく愛を注ぐ。",
+    "claimIds": ["fgo-marie-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "フランス王妃マリー・アントワネット本人として登場する。フランス王家に嫁いだ王妃という立場と、革命で処刑された最期は史実を踏まえ、その最期の記憶は宝具名「ギロチン・ブレイカー」にも響いている。悪評にまみれた王妃ではなく、民を愛し、誰も憎まない王妃として描くところに作品の解釈がある。",
+    "claimIds": [
+      "fgo-marie-work",
+      "fgo-marie-work-np",
+      "fgo-marie-myth-guillotine",
+      "fgo-marie-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "marie-antoinette",
+      "label": "フランス王妃とギロチン",
+      "inWork": {
+        "text": "宝具は「百合の王冠に栄光あれ（ギロチン・ブレイカー）」。自らの悲劇をなかったことにしたいとは、聖杯にも願わない。",
+        "claimIds": ["fgo-marie-work-np"]
+      },
+      "inMyth": {
+        "text": "マリー・アントワネットは革命裁判所で有罪とされ、1793年10月16日にギロチンで処刑された。",
+        "claimIds": ["fgo-marie-myth-guillotine"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "marie-antoinette",
+      "label": "ブリオッシュの逸話",
+      "inWork": {
+        "text": "好きなものを尋ねると、ブリオッシュはおいしくて好きだと答える。",
+        "claimIds": ["fgo-marie-work-brioche"]
+      },
+      "inMyth": {
+        "text": "ルソーの『告白』には、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の話がある。名前は書かれておらず、マリー・アントワネットの言葉だという証拠はない。",
+        "claimIds": ["fgo-marie-myth-brioche"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "処刑された王妃の宝具に「ギロチンを砕くもの」という名を与え、恨みではなく輝きで応える人物にしている。民衆の憎しみを集めた王妃という印象を、「それでも民を愛し続けた王妃」へ読みかえたものといえる。",
+      "claimIds": ["fgo-marie-cmp", "fgo-marie-work-np"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-marie-work",
+      "text": "マリー・アントワネットはライダーのサーヴァント。「高貴による支配」を象徴する存在で、愛される偶像（アイドル）であることを喜ぶ。「ヴィヴ・ラ・フランス」と呼びかけ、誰のことも憎まないと語る。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-marie-work-np",
+      "text": "宝具は「百合の王冠に栄光あれ（ギロチン・ブレイカー）」。悲劇の消去を聖杯に願うことはない。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-marie-work-brioche",
+      "text": "ゲーム内の台詞で、ブリオッシュはおいしくて好きだと語る。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-marie-myth-guillotine",
+      "text": "マリー・アントワネットは革命裁判所の陪審に全員一致で有罪とされ、1793年10月16日にギロチンで処刑された。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-marie-antoinette"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1911年版『ブリタニカ百科事典』「Marie Antoinette」"
+    },
+    {
+      "id": "fgo-marie-myth-brioche",
+      "text": "ルソーは、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の話を、名前を明かさずに記している。",
+      "classification": "fact",
+      "sourceIds": ["rousseau-confessions"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『告白』第6巻"
+    },
+    {
+      "id": "fgo-marie-cmp",
+      "text": "革命で憎しみの的となった王妃を、作品は誰も憎まず民を愛し続ける王妃へ読みかえている。宝具名は処刑の史実を裏返したものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-fate-grand-order",
+    "britannica-1911-marie-antoinette",
+    "rousseau-confessions"
+  ],
+  "articleIds": []
+}

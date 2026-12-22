@@ -1,0 +1,120 @@
+{
+  "id": "fgo-drake",
+  "slug": "fgo-drake",
+  "name": "フランシス・ドレイク",
+  "reading": "ふらんしす・どれいく",
+  "alternativeNames": ["ライダー", "太陽を落とした女"],
+  "workId": "fate-grand-order",
+  "hook": {
+    "text": "史実では男性の大海賊ドレイクが、豪快な女船長として現れる。異名は「太陽を落とした女」。では、なぜ後世に男性と伝わったのか。作品の答えは「周囲の誰も彼女を女性として見なかったから」。一方で、世界一周の航海という偉業は、同時代の航海記にもとづいている。",
+    "claimIds": [
+      "fgo-drake-work",
+      "fgo-drake-work-gender",
+      "fgo-drake-myth-voyage"
+    ]
+  },
+  "description": {
+    "text": "ライダーのサーヴァント。世界一周を成し遂げた冒険家にして私掠船の船長で、スペインの無敵艦隊を破った「太陽を落とした女」と呼ばれる。派手好きの享楽主義者で、善人も悪党も区別なくあつかう。",
+    "claimIds": ["fgo-drake-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "16世紀イングランドの航海者フランシス・ドレイク本人として登場する。世界一周の偉業はスキル「星の開拓者」に、旗艦「黄金の鹿号」は宝具になっている。性別は女性に変えられ、史実で男性とされる理由にも作品独自の説明が付けられている。",
+    "claimIds": [
+      "fgo-drake-work-skill",
+      "fgo-drake-work-np",
+      "fgo-drake-work-gender",
+      "fgo-drake-myth-voyage",
+      "fgo-drake-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "francis-drake",
+      "label": "世界一周の航海",
+      "inWork": {
+        "text": "世界一周を生きたまま成し遂げた最初の人物として、不可能を「実現可能な出来事」に変えるスキル「星の開拓者」をもつ。",
+        "claimIds": ["fgo-drake-work-skill"]
+      },
+      "inMyth": {
+        "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡、太平洋、喜望峰を経て、1580年にイングランドへ帰り着いた。",
+        "claimIds": ["fgo-drake-myth-voyage"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "francis-drake",
+      "label": "旗艦と財宝船の襲撃",
+      "inWork": {
+        "text": "宝具「黄金鹿と嵐の夜（ゴールデン・ワイルドハント）」で、「黄金の鹿号（ゴールデンハインド）」を中心とする亡霊の船団を呼び出し、一斉砲撃を浴びせる。",
+        "claimIds": ["fgo-drake-work-np"]
+      },
+      "inMyth": {
+        "text": "航海記によれば、ドレイクの船は南米沖で財宝船カカフエゴに追いつき、砲を撃って帆柱を倒し、乗り込んで大量の金銀を奪った。",
+        "claimIds": ["fgo-drake-myth-cacafuego"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作品は性別を変えながら、航海の偉業と海賊としての戦いぶりはそのまま能力に置きかえている。宝具名の「ワイルドハント」はヨーロッパに伝わる嵐の夜の亡霊の行列のことで、ドレイクの船団を亡霊の軍勢に見立てる作品独自の組み合わせになっている。",
+      "claimIds": ["fgo-drake-cmp", "fgo-drake-work-np"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-drake-work",
+      "text": "フランシス・ドレイクはライダーのサーヴァント。世界一周を成し遂げた冒険家・私掠船の船長で、スペインの無敵艦隊を破った「太陽を落とした女」と呼ばれる。派手好きの享楽主義者で、善人も悪党も区別なくあつかう。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-drake-work-gender",
+      "text": "史実では男性だが、本作のドレイクは女性として現れる。周囲の誰もが彼女を女性として見なかったためと説明される。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-drake-work-skill",
+      "text": "世界一周を生きたまま成し遂げた最初の人物とされ、不可能を「実現可能な出来事」に変えるスキル「星の開拓者」をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-drake-work-np",
+      "text": "宝具「黄金鹿と嵐の夜（ゴールデン・ワイルドハント）」は、「黄金の鹿号（ゴールデンハインド）」を中心に、生前指揮した船団を亡霊として呼び出し、一斉砲撃を行う。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-drake-myth-voyage",
+      "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡を経て太平洋に出た。太平洋を横断して喜望峰を回り、1580年にイングランドへ帰着した。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+    },
+    {
+      "id": "fgo-drake-myth-cacafuego",
+      "text": "ドレイクの船はカカフエゴを追い、サン・フランシスコ岬付近で追いつくと、砲を3発撃ち込んで後檣を倒し、乗り込んで銀貨13箱、金80ポンド、銀26トンなどの財宝を見つけた。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』（カカフエゴ捕獲の場面）"
+    },
+    {
+      "id": "fgo-drake-cmp",
+      "text": "航海の偉業と海賊としての戦いぶりを能力に置きかえつつ、性別と「ワイルドハント」の要素は作品が加えたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-grand-order", "hakluyt-famous-voyage"],
+  "articleIds": []
+}
