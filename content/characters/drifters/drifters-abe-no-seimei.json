@@ -1,0 +1,112 @@
+{
+  "id": "drifters-abe-no-seimei",
+  "slug": "drifters-abe-no-seimei",
+  "name": "安倍晴明",
+  "reading": "あべのせいめい",
+  "alternativeNames": ["安倍晴明（はるあきら）"],
+  "workId": "drifters",
+  "hook": {
+    "text": "平安の都で怪異を見抜いた陰陽師が、異世界では世界を守る組織のリーダーになっている。漂流者を見つけ出して集め、人類を滅ぼそうとする「廃棄物」に備えるのが彼の仕事だ。『大鏡』の晴明も、空の異変から帝の退位をいち早く察知した、異変の見張り役だった。",
+    "claimIds": [
+      "drifters-as-work",
+      "drifters-as-work-org",
+      "drifters-as-myth-kazan"
+    ]
+  },
+  "description": {
+    "text": "漂流者の一人で、魔導結社「十月機関（オクト）」の長。この世界に現れてまもなく、廃棄物を滅ぼすことに身を捧げるようになった。",
+    "claimIds": ["drifters-as-work", "drifters-as-work-org"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "平安時代の陰陽師・安倍晴明本人として登場する。異変を察し、見えない脅威に対処する専門家という説話の晴明像が、廃棄物の脅威に備える組織の長という役どころに生かされている。異世界の魔導師たちを率いるという設定は作品独自のもの。",
+    "claimIds": [
+      "drifters-as-work",
+      "drifters-as-work-org",
+      "drifters-as-myth-kazan",
+      "drifters-as-myth-doma",
+      "drifters-as-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "abe-no-seimei",
+      "label": "異変を見張る陰陽師",
+      "inWork": {
+        "text": "漂流者を観察して集め、廃棄物と戦わせることを使命とする「十月機関」を率いる。",
+        "claimIds": ["drifters-as-work-org"]
+      },
+      "inMyth": {
+        "text": "『大鏡』によれば、晴明は天の異変から花山天皇の退位を知り、式神を内裏へ向かわせようとした。",
+        "claimIds": ["drifters-as-myth-kazan"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "abe-no-seimei",
+      "label": "術の使い手",
+      "inWork": {
+        "text": "伝説的な術者として知られ、この世界の魔導師たちの上に立つ。",
+        "claimIds": ["drifters-as-work", "drifters-as-work-org"]
+      },
+      "inMyth": {
+        "text": "『古事談』では、藤原道長にかけられた呪いを見抜き、紙で作った鳥を白鷺に変えて術者の居場所を突き止めた。",
+        "claimIds": ["drifters-as-myth-doma"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "説話の晴明が守ったのは天皇や藤原道長といった都の人々だった。作品では、守る相手が異世界の人類全体に広がっている。",
+      "claimIds": [
+        "drifters-as-cmp",
+        "drifters-as-myth-kazan",
+        "drifters-as-myth-doma"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "drifters-as-work",
+      "text": "安倍晴明は漂流者の一人で、本来の名の読みは「はるあきら」。伝説的な術者として知られ、この世界に現れてまもなく、廃棄物を滅ぼすことに身を捧げるようになった。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-as-work-org",
+      "text": "晴明が率いる十月機関は、この世界の魔導師たちの組織で、漂流者を観察して集め、廃棄物と戦わせることを使命とする。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-as-myth-kazan",
+      "text": "寛和二年六月、花山天皇がひそかに出家に向かう途中で安倍晴明の家の前を通ると、晴明は帝の退位を示す天変があったと言い、式神一人に内裏へ参るよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["okagami"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『大鏡』花山院"
+    },
+    {
+      "id": "drifters-as-myth-doma",
+      "text": "藤原道長の白犬が吠えて道長を引き止めたため、晴明が呪物を見つけ出し、懐紙で鳥の形を作って投げると白鷺となって飛び、その降りた所で術者の道摩法師が捕らえられた。",
+      "classification": "fact",
+      "sourceIds": ["kojidan"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事談』第六"
+    },
+    {
+      "id": "drifters-as-cmp",
+      "text": "都の異変に対処した説話の陰陽師を、作品は異世界の危機に備える組織の長へ広げている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-drifters", "okagami", "kojidan"],
+  "articleIds": []
+}

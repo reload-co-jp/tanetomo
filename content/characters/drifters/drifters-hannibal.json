@@ -1,0 +1,108 @@
+{
+  "id": "drifters-hannibal",
+  "slug": "drifters-hannibal",
+  "name": "ハンニバル・バルカ",
+  "reading": "はんにばる・ばるか",
+  "alternativeNames": ["ハンニバル"],
+  "workId": "drifters",
+  "hook": {
+    "text": "ローマを震え上がらせた名将が、異世界ではすっかり老いて、宿敵スキピオと口げんかをしている。争いの種は、ザマの戦いでカンナエの戦術を盗まれた、という言い分。史実のハンニバルは、カンナエでローマ軍を包囲して打ち破り、のちにザマでスキピオに敗れた。",
+    "claimIds": [
+      "drifters-hb-work",
+      "drifters-hb-myth-cannae",
+      "drifters-hb-myth-zama"
+    ]
+  },
+  "description": {
+    "text": "カルタゴの名将で、年老いた姿の漂流者。スキピオと言い争ってばかりいるが、彼と離ればなれになると気落ちし、呆けたようになってしまう。それでも戦術の才は残っており、織田信長の軍事顧問のような役目を果たす。",
+    "claimIds": ["drifters-hb-work", "drifters-hb-work-senile"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "カルタゴの将軍ハンニバル本人として登場する。カンナエの勝利とザマの敗北という二つの戦いが、宿敵スキピオとの言い争いの種になっている。老いて呆けた姿と、それでも消えない戦術の才という取り合わせは作品独自のもの。",
+    "claimIds": [
+      "drifters-hb-work",
+      "drifters-hb-work-senile",
+      "drifters-hb-myth-cannae",
+      "drifters-hb-myth-zama",
+      "drifters-hb-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "hannibal",
+      "label": "カンナエとザマ",
+      "inWork": {
+        "text": "スキピオがザマの戦いで、自分のカンナエの戦術を「盗用」したと言い争う。スキピオは、勝った者がすべてを得るのだと言い返す。",
+        "claimIds": ["drifters-hb-work"]
+      },
+      "inMyth": {
+        "text": "カンナエでは、三日月形に張り出した中央の部隊が後退し、追って深入りしたローマ軍を両翼のリビア兵が挟み撃ちにした。のちにザマで、ハンニバルはスキピオの軍に敗れた。",
+        "claimIds": ["drifters-hb-myth-cannae", "drifters-hb-myth-zama"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "hannibal",
+      "label": "戦術の才",
+      "inWork": {
+        "text": "気落ちして呆けたようになってからも、遠まわしな方法で仲間に戦術を伝える。",
+        "claimIds": ["drifters-hb-work-senile"]
+      },
+      "inMyth": {
+        "text": "ポリュビオスは、ローマ軍がリビア兵の間に挟まれたのは、ハンニバルの計画どおりだったと記す。",
+        "claimIds": ["drifters-hb-myth-cannae"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "戦場で決着のついた二人の将軍に、作品は「あの勝ち方は誰のものか」という口げんかを続けさせている。敗れた名将の誇りと未練を、笑いを交えて描いたものといえる。",
+      "claimIds": ["drifters-hb-cmp", "drifters-hb-work"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "drifters-hb-work",
+      "text": "老いた漂流者のハンニバルは、ザマの戦いでスキピオがカンナエの戦術を「盗用」したと言い争う。スキピオは、勝者がすべてを得ると主張する。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-hb-work-senile",
+      "text": "スキピオと離れたハンニバルは気落ちして呆けたようになるが、遠まわしな方法で戦術を伝え、信長の軍事顧問の役を果たす。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "drifters-hb-myth-cannae",
+      "text": "カンナエの戦いで、ハンニバルは中央のイベリア兵とケルト兵を三日月形に張り出させた。中央が後退し、ローマ軍が追って深入りすると、両翼のリビア兵が側面を突き、ハンニバルの計画どおりローマ軍は挟み撃ちになった。",
+      "classification": "fact",
+      "sourceIds": ["polybius-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ポリュビオス『歴史』3.113–115"
+    },
+    {
+      "id": "drifters-hb-myth-zama",
+      "text": "ハンニバルはザマの戦いでスキピオの軍に敗れた。",
+      "classification": "fact",
+      "sourceIds": ["polybius-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ポリュビオス『歴史』15.9–14"
+    },
+    {
+      "id": "drifters-hb-cmp",
+      "text": "史実の二つの戦いを、作品は老いた宿敵どうしの口げんかに仕立てている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-drifters", "polybius-histories"],
+  "articleIds": []
+}

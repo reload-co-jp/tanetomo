@@ -1,0 +1,104 @@
+{
+  "id": "record-of-ragnarok-sasaki-kojiro",
+  "slug": "record-of-ragnarok-sasaki-kojiro",
+  "name": "佐々木小次郎",
+  "reading": "ささきこじろう",
+  "alternativeNames": ["史上最強の敗者（ルーザー）"],
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "神との決戦に人類が送り出したのは、「史上最強の敗者」。巌流島で宮本武蔵に敗れた佐々木小次郎である。負けた男になぜ人類の命運を託すのか。作品の答えは、彼が死んだあとも鍛錬を続けていたから。敗北で終わった伝説の「続き」を描く、大胆な読みかえだ。",
+    "claimIds": ["ror-sk-work", "ror-sk-myth-duel", "ror-sk-cmp"]
+  },
+  "description": {
+    "text": "人類側の第3回戦の闘士。「史上最強の敗者（ルーザー）」と呼ばれ、死後も鍛錬を積み続けてきた剣豪で、海神ポセイドンと戦う。",
+    "claimIds": ["ror-sk-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "巌流島の決闘で知られる剣豪・佐々木小次郎本人として登場する。武蔵に敗れたという伝承がそのまま異名「史上最強の敗者」になり、秘剣「燕返し」も受け継がれている。死後も強くなり続けたという設定と、相手の動きを読み切る「千手無双」は作品独自のもの。",
+    "claimIds": [
+      "ror-sk-work",
+      "ror-sk-work-skill",
+      "ror-sk-myth-duel",
+      "ror-sk-myth-name",
+      "ror-sk-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "sasaki-kojiro",
+      "label": "巌流島の敗者",
+      "inWork": {
+        "text": "「史上最強の敗者」と呼ばれ、死後も鍛錬を続けて神に挑む。",
+        "claimIds": ["ror-sk-work"]
+      },
+      "inMyth": {
+        "text": "『二天記』によれば、小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+        "claimIds": ["ror-sk-myth-duel"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "sasaki-kojiro",
+      "label": "剣の技",
+      "inWork": {
+        "text": "相手のあらゆる動きと技を先読みする「千手無双」で攻撃をかわし、「燕返し」を放つ。戦いのなかで二刀を用いる流儀にも至る。",
+        "claimIds": ["ror-sk-work-skill"]
+      },
+      "inMyth": {
+        "text": "最古の記録とされる小倉碑文は、相手の名を「岩流」とだけ記す。「小次郎」の名は、のちの『二天記』に見える。",
+        "claimIds": ["ror-sk-myth-name"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝承の小次郎は、武蔵の強さを引き立てる敗者として語られてきた。作品は「負けたからこそ学び続けた」と読みかえ、敗北を弱さではなく強さの源にしている。",
+      "claimIds": ["ror-sk-cmp", "ror-sk-work", "ror-sk-myth-duel"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ror-sk-work",
+      "text": "佐々木小次郎は人類側の第3回戦の闘士としてポセイドンと戦う。死してなお鍛錬を積み続けた「史上最強の敗者（ルーザー）」とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok"],
+      "verificationStatus": "partially_verified",
+      "note": "電撃オンラインのアニメ第9・10話紹介記事などの記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "ror-sk-work-skill",
+      "text": "相手のあらゆる動きと技を先読みする「千手無双」で攻撃をかわし、「燕返し」を放つ。戦いのなかで二刀を用いる流儀に至る。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok"],
+      "verificationStatus": "partially_verified",
+      "note": "電撃オンラインのアニメ第9・10話紹介記事などの記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "ror-sk-myth-duel",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『二天記』巌流島の決闘の条"
+    },
+    {
+      "id": "ror-sk-myth-name",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "ror-sk-cmp",
+      "text": "決闘に敗れた剣豪を、作品は敗北から学び続けた最強の挑戦者へ読みかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-record-of-ragnarok", "nitenki", "kokura-hibun"],
+  "articleIds": []
+}
