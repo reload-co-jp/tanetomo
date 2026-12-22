@@ -29,7 +29,7 @@
     {
       "aspect": "weapon",
       "figureId": "watanabe-no-tsuna",
-      "label": "鬼切の太刀",
+      "label": "渡辺綱（鬼の腕を斬った太刀）",
       "inWork": {
         "text": "頼光から預かった源氏重代の名剣をもつ。以前の名は髭切で、茨木童子の腕を斬ったあとに鬼切と改名された。",
         "claimIds": ["fgo-tsuna-work-sword"]

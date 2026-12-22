@@ -33,7 +33,7 @@
     {
       "aspect": "ability",
       "figureId": "minamoto-no-yoshitsune",
-      "label": "人間離れした身軽さ",
+      "label": "源義経（人間離れした身軽さ）",
       "inWork": {
         "text": "抜かれた剣を瞬時にかわし、その剣の上に乗る離れ業を見せる。",
         "claimIds": ["drifters-yoshitsune-work-2"]

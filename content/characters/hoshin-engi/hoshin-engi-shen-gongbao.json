@@ -36,7 +36,7 @@
     {
       "aspect": "role",
       "figureId": "shen-gongbao",
-      "label": "太公望の前に立つ道士",
+      "label": "『封神演義』の申公豹",
       "inWork": {
         "text": "太公望を勝手にライバル扱いする。殷と周のどちらにも味方しない。",
         "claimIds": [
@@ -104,5 +104,12 @@
     }
   ],
   "sourceIds": ["work-hoshin-engi", "fengshen-yanyi"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.tvhoushin-engi.com/character/sinnkouhyou.html",
+    "imageUrl": "https://www.tvhoushin-engi.com/core_sys/images/contents/00000007/block/00000013/00000039.png",
+    "label": "TVアニメ「覇穹 封神演義」公式サイト キャラクター",
+    "copyright": "©安能務・藤崎竜／集英社・「覇穹 封神演義」製作委員会"
+  },
+  "imageId": "official-character-hoshin-engi-shen-gongbao"
 }

@@ -26,7 +26,7 @@
     {
       "aspect": "ability",
       "figureId": "zhao-yun",
-      "label": "単騎駆け",
+      "label": "趙雲の単騎駆け",
       "inWork": {
         "text": "袁紹の陣営を単騎で通り抜け、公孫瓚の陣営に加わる。",
         "claimIds": ["soten-koro-zhao-yun-work-1"]

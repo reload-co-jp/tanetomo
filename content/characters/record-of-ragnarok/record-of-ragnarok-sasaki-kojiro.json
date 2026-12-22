@@ -28,7 +28,7 @@
     {
       "aspect": "episode",
       "figureId": "sasaki-kojiro",
-      "label": "巌流島の敗者",
+      "label": "佐々木小次郎（巌流島の敗者）",
       "inWork": {
         "text": "「史上最強の敗者」と呼ばれ、死後も鍛錬を続けて神に挑む。",
         "claimIds": ["ror-sk-work"]
@@ -100,5 +100,12 @@
     }
   ],
   "sourceIds": ["work-record-of-ragnarok", "nitenki", "kokura-hibun"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://ragnarok-official.com/1st/character/",
+    "imageUrl": "https://ragnarok-official.com/1st/wp/wp-content/themes/ragnarok-main/_assets/images/char/main/sasaki.png",
+    "label": "アニメ『終末のワルキューレ』（第1期）公式サイト キャラクター",
+    "copyright": "©アジチカ・梅村真也・フクイタクミ／コアミックス"
+  },
+  "imageId": "official-character-record-of-ragnarok-sasaki-kojiro"
 }

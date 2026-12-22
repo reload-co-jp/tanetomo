@@ -32,7 +32,7 @@
     {
       "aspect": "ability",
       "figureId": "francis-drake",
-      "label": "世界一周の航海",
+      "label": "フランシス・ドレイクの世界一周",
       "inWork": {
         "text": "世界一周を生きたまま成し遂げた最初の人物として、不可能を「実現可能な出来事」に変えるスキル「星の開拓者」をもつ。",
         "claimIds": ["fgo-drake-work-skill"]

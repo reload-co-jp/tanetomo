@@ -31,7 +31,7 @@
     {
       "aspect": "role",
       "figureId": "apollo",
-      "label": "ゼウスの子",
+      "label": "ゼウスの子アポロン",
       "inWork": {
         "text": "ゼウスが作った学園に招かれた、ギリシャ神話の太陽神。",
         "claimIds": ["kamigami-apollon-work-1"]

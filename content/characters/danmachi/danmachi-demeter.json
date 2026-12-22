@@ -26,7 +26,7 @@
     {
       "aspect": "role",
       "figureId": "demeter",
-      "label": "豊穣の女神",
+      "label": "豊穣の女神デメテル",
       "inWork": {
         "text": "ファミリアが農場を営み、街の食料の大半を供給する。",
         "claimIds": ["danmachi-demeter-work-1"]

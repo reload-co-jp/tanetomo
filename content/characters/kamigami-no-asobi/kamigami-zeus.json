@@ -31,7 +31,7 @@
     {
       "aspect": "role",
       "figureId": "zeus",
-      "label": "神々の王",
+      "label": "神々の王ゼウス",
       "inWork": {
         "text": "神々の力を封じて学園に集め、期限までに人間を理解できなければ全員を閉じ込めると言い渡す。",
         "claimIds": ["kamigami-zeus-work-1"]

@@ -103,5 +103,12 @@
     }
   ],
   "sourceIds": ["work-detective-conan", "rampo-kaijin-nijumenso"],
-  "articleIds": []
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.ytv.co.jp/conan/character/kogoro/",
+    "imageUrl": "https://www.ytv.co.jp/conan/character/kogoro/images/main_7mscwc4ys8x04kvf8muaadtrvieq9j.png",
+    "label": "読売テレビ『名探偵コナン』公式サイト キャラクター",
+    "copyright": "©青山剛昌／小学館・読売テレビ・TMS 1996"
+  },
+  "imageId": "official-character-detective-conan-kogoro"
 }

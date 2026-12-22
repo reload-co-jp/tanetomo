@@ -32,7 +32,7 @@
     {
       "aspect": "role",
       "figureId": "abe-no-seimei",
-      "label": "異変を見張る陰陽師",
+      "label": "陰陽師・安倍晴明",
       "inWork": {
         "text": "漂流者を観察して集め、廃棄物と戦わせることを使命とする「十月機関」を率いる。",
         "claimIds": ["drifters-as-work-org"]

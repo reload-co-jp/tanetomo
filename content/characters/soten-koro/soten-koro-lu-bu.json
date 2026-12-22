@@ -31,7 +31,7 @@
     {
       "aspect": "ability",
       "figureId": "lu-bu",
-      "label": "並ぶ者のない武勇",
+      "label": "呂布（並ぶ者のない武勇）",
       "inWork": {
         "text": "超人的な武勇を誇り、矛や剣、双戟、方天画戟を使う。",
         "claimIds": ["soten-koro-lu-bu-work-1"]

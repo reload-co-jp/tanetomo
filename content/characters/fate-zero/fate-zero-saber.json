@@ -33,7 +33,7 @@
     {
       "aspect": "weapon",
       "figureId": "arthur",
-      "label": "エクスカリバーと鞘",
+      "label": "アーサー王",
       "inWork": {
         "text": "光の斬撃を放つ聖剣「約束された勝利の剣（エクスカリバー）」をもつ。生前に失った鞘「全て遠き理想郷（アヴァロン）」には傷を癒やす力がある。",
         "claimIds": ["fate-zero-saber-work-2"]

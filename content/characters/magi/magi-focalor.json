@@ -26,7 +26,7 @@
     {
       "aspect": "ability",
       "figureId": "focalor",
-      "label": "風を支配する力",
+      "label": "風と海を支配する霊フォカロル",
       "inWork": {
         "text": "竜巻を呼び起こす力をもつ。",
         "claimIds": ["magi-focalor-work-1"]

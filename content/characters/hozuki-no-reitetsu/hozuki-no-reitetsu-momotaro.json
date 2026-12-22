@@ -28,7 +28,7 @@
     {
       "aspect": "episode",
       "figureId": "momotaro",
-      "label": "鬼退治",
+      "label": "桃太郎の鬼退治",
       "inWork": {
         "text": "鬼灯に勝負を挑むが、金棒の一振りで惨敗する。",
         "claimIds": ["hozuki-mt-work"]

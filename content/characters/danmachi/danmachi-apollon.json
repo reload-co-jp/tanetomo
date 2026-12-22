@@ -1,0 +1,122 @@
+{
+  "id": "danmachi-apollon",
+  "slug": "danmachi-apollon",
+  "name": "アポロン",
+  "reading": "あぽろん",
+  "alternativeNames": [],
+  "workId": "danmachi",
+  "hook": {
+    "text": "気に入った冒険者は、力ずくでも手に入れる。『ダンまち』の太陽神アポロンは、少年ベルにほれ込んで派閥どうしの戦いを仕掛ける、困った「恋多き神」だ。ギリシャ神話のアポロンもまた、怒れば陣営に疫病の矢を降らせる、敵に回すと恐ろしい神だった。",
+    "claimIds": [
+      "danmachi-apollon-work-1",
+      "danmachi-apollon-work-2",
+      "danmachi-apollon-myth-twin",
+      "danmachi-apollon-myth-bow"
+    ]
+  },
+  "description": {
+    "text": "【アポロン・ファミリア】の主神。太陽神とも呼ばれる恋多き男神で、ベルを手に入れるために策略をめぐらせ、ヘスティア・ファミリアに「戦争遊戯」を挑むが敗れる。",
+    "claimIds": ["danmachi-apollon-work-1", "danmachi-apollon-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話の神アポロン本人として登場する。美しい太陽の神という印象と、思いどおりにするためなら攻撃をためらわない激しさは原典と重なる。ベルに執着して戦いを仕掛ける筋は作品独自のもの。",
+    "claimIds": [
+      "danmachi-apollon-work-1",
+      "danmachi-apollon-work-2",
+      "danmachi-apollon-myth-twin",
+      "danmachi-apollon-myth-bow",
+      "danmachi-apollon-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "apollo",
+      "label": "ギリシャ神話のアポロン",
+      "inWork": {
+        "text": "「太陽神」とも呼ばれ、多くの上級冒険者を率いる主神。",
+        "claimIds": ["danmachi-apollon-work-1"]
+      },
+      "inMyth": {
+        "text": "ヘシオドスは、レトがゼウスとの間に、天の子らのうち最も美しいアポロンとアルテミスを産んだと語る。",
+        "claimIds": ["danmachi-apollon-myth-twin"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "apollo",
+      "label": "敵に回すと恐ろしい神",
+      "inWork": {
+        "text": "ベルを我が物にするため、相手の本拠を襲撃して追いつめ、ファミリア同士の総力戦に持ちこむ。",
+        "claimIds": ["danmachi-apollon-work-2"]
+      },
+      "inMyth": {
+        "text": "『イリアス』のアポロンは、自分に仕える神官の祈りに応え、九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+        "claimIds": ["danmachi-apollon-myth-bow"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のアポロンの攻撃は、辱められた神官の訴えに応えたものである。作品のアポロンが動く理由は、ひたすら自分の恋心にある。神の激しさはそのままに、動機を身勝手な恋へずらしたところが笑いを誘う。",
+      "claimIds": [
+        "danmachi-apollon-cmp",
+        "danmachi-apollon-work-1",
+        "danmachi-apollon-work-2",
+        "danmachi-apollon-myth-twin",
+        "danmachi-apollon-myth-bow"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "danmachi-apollon-work-1",
+      "text": "アポロンは、複数の上級冒険者を擁する【アポロン・ファミリア】の主神で、太陽神とも呼ばれる。ヘルメスは彼を恋多き神と評する。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "danmachi-apollon-work-2",
+      "text": "アポロンはベルを我が物にするため本拠を襲撃し、ファミリア同士の総力戦「戦争遊戯」を実現させるが、ヘスティア・ファミリアに敗れる。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "danmachi-apollon-myth-twin",
+      "text": "レトはアイギスをもつゼウスと交わって、天の子らのうち最も美しいアポロンと、矢を喜ぶアルテミスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』918–920行"
+    },
+    {
+      "id": "danmachi-apollon-myth-bow",
+      "text": "クリュセスが「銀の弓の神」アポロンに祈ると、アポロンはオリュンポスから下り、九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.37–52"
+    },
+    {
+      "id": "danmachi-apollon-cmp",
+      "text": "神の激しさを、身勝手な恋心として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-danmachi", "hesiod-theogony", "homer-iliad"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://danmachi.com/danmachi2/character/",
+    "imageUrl": "https://danmachi.com/danmachi2/character/images/apollon_tachi.png",
+    "label": "TVアニメ「ダンまちⅡ」公式サイト キャラクター",
+    "copyright": "© 大森藤ノ・SBクリエイティブ/ダンまち2製作委員会"
+  },
+  "imageId": "official-character-danmachi-apollon"
+}
