@@ -1,0 +1,80 @@
+{
+  "id": "soten-koro-zhuge-liang",
+  "slug": "soten-koro-zhuge-liang",
+  "name": "諸葛亮",
+  "reading": "しょかつりょう",
+  "alternativeNames": ["孔明"],
+  "workId": "soten-koro",
+  "hook": {
+    "text": "羽扇を手にした涼やかな軍師、ではない。『蒼天航路』の孔明は、張飛よりも背の高い筋骨隆々の大男。異国の女性たちに囲まれ、策略に恍惚とする妖しい異才だ。もっとも、『三国志演義』の孔明も身の丈八尺。大男であることは、実は原典どおりなのである。",
+    "claimIds": [
+      "soten-koro-zhuge-liang-work-1",
+      "soten-koro-zhuge-liang-myth-look"
+    ]
+  },
+  "description": {
+    "text": "初登場時は曹操の覇業に興味をもつ神秘的な少年。十数年後、張飛より背の高い筋骨隆々の大男となって再登場する。桃源郷のような場所に住み、権謀術数に恍惚を見いだす妖しい異才。",
+    "claimIds": ["soten-koro-zhuge-liang-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "蜀の軍師・諸葛亮本人として登場する。草庵に隠れ住む異才という立場と背の高さは『三国志演義』を踏まえている。一方で、忠義に厚い聖人のような孔明像は大胆にくつがえされている。",
+    "claimIds": [
+      "soten-koro-zhuge-liang-work-1",
+      "soten-koro-zhuge-liang-myth-look",
+      "soten-koro-zhuge-liang-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "zhuge-liang",
+      "label": "諸葛亮（身の丈八尺の賢者）",
+      "inWork": {
+        "text": "張飛よりも背の高い、筋骨隆々の大男として描かれる。",
+        "claimIds": ["soten-koro-zhuge-liang-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』の孔明は身の丈八尺、顔は冠の玉のようで、綸巾をかぶり鶴氅をまとい、仙人のような風格があった。",
+        "claimIds": ["soten-koro-zhuge-liang-myth-look"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の「仙人のような風格」を、作品は浮世離れした妖しさへ振り切った。曹操を主人公とする物語で、曹操とは相いれない、理解を超えた存在として孔明を置いたものと読める。",
+      "claimIds": [
+        "soten-koro-zhuge-liang-cmp",
+        "soten-koro-zhuge-liang-work-1",
+        "soten-koro-zhuge-liang-myth-look"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "soten-koro-zhuge-liang-work-1",
+      "text": "諸葛亮は、初登場時は曹操の覇業に興味をもつ神秘的な少年だったが、十数年を経て、張飛よりも背の高い筋骨隆々の大男として再登場する。桃源郷のような場所を住処にし、権謀術数に恍惚を見いだす妖しい異才。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "soten-koro-zhuge-liang-myth-look",
+      "text": "『三国志演義』第38回では、劉備が見た孔明は身の丈八尺、顔は冠の玉のようで、綸巾をかぶり鶴氅をまとい、仙人のような風格があった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第38回"
+    },
+    {
+      "id": "soten-koro-zhuge-liang-cmp",
+      "text": "仙人のような風格を、浮世離れした妖しさとして描きなおしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-soten-koro", "sanguo-yanyi"],
+  "articleIds": []
+}

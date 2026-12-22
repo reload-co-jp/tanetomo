@@ -1,0 +1,77 @@
+{
+  "id": "naruto-madara",
+  "slug": "naruto-madara",
+  "name": "うちはマダラ",
+  "reading": "うちは まだら",
+  "alternativeNames": [],
+  "workId": "naruto",
+  "hook": {
+    "text": "「月の眼計画」。うちはマダラが生涯をかけたこの企みの要は、月を使って人々に夢を見せる術「無限月読」だった。元になった月読命は、『古事記』で夜の世界を任された神である。夜を治める神の名が、すべての人を覚めない夢で治めようとする術の名になった。",
+    "claimIds": ["naruto-madara-work-1", "naruto-madara-myth-tsuku"]
+  },
+  "description": {
+    "text": "かつてのうちは一族の長で、木ノ葉隠れの里の創始者の一人。千手柱間の宿敵。里を去ったあと「月の眼計画」を企て、死を偽って生き延び、第四次忍界大戦の黒幕となる。",
+    "claimIds": ["naruto-madara-work-1"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "マダラ自身が神話の人物をモデルにしているのではなく、追い求めた術に神の名が使われている。月読命からは、名前と「夜・月を治める」という性格を借りている。幻術で世界を支配するという発想は作品独自のもの。",
+    "claimIds": [
+      "naruto-madara-work-1",
+      "naruto-madara-myth-tsuku",
+      "naruto-madara-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "tsukuyomi",
+      "label": "月読命（無限月読）",
+      "inWork": {
+        "text": "「月の眼計画」を進め、人々を「無限月読」にかけようとする。",
+        "claimIds": ["naruto-madara-work-1"]
+      },
+      "inMyth": {
+        "text": "『古事記』では、イザナギが右の目を洗ったときに月読命が生まれ、夜の食国を治めるよう命じられた。",
+        "claimIds": ["naruto-madara-myth-tsuku"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "目から生まれた月の神の名を、作品は目の力による幻術に当てている。月読命は神話ではほとんど活躍しない神だが、作品では世界を覆う計画の名になった。",
+      "claimIds": [
+        "naruto-madara-cmp",
+        "naruto-madara-work-1",
+        "naruto-madara-myth-tsuku"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "naruto-madara-work-1",
+      "text": "うちはマダラはうちは一族の長で、木ノ葉隠れの里の創始者の一人。千手柱間の宿敵。柱間に敗れて死んだとされたが、復活して「月の眼計画」を進めた。計画の最終段階で「無限月読」が発動する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "naruto-madara-myth-tsuku",
+      "text": "イザナギが右の目を洗ったときに月読命が生まれ、イザナギは月読命に夜の食国を治めるよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）"
+    },
+    {
+      "id": "naruto-madara-cmp",
+      "text": "目から生まれた月の神の名を、瞳の力による幻術の名に用いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-naruto", "kojiki"],
+  "articleIds": []
+}

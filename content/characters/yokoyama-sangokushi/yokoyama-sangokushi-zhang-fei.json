@@ -1,0 +1,104 @@
+{
+  "id": "yokoyama-sangokushi-zhang-fei",
+  "slug": "yokoyama-sangokushi-zhang-fei",
+  "name": "張飛",
+  "reading": "ちょうひ",
+  "alternativeNames": ["翼徳"],
+  "workId": "yokoyama-sangokushi",
+  "hook": {
+    "text": "たった一人で橋に立ちふさがり、曹操の大軍をにらみつける。横山光輝『三国志』の張飛が見せる、長坂橋の場面だ。漫画らしい誇張に見えるが、これは『三国志演義』ゆずり。演義の張飛は大喝ひとつで曹操軍を退かせている。",
+    "claimIds": ["yks-zf-work-bridge", "yks-zf-myth-bridge"]
+  },
+  "description": {
+    "text": "劉備・関羽と義兄弟の契りを結び、ともに義勇軍を率いて立ち上がった豪傑。長坂橋では殿を務め、ただ一人で曹操の軍の前に立ちふさがる。",
+    "claimIds": ["yks-zf-work", "yks-zf-work-bridge"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "三国志の武将・張飛本人として登場する。桃園での義兄弟の契りと、長坂橋の仁王立ちという二つの見せ場は、いずれも『三国志演義』で名高い場面を受け継いでいる。",
+    "claimIds": [
+      "yks-zf-work",
+      "yks-zf-work-bridge",
+      "yks-zf-myth-oath",
+      "yks-zf-myth-bridge",
+      "yks-zf-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "zhang-fei",
+      "label": "張飛（桃園の誓い）",
+      "inWork": {
+        "text": "劉備・関羽と義兄弟の契りを結び、義勇軍に加わる。",
+        "claimIds": ["yks-zf-work"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、張飛の屋敷の裏の桃園で三人が契りを結び、劉備が長兄、関羽が次兄、張飛が末弟となる。",
+        "claimIds": ["yks-zf-myth-oath"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "zhang-fei",
+      "label": "長坂橋の仁王立ち",
+      "inWork": {
+        "text": "阿斗を抱えて逃げてきた趙雲を通し、一人で橋に残って曹操軍をにらみつける。",
+        "claimIds": ["yks-zf-work-bridge"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』の張飛は橋の上でただ一騎、「我こそは燕人張翼徳なり、死を決して戦う者はおらぬか」と大喝し、曹操の軍を退かせた。",
+        "claimIds": ["yks-zf-myth-bridge"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "本作は吉川英治の小説を下敷きにしており、張飛の名場面も、演義から小説を経て漫画へと受け継がれてきたものといえる。",
+      "claimIds": ["yks-zf-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yks-zf-work",
+      "text": "劉備は関羽・張飛と義兄弟の契りを結び、義勇軍を率いて立ち上がる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "作品紹介の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yks-zf-work-bridge",
+      "text": "張飛は長坂橋で殿を務め、阿斗を保護した趙雲を通したあと、一人で曹操軍の前に立ちふさがる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "本作の長坂橋の場面を紹介する記事の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yks-zf-myth-oath",
+      "text": "張飛は劉備に声をかけ、関羽とも出会って、張飛の屋敷の裏の桃園で義兄弟の契りを結んだ。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "yks-zf-myth-bridge",
+      "text": "殿の張飛は長坂橋の上でただ一騎、「我こそは燕人張翼徳なり、死を決して戦う者はおらぬか」と大喝し、曹操の軍を退かせた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41–42回"
+    },
+    {
+      "id": "yks-zf-cmp",
+      "text": "『三国志演義』の名場面が、吉川英治の小説を経て本作に受け継がれていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi"],
+  "articleIds": []
+}

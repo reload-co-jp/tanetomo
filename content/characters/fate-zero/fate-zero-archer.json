@@ -1,0 +1,115 @@
+{
+  "id": "fate-zero-archer",
+  "slug": "fate-zero-archer",
+  "name": "アーチャー",
+  "reading": "あーちゃー",
+  "alternativeNames": ["ギルガメッシュ", "英雄王"],
+  "workId": "fate-zero",
+  "hook": {
+    "text": "聖杯に願いはない。自分の宝を盗もうとする賊を裁くだけ。人類最古の英雄王は、とんでもない理由で戦いに加わる。召喚に使われたのは、蛇の抜け殻の化石。『ギルガメシュ叙事詩』を知る人なら、にやりとするはずだ。王が苦労の末に得た若返りの草を奪ったのは、一匹の蛇だった。",
+    "claimIds": [
+      "fate-zero-archer-work-1",
+      "fate-zero-archer-work-2",
+      "fate-zero-archer-myth-herb",
+      "fate-zero-archer-myth-king"
+    ]
+  },
+  "description": {
+    "text": "遠坂時臣に召喚されたサーヴァント。真名はギルガメッシュで、「人類最古の英雄」「英雄王」とされる。傲岸不遜で、自らを唯一の王と称し、宝物庫から無数の財宝を呼び出して戦う。",
+    "claimIds": ["fate-zero-archer-work-1", "fate-zero-archer-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『ギルガメシュ叙事詩』の王ギルガメシュ本人として登場する。ウルクの王という立場、友エンキドゥ、不死の草を奪った蛇といった要素は叙事詩を踏まえている。世界中の宝をおさめた宝物庫を武器にする点は作品独自の設定。",
+    "claimIds": [
+      "fate-zero-archer-work-1",
+      "fate-zero-archer-work-2",
+      "fate-zero-archer-myth-herb",
+      "fate-zero-archer-myth-king",
+      "fate-zero-archer-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "gilgamesh",
+      "label": "ギルガメシュ（不死の草と蛇）",
+      "inWork": {
+        "text": "不老不死の薬草を食べて脱皮した蛇の、抜け殻の化石を触媒にして召喚された。",
+        "claimIds": ["fate-zero-archer-work-2"]
+      },
+      "inMyth": {
+        "text": "不死を求めたギルガメシュは若返りの草を手に入れたが、水浴びをしているあいだに蛇に奪われた。",
+        "claimIds": ["fate-zero-archer-myth-herb"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "gilgamesh",
+      "label": "最古の英雄王",
+      "inWork": {
+        "text": "自らを唯一無二の王と称し、財を奪おうとする賊を裁くために聖杯戦争に加わる。",
+        "claimIds": ["fate-zero-archer-work-1"]
+      },
+      "inMyth": {
+        "text": "ギルガメシュは高い城壁のウルクの王で、三分の二は神、三分の一は人間である。",
+        "claimIds": ["fate-zero-archer-myth-king"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "不死を逃した王の挫折は、叙事詩の終わりを飾る場面である。作品はその証拠品である蛇の抜け殻を召喚の触媒に使い、傲慢な王の過去を小道具ひとつで思い出させる。",
+      "claimIds": [
+        "fate-zero-archer-cmp",
+        "fate-zero-archer-work-1",
+        "fate-zero-archer-work-2",
+        "fate-zero-archer-myth-herb",
+        "fate-zero-archer-myth-king"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fate-zero-archer-work-1",
+      "text": "アーチャーは時臣が召喚した英霊で、真名はギルガメッシュ。聖杯に願いを託すのではなく、自分の財を奪おうとする賊を裁くために参戦する。宝物庫から無数の財宝を呼び出す「王の財宝」などの宝具をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-zero"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「Fate/Zero」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "fate-zero-archer-work-2",
+      "text": "召喚の触媒には、不老不死の薬草を食べて彼の目の前で脱皮した蛇の、抜け殻の化石が使われた。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-zero"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「Fate/Zero」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "fate-zero-archer-myth-herb",
+      "text": "不死を求めたギルガメシュはウトナピシュティムのもとにたどり着き、海の底にある若返りの草を手に入れたが、泉で水浴びをしているあいだに蛇に草を奪われた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板"
+    },
+    {
+      "id": "fate-zero-archer-myth-king",
+      "text": "ギルガメシュは高い城壁のウルク（エレク）の王で、三分の二は神、三分の一は人間である。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第1粘土板"
+    },
+    {
+      "id": "fate-zero-archer-cmp",
+      "text": "叙事詩の挫折の場面を、召喚の触媒という小道具に生かしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-zero", "gilgamesh-epic"],
+  "articleIds": []
+}

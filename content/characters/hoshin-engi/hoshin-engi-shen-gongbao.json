@@ -1,0 +1,115 @@
+{
+  "id": "hoshin-engi-shen-gongbao",
+  "slug": "hoshin-engi-shen-gongbao",
+  "name": "申公豹",
+  "reading": "しんこうひょう",
+  "alternativeNames": [],
+  "workId": "hoshin-engi",
+  "hook": {
+    "text": "道化師のような格好をした、最強の道士。殷と周のどちらにもつかず、戦いのゆくえをながめている。原典『封神演義』の申公豹は、首を空に飛ばす術を自慢して姜子牙（太公望）を惑わせる、いわば厄介者だった。その困った兄弟弟子が、漫画では底の知れない観察者に生まれ変わった。",
+    "claimIds": [
+      "hoshin-engi-shen-gongbao-work-1",
+      "hoshin-engi-shen-gongbao-work-2",
+      "hoshin-engi-shen-gongbao-myth-tempt",
+      "hoshin-engi-shen-gongbao-myth-end"
+    ]
+  },
+  "description": {
+    "text": "物語の狂言回し。殷の全土を覆う雷を起こす最強のスーパー宝貝「雷公鞭」と、最強の霊獣・黒点虎をもつ道士。妲己の客人として殷にいるが中立を保ち、自分に傷を負わせた太公望をライバル扱いする。",
+    "claimIds": [
+      "hoshin-engi-shen-gongbao-work-1",
+      "hoshin-engi-shen-gongbao-work-2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "中国の小説『封神演義』の申公豹本人として登場する。太公望の前に立ちふさがる道士という立場は原典どおりだが、殷に肩入れする敵役から、中立の観察者へと変えられている。最強という位置づけも作品独自のもの。",
+    "claimIds": [
+      "hoshin-engi-shen-gongbao-work-1",
+      "hoshin-engi-shen-gongbao-work-2",
+      "hoshin-engi-shen-gongbao-myth-tempt",
+      "hoshin-engi-shen-gongbao-myth-end",
+      "hoshin-engi-shen-gongbao-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "shen-gongbao",
+      "label": "『封神演義』の申公豹",
+      "inWork": {
+        "text": "太公望を勝手にライバル扱いする。殷と周のどちらにも味方しない。",
+        "claimIds": [
+          "hoshin-engi-shen-gongbao-work-1",
+          "hoshin-engi-shen-gongbao-work-2"
+        ]
+      },
+      "inMyth": {
+        "text": "原典の申公豹は姜子牙を呼び止め、首を取って空に放っても元に戻せると言って、封神榜を焼いて殷に仕えるよう迫った。",
+        "claimIds": ["hoshin-engi-shen-gongbao-myth-tempt"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の申公豹は逆賊を助けた罪で罰を受けるが、最後は分水将軍という神に封じられる。漫画の申公豹は裁かれる側ではなく、物語を外から見届ける側に立つ。罰せられる敵役を語り手に変えた、思い切った読みかえである。",
+      "claimIds": [
+        "hoshin-engi-shen-gongbao-cmp",
+        "hoshin-engi-shen-gongbao-work-1",
+        "hoshin-engi-shen-gongbao-work-2",
+        "hoshin-engi-shen-gongbao-myth-tempt",
+        "hoshin-engi-shen-gongbao-myth-end"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hoshin-engi-shen-gongbao-work-1",
+      "text": "申公豹は本作の狂言回し。最強のスーパー宝貝「雷公鞭」をもち、最強の霊獣・黒点虎に乗る最強の道士で、太上老君の弟子。道化師のような容貌をしている。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hoshin-engi-shen-gongbao-work-2",
+      "text": "妲己の客人として殷に居座るが、殷と周のどちらにも味方しない中立の立場をとる。自分に傷を負わせた太公望をライバル扱いしている。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hoshin-engi-shen-gongbao-myth-tempt",
+      "text": "申公豹は師兄の姜子牙を呼び止め、自分は首を取って空に放っても元に戻せると言い、封神榜を焼いて殷に仕えるよう迫った。申公豹が首を放つと、南極仙翁の命を受けた白鶴童子が仙鶴に化けて首をくわえ去った。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第37回"
+    },
+    {
+      "id": "hoshin-engi-shen-gongbao-myth-end",
+      "text": "申公豹は闡教に属しながら逆賊を助けたとして北海に塞がれたが、修行の苦労を考慮され、東海を司り、朝に日の出を見て暮れに天河をめぐらせる分水将軍に封じられた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第99回"
+    },
+    {
+      "id": "hoshin-engi-shen-gongbao-cmp",
+      "text": "原典の敵役を、中立の観察者に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hoshin-engi", "fengshen-yanyi"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.tvhoushin-engi.com/character/sinnkouhyou.html",
+    "imageUrl": "https://www.tvhoushin-engi.com/core_sys/images/contents/00000007/block/00000013/00000039.png",
+    "label": "TVアニメ「覇穹 封神演義」公式サイト キャラクター",
+    "copyright": "©安能務・藤崎竜／集英社・「覇穹 封神演義」製作委員会"
+  },
+  "imageId": "official-character-hoshin-engi-shen-gongbao"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "moriarty-the-patriot-irene-adler",
+  "slug": "moriarty-the-patriot-irene-adler",
+  "name": "アイリーン・アドラー",
+  "reading": "あいりーん・あどらー",
+  "alternativeNames": ["ジェームズ・ボンド"],
+  "workId": "moriarty-the-patriot",
+  "hook": {
+    "text": "ホームズを出し抜いた「あの女性」が、ジェームズ・ボンドになる。『憂国のモリアーティ』は、アイリーン・アドラーにとんでもない第二の人生を用意した。無茶に見えて、筋は通っている。原作の彼女も、まんまとホームズを欺いて姿を消した人なのだ。",
+    "claimIds": [
+      "moriarty-the-patriot-irene-adler-work-1",
+      "moriarty-the-patriot-irene-adler-work-2",
+      "moriarty-the-patriot-irene-adler-work-3",
+      "moriarty-the-patriot-irene-adler-myth-woman",
+      "moriarty-the-patriot-irene-adler-myth-escape"
+    ]
+  },
+  "description": {
+    "text": "米国出身の元プリマドンナで、男装や盗みもお手のもの。バッキンガム宮殿から機密文書を盗み出したことで命を狙われる。ウィリアムとの取引で表向きは死んだことになり、「ジェームズ・ボンド」と名を変えて生きる。",
+    "claimIds": [
+      "moriarty-the-patriot-irene-adler-work-1",
+      "moriarty-the-patriot-irene-adler-work-2",
+      "moriarty-the-patriot-irene-adler-work-3"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "コナン・ドイルの短編「ボヘミアの醜聞」のアイリーン・アドラー本人として登場する。歌手という経歴や、ホームズを出し抜く知恵は原作を踏まえている。のちにジェームズ・ボンドを名乗る展開は、別の英国の名作とも結びつけた作品独自のもの。",
+    "claimIds": [
+      "moriarty-the-patriot-irene-adler-work-1",
+      "moriarty-the-patriot-irene-adler-work-2",
+      "moriarty-the-patriot-irene-adler-work-3",
+      "moriarty-the-patriot-irene-adler-myth-woman",
+      "moriarty-the-patriot-irene-adler-myth-escape",
+      "moriarty-the-patriot-irene-adler-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "irene-adler",
+      "label": "「ボヘミアの醜聞」のアイリーン・アドラー",
+      "inWork": {
+        "text": "機密文書を盗み出し、交渉のためにシャーロックとモリアーティの両陣営に接触する。",
+        "claimIds": [
+          "moriarty-the-patriot-irene-adler-work-1",
+          "moriarty-the-patriot-irene-adler-work-2"
+        ]
+      },
+      "inMyth": {
+        "text": "原作のアイリーンはホームズの計略を見抜き、写真を持って夫とともにイギリスを去った。",
+        "claimIds": ["moriarty-the-patriot-irene-adler-myth-escape"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "irene-adler",
+      "label": "姿を消したあとの人生",
+      "inWork": {
+        "text": "表向き死んだことにされ、「ジェームズ・ボンド」と名を変えて新しい人生を歩む。",
+        "claimIds": ["moriarty-the-patriot-irene-adler-work-3"]
+      },
+      "inMyth": {
+        "text": "ホームズにとって彼女はいつも「あの女性」であり、ほかの名で呼ぶことはほとんどなかった。",
+        "claimIds": ["moriarty-the-patriot-irene-adler-myth-woman"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作では国を出て物語から去るアイリーンを、作品は国に残し、働く場まで与えた。「あの女性」とだけ呼ばれた人が新しい名を自分のものにして生き直す、という読みかえになっている。",
+      "claimIds": [
+        "moriarty-the-patriot-irene-adler-cmp",
+        "moriarty-the-patriot-irene-adler-work-1",
+        "moriarty-the-patriot-irene-adler-work-2",
+        "moriarty-the-patriot-irene-adler-work-3",
+        "moriarty-the-patriot-irene-adler-myth-woman",
+        "moriarty-the-patriot-irene-adler-myth-escape"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "moriarty-the-patriot-irene-adler-work-1",
+      "text": "アイリーン・アドラーは米国出身の元プリマドンナで、男装もお手の物。盗みの腕も立ち、バッキンガム宮殿からある機密文書を盗み出したことで運命が大きく変わる。",
+      "classification": "creative",
+      "sourceIds": ["work-moriarty-the-patriot"],
+      "verificationStatus": "partially_verified",
+      "note": "TVアニメ公式サイトのキャラクター紹介と、Wikipedia 日本語版「憂国のモリアーティ」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "moriarty-the-patriot-irene-adler-work-2",
+      "text": "命を狙われるなか、アイリーンは交渉のためにシャーロックとモリアーティ陣営の両方に接触する。",
+      "classification": "creative",
+      "sourceIds": ["work-moriarty-the-patriot"],
+      "verificationStatus": "partially_verified",
+      "note": "TVアニメ公式サイトのキャラクター紹介と、Wikipedia 日本語版「憂国のモリアーティ」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "moriarty-the-patriot-irene-adler-work-3",
+      "text": "アイリーンはウィリアムとの取引によって表向き死亡したことになり、MI6に加わって「ジェームズ・ボンド」を名乗る。ウィリアムに忠誠を誓っている。",
+      "classification": "creative",
+      "sourceIds": ["work-moriarty-the-patriot"],
+      "verificationStatus": "partially_verified",
+      "note": "TVアニメ公式サイトのキャラクター紹介と、Wikipedia 日本語版「憂国のモリアーティ」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "moriarty-the-patriot-irene-adler-myth-woman",
+      "text": "シャーロック・ホームズにとって、アイリーン・アドラーはいつも「あの女性（the woman）」であり、ホームズがほかの名で彼女を呼ぶことはほとんどなかった。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第1節冒頭"
+    },
+    {
+      "id": "moriarty-the-patriot-irene-adler-myth-escape",
+      "text": "アイリーン・アドラーはホームズの計略を見抜き、写真を持って夫とともにイギリスを去った。ホームズは事件の報酬として、彼女が残した写真を王に求めた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第3節"
+    },
+    {
+      "id": "moriarty-the-patriot-irene-adler-cmp",
+      "text": "物語から去った女性に、新しい名前と人生を与えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-moriarty-the-patriot", "doyle-scandal-in-bohemia"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://www.moriarty-anime.com/characters",
+    "imageUrl": "https://www.moriarty-anime.com/assets/img/characters/10/img.webp",
+    "label": "TVアニメ「憂国のモリアーティ」公式サイト キャラクター",
+    "copyright": "©三好 輝／集英社・憂国のモリアーティ製作委員会"
+  },
+  "imageId": "official-character-moriarty-the-patriot-irene-adler"
+}

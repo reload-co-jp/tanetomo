@@ -1,0 +1,104 @@
+{
+  "id": "saint-seiya-saga",
+  "slug": "saint-seiya-saga",
+  "name": "双子座のサガ",
+  "reading": "ふたござのさが",
+  "alternativeNames": ["ジェミニのサガ"],
+  "workId": "saint-seiya",
+  "hook": {
+    "text": "「神の化身」とたたえられた男の中に、悪魔のようなもう一人がいた。双子座の黄金聖闘士サガは、善と悪の二つの人格に引き裂かれている。双子座のもとになったギリシャ神話の兄弟は、死に分かたれても離れようとしなかった。こちらの双子は、一人の心の中で争い続ける。",
+    "claimIds": [
+      "saint-seiya-saga-work-1",
+      "saint-seiya-saga-work-2",
+      "saint-seiya-saga-myth-twins"
+    ]
+  },
+  "description": {
+    "text": "双児宮を守る双子座の黄金聖闘士。カノンの双子の兄。優しく清らかな人物と慕われていたが、悪の人格が目覚め、教皇を殺害して成り代わり、幼いアテナの命まで狙った。",
+    "claimIds": ["saint-seiya-saga-work-1", "saint-seiya-saga-work-2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "双子座の守護という設定を通じて、双子の兄弟カストルとポリュデウケスの神話とつながっている。双子の弟カノンがいる点は神話と同じだが、一人の中に善と悪の「二人」がいるという二重人格の設定は作品独自のもの。",
+    "claimIds": [
+      "saint-seiya-saga-work-1",
+      "saint-seiya-saga-work-2",
+      "saint-seiya-saga-myth-twins",
+      "saint-seiya-saga-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "setting",
+      "figureId": "castor",
+      "label": "双子座の兄弟（カストルとポリュデウケス）",
+      "inWork": {
+        "text": "双子座の黄金聖闘士で、弟カノンとは双子。",
+        "claimIds": ["saint-seiya-saga-work-1"]
+      },
+      "inMyth": {
+        "text": "カストルとポリュデウケスはレダの息子たちである。カストルが殺されると、ポリュデウケスは自分だけが不死になることを拒み、二人は一日おきに神々のもとと人間のもとで過ごすことになった。",
+        "claimIds": ["saint-seiya-saga-myth-twins"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "polydeuces",
+      "label": "分かちがたい二つの存在",
+      "inWork": {
+        "text": "神のような人格と悪魔のような人格に苦しむ。",
+        "claimIds": ["saint-seiya-saga-work-2"]
+      },
+      "inMyth": {
+        "text": "ゼウスの子ポリュデウケスは不死を与えられようとしたが、兄弟が死んだままでは受け入れようとしなかった。",
+        "claimIds": ["saint-seiya-saga-myth-twins"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神々の世界と死者の世界を行き来する神話の双子に対し、サガは善と悪のあいだを行き来する。「二つで一つ」という双子座の主題を、一人の人間の内面に移した造形と読める。",
+      "claimIds": [
+        "saint-seiya-saga-cmp",
+        "saint-seiya-saga-work-1",
+        "saint-seiya-saga-work-2",
+        "saint-seiya-saga-myth-twins"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "saint-seiya-saga-work-1",
+      "text": "サガは双児宮を守護する双子座の黄金聖闘士で、カノンの双子の兄。「神の化身」と称されるほど優しく清らかな心の持ち主といわれていた。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-saga-work-2",
+      "text": "悪の人格が目覚めて二重人格に苦しみ、前教皇シオンを暗殺して成り代わる。赤子のアテナを殺害しようとした。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-saga-myth-twins",
+      "text": "カストルはイダスに殺された。ポリュデウケスは兄弟が死んでいるのに不死を受けることを拒み、ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "saint-seiya-saga-cmp",
+      "text": "双子の主題を、一人の人間の二重人格に移している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-saint-seiya", "apollodorus-library"],
+  "articleIds": []
+}

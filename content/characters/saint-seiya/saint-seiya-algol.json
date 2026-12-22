@@ -1,0 +1,128 @@
+{
+  "id": "saint-seiya-algol",
+  "slug": "saint-seiya-algol",
+  "name": "ペルセウス座のアルゴル",
+  "reading": "ぺるせうすざのあるごる",
+  "alternativeNames": [],
+  "workId": "saint-seiya",
+  "hook": {
+    "text": "見た者を石に変えるメドゥサの盾。ペルセウス座の聖闘士アルゴルとの戦いで、紫龍は自分の目をつぶして立ち向かう。ギリシャ神話のペルセウスは、盾に映った姿を見ながらメデューサを討った。「見てはいけない敵にどう勝つか」。同じ難題への、まったく違う答えである。",
+    "claimIds": [
+      "saint-seiya-algol-work-1",
+      "saint-seiya-algol-work-2",
+      "saint-seiya-algol-myth-stone",
+      "saint-seiya-algol-myth-shield"
+    ]
+  },
+  "description": {
+    "text": "ペルセウス座の白銀聖闘士。メドゥサの盾の力で星矢と瞬を石に変えるが、自ら視力を捨てた紫龍に敗れる。",
+    "claimIds": ["saint-seiya-algol-work-1", "saint-seiya-algol-work-2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ペルセウス座の守護を通じて、英雄ペルセウスのメデューサ退治を借りている。ペルセウスの星座の戦士が、退治された怪物の力をもつ盾で戦う。英雄が身を守るために使った盾が、相手を石にする武器に変わっている。",
+    "claimIds": [
+      "saint-seiya-algol-work-1",
+      "saint-seiya-algol-work-2",
+      "saint-seiya-algol-myth-stone",
+      "saint-seiya-algol-myth-shield",
+      "saint-seiya-algol-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "medusa",
+      "label": "メデューサの石化の力",
+      "inWork": {
+        "text": "メドゥサの盾の力で、星矢と瞬を石に変える。",
+        "claimIds": ["saint-seiya-algol-work-1"]
+      },
+      "inMyth": {
+        "text": "ゴルゴンたちは、見た者を石に変えた。",
+        "claimIds": ["saint-seiya-algol-myth-stone"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "perseus",
+      "label": "ペルセウス座",
+      "inWork": {
+        "text": "ペルセウス座を守護星座とする白銀聖闘士。",
+        "claimIds": ["saint-seiya-algol-work-1"]
+      },
+      "inMyth": {
+        "text": "ペルセウスは、青銅の盾に映るゴルゴンの姿を見ながら、メドゥーサの首を切った。",
+        "claimIds": ["saint-seiya-algol-myth-shield"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "perseus",
+      "label": "見ずに戦う",
+      "inWork": {
+        "text": "紫龍は自らの目をつぶし、石化の力を破って勝つ。",
+        "claimIds": ["saint-seiya-algol-work-2"]
+      },
+      "inMyth": {
+        "text": "ペルセウスは眠っているゴルゴンたちのそばに立ち、アテナに手を導かれながら、盾に映る姿を見て首を切った。",
+        "claimIds": ["saint-seiya-algol-myth-shield"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話で「直接見ずに倒す」側だったのはペルセウスである。作品では、その役を挑戦者の紫龍が引き受け、ペルセウスの名をもつ戦士のほうが倒される。原典の英雄と怪物の役回りを入れ替えた一戦と読める。",
+      "claimIds": [
+        "saint-seiya-algol-cmp",
+        "saint-seiya-algol-work-1",
+        "saint-seiya-algol-work-2",
+        "saint-seiya-algol-myth-stone",
+        "saint-seiya-algol-myth-shield"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "saint-seiya-algol-work-1",
+      "text": "ペルセウス座の白銀聖闘士アルゴルは、メドゥサの盾の力で星矢と瞬を石に変える。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」・英語版の登場人物一覧と、アニメのあらすじ紹介の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-algol-work-2",
+      "text": "紫龍はアルゴルに勝つため、自らの目をつぶして戦う。視力はのちに、第七感に目覚めたときに回復する。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」・英語版の登場人物一覧と、アニメのあらすじ紹介の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-algol-myth-stone",
+      "text": "ゴルゴンたちは、見た者を石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "saint-seiya-algol-myth-shield",
+      "text": "ペルセウスは眠っているゴルゴンたちのそばに立ち、アテナに手を導かれながら、青銅の盾に映るゴルゴンの姿を見て、メドゥーサの首を切った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "saint-seiya-algol-cmp",
+      "text": "神話の英雄と怪物の役回りが入れ替わっていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-saint-seiya", "apollodorus-library"],
+  "articleIds": []
+}

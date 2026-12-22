@@ -1,0 +1,118 @@
+{
+  "id": "yokoyama-sangokushi-lu-bu",
+  "slug": "yokoyama-sangokushi-lu-bu",
+  "name": "呂布",
+  "reading": "りょふ",
+  "alternativeNames": ["奉先"],
+  "workId": "yokoyama-sangokushi",
+  "hook": {
+    "text": "一日に千里を走る赤兎馬にまたがり、劉備・関羽・張飛を相手に一歩も引かない。横山光輝『三国志』の呂布の強さは人間離れしている。しかしその名馬こそ、養父を裏切った代価だった。最強の男の弱点は、原典でも漫画でも同じところにある。",
+    "claimIds": [
+      "yokoyama-sangokushi-lu-bu-work-1",
+      "yokoyama-sangokushi-lu-bu-work-2",
+      "yokoyama-sangokushi-lu-bu-myth-tiger",
+      "yokoyama-sangokushi-lu-bu-myth-hare"
+    ]
+  },
+  "description": {
+    "text": "天下を狙う群雄の一人。赤兎馬にまたがり、槍や弓を手に大陸を駆ける。義父の丁原に従っていたが、董卓の配下・李粛にそそのかされて寝返った。",
+    "claimIds": [
+      "yokoyama-sangokushi-lu-bu-work-1",
+      "yokoyama-sangokushi-lu-bu-work-2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "後漢末の武将・呂布本人として登場する。赤兎馬、養父への裏切り、虎牢関での一対三の戦いと、『三国志演義』の見せ場を受け継いでいる。演義の方天画戟に対し、得物は槍や弓とされる。",
+    "claimIds": [
+      "yokoyama-sangokushi-lu-bu-work-1",
+      "yokoyama-sangokushi-lu-bu-work-2",
+      "yokoyama-sangokushi-lu-bu-myth-tiger",
+      "yokoyama-sangokushi-lu-bu-myth-hare",
+      "yokoyama-sangokushi-lu-bu-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "lu-bu",
+      "label": "呂布（虎牢関の戦い）",
+      "inWork": {
+        "text": "虎牢関で玄徳・張飛・関羽を相手取って互角に戦う。",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-2"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』は「人中に呂布あり、馬中に赤兎あり」とたたえ、三人に囲まれても呂布を倒せなかったと語る。",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "lu-bu",
+      "label": "赤兎馬と裏切り",
+      "inWork": {
+        "text": "李粛にそそのかされ、義父の丁原を裏切る。",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、李粛が名馬赤兎と金銀を贈り、呂布は養父の丁原を殺して董卓に降った。",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-myth-hare"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "武勇の頂点と裏切りの始まりがどちらも赤兎馬と結びついているのは、原典から受け継いだ巧みな構図である。作品はその両面を、わかりやすい活劇として描いている。",
+      "claimIds": [
+        "yokoyama-sangokushi-lu-bu-cmp",
+        "yokoyama-sangokushi-lu-bu-work-1",
+        "yokoyama-sangokushi-lu-bu-work-2",
+        "yokoyama-sangokushi-lu-bu-myth-tiger",
+        "yokoyama-sangokushi-lu-bu-myth-hare"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-lu-bu-work-1",
+      "text": "呂布は字を奉先といい、天下を狙う群雄の一人。赤兎馬にまたがり、槍や弓を得物とする。義父の丁原に従っていたが、董卓の配下の李粛にそそのかされ寝返った。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-bu-work-2",
+      "text": "虎牢関の戦いでは玄徳・張飛・関羽を相手取って互角に戦い、許褚と典韋の二人をまとめて子供扱いする。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-bu-myth-tiger",
+      "text": "『三国志演義』第5回は、赤兎馬にまたがる呂布を「人中呂布、馬中赤兔」と称え、張飛・関羽・劉備の三人に囲まれても呂布を倒せなかったと語る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-bu-myth-hare",
+      "text": "『三国志演義』第3回では、董卓の部下李粛が、一日に千里を行く名馬赤兎と金銀を呂布に贈り、呂布は養父丁原を殺して董卓に降った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第3回"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-bu-cmp",
+      "text": "武勇と裏切りの両面を、原典から受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi"],
+  "articleIds": []
+}

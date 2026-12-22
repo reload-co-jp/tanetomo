@@ -1,0 +1,126 @@
+{
+  "id": "fgo-boudica",
+  "slug": "fgo-boudica",
+  "name": "ブーディカ",
+  "reading": "ぶーでぃか",
+  "alternativeNames": ["ライダー", "勝利の女王"],
+  "workId": "fate-grand-order",
+  "hook": {
+    "text": "料理上手で面倒見のいい、みんなのお姉さん。しかしその正体は、夫の死後に国を奪われ、娘たちとともに辱められて、ローマ帝国に反旗を翻した女王である。史書が伝えるのは、娘たちを戦車に乗せて復讐を訴える姿だ。優しい彼女の胸の内には、この過去がある。",
+    "claimIds": [
+      "fgo-boudica-work",
+      "fgo-boudica-work-mother",
+      "fgo-boudica-myth-cause",
+      "fgo-boudica-myth-chariot"
+    ]
+  },
+  "description": {
+    "text": "ライダーのサーヴァント。1世紀のブリタニアで諸王を率いてローマ帝国に反乱を起こし、皇帝ネロの軍に敗れた女王。のちに「勝利の女王」の伝説となった。英霊としては戦いの激しさよりも、故郷を想う慈愛の面が前に出ている。",
+    "claimIds": ["fgo-boudica-work", "fgo-boudica-work-mother"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "イケニ族の女王ブーディカ本人として登場する。夫プラスタグス王の死後に受けた仕打ち、ローマへの反乱、敗北という生涯は、タキトゥスの『年代記』が伝える内容を踏まえている。作品はそこに、ブリテンの後輩の英霊たちをわが子のように慈しむ「母」の顔を加えている。",
+    "claimIds": [
+      "fgo-boudica-work",
+      "fgo-boudica-work-mother",
+      "fgo-boudica-myth-cause",
+      "fgo-boudica-myth-end",
+      "fgo-boudica-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "boudica",
+      "label": "ブーディカのローマへの反乱",
+      "inWork": {
+        "text": "夫の死後、自分と娘たちを辱めたローマ帝国を許さず、諸王を率いて反乱を起こしたが、敗れて命を落とした。",
+        "claimIds": ["fgo-boudica-work"]
+      },
+      "inMyth": {
+        "text": "王プラスタグスの死後、ローマ人は王国を略奪し、ブーディカを鞭打ち、娘たちを辱めた。イケニ族は周辺の部族とともに蜂起したが敗れ、ブーディカは毒を飲んで死んだ。",
+        "claimIds": ["fgo-boudica-myth-cause", "fgo-boudica-myth-end"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "boudica",
+      "label": "戦車",
+      "inWork": {
+        "text": "宝具「約束されざる守護の車輪（チャリオット・オブ・ブディカ）」は、味方を守る戦車である。",
+        "claimIds": ["fgo-boudica-work-np"]
+      },
+      "inMyth": {
+        "text": "最後の戦いを前に、ブーディカは娘たちを前に乗せた戦車で部族の間を回り、失われた自由と辱められた娘たちのために戦うと訴えた。",
+        "claimIds": ["fgo-boudica-myth-chariot"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『年代記』の戦車は、兵を鼓舞して復讐を呼びかける場だった。作品の戦車は、味方を守るための宝具になっている。怒りの女王から守る母へという読みかえが、ここに表れている。",
+      "claimIds": [
+        "fgo-boudica-cmp",
+        "fgo-boudica-myth-chariot",
+        "fgo-boudica-work-np"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-boudica-work",
+      "text": "ブーディカはライダーのサーヴァント。自分と娘たちを辱めたローマ帝国に、諸王を率いて反乱を起こし、皇帝ネロの軍に敗れて落命した。後年「勝利の女王」の伝説となった。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-boudica-work-mother",
+      "text": "英霊としてのブーディカは慈愛の面が前に出ており、ブリテン島にまつわる後世の英霊たちをわが子のように慈しむ。料理や子守が得意とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-boudica-work-np",
+      "text": "宝具「約束されざる守護の車輪（チャリオット・オブ・ブディカ）」は、味方を守る戦車である。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-boudica-myth-cause",
+      "text": "イケニ族の王プラスタグスは皇帝と二人の娘を相続人としたが、死後、王国は略奪され、妻ブーディカは鞭打たれ、娘たちは辱められた。イケニ族はトリノバンテス族などとともに蜂起した。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.31"
+    },
+    {
+      "id": "fgo-boudica-myth-chariot",
+      "text": "ブーディカは娘たちを前に乗せた戦車で部族の間を回り、失われた自由、鞭打たれた身体、辱められた娘たちのための復讐を訴えた。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.35"
+    },
+    {
+      "id": "fgo-boudica-myth-end",
+      "text": "ブリトン人はローマ軍に大敗し、ブーディカは毒を飲んで命を絶った。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.37"
+    },
+    {
+      "id": "fgo-boudica-cmp",
+      "text": "史書の復讐の女王を、作品は味方を守る慈愛の女王へ読みかえている。戦車の役割の違いにそれが表れていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-grand-order", "tacitus-annals"],
+  "articleIds": []
+}

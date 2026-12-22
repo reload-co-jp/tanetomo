@@ -1,0 +1,77 @@
+{
+  "id": "magi-paimon",
+  "slug": "magi-paimon",
+  "name": "パイモン",
+  "reading": "ぱいもん",
+  "alternativeNames": [],
+  "workId": "magi",
+  "hook": {
+    "text": "煌帝国の第一皇女・練白瑛の扇に宿り、風を操る力を貸すジン、パイモン。だが『ゴエティア』のパイモンは、ヒトコブラクダに乗り、にぎやかな楽隊を先触れにして現れる王である。得意分野も風ではなく、学問と芸術だった。",
+    "claimIds": ["magi-paimon-work-1", "magi-paimon-myth-nine"]
+  },
+  "description": {
+    "text": "煌帝国の第一皇女で将軍でもある練白瑛に従うジン。白瑛の扇を通じて、風の力を与える。",
+    "claimIds": ["magi-paimon-work-1"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "『ゴエティア』の第9の霊パイモンから名前を借りている。原典のパイモンは学芸を教え、隠されたことを明かす王で、風を操る力は作品で与えられたもの。",
+    "claimIds": [
+      "magi-paimon-work-1",
+      "magi-paimon-myth-nine",
+      "magi-paimon-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "paimon",
+      "label": "第9の霊パイモン",
+      "inWork": {
+        "text": "練白瑛の扇に宿り、風の力を与える。",
+        "claimIds": ["magi-paimon-work-1"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』のパイモンは冠をかぶり、ヒトコブラクダに乗った人の姿で、前を楽隊が進む。あらゆる学芸と学問を教え、隠されたことを明かす。",
+        "claimIds": ["magi-paimon-myth-nine"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "同じ作品のフォカロルが原典どおり風の力をもつのに対し、パイモンの風は原典に見当たらない。魔術書の霊をそのまま写すのではなく、使い手に合わせて力を割り当てていることがわかる。",
+      "claimIds": [
+        "magi-paimon-cmp",
+        "magi-paimon-work-1",
+        "magi-paimon-myth-nine"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "magi-paimon-work-1",
+      "text": "練白瑛は煌帝国の第一皇女で、西方軍の将軍。迷宮を攻略して得たジン、パイモンは、扇を通じて風の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "magi-paimon-myth-nine",
+      "text": "第9の霊パイモンはルシファーによく従う偉大な王。冠をかぶりヒトコブラクダに乗った人の姿で、前を楽隊が進む。あらゆる学芸と学問を教え、隠されたことを明かす。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第9の霊（Paimon）"
+    },
+    {
+      "id": "magi-paimon-cmp",
+      "text": "パイモンの風の力は、『ゴエティア』の記述とは異なる作品独自の割り当てである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-magi", "goetia"],
+  "articleIds": []
+}

@@ -1,0 +1,104 @@
+{
+  "id": "soten-koro-zhang-fei",
+  "slug": "soten-koro-zhang-fei",
+  "name": "張飛",
+  "reading": "ちょうひ",
+  "alternativeNames": ["益徳"],
+  "workId": "soten-koro",
+  "hook": {
+    "text": "虎髭に蛇矛、大酒飲みで喧嘩っ早い。見た目はおなじみの張飛だが、『蒼天航路』の彼は、三兄弟でいちばんの常識人だ。義兄弟になったいきさつも、桃園の感動的な誓いではなく「なし崩し」。作品はお約束を、くすりと笑える形で裏返している。",
+    "claimIds": [
+      "soten-koro-zhang-fei-work-1",
+      "soten-koro-zhang-fei-myth-oath",
+      "soten-koro-zhang-fei-myth-bridge"
+    ]
+  },
+  "description": {
+    "text": "虎髭を生やし蛇矛を扱う、大酒飲みで侠気あふれる豪傑。関羽が劉備と義兄弟になったため、なりゆきで劉備の義弟となる。二人の突飛な言動に振り回される常識人で、長坂の戦いでは天下無双の武を見せる。",
+    "claimIds": ["soten-koro-zhang-fei-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "蜀の武将・張飛本人として登場する。虎髭の豪傑という姿と長坂での武勇は『三国志演義』でおなじみのもの。字は正史のとおり「益徳」とし、演義の「翼徳」は講談師が広めた誤りとする凝った設定になっている。",
+    "claimIds": [
+      "soten-koro-zhang-fei-work-1",
+      "soten-koro-zhang-fei-myth-oath",
+      "soten-koro-zhang-fei-myth-bridge",
+      "soten-koro-zhang-fei-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "zhang-fei",
+      "label": "張飛（義兄弟の契り）",
+      "inWork": {
+        "text": "先に義兄と仰いでいた関羽が劉備と義兄弟になったため、なし崩しに劉備の義弟になる。",
+        "claimIds": ["soten-koro-zhang-fei-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、張飛の屋敷の裏の桃園で三人が契りを結び、張飛が末弟となった。",
+        "claimIds": ["soten-koro-zhang-fei-myth-oath"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "zhang-fei",
+      "label": "長坂の武勇",
+      "inWork": {
+        "text": "長坂の戦いで天下無双の武を見せる。",
+        "claimIds": ["soten-koro-zhang-fei-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』の張飛は長坂橋の上でただ一騎、大喝して曹操の軍を退かせた。",
+        "claimIds": ["soten-koro-zhang-fei-myth-bridge"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "字をめぐる設定は、正史と演義の食い違いを作中の「うわさ」として取り込んだもの。史実と物語のずれを笑いに変えるところに、この作品らしさが出ている。",
+      "claimIds": [
+        "soten-koro-zhang-fei-cmp",
+        "soten-koro-zhang-fei-work-1",
+        "soten-koro-zhang-fei-myth-oath",
+        "soten-koro-zhang-fei-myth-bridge"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "soten-koro-zhang-fei-work-1",
+      "text": "張飛は虎髭を生やし蛇矛を扱う、大酒飲みで侠気あふれる豪傑。字は「益徳」だが、講談師などの間では「翼徳」が誤って広まっている。なし崩しに劉備の義弟となり、三兄弟の中では常識的な言動をとる。長坂の戦いでは天下無双の武を見せる。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "soten-koro-zhang-fei-myth-oath",
+      "text": "張飛は劉備に声をかけ、関羽とも出会って、張飛の屋敷の裏の桃園で義兄弟の契りを結んだ。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "soten-koro-zhang-fei-myth-bridge",
+      "text": "殿の張飛は長坂橋の上でただ一騎、「我こそは燕人張翼徳なり、死を決して戦う者はおらぬか」と大喝し、曹操の軍を退かせた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41–42回"
+    },
+    {
+      "id": "soten-koro-zhang-fei-cmp",
+      "text": "正史と演義の違いを、作中の誤伝として取り込んでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-soten-koro", "sanguo-yanyi"],
+  "articleIds": []
+}

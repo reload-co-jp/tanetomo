@@ -1,0 +1,77 @@
+{
+  "id": "magi-barbatos",
+  "slug": "magi-barbatos",
+  "name": "バルバトス",
+  "reading": "ばるばとす",
+  "alternativeNames": [],
+  "workId": "magi",
+  "hook": {
+    "text": "帝国最強の戦士、レームのムー・アレキウスの剣に宿るジン、バルバトス。全身魔装をまとえば剣は三叉の槍に変わり、離れた敵に衝撃波を放つ。ところが『ゴエティア』のバルバトスは、鳥や獣の声を聞き分け、仲たがいした人々を和解させる霊だ。",
+    "claimIds": ["magi-barbatos-work-1", "magi-barbatos-myth-eight"]
+  },
+  "description": {
+    "text": "レーム帝国のファナリス兵団の団長ムー・アレキウスに従うジン。剣に宿り、完全な魔装では三叉の槍となって、遠くまで届く衝撃波を放つ。",
+    "claimIds": ["magi-barbatos-work-1"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "『ゴエティア』の第8の霊バルバトスから名前を借りている。動物の声を理解させ、友を和解させるという原典の力は使われておらず、戦う力は作品で与えられたもの。",
+    "claimIds": [
+      "magi-barbatos-work-1",
+      "magi-barbatos-myth-eight",
+      "magi-barbatos-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "barbatos",
+      "label": "第8の霊バルバトス",
+      "inWork": {
+        "text": "ムー・アレキウスの剣に宿り、三叉の槍となって衝撃波を放つ。",
+        "claimIds": ["magi-barbatos-work-1"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』のバルバトスは鳥のさえずり・獣の声・犬の吠える声を理解させる。過去と未来を知り、友や権力者を和解させる。",
+        "claimIds": ["magi-barbatos-myth-eight"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "和解をもたらす霊の名が、帝国最強の戦士の武器についている。力の中身は原典と離れているが、国を守る剣という役どころには、争いを収める霊の名が似合うともいえる。",
+      "claimIds": [
+        "magi-barbatos-cmp",
+        "magi-barbatos-work-1",
+        "magi-barbatos-myth-eight"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "magi-barbatos-work-1",
+      "text": "ムー・アレキウスはレーム帝国の精鋭ファナリス兵団の団長で、帝国最強の戦士とされる。剣に宿るジン、バルバトスは、全身魔装で三叉の槍となり、遠距離の衝撃波を放つ。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "magi-barbatos-myth-eight",
+      "text": "バルバトスは鳥のさえずり・獣の声・犬の吠える声を理解させる。過去と未来を知り、友や権力者を和解させる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第8の霊（Barbatos）"
+    },
+    {
+      "id": "magi-barbatos-cmp",
+      "text": "原典の和解の霊が、作品では戦士の武器の力になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-magi", "goetia"],
+  "articleIds": []
+}

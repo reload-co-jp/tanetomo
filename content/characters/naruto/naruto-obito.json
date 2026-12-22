@@ -1,0 +1,91 @@
+{
+  "id": "naruto-obito",
+  "slug": "naruto-obito",
+  "name": "うちはオビト",
+  "reading": "うちは おびと",
+  "alternativeNames": ["トビ"],
+  "workId": "naruto",
+  "hook": {
+    "text": "仮面の男の願いは、全人類に覚めない夢を見せることだった。大切な人を失い、現実に絶望したうちはオビトが頼った術が「無限月読」。その名は、日本神話で夜の世界を治めるよう命じられた神、月読命と同じである。夜の神の名が、永遠の夢の名になった。",
+    "claimIds": [
+      "naruto-obito-work-1",
+      "naruto-obito-work-2",
+      "naruto-obito-myth-tsuku"
+    ]
+  },
+  "description": {
+    "text": "カカシの親友だったうちは一族の忍。戦いで死んだと思われていたが生き延び、リンの死に絶望して「月の眼計画」を引き継ぐ。仮面で素顔を隠して「トビ」を名乗り、のちにはマダラの名を使って第四次忍界大戦を起こす。",
+    "claimIds": ["naruto-obito-work-1", "naruto-obito-work-2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "オビト自身が神話の人物をモデルにしているのではなく、実現をめざした術に月読命の名が使われている。月読命からは、名前と「夜を治める」という性格が重なる。夢の世界で人々を救おうとする動機は作品独自のもの。",
+    "claimIds": [
+      "naruto-obito-work-1",
+      "naruto-obito-work-2",
+      "naruto-obito-myth-tsuku",
+      "naruto-obito-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "tsukuyomi",
+      "label": "月読命（無限月読）",
+      "inWork": {
+        "text": "すべての人を幻術「無限月読」にかけ、理想の夢の中に閉じ込めようとする。",
+        "claimIds": ["naruto-obito-work-2"]
+      },
+      "inMyth": {
+        "text": "『古事記』では、イザナギが右の目を洗ったときに月読命が生まれ、夜の食国を治めるよう命じられた。",
+        "claimIds": ["naruto-obito-myth-tsuku"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "同じ計画を追うマダラと比べると、オビトの出発点は個人的な喪失にある。夜の神の名をもつ術は、彼にとって支配の道具である以上に、失った人のいる世界への入り口だったと読める。",
+      "claimIds": [
+        "naruto-obito-cmp",
+        "naruto-obito-work-1",
+        "naruto-obito-work-2",
+        "naruto-obito-myth-tsuku"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "naruto-obito-work-1",
+      "text": "うちはオビトはうちは一族の忍でカカシの親友。第三次忍界大戦でカカシをかばって瀕死の重傷を負い、死んだと思われていた。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」と英語版「Obito Uchiha」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "naruto-obito-work-2",
+      "text": "オビトはリンの死で現実に絶望し、全人類を理想の夢に閉じ込める幻術をかけようとする。仮面で正体を隠して「トビ」、のちにマダラを名乗り、十尾の人柱力となって無限月読を実現する「月の眼計画」を語って、第四次忍界大戦を宣言した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」と英語版「Obito Uchiha」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "naruto-obito-myth-tsuku",
+      "text": "イザナギが右の目を洗ったときに月読命が生まれ、イザナギは月読命に夜の食国を治めるよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）"
+    },
+    {
+      "id": "naruto-obito-cmp",
+      "text": "無限月読は、オビトにとって失った世界を取り戻す手段だったと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-naruto", "kojiki"],
+  "articleIds": []
+}

@@ -1,0 +1,104 @@
+{
+  "id": "hozuki-no-reitetsu-momotaro",
+  "slug": "hozuki-no-reitetsu-momotaro",
+  "name": "桃太郎",
+  "reading": "ももたろう",
+  "alternativeNames": [],
+  "workId": "hozuki-no-reitetsu",
+  "hook": {
+    "text": "鬼退治の英雄が、鬼に負けて再就職。日本一有名な昔話の主人公は、あの世で鬼神の鬼灯に勝負を挑み、金棒の一振りであっけなく敗れる。新しい職場は天国の桃源郷で、仕事は桃の手入れ。桃から生まれた男が桃の世話をするという、落ちのきいた転身だ。",
+    "claimIds": ["hozuki-mt-work", "hozuki-mt-work-job", "hozuki-mt-myth"]
+  },
+  "description": {
+    "text": "鬼退治の過去の栄光を背負って地獄に乗り込み、鬼灯に勝負を挑んで惨敗した昔話の英雄。その後は心を入れ替え、天国の桃源郷で桃の手入れをしながら、神獣・白澤のもとで薬づくりを学ぶ。",
+    "claimIds": ["hozuki-mt-work", "hozuki-mt-work-job"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "昔話の桃太郎本人の「その後」として登場する。鬼退治の英雄という肩書きと、犬・猿・雉のお供を連れている点は昔話のとおり。鬼を降参させた昔話に対し、作品では鬼に負け、お供ともども再就職する。",
+    "claimIds": [
+      "hozuki-mt-work",
+      "hozuki-mt-work-job",
+      "hozuki-mt-work-companions",
+      "hozuki-mt-myth",
+      "hozuki-mt-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "momotaro",
+      "label": "桃太郎の鬼退治",
+      "inWork": {
+        "text": "鬼灯に勝負を挑むが、金棒の一振りで惨敗する。",
+        "claimIds": ["hozuki-mt-work"]
+      },
+      "inMyth": {
+        "text": "巖谷小波の『日本昔噺』では、桃太郎は鬼ヶ島へ鬼退治に出かけ、鬼を降参させて宝物を持ち帰る。",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    },
+    {
+      "aspect": "organization",
+      "figureId": "momotaro",
+      "label": "犬・猿・雉のお供",
+      "inWork": {
+        "text": "お供の三匹、犬のシロ、猿の柿助、雉のルリオも弱みを突かれて敗れ、動物をいじめた亡者を罰する不喜処地獄に就職する。",
+        "claimIds": ["hozuki-mt-work-companions"]
+      },
+      "inMyth": {
+        "text": "鬼ヶ島へ向かう途中、黍団子を分け与えて犬・猿・雉を家来にした。",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "昔話で鬼を負かした側と負けた側が、作品ではそっくり入れ替わっている。鬼が地獄のまじめな働き手である世界では、鬼退治の英雄のほうが場違いな挑戦者になってしまう。",
+      "claimIds": ["hozuki-mt-cmp", "hozuki-mt-work", "hozuki-mt-myth"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hozuki-mt-work",
+      "text": "桃太郎は地獄を訪れて鬼灯に勝負を挑むが、金棒の一振りで惨敗する。",
+      "classification": "creative",
+      "sourceIds": ["work-hozuki-no-reitetsu"],
+      "verificationStatus": "partially_verified",
+      "note": "アニメ第1話のあらすじ紹介記事などの記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hozuki-mt-work-job",
+      "text": "敗れた桃太郎は天国の桃源郷で桃の手入れをする仕事に就き、白澤のもとで薬づくりを学ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-hozuki-no-reitetsu"],
+      "verificationStatus": "partially_verified",
+      "note": "アニメ第1話のあらすじ紹介記事などの記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hozuki-mt-work-companions",
+      "text": "お供のシロ、柿助、ルリオも弱みを突かれて敗れ、動物をいじめた亡者を罰する不喜処地獄に就職する。",
+      "classification": "creative",
+      "sourceIds": ["work-hozuki-no-reitetsu"],
+      "verificationStatus": "partially_verified",
+      "note": "アニメ第1話のあらすじ紹介記事などの記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "hozuki-mt-myth",
+      "text": "桃から生まれた桃太郎は、おじいさんとおばあさんに育てられ、黍団子を持って鬼ヶ島へ鬼退治に出かけた。途中で団子を分け与えた犬・猿・雉を家来にし、鬼を降参させて宝物を持ち帰った。",
+      "classification": "fact",
+      "sourceIds": ["iwaya-nihon-mukashibanashi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巖谷小波『日本昔噺』第1編「桃太郎」"
+    },
+    {
+      "id": "hozuki-mt-cmp",
+      "text": "鬼を退治する昔話の構図を裏返し、鬼に敗れた英雄の再出発を笑いにしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-hozuki-no-reitetsu", "iwaya-nihon-mukashibanashi"],
+  "articleIds": []
+}

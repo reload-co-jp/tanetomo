@@ -1,0 +1,132 @@
+{
+  "id": "fgo-watanabe-no-tsuna",
+  "slug": "fgo-watanabe-no-tsuna",
+  "name": "渡辺綱",
+  "reading": "わたなべのつな",
+  "alternativeNames": ["セイバー"],
+  "workId": "fate-grand-order",
+  "hook": {
+    "text": "鬼への憎しみもなければ、哀れみもない。朝に出勤し、鬼がいれば斬り、帰宅する。頼光四天王の渡辺綱は、完璧に仕事をこなす会社員のような鬼殺しとして描かれる。ところが『太平記』の綱は、女に化けて妖怪をおびき出すという、なかなかの策士だ。",
+    "claimIds": ["fgo-tsuna-work-job", "fgo-tsuna-myth-disguise"]
+  },
+  "description": {
+    "text": "セイバーのサーヴァント。源頼光に仕えた頼光四天王の一人で、頼光の信任がもっとも厚い武士。無口で冷静沈着な鬼殺しとして知られ、頼光や坂田金時とは違い、人としての技量だけで鬼を斬る。",
+    "claimIds": ["fgo-tsuna-work", "fgo-tsuna-work-job"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "平安時代の武士・渡辺綱本人として登場する。頼光から預かった名刀で鬼の腕を斬り落とした武勇伝が、武器と能力の中心になっている。『太平記』にも、頼光の太刀を授かった綱が妖怪の腕を斬る話がある。茨木童子に対してだけ心を乱されるという内面は、作品が描き加えたもの。",
+    "claimIds": [
+      "fgo-tsuna-work-sword",
+      "fgo-tsuna-work-arm",
+      "fgo-tsuna-work-ibaraki",
+      "fgo-tsuna-myth-disguise",
+      "fgo-tsuna-myth-arm",
+      "fgo-tsuna-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "watanabe-no-tsuna",
+      "label": "渡辺綱（鬼の腕を斬った太刀）",
+      "inWork": {
+        "text": "頼光から預かった源氏重代の名剣をもつ。以前の名は髭切で、茨木童子の腕を斬ったあとに鬼切と改名された。",
+        "claimIds": ["fgo-tsuna-work-sword"]
+      },
+      "inMyth": {
+        "text": "『太平記』は「鬼切」をもとは源頼光の太刀とし、頼光が妖怪退治に向かう綱に授けたと語る。",
+        "claimIds": ["fgo-tsuna-myth-sword"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "watanabe-no-tsuna",
+      "label": "腕を斬り落とす",
+      "inWork": {
+        "text": "一条戻橋で鬼の腕を斬った逸話が、回避できない斬撃を放つスキルになっている。",
+        "claimIds": ["fgo-tsuna-work-arm"]
+      },
+      "inMyth": {
+        "text": "『太平記』の綱は、大和国宇多郡の森を女の姿で通り、空から髪をつかまれたところを太刀で払って、毛の生えた三本指の腕を斬り落とした。",
+        "claimIds": ["fgo-tsuna-myth-disguise", "fgo-tsuna-myth-arm"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "鬼の腕を斬る話には、場所や相手の異なるいくつかの形がある。作品が使うのは一条戻橋と茨木童子の組み合わせだが、『太平記』では舞台が大和国の森で、腕を取り返しに来るのは頼光の母に化けた牛鬼である。",
+      "claimIds": ["fgo-tsuna-cmp", "fgo-tsuna-work-arm", "fgo-tsuna-myth-arm"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-tsuna-work",
+      "text": "渡辺綱はセイバーのサーヴァント。坂田金時、碓井貞光、卜部季武とともに頼光四天王と称され、頼光の信任がもっとも厚い。無口だが社交性はあり、冷静沈着な鬼殺しとして知られる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tsuna-work-job",
+      "text": "綱にとって鬼は憎むものでも救うものでもなく斬るもので、毎日の仕事のように京を見回って鬼を斬る。頼光や金時と違い、人としての技量のみで鬼を殺す。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tsuna-work-sword",
+      "text": "綱の剣は頼光から預かった源氏重代の名剣で、以前の名は髭切。茨木童子の腕を斬ったあと鬼切と改名された。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tsuna-work-arm",
+      "text": "一条戻橋で鬼の腕を斬った逸話が、攻撃の起こりを見えなくし、あらゆる回避を不可能にするスキルになっている。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tsuna-work-ibaraki",
+      "text": "金色の髪をもつ鬼（茨木童子）だけが例外で、綱の感情をかき乱す。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fgo-tsuna-myth-sword",
+      "text": "鬼切はもと源頼光の太刀で、大和国宇多郡の森の妖怪を討たせるため、頼光が郎等の渡辺綱に授けたと語られる。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第三十二「直冬上洛事付鬼丸鬼切事」"
+    },
+    {
+      "id": "fgo-tsuna-myth-disguise",
+      "text": "妖怪が姿を見せないため、綱は髪を乱してかつらをかけ、お歯黒と太い眉をつけ、薄衣をかぶって女の姿になり、明け方の森を通った。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第三十二「直冬上洛事付鬼丸鬼切事」"
+    },
+    {
+      "id": "fgo-tsuna-myth-arm",
+      "text": "空から髪をつかまれた綱は太刀で払い、毛の生えた三本指の腕を斬り落とした。のちに牛鬼が頼光の母の姿で現れ、腕を取り返そうとした。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第三十二「直冬上洛事付鬼丸鬼切事」"
+    },
+    {
+      "id": "fgo-tsuna-cmp",
+      "text": "作品は一条戻橋・茨木童子の形の逸話を採っており、『太平記』の宇多郡の森・牛鬼の話とは舞台と相手が異なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-fate-grand-order", "taiheiki"],
+  "articleIds": []
+}

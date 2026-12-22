@@ -1,0 +1,125 @@
+{
+  "id": "danmachi-ishtar",
+  "slug": "danmachi-ishtar",
+  "name": "イシュタル",
+  "reading": "いしゅたる",
+  "alternativeNames": [],
+  "workId": "danmachi",
+  "hook": {
+    "text": "「もうひとりの美の女神」。歓楽街を支配するイシュタルは、ライバルのフレイヤへの対抗心から破滅へ突き進む。思いどおりにならないと災いを招くところは、いかにもイシュタルだ。『ギルガメシュ叙事詩』の彼女は、求婚を断られた怒りで、天の牡牛を地上に送り込んだ。",
+    "claimIds": [
+      "danmachi-ishtar-work-1",
+      "danmachi-ishtar-work-2",
+      "danmachi-ishtar-myth-proposal",
+      "danmachi-ishtar-myth-bull"
+    ]
+  },
+  "description": {
+    "text": "【イシュタル・ファミリア】の主神で、迷宮都市の歓楽街を支配する美の女神。フレイヤと並び立つとまで言われる。春姫を犠牲にする儀式を企てるが、フレイヤの怒りを買い、ファミリアごと滅ぼされる。",
+    "claimIds": ["danmachi-ishtar-work-1", "danmachi-ishtar-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "メソポタミア神話の愛と戦いの女神イシュタル本人として登場する。愛をつかさどる魅力と、欲望のために災いを呼ぶ激しさは原典と重なる。北欧の女神フレイヤと張り合う構図は、各地の神々が集まる作品ならではのもの。",
+    "claimIds": [
+      "danmachi-ishtar-work-1",
+      "danmachi-ishtar-work-2",
+      "danmachi-ishtar-myth-proposal",
+      "danmachi-ishtar-myth-bull",
+      "danmachi-ishtar-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "ishtar",
+      "label": "愛と戦いの女神イシュタル",
+      "inWork": {
+        "text": "彼女の欲望が都市に波乱を運び、やがて自分のファミリアを滅ぼす。",
+        "claimIds": ["danmachi-ishtar-work-1", "danmachi-ishtar-work-2"]
+      },
+      "inMyth": {
+        "text": "『ギルガメシュ叙事詩』のイシュタルは求婚を拒まれると、父アヌに天の牡牛を造らせた。牡牛はギルガメシュとエンキドゥに殺された。",
+        "claimIds": [
+          "danmachi-ishtar-myth-proposal",
+          "danmachi-ishtar-myth-bull"
+        ]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "ishtar",
+      "label": "愛した者たちの末路",
+      "inWork": {
+        "text": "フレイヤと並び立つ「もうひとりの美の女神」とされる。",
+        "claimIds": ["danmachi-ishtar-work-1"]
+      },
+      "inMyth": {
+        "text": "叙事詩のイシュタルは、ギルガメシュに黄金の戦車を約束して求婚した。ギルガメシュは、彼女が愛した者たちの末路を挙げて拒んだ。",
+        "claimIds": ["danmachi-ishtar-myth-proposal"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "叙事詩でイシュタルの愛を受けた者は、次々に不幸な目にあう。作品でも、彼女のもとに置かれた春姫は犠牲にされかける。美しさと危うさが一体となった女神という性格が受け継がれている。",
+      "claimIds": [
+        "danmachi-ishtar-cmp",
+        "danmachi-ishtar-work-1",
+        "danmachi-ishtar-work-2",
+        "danmachi-ishtar-myth-proposal",
+        "danmachi-ishtar-myth-bull"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "danmachi-ishtar-work-1",
+      "text": "イシュタルは【イシュタル・ファミリア】の主神。美の化身フレイヤと並び立つとまで言われる「もうひとりの美の女神」で、彼女の欲望が都市に波乱を運ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "danmachi-ishtar-work-2",
+      "text": "イシュタルが支配する歓楽街では、春姫を犠牲にする殺生石の儀式が行われようとする。ベルに手を出したことでフレイヤの怒りを買い、攻め込まれてイシュタル・ファミリアは壊滅し、イシュタルは天界に送還される。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "danmachi-ishtar-myth-proposal",
+      "text": "イシュタルはギルガメシュに求婚し、黄金の戦車を約束した。ギルガメシュは、イシュタルが愛した者たち（タンムズ、鳥、獅子、馬、羊飼いなど）の末路を挙げて拒んだ。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "danmachi-ishtar-myth-bull",
+      "text": "イシュタルは父アヌに天の牡牛を造らせた。ギルガメシュとエンキドゥは牡牛を殺し、その心臓を太陽神に捧げた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "danmachi-ishtar-cmp",
+      "text": "美しさと危うさが一体となった女神の性格を受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-danmachi", "gilgamesh-epic"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://danmachi.com/danmachi2/character/",
+    "imageUrl": "https://danmachi.com/danmachi2/character/images/ishutal_tachi.png",
+    "label": "TVアニメ「ダンまちⅡ」公式サイト キャラクター",
+    "copyright": "© 大森藤ノ・SBクリエイティブ/ダンまち2製作委員会"
+  },
+  "imageId": "official-character-danmachi-ishtar"
+}

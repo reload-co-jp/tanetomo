@@ -447,5 +447,16 @@
     "urlLabel": "Wikipedia 英語版",
     "notes": "1939年の映画で、グリンダが原作の「北の良い魔女」とひとつの役にまとめられ、「北の良い魔女」とされたことの確認に使用。",
     "reliability": "general"
+  },
+  {
+    "id": "britannica-1911-marie-antoinette",
+    "title": "Marie Antoinette（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Marie Antoinette, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典編集部",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marie_Antoinette",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "マリー・アントワネットの裁判と処刑の経緯の確認に使用。20世紀初めの事典であり、人物の評価は当時の見方にもとづく。"
   }
 ]

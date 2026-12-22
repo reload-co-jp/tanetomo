@@ -1,0 +1,122 @@
+{
+  "id": "undead-girl-victor",
+  "slug": "undead-girl-victor",
+  "name": "ヴィクター",
+  "reading": "ゔぃくたー",
+  "alternativeNames": ["人造人間"],
+  "workId": "undead-girl-murder-farce",
+  "hook": {
+    "text": "人造人間につけられた名前は、ヴィクター。原作を知る人ほど驚く名づけだ。メアリー・シェリーの小説で、ヴィクターとは怪物をつくった博士のほうの名前。名前のなかった怪物が、ここでは創造主の名を受け継いでいる。",
+    "claimIds": [
+      "undead-girl-victor-work-1",
+      "undead-girl-victor-work-2",
+      "undead-girl-victor-myth-birth",
+      "undead-girl-victor-myth-learn"
+    ]
+  },
+  "description": {
+    "text": "フランケンシュタイン博士の手記をもとに、ボリス博士らがつくった人造人間。優れた体の部位をつなぎ合わせて生まれ、痛みを感じない。幼児並みの知能からまたたく間に成長し、自分の存在の意味に悩む。",
+    "claimIds": ["undead-girl-victor-work-1", "undead-girl-victor-work-2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "『フランケンシュタイン』の怪物をモデルにしている。博士の手記からつくられたという設定で原作とつながり、短い間に知性を育てる点も原作の怪物と重なる。名前には、怪物ではなく創造主ヴィクターの名が使われている。",
+    "claimIds": [
+      "undead-girl-victor-work-1",
+      "undead-girl-victor-work-2",
+      "undead-girl-victor-myth-birth",
+      "undead-girl-victor-myth-learn",
+      "undead-girl-victor-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "frankensteins-creature",
+      "label": "フランケンシュタインの怪物",
+      "inWork": {
+        "text": "博士の手記をもとに、人体の部位をつなぎ合わせてつくられた。",
+        "claimIds": ["undead-girl-victor-work-1"]
+      },
+      "inMyth": {
+        "text": "原作では、11月のわびしい夜、ヴィクターが横たわる生命のない物体に命を吹き込むと、その生き物の鈍い黄色の目が開いた。",
+        "claimIds": ["undead-girl-victor-myth-birth"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "frankensteins-creature",
+      "label": "急速に育つ知性",
+      "inWork": {
+        "text": "生まれたときは幼児並みの知能だったが、わずかな時間で知性を成長させ、自分の存在意義に悩む。",
+        "claimIds": ["undead-girl-victor-work-2"]
+      },
+      "inMyth": {
+        "text": "原作の怪物は、小屋の壁の隙間から一家の暮らしを見守って言葉を覚え、のちには文字を学んで書物を読むまでになった。",
+        "claimIds": ["undead-girl-victor-myth-learn"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "映画の影響で、怪物は言葉を話さない大男と思われがちだ。作品は、学び、考え、悩む怪物という原作の姿に立ち返っている。創造主の名をもつことで、つくった者とつくられた者の境目もあいまいになる。",
+      "claimIds": [
+        "undead-girl-victor-cmp",
+        "undead-girl-victor-work-1",
+        "undead-girl-victor-work-2",
+        "undead-girl-victor-myth-birth",
+        "undead-girl-victor-myth-learn"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "undead-girl-victor-work-1",
+      "text": "ヴィクターはボリス博士たちの手で生み出された人造人間。フランケンシュタイン博士の手記をもとに、優れた部位をつなぎ合わせてつくられ、痛みを感じない。",
+      "classification": "creative",
+      "sourceIds": ["work-undead-girl-murder-farce"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「アンデッドガール・マーダーファルス」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "undead-girl-victor-work-2",
+      "text": "誕生時は幼児並みの知能しかなかったが、わずかな時間で急激に知性を成長させる。自分が処分される可能性を知り、存在意義に思い悩んで暴走する。",
+      "classification": "creative",
+      "sourceIds": ["work-undead-girl-murder-farce"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「アンデッドガール・マーダーファルス」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "undead-girl-victor-myth-birth",
+      "text": "11月のわびしい夜、ヴィクターは生命の器具を身のまわりに集め、足もとに横たわる生命のない物体に存在の火花を吹き込もうとした。やがて、その生き物の鈍い黄色の目が開いた。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第5章"
+    },
+    {
+      "id": "undead-girl-victor-myth-learn",
+      "text": "怪物は、隠れ住んだ小屋の壁の隙間からド・ラセー一家の暮らしを見守り、彼らの会話を聞いて言葉を覚え、のちには文字を学んで書物を読むまでになった。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第12–13章"
+    },
+    {
+      "id": "undead-girl-victor-cmp",
+      "text": "学び悩む怪物という、原作に近い姿を描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-undead-girl-murder-farce", "shelley-frankenstein"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://undeadgirl.jp/",
+    "imageUrl": "https://undeadgirl.jp/assets/img/top/character/chara12.png",
+    "label": "TVアニメ『アンデッドガール・マーダーファルス』公式サイト キャラクター",
+    "copyright": "©青崎有吾・講談社／鳥籠使い一行"
+  },
+  "imageId": "official-character-undead-girl-victor"
+}

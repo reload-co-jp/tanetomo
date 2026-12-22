@@ -1,0 +1,122 @@
+{
+  "id": "undead-girl-phantom",
+  "slug": "undead-girl-phantom",
+  "name": "ファントム",
+  "reading": "ふぁんとむ",
+  "alternativeNames": ["エリック", "オペラ座の怪人"],
+  "workId": "undead-girl-murder-farce",
+  "hook": {
+    "text": "オペラ座の怪人、怪盗に「盗まれる」。歌姫の宝石を奪ったルパンを追ったファントムは、敗れたうえに、その太陽のような魅力にひかれて部下になってしまう。ルルーの小説では孤独のうちに死んだ怪人に、作品は地下から出ていく道を用意した。",
+    "claimIds": [
+      "undead-girl-phantom-work-1",
+      "undead-girl-phantom-work-2",
+      "undead-girl-phantom-myth-mask",
+      "undead-girl-phantom-myth-end"
+    ]
+  },
+  "description": {
+    "text": "「オペラ座の怪人」と呼ばれるペルシャ出身の男。本名はエリックだが、そう呼ばれるのを嫌う。迫害を受けて20年間オペラ座で暮らしていたが、ルパンに敗れてその部下となった。",
+    "claimIds": ["undead-girl-phantom-work-1", "undead-girl-phantom-work-2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ガストン・ルルーの小説『オペラ座の怪人』の怪人エリック本人として登場する。本名、傷ついた顔、オペラ座に隠れ住む暮らしは原作を踏まえている。ルパンの部下になるという「その後」は作品独自のもの。",
+    "claimIds": [
+      "undead-girl-phantom-work-1",
+      "undead-girl-phantom-work-2",
+      "undead-girl-phantom-myth-mask",
+      "undead-girl-phantom-myth-end",
+      "undead-girl-phantom-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "erik",
+      "label": "『オペラ座の怪人』のエリック",
+      "inWork": {
+        "text": "本名はエリックだが、本名で呼ばれることを嫌がる。",
+        "claimIds": ["undead-girl-phantom-work-1"]
+      },
+      "inMyth": {
+        "text": "原作の怪人は、名前も国ももたず、エリックという名は偶然つけたものだと語った。",
+        "claimIds": ["undead-girl-phantom-myth-mask"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "erik",
+      "label": "オペラ座からの旅立ち",
+      "inWork": {
+        "text": "ルパンに敗れて「盗まれ」、その部下となってオペラ座を離れる。",
+        "claimIds": ["undead-girl-phantom-work-2"]
+      },
+      "inMyth": {
+        "text": "原作のエリックはクリスティーヌを解放し、3週間後に新聞に「エリック死す」という広告が載った。",
+        "claimIds": ["undead-girl-phantom-myth-end"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の怪人は、愛した人を自由にして死ぬ。作品では、怪人のほうが地下から連れ出されて自由になる。同じフランス生まれの大衆小説の人気者どうしを組ませた、遊び心のある続編といえる。",
+      "claimIds": [
+        "undead-girl-phantom-cmp",
+        "undead-girl-phantom-work-1",
+        "undead-girl-phantom-work-2",
+        "undead-girl-phantom-myth-mask",
+        "undead-girl-phantom-myth-end"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "undead-girl-phantom-work-1",
+      "text": "ファントムの本名はエリックで、本人は本名で呼ばれることを嫌がる。ペルシャ出身の36歳。生まれついての白髪とただれた右顔面のせいで迫害され、20年間オペラ座で生活していた。",
+      "classification": "creative",
+      "sourceIds": ["work-undead-girl-murder-farce"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「アンデッドガール・マーダーファルス」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "undead-girl-phantom-work-2",
+      "text": "歌姫からルビーを奪ったルパンを追跡するも敗北して「盗まれ」、彼の太陽のような魅力にひかれて部下となった。",
+      "classification": "creative",
+      "sourceIds": ["work-undead-girl-murder-farce"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「アンデッドガール・マーダーファルス」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "undead-girl-phantom-myth-mask",
+      "text": "仮面の男はクリスティーヌを連れてオペラ座の地下の湖を小舟で渡り、自分の住まいに招いた。男は、名前も国ももたず、エリックという名は偶然つけたものだと語った。クリスティーヌは衝動を抑えきれず男の仮面をはぎ取り、その顔を見て恐怖した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第12章「アポロンの竪琴」"
+    },
+    {
+      "id": "undead-girl-phantom-myth-end",
+      "text": "エリックは、額に口づけをしてくれたクリスティーヌをラウルとともに解放した。3週間後、新聞に「エリック死す」という広告が載った。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第26章「怪人の恋の終わり」"
+    },
+    {
+      "id": "undead-girl-phantom-cmp",
+      "text": "孤独に死ぬ原作の怪人に、仲間のいる別の道を与えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-undead-girl-murder-farce", "leroux-phantom-of-the-opera"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://undeadgirl.jp/",
+    "imageUrl": "https://undeadgirl.jp/assets/img/top/character/chara8.png",
+    "label": "TVアニメ『アンデッドガール・マーダーファルス』公式サイト キャラクター",
+    "copyright": "©青崎有吾・講談社／鳥籠使い一行"
+  },
+  "imageId": "official-character-undead-girl-phantom"
+}

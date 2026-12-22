@@ -1,0 +1,94 @@
+{
+  "id": "yokoyama-sangokushi-zhao-yun",
+  "slug": "yokoyama-sangokushi-zhao-yun",
+  "name": "趙雲",
+  "reading": "ちょううん",
+  "alternativeNames": ["子龍"],
+  "workId": "yokoyama-sangokushi",
+  "hook": {
+    "text": "仕えるべき主君を探して、諸国をめぐった男。袁紹にも公孫瓚にも満足できず、ようやく出会ったのが劉備だった。横山光輝『三国志』の趙雲は清廉潔白な偉丈夫。その忠義の深さは、赤子を抱いて敵陣を突破した『三国志演義』の長坂の戦いで語り草になっている。",
+    "claimIds": [
+      "yokoyama-sangokushi-zhao-yun-work-1",
+      "yokoyama-sangokushi-zhao-yun-work-2",
+      "yokoyama-sangokushi-zhao-yun-myth-ride"
+    ]
+  },
+  "description": {
+    "text": "蜀の宿将で、五虎大将軍の一人。細い目が特徴の偉丈夫で、清廉潔白な性格。袁紹、公孫瓚に仕えるが器ではないと見きわめ、やがて玄徳と主従になる。",
+    "claimIds": [
+      "yokoyama-sangokushi-zhao-yun-work-1",
+      "yokoyama-sangokushi-zhao-yun-work-2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "蜀の武将・趙雲本人として登場する。長坂の戦いで劉備の子・阿斗を救う活躍は『三国志演義』の名場面を受け継いでいる。清廉な人柄と主君選びの遍歴が、忠義の人という印象を強めている。",
+    "claimIds": [
+      "yokoyama-sangokushi-zhao-yun-work-1",
+      "yokoyama-sangokushi-zhao-yun-work-2",
+      "yokoyama-sangokushi-zhao-yun-myth-ride",
+      "yokoyama-sangokushi-zhao-yun-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "zhao-yun",
+      "label": "趙雲（阿斗を救う）",
+      "inWork": {
+        "text": "長坂の戦いで阿斗を保護し、張飛の守る橋へたどり着く。",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-work-2"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』の趙雲は敵中を駆け回り、糜夫人から託された阿斗を鎧の胸元に抱いて突破した。",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-myth-ride"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "何人もの主君を見限った末に劉備を選ぶという流れがあるため、長坂での命がけの救出は「この主君のためなら」という選択の結果として読める。",
+      "claimIds": [
+        "yokoyama-sangokushi-zhao-yun-cmp",
+        "yokoyama-sangokushi-zhao-yun-work-1",
+        "yokoyama-sangokushi-zhao-yun-work-2",
+        "yokoyama-sangokushi-zhao-yun-myth-ride"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-zhao-yun-work-1",
+      "text": "趙雲は蜀の宿将で五虎大将軍の一人。細い目が特徴の偉丈夫で、清廉潔白な性格。袁紹、公孫瓚と仕えたのち、玄徳と主従の関係を結ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述および長坂橋の場面を紹介する記事で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-zhao-yun-work-2",
+      "text": "長坂の戦いで阿斗を保護し、張飛が殿を務める長坂橋へ駆け込む。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述および長坂橋の場面を紹介する記事で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-zhao-yun-myth-ride",
+      "text": "長坂の戦いで、趙雲は劉備の夫人と幼い阿斗を探して敵中を駆け回り、糜夫人から阿斗を託されると、阿斗を鎧の胸元に抱いて敵陣を突破した。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41〜42回"
+    },
+    {
+      "id": "yokoyama-sangokushi-zhao-yun-cmp",
+      "text": "主君選びの遍歴が、長坂での忠義に説得力を与えていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi"],
+  "articleIds": []
+}

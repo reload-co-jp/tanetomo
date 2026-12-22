@@ -1,0 +1,69 @@
+{
+  "id": "magi-baal",
+  "slug": "magi-baal",
+  "name": "バアル",
+  "reading": "ばある",
+  "alternativeNames": [],
+  "workId": "magi",
+  "hook": {
+    "text": "シンドバッドが14歳で攻略した、最初の迷宮。そこに待っていたジンの名がバアルである。魔術書『ゴエティア』でも、72の霊の筆頭に挙がるのはバエル。「第1」という番号が、作品と魔術書でぴたりと重なっている。",
+    "claimIds": ["magi-baal-work-1", "magi-baal-myth-one"]
+  },
+  "description": {
+    "text": "シンドバッドが14歳のときに攻略した第1迷宮のジン。のちに七体のジンを従える彼の、最初のジンとなった。",
+    "claimIds": ["magi-baal-work-1"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "『ゴエティア』の第1の霊バエルから、名前と「第1」という順番を借りている。猫やヒキガエルの姿、人を透明にする力といった原典の特徴は、作品の紹介では触れられていない。",
+    "claimIds": ["magi-baal-work-1", "magi-baal-myth-one", "magi-baal-cmp"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "bael",
+      "label": "第1の霊バエル",
+      "inWork": {
+        "text": "第1迷宮「バアル」のジン。",
+        "claimIds": ["magi-baal-work-1"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』の第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+        "claimIds": ["magi-baal-myth-one"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "魔術書で最初に名が挙がる王を、作品は「最初の迷宮」に置いた。名前だけでなく順番まで原典に合わせることで、迷宮とジンの世界に魔術書の目録のような秩序が生まれている。",
+      "claimIds": ["magi-baal-cmp", "magi-baal-work-1", "magi-baal-myth-one"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "magi-baal-work-1",
+      "text": "第1迷宮「バアル」は、シンドバッドが14歳のときに攻略した最初の迷宮。シンドバッドはその後さらに迷宮を攻略し、七体のジンを従えるようになった。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「マギ (漫画)」の記述と英語版の登場人物一覧の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "magi-baal-myth-one",
+      "text": "第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "magi-baal-cmp",
+      "text": "魔術書での順番と、作品の迷宮の番号がそろっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-magi", "goetia"],
+  "articleIds": []
+}

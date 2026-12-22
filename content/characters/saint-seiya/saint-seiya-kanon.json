@@ -1,0 +1,130 @@
+{
+  "id": "saint-seiya-kanon",
+  "slug": "saint-seiya-kanon",
+  "name": "カノン",
+  "reading": "かのん",
+  "alternativeNames": ["海龍のカノン", "双子座のカノン"],
+  "workId": "saint-seiya",
+  "hook": {
+    "text": "神をだました男。サガの双子の弟カノンは、封印された海神ポセイドンを目覚めさせ、その名を利用して世界を手に入れようとした。双子座の神話では、残された兄弟が命を分け合う。カノンもやがて、亡き兄に代わって双子座の聖闘士となる。",
+    "claimIds": [
+      "saint-seiya-kanon-work-1",
+      "saint-seiya-kanon-work-2",
+      "saint-seiya-kanon-work-3",
+      "saint-seiya-kanon-myth-twins",
+      "saint-seiya-kanon-myth-attica"
+    ]
+  },
+  "description": {
+    "text": "サガの双子の弟。兄に悪事をそそのかして岩牢に閉じ込められ、そこでポセイドンの封印を解く。海龍（シードラゴン）を名乗って海闘士を指揮するが、のちに改心し、サガ亡き後の双子座の聖闘士として戦う。",
+    "claimIds": [
+      "saint-seiya-kanon-work-1",
+      "saint-seiya-kanon-work-2",
+      "saint-seiya-kanon-work-3"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "双子座の設定を通じて、双子の兄弟カストルとポリュデウケスの神話とつながっている。片方が死んだあともう片方がその役目を継ぐ流れは、神話の双子の絆を思わせる。ポセイドンを利用する筋は作品独自のもの。",
+    "claimIds": [
+      "saint-seiya-kanon-work-1",
+      "saint-seiya-kanon-work-2",
+      "saint-seiya-kanon-work-3",
+      "saint-seiya-kanon-myth-twins",
+      "saint-seiya-kanon-myth-attica",
+      "saint-seiya-kanon-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "setting",
+      "figureId": "polydeuces",
+      "label": "双子座の兄弟（カストルとポリュデウケス）",
+      "inWork": {
+        "text": "サガの双子の弟で、サガ亡き後の双子座の聖闘士として戦う。",
+        "claimIds": ["saint-seiya-kanon-work-1", "saint-seiya-kanon-work-3"]
+      },
+      "inMyth": {
+        "text": "カストルが殺されると、ポリュデウケスは自分だけが不死を受けることを拒み、二人は一日おきに神々のもとと人間のもとで過ごすことになった。",
+        "claimIds": ["saint-seiya-kanon-myth-twins"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "poseidon",
+      "label": "海神の代行者",
+      "inWork": {
+        "text": "アテナの壺に封印されていたポセイドンを目覚めさせ、その代行者として海闘士を指揮する。",
+        "claimIds": ["saint-seiya-kanon-work-2"]
+      },
+      "inMyth": {
+        "text": "ポセイドンはアッティカの地をめぐってアテナと争い、敗れると怒って平野を水浸しにした。",
+        "claimIds": ["saint-seiya-kanon-myth-attica"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話でもポセイドンとアテナは土地をめぐって争っている。作品は、その古い対立の火種に人間が油を注いだという形にした。神々の争いの裏に人間の野心を置いた点がおもしろい。",
+      "claimIds": [
+        "saint-seiya-kanon-cmp",
+        "saint-seiya-kanon-work-1",
+        "saint-seiya-kanon-work-2",
+        "saint-seiya-kanon-work-3",
+        "saint-seiya-kanon-myth-twins",
+        "saint-seiya-kanon-myth-attica"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "saint-seiya-kanon-work-1",
+      "text": "カノンは双子座の黄金聖闘士サガの双子の弟で、容姿は兄と瓜二つ。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-kanon-work-2",
+      "text": "アテナと教皇の暗殺をサガにそそのかして怒りを買い、スニオン岬の岩牢に幽閉される。そこでアテナの壺に封印されていたポセイドンを目覚めさせ、海龍と偽って海闘士たちを指揮し、地上と海の支配を企てる。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-kanon-work-3",
+      "text": "カノンはアテナの愛に触れて改心し、冥界編ではサガ亡き後の双子座の聖闘士として戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "saint-seiya-kanon-myth-twins",
+      "text": "カストルはイダスに殺された。ポリュデウケスは兄弟が死んでいるのに不死を受けることを拒み、ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "saint-seiya-kanon-myth-attica",
+      "text": "ポセイドンはアッティカの地をめぐってアテナと争い、国はアテナのものとされた。怒ったポセイドンはトリアシオンの平野を水浸しにした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.14.1"
+    },
+    {
+      "id": "saint-seiya-kanon-cmp",
+      "text": "神話にあるアテナとポセイドンの対立を、人間の野心が利用する物語にしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-saint-seiya", "apollodorus-library"],
+  "articleIds": []
+}

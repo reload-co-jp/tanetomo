@@ -1,0 +1,91 @@
+{
+  "id": "yokoyama-sangokushi-cao-cao",
+  "slug": "yokoyama-sangokushi-cao-cao",
+  "name": "曹操",
+  "reading": "そうそう",
+  "alternativeNames": ["孟徳"],
+  "workId": "yokoyama-sangokushi",
+  "hook": {
+    "text": "「乱世の奸雄」。横山光輝『三国志』の曹操は、劉備の前に立ちはだかる最大のライバルだ。目的のためなら手段を選ばず、恩人さえ手にかける。だが『三国志演義』によれば、若き日の曹操はこの「奸雄」という人物評を聞いて、怒るどころか大いに喜んだという。",
+    "claimIds": [
+      "yokoyama-sangokushi-cao-cao-work-1",
+      "yokoyama-sangokushi-cao-cao-myth-kan",
+      "yokoyama-sangokushi-cao-cao-myth-talent"
+    ]
+  },
+  "description": {
+    "text": "乱世の奸雄と評され、玄徳（劉備）を最も敵視する最大のライバル。若くして出世と戦功を重ねたエリートで、非情に徹する合理的な野心家として描かれる。",
+    "claimIds": ["yokoyama-sangokushi-cao-cao-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "魏の礎を築いた曹操本人として登場する。「奸雄」という評価や、目的のために非情になれる人物像は『三国志演義』の流れをくむ。遅咲きの劉備と早熟の曹操という対比が、作品の軸の一つになっている。",
+    "claimIds": [
+      "yokoyama-sangokushi-cao-cao-work-1",
+      "yokoyama-sangokushi-cao-cao-myth-kan",
+      "yokoyama-sangokushi-cao-cao-myth-talent",
+      "yokoyama-sangokushi-cao-cao-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "cao-cao",
+      "label": "曹操（乱世の奸雄）",
+      "inWork": {
+        "text": "乱世の奸雄と評され、玄徳の最大のライバルとなる。",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-work-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』では、許劭が若き曹操を「治世の能臣、乱世の奸雄」と評し、曹操はこれを聞いて大いに喜んだ。",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-myth-kan"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "正史は、才能だけを基準に人材を求めた為政者としての曹操も伝えている。作品は劉備を中心にすえるため敵役の色が濃いが、敗北を力に変えて強くなる英傑としての大きさも描いている。",
+      "claimIds": [
+        "yokoyama-sangokushi-cao-cao-cmp",
+        "yokoyama-sangokushi-cao-cao-work-1",
+        "yokoyama-sangokushi-cao-cao-myth-kan",
+        "yokoyama-sangokushi-cao-cao-myth-talent"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-cao-cao-work-1",
+      "text": "曹操は字を孟徳といい、乱世の奸雄と評される。玄徳を最も敵視する最大のライバルで、若いころから出世と戦功を重ねたエリート。目的のためなら手段を選ばず、恩人の呂伯奢とその家族を手にかける。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-cao-cao-myth-kan",
+      "text": "『三国志演義』第1回では、汝南の許劭が若き曹操を「子は治世の能臣、乱世の奸雄なり」と評し、曹操はこれを聞いて大いに喜んだ。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "yokoyama-sangokushi-cao-cao-myth-talent",
+      "text": "正史『三国志』武帝紀によれば、曹操は建安15年（210年）の令で「唯だ才のみ是れ挙げよ、吾れ得て之を用いん」と述べ、才能ある者の推挙を求めた。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』魏書 武帝紀（建安15年）"
+    },
+    {
+      "id": "yokoyama-sangokushi-cao-cao-cmp",
+      "text": "劉備の敵役としての面と、英傑としての大きさがあわせて描かれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-yokoyama-sangokushi", "sanguo-yanyi", "sanguozhi"],
+  "articleIds": []
+}

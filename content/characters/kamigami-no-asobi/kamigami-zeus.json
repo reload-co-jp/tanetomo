@@ -1,0 +1,95 @@
+{
+  "id": "kamigami-zeus",
+  "slug": "kamigami-zeus",
+  "name": "ゼウス",
+  "reading": "ぜうす",
+  "alternativeNames": [],
+  "workId": "kamigami-no-asobi",
+  "hook": {
+    "text": "神々の王が、学校をつくった。生徒は神々、学ぶ科目は「人間」と「愛」。卒業できなければ全員閉じ込めという、なかなか横暴な校長である。もっとも原典のゼウスも、ティタンとの戦争に勝って世界の支配権を手にした、力ずくの王だった。",
+    "claimIds": [
+      "kamigami-zeus-work-1",
+      "kamigami-zeus-myth-lot",
+      "kamigami-zeus-myth-father"
+    ]
+  },
+  "description": {
+    "text": "人間と神のつながりが弱まったことを案じ、「箱庭」と呼ばれる学園をつくった神。各地の神話の神々と人間の少女・草薙結衣を集め、神々に人間や愛を学ばせようとする。",
+    "claimIds": ["kamigami-zeus-work-1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話の主神ゼウス本人として登場する。神々に命令できる王という立場は原典を踏まえている。日本や北欧、エジプトの神々まで生徒として集める学園の設立者という役どころは作品独自のもの。",
+    "claimIds": [
+      "kamigami-zeus-work-1",
+      "kamigami-zeus-myth-lot",
+      "kamigami-zeus-myth-father",
+      "kamigami-zeus-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "zeus",
+      "label": "神々の王ゼウス",
+      "inWork": {
+        "text": "神々の力を封じて学園に集め、期限までに人間を理解できなければ全員を閉じ込めると言い渡す。",
+        "claimIds": ["kamigami-zeus-work-1"]
+      },
+      "inMyth": {
+        "text": "ティタンに勝ったのち、神々はくじを引き、ゼウスは天空、ポセイドンは海、ハデスは冥界の支配を割り当てられた。",
+        "claimIds": ["kamigami-zeus-myth-lot"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のゼウスの権威はギリシャの神々の内側のものだが、作品では神話の垣根を越えて働く。「神々と人間の父」と呼ばれた神が、教育者として神々に人間を学ばせる設定に、その呼び名の響きが重なる。",
+      "claimIds": [
+        "kamigami-zeus-cmp",
+        "kamigami-zeus-work-1",
+        "kamigami-zeus-myth-lot",
+        "kamigami-zeus-myth-father"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "kamigami-zeus-work-1",
+      "text": "ゼウスら神々の代表は、神と人間のつながりを認識してもらうべく「箱庭」と呼ばれる学校をつくり、各地の神話の神々と人間の少女・草薙結衣を集めた。ゼウスは神々の力を封じ、一年以内に人間を理解できなければ全員を箱庭に閉じ込めると言い渡す。",
+      "classification": "creative",
+      "sourceIds": ["work-kamigami-no-asobi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「神々の悪戯」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "kamigami-zeus-myth-lot",
+      "text": "ティタンに勝ったのち、神々はくじを引き、ゼウスは天空、ポセイドンは海、プルトン（ハデス）は冥界の支配を割り当てられた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "kamigami-zeus-myth-father",
+      "text": "レアはクロノスとの間に、ヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。ヘシオドスはゼウスを「神々と人間の父」と呼ぶ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』453–458行"
+    },
+    {
+      "id": "kamigami-zeus-cmp",
+      "text": "神話の垣根を越えて神々を従える、教育者としてのゼウスを描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kamigami-no-asobi",
+    "apollodorus-library",
+    "hesiod-theogony"
+  ],
+  "articleIds": []
+}
