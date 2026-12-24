@@ -1,0 +1,183 @@
+{
+  "id": "kingdom-mouten",
+  "slug": "kingdom-mouten",
+  "kind": "character",
+  "name": "蒙恬",
+  "reading": "もうてん",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "蒙恬（キングダム）の元ネタは？万里の長城を築いた史実の将軍",
+  "seoDescription": "『キングダム』の蒙恬は、万里の長城を築いた実在の将軍。祖父・蒙驁、父・蒙武と続く将軍の家や、李信との出征、悲劇的な最期を『史記』から紹介し、作品と比べます。",
+  "hook": {
+    "text": "一見軟派でいい加減、実は頭脳明晰な若き将・蒙恬。この人物こそ、あの万里の長城を築いた将軍である。しかも史実の蒙恬は、武人になる前に文書を扱う仕事をしていた。",
+    "claimIds": ["kd-mouten-w", "kd-mouten-f1", "kd-mouten-f2"]
+  },
+  "description": {
+    "text": "秦軍「楽華隊」の隊長。大将軍の蒙驁を祖父に、蒙武を父にもつ。一見いい加減に見えるが、頭脳明晰で軍略に明るく、武勇にも優れる。信・王賁とはよきライバル。",
+    "claimIds": ["kd-mouten-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "蒙驁・蒙武と三代続く秦の将軍・蒙恬その人として登場する。家系は『史記』のとおりで、知略に優れる人物像も、裁判の文書を扱っていたという記述と響き合う。軟派な性格や楽華隊は作品独自の設定である。",
+    "claimIds": ["kd-mouten-w", "kd-mouten-f1", "kd-mouten-e"]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "meng-tian",
+      "label": "秦の将軍・蒙恬",
+      "inWork": {
+        "text": "名前は「蒙恬」。祖父は蒙驁、父は蒙武。",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "祖父は蒙驁、父は蒙武。三代続けて秦に仕えた。",
+        "claimIds": ["kd-mouten-f1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "meng-tian",
+      "label": "文武を兼ねた将",
+      "inWork": {
+        "text": "頭脳明晰で軍略にも武勇にも優れる。",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "もとは裁判の文書を扱い、のちに将軍となった。",
+        "claimIds": ["kd-mouten-f1", "kd-mouten-f2"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "li-xin",
+      "label": "李信とともに出征",
+      "inWork": {
+        "text": "信の実力を認めるライバルで相談相手。",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "李信とともに二十万の兵を率いて楚を攻めた。",
+        "claimIds": ["kd-mouten-f3"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の蒙恬は、始皇帝に最も信頼された将軍の一人でありながら、始皇帝の死後に陰謀で命を落とす。作中の明るい青年の先に、この結末が記録されていることを知ると、人物の見え方が変わる。",
+      "claimIds": ["kd-mouten-w", "kd-mouten-f2", "kd-mouten-f4", "kd-mouten-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "家系",
+      "verdict": "common",
+      "inWork": {
+        "text": "祖父は蒙驁、父は蒙武",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "祖父は蒙驁、父は蒙武",
+        "claimIds": ["kd-mouten-f1"]
+      }
+    },
+    {
+      "label": "才能",
+      "verdict": "common",
+      "inWork": {
+        "text": "知略と武勇を兼ね備える",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "文書を扱う仕事から将軍になる",
+        "claimIds": ["kd-mouten-f1", "kd-mouten-f2"]
+      }
+    },
+    {
+      "label": "信（李信）との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ライバルで相談相手",
+        "claimIds": ["kd-mouten-w"]
+      },
+      "inMyth": {
+        "text": "ともに楚へ出征した将軍",
+        "claimIds": ["kd-mouten-f3"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "一見軟派でいい加減",
+        "claimIds": ["kd-mouten-w"]
+      }
+    },
+    {
+      "label": "率いる軍",
+      "verdict": "original",
+      "inWork": {
+        "text": "楽華隊",
+        "claimIds": ["kd-mouten-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-mouten-w",
+      "text": "蒙恬は楽華隊の隊長で、蒙驁を祖父、蒙武を父にもつ。一見軟派でいい加減に見えるが、頭脳明晰で軍略に明るく、武勇にも優れる。王賁とは友人でライバル、信のよきライバルで相談相手でもある。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：蒙恬"
+    },
+    {
+      "id": "kd-mouten-f1",
+      "text": "蒙恬の祖父は蒙驁、父は蒙武で、いずれも秦の将軍。蒙恬はかつて裁判の文書をつかさどった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "kd-mouten-f2",
+      "text": "蒙恬は家柄によって秦の将軍となった。天下統一後は三十万の兵で北方の民を退け、長城を築き、始皇帝に厚く信任された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "kd-mouten-f3",
+      "text": "李信と蒙恬は二十万の兵を率いて楚を攻めたが、李信の軍が大敗した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-mouten-f4",
+      "text": "始皇帝の死後、趙高らの陰謀によって死を命じられ、蒙恬は毒薬を飲んで自殺した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "kd-mouten-e",
+      "text": "作品は、『史記』の家系と経歴を踏まえ、飄々とした天才という独自の性格を与えていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_8.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_8.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-mouten"
+}

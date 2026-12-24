@@ -1,0 +1,57 @@
+{
+  "id": "wang-ben",
+  "slug": "wang-ben",
+  "name": "王賁",
+  "reading": "おうほん",
+  "originalName": "王賁",
+  "romanized": "Wang Ben",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍で、王翦の子。黄河の水を引いて魏の都・大梁を水攻めにし、魏を滅ぼした。燕・代を滅ぼし、紀元前221年には斉王を捕らえて、秦の天下統一の最後の一戦を担った。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大梁の水攻め"
+    },
+    {
+      "type": "paragraph",
+      "text": "王賁は[王翦](/figures/wang-jian/)の子です。始皇22年（紀元前225年）、黄河の水を引いて魏の都・大梁に注ぎ込みました。城壁は崩れ、魏王は降伏します。",
+      "claimIds": ["fg-wang-ben-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "統一の最後の一戦"
+    },
+    {
+      "type": "paragraph",
+      "text": "始皇25年には燕王と代王を捕らえ、翌26年（紀元前221年）には斉王を捕らえました。六国のうち最後に残った斉を降したことで、秦の天下統一が完成します。",
+      "claimIds": ["fg-wang-ben-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-wang-ben-1",
+      "text": "始皇22年、王賁は魏を攻め、黄河の水を引いて大梁に注いだ。大梁の城は壊れ、魏王は降伏した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇22年条）／『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "fg-wang-ben-2",
+      "text": "始皇25年、王賁は燕の遼東を攻めて燕王喜を捕らえ、代を攻めて代王嘉を捕らえた。26年には燕の南から斉を攻め、斉王建を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇25年・26年条）"
+    }
+  ],
+  "relatedFigureIds": ["wang-jian", "li-xin", "qin-shi-huang", "meng-tian"],
+  "relatedStoryIds": ["qin-unification"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

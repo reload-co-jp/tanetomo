@@ -1,0 +1,70 @@
+{
+  "id": "wang-jian",
+  "slug": "wang-jian",
+  "name": "王翦",
+  "reading": "おうせん",
+  "originalName": "王翦",
+  "romanized": "Wang Jian",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。頻陽の東郷の人。趙を滅ぼし、燕の都・薊を落とし、六十万の兵を率いて楚を平定した。出征の前に何度も褒美の田畑をねだり、王の疑いを避けた逸話で知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "趙・燕を破る"
+    },
+    {
+      "type": "paragraph",
+      "text": "王翦は若いころから兵事を好み、秦王政に仕えました。趙を攻めて王を降伏させ、[荊軻の暗殺未遂](/figures/qin-shi-huang/)のあとは燕を攻めて都の薊を落としています。",
+      "claimIds": ["fg-wang-jian-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "六十万の兵と、田畑のおねだり"
+    },
+    {
+      "type": "paragraph",
+      "text": "[李信](/figures/li-xin/)が楚に敗れると、王は自ら王翦の故郷に出向いて出陣を頼みます。六十万の兵を預かった王翦は、出発の前から何度も良い田畑や屋敷をねだりました。欲深く見せたのは、国中の兵を握った自分が、疑い深い王に疑われないためだったといいます。",
+      "claimIds": ["fg-wang-jian-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "戦場でも焦りません。陣を固めて戦わず、兵に休息とよい食事を与え、楚軍が引き揚げはじめたところを追撃して大勝しました。このとき討たれた楚の将軍が、[項羽](/figures/xiang-yu/)の祖父にあたる項燕です。",
+      "claimIds": ["fg-wang-jian-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-wang-jian-1",
+      "text": "王翦は頻陽の東郷の人で、若いころから兵事を好み、始皇帝に仕えた。趙を攻めて趙王を降し、燕の都の薊を平定した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "fg-wang-jian-2",
+      "text": "李信の敗戦後、王翦は六十万の兵を率いて楚を攻めた。出征に際して良い田や屋敷を何度も求め、その理由を、疑い深い王に国中の兵を預けられた自分が疑われないためだと語った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "fg-wang-jian-3",
+      "text": "王翦は楚軍に対して陣を固めて戦わず、兵を休ませ、よい食事を与えた。楚軍が東へ退くと追撃して大いに破り、将軍項燕を殺し、一年余りで楚王負芻を捕らえた。項燕は、項羽の叔父の項梁の父にあたる。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）、巻7 項羽本紀"
+    }
+  ],
+  "relatedFigureIds": ["wang-ben", "li-xin", "qin-shi-huang", "li-mu"],
+  "relatedStoryIds": ["li-xin-and-wang-jian"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

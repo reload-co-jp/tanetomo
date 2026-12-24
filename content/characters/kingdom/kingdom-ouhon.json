@@ -1,0 +1,202 @@
+{
+  "id": "kingdom-ouhon",
+  "slug": "kingdom-ouhon",
+  "kind": "character",
+  "name": "王賁",
+  "reading": "おうほん",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "王賁（キングダム）の元ネタは？魏を水攻めで滅ぼした史実の将軍",
+  "seoDescription": "『キングダム』の王賁は、魏・燕・代・斉を滅ぼした実在の将軍。大梁の水攻めや天下統一の最後の一戦など『史記』の記録を紹介し、槍の名手という作品の設定と比べます。",
+  "hook": {
+    "text": "父・王翦の背中を追う若き槍使い、王賁。史実の王賁は、父に劣らぬ戦果をあげている。六国のうち魏・燕・斉の三国の王を降し、天下統一の最後の一戦を任されたのは、この息子のほうだった。",
+    "claimIds": ["kd-ouhon-w", "kd-ouhon-f1", "kd-ouhon-f2", "kd-ouhon-f3"]
+  },
+  "description": {
+    "text": "秦軍「玉鳳隊」の隊長。名門・王一族の宗家嫡男で、王翦の子。真面目な努力家で、鍛錬によって達人の域に達した槍使い。信・蒙恬とは同世代のライバル。",
+    "claimIds": ["kd-ouhon-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "王翦の子で、魏・燕・代・斉を攻め滅ぼした実在の将軍・王賁その人として登場する。父子で秦の将軍という関係は『史記』のとおり。父との確執や槍の腕前、玉鳳隊は、『史記』の記事には見えない作品の設定である。",
+    "claimIds": [
+      "kd-ouhon-w",
+      "kd-ouhon-f1",
+      "kd-ouhon-f2",
+      "kd-ouhon-f3",
+      "kd-ouhon-f4",
+      "kd-ouhon-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "wang-ben",
+      "label": "秦の将軍・王賁",
+      "inWork": {
+        "text": "名前は「王賁」。王翦の嫡男。",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "王翦の子で、秦の将軍。",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "wang-ben",
+      "label": "父子で秦の将軍",
+      "inWork": {
+        "text": "父・王翦の背を追いつつ、複雑な思いを抱える。",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "父の王翦とともに、王氏の名は後の世まで伝わった。",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "li-xin",
+      "label": "李信とともに戦う",
+      "inWork": {
+        "text": "信とは同世代のライバル。",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "李信とともに燕・斉の地を平定した。",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』が記すのは王賁の戦果ばかりで、性格や父との仲は分からない。作品は、偉大な父をもつ息子という立場に、確執と努力の物語を加えたと考えられる。",
+      "claimIds": ["kd-ouhon-w", "kd-ouhon-f1", "kd-ouhon-f4", "kd-ouhon-e"]
+    },
+    {
+      "text": "信と王賁がライバルという関係も、二人がともに燕・斉を平定したという記録を知ると、いっそう味わい深い。",
+      "claimIds": ["kd-ouhon-w", "kd-ouhon-f1", "kd-ouhon-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "秦軍の将",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "秦の将軍",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    },
+    {
+      "label": "父",
+      "verdict": "common",
+      "inWork": {
+        "text": "王翦",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "王翦",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    },
+    {
+      "label": "父との仲",
+      "verdict": "original",
+      "inWork": {
+        "text": "確執がある",
+        "claimIds": ["kd-ouhon-w2"]
+      }
+    },
+    {
+      "label": "信（李信）との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "同世代のライバル",
+        "claimIds": ["kd-ouhon-w"]
+      },
+      "inMyth": {
+        "text": "ともに燕・斉を平定した",
+        "claimIds": ["kd-ouhon-f1"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "original",
+      "inWork": {
+        "text": "当代随一の槍使い",
+        "claimIds": ["kd-ouhon-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-ouhon-w",
+      "text": "王賁は玉鳳隊の隊長で、名門・王一族の宗家嫡男。真面目な努力家で、当代随一の槍使い。父・王翦の背を追いつつ複雑な思いを抱え、信・蒙恬とは同世代のライバルである。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：王賁"
+    },
+    {
+      "id": "kd-ouhon-w2",
+      "text": "王翦は嫡男の王賁と確執がある様子で、突き放した態度で接する。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：王翦"
+    },
+    {
+      "id": "kd-ouhon-f1",
+      "text": "王賁は王翦の子で、李信とともに燕・斉の地を平定した。天下統一では王氏と蒙氏の功が多く、名は後世に伝わった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-ouhon-f2",
+      "text": "始皇22年、王賁は黄河の水を引いて魏の都の大梁に注ぎ、魏王を降伏させた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇22年条）"
+    },
+    {
+      "id": "kd-ouhon-f3",
+      "text": "始皇25年、王賁は燕王と代王を捕らえ、26年に斉王を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇25年・26年条）"
+    },
+    {
+      "id": "kd-ouhon-f4",
+      "text": "秦始皇本紀と王翦の伝は、王賁の性格や得意とした武器、父との仲に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇21年〜26年条）／『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-ouhon-e",
+      "text": "作品は、記録に残る父子の関係に、独自の人物像と葛藤を加えていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_7.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_7.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-ouhon"
+}

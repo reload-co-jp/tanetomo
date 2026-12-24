@@ -81,8 +81,17 @@
       "sourceLocation": "『史記』巻6 秦始皇本紀（始皇28年条）"
     }
   ],
-  "relatedFigureIds": ["xiang-yu", "chiyou", "huangdi"],
+  "relatedFigureIds": [
+    "lu-buwei",
+    "wang-jian",
+    "li-xin",
+    "meng-tian",
+    "xiang-yu",
+    "chiyou",
+    "huangdi"
+  ],
   "relatedStoryIds": [
+    "qihuo-lu-buwei",
     "qin-unification",
     "jing-ke-assassination",
     "burning-of-books"

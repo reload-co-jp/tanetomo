@@ -1,0 +1,52 @@
+{
+  "id": "qiang-lei",
+  "slug": "qiang-lei",
+  "name": "羌瘣",
+  "reading": "きょうかい",
+  "originalName": "羌瘣",
+  "romanized": "Qiang Lei",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。始皇18年（紀元前229年）から翌年にかけて趙を攻め、王翦とともに趙の地を平定して趙王を捕らえた。『史記』に残るのはこの戦いの記事だけで、出身や人柄は分かっていない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "趙を滅ぼした戦い"
+    },
+    {
+      "type": "paragraph",
+      "text": "始皇18年（紀元前229年）、秦は大軍で趙に攻め込みます。羌瘣は[王翦](/figures/wang-jian/)・[楊端和](/figures/yang-duanhe/)とともにこの戦いに加わり、翌年、王翦と二人で趙の地を平定し、趙王を捕らえたと記されています。",
+      "claimIds": ["fg-qiang-lei-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "趙を滅ぼすという大きな手柄を立てながら、どんな人物だったのかは一言も書かれていません。",
+      "claimIds": ["fg-qiang-lei-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-qiang-lei-1",
+      "text": "始皇18年、秦は大いに兵を起こして趙を攻め、羌瘣も趙を討った。19年、王翦と羌瘣は趙の地をことごとく平定し、趙王を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    },
+    {
+      "id": "fg-qiang-lei-2",
+      "text": "秦始皇本紀の羌瘣の記事は、出身・性別・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    }
+  ],
+  "relatedFigureIds": ["wang-jian", "yang-duanhe", "qin-shi-huang", "li-mu"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

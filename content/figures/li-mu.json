@@ -1,0 +1,70 @@
+{
+  "id": "li-mu",
+  "slug": "li-mu",
+  "name": "李牧",
+  "reading": "りぼく",
+  "originalName": "李牧",
+  "romanized": "Li Mu",
+  "alternativeNames": ["武安君"],
+  "type": "historical",
+  "roles": ["趙の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、趙の将軍。北の国境で匈奴を防ぎ、のちに秦軍を二度にわたって退けて武安君に封じられた。秦の計略で謀反を疑われ、王に殺される。その三か月後、趙は滅びた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "臆病者と呼ばれた将軍"
+    },
+    {
+      "type": "paragraph",
+      "text": "李牧は北の国境・雁門で匈奴に備えた将軍です。敵が来たら砦に入り、決して戦うなと命じたため、味方の兵にまで臆病者と思われました。しかし兵を十分に養ったうえで敵を誘い込み、十余万騎を打ち破ります。その後十年余り、匈奴は国境に近づきませんでした。",
+      "claimIds": ["fg-li-mu-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "秦を退けた名将の最期"
+    },
+    {
+      "type": "paragraph",
+      "text": "秦が趙に攻め込むと、李牧は大将軍となって宜安で秦軍を破り、[桓齮](/figures/huan-yi/)を敗走させました。この功で武安君に封じられ、番吾でも秦軍を退けています。",
+      "claimIds": ["fg-li-mu-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "戦場で勝てない秦は、趙王の寵臣・郭開に金を贈り、李牧が謀反を企てていると言わせます。王は李牧を捕らえて斬りました。[王翦](/figures/wang-jian/)が趙を滅ぼしたのは、その三か月後のことです。",
+      "claimIds": ["fg-li-mu-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-li-mu-1",
+      "text": "李牧は代の雁門で匈奴に備えた。匈奴が来れば砦に入って戦わないよう命じたため、匈奴からも味方の兵からも臆病だと思われた。のちに奇策を用いて匈奴の十余万騎を破り、以後十年余り匈奴は趙の国境に近づかなかった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "fg-li-mu-2",
+      "text": "李牧は宜安で秦軍を大いに破って秦将の桓齮を敗走させ、武安君に封じられた。のちに番吾でも秦軍を破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "fg-li-mu-3",
+      "text": "秦は趙王の寵臣郭開に多くの金を与え、李牧が謀反を企てていると言わせた。趙王は李牧を交代させようとし、李牧が従わなかったため、捕らえて斬った。三か月後、王翦が趙を滅ぼした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    }
+  ],
+  "relatedFigureIds": ["huan-yi", "wang-jian", "qin-shi-huang"],
+  "relatedStoryIds": ["li-mu-and-xiongnu"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

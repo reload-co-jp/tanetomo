@@ -1,0 +1,208 @@
+{
+  "id": "kingdom-ouki",
+  "slug": "kingdom-ouki",
+  "kind": "character",
+  "name": "王騎",
+  "reading": "おうき",
+  "alternativeNames": ["秦の怪鳥"],
+  "workId": "kingdom",
+  "seoTitle": "王騎（キングダム）の元ネタは？『史記』の将軍・王齮と王齕の謎",
+  "seoDescription": "『キングダム』の大将軍・王騎の元ネタは、『史記』に名が見える秦の将軍・王齮。「王齮死す」と記されるだけの将軍と、もう一人の将軍・王齕との関係を紹介し、作品と比べます。",
+  "hook": {
+    "text": "信が師と仰ぐ大将軍・王騎。敵国にまで名をとどろかせた「秦の怪鳥」である。だが、元になった将軍・王齮の死について、『史記』が残した言葉はたったの三文字、「王齮死（王齮死す）」だけだった。",
+    "claimIds": ["kd-ouki-w", "kd-ouki-p", "kd-ouki-f1", "kd-ouki-e"]
+  },
+  "description": {
+    "text": "秦の大将軍で、「六大将軍」の一人。大矛をふるう武勇と戦場全体を見渡す知略を兼ね備え、独特の口調と笑い方でも知られる。「飛信隊」の名付け親で、信が師と仰ぐ存在。",
+    "claimIds": ["kd-ouki-w", "kd-ouki-p"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "秦王政の即位のころに将軍だった王齮をモデルにした人物と考えられる。名前の読みと、若い秦王の時代に世を去る点が共通する。名前の字は「齮」から「騎」に変わり、六大将軍としての武勇や飛信隊との縁、李牧の策略による最期は、作品がふくらませた部分である。",
+    "claimIds": [
+      "kd-ouki-w",
+      "kd-ouki-w2",
+      "kd-ouki-p",
+      "kd-ouki-f1",
+      "kd-ouki-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "wang-yi",
+      "label": "秦の将軍・王齮",
+      "inWork": {
+        "text": "名前は「王騎」。",
+        "claimIds": ["kd-ouki-w"]
+      },
+      "inMyth": {
+        "text": "「王齮」。日本語の音読みはどちらも「おうき」になる。",
+        "claimIds": ["kd-ouki-f1", "kd-ouki-e"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "wang-yi",
+      "label": "昭王の代からの将軍",
+      "inWork": {
+        "text": "かつて昭王に仕えた六大将軍の一人。",
+        "claimIds": ["kd-ouki-p"]
+      },
+      "inMyth": {
+        "text": "昭王50年に趙の都・邯鄲を囲み、秦王政の即位時にも将軍だった。",
+        "claimIds": ["kd-ouki-f1", "kd-ouki-f2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "wang-yi",
+      "label": "将軍の死",
+      "inWork": {
+        "text": "李牧の策略によって討たれる。",
+        "claimIds": ["kd-ouki-w2"]
+      },
+      "inMyth": {
+        "text": "始皇3年に「王齮死す」とだけ記される。",
+        "claimIds": ["kd-ouki-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』には王齮のほかに、長平の戦いや邯鄲の包囲で活躍した王齕という将軍が登場する。邯鄲を囲んだ将軍の名が巻によって違うため、二人は同じ人物とも読める。もしそうなら、王齮は昭王の時代を代表する歴戦の将軍であり、作中の王騎の姿にいっそう近づく。",
+      "claimIds": ["kd-ouki-f2", "kd-ouki-f3", "kd-ouki-e"]
+    },
+    {
+      "text": "作者は、年表のようにわずかな『史記』の記述を骨組みにして物語を作ると語っている。王騎の最期は、「王齮死す」という短い記事が大きな場面になった例といえる。",
+      "claimIds": ["kd-ouki-i", "kd-ouki-f1", "kd-ouki-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王騎",
+        "claimIds": ["kd-ouki-w"]
+      },
+      "inMyth": {
+        "text": "王齮",
+        "claimIds": ["kd-ouki-f1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "昭王の代から知られる大将軍",
+        "claimIds": ["kd-ouki-p"]
+      },
+      "inMyth": {
+        "text": "昭王・秦王政の代の将軍",
+        "claimIds": ["kd-ouki-f1", "kd-ouki-f2"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "李牧の策略で討たれる",
+        "claimIds": ["kd-ouki-w2"]
+      },
+      "inMyth": {
+        "text": "始皇3年に死去。死因の記述なし",
+        "claimIds": ["kd-ouki-f1"]
+      }
+    },
+    {
+      "label": "信とのつながり",
+      "verdict": "original",
+      "inWork": {
+        "text": "師と仰がれ、飛信隊の名を与える",
+        "claimIds": ["kd-ouki-w"]
+      }
+    },
+    {
+      "label": "武器と異名",
+      "verdict": "original",
+      "inWork": {
+        "text": "大矛をふるう「秦の怪鳥」",
+        "claimIds": ["kd-ouki-p"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-ouki-w",
+      "text": "王騎は亡き大将軍で、信が師と仰ぐ人物。飛信隊の名付け親である。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：信"
+    },
+    {
+      "id": "kd-ouki-w2",
+      "text": "李牧は策略により、秦の大将軍・王騎と麃公を討ち取った。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：李牧"
+    },
+    {
+      "id": "kd-ouki-p",
+      "text": "王騎は昭王に仕えた六大将軍の一人で、得物は大矛、異名は「秦の怪鳥」。独特の口調と笑い方をし、個人の武勇と戦場全体を見渡せる知略を兼ね備える。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "王騎の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-ouki-i",
+      "text": "作者の原泰久は、『史記』の文献は年表の一行ほどしかないことが多く、「○○死す」のような原文を骨子にして物語を作っていると語った。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kingdom-interview"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「史実をねじ曲げたことはない」の節"
+    },
+    {
+      "id": "kd-ouki-f1",
+      "text": "秦王政が即位したとき、王齮は蒙驁・麃公らとともに将軍だった。始皇3年の条に「王齮死」とある。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（冒頭・始皇3年条）"
+    },
+    {
+      "id": "kd-ouki-f2",
+      "text": "秦の昭王50年、王齮が趙の都の邯鄲を囲んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ouki-f3",
+      "text": "王齕（王龁）は長平の戦いで秦軍を率い、のちに王陵に代わって邯鄲を囲んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（白起の伝）"
+    },
+    {
+      "id": "kd-ouki-e",
+      "text": "王騎は王齮をモデルにし、短い記録を大きくふくらませた人物と考えられる。王齮と王齕は、邯鄲包囲の記事の重なりから同一人物とも読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "kingdom-official",
+    "wikipedia-ja-kingdom-characters",
+    "natalie-kingdom-interview",
+    "shiji"
+  ],
+  "articleIds": []
+}

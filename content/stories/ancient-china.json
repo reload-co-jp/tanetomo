@@ -1,5 +1,41 @@
 [
   {
+    "id": "qihuo-lu-buwei",
+    "title": "奇貨居くべし",
+    "mythologyIds": ["ancient-china"],
+    "figureIds": ["lu-buwei", "qin-shi-huang"],
+    "summary": "大商人の呂不韋は、趙の都・邯鄲で人質として暮らす秦の公子・子楚に出会い、「此れ奇貨なり、居くべし（珍しい品だ、仕入れておこう）」と言った。呂不韋は千金を投じ、子のない華陽夫人に取り入って子楚を跡継ぎにさせる。子楚が即位すると丞相となり、その子の政が王になると相国として「仲父」と呼ばれた。",
+    "sourceIds": ["shiji"],
+    "sourceLocation": "『史記』巻85 呂不韋列伝"
+  },
+  {
+    "id": "li-mu-and-xiongnu",
+    "title": "李牧、匈奴を破る",
+    "mythologyIds": ["ancient-china"],
+    "figureIds": ["li-mu"],
+    "summary": "趙の将軍・李牧は北の国境で、匈奴が来ても砦にこもって戦わないよう命じた。臆病だと責められて一度は交代させられるが、後任が敗戦を重ねて呼び戻される。兵が戦いたがるまで力を蓄えた李牧は、小さな負けを装って敵を誘い込み、匈奴の十余万騎を破った。以後十年余り、匈奴は趙の国境に近づかなかった。",
+    "sourceIds": ["shiji"],
+    "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+  },
+  {
+    "id": "li-xin-and-wang-jian",
+    "title": "二十万か、六十万か",
+    "mythologyIds": ["ancient-china"],
+    "figureIds": ["li-xin", "wang-jian", "meng-tian", "qin-shi-huang"],
+    "summary": "楚を攻めるのに必要な兵を問われ、若い李信は二十万、老将の王翦は六十万と答えた。秦王は王翦を老いたと笑い、李信と蒙恬に二十万を預けるが、李信は大敗する。王は自ら王翦のもとへ赴いて詫び、六十万の兵を託した。王翦は陣を固めて兵を休ませ、楚軍が退くところを追撃し、ついに楚を滅ぼした。",
+    "sourceIds": ["shiji"],
+    "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+  },
+  {
+    "id": "meng-tian-great-wall",
+    "title": "蒙恬と万里の長城",
+    "mythologyIds": ["ancient-china"],
+    "figureIds": ["meng-tian", "qin-shi-huang"],
+    "summary": "天下統一後、蒙恬は三十万の兵を率いて北方の民を退け、臨洮から遼東まで万里余りの長城を築いた。始皇帝が没すると、趙高・李斯・胡亥の陰謀によって死を命じられる。蒙恬は、長城を築くうちに地脈を断ち切ったことが自分の罪だろうと言い、毒を飲んで死んだ。",
+    "sourceIds": ["shiji"],
+    "sourceLocation": "『史記』巻88 蒙恬列伝"
+  },
+  {
     "id": "qin-unification",
     "title": "「皇帝」の誕生",
     "mythologyIds": ["ancient-china"],

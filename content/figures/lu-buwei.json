@@ -1,0 +1,88 @@
+{
+  "id": "lu-buwei",
+  "slug": "lu-buwei",
+  "name": "呂不韋",
+  "reading": "りょふい",
+  "originalName": "呂不韋",
+  "romanized": "Lü Buwei",
+  "alternativeNames": ["文信侯", "仲父"],
+  "type": "historical",
+  "roles": ["商人", "秦の相国"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期の大商人、のち秦の相国（？〜前235年）。趙で人質だった秦の公子・子楚を「奇貨居くべし」と見込んで王位に押し上げ、秦の最高権力者となった。『呂氏春秋』を編ませたことでも知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "奇貨居くべし"
+    },
+    {
+      "type": "paragraph",
+      "text": "呂不韋は陽翟の大商人でした。趙の都・邯鄲で、人質として不遇の日々を送る秦の公子・子楚に出会い、「これは珍しい品だ、仕入れておこう（奇貨居くべし）」とつぶやきます。大金を投じた工作の末、子楚は秦の太子の跡継ぎになりました。",
+      "claimIds": ["fg-lu-buwei-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "王の「仲父」"
+    },
+    {
+      "type": "paragraph",
+      "text": "子楚が即位すると丞相となり、文信侯に封じられます。その子の政、のちの[始皇帝](/figures/qin-shi-huang/)が王になると相国に進み、「仲父」と呼ばれました。",
+      "claimIds": ["fg-lu-buwei-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "集めた食客は三千人。彼らに書かせた『呂氏春秋』を都の市門に並べ、「一字でも増減できた者には千金を与える」と掲げた話は、「一字千金」の故事として知られます。",
+      "claimIds": ["fg-lu-buwei-3"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "失脚と死"
+    },
+    {
+      "type": "paragraph",
+      "text": "しかし自分が太后に近づけた嫪毐が事件を起こすと、翌年に相国を免じられます。さらに蜀へ移るよう命じられ、毒酒を飲んで世を去りました。",
+      "claimIds": ["fg-lu-buwei-4"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-lu-buwei-1",
+      "text": "陽翟の大商人呂不韋は、邯鄲で人質となっていた秦の公子子楚を見て「此れ奇貨なり、居くべし」と言った。千金を投じて、子楚を安国君の跡継ぎにした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "fg-lu-buwei-2",
+      "text": "子楚が荘襄王として即位すると呂不韋は丞相となり、文信侯に封じられた。その子の政が王になると相国となり、仲父と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "fg-lu-buwei-3",
+      "text": "呂不韋は食客に見聞を書かせて『呂氏春秋』を編み、咸陽の市門に置いて、一字でも増減できた者に千金を与えるとした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "fg-lu-buwei-4",
+      "text": "始皇9年に嫪毐の事件が起こり、呂不韋も連座して翌年相国を免じられた。蜀へ移るよう命じられ、毒酒を飲んで死んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    }
+  ],
+  "relatedFigureIds": ["qin-shi-huang", "wang-yi"],
+  "relatedStoryIds": ["qihuo-lu-buwei"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "li-xin",
+  "slug": "li-xin",
+  "name": "李信",
+  "reading": "りしん",
+  "originalName": "李信",
+  "romanized": "Li Xin",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。『史記』は「年少く壮勇」と記す。燕の太子丹を追いつめて秦王政に賢勇と認められたが、二十万の兵で楚を攻めて大敗した。のちに王賁とともに燕・斉の地を平定している。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "燕の太子丹を追って"
+    },
+    {
+      "type": "paragraph",
+      "text": "李信は、秦王政（のちの[始皇帝](/figures/qin-shi-huang/)）に仕えた将軍です。『史記』は「年少く壮勇」と、若く勇ましい人物として記します。数千の兵で燕の太子丹を衍水のほとりまで追いつめて破り、王から賢勇と認められました。",
+      "claimIds": ["fg-li-xin-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "二十万で足りる"
+    },
+    {
+      "type": "paragraph",
+      "text": "楚を攻めるのに何人の兵が要るかと問われた李信は、「二十万人で足りる」と答えます。老将の[王翦](/figures/wang-jian/)は「六十万人でなければ」と答えましたが、王が選んだのは李信でした。緒戦は勝ったものの、三日三晩休まず追ってきた楚軍に大敗し、都尉七人を失って敗走します。",
+      "claimIds": ["fg-li-xin-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "敗戦のあと"
+    },
+    {
+      "type": "paragraph",
+      "text": "大敗したあとも、李信の名は記録から消えません。楚が滅んだのち、王翦の子の[王賁](/figures/wang-ben/)とともに燕と斉の地を平定したと記されています。",
+      "claimIds": ["fg-li-xin-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-li-xin-1",
+      "text": "秦の将軍李信は年が若く勇ましく、かつて兵数千を率いて燕の太子丹を衍水まで追い、破った。秦王政は李信を賢く勇ましいと評価した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "fg-li-xin-2",
+      "text": "楚を攻めるのに必要な兵力を問われ、李信は二十万で足りると答え、王翦は六十万が必要だと答えた。王は李信の言を採り、李信と蒙恬に二十万を率いさせた。李信は初め楚軍を破ったが、三日三晩追撃してきた楚軍に大敗し、都尉七人を失った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "fg-li-xin-3",
+      "text": "楚の平定後、王翦の子の王賁は李信とともに燕と斉の地を平定した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    }
+  ],
+  "relatedFigureIds": ["qin-shi-huang", "wang-jian", "wang-ben", "meng-tian"],
+  "relatedStoryIds": ["li-xin-and-wang-jian"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

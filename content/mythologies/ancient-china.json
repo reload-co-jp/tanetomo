@@ -5,7 +5,7 @@
   "reading": "こだいちゅうごくのいじん",
   "region": "中国",
   "period": "戦国時代末〜秦・楚漢戦争期（紀元前3世紀）の人物。紀元前1世紀初めに司馬遷が『史記』に記した",
-  "description": "六国を滅ぼして中国を初めて統一し、「皇帝」の称号をつくった始皇帝。その死後に秦を滅ぼし、四面楚歌の中で散った西楚の覇王・項羽。司馬遷の『史記』が描いた、古代中国の英雄たち。",
+  "description": "六国を滅ぼして中国を初めて統一し、「皇帝」の称号をつくった始皇帝。その統一を支えた李信・王翦・蒙恬らの将軍と、立ちはだかった趙の李牧。秦を滅ぼし、四面楚歌の中で散った西楚の覇王・項羽。司馬遷の『史記』が描いた、古代中国の英雄たち。",
   "body": [
     {
       "type": "paragraph",
@@ -16,8 +16,26 @@
       "text": "『史記』は正式な歴史書でありながら、荊軻の暗殺未遂や鴻門の会、四面楚歌など、まるで物語のように生き生きとした場面を数多く含んでいます。タネトモでは、こうした逸話を巻名を示して紹介します。中国神話の黄帝や蚩尤については[中国神話](/mythologies/chinese/)、後漢末の英雄については[三国志](/mythologies/three-kingdoms/)を参照してください。"
     }
   ],
-  "figureIds": ["qin-shi-huang", "xiang-yu", "xu-fu"],
+  "figureIds": [
+    "qin-shi-huang",
+    "xiang-yu",
+    "xu-fu",
+    "li-xin",
+    "wang-yi",
+    "huan-yi",
+    "wang-jian",
+    "wang-ben",
+    "meng-tian",
+    "yang-duanhe",
+    "qiang-lei",
+    "li-mu",
+    "lu-buwei"
+  ],
   "storyIds": [
+    "qihuo-lu-buwei",
+    "li-mu-and-xiongnu",
+    "li-xin-and-wang-jian",
+    "meng-tian-great-wall",
     "qin-unification",
     "jing-ke-assassination",
     "burning-of-books",

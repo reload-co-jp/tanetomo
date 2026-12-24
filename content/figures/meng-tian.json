@@ -1,0 +1,75 @@
+{
+  "id": "meng-tian",
+  "slug": "meng-tian",
+  "name": "蒙恬",
+  "reading": "もうてん",
+  "originalName": "蒙恬",
+  "romanized": "Meng Tian",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "秦の将軍（？〜前210年）。祖父の蒙驁、父の蒙武も秦の将軍。天下統一後、三十万の兵で北方の民を退け、万里の長城を築いた。始皇帝の死後、趙高らの陰謀によって死に追いやられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "三代続く将軍の家"
+    },
+    {
+      "type": "paragraph",
+      "text": "蒙恬の祖父・蒙驁は斉から秦に移って将軍となり、父の蒙武も[王翦](/figures/wang-jian/)とともに楚を攻めました。蒙恬自身は、はじめ裁判の文書を扱う仕事をしていたと記されています。",
+      "claimIds": ["fg-meng-tian-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "万里の長城"
+    },
+    {
+      "type": "paragraph",
+      "text": "天下統一後は三十万の兵で北方の民を退け、臨洮から遼東まで「万余里」に及ぶ長城を築きました。[始皇帝](/figures/qin-shi-huang/)の信頼は厚く、弟の蒙毅も側近として重んじられます。",
+      "claimIds": ["fg-meng-tian-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "地脈を絶った罪"
+    },
+    {
+      "type": "paragraph",
+      "text": "始皇帝が没すると、趙高らの陰謀で死を命じられます。蒙恬は「長城を万里余りも築けば、地脈を断ち切らずにはすまない。それが私の罪だ」と語り、毒を飲みました。",
+      "claimIds": ["fg-meng-tian-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-meng-tian-1",
+      "text": "蒙恬の祖父の蒙驁は斉から来て秦の昭王に仕え、秦の将軍として韓・趙・魏を攻めた。父の蒙武は王翦とともに楚を攻めた。蒙恬はかつて裁判の文書をつかさどった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "fg-meng-tian-2",
+      "text": "天下統一後、蒙恬は三十万の兵を率いて北の戎狄を追い、臨洮から遼東まで万里余りに及ぶ長城を築いた。その威は匈奴を震わせた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "fg-meng-tian-3",
+      "text": "始皇帝の死後、趙高・李斯・胡亥の陰謀により死を命じられた蒙恬は、長城を築くうちに地脈を断ち切ったことが自分の罪だろうと言い、毒薬を飲んで自殺した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    }
+  ],
+  "relatedFigureIds": ["qin-shi-huang", "li-xin", "wang-jian", "wang-ben"],
+  "relatedStoryIds": ["meng-tian-great-wall"],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

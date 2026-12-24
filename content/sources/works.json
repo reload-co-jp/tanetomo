@@ -1381,5 +1381,28 @@
     "url": "https://anime-chi.jp/",
     "urlLabel": "TVアニメ「チ。 ―地球の運動について―」公式サイト",
     "notes": "INTRODUCTION・CHARACTER と、STORY の第23〜25話のあらすじを確認した。"
+  },
+  {
+    "id": "kingdom-official",
+    "title": "TVアニメ「キングダム」公式サイト",
+    "author": "原泰久／集英社・キングダム製作委員会",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://kingdom-anime.com/character/category1.php",
+    "urlLabel": "TVアニメ「キングダム」公式サイト CHARACTER",
+    "notes": "CHARACTER の各キャラクター紹介文を確認した。"
+  },
+  {
+    "id": "natalie-kingdom-interview",
+    "title": "原泰久「キングダム」インタビュー（2/5）",
+    "author": "コミックナタリー",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2016年1月28日",
+    "publisher": "ナターシャ",
+    "url": "https://natalie.mu/comic/pp/kingdom/page/2",
+    "urlLabel": "コミックナタリー 特集・インタビュー",
+    "notes": "作者・原泰久が、『史記』の記述と創作の関係、羌瘣を女性として描いた理由を語る。"
   }
 ]
