@@ -53,6 +53,52 @@
       "claimIds": ["p3-hero-myth-descent", "p3-hero-work-seal", "p3-hero-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "最初のペルソナ",
+      "verdict": "common",
+      "inWork": {
+        "text": "オルフェウス",
+        "claimIds": ["p3-hero-work-orpheus"]
+      },
+      "inMyth": {
+        "text": "竪琴の名手オルフェウス",
+        "claimIds": ["p3-hero-myth-descent"]
+      }
+    },
+    {
+      "label": "死と向き合う",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死の存在ニュクスと戦う",
+        "claimIds": ["p3-hero-work-seal", "p3-hero-cmp"]
+      },
+      "inMyth": {
+        "text": "妻を取り戻すため冥界に下る",
+        "claimIds": ["p3-hero-myth-descent"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "自らの命を封印とし、世界を守る",
+        "claimIds": ["p3-hero-work-seal"]
+      },
+      "inMyth": {
+        "text": "振り返って約束を破り、妻を失う",
+        "claimIds": ["p3-hero-myth-look"]
+      }
+    },
+    {
+      "label": "ペルソナの変化",
+      "verdict": "original",
+      "inWork": {
+        "text": "タナトスやメサイアなどに変わる",
+        "claimIds": ["p3-hero-work-orpheus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-hero-work",

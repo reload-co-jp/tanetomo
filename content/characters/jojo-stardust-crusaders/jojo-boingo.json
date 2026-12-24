@@ -44,6 +44,52 @@
       "claimIds": ["jj-boingo-myth", "jj-boingo-work-thoth", "jj-boingo-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "書物とのつながり",
+      "verdict": "common",
+      "inWork": {
+        "text": "本に描かれた漫画のスタンド",
+        "claimIds": ["jj-boingo-work-thoth"]
+      },
+      "inMyth": {
+        "text": "心臓の計量の結果を書き記す",
+        "claimIds": ["jj-boingo-myth"]
+      }
+    },
+    {
+      "label": "書かれたことの力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "未来を予知し、内容は絶対に覆らない",
+        "claimIds": ["jj-boingo-work-thoth", "jj-boingo-cmp"]
+      },
+      "inMyth": {
+        "text": "起きた結果を記録する",
+        "claimIds": ["jj-boingo-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "人と話せないほど内気な弟",
+        "claimIds": ["jj-boingo-work"]
+      },
+      "inMyth": {
+        "text": "トキの頭をもつ神",
+        "claimIds": ["jj-boingo-myth"]
+      }
+    },
+    {
+      "label": "エジプト9栄神",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードの暗示をもつ刺客の一人",
+        "claimIds": ["jj-boingo-work-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-boingo-work",

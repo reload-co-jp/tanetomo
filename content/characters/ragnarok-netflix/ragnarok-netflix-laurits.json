@@ -39,6 +39,44 @@
       "claimIds": ["rgnf-la-myth-origin", "rgnf-la-work", "rgnf-la-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "いたずら者",
+      "verdict": "common",
+      "inWork": {
+        "text": "いたずらの神ロキの生まれ変わり",
+        "claimIds": ["rgnf-la-work"]
+      },
+      "inMyth": {
+        "text": "「悪だくみの張本人」と呼ばれる",
+        "claimIds": ["rgnf-la-myth-origin"]
+      }
+    },
+    {
+      "label": "巨人の父",
+      "verdict": "common",
+      "inWork": {
+        "text": "巨人の一家ヴィダルの息子",
+        "claimIds": ["rgnf-la-work", "rgnf-la-cmp-1"]
+      },
+      "inMyth": {
+        "text": "巨人ファールバウティの子",
+        "claimIds": ["rgnf-la-myth-origin"]
+      }
+    },
+    {
+      "label": "兄との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "トールの生まれ変わりマグネの異父弟",
+        "claimIds": ["rgnf-la-work", "rgnf-la-cmp-1"]
+      },
+      "inMyth": {
+        "text": "アース神族に数えられる",
+        "claimIds": ["rgnf-la-myth-origin"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "rgnf-la-work",

@@ -58,6 +58,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "空に浮かぶ",
+      "verdict": "common",
+      "inWork": {
+        "text": "空に浮かぶ伝説の城",
+        "claimIds": ["laputa-laputa-work"]
+      },
+      "inMyth": {
+        "text": "空を飛ぶ島",
+        "claimIds": ["laputa-laputa-myth"]
+      }
+    },
+    {
+      "label": "地上の支配",
+      "verdict": "common",
+      "inWork": {
+        "text": "科学力で天空から地上を支配した",
+        "claimIds": ["laputa-laputa-work", "laputa-laputa-cmp"]
+      },
+      "inMyth": {
+        "text": "日光をさえぎり、石を落として町を罰する",
+        "claimIds": ["laputa-laputa-myth"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "『ガリヴァー旅行記』から借りた名",
+        "claimIds": ["laputa-laputa-work-name"]
+      },
+      "inMyth": {
+        "text": "空飛ぶ島ラピュータ",
+        "claimIds": ["laputa-laputa-myth"]
+      }
+    },
+    {
+      "label": "時代",
+      "verdict": "different",
+      "inWork": {
+        "text": "かつて栄えた伝説の城として探される",
+        "claimIds": ["laputa-laputa-work"]
+      },
+      "inMyth": {
+        "text": "王が治める、今も人の住む島",
+        "claimIds": ["laputa-laputa-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "laputa-laputa-work",

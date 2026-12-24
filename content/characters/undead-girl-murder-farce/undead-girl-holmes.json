@@ -39,6 +39,28 @@
       "claimIds": ["ugmf-holmes-cmp", "ugmf-holmes-myth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "探偵",
+      "verdict": "common",
+      "inWork": {
+        "text": "黒ダイヤの警護に雇われる",
+        "claimIds": ["ugmf-holmes-work"]
+      },
+      "inMyth": {
+        "text": "「諮問探偵」と名乗る",
+        "claimIds": ["ugmf-holmes-myth"]
+      }
+    },
+    {
+      "label": "怪物のいる世界",
+      "verdict": "original",
+      "inWork": {
+        "text": "怪物が存在する世界で謎に挑む",
+        "claimIds": ["ugmf-holmes-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ugmf-holmes-work",

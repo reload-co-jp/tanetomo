@@ -125,6 +125,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "如意棒",
+      "verdict": "common",
+      "inWork": {
+        "text": "伸び縮みする棒を武器にする",
+        "claimIds": ["bmw-do-work-staff"]
+      },
+      "inMyth": {
+        "text": "言葉どおりに縮む「如意金箍棒」",
+        "claimIds": ["bmw-do-myth-staff"]
+      }
+    },
+    {
+      "label": "変化の術",
+      "verdict": "common",
+      "inWork": {
+        "text": "別の存在に姿を変え、固有の技で戦う",
+        "claimIds": ["bmw-do-work-staff"]
+      },
+      "inMyth": {
+        "text": "七十二般の変化をすべて習得した",
+        "claimIds": ["bmw-do-myth-72"]
+      }
+    },
+    {
+      "label": "緊箍児",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悟空の頭に再び現れ、敗北の原因となる",
+        "claimIds": ["bmw-do-work", "bmw-do-cmp-circlet"]
+      },
+      "inMyth": {
+        "text": "闘戦勝仏になると自然に消えていた",
+        "claimIds": ["bmw-do-myth-buddha"]
+      }
+    },
+    {
+      "label": "二郎真君との戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "旅の後の悟空を破り、天命人とも戦う",
+        "claimIds": ["bmw-do-work", "bmw-do-work-end", "bmw-do-cmp-erlang"]
+      },
+      "inMyth": {
+        "text": "取経の旅の前に、悟空の討伐に向かって捕らえた",
+        "claimIds": ["bmw-do-myth-erlang"]
+      }
+    },
+    {
+      "label": "主人公の出自",
+      "verdict": "different",
+      "inWork": {
+        "text": "悟空の後継者とされる名もなき若い猿",
+        "claimIds": ["bmw-do-work", "bmw-do-work-end"]
+      },
+      "inMyth": {
+        "text": "仙石から生まれた石猿",
+        "claimIds": ["bmw-do-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "bmw-do-work",

@@ -39,6 +39,52 @@
       "claimIds": ["smt5-aogami-work", "smt5-aogami-myth", "smt5-aogami-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "スサノオ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "本来の名がスサノオ",
+        "claimIds": ["smt5-aogami-work"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐の鼻から生まれた",
+        "claimIds": ["smt5-aogami-myth"]
+      }
+    },
+    {
+      "label": "ツクヨミとの兄弟",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ツクヨミから作られ、顔も瓜二つ",
+        "claimIds": ["smt5-aogami-work", "smt5-aogami-cmp"]
+      },
+      "inMyth": {
+        "text": "ともに禊から生まれた兄弟神",
+        "claimIds": ["smt5-aogami-myth"]
+      }
+    },
+    {
+      "label": "存在の種類",
+      "verdict": "different",
+      "inWork": {
+        "text": "造られた神造魔人",
+        "claimIds": ["smt5-aogami-work"]
+      },
+      "inMyth": {
+        "text": "海原を治めるよう命じられた神",
+        "claimIds": ["smt5-aogami-myth"]
+      }
+    },
+    {
+      "label": "ナホビノ",
+      "verdict": "original",
+      "inWork": {
+        "text": "主人公と融合して力を得る",
+        "claimIds": ["smt5-aogami-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "smt5-aogami-work",

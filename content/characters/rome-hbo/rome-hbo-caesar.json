@@ -71,6 +71,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "内戦",
+      "verdict": "common",
+      "inWork": {
+        "text": "元老院の保守派と戦う",
+        "claimIds": ["rome-cs-work"]
+      },
+      "inMyth": {
+        "text": "「賽は投げられた」と言って川を渡った",
+        "claimIds": ["rome-cs-myth-rubicon"]
+      }
+    },
+    {
+      "label": "敵への寛容",
+      "verdict": "common",
+      "inWork": {
+        "text": "敗れた敵に寛大で、死を悲しむ",
+        "claimIds": ["rome-cs-work-character"]
+      },
+      "inMyth": {
+        "text": "内戦の勝利でも節度と寛容を示した",
+        "claimIds": ["rome-cs-myth-clemency"]
+      }
+    },
+    {
+      "label": "真意",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "目的があいまいで、周囲の忠誠を試す",
+        "claimIds": ["rome-cs-work-character", "rome-cs-cmp-1"]
+      },
+      "inMyth": {
+        "text": "川のほとりでためらい、神々の示しに従う",
+        "claimIds": ["rome-cs-myth-rubicon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "rome-cs-work",

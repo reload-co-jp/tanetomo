@@ -67,6 +67,44 @@
       "claimIds": ["dal-cc-myth-croquet", "dal-cc-work-queen", "dal-cc-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "帽子屋への案内",
+      "verdict": "common",
+      "inWork": {
+        "text": "帽子屋と三月ウサギを訪ねるよう勧める",
+        "claimIds": ["dal-cc-work"]
+      },
+      "inMyth": {
+        "text": "帽子屋も三月ウサギも狂っていると教える",
+        "claimIds": ["dal-cc-myth-mad"]
+      }
+    },
+    {
+      "label": "女王の庭での騒ぎ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "女王にいたずらをし、アリスのせいにさせる",
+        "claimIds": ["dal-cc-work-queen", "dal-cc-cmp-1"]
+      },
+      "inMyth": {
+        "text": "空中に首だけ現れ、首を切れるかで言い争いになる",
+        "claimIds": ["dal-cc-myth-croquet"]
+      }
+    },
+    {
+      "label": "物語での役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アリスを迷路へ導き、裁判に追いこむ",
+        "claimIds": ["dal-cc-work", "dal-cc-work-queen", "dal-cc-cmp-1"]
+      },
+      "inMyth": {
+        "text": "問答を交わし、にやにや笑いだけを残して消える",
+        "claimIds": ["dal-cc-myth-mad"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dal-cc-work",

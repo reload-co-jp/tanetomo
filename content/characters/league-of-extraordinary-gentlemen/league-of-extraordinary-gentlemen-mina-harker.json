@@ -39,6 +39,48 @@
       "claimIds": ["lxg-mh-myth-blood", "lxg-mh-work", "lxg-mh-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "吸血鬼の血",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドラキュラから力を与えられた",
+        "claimIds": ["lxg-mh-work"]
+      },
+      "inMyth": {
+        "text": "伯爵の傷口から血を飲まされた",
+        "claimIds": ["lxg-mh-myth-blood"]
+      }
+    },
+    {
+      "label": "呪いのその後",
+      "verdict": "different",
+      "inWork": {
+        "text": "不死と能力を保ち、戦いに使う",
+        "claimIds": ["lxg-mh-work", "lxg-mh-cmp-1"]
+      },
+      "inMyth": {
+        "text": "伯爵が滅ぼされて救われる",
+        "claimIds": ["lxg-mh-myth-blood", "lxg-mh-cmp-1"]
+      }
+    },
+    {
+      "label": "化学者",
+      "verdict": "original",
+      "inWork": {
+        "text": "化学者で格闘術の達人",
+        "claimIds": ["lxg-mh-work"]
+      }
+    },
+    {
+      "label": "ドリアンとの因縁",
+      "verdict": "original",
+      "inWork": {
+        "text": "かつての恋人を、肖像画を使って倒す",
+        "claimIds": ["lxg-mh-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lxg-mh-work",

@@ -72,6 +72,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "石から生まれた猿",
+      "verdict": "common",
+      "inWork": {
+        "text": "石から生まれた孫悟空",
+        "claimIds": ["sy78-sg-work"]
+      },
+      "inMyth": {
+        "text": "仙石が産んだ石の卵から生まれた",
+        "claimIds": ["sy78-sg-myth-stone"]
+      }
+    },
+    {
+      "label": "五百年後の出会い",
+      "verdict": "common",
+      "inWork": {
+        "text": "天界を追われて500年後に三蔵と会う",
+        "claimIds": ["sy78-sg-work"]
+      },
+      "inMyth": {
+        "text": "五行山に押さえられ、五百年後に救われた",
+        "claimIds": ["sy78-sg-myth-mountain"]
+      }
+    },
+    {
+      "label": "三蔵法師",
+      "verdict": "different",
+      "inWork": {
+        "text": "女優が演じる中性的な姿",
+        "claimIds": ["sy78-sg-work-sanzo", "sy78-sg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "男性の僧",
+        "claimIds": ["sy78-sg-myth-mountain", "sy78-sg-cmp-1"]
+      }
+    },
+    {
+      "label": "師弟の関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "情でつながる一行",
+        "claimIds": ["sy78-sg-work", "sy78-sg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "緊箍児で縛る関係もある",
+        "claimIds": ["sy78-sg-myth-mountain", "sy78-sg-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sy78-sg-work",

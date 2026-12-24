@@ -47,6 +47,44 @@
       "claimIds": ["aib-chishiya-myth", "aib-chishiya-work", "aib-chishiya-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "苣屋（チシヤ）。原作にちなむ命名で、音もチェシャに近い",
+        "claimIds": ["aib-names-chishiya", "aib-chishiya-cmp-name"]
+      },
+      "inMyth": {
+        "text": "チェシャ猫",
+        "claimIds": ["aib-chishiya-myth"]
+      }
+    },
+    {
+      "label": "世界を見透かす態度",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「今際の国」を皆がよく知る童話の世界と称する",
+        "claimIds": ["aib-chishiya-work", "aib-chishiya-cmp"]
+      },
+      "inMyth": {
+        "text": "「ここではみんな狂ってるのさ」とアリスに教える",
+        "claimIds": ["aib-chishiya-myth"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "命に価値を見いださない人間の医大生",
+        "claimIds": ["aib-chishiya-work"]
+      },
+      "inMyth": {
+        "text": "にやにや笑いだけを残して消える猫",
+        "claimIds": ["aib-chishiya-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aib-names-chishiya",

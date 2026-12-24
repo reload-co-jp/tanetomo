@@ -45,6 +45,52 @@
       "claimIds": ["p4-hero-myth-yomi", "p4-hero-work-izanagi", "p4-hero-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "イザナギ",
+      "verdict": "common",
+      "inWork": {
+        "text": "最初に覚醒するペルソナ",
+        "claimIds": ["p4-hero-work-izanagi"]
+      },
+      "inMyth": {
+        "text": "国を生んだ神",
+        "claimIds": ["p4-hero-myth-izanagi", "p4-hero-myth-birth"]
+      }
+    },
+    {
+      "label": "黄泉比良坂",
+      "verdict": "common",
+      "inWork": {
+        "text": "最終決戦の地",
+        "claimIds": ["p4-hero-work-izanagi", "p4-hero-cmp"]
+      },
+      "inMyth": {
+        "text": "妻と離別の言葉を交わした場所",
+        "claimIds": ["p4-hero-myth-yomi"]
+      }
+    },
+    {
+      "label": "イザナミとの別れ方",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦って撃破する",
+        "claimIds": ["p4-hero-work-izanagi", "p4-hero-cmp"]
+      },
+      "inMyth": {
+        "text": "石でふさいで逃げのびる",
+        "claimIds": ["p4-hero-myth-yomi"]
+      }
+    },
+    {
+      "label": "ワイルド",
+      "verdict": "original",
+      "inWork": {
+        "text": "様々なペルソナを付け替えられる",
+        "claimIds": ["p4-hero-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p4-hero-work",

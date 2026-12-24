@@ -53,6 +53,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カンテレ",
+      "verdict": "common",
+      "inWork": {
+        "text": "車内でも弾く民族楽器",
+        "claimIds": ["gup-mika-work-kantele"]
+      },
+      "inMyth": {
+        "text": "ワイナミョイネンがカワカマスの骨から作った竪琴",
+        "claimIds": ["gup-mika-myth-kantele"]
+      }
+    },
+    {
+      "label": "奏者の魅力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幻想的でつかみどころのない佇まい",
+        "claimIds": ["gup-mika-work", "gup-mika-cmp"]
+      },
+      "inMyth": {
+        "text": "獣や鳥や魚までが聴き入った",
+        "claimIds": ["gup-mika-myth-play"]
+      }
+    },
+    {
+      "label": "戦車道の隊長",
+      "verdict": "original",
+      "inWork": {
+        "text": "継続高校の隊長でBT-42の車長",
+        "claimIds": ["gup-mika-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gup-mika-work",

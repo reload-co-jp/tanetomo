@@ -58,6 +58,40 @@
       "claimIds": ["hs-philip-myth-eye", "hs-philip-work", "hs-philip-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "隻眼",
+      "verdict": "common",
+      "inWork": {
+        "text": "隻眼の王として描かれる",
+        "claimIds": ["hs-philip-work", "hs-philip-cmp"]
+      },
+      "inMyth": {
+        "text": "蛇の神をのぞき見た目を失うと神託が告げた",
+        "claimIds": ["hs-philip-myth-eye"]
+      }
+    },
+    {
+      "label": "アッタロスの姪との結婚",
+      "verdict": "common",
+      "inWork": {
+        "text": "第7王妃として召す",
+        "claimIds": ["hs-philip-work"]
+      },
+      "inMyth": {
+        "text": "婚礼で、息子に剣を抜くほどの争いになった",
+        "claimIds": ["hs-philip-myth-wedding"]
+      }
+    },
+    {
+      "label": "身分を偽る",
+      "verdict": "original",
+      "inWork": {
+        "text": "商人「アンティゴノス」を名乗る",
+        "claimIds": ["hs-philip-work", "hs-philip-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-philip-work",

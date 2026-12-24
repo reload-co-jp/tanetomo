@@ -39,6 +39,44 @@
       "claimIds": ["amg-mn-myth-stories", "amg-mn-work", "amg-mn-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "ガーナの民話に登場する蜘蛛の神アナンシ",
+        "claimIds": ["amg-mn-work"]
+      },
+      "inMyth": {
+        "text": "天空神ニャメと渡りあう蜘蛛クワク・アナンセ",
+        "claimIds": ["amg-mn-myth-stories"]
+      }
+    },
+    {
+      "label": "知恵者の性格",
+      "verdict": "common",
+      "inWork": {
+        "text": "人の愚かさをからかうトリックスター",
+        "claimIds": ["amg-mn-work"]
+      },
+      "inMyth": {
+        "text": "大蛇や豹やスズメバチを捕らえ、天空神から物語を買い取った",
+        "claimIds": ["amg-mn-myth-stories"]
+      }
+    },
+    {
+      "label": "舞台",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "古い神のひとりとしてアメリカに生きる",
+        "claimIds": ["amg-mn-work", "amg-mn-cmp-1"]
+      },
+      "inMyth": {
+        "text": "物語が「蜘蛛の物語」と呼ばれるようになった由来を語る民話",
+        "claimIds": ["amg-mn-myth-stories"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "amg-mn-work",

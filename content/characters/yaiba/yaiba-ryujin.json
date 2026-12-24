@@ -41,6 +41,44 @@
       "claimIds": ["yb-ryujin-myth", "yb-ryujin-work", "yb-ryujin-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "かぐやに求められた玉",
+      "verdict": "common",
+      "inWork": {
+        "text": "かぐやの要求で龍神の玉を探す",
+        "claimIds": ["yb-ryujin-work"]
+      },
+      "inMyth": {
+        "text": "かぐや姫に、龍の首の五色に光る玉を求められる",
+        "claimIds": ["yb-ryujin-myth"]
+      }
+    },
+    {
+      "label": "玉探しの結果",
+      "verdict": "different",
+      "inWork": {
+        "text": "玉の力を得る",
+        "claimIds": ["yb-ryujin-work"]
+      },
+      "inMyth": {
+        "text": "激しい風と雷に遭い、神に祈る",
+        "claimIds": ["yb-ryujin-myth"]
+      }
+    },
+    {
+      "label": "かぐやへの反発",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "力でかぐやを退ける",
+        "claimIds": ["yb-ryujin-work"]
+      },
+      "inMyth": {
+        "text": "「大盗人」と述べ、家のあたりを避ける",
+        "claimIds": ["yb-ryujin-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-ryujin-work",

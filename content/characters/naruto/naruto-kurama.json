@@ -66,6 +66,47 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "九尾の狐",
+      "verdict": "common",
+      "inWork": {
+        "text": "九尾の妖狐",
+        "claimIds": ["naruto-kurama-work"]
+      },
+      "inMyth": {
+        "text": "九本の尾をもつ獣",
+        "claimIds": ["naruto-kurama-myth-shanhaijing"]
+      }
+    },
+    {
+      "label": "恐れられる力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "少年の体内に封印される",
+        "claimIds": ["naruto-kurama-work"]
+      },
+      "inMyth": {
+        "text": "人を食い、王を惑わして国を傾ける",
+        "claimIds": [
+          "naruto-kurama-myth-shanhaijing",
+          "naruto-kurama-myth-daji"
+        ]
+      }
+    },
+    {
+      "label": "人との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "主人公の相棒となる",
+        "claimIds": ["naruto-kurama-work", "naruto-kurama-cmp"]
+      },
+      "inMyth": {
+        "text": "人に取り憑いて災いをもたらす",
+        "claimIds": ["naruto-kurama-myth-daji"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "naruto-kurama-work",

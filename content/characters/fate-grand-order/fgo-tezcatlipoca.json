@@ -76,6 +76,64 @@
       "claimIds": ["fgo-tezcatlipoca-cmp", "fgo-tezcatlipoca-work-gun"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "争いを好む神",
+      "verdict": "common",
+      "inWork": {
+        "text": "たえず「戦いの種」を探す",
+        "claimIds": ["fgo-tezcatlipoca-work-war"]
+      },
+      "inMyth": {
+        "text": "人々を互いにけしかけて戦わせると恐れられた",
+        "claimIds": ["fgo-tezcatlipoca-myth-war"]
+      }
+    },
+    {
+      "label": "戦いの起こし方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "武器を与えて戦争を待つ武器商人にたとえられる",
+        "claimIds": ["fgo-tezcatlipoca-work-war", "fgo-tezcatlipoca-cmp"]
+      },
+      "inMyth": {
+        "text": "地上を歩き、敵意と不和を引き起こす",
+        "claimIds": ["fgo-tezcatlipoca-myth-war"]
+      }
+    },
+    {
+      "label": "全能の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "未来を見通し、万象を操作する",
+        "claimIds": ["fgo-tezcatlipoca-work-power"]
+      },
+      "inMyth": {
+        "text": "「全能の神」と呼ばれ、人の心の秘密を知る",
+        "claimIds": ["fgo-tezcatlipoca-myth-almighty"]
+      }
+    },
+    {
+      "label": "ケツァル・コアトルとの因縁",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "からかうのが大好きなライバル",
+        "claimIds": ["fgo-tezcatlipoca-work-rival"]
+      },
+      "inMyth": {
+        "text": "老人に化けて酒を飲ませ、国を去らせた",
+        "claimIds": ["fgo-tezcatlipoca-myth-quetzalcoatl"]
+      }
+    },
+    {
+      "label": "近代兵器",
+      "verdict": "original",
+      "inWork": {
+        "text": "「いいオモチャ」として愛でるが、使うのは下手",
+        "claimIds": ["fgo-tezcatlipoca-work-gun"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-tezcatlipoca-work",

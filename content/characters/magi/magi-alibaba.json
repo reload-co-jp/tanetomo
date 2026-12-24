@@ -43,6 +43,44 @@
       "claimIds": ["magi-alibaba-myth", "magi-alibaba-work", "magi-alibaba-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『千夜一夜物語』にちなむアリババ",
+        "claimIds": ["magi-names-alibaba", "magi-alibaba-work"]
+      },
+      "inMyth": {
+        "text": "アリババ",
+        "claimIds": ["magi-alibaba-myth"]
+      }
+    },
+    {
+      "label": "財宝への道",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "迷宮「アモン」を攻略する",
+        "claimIds": ["magi-alibaba-work", "magi-alibaba-cmp"]
+      },
+      "inMyth": {
+        "text": "「開け、ゴマ」の呪文で洞窟に入る",
+        "claimIds": ["magi-alibaba-myth"]
+      }
+    },
+    {
+      "label": "身分",
+      "verdict": "different",
+      "inWork": {
+        "text": "元バルバッド第三王子",
+        "claimIds": ["magi-alibaba-work"]
+      },
+      "inMyth": {
+        "text": "きこり",
+        "claimIds": ["magi-alibaba-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-names-alibaba",

@@ -95,6 +95,52 @@
       "claimIds": ["fsn-gil-work-ea", "fsn-gil-myth-ee", "fsn-gil-cmp-ee"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "王としての姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "人類最古の英雄王で、神性をもつ",
+        "claimIds": ["fsn-gil-work-origin"]
+      },
+      "inMyth": {
+        "text": "ウルクの王で、三分の二は神",
+        "claimIds": ["fsn-gil-myth-king"]
+      }
+    },
+    {
+      "label": "エンキドゥ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神を律する「天の鎖（エルキドゥ）」の名となる",
+        "claimIds": ["fsn-gil-work-chain", "fsn-gil-cmp-chain"]
+      },
+      "inMyth": {
+        "text": "粘土から造られ、ともに天の牡牛を倒した友",
+        "claimIds": ["fsn-gil-myth-enkidu", "fsn-gil-myth-bull"]
+      }
+    },
+    {
+      "label": "エヌマ・エリシュ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "空間を切断する一撃の名",
+        "claimIds": ["fsn-gil-work-ea", "fsn-gil-cmp-ee"]
+      },
+      "inMyth": {
+        "text": "別の創世神話の題名で、マルドゥクがティアマトを裂く",
+        "claimIds": ["fsn-gil-myth-ee"]
+      }
+    },
+    {
+      "label": "万物の所有者",
+      "verdict": "original",
+      "inWork": {
+        "text": "この世の全ては自分の所有物だと言う",
+        "claimIds": ["fsn-gil-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-gil-work",

@@ -47,6 +47,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "実りを握る女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "豊穣の女神で、街の食料の大半を供給する",
+        "claimIds": ["danmachi-demeter-work-1"]
+      },
+      "inMyth": {
+        "text": "大地の実りを左右する力をもつ",
+        "claimIds": ["danmachi-demeter-myth-famine"]
+      }
+    },
+    {
+      "label": "気性",
+      "verdict": "different",
+      "inWork": {
+        "text": "大らかで、だれも敵意を抱けない",
+        "claimIds": ["danmachi-demeter-work-1"]
+      },
+      "inMyth": {
+        "text": "娘に会うまで実りをもたらさないと誓った",
+        "claimIds": ["danmachi-demeter-myth-famine"]
+      }
+    },
+    {
+      "label": "力の示し方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "農場をもつ組織として食料を届ける",
+        "claimIds": ["danmachi-demeter-work-1", "danmachi-demeter-cmp"]
+      },
+      "inMyth": {
+        "text": "実りを止めることで神々に抵抗した",
+        "claimIds": ["danmachi-demeter-myth-famine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "danmachi-demeter-work-1",

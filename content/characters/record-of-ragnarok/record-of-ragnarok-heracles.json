@@ -105,6 +105,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人から神へ",
+      "verdict": "common",
+      "inWork": {
+        "text": "人から神に成った闘神",
+        "claimIds": ["ror-heracles-work"]
+      },
+      "inMyth": {
+        "text": "苦難を終え、神々のもとで不死となった",
+        "claimIds": ["ror-heracles-myth-deified"]
+      }
+    },
+    {
+      "label": "棍棒",
+      "verdict": "common",
+      "inWork": {
+        "text": "獅子の頭をかたどった棍棒",
+        "claimIds": ["ror-heracles-work-club"]
+      },
+      "inMyth": {
+        "text": "ネメアで自ら切り出した棍棒",
+        "claimIds": ["ror-heracles-myth-club"]
+      }
+    },
+    {
+      "label": "十二の難業",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "体を蝕む「十二の災禍と罪過」",
+        "claimIds": ["ror-heracles-work-labors", "ror-heracles-cmp-labors"]
+      },
+      "inMyth": {
+        "text": "課された功業が合わせて十二となった",
+        "claimIds": ["ror-heracles-myth-labors", "ror-heracles-myth-twelve"]
+      }
+    },
+    {
+      "label": "人類への思い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人類を愛し、滅亡に反対する",
+        "claimIds": ["ror-heracles-work", "ror-heracles-cmp-between"]
+      },
+      "inMyth": {
+        "text": "人間の母から生まれた英雄",
+        "claimIds": ["ror-heracles-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-heracles-work",

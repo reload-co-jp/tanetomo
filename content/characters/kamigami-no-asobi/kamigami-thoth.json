@@ -57,6 +57,44 @@
       "claimIds": ["kami-thoth-cmp", "kami-thoth-myth-hermes"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "知恵の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "学園の教師を務める",
+        "claimIds": ["kami-thoth-work"]
+      },
+      "inMyth": {
+        "text": "心臓の計量の結果を記録する書記",
+        "claimIds": ["kami-thoth-myth-scribe"]
+      }
+    },
+    {
+      "label": "「カドゥケウス」の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヘルメスの杖の名を姓にもつ",
+        "claimIds": ["kami-thoth-work", "kami-thoth-cmp"]
+      },
+      "inMyth": {
+        "text": "ヘルメスの名で呼ばれた",
+        "claimIds": ["kami-thoth-myth-hermes"]
+      }
+    },
+    {
+      "label": "アヌビスとの縁",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アヌビスの言葉を理解できる",
+        "claimIds": ["kami-thoth-work"]
+      },
+      "inMyth": {
+        "text": "心臓の計量の場面に登場する",
+        "claimIds": ["kami-thoth-myth-scribe"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-thoth-work",

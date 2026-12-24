@@ -87,6 +87,60 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "伏竜",
+      "verdict": "common",
+      "inWork": {
+        "text": "水鏡先生から「伏竜（臥龍）」と称される",
+        "claimIds": ["yks-zl-work-fukuryu"]
+      },
+      "inMyth": {
+        "text": "徐庶が「臥龍です」と推薦する",
+        "claimIds": ["yks-zl-myth-name"]
+      }
+    },
+    {
+      "label": "三顧の礼",
+      "verdict": "common",
+      "inWork": {
+        "text": "劉備に三顧の礼で迎えられる",
+        "claimIds": ["yks-zl-work"]
+      },
+      "inMyth": {
+        "text": "「三たび往きて、乃ち見る」と記される",
+        "claimIds": ["yks-zl-myth-visits"]
+      }
+    },
+    {
+      "label": "身なり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "羽扇を携え、四輪車で動く",
+        "claimIds": ["yks-zl-work-fan"]
+      },
+      "inMyth": {
+        "text": "綸巾をかぶり、鶴氅をまとう",
+        "claimIds": ["yks-zl-myth-look"]
+      }
+    },
+    {
+      "label": "羽扇を持つわけ",
+      "verdict": "original",
+      "inWork": {
+        "text": "会話を盗み聞きされないため",
+        "claimIds": ["yks-zl-work-fan"]
+      }
+    },
+    {
+      "label": "発明家",
+      "verdict": "original",
+      "inWork": {
+        "text": "木獣や連弩などを発明する",
+        "claimIds": ["yks-zl-work-fan"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yks-zl-work",

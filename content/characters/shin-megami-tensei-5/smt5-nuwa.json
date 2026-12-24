@@ -39,6 +39,48 @@
       "claimIds": ["smt5-nuwa-work", "smt5-nuwa-myth", "smt5-nuwa-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "人類を創生したとされる女神",
+        "claimIds": ["smt5-nuwa-work"]
+      },
+      "inMyth": {
+        "text": "太古の世界を救う女神・女媧",
+        "claimIds": ["smt5-nuwa-myth"]
+      }
+    },
+    {
+      "label": "世界への関わり",
+      "verdict": "different",
+      "inWork": {
+        "text": "王座の破壊と、神・悪魔の一掃をめざす",
+        "claimIds": ["smt5-nuwa-work", "smt5-nuwa-cmp"]
+      },
+      "inMyth": {
+        "text": "裂けた天を石で補い、柱を立てた",
+        "claimIds": ["smt5-nuwa-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "人型から半人半蛇のような姿に変わる",
+        "claimIds": ["smt5-nuwa-work"]
+      }
+    },
+    {
+      "label": "八雲との関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "幼い頃の八雲と行動を共にする",
+        "claimIds": ["smt5-nuwa-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "smt5-nuwa-work",

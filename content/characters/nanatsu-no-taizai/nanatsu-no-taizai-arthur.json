@@ -53,6 +53,48 @@
       "claimIds": ["nnt-ar-myth-sword", "nnt-ar-work", "nnt-ar-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "抜いた者が王となる剣",
+      "verdict": "common",
+      "inWork": {
+        "text": "大岩の剣を引き抜いて王座に就く",
+        "claimIds": ["nnt-ar-work"]
+      },
+      "inMyth": {
+        "text": "石と鉄床の剣を抜いて正しい王と示された",
+        "claimIds": ["nnt-ar-myth-sword"]
+      }
+    },
+    {
+      "label": "剣の名",
+      "verdict": "different",
+      "inWork": {
+        "text": "岩の剣そのものがエクスカリバー",
+        "claimIds": ["nnt-ar-work", "nnt-ar-cmp-1"]
+      },
+      "inMyth": {
+        "text": "石の剣とエクスカリバーは別の剣",
+        "claimIds": ["nnt-ar-myth-sword", "nnt-ar-cmp-1"]
+      }
+    },
+    {
+      "label": "マーリンとの絆",
+      "verdict": "original",
+      "inWork": {
+        "text": "「友であり、師でもある」と信頼する",
+        "claimIds": ["nnt-ar-work-merlin"]
+      }
+    },
+    {
+      "label": "七つの大罪への憧れ",
+      "verdict": "original",
+      "inWork": {
+        "text": "英雄視し、尊敬している",
+        "claimIds": ["nnt-ar-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nnt-ar-work",

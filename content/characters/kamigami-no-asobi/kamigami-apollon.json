@@ -66,6 +66,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "美しい神",
+      "verdict": "common",
+      "inWork": {
+        "text": "眉目秀麗な太陽神",
+        "claimIds": ["kamigami-apollon-work-1"]
+      },
+      "inMyth": {
+        "text": "神々の子らのうち最も美しい",
+        "claimIds": ["kamigami-apollon-myth-twin"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "楽天的で陽気なムードメーカー",
+        "claimIds": ["kamigami-apollon-work-1", "kamigami-apollon-cmp"]
+      },
+      "inMyth": {
+        "text": "怒ると疫病の矢を射かける恐ろしい神",
+        "claimIds": ["kamigami-apollon-myth-bow"]
+      }
+    },
+    {
+      "label": "学園での姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "ドジもする生徒会長",
+        "claimIds": ["kamigami-apollon-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kamigami-apollon-work-1",

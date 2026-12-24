@@ -70,6 +70,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "雪と氷の力",
+      "verdict": "common",
+      "inWork": {
+        "text": "生まれつき雪や氷を生み出す",
+        "claimIds": ["frozen-elsa-work"]
+      },
+      "inMyth": {
+        "text": "氷の宮殿に住む雪の女王",
+        "claimIds": ["frozen-elsa-myth-queen"]
+      }
+    },
+    {
+      "label": "物語での立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "妹を思う主人公の一人",
+        "claimIds": ["frozen-elsa-work", "frozen-elsa-cmp"]
+      },
+      "inMyth": {
+        "text": "少年カイを連れ去る敵役",
+        "claimIds": ["frozen-elsa-myth-queen", "frozen-elsa-cmp"]
+      }
+    },
+    {
+      "label": "氷の城",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "恐れられて逃げ出し、自ら築く",
+        "claimIds": ["frozen-elsa-work-castle"]
+      },
+      "inMyth": {
+        "text": "さらった少年を住まわせる宮殿",
+        "claimIds": ["frozen-elsa-myth-queen"]
+      }
+    },
+    {
+      "label": "凍った心を溶かす愛",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "妹アナの自己犠牲が「真実の愛」となる",
+        "claimIds": ["frozen-elsa-work-love", "frozen-elsa-cmp"]
+      },
+      "inMyth": {
+        "text": "ゲルダの涙がカイの心臓の氷を溶かした",
+        "claimIds": ["frozen-elsa-myth-tears"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "frozen-elsa-work",

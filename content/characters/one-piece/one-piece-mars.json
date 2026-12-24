@@ -39,6 +39,56 @@
       "claimIds": ["op-mars-work", "op-mars-myth", "op-mars-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "蛇の胴体をもつ極彩色の怪鳥",
+        "claimIds": ["op-mars-work"]
+      },
+      "inMyth": {
+        "text": "蛇のような体に人の顔をもつ怪鳥",
+        "claimIds": ["op-mars-myth"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "権力者・五老星が変身した姿",
+        "claimIds": ["op-mars-work", "op-mars-cmp"]
+      },
+      "inMyth": {
+        "text": "戦乱の年に宮殿の上に現れた怪鳥",
+        "claimIds": ["op-mars-myth"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "口から炎を吐く",
+        "claimIds": ["op-mars-work"]
+      },
+      "inMyth": {
+        "text": "剣のように鋭い爪と、鋸のような歯",
+        "claimIds": ["op-mars-myth"]
+      }
+    },
+    {
+      "label": "戦い",
+      "verdict": "different",
+      "inWork": {
+        "text": "逃走する海賊団を襲撃する側",
+        "claimIds": ["op-mars-work"]
+      },
+      "inMyth": {
+        "text": "弓で射落とされる側",
+        "claimIds": ["op-mars-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-mars-work",

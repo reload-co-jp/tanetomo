@@ -58,6 +58,52 @@
       "claimIds": ["hk91-pb-myth-ran", "hk91-pb-work-memory", "hk91-pb-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "大人になること",
+      "verdict": "different",
+      "inWork": {
+        "text": "弁護士となり、家庭をもつ",
+        "claimIds": ["hk91-pb-work", "hk91-pb-cmp-1"]
+      },
+      "inMyth": {
+        "text": "いつまでも小さな男の子でいたいと言う",
+        "claimIds": ["hk91-pb-myth-one", "hk91-pb-myth-ran"]
+      }
+    },
+    {
+      "label": "逃げ出した赤ん坊",
+      "verdict": "common",
+      "inWork": {
+        "text": "赤ん坊のころ母のもとから逃げ出した",
+        "claimIds": ["hk91-pb-work-memory"]
+      },
+      "inMyth": {
+        "text": "生まれた日に逃げ出したと語る",
+        "claimIds": ["hk91-pb-myth-ran"]
+      }
+    },
+    {
+      "label": "空を飛ぶ力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "失っていたが、息子の誕生を思い出して取り戻す",
+        "claimIds": ["hk91-pb-work-memory", "hk91-pb-cmp-1"]
+      },
+      "inMyth": {
+        "text": "大人にならずネバーランドで遊び続ける",
+        "claimIds": ["hk91-pb-myth-ran"]
+      }
+    },
+    {
+      "label": "ウェンディとのその後",
+      "verdict": "original",
+      "inWork": {
+        "text": "年をとった彼女の孫娘モイラと結婚する",
+        "claimIds": ["hk91-pb-work", "hk91-pb-work-memory"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hk91-pb-work",

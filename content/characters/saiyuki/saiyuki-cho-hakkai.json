@@ -58,6 +58,52 @@
       "claimIds": ["sy-hakkai-cmp", "sy-hakkai-myth-origin"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "猪悟能から、三蔵に八戒の名を与えられる",
+        "claimIds": ["sy-hakkai-work", "sy-hakkai-work-name"]
+      },
+      "inMyth": {
+        "text": "猪悟能の法名をもち、三蔵が八戒と名づけた",
+        "claimIds": ["sy-hakkai-myth-name"]
+      }
+    },
+    {
+      "label": "生まれ",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間から妖怪となる",
+        "claimIds": ["sy-hakkai-work"]
+      },
+      "inMyth": {
+        "text": "天の元帥が豚の胎に宿る",
+        "claimIds": ["sy-hakkai-myth-origin"]
+      }
+    },
+    {
+      "label": "女性をめぐる過去",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "愛する人を奪われ、報復する",
+        "claimIds": ["sy-hakkai-work", "sy-hakkai-cmp"]
+      },
+      "inMyth": {
+        "text": "嫦娥に戯れて下界に落とされる",
+        "claimIds": ["sy-hakkai-myth-origin"]
+      }
+    },
+    {
+      "label": "ジープ",
+      "verdict": "original",
+      "inWork": {
+        "text": "ジープに変身した白竜を運転する",
+        "claimIds": ["sy-hakkai-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sy-hakkai-work",

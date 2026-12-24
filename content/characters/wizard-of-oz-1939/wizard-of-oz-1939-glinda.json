@@ -62,6 +62,68 @@
       "claimIds": ["wo-gl-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "どの魔女か",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "北の良い魔女",
+        "claimIds": ["wo-gl-work", "wo-gl-film"]
+      },
+      "inMyth": {
+        "text": "南の魔女で、クワドリングの国を治める",
+        "claimIds": ["wo-gl-myth-south"]
+      }
+    },
+    {
+      "label": "出迎え",
+      "verdict": "different",
+      "inWork": {
+        "text": "シャボン玉に乗って現れる",
+        "claimIds": ["wo-gl-work"]
+      },
+      "inMyth": {
+        "text": "北の魔女が迎え、額にキスをして守りのしるしを残す",
+        "claimIds": ["wo-gl-myth-north"]
+      }
+    },
+    {
+      "label": "魔女の靴",
+      "verdict": "different",
+      "inWork": {
+        "text": "ルビーの靴を魔法で足に移す",
+        "claimIds": ["wo-gl-work"]
+      },
+      "inMyth": {
+        "text": "残った銀の靴を北の魔女が与える",
+        "claimIds": ["wo-gl-myth-north"]
+      }
+    },
+    {
+      "label": "帰り道を教える",
+      "verdict": "common",
+      "inWork": {
+        "text": "靴で帰れることを旅の終わりに告げる",
+        "claimIds": ["wo-gl-work"]
+      },
+      "inMyth": {
+        "text": "靴の使い方を物語の終わりに教える",
+        "claimIds": ["wo-gl-myth-south"]
+      }
+    },
+    {
+      "label": "知っていたこと",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "初めから帰れたと明かす",
+        "claimIds": ["wo-gl-work"]
+      },
+      "inMyth": {
+        "text": "北の魔女とは別人で、終わりに登場して教える",
+        "claimIds": ["wo-gl-myth-north", "wo-gl-myth-south"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "wo-gl-work",

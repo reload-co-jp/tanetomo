@@ -68,6 +68,44 @@
       "claimIds": ["dc-conan-myth-doyle", "dc-conan-work-voice", "dc-conan-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "江戸川乱歩とアーサー・コナン・ドイルを合わせて名乗る",
+        "claimIds": ["dc-conan-work-name"]
+      },
+      "inMyth": {
+        "text": "ホームズを生んだ作者がアーサー・コナン・ドイル",
+        "claimIds": ["dc-conan-myth-doyle"]
+      }
+    },
+    {
+      "label": "ホームズの推理論",
+      "verdict": "common",
+      "inWork": {
+        "text": "『四つの署名』の推理論を好きな言葉に挙げる",
+        "claimIds": ["dc-conan-work-holmes"]
+      },
+      "inMyth": {
+        "text": "「不可能なものを消去したら、残ったものが真実」と語る",
+        "claimIds": ["dc-conan-myth-quote"]
+      }
+    },
+    {
+      "label": "推理の伝え方",
+      "verdict": "different",
+      "inWork": {
+        "text": "大人を眠らせ、その声を真似て真相を語る",
+        "claimIds": ["dc-conan-work-voice", "dc-conan-cmp"]
+      },
+      "inMyth": {
+        "text": "「諮問探偵」を名乗り、自ら推理を語る",
+        "claimIds": ["dc-conan-myth-doyle", "dc-conan-myth-quote"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dc-conan-work-name",

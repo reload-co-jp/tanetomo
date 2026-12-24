@@ -67,6 +67,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "蛇を扱う",
+      "verdict": "common",
+      "inWork": {
+        "text": "王宮内でヘビを飼う",
+        "claimIds": ["hs-olympias-work"]
+      },
+      "inMyth": {
+        "text": "祭儀のため、飼いならした大きな蛇を用意した",
+        "claimIds": ["hs-olympias-myth-serpents"]
+      }
+    },
+    {
+      "label": "陰謀への疑い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "新しい王妃の毒殺をたくらむ",
+        "claimIds": ["hs-olympias-plot", "hs-olympias-cmp"]
+      },
+      "inMyth": {
+        "text": "フィリッポス暗殺で非難の大半を向けられた",
+        "claimIds": ["hs-olympias-myth-blame"]
+      }
+    },
+    {
+      "label": "息子への仕打ち",
+      "verdict": "original",
+      "inWork": {
+        "text": "化粧であざを消し、別人格を育てる",
+        "claimIds": ["hs-olympias-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-olympias-work",

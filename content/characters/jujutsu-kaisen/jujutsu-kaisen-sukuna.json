@@ -75,6 +75,56 @@
       "claimIds": ["jjk-sukuna-myth-defeat", "jjk-sukuna-cmp-hida"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "二つの顔と四本の腕",
+        "claimIds": ["jjk-sukuna-work-origin", "jjk-sukuna-work-form"]
+      },
+      "inMyth": {
+        "text": "一つの体に二つの顔、四本の手",
+        "claimIds": ["jjk-sukuna-myth"]
+      }
+    },
+    {
+      "label": "悪としての性格",
+      "verdict": "common",
+      "inWork": {
+        "text": "「呪いの王」と呼ばれる最強の呪術師",
+        "claimIds": ["jjk-sukuna-work", "jjk-sukuna-work-origin"]
+      },
+      "inMyth": {
+        "text": "人民を略奪して楽しんだ",
+        "claimIds": ["jjk-sukuna-myth-defeat"]
+      }
+    },
+    {
+      "label": "倒された後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "20本の指に力を封じられる",
+        "claimIds": ["jjk-sukuna-work", "jjk-sukuna-cmp-fingers"]
+      },
+      "inMyth": {
+        "text": "朝廷が遣わした武将に誅された",
+        "claimIds": ["jjk-sukuna-myth-defeat"]
+      }
+    },
+    {
+      "label": "武器と戦い方",
+      "verdict": "different",
+      "inWork": {
+        "text": "呪術",
+        "claimIds": ["jjk-sukuna-work"]
+      },
+      "inMyth": {
+        "text": "四本の手で弓矢を用い、剣を帯びる",
+        "claimIds": ["jjk-sukuna-myth", "jjk-sukuna-myth-defeat"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jjk-sukuna-work",

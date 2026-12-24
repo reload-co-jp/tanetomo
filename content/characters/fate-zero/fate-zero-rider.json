@@ -99,6 +99,68 @@
       "claimIds": ["fz-ri-work-wish", "fz-ri-myth-ganges", "fz-ri-cmp-dream"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゴルディオンの結び目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦車「ゴルディアス・ホイール」になる",
+        "claimIds": ["fz-ri-work-chariot", "fz-ri-cmp-gordian"]
+      },
+      "inMyth": {
+        "text": "荷車の結び目を解けば全世界の王になるとされた",
+        "claimIds": ["fz-ri-myth-gordian"]
+      }
+    },
+    {
+      "label": "王の仲間たち",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "遠征軍を呼び出す「王の軍勢（ヘタイロイ）」",
+        "claimIds": ["fz-ri-work-army"]
+      },
+      "inMyth": {
+        "text": "側近たちが「仲間」と呼ばれた",
+        "claimIds": ["fz-ri-myth-companions"]
+      }
+    },
+    {
+      "label": "『イリアス』",
+      "verdict": "common",
+      "inWork": {
+        "text": "肌身離さず持ち歩く",
+        "claimIds": ["fz-ri-work-iliad"]
+      },
+      "inMyth": {
+        "text": "短剣とともにいつも枕の下に置いた",
+        "claimIds": ["fz-ri-myth-iliad"]
+      }
+    },
+    {
+      "label": "愛馬ブケファラス",
+      "verdict": "common",
+      "inWork": {
+        "text": "王の軍勢の一員",
+        "claimIds": ["fz-ri-work-army"]
+      },
+      "inMyth": {
+        "text": "少年のころ、影におびえる暴れ馬を乗りこなした",
+        "claimIds": ["fz-ri-myth-bucephalas"]
+      }
+    },
+    {
+      "label": "世界征服の夢",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "受肉して再び征服に挑むことを願う",
+        "claimIds": ["fz-ri-work-wish", "fz-ri-cmp-dream"]
+      },
+      "inMyth": {
+        "text": "兵に反対され、ガンジス川を前に引き返した",
+        "claimIds": ["fz-ri-myth-ganges"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fz-ri-work",

@@ -39,6 +39,56 @@
       "claimIds": ["smt5-tiamat-work", "smt5-tiamat-myth", "smt5-tiamat-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "討たれる女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "主人公に討伐される",
+        "claimIds": ["smt5-tiamat-work"]
+      },
+      "inMyth": {
+        "text": "マルドゥクに矢で射抜かれる",
+        "claimIds": ["smt5-tiamat-myth"]
+      }
+    },
+    {
+      "label": "討つ者",
+      "verdict": "different",
+      "inWork": {
+        "text": "主人公とアオガミの合一した姿",
+        "claimIds": ["smt5-tiamat-work", "smt5-tiamat-cmp"]
+      },
+      "inMyth": {
+        "text": "神マルドゥク",
+        "claimIds": ["smt5-tiamat-myth"]
+      }
+    },
+    {
+      "label": "現れ方",
+      "verdict": "different",
+      "inWork": {
+        "text": "召喚されて現れる",
+        "claimIds": ["smt5-tiamat-work"]
+      },
+      "inMyth": {
+        "text": "神々の戦いの相手として立つ",
+        "claimIds": ["smt5-tiamat-myth"]
+      }
+    },
+    {
+      "label": "倒された後",
+      "verdict": "different",
+      "inWork": {
+        "text": "討伐で決着する",
+        "claimIds": ["smt5-tiamat-work"]
+      },
+      "inMyth": {
+        "text": "体を裂かれ、天と地になる",
+        "claimIds": ["smt5-tiamat-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "smt5-tiamat-work",

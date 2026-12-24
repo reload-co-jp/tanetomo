@@ -106,6 +106,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "左目の天照",
+      "verdict": "common",
+      "inWork": {
+        "text": "左目に瞳術「天照」が宿る",
+        "claimIds": ["n-sasuke-work-eyes", "n-sasuke-cmp-left"]
+      },
+      "inMyth": {
+        "text": "左の目から天照大御神が生まれた",
+        "claimIds": ["n-sasuke-myth-left"]
+      }
+    },
+    {
+      "label": "加具土命",
+      "verdict": "different",
+      "inWork": {
+        "text": "黒炎を制御する術",
+        "claimIds": ["n-sasuke-work-eyes", "n-sasuke-cmp-kagutsuchi"]
+      },
+      "inMyth": {
+        "text": "母を焼いて死なせた火の神",
+        "claimIds": ["n-sasuke-myth-kagutsuchi"]
+      }
+    },
+    {
+      "label": "須佐能乎",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦いを経て進化する異能の力",
+        "claimIds": ["n-sasuke-work-susanoo"]
+      },
+      "inMyth": {
+        "text": "ヤマタノオロチを斬った神",
+        "claimIds": ["n-sasuke-myth-orochi"]
+      }
+    },
+    {
+      "label": "草薙の剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "大蛇丸と同じ名の直刀をもつ",
+        "claimIds": ["n-sasuke-work-kusanagi"]
+      },
+      "inMyth": {
+        "text": "オロチの尾から現れ、野火の草を刈り払った剣",
+        "claimIds": ["n-sasuke-myth-orochi", "n-sasuke-myth-yamatotakeru"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "n-sasuke-work",

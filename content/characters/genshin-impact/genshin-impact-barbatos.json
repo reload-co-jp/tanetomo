@@ -44,6 +44,44 @@
       "claimIds": ["gi-bb-myth", "gi-bb-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "風神バルバトス",
+        "claimIds": ["gi-bb-work"]
+      },
+      "inMyth": {
+        "text": "悪魔バルバトス",
+        "claimIds": ["gi-bb-myth"]
+      }
+    },
+    {
+      "label": "存在の種類",
+      "verdict": "different",
+      "inWork": {
+        "text": "国を加護する神",
+        "claimIds": ["gi-bb-work"]
+      },
+      "inMyth": {
+        "text": "多くの従者を率いる悪魔の公爵",
+        "claimIds": ["gi-bb-myth"]
+      }
+    },
+    {
+      "label": "空とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "風を司る",
+        "claimIds": ["gi-bb-work", "gi-bb-cmp"]
+      },
+      "inMyth": {
+        "text": "鳥のさえずりを理解させる",
+        "claimIds": ["gi-bb-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-bb-work",

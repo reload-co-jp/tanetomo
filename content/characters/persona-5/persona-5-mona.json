@@ -54,6 +54,52 @@
       "claimIds": ["p5-mona-work", "p5-mona-myth", "p5-mona-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゾロ",
+      "verdict": "common",
+      "inWork": {
+        "text": "最初のペルソナ",
+        "claimIds": ["p5-mona-work"]
+      },
+      "inMyth": {
+        "text": "圧政と戦う覆面の剣士",
+        "claimIds": ["p5-mona-myth"]
+      }
+    },
+    {
+      "label": "素顔の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ペルソナがディエゴに変わる",
+        "claimIds": ["p5-mona-work", "p5-mona-cmp"]
+      },
+      "inMyth": {
+        "text": "正体は貴族ドン・ディエゴ・ベガ",
+        "claimIds": ["p5-mona-myth"]
+      }
+    },
+    {
+      "label": "隠された自分",
+      "verdict": "different",
+      "inWork": {
+        "text": "自分の本来の姿も記憶も知らない",
+        "claimIds": ["p5-mona-work", "p5-mona-cmp"]
+      },
+      "inMyth": {
+        "text": "自分の意思で正体を隠している",
+        "claimIds": ["p5-mona-myth"]
+      }
+    },
+    {
+      "label": "猫の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "黒猫だが、猫であることを否定する",
+        "claimIds": ["p5-mona-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p5-mona-work",

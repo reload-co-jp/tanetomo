@@ -58,6 +58,44 @@
       "claimIds": ["kami-hades-cmp", "kami-hades-myth-hated"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥府の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "冥府の神",
+        "claimIds": ["kami-hades-work"]
+      },
+      "inMyth": {
+        "text": "くじで闇の世界を得た",
+        "claimIds": ["kami-hades-myth-lot"]
+      }
+    },
+    {
+      "label": "アイドネウスの名",
+      "verdict": "common",
+      "inWork": {
+        "text": "姓として名乗る",
+        "claimIds": ["kami-hades-work"]
+      },
+      "inMyth": {
+        "text": "讃歌でのハデスの呼び名の一つ",
+        "claimIds": ["kami-hades-myth-name"]
+      }
+    },
+    {
+      "label": "避けられる神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "不幸の呪いを負い、自ら距離を置く",
+        "claimIds": ["kami-hades-work", "kami-hades-cmp"]
+      },
+      "inMyth": {
+        "text": "人間に最も憎まれる神とされる",
+        "claimIds": ["kami-hades-myth-hated"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-hades-work",

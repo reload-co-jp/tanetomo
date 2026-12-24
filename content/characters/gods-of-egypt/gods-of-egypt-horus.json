@@ -63,6 +63,56 @@
       "claimIds": ["goe-ho-myth-eye", "goe-ho-work", "goe-ho-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "目を奪われる",
+      "verdict": "common",
+      "inWork": {
+        "text": "セトに両目を奪われる",
+        "claimIds": ["goe-ho-work"]
+      },
+      "inMyth": {
+        "text": "セトに目を奪われた",
+        "claimIds": ["goe-ho-myth-eye"]
+      }
+    },
+    {
+      "label": "目を癒やす者",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間の盗賊ベックが取り戻す",
+        "claimIds": ["goe-ho-cmp-1", "goe-ho-work"]
+      },
+      "inMyth": {
+        "text": "ハトホルがガゼルの乳で癒やした",
+        "claimIds": ["goe-ho-myth-eye"]
+      }
+    },
+    {
+      "label": "父の仇討ち",
+      "verdict": "common",
+      "inWork": {
+        "text": "仇を討つことを自分の運命と考える",
+        "claimIds": ["goe-ho-work-ra"]
+      },
+      "inMyth": {
+        "text": "父オシリスに鍛えられ、セトに勝利した",
+        "claimIds": ["goe-ho-myth-train", "goe-ho-myth-win"]
+      }
+    },
+    {
+      "label": "王位争い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戴冠式の場で父を殺され、王位を奪われる",
+        "claimIds": ["goe-ho-work"]
+      },
+      "inMyth": {
+        "text": "セトと王位を争う",
+        "claimIds": ["goe-ho-myth-eye"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "goe-ho-work",

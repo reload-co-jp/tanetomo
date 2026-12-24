@@ -53,6 +53,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々の代表",
+        "claimIds": ["kamigami-zeus-work-1"]
+      },
+      "inMyth": {
+        "text": "「神々と人間の父」と呼ばれる",
+        "claimIds": ["kamigami-zeus-myth-father"]
+      }
+    },
+    {
+      "label": "力の使い方",
+      "verdict": "different",
+      "inWork": {
+        "text": "神々の力を封じ、人間を学ばせる",
+        "claimIds": ["kamigami-zeus-work-1", "kamigami-zeus-cmp"]
+      },
+      "inMyth": {
+        "text": "ティタンに勝ち、天空の支配を得た",
+        "claimIds": ["kamigami-zeus-myth-lot"]
+      }
+    },
+    {
+      "label": "箱庭",
+      "verdict": "original",
+      "inWork": {
+        "text": "各地の神話の神々を学校に集める",
+        "claimIds": ["kamigami-zeus-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kamigami-zeus-work-1",

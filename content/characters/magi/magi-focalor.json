@@ -47,6 +47,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "風の力",
+      "verdict": "common",
+      "inWork": {
+        "text": "竜巻を起こす",
+        "claimIds": ["magi-focalor-work-1"]
+      },
+      "inMyth": {
+        "text": "風と海を支配する",
+        "claimIds": ["magi-focalor-myth-wind"]
+      }
+    },
+    {
+      "label": "船とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "船乗りシンドバッドに由来する王に仕える",
+        "claimIds": ["magi-focalor-work-1", "magi-focalor-cmp"]
+      },
+      "inMyth": {
+        "text": "軍船を転覆させ、人を水に沈める",
+        "claimIds": ["magi-focalor-myth-wind"]
+      }
+    },
+    {
+      "label": "支配と服従",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「支配と服従のジン」とされる",
+        "claimIds": ["magi-focalor-work-1"]
+      },
+      "inMyth": {
+        "text": "命じられれば害を加えない",
+        "claimIds": ["magi-focalor-myth-wind"]
+      }
+    },
+    {
+      "label": "宿る道具",
+      "verdict": "original",
+      "inWork": {
+        "text": "右手首の銀の腕輪",
+        "claimIds": ["magi-focalor-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-focalor-work-1",

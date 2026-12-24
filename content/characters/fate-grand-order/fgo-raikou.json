@@ -57,6 +57,44 @@
       "claimIds": ["fgo-raikou-cmp", "fgo-raikou-myth-ushioni"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別と人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "母性的な女性",
+        "claimIds": ["fgo-raikou-work"]
+      },
+      "inMyth": {
+        "text": "妖怪退治の太刀をもつ武将",
+        "claimIds": ["fgo-raikou-myth-onikiri", "fgo-raikou-myth-ushioni"]
+      }
+    },
+    {
+      "label": "母と牛の鬼",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "一人のなかに母性と牛の鬼の面をもつ",
+        "claimIds": ["fgo-raikou-work", "fgo-raikou-cmp"]
+      },
+      "inMyth": {
+        "text": "母の姿で現れた牛鬼を、頼光が斬る",
+        "claimIds": ["fgo-raikou-myth-ushioni"]
+      }
+    },
+    {
+      "label": "鬼・妖怪との戦い",
+      "verdict": "common",
+      "inWork": {
+        "text": "鬼と深くかかわる武人として描かれる",
+        "claimIds": ["fgo-raikou-work"]
+      },
+      "inMyth": {
+        "text": "太刀を渡辺綱に授けて妖怪を討たせた",
+        "claimIds": ["fgo-raikou-myth-onikiri"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-raikou-work",

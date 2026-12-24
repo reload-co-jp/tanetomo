@@ -50,6 +50,55 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "大きな体",
+      "verdict": "common",
+      "inWork": {
+        "text": "張飛よりも背の高い大男",
+        "claimIds": ["soten-koro-zhuge-liang-work-1"]
+      },
+      "inMyth": {
+        "text": "身の丈八尺",
+        "claimIds": ["soten-koro-zhuge-liang-myth-look"]
+      }
+    },
+    {
+      "label": "仙人のような雰囲気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "桃源郷のような場所に住む、妖しい異才",
+        "claimIds": [
+          "soten-koro-zhuge-liang-work-1",
+          "soten-koro-zhuge-liang-cmp"
+        ]
+      },
+      "inMyth": {
+        "text": "仙人のような風格がある",
+        "claimIds": ["soten-koro-zhuge-liang-myth-look"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "筋骨隆々",
+        "claimIds": ["soten-koro-zhuge-liang-work-1"]
+      },
+      "inMyth": {
+        "text": "顔は冠の玉のようで、鶴氅をまとう",
+        "claimIds": ["soten-koro-zhuge-liang-myth-look"]
+      }
+    },
+    {
+      "label": "少年時代",
+      "verdict": "original",
+      "inWork": {
+        "text": "神秘的な少年として先に登場する",
+        "claimIds": ["soten-koro-zhuge-liang-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "soten-koro-zhuge-liang-work-1",

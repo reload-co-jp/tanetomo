@@ -45,6 +45,52 @@
       "claimIds": ["lb-leon-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ネメアの獅子",
+      "verdict": "common",
+      "inWork": {
+        "text": "本性は「ネメアの獅子」",
+        "claimIds": ["lb-leon-work"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスが皮を持ち帰るよう命じられた獅子",
+        "claimIds": ["lb-myth-lion"]
+      }
+    },
+    {
+      "label": "強さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "十二星天で最強",
+        "claimIds": ["lb-leon-work"]
+      },
+      "inMyth": {
+        "text": "傷つけられず、矢も効かない",
+        "claimIds": ["lb-myth-lion"]
+      }
+    },
+    {
+      "label": "敗れた後",
+      "verdict": "different",
+      "inWork": {
+        "text": "ルファスの軍門に下る",
+        "claimIds": ["lb-leon-work"]
+      },
+      "inMyth": {
+        "text": "首を絞められて死ぬ",
+        "claimIds": ["lb-myth-lion"]
+      }
+    },
+    {
+      "label": "忠誠心",
+      "verdict": "original",
+      "inWork": {
+        "text": "薄く、主の封印を機に契約を破棄する",
+        "claimIds": ["lb-leon-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-leon-work",

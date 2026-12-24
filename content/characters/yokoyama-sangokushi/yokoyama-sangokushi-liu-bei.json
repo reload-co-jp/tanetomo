@@ -67,6 +67,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "桃園の誓い",
+      "verdict": "common",
+      "inWork": {
+        "text": "関羽・張飛と義兄弟になる",
+        "claimIds": ["yks-lb-work"]
+      },
+      "inMyth": {
+        "text": "桃園で同じ日に死ぬことを願い、誓う",
+        "claimIds": ["yks-lb-myth-oath"]
+      }
+    },
+    {
+      "label": "三顧の礼",
+      "verdict": "common",
+      "inWork": {
+        "text": "諸葛亮を得て道を定める",
+        "claimIds": ["yks-lb-work"]
+      },
+      "inMyth": {
+        "text": "三度目の訪問で会い、目覚めを待つ",
+        "claimIds": ["yks-lb-myth-visit"]
+      }
+    },
+    {
+      "label": "暮らし",
+      "verdict": "original",
+      "inWork": {
+        "text": "母と筵や草履を売る心優しい青年",
+        "claimIds": ["yks-lb-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yks-lb-work",

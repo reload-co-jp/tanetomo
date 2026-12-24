@@ -52,6 +52,40 @@
       "claimIds": ["fgo-dv-myth-mona", "fgo-dv-work", "fgo-dv-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "モナ・リザへのこだわり",
+      "verdict": "common",
+      "inWork": {
+        "text": "愛好が高じて姿まで似せる",
+        "claimIds": ["fgo-dv-work"]
+      },
+      "inMyth": {
+        "text": "4年かけて描き、未完のまま残した",
+        "claimIds": ["fgo-dv-myth-mona"]
+      }
+    },
+    {
+      "label": "姿と性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "モナ・リザを模した美女",
+        "claimIds": ["fgo-dv-work"]
+      },
+      "inMyth": {
+        "text": "モナ・リザを描いた画家本人",
+        "claimIds": ["fgo-dv-myth-mona"]
+      }
+    },
+    {
+      "label": "カルデアでの役割",
+      "verdict": "original",
+      "inWork": {
+        "text": "技術開発部部長として主人公たちを支える",
+        "claimIds": ["fgo-dv-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-dv-work",

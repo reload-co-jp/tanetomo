@@ -92,6 +92,56 @@
       "claimIds": ["onm-sm-myth-iwato", "onm-sm-work2", "onm-sm-cmp-iwato"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "式神",
+      "verdict": "common",
+      "inWork": {
+        "text": "屋敷に式神の女たちが仕える",
+        "claimIds": ["onm-sm-work-shiki"]
+      },
+      "inMyth": {
+        "text": "式神に命じて内裏へ参らせた",
+        "claimIds": ["onm-sm-myth-kazan"]
+      }
+    },
+    {
+      "label": "呪いを見破る",
+      "verdict": "common",
+      "inWork": {
+        "text": "呪詛を阻み、呪返しをかける",
+        "claimIds": ["onm-sm-work"]
+      },
+      "inMyth": {
+        "text": "呪物を見つけ、白鷺で術者を突き止めた",
+        "claimIds": ["onm-sm-myth-doma"]
+      }
+    },
+    {
+      "label": "術者との対決",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "道尊を結界に封じる",
+        "claimIds": ["onm-sm-work", "onm-sm-cmp-rival"]
+      },
+      "inMyth": {
+        "text": "道摩法師が捕らえられる",
+        "claimIds": ["onm-sm-myth-doma"]
+      }
+    },
+    {
+      "label": "岩戸の開き方",
+      "verdict": "different",
+      "inWork": {
+        "text": "晴明の血を浴びて開く",
+        "claimIds": ["onm-sm-work2", "onm-sm-cmp-iwato"]
+      },
+      "inMyth": {
+        "text": "天宇受売命の舞と神々の笑いで開く",
+        "claimIds": ["onm-sm-myth-iwato"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "onm-sm-work",

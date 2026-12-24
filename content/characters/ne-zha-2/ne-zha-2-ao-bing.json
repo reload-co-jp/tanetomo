@@ -68,6 +68,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "東海竜王の子",
+      "verdict": "common",
+      "inWork": {
+        "text": "東海龍王・敖光の息子",
+        "claimIds": ["nz2-ab-work"]
+      },
+      "inMyth": {
+        "text": "東海竜王敖光の三太子",
+        "claimIds": ["nz2-ab-myth-death"]
+      }
+    },
+    {
+      "label": "哪吒との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "運命の宿敵でありながら親友になる",
+        "claimIds": ["nz2-ab-work"]
+      },
+      "inMyth": {
+        "text": "挑んで殺され、筋を抜き取られた",
+        "claimIds": ["nz2-ab-myth-death"]
+      }
+    },
+    {
+      "label": "霊珠の持ち主",
+      "verdict": "different",
+      "inWork": {
+        "text": "敖丙が霊珠の転生体",
+        "claimIds": ["nz2-ab-work", "nz2-ab-cmp-pearl"]
+      },
+      "inMyth": {
+        "text": "哪吒が霊珠の生まれ変わり",
+        "claimIds": ["nz2-ab-work-minor"]
+      }
+    },
+    {
+      "label": "父の怒り",
+      "verdict": "common",
+      "inWork": {
+        "text": "息子の死をきっかけに復讐を始める",
+        "claimIds": ["nz2-ab-work-father"]
+      },
+      "inMyth": {
+        "text": "子を殺されて嘆き、李靖を訪ねた",
+        "claimIds": ["nz2-ab-myth-father"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nz2-ab-work",

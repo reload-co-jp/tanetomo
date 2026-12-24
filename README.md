@@ -14,7 +14,7 @@
 3. **元ネタとの関係・使われている設定**：`relation.type` で関係の種類（`same` 原典の人物そのもの／`reincarnation` 転生・子孫・継承者／`model` モデル／`motif` モチーフ（要素の借用）／`namesake` 名前のみ借用）を、`relation.text` で「元ネタのどこを、どう使っているか」を書く。原典から受け継いだ要素、作品で読みかえた・描き変えた点、作品独自の点を区別して書くと関係が伝わりやすい（`text` を書く場合は `claimIds` が必要）。「使われている設定」（名前・能力・武器など）は `motifs[].aspect` から自動で集計して表示する。`relation` は任意で、省略時は「使われている設定」と元ネタの人物だけを表示する
 4. **モチーフ（元ネタ）**：名前・称号・外見・能力・武器・立場などの要素ごとに「作品では」と「原典の神話では」を並べる
 5. **元ネタの神話・物語**（人物・怪物ページ、解説記事へ）
-6. **作品と原典の違い・共通点**（EDITORIAL が中心）
+6. **元ネタとの比較**：`comparisonPoints`（必須）で観点ごとに「作品では」と「元ネタでは」を短く並べ、共通・アレンジ・違い・作品独自の判定を付けた比較表にする。`comparison` にはそのまとめ（違い・共通点の意味づけ。EDITORIAL が中心）を書く。ページでは「元ネタとの関係」の直後に表示する
 7. **根拠と出典**
 
 神話の解説記事・人物ページ・作品ページにも、そのモチーフが登場するキャラクターの「元ネタ早見」が自動で表示されます。
@@ -269,12 +269,34 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
   "comparison": [
     { "text": "作品と原典の違い", "claimIds": ["ss-seiya-cmp-horse"] }
   ],
+  "comparisonPoints": [
+    {
+      "label": "乗り手と戦士",
+      "verdict": "different",
+      "inWork": { "text": "自ら戦う戦士", "claimIds": ["ss-seiya-work"] },
+      "inMyth": {
+        "text": "英雄ベレロポンを乗せる馬",
+        "claimIds": ["ss-seiya-myth-bellerophon"]
+      }
+    }
+  ],
   "claims": [],
   "sourceIds": ["work-saint-seiya", "hesiod-theogony"]
 }
 ```
 
 `aspect` は `name`（名前）・`title`（称号）・`appearance`（外見）・`ability`（能力）・`weapon`（武器・道具）・`role`（立場）・`personality`（性格）・`episode`（エピソード）・`setting`（設定）・`place`（場所・地名）・`organization`（組織・集団）・`plot`（筋立て・展開）。最初のモチーフが「主な元ネタ」になります。記事側で `characterIds` を指定すると、記事冒頭にそのキャラクター（設定・事件も可）の元ネタ早見が表示されます。
+
+`comparisonPoints` は元ネタとの比較表です。生まれ・武器・人物関係・最期など、読者が比べたい観点を `label` に書き、3〜5件を目安に登録します。`inWork`・`inMyth` は 40 字程度までの短い文にし、`claimIds` で参照する主張に書かれている範囲だけを書きます。`verdict` は次の4種類です。
+
+| `verdict`   | 表示     | 使う場面                                                                                                                          |
+| ----------- | -------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `common`    | 共通     | 元ネタの要素をそのまま受け継いでいる                                                                                              |
+| `arranged`  | アレンジ | 元ネタの要素を踏まえつつ、形や意味を変えている                                                                                    |
+| `different` | 違い     | 同じ事柄について、作品と元ネタの内容が食い違う                                                                                    |
+| `original`  | 作品独自 | 作品だけにあり、登録した主張の範囲では元ネタ側に対応する要素を示せない（`inMyth` は書かない。それ以外の判定では `inMyth` が必須） |
+
+`inMyth` には `motifs[].inMyth` と同じく、出典付きの主張（`fact` / `scholarship` / `variant`）が必要です。
 
 設定の例は `content/characters/laputa/laputa-laputa.json`（ラピュタ）、事件の例は `content/characters/record-of-ragnarok/record-of-ragnarok-ragnarok.json`（ラグナロク）を参照してください。URL はキャラクターと共通の `/characters/<slug>/` です。
 

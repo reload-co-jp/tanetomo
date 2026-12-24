@@ -82,6 +82,14 @@ export const classificationColor = {
   editorial: { fg: "#a8174f", bg: "#ffe1ec" },
 } as const
 
+/** 元ネタとの比較の判定ラベルの色 */
+export const verdictColor = {
+  common: { fg: "#4d5e3a", bg: "#e6ecd6" },
+  arranged: { fg: "#7a4a00", bg: "#fbeed2" },
+  different: { fg: "#9a2f1f", bg: "#fbe3dc" },
+  original: { fg: "#1f4f6b", bg: "#dfecf2" },
+} as const
+
 export const font = {
   // 和文見出し：M PLUS 1 の極太
   display:

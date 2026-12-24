@@ -44,6 +44,52 @@
       "claimIds": ["p3-aigis-myth", "p3-aigis-work-persona", "p3-aigis-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アテナのアイギス",
+      "verdict": "common",
+      "inWork": {
+        "text": "ペルソナが最終的にアテナとなる",
+        "claimIds": ["p3-aigis-work-persona", "p3-aigis-cmp"]
+      },
+      "inMyth": {
+        "text": "アテナが肩にかける",
+        "claimIds": ["p3-aigis-myth"]
+      }
+    },
+    {
+      "label": "戦う備え",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "シャドウを制圧するための戦闘用ロボット",
+        "claimIds": ["p3-aigis-work"]
+      },
+      "inMyth": {
+        "text": "戦場に向かう際に身につける",
+        "claimIds": ["p3-aigis-myth"]
+      }
+    },
+    {
+      "label": "名前の向き",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "少女の名",
+        "claimIds": ["p3-aigis-work", "p3-aigis-cmp"]
+      },
+      "inMyth": {
+        "text": "女神がもつ武具の名",
+        "claimIds": ["p3-aigis-myth"]
+      }
+    },
+    {
+      "label": "自我をもつ機械",
+      "verdict": "original",
+      "inWork": {
+        "text": "自我を与えられ、ペルソナを召喚できる",
+        "claimIds": ["p3-aigis-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-aigis-work",

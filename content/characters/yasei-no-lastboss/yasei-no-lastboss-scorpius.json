@@ -40,6 +40,40 @@
       "claimIds": ["lb-myth-scorpion", "lb-sc-work", "lb-sc-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "蠍",
+      "verdict": "common",
+      "inWork": {
+        "text": "「蠍」の座を与えられた魔物",
+        "claimIds": ["lb-sc-work"]
+      },
+      "inMyth": {
+        "text": "大地がけしかけた蠍",
+        "claimIds": ["lb-myth-scorpion"]
+      }
+    },
+    {
+      "label": "誰に向かうか",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ルファスに強い愛情を抱く",
+        "claimIds": ["lb-sc-work"]
+      },
+      "inMyth": {
+        "text": "女神ラトナを襲い、オリオンがかばう",
+        "claimIds": ["lb-myth-scorpion"]
+      }
+    },
+    {
+      "label": "異名",
+      "verdict": "original",
+      "inWork": {
+        "text": "毒の女王",
+        "claimIds": ["lb-sc-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-sc-work",

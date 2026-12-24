@@ -61,6 +61,48 @@
       "claimIds": ["bsd-dr-myth-turk", "bsd-dr-work", "bsd-dr-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "トルコとの戦い",
+      "verdict": "common",
+      "inWork": {
+        "text": "1462年にオスマン帝国と戦った武将",
+        "claimIds": ["bsd-dr-work"]
+      },
+      "inMyth": {
+        "text": "トルコの地に何度も軍を進めた武将と語られる",
+        "claimIds": ["bsd-dr-myth-turk"]
+      }
+    },
+    {
+      "label": "吸血鬼になる理由",
+      "verdict": "original",
+      "inWork": {
+        "text": "妻の自殺に激怒して神を捨て、吸血鬼となる",
+        "claimIds": ["bsd-dr-work", "bsd-dr-cmp-1"]
+      }
+    },
+    {
+      "label": "ミナへの思い",
+      "verdict": "original",
+      "inWork": {
+        "text": "婚約者のいるミナを、亡き妻の生まれ変わりだと信じる",
+        "claimIds": ["bsd-dr-work-mina", "bsd-dr-cmp-1"]
+      }
+    },
+    {
+      "label": "怪物としての力",
+      "verdict": "common",
+      "inWork": {
+        "text": "流れ出た血を飲んで吸血鬼となる",
+        "claimIds": ["bsd-dr-work"]
+      },
+      "inMyth": {
+        "text": "鏡に姿が映らない",
+        "claimIds": ["bsd-dr-myth-mirror"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "bsd-dr-work",

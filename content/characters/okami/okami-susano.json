@@ -129,6 +129,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "血筋",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "英雄イザナギの子孫",
+        "claimIds": ["okm-su-work", "okm-su-cmp-lineage"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐命の子",
+        "claimIds": ["okm-su-myth-birth"]
+      }
+    },
+    {
+      "label": "務めを果たさない",
+      "verdict": "common",
+      "inWork": {
+        "text": "修業をせず、ぐうたら暮らす",
+        "claimIds": ["okm-su-work-lazy", "okm-su-cmp-lazy"]
+      },
+      "inMyth": {
+        "text": "海原を治めず、泣きわめいた",
+        "claimIds": ["okm-su-myth-weep"]
+      }
+    },
+    {
+      "label": "オロチ退治とクシナダ",
+      "verdict": "common",
+      "inWork": {
+        "text": "酒でオロチを酔わせる力をもつクシナダを思う",
+        "claimIds": ["okm-su-work", "okm-su-work-kushinada"]
+      },
+      "inMyth": {
+        "text": "櫛名田比売を救うため、酒で酔わせて斬った",
+        "claimIds": ["okm-su-myth-orochi"]
+      }
+    },
+    {
+      "label": "剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "木刀が霊剣「凄乃桜」に変わる",
+        "claimIds": ["okm-su-work-sword"]
+      },
+      "inMyth": {
+        "text": "オロチの尾から大刀が現れる",
+        "claimIds": ["okm-su-myth-sword"]
+      }
+    },
+    {
+      "label": "アマテラスとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "一方的に兄弟の契りを交わす",
+        "claimIds": ["okm-su-work-brother", "okm-su-cmp-brother"]
+      },
+      "inMyth": {
+        "text": "天照大御神の弟と名乗る",
+        "claimIds": ["okm-su-myth-brother"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "okm-su-work",

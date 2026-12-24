@@ -82,6 +82,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "石化の力",
+      "verdict": "common",
+      "inWork": {
+        "text": "盾の力で相手を石に変える",
+        "claimIds": ["saint-seiya-algol-work-1"]
+      },
+      "inMyth": {
+        "text": "見た者を石に変えた",
+        "claimIds": ["saint-seiya-algol-myth-stone"]
+      }
+    },
+    {
+      "label": "力の使い手",
+      "verdict": "different",
+      "inWork": {
+        "text": "ペルセウス座の戦士が使う",
+        "claimIds": ["saint-seiya-algol-work-1", "saint-seiya-algol-cmp"]
+      },
+      "inMyth": {
+        "text": "ペルセウスは討つ側",
+        "claimIds": ["saint-seiya-algol-myth-shield"]
+      }
+    },
+    {
+      "label": "見ずに戦う",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "紫龍が自らの目をつぶして戦う",
+        "claimIds": ["saint-seiya-algol-work-2"]
+      },
+      "inMyth": {
+        "text": "盾に映る姿を見て首を切る",
+        "claimIds": ["saint-seiya-algol-myth-shield"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "saint-seiya-algol-work-1",

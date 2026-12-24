@@ -44,6 +44,48 @@
       "claimIds": ["jj-anubis-myth", "jj-anubis-work-blade", "jj-anubis-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "半人半獣のアヌビス像をもつ",
+        "claimIds": ["jj-anubis-work-blade"]
+      },
+      "inMyth": {
+        "text": "ジャッカルの頭をもつ",
+        "claimIds": ["jj-anubis-myth"]
+      }
+    },
+    {
+      "label": "役割",
+      "verdict": "different",
+      "inWork": {
+        "text": "触れた者を操って戦う妖刀",
+        "claimIds": ["jj-anubis-work", "jj-anubis-cmp"]
+      },
+      "inMyth": {
+        "text": "死者の心臓を量る天秤に立ち会う",
+        "claimIds": ["jj-anubis-myth"]
+      }
+    },
+    {
+      "label": "学習する剣",
+      "verdict": "original",
+      "inWork": {
+        "text": "一度受けた攻撃を憶えて見切る",
+        "claimIds": ["jj-anubis-work"]
+      }
+    },
+    {
+      "label": "エジプト9栄神",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードの暗示をもつ刺客の一人",
+        "claimIds": ["jj-anubis-work-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-anubis-work",

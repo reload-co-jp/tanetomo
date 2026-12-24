@@ -62,6 +62,52 @@
       "claimIds": ["fgo-drake-cmp", "fgo-drake-work-np"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "女性",
+        "claimIds": ["fgo-drake-work-gender", "fgo-drake-cmp"]
+      },
+      "inMyth": {
+        "text": "史実では男性",
+        "claimIds": ["fgo-drake-work-gender", "fgo-drake-myth-voyage"]
+      }
+    },
+    {
+      "label": "世界一周",
+      "verdict": "common",
+      "inWork": {
+        "text": "生きたまま成し遂げた最初の人物とされる",
+        "claimIds": ["fgo-drake-work-skill"]
+      },
+      "inMyth": {
+        "text": "1577年に出航し、1580年に帰着した",
+        "claimIds": ["fgo-drake-myth-voyage"]
+      }
+    },
+    {
+      "label": "旗艦",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "亡霊の船団を呼び出す宝具の中心",
+        "claimIds": ["fgo-drake-work-np"]
+      },
+      "inMyth": {
+        "text": "財宝船カカフエゴに砲を撃ち込んで襲った",
+        "claimIds": ["fgo-drake-myth-cacafuego"]
+      }
+    },
+    {
+      "label": "ワイルドハント",
+      "verdict": "original",
+      "inWork": {
+        "text": "宝具名に「ワイルドハント」を重ねる",
+        "claimIds": ["fgo-drake-work-np", "fgo-drake-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-drake-work",

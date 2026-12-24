@@ -43,6 +43,40 @@
       "claimIds": ["aib-mira-myth", "aib-mira-work", "aib-mira-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "クロッケーの対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "「ハートのQ」として「くろっけぇ」で勝負する",
+        "claimIds": ["aib-mira-work"]
+      },
+      "inMyth": {
+        "text": "ハートの女王がクロッケーの試合を開く",
+        "claimIds": ["aib-mira-myth"]
+      }
+    },
+    {
+      "label": "感情の表し方",
+      "verdict": "different",
+      "inWork": {
+        "text": "人形のような表情を崩さない",
+        "claimIds": ["aib-mira-work", "aib-mira-cmp"]
+      },
+      "inMyth": {
+        "text": "1分に一度は「首をはねよ！」と叫ぶ",
+        "claimIds": ["aib-mira-myth"]
+      }
+    },
+    {
+      "label": "幻覚剤と洗脳",
+      "verdict": "original",
+      "inWork": {
+        "text": "紅茶に盛った幻覚剤と洗脳で、アリスの生存本能を奪おうとする",
+        "claimIds": ["aib-mira-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aib-mira-work",

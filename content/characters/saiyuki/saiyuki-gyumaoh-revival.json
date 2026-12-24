@@ -53,6 +53,44 @@
       "claimIds": ["sy-gyu-work", "sy-gyu-myth", "sy-gyu-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "哪吒に敗れた牛魔王",
+      "verdict": "common",
+      "inWork": {
+        "text": "500年前に哪吒太子に葬られた",
+        "claimIds": ["sy-gyu-work"]
+      },
+      "inMyth": {
+        "text": "哪吒に首を斬られ、火で焼かれた",
+        "claimIds": ["sy-gyu-myth"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "different",
+      "inWork": {
+        "text": "禁忌の実験でよみがえらせようとされる",
+        "claimIds": ["sy-gyu-work", "sy-gyu-cmp"]
+      },
+      "inMyth": {
+        "text": "命乞いをし、仏門に帰順する",
+        "claimIds": ["sy-gyu-myth"]
+      }
+    },
+    {
+      "label": "旅の目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "蘇生実験を止めるため西へ向かう",
+        "claimIds": ["sy-gyu-work"]
+      },
+      "inMyth": {
+        "text": "旅の途中で芭蕉扇をめぐって戦う",
+        "claimIds": ["sy-gyu-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sy-gyu-work",

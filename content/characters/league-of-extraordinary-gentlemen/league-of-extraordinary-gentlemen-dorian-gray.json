@@ -44,6 +44,40 @@
       "claimIds": ["lxg-dg-myth-end", "lxg-dg-work", "lxg-dg-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "身代わりの肖像画",
+      "verdict": "common",
+      "inWork": {
+        "text": "肖像画によって不死となる",
+        "claimIds": ["lxg-dg-work"]
+      },
+      "inMyth": {
+        "text": "絵のほうが年をとり、本人は若さを保つ",
+        "claimIds": ["lxg-dg-myth-wish"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "ミナに肖像画を使って倒される",
+        "claimIds": ["lxg-dg-work", "lxg-dg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "自ら絵を刺し、醜い老人の死体となる",
+        "claimIds": ["lxg-dg-myth-end"]
+      }
+    },
+    {
+      "label": "裏切り者",
+      "verdict": "original",
+      "inWork": {
+        "text": "仲間を装い、Mに協力して同盟を操る",
+        "claimIds": ["lxg-dg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lxg-dg-work",

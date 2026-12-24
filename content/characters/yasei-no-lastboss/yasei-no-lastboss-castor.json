@@ -58,6 +58,56 @@
       "claimIds": ["lb-cs-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "双子",
+      "verdict": "common",
+      "inWork": {
+        "text": "「双子」の座をもつ妖精兄妹の兄",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "カストルとポリュデウケスの兄弟",
+        "claimIds": ["lb-myth-argo"]
+      }
+    },
+    {
+      "label": "きょうだい",
+      "verdict": "different",
+      "inWork": {
+        "text": "妹ポルクス",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "兄弟ポリュデウケス",
+        "claimIds": ["lb-myth-argo"]
+      }
+    },
+    {
+      "label": "アルゴー船",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "空を飛ぶ巨大な船の船長",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "勇士たちの船に、乗り組みの一人として加わる",
+        "claimIds": ["lb-myth-argo"]
+      }
+    },
+    {
+      "label": "アルゴナウタイ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "召喚された英雄たちを率いる",
+        "claimIds": ["lb-cs-work"]
+      },
+      "inMyth": {
+        "text": "イアソンがギリシャの勇士たちを集める",
+        "claimIds": ["lb-myth-argo"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-cs-work",

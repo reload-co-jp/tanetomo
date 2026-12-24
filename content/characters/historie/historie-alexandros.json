@@ -82,6 +82,52 @@
       "claimIds": ["hs-alex-myth-hephaestion", "hs-alex-work", "hs-alex-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "蛇との結びつき",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "左目の上にヘビ状のあざがある",
+        "claimIds": ["hs-alex-work", "hs-alex-cmp"]
+      },
+      "inMyth": {
+        "text": "母のそばに蛇が横たわっていたと伝わる",
+        "claimIds": ["hs-alex-myth-serpent"]
+      }
+    },
+    {
+      "label": "ヘファイスティオン",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "精神に宿るもうひとつの人格",
+        "claimIds": ["hs-alex-work", "hs-alex-cmp"]
+      },
+      "inMyth": {
+        "text": "「アレクサンドロスを愛する者」と呼ばれた友",
+        "claimIds": ["hs-alex-myth-hephaestion"]
+      }
+    },
+    {
+      "label": "愛馬",
+      "verdict": "common",
+      "inWork": {
+        "text": "ブーケファラス",
+        "claimIds": ["hs-alex-work"]
+      },
+      "inMyth": {
+        "text": "影におびえる馬ブケファラスを乗りこなした",
+        "claimIds": ["hs-alex-myth-bucephalas"]
+      }
+    },
+    {
+      "label": "左右の瞳",
+      "verdict": "original",
+      "inWork": {
+        "text": "左右で瞳の色が違う",
+        "claimIds": ["hs-alex-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-alex-work",

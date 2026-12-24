@@ -78,6 +78,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々の決戦",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々の運命を決める戦い",
+        "claimIds": ["ror-ragnarok-work"]
+      },
+      "inMyth": {
+        "text": "「神々の運命」と呼ばれる終末の戦い",
+        "claimIds": ["ror-ragnarok-myth-what"]
+      }
+    },
+    {
+      "label": "戦う相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "人類の代表",
+        "claimIds": ["ror-ragnarok-work", "ror-ragnarok-cmp"]
+      },
+      "inMyth": {
+        "text": "フェンリル狼、大蛇、巨人たち",
+        "claimIds": ["ror-ragnarok-myth-host"]
+      }
+    },
+    {
+      "label": "形式",
+      "verdict": "different",
+      "inWork": {
+        "text": "一対一の13番勝負",
+        "claimIds": ["ror-ragnarok-work", "ror-ragnarok-cmp"]
+      },
+      "inMyth": {
+        "text": "両軍が野に集う戦争",
+        "claimIds": ["ror-ragnarok-myth-host"]
+      }
+    },
+    {
+      "label": "始まり方",
+      "verdict": "different",
+      "inWork": {
+        "text": "人類滅亡の審判への異議から開かれる",
+        "claimIds": ["ror-ragnarok-work"]
+      },
+      "inMyth": {
+        "text": "三度の冬と大地の揺れが前ぶれとなる",
+        "claimIds": ["ror-ragnarok-myth-winter"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "勝敗で人類の存亡が決まる",
+        "claimIds": ["ror-ragnarok-work"]
+      },
+      "inMyth": {
+        "text": "世界が炎で焼き尽くされる",
+        "claimIds": ["ror-ragnarok-myth-fire"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-ragnarok-work",

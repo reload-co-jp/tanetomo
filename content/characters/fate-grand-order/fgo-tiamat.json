@@ -71,6 +71,44 @@
       "claimIds": ["fgo-tia-cmp", "fgo-tia-myth-monsters", "fgo-tia-myth-death"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "原初の女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "生命の母たる女神",
+        "claimIds": ["fgo-tia-work"]
+      },
+      "inMyth": {
+        "text": "天地に名がつく前、アプスーと水を混ぜ合わせていた",
+        "claimIds": ["fgo-tia-myth-origin"]
+      }
+    },
+    {
+      "label": "怪物を生む母",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ラフムなどの魔獣を生み出す",
+        "claimIds": ["fgo-tia-work"]
+      },
+      "inMyth": {
+        "text": "大蛇や竜や蠍人間を生み出した",
+        "claimIds": ["fgo-tia-myth-monsters"]
+      }
+    },
+    {
+      "label": "敵対する相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人類を滅ぼそうとする災厄",
+        "claimIds": ["fgo-tia-work", "fgo-tia-cmp"]
+      },
+      "inMyth": {
+        "text": "神々に戦いを挑み、マルドゥクに倒された",
+        "claimIds": ["fgo-tia-myth-monsters", "fgo-tia-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-tia-work",

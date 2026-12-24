@@ -67,6 +67,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "二柱一組",
+      "verdict": "common",
+      "inWork": {
+        "text": "風神と雷神がそろって登場する",
+        "claimIds": ["ku-fr-work", "ku-fr-cmp"]
+      },
+      "inMyth": {
+        "text": "対で描かれることが多い",
+        "claimIds": ["ku-fr-myth-raijin"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "子供の姿",
+        "claimIds": ["ku-fr-work", "ku-fr-cmp"]
+      },
+      "inMyth": {
+        "text": "風袋や太鼓をもつ鬼の姿",
+        "claimIds": ["ku-fr-myth-fujin", "ku-fr-myth-raijin"]
+      }
+    },
+    {
+      "label": "風の力",
+      "verdict": "common",
+      "inWork": {
+        "text": "風を操る能力を湊に貸す",
+        "claimIds": ["ku-fr-work"]
+      },
+      "inMyth": {
+        "text": "風袋を背負う神として描かれる",
+        "claimIds": ["ku-fr-myth-fujin"]
+      }
+    },
+    {
+      "label": "好物",
+      "verdict": "original",
+      "inWork": {
+        "text": "大の酒好き",
+        "claimIds": ["ku-fr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ku-fr-work",

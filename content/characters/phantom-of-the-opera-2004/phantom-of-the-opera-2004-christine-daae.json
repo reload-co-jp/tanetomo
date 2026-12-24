@@ -39,6 +39,40 @@
       "claimIds": ["po04-cd-myth-angel", "po04-cd-work", "po04-cd-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "音楽の天使",
+      "verdict": "common",
+      "inWork": {
+        "text": "亡き父が送った天使に教わると信じる",
+        "claimIds": ["po04-cd-work", "po04-cd-cmp-1"]
+      },
+      "inMyth": {
+        "text": "父が天使を送ると約束する",
+        "claimIds": ["po04-cd-myth-angel"]
+      }
+    },
+    {
+      "label": "信じる心につけ入る者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ファントムにつけ入られる",
+        "claimIds": ["po04-cd-cmp-1", "po04-cd-work"]
+      },
+      "inMyth": {
+        "text": "すぐれた音楽家は天使の訪れを受けると父が語る",
+        "claimIds": ["po04-cd-myth-angel"]
+      }
+    },
+    {
+      "label": "代役での成功",
+      "verdict": "original",
+      "inWork": {
+        "text": "代役として初日に立ち、成功する",
+        "claimIds": ["po04-cd-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "po04-cd-work",

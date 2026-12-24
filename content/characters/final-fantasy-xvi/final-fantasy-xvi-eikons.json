@@ -75,6 +75,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "オーディンと王",
+      "verdict": "common",
+      "inWork": {
+        "text": "大国の王バルナバスがその力を宿す",
+        "claimIds": ["ff16-ek-work-barnabas", "ff16-ek-cmp-2"]
+      },
+      "inMyth": {
+        "text": "神々の父として仕えられる主神",
+        "claimIds": ["ff16-ek-myth-odin"]
+      }
+    },
+    {
+      "label": "シヴァの性質",
+      "verdict": "different",
+      "inWork": {
+        "text": "氷の召喚獣",
+        "claimIds": ["ff16-ek-work", "ff16-ek-cmp-1"]
+      },
+      "inMyth": {
+        "text": "三つの目をもつ、ルドラたちの主",
+        "claimIds": ["ff16-ek-myth-shiva"]
+      }
+    },
+    {
+      "label": "シヴァの性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "女性のジルが力を宿す",
+        "claimIds": ["ff16-ek-work-jill", "ff16-ek-cmp-1"]
+      },
+      "inMyth": {
+        "text": "男神",
+        "claimIds": ["ff16-ek-myth-shiva", "ff16-ek-cmp-1"]
+      }
+    },
+    {
+      "label": "ドミナント",
+      "verdict": "original",
+      "inWork": {
+        "text": "人間の宿主が召喚獣の力を扱う",
+        "claimIds": ["ff16-ek-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ff16-ek-work",

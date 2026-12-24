@@ -58,6 +58,56 @@
       "claimIds": ["yb-sayaka-myth-otogi", "yb-sayaka-work", "yb-sayaka-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "浦島太郎と乙姫",
+      "verdict": "common",
+      "inWork": {
+        "text": "浦島太郎が峰家の初代で、乙姫の血を引く",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "太郎と竜宮の女性が、夫婦の明神として祀られる",
+        "claimIds": ["yb-sayaka-myth-otogi"]
+      }
+    },
+    {
+      "label": "乙姫の正体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「龍の巫女」",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "助けられた亀",
+        "claimIds": ["yb-sayaka-myth-otogi"]
+      }
+    },
+    {
+      "label": "「乙姫」の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "龍の巫女の別名として使う",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "中世の御伽草子に由来し、古い話では亀比売と呼ぶ",
+        "claimIds": ["yb-sayaka-myth-name"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "different",
+      "inWork": {
+        "text": "子孫が剣道道場の娘として暮らす",
+        "claimIds": ["yb-sayaka-work"]
+      },
+      "inMyth": {
+        "text": "太郎は老人になり、鶴となって飛び去る",
+        "claimIds": ["yb-sayaka-myth-otogi"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-sayaka-work",

@@ -57,6 +57,44 @@
       "claimIds": ["vp-lk-myth-baldr", "vp-lk-work", "vp-lk-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々を欺く",
+      "verdict": "common",
+      "inWork": {
+        "text": "手助けを口実にルシオを操り、罪を着せる",
+        "claimIds": ["vp-lk-work"]
+      },
+      "inMyth": {
+        "text": "狡知で神々を窮地に陥れる",
+        "claimIds": ["vp-lk-myth-cunning"]
+      }
+    },
+    {
+      "label": "討つ相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自らオーディンとスルトを討つ",
+        "claimIds": ["vp-lk-work"]
+      },
+      "inMyth": {
+        "text": "ヘズに狙いを教え、バルドルを貫かせる",
+        "claimIds": ["vp-lk-myth-baldr"]
+      }
+    },
+    {
+      "label": "神々への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "王となる野望のため神界を滅ぼす",
+        "claimIds": ["vp-lk-work"]
+      },
+      "inMyth": {
+        "text": "窮地に陥れた神々を悪知恵で救い出しもする",
+        "claimIds": ["vp-lk-myth-cunning"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "vp-lk-work",

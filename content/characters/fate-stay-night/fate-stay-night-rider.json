@@ -95,6 +95,56 @@
       "claimIds": ["fsn-rider-myth-pegasus", "fsn-rider-cmp-mother"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "真名はメドゥーサ",
+        "claimIds": ["fsn-rider-work"]
+      },
+      "inMyth": {
+        "text": "ゴルゴン三姉妹のうち、ただ一人死すべき存在",
+        "claimIds": ["fsn-rider-myth-gorgon", "fsn-rider-myth-mortal"]
+      }
+    },
+    {
+      "label": "石化の力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の視線で相手を石にする",
+        "claimIds": ["fsn-rider-work-eyes", "fsn-rider-cmp-gaze"]
+      },
+      "inMyth": {
+        "text": "見た者が石になる",
+        "claimIds": ["fsn-rider-myth-stone", "fsn-rider-cmp-gaze"]
+      }
+    },
+    {
+      "label": "ペガサス",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自ら駆って戦う",
+        "claimIds": ["fsn-rider-work-pegasus", "fsn-rider-cmp-mother"]
+      },
+      "inMyth": {
+        "text": "首を切られたとき、その体から生まれた",
+        "claimIds": ["fsn-rider-myth-pegasus"]
+      }
+    },
+    {
+      "label": "手綱",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "宝具「騎英の手綱（ベルレフォーン）」",
+        "claimIds": ["fsn-rider-work-pegasus", "fsn-rider-cmp-bellerophon"]
+      },
+      "inMyth": {
+        "text": "アテナがベレロポンに授けた黄金の手綱",
+        "claimIds": ["fsn-rider-myth-bridle"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-rider-work",

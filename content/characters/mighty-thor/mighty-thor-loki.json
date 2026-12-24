@@ -85,6 +85,68 @@
       "claimIds": ["mt-lo-myth-origin", "mt-lo-work", "mt-lo-cmp-brother"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ラウフェイの子",
+      "verdict": "common",
+      "inWork": {
+        "text": "ロキ・ラウフェイソンと名乗る",
+        "claimIds": ["mt-lo-work"]
+      },
+      "inMyth": {
+        "text": "「ラウフェイの子ロキ」と呼ばれる",
+        "claimIds": ["mt-lo-myth-origin"]
+      }
+    },
+    {
+      "label": "ラウフェイとは",
+      "verdict": "different",
+      "inWork": {
+        "text": "氷の巨人の長で、父",
+        "claimIds": ["mt-lo-work", "mt-lo-cmp-laufey"]
+      },
+      "inMyth": {
+        "text": "母",
+        "claimIds": ["mt-lo-myth-origin", "mt-lo-cmp-laufey"]
+      }
+    },
+    {
+      "label": "ソーとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "弟として育てられた",
+        "claimIds": ["mt-lo-work", "mt-lo-cmp-brother"]
+      },
+      "inMyth": {
+        "text": "兄弟ではない",
+        "claimIds": ["mt-lo-myth-origin", "mt-lo-cmp-brother"]
+      }
+    },
+    {
+      "label": "変身",
+      "verdict": "common",
+      "inWork": {
+        "text": "姿をまったく別のものに見せる",
+        "claimIds": ["mt-lo-work-magic"]
+      },
+      "inMyth": {
+        "text": "牝馬や鮭に化ける",
+        "claimIds": ["mt-lo-myth-shape"]
+      }
+    },
+    {
+      "label": "嘘と悪だくみ",
+      "verdict": "common",
+      "inWork": {
+        "text": "巨人と密約して戴冠式を中止させる",
+        "claimIds": ["mt-lo-work-thor1"]
+      },
+      "inMyth": {
+        "text": "「悪だくみの張本人」と呼ばれる",
+        "claimIds": ["mt-lo-myth-origin"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mt-lo-work",

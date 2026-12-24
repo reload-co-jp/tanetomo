@@ -64,6 +64,56 @@
       "claimIds": ["tlk-si-myth-end", "tlk-si-work-ghost", "tlk-si-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "叔父による父殺し",
+      "verdict": "common",
+      "inWork": {
+        "text": "叔父スカーが父王を殺す",
+        "claimIds": ["tlk-si-work"]
+      },
+      "inMyth": {
+        "text": "叔父クローディアスが父王を殺した",
+        "claimIds": ["tlk-si-myth-ghost"]
+      }
+    },
+    {
+      "label": "父の死の受けとめ",
+      "verdict": "different",
+      "inWork": {
+        "text": "自分のせいだと思い込み、逃げる",
+        "claimIds": ["tlk-si-work", "tlk-si-cmp-1"]
+      },
+      "inMyth": {
+        "text": "亡霊から真相を聞き、復讐を命じられる",
+        "claimIds": ["tlk-si-myth-ghost"]
+      }
+    },
+    {
+      "label": "死んだ父の声",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父の魂が自分の中に生きると告げられる",
+        "claimIds": ["tlk-si-work-ghost"]
+      },
+      "inMyth": {
+        "text": "父の亡霊が現れて語る",
+        "claimIds": ["tlk-si-myth-ghost"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "王位を継ぎ、子が生まれる",
+        "claimIds": ["tlk-si-work-ghost", "tlk-si-cmp-1"]
+      },
+      "inMyth": {
+        "text": "叔父を討ち、自らも命を落とす",
+        "claimIds": ["tlk-si-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tlk-si-work",

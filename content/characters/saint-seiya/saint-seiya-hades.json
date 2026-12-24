@@ -57,6 +57,44 @@
       "claimIds": ["ss-hades-myth-cap"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥界の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "冥界の王",
+        "claimIds": ["ss-hades-work"]
+      },
+      "inMyth": {
+        "text": "くじで霧深い闇を得た",
+        "claimIds": ["ss-hades-myth-lot"]
+      }
+    },
+    {
+      "label": "善悪",
+      "verdict": "different",
+      "inWork": {
+        "text": "アテナと敵対する敵役",
+        "claimIds": ["ss-hades-work", "ss-hades-cmp-not-evil"]
+      },
+      "inMyth": {
+        "text": "恐れられるが、悪の化身ではない",
+        "claimIds": ["ss-hades-myth-pitiless", "ss-hades-cmp-not-evil"]
+      }
+    },
+    {
+      "label": "アテナとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "物語の終盤で戦う",
+        "claimIds": ["ss-hades-work"]
+      },
+      "inMyth": {
+        "text": "アテナが姿を隠すため、ハデスの帽子をかぶる",
+        "claimIds": ["ss-hades-myth-cap"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-hades-work",

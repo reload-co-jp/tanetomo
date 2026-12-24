@@ -83,6 +83,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別と姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "右目に眼帯をつけた赤髪の女神",
+        "claimIds": ["dm-hephaistos-work-smith", "dm-hephaistos-cmp-gender"]
+      },
+      "inMyth": {
+        "text": "足の曲がった男神",
+        "claimIds": ["dm-hephaistos-myth-house", "dm-hephaistos-cmp-gender"]
+      }
+    },
+    {
+      "label": "鍛冶の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "他の追随を許さない技術をもつ",
+        "claimIds": ["dm-hephaistos-work-smith"]
+      },
+      "inMyth": {
+        "text": "鞴と金床でアキレウスの盾を作った",
+        "claimIds": ["dm-hephaistos-myth-forge"]
+      }
+    },
+    {
+      "label": "頼まれて作る武具",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヘスティアに頼み込まれ、ベルのナイフを作る",
+        "claimIds": ["dm-hephaistos-work-knife", "dm-hephaistos-cmp-request"]
+      },
+      "inMyth": {
+        "text": "テティスの願いでアキレウスの武具を作った",
+        "claimIds": ["dm-hephaistos-myth-forge"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-hephaistos-work",

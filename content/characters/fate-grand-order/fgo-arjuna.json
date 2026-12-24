@@ -71,6 +71,56 @@
       "claimIds": ["fgo-arj-cmp", "fgo-arj-myth-karna"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "弓ガーンディーヴァ",
+      "verdict": "common",
+      "inWork": {
+        "text": "武器として使う",
+        "claimIds": ["fgo-arj-work"]
+      },
+      "inMyth": {
+        "text": "火神アグニがヴァルナから得て授けた",
+        "claimIds": ["fgo-arj-myth-gandiva"]
+      }
+    },
+    {
+      "label": "シヴァの力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "宝具「破壊神の手翳（パーシュパタ）」",
+        "claimIds": ["fgo-arj-work"]
+      },
+      "inMyth": {
+        "text": "シヴァと素手で戦い、喜んだ神が正体を現した",
+        "claimIds": ["fgo-arj-myth-shiva"]
+      }
+    },
+    {
+      "label": "宿敵カルナ",
+      "verdict": "common",
+      "inWork": {
+        "text": "宿敵とする",
+        "claimIds": ["fgo-arj-work"]
+      },
+      "inMyth": {
+        "text": "カルナの首を矢で落とした",
+        "claimIds": ["fgo-arj-myth-karna"]
+      }
+    },
+    {
+      "label": "決着の葛藤",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "勝者としての葛藤が人物像に取り込まれる",
+        "claimIds": ["fgo-arj-work", "fgo-arj-cmp"]
+      },
+      "inMyth": {
+        "text": "車輪を引き上げるまで待てという訴えは退けられた",
+        "claimIds": ["fgo-arj-myth-karna"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-arj-work",

@@ -73,6 +73,56 @@
       "claimIds": ["ror-brunhilde-myth-valkyrie", "ror-brunhilde-work-valkyrie"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "戦乙女",
+      "verdict": "common",
+      "inWork": {
+        "text": "戦乙女13姉妹の長姉",
+        "claimIds": ["ror-brunhilde-work", "ror-brunhilde-work-valkyrie"]
+      },
+      "inMyth": {
+        "text": "オーディンが戦いに送り出すワルキューレ",
+        "claimIds": ["ror-brunhilde-myth-valkyrie"]
+      }
+    },
+    {
+      "label": "神への反抗",
+      "verdict": "common",
+      "inWork": {
+        "text": "人類滅亡の審判に異を唱える",
+        "claimIds": ["ror-brunhilde-work", "ror-brunhilde-cmp-defy"]
+      },
+      "inMyth": {
+        "text": "オーディンの意に反して勝利を与えた",
+        "claimIds": ["ror-brunhilde-myth-defy"]
+      }
+    },
+    {
+      "label": "反抗の結果",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神と人類の勝負を実現させる",
+        "claimIds": ["ror-brunhilde-work"]
+      },
+      "inMyth": {
+        "text": "盾で囲まれ、眠りにつかされる",
+        "claimIds": ["ror-brunhilde-myth-sleep"]
+      }
+    },
+    {
+      "label": "勝利を授ける役目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人類の闘士を神兵として支える",
+        "claimIds": ["ror-brunhilde-work-valkyrie"]
+      },
+      "inMyth": {
+        "text": "人の死の運命を定め、勝利を授ける",
+        "claimIds": ["ror-brunhilde-myth-valkyrie"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-brunhilde-work",

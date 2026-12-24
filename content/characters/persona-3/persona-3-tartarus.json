@@ -39,6 +39,52 @@
       "claimIds": ["p3-tar-work", "p3-tar-myth", "p3-tar-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "位置",
+      "verdict": "different",
+      "inWork": {
+        "text": "天へ伸びる巨大な塔",
+        "claimIds": ["p3-tar-work", "p3-tar-cmp"]
+      },
+      "inMyth": {
+        "text": "大地から九日九夜落ちてたどり着く奈落",
+        "claimIds": ["p3-tar-myth"]
+      }
+    },
+    {
+      "label": "閉ざされた場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "日付の経過によって封鎖が解かれる",
+        "claimIds": ["p3-tar-work"]
+      },
+      "inMyth": {
+        "text": "ティタンたちが閉じ込められる",
+        "claimIds": ["p3-tar-myth"]
+      }
+    },
+    {
+      "label": "変わる構造",
+      "verdict": "original",
+      "inWork": {
+        "text": "入る度に構造が変わる",
+        "claimIds": ["p3-tar-work"]
+      }
+    },
+    {
+      "label": "夜の神とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "頂上にニュクスが現れる",
+        "claimIds": ["p3-tar-work"]
+      },
+      "inMyth": {
+        "text": "霧深い暗闇の中にある",
+        "claimIds": ["p3-tar-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-tar-work",

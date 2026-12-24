@@ -56,6 +56,43 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人間離れした身軽さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "剣をかわし、その剣の上に乗る",
+        "claimIds": ["drifters-yoshitsune-work-2"]
+      },
+      "inMyth": {
+        "text": "九尺の築地へ飛び上がり、弁慶の太刀を取り上げた",
+        "claimIds": ["drifters-yoshitsune-myth-jump"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦争を楽しみ、面白そうなほうにつく",
+        "claimIds": ["drifters-yoshitsune-work-1", "drifters-yoshitsune-cmp"]
+      },
+      "inMyth": {
+        "text": "味方に裏切られて館を攻められる悲運の武将",
+        "claimIds": [
+          "drifters-yoshitsune-myth-koromo",
+          "drifters-yoshitsune-cmp"
+        ]
+      }
+    },
+    {
+      "label": "所属",
+      "verdict": "original",
+      "inWork": {
+        "text": "黒王軍に加わっている",
+        "claimIds": ["drifters-yoshitsune-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "drifters-yoshitsune-work-1",

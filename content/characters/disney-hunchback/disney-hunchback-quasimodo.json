@@ -67,6 +67,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "大聖堂の鐘つき",
+      "verdict": "common",
+      "inWork": {
+        "text": "鐘楼で孤独に暮らす鐘つき",
+        "claimIds": ["hb96-qm-work"]
+      },
+      "inMyth": {
+        "text": "捨て子台から引き取られ、大聖堂で育つ",
+        "claimIds": ["hb96-qm-myth-name", "hb96-qm-cmp-1"]
+      }
+    },
+    {
+      "label": "引き取られた経緯",
+      "verdict": "different",
+      "inWork": {
+        "text": "フロローが母を死なせ、司教に止められて育てる",
+        "claimIds": ["hb96-qm-work-birth"]
+      },
+      "inMyth": {
+        "text": "捨て子台に置かれ、拾った日にちなんで名づけられた",
+        "claimIds": ["hb96-qm-myth-name"]
+      }
+    },
+    {
+      "label": "「聖域」の救出",
+      "verdict": "common",
+      "inWork": {
+        "text": "火あぶりのエスメラルダを塔へ運び、聖域を求める",
+        "claimIds": ["hb96-qm-work-sanctuary"]
+      },
+      "inMyth": {
+        "text": "絞首台から奪い、「聖域だ！」と叫んだ",
+        "claimIds": ["hb96-qm-myth-sanctuary"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "二人を祝福し、人々に英雄として迎えられる",
+        "claimIds": ["hb96-qm-work-end", "hb96-qm-cmp-1"]
+      },
+      "inMyth": {
+        "text": "報われない愛を最後まで貫く",
+        "claimIds": ["hb96-qm-myth-sanctuary", "hb96-qm-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hb96-qm-work",

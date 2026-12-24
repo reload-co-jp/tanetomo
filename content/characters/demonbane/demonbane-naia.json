@@ -57,6 +57,56 @@
       "claimIds": ["db-ny-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "這い寄る混沌",
+      "verdict": "common",
+      "inWork": {
+        "text": "正体は無貌の神ナイアルラトホテップ",
+        "claimIds": ["db-ny-work"]
+      },
+      "inMyth": {
+        "text": "「這い寄る混沌」「狂える顔のない神」と語られる",
+        "claimIds": ["db-ny-myth-chaos", "db-ny-myth-faceless"]
+      }
+    },
+    {
+      "label": "人の姿で近づく",
+      "verdict": "common",
+      "inWork": {
+        "text": "意味深な言葉を残して主人公の前に現れる",
+        "claimIds": ["db-ny-work"]
+      },
+      "inMyth": {
+        "text": "ファラオのような男の姿で文明国を巡った",
+        "claimIds": ["db-ny-myth-egypt"]
+      }
+    },
+    {
+      "label": "人間としての姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "眼鏡をかけた古本屋の女主人",
+        "claimIds": ["db-ny-work"]
+      },
+      "inMyth": {
+        "text": "浅黒い肌の男",
+        "claimIds": ["db-ny-myth-egypt"]
+      }
+    },
+    {
+      "label": "人を惑わす道具立て",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "魔導書をめぐる物語の黒幕として裏で操る",
+        "claimIds": ["db-ny-work", "db-ny-cmp-1"]
+      },
+      "inMyth": {
+        "text": "奇妙な装置と科学の実演で人々の安らぎを奪う",
+        "claimIds": ["db-ny-myth-egypt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "db-ny-work",

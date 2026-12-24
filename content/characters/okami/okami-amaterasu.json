@@ -112,6 +112,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "太陽神",
+      "verdict": "common",
+      "inWork": {
+        "text": "主人公は太陽神・天照大神",
+        "claimIds": ["okm-am-work-name", "okm-am-work-sun"]
+      },
+      "inMyth": {
+        "text": "左の目から生まれ、高天原を治める",
+        "claimIds": ["okm-am-myth-birth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "白い狼",
+        "claimIds": ["okm-am-work", "okm-am-work-name", "okm-am-cmp-wolf"]
+      },
+      "inMyth": {
+        "text": "弟をもつ女神として語られる",
+        "claimIds": ["okm-am-myth-birth", "okm-am-myth-orochi"]
+      }
+    },
+    {
+      "label": "太陽を呼ぶ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "筆しらべ「光明」で夜を昼に変える",
+        "claimIds": ["okm-am-work-sun", "okm-am-cmp-sun"]
+      },
+      "inMyth": {
+        "text": "石屋戸から出ると、世界が明るくなる",
+        "claimIds": ["okm-am-myth-iwato"]
+      }
+    },
+    {
+      "label": "三種の神器",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "鏡・勾玉・剣を武器として戦う",
+        "claimIds": ["okm-am-work-weapons"]
+      },
+      "inMyth": {
+        "text": "鏡と勾玉は岩戸で榊に掛けられ、剣はオロチの尾から出た",
+        "claimIds": ["okm-am-myth-iwato", "okm-am-myth-sword"]
+      }
+    },
+    {
+      "label": "オロチとの戦い",
+      "verdict": "different",
+      "inWork": {
+        "text": "自ら戦って封じ、再び挑む",
+        "claimIds": ["okm-am-work-orochi", "okm-am-cmp-orochi"]
+      },
+      "inMyth": {
+        "text": "スサノオが退治し、天照大御神は加わらない",
+        "claimIds": ["okm-am-myth-orochi"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "okm-am-work",

@@ -69,6 +69,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鎖につながれる",
+      "verdict": "common",
+      "inWork": {
+        "text": "崖に鎖でつながれている",
+        "claimIds": ["kaos-pr-work"]
+      },
+      "inMyth": {
+        "text": "解けない鎖で縛られ、鷲に肝臓を食われる",
+        "claimIds": ["kaos-pr2-myth-chain"]
+      }
+    },
+    {
+      "label": "ゼウスとの知恵比べ",
+      "verdict": "common",
+      "inWork": {
+        "text": "予言と人間を利用して倒す計画を進める",
+        "claimIds": ["kaos-pr-work-plan"]
+      },
+      "inMyth": {
+        "text": "牛の骨を差し出し、火を盗み出した",
+        "claimIds": ["kaos-pr-myth-trick"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "運命の女神に解放され、玉座に座る",
+        "claimIds": ["kaos-pr-work-freed", "kaos-pr-cmp"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスに解放される",
+        "claimIds": ["kaos-pr2-myth-chain"]
+      }
+    },
+    {
+      "label": "語り手",
+      "verdict": "original",
+      "inWork": {
+        "text": "物語全体の語り手を務める",
+        "claimIds": ["kaos-pr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kaos-pr2-myth-chain",

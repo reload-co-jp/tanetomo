@@ -100,6 +100,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "「朕」と「皇帝」",
+      "verdict": "common",
+      "inWork": {
+        "text": "『始皇帝』と号し、『朕』と名乗る",
+        "claimIds": ["ror-qsh-work"]
+      },
+      "inMyth": {
+        "text": "「皇帝」の号と「朕」の自称を定めた",
+        "claimIds": ["ror-qsh-myth-title"]
+      }
+    },
+    {
+      "label": "趙での少年時代",
+      "verdict": "common",
+      "inWork": {
+        "text": "趙で生まれ、人質として扱われる",
+        "claimIds": ["ror-qsh-work-past"]
+      },
+      "inMyth": {
+        "text": "邯鄲で生まれ、殺されかけて生き延びた",
+        "claimIds": ["ror-qsh-myth-birth"]
+      }
+    },
+    {
+      "label": "長平の戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "虐殺への憎悪を一身に受ける",
+        "claimIds": ["ror-qsh-work-past", "ror-qsh-cmp-past"]
+      },
+      "inMyth": {
+        "text": "秦の将軍が降伏兵を生き埋めにした",
+        "claimIds": ["ror-qsh-myth-changping"]
+      }
+    },
+    {
+      "label": "蚩尤",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "単身で討ち、武術を習得する",
+        "claimIds": ["ror-qsh-work-chiyou", "ror-qsh-cmp-chiyou"]
+      },
+      "inMyth": {
+        "text": "黄帝が諸侯の兵を集めて討った",
+        "claimIds": ["ror-qsh-myth-chiyou"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-qsh-work",

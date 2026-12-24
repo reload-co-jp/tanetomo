@@ -65,6 +65,56 @@
       "claimIds": ["hs-nz-myth-lotus", "hs-nz-work-lotus", "hs-nz-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "霊珠の化身",
+      "verdict": "common",
+      "inWork": {
+        "text": "本体は宝貝・霊珠",
+        "claimIds": ["hs-nz-work"]
+      },
+      "inMyth": {
+        "text": "霊珠子の化身",
+        "claimIds": ["hs-nz-myth-birth"]
+      }
+    },
+    {
+      "label": "蓮の化身",
+      "verdict": "common",
+      "inWork": {
+        "text": "肉体を失い、蓮の花で生き返る",
+        "claimIds": ["hs-nz-work-lotus"]
+      },
+      "inMyth": {
+        "text": "蓮の花と荷葉で体を作られ、よみがえった",
+        "claimIds": ["hs-nz-myth-lotus"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "common",
+      "inWork": {
+        "text": "乾坤圏・混天綾・風火輪・火尖鎗など",
+        "claimIds": ["hs-nz-work-weapons"]
+      },
+      "inMyth": {
+        "text": "太乙真人から火尖鎗や風火二輪などを授かった",
+        "claimIds": ["hs-nz-myth-weapons"]
+      }
+    },
+    {
+      "label": "人間かどうか",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "太乙真人が作った「宝貝人間」",
+        "claimIds": ["hs-nz-work", "hs-nz-cmp"]
+      },
+      "inMyth": {
+        "text": "陳塘関に人の子として生まれた",
+        "claimIds": ["hs-nz-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-nz-work",

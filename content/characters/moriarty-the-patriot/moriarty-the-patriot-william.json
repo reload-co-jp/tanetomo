@@ -61,6 +61,40 @@
       "claimIds": ["mp-william-cmp", "mp-william-myth-napoleon"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "犯罪の黒幕",
+      "verdict": "common",
+      "inWork": {
+        "text": "「犯罪相談役」として活動する",
+        "claimIds": ["mp-william-work"]
+      },
+      "inMyth": {
+        "text": "悪事の大半を操る「犯罪界のナポレオン」",
+        "claimIds": ["mp-william-myth-napoleon"]
+      }
+    },
+    {
+      "label": "目的",
+      "verdict": "original",
+      "inWork": {
+        "text": "階級制度を打ち倒すために犯罪を用いる",
+        "claimIds": ["mp-william-work", "mp-william-cmp"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "孤児で、モリアーティ家の養子",
+        "claimIds": ["mp-william-work"]
+      },
+      "inMyth": {
+        "text": "若くして論文で名を知られ、数学の教授となった",
+        "claimIds": ["mp-william-myth-math"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mp-william-work",

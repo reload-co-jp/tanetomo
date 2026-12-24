@@ -57,6 +57,52 @@
       "claimIds": ["da-aladdin-cmp", "da-aladdin-myth-lamp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "魔法のランプ",
+      "verdict": "common",
+      "inWork": {
+        "text": "ランプのジーニーの力を借りる",
+        "claimIds": ["da-aladdin-work"]
+      },
+      "inMyth": {
+        "text": "ランプを磨くと現れた魔神が願いをかなえた",
+        "claimIds": ["da-aladdin-myth-lamp"]
+      }
+    },
+    {
+      "label": "王女との恋",
+      "verdict": "common",
+      "inWork": {
+        "text": "王女ジャスミンに近づく",
+        "claimIds": ["da-aladdin-work"]
+      },
+      "inMyth": {
+        "text": "スルタンの娘バドル・アル・ブドゥールと結婚した",
+        "claimIds": ["da-aladdin-myth-princess"]
+      }
+    },
+    {
+      "label": "願いの力の使い方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王子に化ける",
+        "claimIds": ["da-aladdin-work"]
+      },
+      "inMyth": {
+        "text": "財宝と従者を用意させる",
+        "claimIds": ["da-aladdin-myth-princess"]
+      }
+    },
+    {
+      "label": "願いの回数",
+      "verdict": "original",
+      "inWork": {
+        "text": "3つまでという制限がある",
+        "claimIds": ["da-aladdin-work", "da-aladdin-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "da-aladdin-work",

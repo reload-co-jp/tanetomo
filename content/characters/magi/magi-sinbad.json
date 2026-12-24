@@ -43,6 +43,44 @@
       "claimIds": ["magi-sinbad-myth", "magi-sinbad-work", "magi-sinbad-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『千夜一夜物語』にちなむシンドバッド",
+        "claimIds": ["magi-names-sinbad", "magi-sinbad-work"]
+      },
+      "inMyth": {
+        "text": "シンドバッド",
+        "claimIds": ["magi-sinbad-myth"]
+      }
+    },
+    {
+      "label": "七という数",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "七体のジンを従える",
+        "claimIds": ["magi-sinbad-work", "magi-sinbad-cmp"]
+      },
+      "inMyth": {
+        "text": "七度の航海をした",
+        "claimIds": ["magi-sinbad-myth"]
+      }
+    },
+    {
+      "label": "身分",
+      "verdict": "different",
+      "inWork": {
+        "text": "シンドリア王国の国王",
+        "claimIds": ["magi-sinbad-work"]
+      },
+      "inMyth": {
+        "text": "バグダードの商人",
+        "claimIds": ["magi-sinbad-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-names-sinbad",

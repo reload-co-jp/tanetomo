@@ -44,6 +44,52 @@
       "claimIds": ["p3-akihiko-myth", "p3-akihiko-work", "p3-akihiko-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "拳闘",
+      "verdict": "common",
+      "inWork": {
+        "text": "ボクシング部の主将",
+        "claimIds": ["p3-akihiko-work", "p3-akihiko-cmp"]
+      },
+      "inMyth": {
+        "text": "ポリュデウケスは拳闘の術を修めた",
+        "claimIds": ["p3-akihiko-myth"]
+      }
+    },
+    {
+      "label": "双子の相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幼なじみの荒垣とともに育つ",
+        "claimIds": ["p3-akihiko-work", "p3-akihiko-cmp"]
+      },
+      "inMyth": {
+        "text": "双子の兄弟カストル",
+        "claimIds": ["p3-akihiko-myth"]
+      }
+    },
+    {
+      "label": "ペルソナの変化",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "カエサルへと変化する",
+        "claimIds": ["p3-akihiko-work-persona"]
+      },
+      "inMyth": {
+        "text": "ディオスクロイの一人として語られる",
+        "claimIds": ["p3-akihiko-myth"]
+      }
+    },
+    {
+      "label": "力を求める理由",
+      "verdict": "original",
+      "inWork": {
+        "text": "妹を亡くし、力を追い求める",
+        "claimIds": ["p3-akihiko-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-akihiko-work",

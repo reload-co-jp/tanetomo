@@ -70,6 +70,64 @@
       "claimIds": ["nk-ny-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "這い寄る混沌",
+      "verdict": "common",
+      "inWork": {
+        "text": "「いつもニコニコあなたの隣に這いよる混沌」と名乗る",
+        "claimIds": ["nk-ny-work"]
+      },
+      "inMyth": {
+        "text": "「這い寄る混沌」と語られる",
+        "claimIds": ["nk-ny-myth-chaos"]
+      }
+    },
+    {
+      "label": "顔のない神",
+      "verdict": "common",
+      "inWork": {
+        "text": "「無貌の神」で、千の顔を持つと語る",
+        "claimIds": ["nk-ny-work"]
+      },
+      "inMyth": {
+        "text": "「狂える顔のない神」と語られる",
+        "claimIds": ["nk-ny-myth-faceless"]
+      }
+    },
+    {
+      "label": "人の姿で近づく",
+      "verdict": "common",
+      "inWork": {
+        "text": "銀髪の美少女の姿で真尋に近づく",
+        "claimIds": ["nk-ny-work"]
+      },
+      "inMyth": {
+        "text": "ファラオのような男の姿で文明国を巡った",
+        "claimIds": ["nk-ny-myth-egypt"]
+      }
+    },
+    {
+      "label": "人間への目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "宇宙人から真尋を守る",
+        "claimIds": ["nk-ny-work", "nk-ny-cmp-1"]
+      },
+      "inMyth": {
+        "text": "人々から安らぎを奪う",
+        "claimIds": ["nk-ny-myth-egypt"]
+      }
+    },
+    {
+      "label": "神話の由来",
+      "verdict": "original",
+      "inWork": {
+        "text": "宇宙人と作家の接触から神話が生まれたとされる",
+        "claimIds": ["nk-ny-work-world"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nk-ny-work",

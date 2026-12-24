@@ -73,6 +73,52 @@
       "claimIds": ["nrh-sm-myth-nue", "nrh-sm-work", "nrh-sm-cmp-2"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "陰陽師の祖",
+      "verdict": "common",
+      "inWork": {
+        "text": "御門院家の祖である陰陽師",
+        "claimIds": ["nrh-sm-work-mikado"]
+      },
+      "inMyth": {
+        "text": "天変から帝の退位を読み取り、式神を使う",
+        "claimIds": ["nrh-sm-myth-seimei"]
+      }
+    },
+    {
+      "label": "朝廷との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "妖怪を粛清し、闇の世界に君臨しようとする",
+        "claimIds": ["nrh-sm-work", "nrh-sm-cmp-1"]
+      },
+      "inMyth": {
+        "text": "朝廷に仕える",
+        "claimIds": ["nrh-sm-myth-seimei", "nrh-sm-cmp-1"]
+      }
+    },
+    {
+      "label": "「鵺」の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "晴明自身の異名",
+        "claimIds": ["nrh-sm-work", "nrh-sm-cmp-2"]
+      },
+      "inMyth": {
+        "text": "頼政に射落とされた怪物の名",
+        "claimIds": ["nrh-sm-myth-nue"]
+      }
+    },
+    {
+      "label": "母",
+      "verdict": "original",
+      "inWork": {
+        "text": "京妖怪の主・羽衣狐から生まれる",
+        "claimIds": ["nrh-sm-work", "nrh-sm-cmp-2"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nrh-sm-work",

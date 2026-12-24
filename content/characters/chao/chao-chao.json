@@ -52,6 +52,56 @@
       "claimIds": ["chao-cmp", "chao-myth-end"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人間に恋する人魚の姫",
+      "verdict": "common",
+      "inWork": {
+        "text": "人魚の王女が人間のステファンに求婚する",
+        "claimIds": ["chao-work"]
+      },
+      "inMyth": {
+        "text": "人魚姫が王子の愛を得ようと願う",
+        "claimIds": ["chao-myth-soul"]
+      }
+    },
+    {
+      "label": "恋の結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間と人魚の初めての結婚が実現する",
+        "claimIds": ["chao-work"]
+      },
+      "inMyth": {
+        "text": "王子は別の姫と結婚し、人魚姫は泡となった",
+        "claimIds": ["chao-myth-end"]
+      }
+    },
+    {
+      "label": "物語の中心",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "結婚した後の二人を描く",
+        "claimIds": ["chao-work", "chao-cmp"]
+      },
+      "inMyth": {
+        "text": "結ばれないまま終わる恋を描く",
+        "claimIds": ["chao-myth-end"]
+      }
+    },
+    {
+      "label": "舞台と相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "上海の造船所で働く青年",
+        "claimIds": ["chao-work"]
+      },
+      "inMyth": {
+        "text": "王子",
+        "claimIds": ["chao-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "chao-work",

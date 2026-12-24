@@ -56,6 +56,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "阿斗を救う",
+      "verdict": "common",
+      "inWork": {
+        "text": "長坂の戦いで阿斗を保護する",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-work-2"]
+      },
+      "inMyth": {
+        "text": "阿斗を鎧の胸元に抱いて突破する",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-myth-ride"]
+      }
+    },
+    {
+      "label": "敵中からの脱出",
+      "verdict": "common",
+      "inWork": {
+        "text": "張飛の守る長坂橋へ駆け込む",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-work-2"]
+      },
+      "inMyth": {
+        "text": "夫人と阿斗を探して敵中を駆け回る",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-myth-ride"]
+      }
+    },
+    {
+      "label": "姿と性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "細い目の偉丈夫で、清廉潔白",
+        "claimIds": ["yokoyama-sangokushi-zhao-yun-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yokoyama-sangokushi-zhao-yun-work-1",

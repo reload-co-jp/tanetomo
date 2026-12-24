@@ -89,6 +89,56 @@
       "claimIds": ["fapo-spa-work-np", "fapo-spa-cmp-np"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "反乱の指導者",
+      "verdict": "common",
+      "inWork": {
+        "text": "第三次奴隷戦争を率いたトラキアの剣闘士",
+        "claimIds": ["fapo-spa-work"]
+      },
+      "inMyth": {
+        "text": "剣闘士たちと養成所を脱走した指導者の一人",
+        "claimIds": ["fapo-spa-myth-revolt"]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "different",
+      "inWork": {
+        "text": "本能のみで動き、意思の疎通が成り立たない",
+        "claimIds": ["fapo-spa-work-tyrant", "fapo-spa-cmp-character"]
+      },
+      "inMyth": {
+        "text": "賢明で穏やかな人物",
+        "claimIds": ["fapo-spa-myth-character"]
+      }
+    },
+    {
+      "label": "圧政への反抗",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「圧政者に立ち向かう」ことだけを求める",
+        "claimIds": ["fapo-spa-work-tyrant"]
+      },
+      "inMyth": {
+        "text": "不当な閉じ込めから脱走し、クラッススに挑んだ",
+        "claimIds": ["fapo-spa-myth-revolt", "fapo-spa-myth-death"]
+      }
+    },
+    {
+      "label": "傷だらけの戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "受けた傷を魔力に変える",
+        "claimIds": ["fapo-spa-work-np", "fapo-spa-cmp-np"]
+      },
+      "inMyth": {
+        "text": "包囲されても最後まで戦って倒れた",
+        "claimIds": ["fapo-spa-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fapo-spa-work",

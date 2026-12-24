@@ -56,6 +56,64 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "妹と結ばれる",
+      "verdict": "common",
+      "inWork": {
+        "text": "知らずに妹ニエノールの夫となる",
+        "claimIds": ["sil-turin-work-end"]
+      },
+      "inMyth": {
+        "text": "それと知らずに妹と結ばれる",
+        "claimIds": ["sil-turin-myth-sister"]
+      }
+    },
+    {
+      "label": "妹の入水",
+      "verdict": "common",
+      "inWork": {
+        "text": "真実を知り、テイグリン川に身を投げる",
+        "claimIds": ["sil-turin-work-end"]
+      },
+      "inMyth": {
+        "text": "真実を知り、急流に身を投げる",
+        "claimIds": ["sil-turin-myth-sister"]
+      }
+    },
+    {
+      "label": "剣による最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "剣グアサングで命を絶つ",
+        "claimIds": ["sil-turin-work-end"]
+      },
+      "inMyth": {
+        "text": "剣に問いかけ、身を投じる",
+        "claimIds": ["sil-turin-myth-sword"]
+      }
+    },
+    {
+      "label": "妹が知らなかった理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "グラウルングの呪縛で兄と気づかない",
+        "claimIds": ["sil-turin-work-end"]
+      },
+      "inMyth": {
+        "text": "互いにそれと知らずに出会う",
+        "claimIds": ["sil-turin-myth-sister"]
+      }
+    },
+    {
+      "label": "ほかの着想源",
+      "verdict": "original",
+      "inWork": {
+        "text": "シグルズやオイディプスの要素も含む",
+        "claimIds": ["sil-turin-work-source"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sil-turin-work",

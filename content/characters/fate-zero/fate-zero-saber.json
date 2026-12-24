@@ -69,6 +69,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "実は少女だったアーサー王",
+        "claimIds": ["fate-zero-saber-work-1"]
+      },
+      "inMyth": {
+        "text": "石の剣を抜いて王と認められた王",
+        "claimIds": ["fate-zero-saber-myth-stone"]
+      }
+    },
+    {
+      "label": "エクスカリバー",
+      "verdict": "common",
+      "inWork": {
+        "text": "光の斬撃を放つ聖剣",
+        "claimIds": ["fate-zero-saber-work-2"]
+      },
+      "inMyth": {
+        "text": "湖の乙女から授かった剣",
+        "claimIds": ["fate-zero-saber-myth-lake"]
+      }
+    },
+    {
+      "label": "鞘の守り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "召喚の触媒となり、回復の力をもつ",
+        "claimIds": ["fate-zero-saber-work-2", "fate-zero-saber-cmp"]
+      },
+      "inMyth": {
+        "text": "身につけるかぎり血を失わない",
+        "claimIds": ["fate-zero-saber-myth-lake"]
+      }
+    },
+    {
+      "label": "聖杯への願い",
+      "verdict": "original",
+      "inWork": {
+        "text": "滅びに瀕した故国の救済を願う",
+        "claimIds": ["fate-zero-saber-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fate-zero-saber-work-1",

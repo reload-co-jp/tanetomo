@@ -40,6 +40,52 @@
       "claimIds": ["ku-ama-myth", "ku-ama-work", "ku-ama-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "洞窟の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "神域の洞窟に住む",
+        "claimIds": ["ku-ama-work"]
+      },
+      "inMyth": {
+        "text": "天の石屋戸にこもった",
+        "claimIds": ["ku-ama-myth"]
+      }
+    },
+    {
+      "label": "閉じ込める力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "湊に力を授ける",
+        "claimIds": ["ku-ama-work", "ku-ama-cmp"]
+      },
+      "inMyth": {
+        "text": "自らを閉じ込め、世界を暗くした",
+        "claimIds": ["ku-ama-myth"]
+      }
+    },
+    {
+      "label": "外に出ること",
+      "verdict": "different",
+      "inWork": {
+        "text": "人を呼んで片付けさせる",
+        "claimIds": ["ku-ama-work"]
+      },
+      "inMyth": {
+        "text": "神々が舞と笑いで誘い出した",
+        "claimIds": ["ku-ama-myth"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "ずぼらで片付けが苦手",
+        "claimIds": ["ku-ama-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ku-ama-work",

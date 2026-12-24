@@ -61,6 +61,56 @@
       "claimIds": ["sb-sherlock-cmp", "sb-sherlock-myth-watson"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "諮問探偵",
+      "verdict": "common",
+      "inWork": {
+        "text": "現代ロンドンの顧問探偵",
+        "claimIds": ["sb-sherlock-work"]
+      },
+      "inMyth": {
+        "text": "自ら「諮問探偵」と名乗る",
+        "claimIds": ["sb-sherlock-myth-consult"]
+      }
+    },
+    {
+      "label": "ワトソン",
+      "verdict": "common",
+      "inWork": {
+        "text": "アフガニスタン帰りの元軍医",
+        "claimIds": ["sb-sherlock-work"]
+      },
+      "inMyth": {
+        "text": "アフガニスタンの戦争で負傷した軍医",
+        "claimIds": ["sb-sherlock-myth-watson"]
+      }
+    },
+    {
+      "label": "住まい",
+      "verdict": "common",
+      "inWork": {
+        "text": "ベーカー街221B",
+        "claimIds": ["sb-sherlock-work"]
+      },
+      "inMyth": {
+        "text": "ベーカー街221B",
+        "claimIds": ["sb-sherlock-myth-watson"]
+      }
+    },
+    {
+      "label": "時代",
+      "verdict": "different",
+      "inWork": {
+        "text": "現代",
+        "claimIds": ["sb-sherlock-work", "sb-sherlock-cmp"]
+      },
+      "inMyth": {
+        "text": "19世紀のイギリス。ワトソンの従軍後に出会う",
+        "claimIds": ["sb-sherlock-myth-watson"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sb-sherlock-work",

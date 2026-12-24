@@ -87,6 +87,68 @@
       "claimIds": ["cot-pe-myth-birth", "cot-pe-work-birth", "cot-pe-cmp-2"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "箱で流される赤子",
+      "verdict": "common",
+      "inWork": {
+        "text": "母とともに箱に入れて海に投げ込まれる",
+        "claimIds": ["cot-pe-work-birth"]
+      },
+      "inMyth": {
+        "text": "母ダナエとともに箱で海に流された",
+        "claimIds": ["cot-pe-myth-birth"]
+      }
+    },
+    {
+      "label": "アクリシオスの立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "ダナエの夫で、ゼウスに逆らった王",
+        "claimIds": ["cot-pe-work-birth", "cot-pe-cmp-2"]
+      },
+      "inMyth": {
+        "text": "ダナエの父",
+        "claimIds": ["cot-pe-myth-birth"]
+      }
+    },
+    {
+      "label": "メデューサ退治",
+      "verdict": "common",
+      "inWork": {
+        "text": "盾に映る姿を見ながら首を切り落とす",
+        "claimIds": ["cot-pe-work"]
+      },
+      "inMyth": {
+        "text": "盾に映った姿を見ながら首を切った",
+        "claimIds": ["cot-pe-myth-medusa"]
+      }
+    },
+    {
+      "label": "アンドロメダの救出",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "メデューサの首でクラーケンを石に変える",
+        "claimIds": ["cot-pe-work-kraken"]
+      },
+      "inMyth": {
+        "text": "退治の帰りに怪物を倒して救い、妻とした",
+        "claimIds": ["cot-pe-myth-andromeda"]
+      }
+    },
+    {
+      "label": "生贄を求める神",
+      "verdict": "different",
+      "inWork": {
+        "text": "冥界の王ハデスが脅す",
+        "claimIds": ["cot-pe-work", "cot-pe-cmp-1"]
+      },
+      "inMyth": {
+        "text": "海神ポセイドンの怒りによる",
+        "claimIds": ["cot-pe-myth-andromeda", "cot-pe-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "cot-pe-work-birth",

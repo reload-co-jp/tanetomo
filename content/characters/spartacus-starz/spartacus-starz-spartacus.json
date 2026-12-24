@@ -62,6 +62,52 @@
       "claimIds": ["spz-sp-myth-soldier", "spz-sp-work", "spz-sp-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ローマ軍の兵士",
+      "verdict": "common",
+      "inWork": {
+        "text": "補助軍に加わったトラキア人",
+        "claimIds": ["spz-sp-work"]
+      },
+      "inMyth": {
+        "text": "ローマ人とともに兵士として仕えた",
+        "claimIds": ["spz-sp-myth-soldier"]
+      }
+    },
+    {
+      "label": "奴隷になる経緯",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "反乱を起こし、死刑から奴隷へ減じられる",
+        "claimIds": ["spz-sp-work", "spz-sp-work-name"]
+      },
+      "inMyth": {
+        "text": "捕虜となり、剣闘士として売られた",
+        "claimIds": ["spz-sp-myth-soldier"]
+      }
+    },
+    {
+      "label": "バティアトゥスの養成所",
+      "verdict": "common",
+      "inWork": {
+        "text": "カプアの養成所の主に買われる",
+        "claimIds": ["spz-sp-work-name"]
+      },
+      "inMyth": {
+        "text": "カプアの養成所から78人が脱走した",
+        "claimIds": ["spz-sp-myth-revolt"]
+      }
+    },
+    {
+      "label": "名前と妻",
+      "verdict": "original",
+      "inWork": {
+        "text": "「スパルタクス」は養成所の主がつけた名で、妻スーラがいる",
+        "claimIds": ["spz-sp-work", "spz-sp-work-name"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "spz-sp-work",

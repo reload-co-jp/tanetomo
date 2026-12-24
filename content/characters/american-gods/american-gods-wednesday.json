@@ -62,6 +62,52 @@
       "claimIds": ["amg-wd-myth-hang", "amg-wd-work-tree", "amg-wd-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々の長",
+      "verdict": "common",
+      "inWork": {
+        "text": "古い神々を集め、新しい神々との戦いに備える",
+        "claimIds": ["amg-wd-work"]
+      },
+      "inMyth": {
+        "text": "アース神族で最も高く最も古い神",
+        "claimIds": ["amg-wd-myth-chief"]
+      }
+    },
+    {
+      "label": "木に吊るされる試練",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "シャドウが契約により世界樹に九日間吊るされる",
+        "claimIds": ["amg-wd-work-tree", "amg-wd-cmp-1"]
+      },
+      "inMyth": {
+        "text": "オーディン自身が九夜、風の吹く木に吊るされた",
+        "claimIds": ["amg-wd-myth-hang"]
+      }
+    },
+    {
+      "label": "犠牲の意味",
+      "verdict": "different",
+      "inWork": {
+        "text": "殺されたウェンズデイの通夜として務める",
+        "claimIds": ["amg-wd-work-tree"]
+      },
+      "inMyth": {
+        "text": "自らを自らに捧げた",
+        "claimIds": ["amg-wd-myth-hang"]
+      }
+    },
+    {
+      "label": "詐欺師の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "用心棒を連れてアメリカを旅する詐欺師",
+        "claimIds": ["amg-wd-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "amg-wd-work",

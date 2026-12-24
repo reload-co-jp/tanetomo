@@ -57,6 +57,52 @@
       "claimIds": ["ym94-tk-myth-split", "ym94-tk-work", "ym94-tk-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "月に宮殿を築く",
+        "claimIds": ["ym94-tk-work"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治めるよう命じられる",
+        "claimIds": ["ym94-tk-myth-birth"]
+      }
+    },
+    {
+      "label": "太陽との対立",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "日食を起こし、アマテラスの化身と戦う",
+        "claimIds": ["ym94-tk-work"]
+      },
+      "inMyth": {
+        "text": "天照大神を怒らせ、日と月が隔たる",
+        "claimIds": ["ym94-tk-myth-split"]
+      }
+    },
+    {
+      "label": "世界への野心",
+      "verdict": "different",
+      "inWork": {
+        "text": "世界の覇権を狙う",
+        "claimIds": ["ym94-tk-work"]
+      },
+      "inMyth": {
+        "text": "任されたのは夜の食国",
+        "claimIds": ["ym94-tk-myth-birth"]
+      }
+    },
+    {
+      "label": "オロチへの変身",
+      "verdict": "original",
+      "inWork": {
+        "text": "追いつめられてヤマタノオロチになる",
+        "claimIds": ["ym94-tk-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ym94-tk-work",

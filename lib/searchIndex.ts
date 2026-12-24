@@ -107,6 +107,11 @@ export const buildSearchIndex = (): SearchEntry[] => [
         c.relation?.text ?? "",
         ...c.motifs.flatMap((m) => [m.inWork.text, m.inMyth?.text ?? ""]),
         ...c.comparison.map((x) => x.text),
+        ...c.comparisonPoints.flatMap((p) => [
+          p.label,
+          p.inWork.text,
+          p.inMyth?.text ?? "",
+        ]),
       ]
         .map(stripInline)
         .join("\n"),

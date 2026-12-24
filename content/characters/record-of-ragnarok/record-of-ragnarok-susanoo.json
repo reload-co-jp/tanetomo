@@ -61,6 +61,44 @@
       "claimIds": ["ror-susanoo-cmp", "ror-susanoo-myth-orochi"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "須佐之男命",
+        "claimIds": ["ror-susanoo-work"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐命の鼻から生まれた",
+        "claimIds": ["ror-susanoo-myth-birth"]
+      }
+    },
+    {
+      "label": "戦う相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "剣士・沖田総司",
+        "claimIds": ["ror-susanoo-work", "ror-susanoo-cmp"]
+      },
+      "inMyth": {
+        "text": "大蛇ヤマタノオロチ",
+        "claimIds": ["ror-susanoo-myth-orochi"]
+      }
+    },
+    {
+      "label": "勝敗",
+      "verdict": "different",
+      "inWork": {
+        "text": "沖田に敗れる",
+        "claimIds": ["ror-susanoo-work"]
+      },
+      "inMyth": {
+        "text": "酒で酔わせた大蛇を斬り倒す",
+        "claimIds": ["ror-susanoo-myth-orochi"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-susanoo-work",

@@ -44,6 +44,56 @@
       "claimIds": ["gow-atreus-myth", "gow-atreus-work-loki", "gow-atreus-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "母が付けた名が「ロキ」",
+        "claimIds": ["gow-atreus-work-loki"]
+      },
+      "inMyth": {
+        "text": "アース神族に数えられるロキ",
+        "claimIds": ["gow-atreus-myth"]
+      }
+    },
+    {
+      "label": "巨人の血",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "母フェイが巨人",
+        "claimIds": ["gow-atreus-work-loki", "gow-atreus-cmp"]
+      },
+      "inMyth": {
+        "text": "父ファールバウティが巨人",
+        "claimIds": ["gow-atreus-myth"]
+      }
+    },
+    {
+      "label": "母の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "フェイ",
+        "claimIds": ["gow-atreus-work-loki", "gow-atreus-cmp"]
+      },
+      "inMyth": {
+        "text": "ラウフェイ（またはナール）",
+        "claimIds": ["gow-atreus-myth"]
+      }
+    },
+    {
+      "label": "父",
+      "verdict": "different",
+      "inWork": {
+        "text": "クレイトス",
+        "claimIds": ["gow-atreus-work"]
+      },
+      "inMyth": {
+        "text": "ファールバウティ",
+        "claimIds": ["gow-atreus-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-atreus-work",

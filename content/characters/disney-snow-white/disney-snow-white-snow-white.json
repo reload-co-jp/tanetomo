@@ -70,6 +70,56 @@
       "claimIds": ["sw-sw-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "継母の嫉妬",
+      "verdict": "common",
+      "inWork": {
+        "text": "美しさに嫉妬され、猟師に殺されかける",
+        "claimIds": ["sw-sw-work"]
+      },
+      "inMyth": {
+        "text": "継母の妃に3度も命を狙われる",
+        "claimIds": ["sw-sw-myth-three"]
+      }
+    },
+    {
+      "label": "罠の回数",
+      "verdict": "different",
+      "inWork": {
+        "text": "毒りんごの1度だけ",
+        "claimIds": ["sw-sw-work-end", "sw-sw-cmp-1"]
+      },
+      "inMyth": {
+        "text": "胸ひも、毒の櫛、毒りんごの3度",
+        "claimIds": ["sw-sw-myth-three"]
+      }
+    },
+    {
+      "label": "ガラスの棺",
+      "verdict": "common",
+      "inWork": {
+        "text": "小人たちが森のガラスの棺に寝かせる",
+        "claimIds": ["sw-sw-work-end"]
+      },
+      "inMyth": {
+        "text": "小人たちがガラスの棺に入れて山の上に置いた",
+        "claimIds": ["sw-sw-myth-stumble"]
+      }
+    },
+    {
+      "label": "目覚め",
+      "verdict": "different",
+      "inWork": {
+        "text": "王子のキスで呪いが解ける",
+        "claimIds": ["sw-sw-work-end", "sw-sw-cmp-1"]
+      },
+      "inMyth": {
+        "text": "棺を運ぶ家来がつまずき、のどのりんごが飛び出した",
+        "claimIds": ["sw-sw-myth-stumble"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sw-sw-work",

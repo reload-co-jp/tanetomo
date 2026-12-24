@@ -67,6 +67,48 @@
       "claimIds": ["fsn-as-myth-name", "fsn-as-work", "fsn-as-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前の不確かさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「佐々木小次郎」の殻をかぶった無名の剣士",
+        "claimIds": ["fsn-as-work", "fsn-as-cmp-1"]
+      },
+      "inMyth": {
+        "text": "本文では「岩流小次郎」、碑文では「岩流」のみ",
+        "claimIds": ["fsn-as-myth-name"]
+      }
+    },
+    {
+      "label": "長い太刀",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "5尺あまりの刀",
+        "claimIds": ["fsn-as-work-sword"]
+      },
+      "inMyth": {
+        "text": "三尺あまりの太刀",
+        "claimIds": ["fsn-as-myth-sword"]
+      }
+    },
+    {
+      "label": "燕返し",
+      "verdict": "original",
+      "inWork": {
+        "text": "同時に3つの斬撃を繰り出す必殺剣",
+        "claimIds": ["fsn-as-work-sword"]
+      }
+    },
+    {
+      "label": "山門の護り",
+      "verdict": "original",
+      "inWork": {
+        "text": "柳洞寺の山門を離れられない",
+        "claimIds": ["fsn-as-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-as-work",

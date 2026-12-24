@@ -62,6 +62,52 @@
       "claimIds": ["tm11-ml-myth-brand", "tm11-ml-work", "tm11-ml-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "陰謀に使われる女性",
+      "verdict": "common",
+      "inWork": {
+        "text": "リシュリューの命令で王妃を陥れる",
+        "claimIds": ["tm11-ml-work-richelieu"]
+      },
+      "inMyth": {
+        "text": "策略と毒で人を陥れる",
+        "claimIds": ["tm11-ml-cmp-1", "tm11-ml-myth-brand"]
+      }
+    },
+    {
+      "label": "銃士との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "かつて組み、飛行船の設計図をめぐって裏切る",
+        "claimIds": ["tm11-ml-work", "tm11-ml-cmp-1"]
+      },
+      "inMyth": {
+        "text": "アトスの妻だった過去が明かされる",
+        "claimIds": ["tm11-ml-myth-athos"]
+      }
+    },
+    {
+      "label": "隠している秘密",
+      "verdict": "different",
+      "inWork": {
+        "text": "寝返りを繰り返すスパイ",
+        "claimIds": ["tm11-ml-work", "tm11-ml-work-richelieu"]
+      },
+      "inMyth": {
+        "text": "肩に罪人の烙印がある",
+        "claimIds": ["tm11-ml-myth-brand"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "original",
+      "inWork": {
+        "text": "自ら剣をふるう",
+        "claimIds": ["tm11-ml-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tm11-ml-work",

@@ -59,6 +59,44 @@
       "claimIds": ["jw-myth-fire", "jw-cmp-tester"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "恐ろしい存在",
+      "verdict": "common",
+      "inWork": {
+        "text": "裏社会で恐れられた殺し屋の異名",
+        "claimIds": ["jw-work-baba-yaga", "jw-cmp-name"]
+      },
+      "inMyth": {
+        "text": "人を雛鳥のように食らう",
+        "claimIds": ["jw-myth-forest"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "引退した人間の男",
+        "claimIds": ["jw-work"]
+      },
+      "inMyth": {
+        "text": "人骨の垣根をめぐらせた家に住む老婆",
+        "claimIds": ["jw-myth-fence"]
+      }
+    },
+    {
+      "label": "人との関わり",
+      "verdict": "different",
+      "inWork": {
+        "text": "犬を殺された復讐に乗り出す",
+        "claimIds": ["jw-work"]
+      },
+      "inMyth": {
+        "text": "仕事をやり遂げた娘には火を与えて帰す",
+        "claimIds": ["jw-myth-fire", "jw-cmp-tester"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jw-work",

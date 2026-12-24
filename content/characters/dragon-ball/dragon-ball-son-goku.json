@@ -97,6 +97,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『西遊記』の孫悟空に由来し、育ての親が名付けた",
+        "claimIds": ["db-goku-work", "db-goku-work-name"]
+      },
+      "inMyth": {
+        "text": "須菩提祖師が「孫悟空」の法名を与えた",
+        "claimIds": ["db-goku-myth-name"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "different",
+      "inWork": {
+        "text": "尻尾をもつ宇宙人・サイヤ人",
+        "claimIds": ["db-goku-work", "db-goku-work-tail", "db-goku-cmp-monkey"]
+      },
+      "inMyth": {
+        "text": "仙石から生まれた石猿",
+        "claimIds": ["db-goku-myth-name"]
+      }
+    },
+    {
+      "label": "如意棒",
+      "verdict": "common",
+      "inWork": {
+        "text": "自由自在に伸縮する",
+        "claimIds": ["db-goku-work-staff"]
+      },
+      "inMyth": {
+        "text": "言葉に応じて短く細くなる「如意金箍棒」",
+        "claimIds": ["db-goku-myth-staff"]
+      }
+    },
+    {
+      "label": "如意棒の入手",
+      "verdict": "different",
+      "inWork": {
+        "text": "育ての親から譲り受ける",
+        "claimIds": ["db-goku-work-staff"]
+      },
+      "inMyth": {
+        "text": "東海竜王の宮殿で見つける",
+        "claimIds": ["db-goku-myth-staff"]
+      }
+    },
+    {
+      "label": "筋斗雲",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "心が清らかでないと乗れない",
+        "claimIds": ["db-goku-work-cloud", "db-goku-cmp-cloud"]
+      },
+      "inMyth": {
+        "text": "印を結び真言を唱え、ひとっ跳び十万八千里を行く",
+        "claimIds": ["db-goku-myth-cloud"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "db-goku-work",

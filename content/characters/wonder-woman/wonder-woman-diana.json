@@ -58,6 +58,56 @@
       "claimIds": ["ww-di-myth-amazon", "ww-di-work", "ww-di-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アマゾンの女王の一族",
+      "verdict": "common",
+      "inWork": {
+        "text": "女王ヒッポリタの娘",
+        "claimIds": ["ww-di-work"]
+      },
+      "inMyth": {
+        "text": "戦にすぐれたアマゾンと女王ヒッポリュテ",
+        "claimIds": ["ww-di-myth-amazon"]
+      }
+    },
+    {
+      "label": "アマゾンの成り立ち",
+      "verdict": "different",
+      "inWork": {
+        "text": "人類を守るため神々が生み出した",
+        "claimIds": ["ww-di-work"]
+      },
+      "inMyth": {
+        "text": "テルモドン川のほとりに住む一族",
+        "claimIds": ["ww-di-myth-amazon"]
+      }
+    },
+    {
+      "label": "アレスとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "倒すべき敵",
+        "claimIds": ["ww-di-work-ares"]
+      },
+      "inMyth": {
+        "text": "女王がアレスの帯をもつ",
+        "claimIds": ["ww-di-myth-amazon"]
+      }
+    },
+    {
+      "label": "ゼウス",
+      "verdict": "different",
+      "inWork": {
+        "text": "死の前に「神殺し」の武器を残す",
+        "claimIds": ["ww-di-work-ares"]
+      },
+      "inMyth": {
+        "text": "「神々と人間の父」と呼ばれる",
+        "claimIds": ["ww-di-myth-zeus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ww-di-work",

@@ -44,6 +44,44 @@
       "claimIds": ["gi-pm-myth", "gi-pm-work", "gi-pm-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "パイモン",
+        "claimIds": ["gi-pm-work"]
+      },
+      "inMyth": {
+        "text": "悪魔パイモン",
+        "claimIds": ["gi-pm-myth"]
+      }
+    },
+    {
+      "label": "教える役目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "旅人を導く案内役",
+        "claimIds": ["gi-pm-work", "gi-pm-cmp"]
+      },
+      "inMyth": {
+        "text": "あらゆる学問を教え、隠されたことを明かす",
+        "claimIds": ["gi-pm-myth"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "旅の相棒",
+        "claimIds": ["gi-pm-work"]
+      },
+      "inMyth": {
+        "text": "楽隊を従え、ラクダに乗った王",
+        "claimIds": ["gi-pm-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-pm-work",

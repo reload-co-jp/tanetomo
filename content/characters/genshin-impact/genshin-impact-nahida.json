@@ -44,6 +44,52 @@
       "claimIds": ["gi-nh-myth", "gi-nh-work", "gi-nh-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "神名はブエル",
+        "claimIds": ["gi-nh-work"]
+      },
+      "inMyth": {
+        "text": "悪魔ブエル",
+        "claimIds": ["gi-nh-myth"]
+      }
+    },
+    {
+      "label": "知恵",
+      "verdict": "common",
+      "inWork": {
+        "text": "知恵の神とされる",
+        "claimIds": ["gi-nh-work"]
+      },
+      "inMyth": {
+        "text": "哲学や論理学を教える",
+        "claimIds": ["gi-nh-myth"]
+      }
+    },
+    {
+      "label": "植物とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "草神としてスメールを治める",
+        "claimIds": ["gi-nh-work", "gi-nh-cmp"]
+      },
+      "inMyth": {
+        "text": "薬草や植物の効能を教える",
+        "claimIds": ["gi-nh-myth"]
+      }
+    },
+    {
+      "label": "幽閉",
+      "verdict": "original",
+      "inWork": {
+        "text": "賢者たちに閉じ込められていた",
+        "claimIds": ["gi-nh-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-nh-work",

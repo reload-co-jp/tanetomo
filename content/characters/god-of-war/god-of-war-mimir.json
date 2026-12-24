@@ -44,6 +44,44 @@
       "claimIds": ["gow-mimir-myth-head", "gow-mimir-work", "gow-mimir-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "知恵者",
+      "verdict": "common",
+      "inWork": {
+        "text": "知の巨人と自称する、オーディンの元助言者",
+        "claimIds": ["gow-mimir-work"]
+      },
+      "inMyth": {
+        "text": "その泉に知恵と理解が蓄えられている",
+        "claimIds": ["gow-mimir-myth-well"]
+      }
+    },
+    {
+      "label": "首だけの姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "切り落とされ、蘇生した首で旅をする",
+        "claimIds": ["gow-mimir-work"]
+      },
+      "inMyth": {
+        "text": "オーディンがミームの首に耳を傾ける",
+        "claimIds": ["gow-mimir-myth-head"]
+      }
+    },
+    {
+      "label": "助言の相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "クレイトス親子",
+        "claimIds": ["gow-mimir-work", "gow-mimir-cmp"]
+      },
+      "inMyth": {
+        "text": "オーディン",
+        "claimIds": ["gow-mimir-myth-head"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-mimir-work",

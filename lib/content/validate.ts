@@ -663,6 +663,25 @@ export const validateContent = (
     character.comparison.forEach((c, i) =>
       checkEvidence(`comparison[${i}]`, c, true)
     )
+    character.comparisonPoints.forEach((p, i) => {
+      const label = `comparisonPoints[${i}]`
+      checkEvidence(`${label}.inWork`, p.inWork, true)
+      checkEvidence(`${label}.inMyth`, p.inMyth, true)
+      if (p.verdict === "original" && p.inMyth)
+        error(f, `${label}: 作品独自（original）の観点に inMyth は書けません`)
+      if (p.verdict !== "original" && !p.inMyth)
+        error(f, `${label}: 原典側の説明（inMyth）が必要です`)
+      // 原典側の説明には出典付きの主張（fact 等）が必要
+      if (
+        p.inMyth &&
+        !p.inMyth.claimIds.some((id) =>
+          character.claims.some(
+            (c) => c.id === id && SOURCE_REQUIRED.includes(c.classification)
+          )
+        )
+      )
+        error(f, `${label}.inMyth: 原典の説明に出典付きの主張がありません`)
+    })
     checkBody(f, character, claimIds, used)
     if (isBlank(character.name) || isBlank(character.description.text))
       error(f, "name または description が空です")
@@ -680,6 +699,10 @@ export const validateContent = (
         ...character.comparison.flatMap((c, i) =>
           linksInText(c.text, `comparison[${i}]`)
         ),
+        ...character.comparisonPoints.flatMap((p, i) => [
+          ...linksInText(p.inWork.text, `comparisonPoints[${i}].inWork`),
+          ...linksInText(p.inMyth?.text ?? "", `comparisonPoints[${i}].inMyth`),
+        ]),
         ...linksInBlocks(character.body),
       ],
       `/characters/${character.slug}/`,

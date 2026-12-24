@@ -39,6 +39,40 @@
       "claimIds": ["h2-hermes-cmp", "h2-hermes-myth-herald"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々の使者",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々の使者として現れる",
+        "claimIds": ["h2-hermes-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスに伝令に任じられた",
+        "claimIds": ["h2-hermes-myth-herald"]
+      }
+    },
+    {
+      "label": "冥界とのつながり",
+      "verdict": "common",
+      "inWork": {
+        "text": "冥界の王女メリノエに恩恵を授ける",
+        "claimIds": ["h2-hermes-work", "h2-hermes-cmp"]
+      },
+      "inMyth": {
+        "text": "冥界の神々への伝令でもある",
+        "claimIds": ["h2-hermes-myth-herald"]
+      }
+    },
+    {
+      "label": "素早さの力",
+      "verdict": "original",
+      "inWork": {
+        "text": "素早さにかかわる力を与える",
+        "claimIds": ["h2-hermes-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-hermes-work",

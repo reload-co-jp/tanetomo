@@ -53,6 +53,48 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月読の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「無限月読」を実現する計画を語る",
+        "claimIds": ["naruto-obito-work-2"]
+      },
+      "inMyth": {
+        "text": "月読命",
+        "claimIds": ["naruto-obito-myth-tsuku"]
+      }
+    },
+    {
+      "label": "夢と夜",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "全人類を理想の夢に閉じ込めようとする",
+        "claimIds": ["naruto-obito-work-2", "naruto-obito-cmp"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治める神",
+        "claimIds": ["naruto-obito-myth-tsuku"]
+      }
+    },
+    {
+      "label": "動機",
+      "verdict": "original",
+      "inWork": {
+        "text": "リンの死で現実に絶望する",
+        "claimIds": ["naruto-obito-work-2", "naruto-obito-cmp"]
+      }
+    },
+    {
+      "label": "仮面",
+      "verdict": "original",
+      "inWork": {
+        "text": "「トビ」、のちにマダラを名乗る",
+        "claimIds": ["naruto-obito-work-2"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "naruto-obito-work-1",

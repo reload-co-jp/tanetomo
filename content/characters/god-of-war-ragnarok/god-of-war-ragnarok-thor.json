@@ -104,6 +104,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "オーディンの長子",
+      "verdict": "common",
+      "inWork": {
+        "text": "オーディンの長男で雷神",
+        "claimIds": ["gwr-th-work"]
+      },
+      "inMyth": {
+        "text": "最初の息子アーサ・トール",
+        "claimIds": ["gwr-th-myth-birth"]
+      }
+    },
+    {
+      "label": "巨人殺しの槌",
+      "verdict": "common",
+      "inWork": {
+        "text": "ミョルニルで巨人を殺してきた",
+        "claimIds": ["gwr-th-work"]
+      },
+      "inMyth": {
+        "text": "巨人の頭蓋を数多く砕いてきた",
+        "claimIds": ["gwr-th-myth-treasures"]
+      }
+    },
+    {
+      "label": "大蛇との戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヨルムンガンドを過去へ打ち飛ばす",
+        "claimIds": ["gwr-th-work-end"]
+      },
+      "inMyth": {
+        "text": "大蛇を倒し、その毒で死ぬ",
+        "claimIds": ["gwr-th-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "父オーディンに殺される",
+        "claimIds": ["gwr-th-work-end", "gwr-th-cmp-death"]
+      },
+      "inMyth": {
+        "text": "大蛇の毒に倒れる",
+        "claimIds": ["gwr-th-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "槌を継ぐ者",
+      "verdict": "different",
+      "inWork": {
+        "text": "娘スルーズ",
+        "claimIds": ["gwr-th-work-end", "gwr-th-cmp-heir"]
+      },
+      "inMyth": {
+        "text": "息子モージとマグニ",
+        "claimIds": ["gwr-th-myth-after"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gwr-th-work",

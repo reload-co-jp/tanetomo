@@ -49,6 +49,44 @@
       "claimIds": ["p3-koro-myth", "p3-koro-work", "p3-koro-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "犬の姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アルビノの柴犬",
+        "claimIds": ["p3-koro-work"]
+      },
+      "inMyth": {
+        "text": "五十の頭をもつ怪物の犬",
+        "claimIds": ["p3-koro-myth"]
+      }
+    },
+    {
+      "label": "主人の住まいを守る",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "亡き神主の神社を守る",
+        "claimIds": ["p3-koro-work", "p3-koro-cmp"]
+      },
+      "inMyth": {
+        "text": "ハデスの犬",
+        "claimIds": ["p3-koro-myth"]
+      }
+    },
+    {
+      "label": "ペルソナの名",
+      "verdict": "common",
+      "inWork": {
+        "text": "ケルベロス",
+        "claimIds": ["p3-koro-work-persona"]
+      },
+      "inMyth": {
+        "text": "エキドナとテュポンの子ケルベロス",
+        "claimIds": ["p3-koro-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-koro-work",

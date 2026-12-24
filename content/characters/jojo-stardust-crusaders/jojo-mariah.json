@@ -44,6 +44,48 @@
       "claimIds": ["jj-mariah-myth", "jj-mariah-work-bastet", "jj-mariah-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "スタンド「バステト女神」",
+        "claimIds": ["jj-mariah-work-bastet"]
+      },
+      "inMyth": {
+        "text": "ブバスティスで祭られる女神バステト",
+        "claimIds": ["jj-mariah-myth"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "触れた相手を磁石にする",
+        "claimIds": ["jj-mariah-work-bastet", "jj-mariah-cmp"]
+      },
+      "inMyth": {
+        "text": "盛大な祭りをもち、死んだ猫が聖所に葬られる",
+        "claimIds": ["jj-mariah-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "コンセントの像をしたスタンド",
+        "claimIds": ["jj-mariah-work-bastet"]
+      }
+    },
+    {
+      "label": "エジプト9栄神",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードの暗示をもつ刺客の一人",
+        "claimIds": ["jj-mariah-work-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-mariah-work",

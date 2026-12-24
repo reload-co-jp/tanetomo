@@ -103,6 +103,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三姉妹",
+      "verdict": "common",
+      "inWork": {
+        "text": "「ゴルゴン三姉妹」の三女",
+        "claimIds": ["op-marigold-work", "op-marigold-work-origin"]
+      },
+      "inMyth": {
+        "text": "ゴルゴンの三姉妹",
+        "claimIds": ["op-marigold-myth"]
+      }
+    },
+    {
+      "label": "蛇の姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悪魔の実で半人半蛇に変身する",
+        "claimIds": ["op-marigold-work"]
+      },
+      "inMyth": {
+        "text": "メデューサが罰として髪を蛇に変えられた",
+        "claimIds": ["op-marigold-myth-punish"]
+      }
+    },
+    {
+      "label": "石化の力",
+      "verdict": "different",
+      "inWork": {
+        "text": "キングコブラに変身して戦う",
+        "claimIds": ["op-marigold-work"]
+      },
+      "inMyth": {
+        "text": "見た者を石に変える",
+        "claimIds": ["op-marigold-myth-stone"]
+      }
+    },
+    {
+      "label": "強いられた境遇",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "奴隷とされ、悪魔の実を無理やり食べさせられる",
+        "claimIds": ["op-marigold-work-slave"]
+      },
+      "inMyth": {
+        "text": "女神の罰で姿を変えられた",
+        "claimIds": ["op-marigold-myth-punish"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-marigold-work",

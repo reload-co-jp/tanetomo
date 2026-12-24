@@ -65,6 +65,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "狐の正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "1500年生きた狐の妖怪仙人",
+        "claimIds": ["hs-dj-work"]
+      },
+      "inMyth": {
+        "text": "千年狐狸精",
+        "claimIds": ["hs-dj-myth-fox"]
+      }
+    },
+    {
+      "label": "娘の体を借りる",
+      "verdict": "common",
+      "inWork": {
+        "text": "「借体形成の術」で体を乗っ取る",
+        "claimIds": ["hs-dj-work-body"]
+      },
+      "inMyth": {
+        "text": "魂魄を吸って死なせ、その体を借りた",
+        "claimIds": ["hs-dj-myth-fox"]
+      }
+    },
+    {
+      "label": "女媧の指示",
+      "verdict": "common",
+      "inWork": {
+        "text": "配下となり、王朝を衰退させる",
+        "claimIds": ["hs-dj-work-nuwa"]
+      },
+      "inMyth": {
+        "text": "殷を滅ぼすよう命じられた",
+        "claimIds": ["hs-dj-myth-nuwa"]
+      }
+    },
+    {
+      "label": "女媧との結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "女媧の肉体を乗っ取る",
+        "claimIds": ["hs-dj-work-nuwa", "hs-dj-cmp"]
+      },
+      "inMyth": {
+        "text": "命令を受ける側にとどまる",
+        "claimIds": ["hs-dj-myth-nuwa"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-dj-work",

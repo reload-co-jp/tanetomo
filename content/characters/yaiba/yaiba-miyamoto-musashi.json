@@ -59,6 +59,44 @@
       "claimIds": ["yb-musashi-gorin", "yb-musashi-work", "yb-musashi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "無敗の剣豪",
+      "verdict": "common",
+      "inWork": {
+        "text": "江戸初期の剣豪本人",
+        "claimIds": ["yb-musashi-work"]
+      },
+      "inMyth": {
+        "text": "60回あまりの勝負で一度も負けなかった",
+        "claimIds": ["yb-musashi-gorin"]
+      }
+    },
+    {
+      "label": "小次郎との因縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "永遠のライバル",
+        "claimIds": ["yb-musashi-work"]
+      },
+      "inMyth": {
+        "text": "舟島で「岩流」を木刀の一撃で倒した",
+        "claimIds": ["yb-musashi-kokura"]
+      }
+    },
+    {
+      "label": "年齢と役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "400歳まで生き、刃の師となる",
+        "claimIds": ["yb-musashi-work"]
+      },
+      "inMyth": {
+        "text": "13歳から勝負を重ねた",
+        "claimIds": ["yb-musashi-gorin"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-musashi-work",

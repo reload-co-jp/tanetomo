@@ -59,6 +59,56 @@
       "claimIds": ["fgo-tsuna-cmp", "fgo-tsuna-work-arm", "fgo-tsuna-myth-arm"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "腕を斬った太刀",
+      "verdict": "common",
+      "inWork": {
+        "text": "頼光から預かった名剣で、鬼切と改名された",
+        "claimIds": ["fgo-tsuna-work-sword"]
+      },
+      "inMyth": {
+        "text": "頼光が授けた太刀で、のちの鬼切",
+        "claimIds": ["fgo-tsuna-myth-sword"]
+      }
+    },
+    {
+      "label": "斬った場所と相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "一条戻橋で茨木童子の腕を斬る",
+        "claimIds": [
+          "fgo-tsuna-work-sword",
+          "fgo-tsuna-work-arm",
+          "fgo-tsuna-cmp"
+        ]
+      },
+      "inMyth": {
+        "text": "大和国宇多郡の森で妖怪の腕を斬る",
+        "claimIds": ["fgo-tsuna-myth-sword", "fgo-tsuna-myth-arm"]
+      }
+    },
+    {
+      "label": "茨木童子への感情",
+      "verdict": "original",
+      "inWork": {
+        "text": "金色の髪の鬼だけが感情をかき乱す",
+        "claimIds": ["fgo-tsuna-work-ibaraki"]
+      }
+    },
+    {
+      "label": "妖怪への向き合い方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人の技量のみで、毎日の仕事のように斬る",
+        "claimIds": ["fgo-tsuna-work-job"]
+      },
+      "inMyth": {
+        "text": "女の姿に化けて妖怪をおびき出す",
+        "claimIds": ["fgo-tsuna-myth-disguise"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-tsuna-work",

@@ -50,6 +50,52 @@
       "claimIds": ["p4-yukiko-work-castle", "p4-yukiko-myth", "p4-yukiko-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アマテラス",
+      "verdict": "common",
+      "inWork": {
+        "text": "ペルソナがアマテラスに変わる",
+        "claimIds": ["p4-yukiko-work-persona"]
+      },
+      "inMyth": {
+        "text": "太陽の神・天照大御神",
+        "claimIds": ["p4-yukiko-myth"]
+      }
+    },
+    {
+      "label": "閉じこもる",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "運命に束縛されていると苦悩する",
+        "claimIds": ["p4-yukiko-work-castle", "p4-yukiko-cmp"]
+      },
+      "inMyth": {
+        "text": "天の石屋戸にこもる",
+        "claimIds": ["p4-yukiko-myth"]
+      }
+    },
+    {
+      "label": "外へ出る",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "誰かに連れ出してほしいと願う",
+        "claimIds": ["p4-yukiko-work-castle", "p4-yukiko-cmp"]
+      },
+      "inMyth": {
+        "text": "神々の計らいで戸を開く",
+        "claimIds": ["p4-yukiko-myth"]
+      }
+    },
+    {
+      "label": "旅館の娘",
+      "verdict": "original",
+      "inWork": {
+        "text": "老舗旅館の次期女将",
+        "claimIds": ["p4-yukiko-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p4-yukiko-work",

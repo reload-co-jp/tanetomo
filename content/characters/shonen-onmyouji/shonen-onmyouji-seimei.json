@@ -63,6 +63,52 @@
       "claimIds": ["sho-sm-myth-kazan", "sho-sm-work-rikon", "sho-sm-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "式神",
+      "verdict": "common",
+      "inWork": {
+        "text": "配下の十二神将を朋友と呼ぶ",
+        "claimIds": ["sho-sm-work"]
+      },
+      "inMyth": {
+        "text": "式神を内裏へ遣わした",
+        "claimIds": ["sho-sm-myth-kazan"]
+      }
+    },
+    {
+      "label": "道長との縁",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "一の姫・彰子を呪いから守り、家に置く",
+        "claimIds": ["sho-sm-work-shoshi"]
+      },
+      "inMyth": {
+        "text": "道長への呪いを見つけ、術者を突き止めた",
+        "claimIds": ["sho-sm-myth-doma"]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "孫をからかう「たぬき爺」",
+        "claimIds": ["sho-sm-work-rikon", "sho-sm-cmp-1"]
+      },
+      "inMyth": {
+        "text": "天変や呪いを見抜く陰陽師",
+        "claimIds": ["sho-sm-myth-kazan", "sho-sm-myth-doma", "sho-sm-cmp-1"]
+      }
+    },
+    {
+      "label": "母と術",
+      "verdict": "original",
+      "inWork": {
+        "text": "天狐を母にもち、若い姿をとれる",
+        "claimIds": ["sho-sm-work", "sho-sm-work-rikon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sho-sm-work",

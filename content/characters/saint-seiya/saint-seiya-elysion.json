@@ -55,6 +55,56 @@
       "claimIds": ["ss-ely-work", "ss-ely-myth", "ss-ely-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "楽園",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ハーデスのいる場所として目指す",
+        "claimIds": ["ss-ely-work", "ss-ely-cmp"]
+      },
+      "inMyth": {
+        "text": "不死の神々に選ばれた者が送られる",
+        "claimIds": ["ss-ely-myth"]
+      }
+    },
+    {
+      "label": "位置",
+      "verdict": "different",
+      "inWork": {
+        "text": "冥界の奥にある",
+        "claimIds": ["ss-ely-work", "ss-ely-cmp"]
+      },
+      "inMyth": {
+        "text": "大地の果て",
+        "claimIds": ["ss-ely-myth"]
+      }
+    },
+    {
+      "label": "ヒュプノスとタナトス",
+      "verdict": "common",
+      "inWork": {
+        "text": "行く手を阻む双子の神",
+        "claimIds": ["ss-ely-work"]
+      },
+      "inMyth": {
+        "text": "夜から生まれた眠りと死の神",
+        "claimIds": ["ss-ely-myth-twins"]
+      }
+    },
+    {
+      "label": "様子",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦いの舞台となる",
+        "claimIds": ["ss-ely-work"]
+      },
+      "inMyth": {
+        "text": "雪も嵐もなく、安らかに暮らせる",
+        "claimIds": ["ss-ely-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-ely-work",

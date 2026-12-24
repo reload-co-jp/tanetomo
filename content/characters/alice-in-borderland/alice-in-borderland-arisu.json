@@ -67,6 +67,52 @@
       "claimIds": ["aib-arisu-myth-wake", "aib-arisu-work-end", "aib-arisu-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "主人公の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "有栖良平、通称アリス。登場人物の多くが原作にちなむ名をもつ",
+        "claimIds": ["aib-names", "aib-arisu-work"]
+      },
+      "inMyth": {
+        "text": "『不思議の国のアリス』の主人公アリス",
+        "claimIds": ["aib-arisu-myth-hole"]
+      }
+    },
+    {
+      "label": "異世界への入り口",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "隕石落下で臨死状態となり「今際の国」に迷い込む",
+        "claimIds": ["aib-arisu-work-end", "aib-arisu-cmp"]
+      },
+      "inMyth": {
+        "text": "白ウサギを追ってウサギ穴に飛び込む",
+        "claimIds": ["aib-arisu-myth-hole"]
+      }
+    },
+    {
+      "label": "目覚めによる帰還",
+      "verdict": "common",
+      "inWork": {
+        "text": "臨死体験から現実世界に戻る",
+        "claimIds": ["aib-arisu-work-end", "aib-arisu-cmp"]
+      },
+      "inMyth": {
+        "text": "トランプに襲われたところで、姉のひざで目を覚ます",
+        "claimIds": ["aib-arisu-myth-wake"]
+      }
+    },
+    {
+      "label": "「げぇむ」",
+      "verdict": "original",
+      "inWork": {
+        "text": "命がけの「げぇむ」で挫折と再起を繰り返す",
+        "claimIds": ["aib-arisu-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aib-names",

@@ -39,6 +39,44 @@
       "claimIds": ["hg-hsr-work", "hg-hsr-myth", "hg-hsr-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "西王母",
+      "verdict": "common",
+      "inWork": {
+        "text": "西王母の地位にある",
+        "claimIds": ["hg-hsr-work"]
+      },
+      "inMyth": {
+        "text": "玉山に住む西王母",
+        "claimIds": ["hg-hsr-myth"]
+      }
+    },
+    {
+      "label": "地位の性質",
+      "verdict": "different",
+      "inWork": {
+        "text": "先代から継承され、孤児から選ばれた",
+        "claimIds": ["hg-hsr-work", "hg-hsr-cmp"]
+      },
+      "inMyth": {
+        "text": "玉山に住む一柱の存在",
+        "claimIds": ["hg-hsr-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "16歳で成長が止まった天仙",
+        "claimIds": ["hg-hsr-work"]
+      },
+      "inMyth": {
+        "text": "豹の尾と虎の歯をもつ",
+        "claimIds": ["hg-hsr-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hg-hsr-work",

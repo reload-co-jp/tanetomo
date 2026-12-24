@@ -61,6 +61,52 @@
       "claimIds": ["wk-gl-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "良い魔女",
+      "verdict": "common",
+      "inWork": {
+        "text": "「良い魔女」として人々の前に現れる",
+        "claimIds": ["wk-gl-work"]
+      },
+      "inMyth": {
+        "text": "誰にでも親切な南の魔女",
+        "claimIds": ["wk-gl-myth-south"]
+      }
+    },
+    {
+      "label": "若い頃",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人気者の学生で、エルファバと同室になる",
+        "claimIds": ["wk-gl-work"]
+      },
+      "inMyth": {
+        "text": "長い年月を生きながら若さを保つ",
+        "claimIds": ["wk-gl-myth-south"]
+      }
+    },
+    {
+      "label": "主人公との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "誘われるが残ることを選び、別れる",
+        "claimIds": ["wk-gl-work-end"]
+      },
+      "inMyth": {
+        "text": "ドロシーに銀の靴の使い方を教える",
+        "claimIds": ["wk-gl-myth-shoes"]
+      }
+    },
+    {
+      "label": "名前の由来",
+      "verdict": "original",
+      "inWork": {
+        "text": "ガリンダから「グリンダ」へ自ら改める",
+        "claimIds": ["wk-gl-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "wk-gl-work",

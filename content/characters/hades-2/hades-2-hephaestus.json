@@ -39,6 +39,44 @@
       "claimIds": ["h2-heph-cmp", "h2-heph-myth-forge"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鍛冶の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "オリュンポスの神として力を授ける",
+        "claimIds": ["h2-heph-work"]
+      },
+      "inMyth": {
+        "text": "鞴と金床で武具を作った",
+        "claimIds": ["h2-heph-myth-forge"]
+      }
+    },
+    {
+      "label": "火の力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "爆発を起こす力",
+        "claimIds": ["h2-heph-work", "h2-heph-cmp"]
+      },
+      "inMyth": {
+        "text": "炉の火を使う鍛冶",
+        "claimIds": ["h2-heph-myth-forge"]
+      }
+    },
+    {
+      "label": "英雄への贈り物",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "メリノエに戦う力を与える",
+        "claimIds": ["h2-heph-work"]
+      },
+      "inMyth": {
+        "text": "アキレウスの盾と武具を作った",
+        "claimIds": ["h2-heph-myth-forge"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-heph-work",

@@ -98,6 +98,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "黄金の鎧と耳飾り",
+      "verdict": "common",
+      "inWork": {
+        "text": "肉体と一体化したような鎧をまとう",
+        "claimIds": ["fapo-karna-work", "fapo-karna-work-armor"]
+      },
+      "inMyth": {
+        "text": "耳飾りと鎧を身につけて生まれた",
+        "claimIds": ["fapo-karna-myth-birth"]
+      }
+    },
+    {
+      "label": "インドラの槍",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "鎧とともに宝具として所持する",
+        "claimIds": ["fapo-karna-work-shakti", "fapo-karna-cmp-armor"]
+      },
+      "inMyth": {
+        "text": "鎧と耳飾りを差し出し、引き換えに得た",
+        "claimIds": ["fapo-karna-myth-armor"]
+      }
+    },
+    {
+      "label": "ブラフマーストラ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「梵天よ、我を呪え」の名で使える宝具",
+        "claimIds": ["fapo-karna-work-brahma", "fapo-karna-cmp-curse"]
+      },
+      "inMyth": {
+        "text": "呪いにより、死の時に記憶から失われた",
+        "claimIds": ["fapo-karna-myth-death"]
+      }
+    },
+    {
+      "label": "誇り高さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "敵であっても手練を賞賛する",
+        "claimIds": ["fapo-karna-work"]
+      },
+      "inMyth": {
+        "text": "顔色一つ変えずに鎧を剝がして与えた",
+        "claimIds": ["fapo-karna-myth-armor"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fapo-karna-work",

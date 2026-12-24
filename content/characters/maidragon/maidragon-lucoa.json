@@ -88,6 +88,64 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "羽毛ある蛇",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドラゴンの姿が「羽毛ある蛇」",
+        "claimIds": ["md-lucoa-work-form"]
+      },
+      "inMyth": {
+        "text": "風の神ケツァルコアトル",
+        "claimIds": ["md-lucoa-myth-wind"]
+      }
+    },
+    {
+      "label": "エヘカトルの名",
+      "verdict": "common",
+      "inWork": {
+        "text": "渾名として呼ばれる",
+        "claimIds": ["md-lucoa-work-ehecatl"]
+      },
+      "inMyth": {
+        "text": "「エカトルとも呼ばれる」",
+        "claimIds": ["md-lucoa-myth-ehecatl"]
+      }
+    },
+    {
+      "label": "追われた神",
+      "verdict": "common",
+      "inWork": {
+        "text": "神の座を追われた「元神」",
+        "claimIds": ["md-lucoa-work", "md-lucoa-work-past"]
+      },
+      "inMyth": {
+        "text": "酒に酔わされ、国を去った",
+        "claimIds": ["md-lucoa-myth-fall"]
+      }
+    },
+    {
+      "label": "酒",
+      "verdict": "different",
+      "inWork": {
+        "text": "酒に強い",
+        "claimIds": ["md-lucoa-work-sake", "md-lucoa-cmp-sake"]
+      },
+      "inMyth": {
+        "text": "酔って泣き、去る決意をした",
+        "claimIds": ["md-lucoa-myth-fall"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "温和で心優しい「傍観勢」のドラゴン",
+        "claimIds": ["md-lucoa-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "md-lucoa-work",

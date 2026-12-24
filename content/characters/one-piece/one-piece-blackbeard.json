@@ -53,6 +53,40 @@
       "claimIds": ["op-bb-myth-beard", "op-bb-work", "op-bb-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前と黒ひげ",
+      "verdict": "common",
+      "inWork": {
+        "text": "黒いあごひげがしるしの「黒ひげ」",
+        "claimIds": ["op-bb-work", "op-bb-work-name"]
+      },
+      "inMyth": {
+        "text": "長い黒ひげから「黒髭」と呼ばれた",
+        "claimIds": ["op-bb-myth-beard"]
+      }
+    },
+    {
+      "label": "恐ろしさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悪魔の実の能力をもつ四皇",
+        "claimIds": ["op-bb-work"]
+      },
+      "inMyth": {
+        "text": "帽子の下に導火線を差し、恐ろしい姿を見せた",
+        "claimIds": ["op-bb-myth-beard"]
+      }
+    },
+    {
+      "label": "野望",
+      "verdict": "original",
+      "inWork": {
+        "text": "「海賊王」になるため手段を選ばない",
+        "claimIds": ["op-bb-work", "op-bb-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-bb-work",

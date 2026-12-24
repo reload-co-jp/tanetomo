@@ -112,6 +112,68 @@
       "claimIds": ["mt-th-myth-eye", "mt-th-work-ragnarok", "mt-th-cmp-eye"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "母",
+      "verdict": "different",
+      "inWork": {
+        "text": "フリッガの実子",
+        "claimIds": ["mt-th-work", "mt-th-cmp-mother"]
+      },
+      "inMyth": {
+        "text": "大地（ヨルズ）の子",
+        "claimIds": ["mt-th-myth-birth"]
+      }
+    },
+    {
+      "label": "ハンマー",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドワーフが作ったムジョルニア",
+        "claimIds": ["mt-th-work-hammer"]
+      },
+      "inMyth": {
+        "text": "三つの宝の一つ、槌ミョルニル",
+        "claimIds": ["mt-th-myth-treasures"]
+      }
+    },
+    {
+      "label": "ハンマーの行方",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヘラに粉砕される",
+        "claimIds": ["mt-th-work-ragnarok", "mt-th-cmp-hammer"]
+      },
+      "inMyth": {
+        "text": "ラグナロク後、息子たちが受け継ぐ",
+        "claimIds": ["mt-th-myth-after"]
+      }
+    },
+    {
+      "label": "片目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ソーが右目を失い、父に似た姿となる",
+        "claimIds": ["mt-th-work-ragnarok", "mt-th-cmp-eye"]
+      },
+      "inMyth": {
+        "text": "オーディンが泉の水のために片目を差し出した",
+        "claimIds": ["mt-th-myth-eye"]
+      }
+    },
+    {
+      "label": "ラグナロク",
+      "verdict": "different",
+      "inWork": {
+        "text": "生き延び、自らスルトを復活させる",
+        "claimIds": ["mt-th-work-ragnarok"]
+      },
+      "inMyth": {
+        "text": "大蛇を倒し、毒で倒れる",
+        "claimIds": ["mt-th-myth-ragnarok"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mt-th-work",

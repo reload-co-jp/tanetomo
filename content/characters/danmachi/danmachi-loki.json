@@ -62,6 +62,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "朱色の瞳と髪をもつ女神",
+        "claimIds": ["dm-loki-work", "dm-loki-cmp-gender"]
+      },
+      "inMyth": {
+        "text": "巨人の息子で男神",
+        "claimIds": ["dm-loki-myth-loki", "dm-loki-cmp-gender"]
+      }
+    },
+    {
+      "label": "悪だくみの神",
+      "verdict": "common",
+      "inWork": {
+        "text": "天界では神々を扇動して殺し合いをさせようとした",
+        "claimIds": ["dm-loki-work-trickster"]
+      },
+      "inMyth": {
+        "text": "「アース神族の悪だくみの張本人」と呼ばれる",
+        "claimIds": ["dm-loki-myth-loki"]
+      }
+    },
+    {
+      "label": "二面性",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "下界では丸くなり、ファミリアを率いる",
+        "claimIds": ["dm-loki-work-trickster", "dm-loki-cmp-two"]
+      },
+      "inMyth": {
+        "text": "神々を窮地に陥れては策で救い出す",
+        "claimIds": ["dm-loki-myth-loki"]
+      }
+    },
+    {
+      "label": "酒好きの性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "エセ関西弁で話す無類の酒好き",
+        "claimIds": ["dm-loki-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-loki-work",

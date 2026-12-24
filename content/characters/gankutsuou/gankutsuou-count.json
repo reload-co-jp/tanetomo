@@ -58,6 +58,56 @@
       "claimIds": ["gkt-ct-myth-faria", "gkt-ct-work", "gkt-ct-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "無実の投獄",
+      "verdict": "common",
+      "inWork": {
+        "text": "友人の裏切りでシャトー・ディフに送られる",
+        "claimIds": ["gkt-ct-work"]
+      },
+      "inMyth": {
+        "text": "婚礼の宴のさなか、密告で逮捕された",
+        "claimIds": ["gkt-ct-myth-arrest"]
+      }
+    },
+    {
+      "label": "着せられた罪",
+      "verdict": "different",
+      "inWork": {
+        "text": "殺人",
+        "claimIds": ["gkt-ct-work"]
+      },
+      "inMyth": {
+        "text": "ボナパルト派の手先という疑い",
+        "claimIds": ["gkt-ct-myth-arrest"]
+      }
+    },
+    {
+      "label": "脱獄の助け",
+      "verdict": "different",
+      "inWork": {
+        "text": "獄に潜む異星の存在「巌窟王」",
+        "claimIds": ["gkt-ct-work", "gkt-ct-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ファリア神父の遺体と入れ替わって海へ出た",
+        "claimIds": ["gkt-ct-myth-escape"]
+      }
+    },
+    {
+      "label": "伯爵となる力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「巌窟王」の力に取りつかれていく",
+        "claimIds": ["gkt-ct-cmp-1", "gkt-ct-work"]
+      },
+      "inMyth": {
+        "text": "神父から教わった財宝",
+        "claimIds": ["gkt-ct-myth-faria"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gkt-ct-work",

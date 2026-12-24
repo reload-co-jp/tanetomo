@@ -54,6 +54,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "隼",
+      "verdict": "common",
+      "inWork": {
+        "text": "本体がハヤブサ",
+        "claimIds": ["jj-petshop-work", "jj-petshop-cmp"]
+      },
+      "inMyth": {
+        "text": "隼の頭をもつ",
+        "claimIds": ["jj-petshop-myth-falcon"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "冷気と氷を操る",
+        "claimIds": ["jj-petshop-work-horus", "jj-petshop-cmp"]
+      },
+      "inMyth": {
+        "text": "セトとの長い戦いに勝利した",
+        "claimIds": ["jj-petshop-myth-horus"]
+      }
+    },
+    {
+      "label": "門番としての役目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "館への侵入者を殺すまで追う",
+        "claimIds": ["jj-petshop-work"]
+      },
+      "inMyth": {
+        "text": "計量を終えた死者をオシリスの前に導く",
+        "claimIds": ["jj-petshop-myth-falcon"]
+      }
+    },
+    {
+      "label": "エジプト9栄神",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードの暗示をもつ刺客の一人",
+        "claimIds": ["jj-petshop-work-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-petshop-work",

@@ -47,6 +47,44 @@
       "claimIds": ["kami-tsukito-cmp", "kami-tsukito-myth-birth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "日本の神ツクヨミ",
+        "claimIds": ["kami-tsukito-work"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐命の右の目から生まれた月読命",
+        "claimIds": ["kami-tsukito-myth-birth"]
+      }
+    },
+    {
+      "label": "きょうだい",
+      "verdict": "common",
+      "inWork": {
+        "text": "戸塚尊（スサノオ）の兄",
+        "claimIds": ["kami-tsukito-work"]
+      },
+      "inMyth": {
+        "text": "続いて鼻から須佐之男命が生まれた",
+        "claimIds": ["kami-tsukito-myth-birth"]
+      }
+    },
+    {
+      "label": "物静かさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "めったに表情を見せない",
+        "claimIds": ["kami-tsukito-work", "kami-tsukito-cmp"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治めるよう命じられたあとの物語が少ない",
+        "claimIds": ["kami-tsukito-myth-birth", "kami-tsukito-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-tsukito-work",

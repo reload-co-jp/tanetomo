@@ -59,6 +59,40 @@
       "claimIds": ["fsf-gil-cmp", "fsf-gil-myth-friend"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ウルクの王",
+      "verdict": "common",
+      "inWork": {
+        "text": "英雄王として召喚される",
+        "claimIds": ["fsf-gil-work"]
+      },
+      "inMyth": {
+        "text": "三分の二が神の、城壁の都ウルクの王",
+        "claimIds": ["fsf-gil-myth-king"]
+      }
+    },
+    {
+      "label": "エルキドゥとの友情",
+      "verdict": "common",
+      "inWork": {
+        "text": "ランサーとして現れた友",
+        "claimIds": ["fsf-gil-work"]
+      },
+      "inMyth": {
+        "text": "激しく戦い、力を認め合って友となった",
+        "claimIds": ["fsf-gil-myth-friend"]
+      }
+    },
+    {
+      "label": "友との再会",
+      "verdict": "original",
+      "inWork": {
+        "text": "死別した友と、聖杯戦争で再び出会う",
+        "claimIds": ["fsf-gil-work", "fsf-gil-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsf-gil-work",

@@ -62,6 +62,44 @@
       "claimIds": ["ygt-ys-myth-kurama", "ygt-ys-work", "ygt-ys-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "牛若と呼ばれた頃",
+      "verdict": "common",
+      "inWork": {
+        "text": "牛若から遮那王、義経へと名を変える",
+        "claimIds": ["ygt-ys-work-names"]
+      },
+      "inMyth": {
+        "text": "牛若として鞍馬の奥で武芸を磨く",
+        "claimIds": ["ygt-ys-myth-kurama"]
+      }
+    },
+    {
+      "label": "平清盛への思い",
+      "verdict": "different",
+      "inWork": {
+        "text": "親子のようなつながりをもつ",
+        "claimIds": ["ygt-ys-work"]
+      },
+      "inMyth": {
+        "text": "清盛と名づけた大木に斬りつける",
+        "claimIds": ["ygt-ys-myth-kurama"]
+      }
+    },
+    {
+      "label": "追いつめられる終わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "兄頼朝が弟を切る苦悩を描く",
+        "claimIds": ["ygt-ys-work"]
+      },
+      "inMyth": {
+        "text": "泰衡に裏切られ、衣川の館を攻められる",
+        "claimIds": ["ygt-ys-myth-koromo"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ygt-ys-work",

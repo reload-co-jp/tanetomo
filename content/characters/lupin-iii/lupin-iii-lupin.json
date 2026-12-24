@@ -57,6 +57,44 @@
       "claimIds": ["lupin-cmp", "lupin-myth-arrest"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アルセーヌ・ルパン",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ルパンの孫とされる",
+        "claimIds": ["lupin-work"]
+      },
+      "inMyth": {
+        "text": "怪盗アルセーヌ・ルパン本人",
+        "claimIds": ["lupin-myth-arrest"]
+      }
+    },
+    {
+      "label": "変装",
+      "verdict": "common",
+      "inWork": {
+        "text": "変装を得意とする",
+        "claimIds": ["lupin-work"]
+      },
+      "inMyth": {
+        "text": "偽名で乗客にまぎれ、見つからない",
+        "claimIds": ["lupin-myth-arrest"]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "軽妙な大泥棒",
+        "claimIds": ["lupin-work", "lupin-cmp"]
+      },
+      "inMyth": {
+        "text": "別の名を名乗り、冒険に飛び込む若者",
+        "claimIds": ["lupin-myth-cagliostro"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lupin-work",

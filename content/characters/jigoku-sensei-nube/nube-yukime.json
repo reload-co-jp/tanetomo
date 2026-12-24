@@ -39,6 +39,52 @@
       "claimIds": ["nb-yukime-myth", "nb-yukime-work", "nb-yukime-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "雪女",
+      "verdict": "common",
+      "inWork": {
+        "text": "伝説どおりの冷酷な人格も吹き込まれる",
+        "claimIds": ["nb-yukime-work"]
+      },
+      "inMyth": {
+        "text": "息を吹きかけて人を凍え死にさせる",
+        "claimIds": ["nb-yukime-myth"]
+      }
+    },
+    {
+      "label": "人間の男への愛",
+      "verdict": "common",
+      "inWork": {
+        "text": "ぬ〜べ〜の「フィアンセ」を自称する",
+        "claimIds": ["nb-yukime-work", "nb-yukime-cmp"]
+      },
+      "inMyth": {
+        "text": "助けた巳之吉と結婚し、十人の子をもうけた",
+        "claimIds": ["nb-yukime-myth"]
+      }
+    },
+    {
+      "label": "正体の隠し方",
+      "verdict": "different",
+      "inWork": {
+        "text": "雪女であることを隠さない",
+        "claimIds": ["nb-yukime-work"]
+      },
+      "inMyth": {
+        "text": "正体を隠し、明かしたあとに姿を消した",
+        "claimIds": ["nb-yukime-myth"]
+      }
+    },
+    {
+      "label": "再生",
+      "verdict": "original",
+      "inWork": {
+        "text": "山の神により、氷の結晶の破片から再生される",
+        "claimIds": ["nb-yukime-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nb-yukime-work",

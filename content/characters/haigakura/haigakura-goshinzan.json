@@ -39,6 +39,56 @@
       "claimIds": ["hg-gsz-work", "hg-gsz-myth", "hg-gsz-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "五つの山",
+      "verdict": "common",
+      "inWork": {
+        "text": "竜王が作った五神山",
+        "claimIds": ["hg-gsz-work"]
+      },
+      "inMyth": {
+        "text": "海に浮かぶ岱輿・員嶠・方壺・瀛洲・蓬萊",
+        "claimIds": ["hg-gsz-myth"]
+      }
+    },
+    {
+      "label": "沈んだ山の数",
+      "verdict": "common",
+      "inWork": {
+        "text": "二山が沈む",
+        "claimIds": ["hg-gsz-work", "hg-gsz-cmp"]
+      },
+      "inMyth": {
+        "text": "岱輿と員嶠の二山が沈んだ",
+        "claimIds": ["hg-gsz-myth"]
+      }
+    },
+    {
+      "label": "沈んだ原因",
+      "verdict": "different",
+      "inWork": {
+        "text": "凶神「四凶」が沈めた",
+        "claimIds": ["hg-gsz-work", "hg-gsz-cmp"]
+      },
+      "inMyth": {
+        "text": "巨人が山を支える亀を釣り上げた",
+        "claimIds": ["hg-gsz-myth"]
+      }
+    },
+    {
+      "label": "住人",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "八百万の神",
+        "claimIds": ["hg-gsz-work"]
+      },
+      "inMyth": {
+        "text": "仙人や聖人",
+        "claimIds": ["hg-gsz-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hg-gsz-work",

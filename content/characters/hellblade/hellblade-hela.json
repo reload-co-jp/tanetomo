@@ -67,6 +67,52 @@
       "claimIds": ["hb-he-myth-rule", "hb-he-work", "hb-he-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "死者の国の支配者",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヘルヘイムを治める女神",
+        "claimIds": ["hb-he-work"]
+      },
+      "inMyth": {
+        "text": "オーディンに死者の世界を任された",
+        "claimIds": ["hb-he-myth-rule"]
+      }
+    },
+    {
+      "label": "迎える死者",
+      "verdict": "different",
+      "inWork": {
+        "text": "殺された戦士ディリオンの魂を握る",
+        "claimIds": ["hb-he-work", "hb-he-cmp-1"]
+      },
+      "inMyth": {
+        "text": "病や老いで死んだ者。戦死者はヴァルハラへ行く",
+        "claimIds": ["hb-he-myth-rule"]
+      }
+    },
+    {
+      "label": "恐ろしさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "不死の戦士の軍勢を差し向ける",
+        "claimIds": ["hb-he-work-end"]
+      },
+      "inMyth": {
+        "text": "災いをもたらすと予言されたロキの娘",
+        "claimIds": ["hb-he-myth-family"]
+      }
+    },
+    {
+      "label": "セヌアの試練",
+      "verdict": "original",
+      "inWork": {
+        "text": "「フューリー」の声に苦しみながら進む",
+        "claimIds": ["hb-he-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hb-he-work",

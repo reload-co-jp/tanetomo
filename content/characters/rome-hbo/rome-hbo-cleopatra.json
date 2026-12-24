@@ -66,6 +66,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カエサルとの出会い",
+      "verdict": "common",
+      "inWork": {
+        "text": "誘惑して援助を得ようとする",
+        "claimIds": ["romehbo-cl-work"]
+      },
+      "inMyth": {
+        "text": "寝具袋に隠れて運ばれ、心を奪った",
+        "claimIds": ["romehbo-cl-myth-carpet"]
+      }
+    },
+    {
+      "label": "アントニウス",
+      "verdict": "common",
+      "inWork": {
+        "text": "保護を求めて近づく",
+        "claimIds": ["romehbo-cl-work"]
+      },
+      "inMyth": {
+        "text": "金色の船で川をさかのぼって会いに行く",
+        "claimIds": ["romehbo-cl-myth-barge"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "快楽を好み、生き残りを図る",
+        "claimIds": ["romehbo-cl-work", "romehbo-cl-cmp-1"]
+      },
+      "inMyth": {
+        "text": "知略と演出で相手の心をつかむ",
+        "claimIds": [
+          "romehbo-cl-myth-carpet",
+          "romehbo-cl-myth-barge",
+          "romehbo-cl-cmp-1"
+        ]
+      }
+    },
+    {
+      "label": "競争相手",
+      "verdict": "original",
+      "inWork": {
+        "text": "アティアと争う",
+        "claimIds": ["romehbo-cl-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "romehbo-cl-work",

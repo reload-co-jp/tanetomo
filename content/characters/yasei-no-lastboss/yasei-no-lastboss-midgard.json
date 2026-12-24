@@ -42,6 +42,40 @@
       "claimIds": ["lb-myth-midgard", "lb-mg-work", "lb-mg-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ミズガルズ",
+        "claimIds": ["lb-mg-work"]
+      },
+      "inMyth": {
+        "text": "ミズガルズ",
+        "claimIds": ["lb-myth-midgard"]
+      }
+    },
+    {
+      "label": "指すもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "物語の舞台となる世界",
+        "claimIds": ["lb-mg-work"]
+      },
+      "inMyth": {
+        "text": "大地のまわりに築かれた砦",
+        "claimIds": ["lb-myth-midgard"]
+      }
+    },
+    {
+      "label": "ゲームとの関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "『エクスゲートオンライン』の200年後の世界",
+        "claimIds": ["lb-mg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-mg-work",

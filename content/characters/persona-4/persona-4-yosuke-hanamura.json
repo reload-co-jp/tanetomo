@@ -72,6 +72,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "スサノオ",
+      "verdict": "common",
+      "inWork": {
+        "text": "ペルソナがスサノオ、タケハヤスサノオに変わる",
+        "claimIds": ["p4-yosuke-work-jiraiya", "p4-yosuke-cmp"]
+      },
+      "inMyth": {
+        "text": "建速須佐之男命",
+        "claimIds": ["p4-yosuke-myth"]
+      }
+    },
+    {
+      "label": "児雷也",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "最初に目覚めるペルソナ",
+        "claimIds": ["p4-yosuke-work-jiraiya", "p4-yosuke-cmp-jiraiya"]
+      },
+      "inMyth": {
+        "text": "蝦蟇の妖術を授かった術者",
+        "claimIds": ["p4-yosuke-jiraiya-myth"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "陽気なムードメーカー",
+        "claimIds": ["p4-yosuke-work"]
+      },
+      "inMyth": {
+        "text": "命に従わず泣き続け、追放された神",
+        "claimIds": ["p4-yosuke-myth"]
+      }
+    },
+    {
+      "label": "特別捜査隊",
+      "verdict": "original",
+      "inWork": {
+        "text": "主人公とともにテレビの中へ入る",
+        "claimIds": ["p4-yosuke-hero"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p4-yosuke-work",

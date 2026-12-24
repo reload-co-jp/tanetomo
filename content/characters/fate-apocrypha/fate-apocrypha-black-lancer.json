@@ -45,6 +45,52 @@
       "claimIds": ["fapo-vlad-myth-turk", "fapo-vlad-work", "fapo-vlad-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "護国の英雄で、吸血鬼は後世の汚名とする",
+        "claimIds": ["fapo-vlad-work", "fapo-vlad-cmp"]
+      },
+      "inMyth": {
+        "text": "伯爵は鏡に映らない、本物の吸血鬼",
+        "claimIds": ["fapo-vlad-myth-mirror"]
+      }
+    },
+    {
+      "label": "トルコとの戦い",
+      "verdict": "common",
+      "inWork": {
+        "text": "オスマン帝国の侵攻を幾たびも退けた",
+        "claimIds": ["fapo-vlad-work"]
+      },
+      "inMyth": {
+        "text": "何度もトルコの地に軍を進めたと語られる",
+        "claimIds": ["fapo-vlad-myth-turk"]
+      }
+    },
+    {
+      "label": "吸血鬼への変貌",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "忌み嫌う宝具として吸血鬼の姿になる",
+        "claimIds": ["fapo-vlad-work-legend"]
+      },
+      "inMyth": {
+        "text": "小説の伯爵は初めから吸血鬼として現れる",
+        "claimIds": ["fapo-vlad-myth-mirror"]
+      }
+    },
+    {
+      "label": "聖杯への願い",
+      "verdict": "original",
+      "inWork": {
+        "text": "汚された名誉の復権を願う",
+        "claimIds": ["fapo-vlad-work", "fapo-vlad-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fapo-vlad-work",

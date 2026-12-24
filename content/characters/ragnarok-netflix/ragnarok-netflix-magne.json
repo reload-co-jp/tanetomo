@@ -62,6 +62,52 @@
       "claimIds": ["rgn-mg-myth-strong", "rgn-mg-work", "rgn-mg-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "雷神トール",
+      "verdict": "common",
+      "inWork": {
+        "text": "トールの生まれ変わりだと知る",
+        "claimIds": ["rgn-mg-work"]
+      },
+      "inMyth": {
+        "text": "神々と人間のなかで最も強い",
+        "claimIds": ["rgn-mg-myth-strong"]
+      }
+    },
+    {
+      "label": "巨人との戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "町を汚染する工場主の一家と戦う",
+        "claimIds": ["rgn-mg-work", "rgn-mg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "巨人たちと戦い続ける",
+        "claimIds": ["rgn-mg-myth-strong", "rgn-mg-cmp-1"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "マグネ",
+        "claimIds": ["rgn-mg-work"]
+      },
+      "inMyth": {
+        "text": "トールの息子マグニ",
+        "claimIds": ["rgn-mg-myth-magni"]
+      }
+    },
+    {
+      "label": "きっかけ",
+      "verdict": "original",
+      "inWork": {
+        "text": "友人の不審な死から戦いはじめる",
+        "claimIds": ["rgn-mg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "rgn-mg-work",

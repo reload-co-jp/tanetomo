@@ -62,6 +62,52 @@
       "claimIds": ["hzk-dj-myth-fox", "hzk-dj-work", "hzk-dj-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "狐の正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "王を誘惑した九尾の狐",
+        "claimIds": ["hzk-dj-work"]
+      },
+      "inMyth": {
+        "text": "千年狐狸精が妲己の体を借りた",
+        "claimIds": ["hzk-dj-myth-fox"]
+      }
+    },
+    {
+      "label": "九本の尾",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "美女に化けて国を傾ける",
+        "claimIds": ["hzk-dj-work"]
+      },
+      "inMyth": {
+        "text": "赤子のような声で鳴き、人を食う獣",
+        "claimIds": ["hzk-dj-myth-nine"]
+      }
+    },
+    {
+      "label": "その後の足どり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "日本へ渡り、玉藻の前となる",
+        "claimIds": ["hzk-dj-work", "hzk-dj-cmp-1"]
+      },
+      "inMyth": {
+        "text": "紂王の妃となる物語にとどまる",
+        "claimIds": ["hzk-dj-myth-fox"]
+      }
+    },
+    {
+      "label": "地獄での暮らし",
+      "verdict": "original",
+      "inWork": {
+        "text": "ボッタクリ妓楼を営む",
+        "claimIds": ["hzk-dj-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hzk-dj-work",

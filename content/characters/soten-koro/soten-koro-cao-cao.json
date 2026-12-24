@@ -68,6 +68,52 @@
       "claimIds": ["stk-cc-myth-kanyu", "stk-cc-work", "stk-cc-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "乱世の奸雄",
+      "verdict": "common",
+      "inWork": {
+        "text": "虐殺も粛清もいとわず、そう評される",
+        "claimIds": ["stk-cc-work"]
+      },
+      "inMyth": {
+        "text": "許劭に評され、大いに喜んだ",
+        "claimIds": ["stk-cc-myth-kanyu"]
+      }
+    },
+    {
+      "label": "才能による登用",
+      "verdict": "common",
+      "inWork": {
+        "text": "出自や経歴に関係なく抜擢する",
+        "claimIds": ["stk-cc-work-talent"]
+      },
+      "inMyth": {
+        "text": "「唯だ才のみ是れ挙げよ」と命じた",
+        "claimIds": ["stk-cc-myth-talent"]
+      }
+    },
+    {
+      "label": "人物の見方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人に最も興味を示した主人公",
+        "claimIds": ["stk-cc-work-talent", "stk-cc-cmp-1"]
+      },
+      "inMyth": {
+        "text": "野心を示す評とともに登場する",
+        "claimIds": ["stk-cc-myth-kanyu", "stk-cc-cmp-1"]
+      }
+    },
+    {
+      "label": "皇帝にならない",
+      "verdict": "original",
+      "inWork": {
+        "text": "最高権力を握っても皇帝になることを拒む",
+        "claimIds": ["stk-cc-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "stk-cc-work",

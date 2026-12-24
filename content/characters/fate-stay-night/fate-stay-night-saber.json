@@ -123,6 +123,80 @@
       "claimIds": ["fsn-sa-myth-avilion", "fsn-sa-cmp-avalon"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "性別を偽って王となった少女",
+        "claimIds": ["fsn-sa-work", "fsn-sa-work-name", "fsn-sa-cmp-gender"]
+      },
+      "inMyth": {
+        "text": "ユーサー王の息子として生まれた",
+        "claimIds": ["fsn-sa-myth-birth"]
+      }
+    },
+    {
+      "label": "選定の剣",
+      "verdict": "common",
+      "inWork": {
+        "text": "岩から引き抜いて王となる",
+        "claimIds": ["fsn-sa-work-name"]
+      },
+      "inMyth": {
+        "text": "石と鉄床から抜いて、正しい王と示された",
+        "claimIds": ["fsn-sa-myth-stone"]
+      }
+    },
+    {
+      "label": "エクスカリバー",
+      "verdict": "common",
+      "inWork": {
+        "text": "光の斬撃を放つ聖剣",
+        "claimIds": ["fsn-sa-work-excalibur"]
+      },
+      "inMyth": {
+        "text": "湖の乙女から授かった剣",
+        "claimIds": ["fsn-sa-myth-lake"]
+      }
+    },
+    {
+      "label": "折れた剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "選定の剣カリバーンが折れたとされる",
+        "claimIds": ["fsn-sa-work-caliburn", "fsn-sa-cmp-swords"]
+      },
+      "inMyth": {
+        "text": "騎士との戦いで折れるが、石の剣とは明記されない",
+        "claimIds": ["fsn-sa-myth-broken", "fsn-sa-cmp-swords"]
+      }
+    },
+    {
+      "label": "鞘の守り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "治癒と老化の停滞をもたらす「アヴァロン」",
+        "claimIds": ["fsn-sa-work-avalon", "fsn-sa-cmp-avalon"]
+      },
+      "inMyth": {
+        "text": "身につけるかぎり、傷ついても血を失わない",
+        "claimIds": ["fsn-sa-myth-lake"]
+      }
+    },
+    {
+      "label": "鞘を失う",
+      "verdict": "common",
+      "inWork": {
+        "text": "生前に手元から失われている",
+        "claimIds": ["fsn-sa-work-avalon"]
+      },
+      "inMyth": {
+        "text": "モルガン・ル・フェイに盗まれ、湖に投げ込まれた",
+        "claimIds": ["fsn-sa-myth-morgan"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-sa-work",

@@ -54,6 +54,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "先に命を落とす",
+      "verdict": "common",
+      "inWork": {
+        "text": "銃で撃たれて亡くなる",
+        "claimIds": ["p3-shinji-work-death"]
+      },
+      "inMyth": {
+        "text": "イダスに殺される",
+        "claimIds": ["p3-shinji-myth-death"]
+      }
+    },
+    {
+      "label": "残される相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幼なじみの真田が残される",
+        "claimIds": ["p3-shinji-work", "p3-shinji-cmp"]
+      },
+      "inMyth": {
+        "text": "双子のポリュデウケスが不死を拒む",
+        "claimIds": ["p3-shinji-myth-share"]
+      }
+    },
+    {
+      "label": "死の後",
+      "verdict": "different",
+      "inWork": {
+        "text": "別れのまま物語が進む",
+        "claimIds": ["p3-shinji-work-death"]
+      },
+      "inMyth": {
+        "text": "二人が一日おきに神々と人間の間で過ごす",
+        "claimIds": ["p3-shinji-myth-share"]
+      }
+    },
+    {
+      "label": "制御薬",
+      "verdict": "original",
+      "inWork": {
+        "text": "命を縮める劇薬を服用していた",
+        "claimIds": ["p3-shinji-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-shinji-work",

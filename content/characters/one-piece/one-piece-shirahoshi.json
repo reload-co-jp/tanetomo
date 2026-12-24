@@ -59,6 +59,60 @@
       "claimIds": ["op-shirahoshi-myth-lot", "op-shirahoshi-cmp-name"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ポセイドンの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "受け継がれる古代兵器の名",
+        "claimIds": [
+          "op-shirahoshi-work",
+          "op-shirahoshi-work-poseidon",
+          "op-shirahoshi-cmp-name"
+        ]
+      },
+      "inMyth": {
+        "text": "海を得た神の名",
+        "claimIds": ["op-shirahoshi-myth-lot"]
+      }
+    },
+    {
+      "label": "海の生き物を従える",
+      "verdict": "common",
+      "inWork": {
+        "text": "海王類と会話し、力を借りる",
+        "claimIds": [
+          "op-shirahoshi-work-poseidon",
+          "op-shirahoshi-work-noah",
+          "op-shirahoshi-cmp-beasts"
+        ]
+      },
+      "inMyth": {
+        "text": "海の獣たちが主と知って戯れる",
+        "claimIds": ["op-shirahoshi-myth-beasts"]
+      }
+    },
+    {
+      "label": "姿と性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "人魚の王女",
+        "claimIds": ["op-shirahoshi-work", "op-shirahoshi-cmp-name"]
+      },
+      "inMyth": {
+        "text": "男神",
+        "claimIds": ["op-shirahoshi-myth-lot", "op-shirahoshi-cmp-name"]
+      }
+    },
+    {
+      "label": "数百年に一人",
+      "verdict": "original",
+      "inWork": {
+        "text": "力をもつ人魚は数百年に一人生まれる",
+        "claimIds": ["op-shirahoshi-work-poseidon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-shirahoshi-work",

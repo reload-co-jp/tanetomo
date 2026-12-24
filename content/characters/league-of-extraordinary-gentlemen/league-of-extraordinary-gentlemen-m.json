@@ -62,6 +62,40 @@
       "claimIds": ["lxg-m-myth-falls", "lxg-m-work", "lxg-m-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "犯罪界の黒幕",
+      "verdict": "common",
+      "inWork": {
+        "text": "戦争で利益を得るため同盟を操る",
+        "claimIds": ["lxg-m-work"]
+      },
+      "inMyth": {
+        "text": "ロンドンの悪事を陰で操る「犯罪界のナポレオン」",
+        "claimIds": ["lxg-m-myth-napoleon"]
+      }
+    },
+    {
+      "label": "生死",
+      "verdict": "different",
+      "inWork": {
+        "text": "滝のあとも生き延びていた",
+        "claimIds": ["lxg-m-work", "lxg-m-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ホームズとともに滝壺に落ちたと考えられた",
+        "claimIds": ["lxg-m-myth-falls"]
+      }
+    },
+    {
+      "label": "変装",
+      "verdict": "original",
+      "inWork": {
+        "text": "政府側の人物になりすます",
+        "claimIds": ["lxg-m-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lxg-m-work",

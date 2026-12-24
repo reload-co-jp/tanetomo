@@ -97,6 +97,56 @@
       "claimIds": ["fsn-berserker-myth-madness", "fsn-berserker-cmp-madness"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "真名はヘラクレス",
+        "claimIds": ["fsn-berserker-work"]
+      },
+      "inMyth": {
+        "text": "アルクメネとゼウスの子",
+        "claimIds": ["fsn-berserker-myth-parents"]
+      }
+    },
+    {
+      "label": "十二の功業",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "命を落としても蘇生する宝具「十二の試練」",
+        "claimIds": ["fsn-berserker-work-godhand", "fsn-berserker-cmp-godhand"]
+      },
+      "inMyth": {
+        "text": "難業を果たせば不死になると告げられた",
+        "claimIds": ["fsn-berserker-myth-pythia", "fsn-berserker-myth-twelve"]
+      }
+    },
+    {
+      "label": "狂気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "狂戦士のクラスとして理性を失う",
+        "claimIds": ["fsn-berserker-work-madness", "fsn-berserker-cmp-madness"]
+      },
+      "inMyth": {
+        "text": "ヘラの嫉妬で狂気に陥り、子を火に投げ込んだ",
+        "claimIds": ["fsn-berserker-myth-madness"]
+      }
+    },
+    {
+      "label": "不死のかたち",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦いのなかで何度も蘇生する",
+        "claimIds": ["fsn-berserker-work-godhand"]
+      },
+      "inMyth": {
+        "text": "苦難を終え、神々のもとで老いずに暮らす",
+        "claimIds": ["fsn-berserker-myth-immortal"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-berserker-work",

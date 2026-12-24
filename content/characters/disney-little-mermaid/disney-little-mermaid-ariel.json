@@ -62,6 +62,52 @@
       "claimIds": ["dlm-ariel-cmp", "dlm-ariel-myth-soul", "dlm-ariel-myth-end"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "声と引き換えの足",
+      "verdict": "common",
+      "inWork": {
+        "text": "海の魔女アースラに声を渡して足を得る",
+        "claimIds": ["dlm-ariel-work"]
+      },
+      "inMyth": {
+        "text": "魔女に声を差し出して足を得た",
+        "claimIds": ["dlm-ariel-myth-end"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "アースラを倒し、王子エリックと結ばれる",
+        "claimIds": ["dlm-ariel-work", "dlm-ariel-cmp"]
+      },
+      "inMyth": {
+        "text": "王子は別の姫と結婚し、海に身を投げて泡となる",
+        "claimIds": ["dlm-ariel-myth-end"]
+      }
+    },
+    {
+      "label": "海の王女という身分",
+      "verdict": "original",
+      "inWork": {
+        "text": "海の王トリトンの末娘アリエル",
+        "claimIds": ["dlm-ariel-work"]
+      }
+    },
+    {
+      "label": "王子を求める理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "王子エリックと結ばれる恋が中心になる",
+        "claimIds": ["dlm-ariel-work"]
+      },
+      "inMyth": {
+        "text": "人間の滅びない魂を分けてもらうことも願う",
+        "claimIds": ["dlm-ariel-myth-soul"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dlm-ariel-work",

@@ -67,6 +67,52 @@
       "claimIds": ["nrts-myth-sansukumi", "nrts-work-sannin", "nrts-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前と蛞蝓の術",
+      "verdict": "common",
+      "inWork": {
+        "text": "蛞蝓を口寄せする綱手",
+        "claimIds": ["nrts-work", "nrts-work-origin"]
+      },
+      "inMyth": {
+        "text": "蛞蝓仙人から術を授かった綱手",
+        "claimIds": ["nrts-myth"]
+      }
+    },
+    {
+      "label": "三人の関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「伝説の三忍」と呼ばれる仲間",
+        "claimIds": ["nrts-work-sannin"]
+      },
+      "inMyth": {
+        "text": "蝦蟇・蛇・蛞蝓が三すくみをなす",
+        "claimIds": ["nrts-myth-sansukumi"]
+      }
+    },
+    {
+      "label": "児雷也との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "三忍の同僚",
+        "claimIds": ["nrts-work-sannin"]
+      },
+      "inMyth": {
+        "text": "児雷也の妻となる",
+        "claimIds": ["nrts-myth"]
+      }
+    },
+    {
+      "label": "火影",
+      "verdict": "original",
+      "inWork": {
+        "text": "五代目火影となり、サクラの師となる",
+        "claimIds": ["nrts-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nrts-work",

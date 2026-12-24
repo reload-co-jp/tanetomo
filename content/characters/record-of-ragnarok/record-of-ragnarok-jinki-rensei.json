@@ -39,6 +39,40 @@
       "claimIds": ["ror-vol-work", "ror-vol-myth", "ror-vol-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "戦乙女の役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "武器となって闘士とともに戦う",
+        "claimIds": ["ror-vol-work", "ror-vol-cmp"]
+      },
+      "inMyth": {
+        "text": "戦いに送り出され、勝利を授ける",
+        "claimIds": ["ror-vol-myth"]
+      }
+    },
+    {
+      "label": "仕える側",
+      "verdict": "different",
+      "inWork": {
+        "text": "人類の闘士",
+        "claimIds": ["ror-vol-work"]
+      },
+      "inMyth": {
+        "text": "オーディン",
+        "claimIds": ["ror-vol-myth"]
+      }
+    },
+    {
+      "label": "神器の種類",
+      "verdict": "original",
+      "inWork": {
+        "text": "方天戟やメリケンサックに変わる",
+        "claimIds": ["ror-vol-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-vol-work",

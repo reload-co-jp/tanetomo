@@ -66,6 +66,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ノーチラス号の船長",
+      "verdict": "common",
+      "inWork": {
+        "text": "ノーチラス号の船長",
+        "claimIds": ["nadia-nemo-work", "nadia-nemo-work-name"]
+      },
+      "inMyth": {
+        "text": "潜水艦ノーチラス号の船長",
+        "claimIds": ["nadia-nemo-myth-nautilus"]
+      }
+    },
+    {
+      "label": "王族の過去",
+      "verdict": "common",
+      "inWork": {
+        "text": "タルテソス王国の国王",
+        "claimIds": ["nadia-nemo-work"]
+      },
+      "inMyth": {
+        "text": "インドの王子ダカール",
+        "claimIds": ["nadia-nemo-myth-dakkar"]
+      }
+    },
+    {
+      "label": "復讐の相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "ネオ・アトランティスとガーゴイル",
+        "claimIds": ["nadia-nemo-work", "nadia-nemo-cmp"]
+      },
+      "inMyth": {
+        "text": "インド大反乱で戦ったイギリス",
+        "claimIds": ["nadia-nemo-myth-dakkar"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ナディアの父親",
+        "claimIds": ["nadia-nemo-work"]
+      },
+      "inMyth": {
+        "text": "戦いで家族を失った",
+        "claimIds": ["nadia-nemo-myth-dakkar"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nadia-nemo-work",

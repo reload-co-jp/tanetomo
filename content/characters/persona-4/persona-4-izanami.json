@@ -54,6 +54,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "黄泉比良坂",
+      "verdict": "common",
+      "inWork": {
+        "text": "最後の決戦の地",
+        "claimIds": ["p4-izanami-work-final"]
+      },
+      "inMyth": {
+        "text": "イザナギと離別した場所",
+        "claimIds": ["p4-izanami-myth"]
+      }
+    },
+    {
+      "label": "死をもたらす",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人々を虚無に引きずり込む",
+        "claimIds": ["p4-izanami-work-final", "p4-izanami-cmp"]
+      },
+      "inMyth": {
+        "text": "一日に千人を絞め殺すと告げる",
+        "claimIds": ["p4-izanami-myth-curse"]
+      }
+    },
+    {
+      "label": "イザナギとの対立",
+      "verdict": "common",
+      "inWork": {
+        "text": "主人公の伊邪那岐大神に撃破される",
+        "claimIds": ["p4-izanami-work-final"]
+      },
+      "inMyth": {
+        "text": "千五百の産屋を建てると言い返される",
+        "claimIds": ["p4-izanami-myth-curse"]
+      }
+    },
+    {
+      "label": "正体の隠し方",
+      "verdict": "original",
+      "inWork": {
+        "text": "ガソリンスタンドの店員の姿で現れる",
+        "claimIds": ["p4-izanami-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p4-izanami-work",

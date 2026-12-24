@@ -39,6 +39,52 @@
       "claimIds": ["hs-eurydike-myth", "hs-eurydike-work", "hs-eurydike-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "フィリッポスとの結婚",
+      "verdict": "common",
+      "inWork": {
+        "text": "第7王妃として召される",
+        "claimIds": ["hs-eurydike-work"]
+      },
+      "inMyth": {
+        "text": "フィリッポスと結婚し、婚礼で争いが起きた",
+        "claimIds": ["hs-eurydike-myth"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "エウリュディケ",
+        "claimIds": ["hs-eurydike-work", "hs-eurydike-cmp"]
+      },
+      "inMyth": {
+        "text": "プルタルコスは「クレオパトラ」と呼ぶ",
+        "claimIds": ["hs-eurydike-myth", "hs-eurydike-cmp"]
+      }
+    },
+    {
+      "label": "アッタロスの態度",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "姪の王妃入りを誉れとする",
+        "claimIds": ["hs-eurydike-work"]
+      },
+      "inMyth": {
+        "text": "婚礼で、正統な後継者を願うよう呼びかけた",
+        "claimIds": ["hs-eurydike-myth"]
+      }
+    },
+    {
+      "label": "エウメネスとの恋",
+      "verdict": "original",
+      "inWork": {
+        "text": "恋仲だったが、涙ながらに別れる",
+        "claimIds": ["hs-eurydike-work", "hs-eurydike-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-eurydike-work",

@@ -49,6 +49,40 @@
       "claimIds": ["ugmf-lupin-cmp", "ugmf-lupin-myth-holmes"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "怪盗",
+      "verdict": "common",
+      "inWork": {
+        "text": "80カラットの黒ダイヤを狙う",
+        "claimIds": ["ugmf-lupin-work"]
+      },
+      "inMyth": {
+        "text": "偽名で客船に乗り込む",
+        "claimIds": ["ugmf-lupin-myth"]
+      }
+    },
+    {
+      "label": "ホームズとの対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "警護するホームズと争う",
+        "claimIds": ["ugmf-lupin-work", "ugmf-lupin-cmp"]
+      },
+      "inMyth": {
+        "text": "短編の最後にホームズと出会う",
+        "claimIds": ["ugmf-lupin-myth-holmes"]
+      }
+    },
+    {
+      "label": "鴉夜との対決",
+      "verdict": "original",
+      "inWork": {
+        "text": "警護に雇われた鴉夜とも対する",
+        "claimIds": ["ugmf-lupin-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ugmf-lupin-work",

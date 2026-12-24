@@ -49,6 +49,52 @@
       "claimIds": ["nw-yorishige-rise", "nw-yorishige-work", "nw-yorishige-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "時行の味方",
+      "verdict": "common",
+      "inWork": {
+        "text": "時行を保護し、ともに挙兵する",
+        "claimIds": ["nw-yorishige-work"]
+      },
+      "inMyth": {
+        "text": "時行の軍に加わった",
+        "claimIds": ["nw-yorishige-rise"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "致命傷を負い、時行の死も偽装する",
+        "claimIds": ["nw-yorishige-work"]
+      },
+      "inMyth": {
+        "text": "大御堂で大名四十三人とともに自害した",
+        "claimIds": ["nw-yorishige-end"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "諏訪頼重",
+        "claimIds": ["nw-yorishige-work", "nw-yorishige-cmp"]
+      },
+      "inMyth": {
+        "text": "「諏訪三河守」とだけ記される",
+        "claimIds": ["nw-yorishige-rise", "nw-yorishige-cmp"]
+      }
+    },
+    {
+      "label": "未来を見る力",
+      "verdict": "original",
+      "inWork": {
+        "text": "現人神として敬われ、未来が見える",
+        "claimIds": ["nw-yorishige-work", "nw-yorishige-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nw-yorishige-work",

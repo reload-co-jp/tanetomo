@@ -39,6 +39,40 @@
       "claimIds": ["mlbbc-mg-myth-scabbard", "mlbbc-mg-work", "mlbbc-mg-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アーサーの姉妹",
+      "verdict": "common",
+      "inWork": {
+        "text": "ユーサーの隠し子だと明らかになる",
+        "claimIds": ["mlbbc-mg-work"]
+      },
+      "inMyth": {
+        "text": "アーサーを弟とする",
+        "claimIds": ["mlbbc-mg-myth-scabbard"]
+      }
+    },
+    {
+      "label": "魔法を使う敵",
+      "verdict": "common",
+      "inWork": {
+        "text": "王座をねらい、陰謀をめぐらす",
+        "claimIds": ["mlbbc-mg-work"]
+      },
+      "inMyth": {
+        "text": "鞘を盗み、魔法で石に変わって逃れる",
+        "claimIds": ["mlbbc-mg-myth-scabbard"]
+      }
+    },
+    {
+      "label": "敵になる理由",
+      "verdict": "original",
+      "inWork": {
+        "text": "魔法を憎むユーサーを恨み、心やさしい女性から敵へ変わる",
+        "claimIds": ["mlbbc-mg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mlbbc-mg-work",

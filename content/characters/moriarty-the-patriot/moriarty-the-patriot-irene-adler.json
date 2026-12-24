@@ -79,6 +79,58 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "手ごわい女性",
+      "verdict": "common",
+      "inWork": {
+        "text": "機密文書を盗み出し、交渉に持ち込む",
+        "claimIds": [
+          "moriarty-the-patriot-irene-adler-work-1",
+          "moriarty-the-patriot-irene-adler-work-2"
+        ]
+      },
+      "inMyth": {
+        "text": "計略を見抜き、写真を持って去った",
+        "claimIds": ["moriarty-the-patriot-irene-adler-myth-escape"]
+      }
+    },
+    {
+      "label": "姿を消す",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死亡したことにされ、別人として生きる",
+        "claimIds": [
+          "moriarty-the-patriot-irene-adler-work-3",
+          "moriarty-the-patriot-irene-adler-cmp"
+        ]
+      },
+      "inMyth": {
+        "text": "夫とともにイギリスを去った",
+        "claimIds": ["moriarty-the-patriot-irene-adler-myth-escape"]
+      }
+    },
+    {
+      "label": "ジェームズ・ボンド",
+      "verdict": "original",
+      "inWork": {
+        "text": "MI6に加わり、その名を名乗る",
+        "claimIds": ["moriarty-the-patriot-irene-adler-work-3"]
+      }
+    },
+    {
+      "label": "ホームズとの関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "シャーロックと、モリアーティ陣営の両方に接触する",
+        "claimIds": ["moriarty-the-patriot-irene-adler-work-2"]
+      },
+      "inMyth": {
+        "text": "ホームズに「あの女性」と呼ばれる",
+        "claimIds": ["moriarty-the-patriot-irene-adler-myth-woman"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "moriarty-the-patriot-irene-adler-work-1",

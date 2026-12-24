@@ -72,6 +72,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "愛と欲望の女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "欲望で都市に波乱を運ぶ美の女神",
+        "claimIds": ["danmachi-ishtar-work-1"]
+      },
+      "inMyth": {
+        "text": "ギルガメシュに求婚するが、愛した者の末路を挙げて拒まれた",
+        "claimIds": ["danmachi-ishtar-myth-proposal"]
+      }
+    },
+    {
+      "label": "怒りと報い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "フレイヤの怒りを買い、攻め込まれて壊滅する",
+        "claimIds": ["danmachi-ishtar-work-2"]
+      },
+      "inMyth": {
+        "text": "天の牡牛を送るが、英雄たちに殺される",
+        "claimIds": ["danmachi-ishtar-myth-bull"]
+      }
+    },
+    {
+      "label": "歓楽街の支配者",
+      "verdict": "original",
+      "inWork": {
+        "text": "春姫を犠牲にする殺生石の儀式を進める",
+        "claimIds": ["danmachi-ishtar-work-2"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "danmachi-ishtar-work-1",

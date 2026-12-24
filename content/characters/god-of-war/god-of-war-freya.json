@@ -62,6 +62,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女神フレイヤ",
+      "verdict": "common",
+      "inWork": {
+        "text": "正体はヴァン神族の女神",
+        "claimIds": ["gow-freya-work"]
+      },
+      "inMyth": {
+        "text": "フリッグと並ぶ高貴な女神",
+        "claimIds": ["gow-freya-myth"]
+      }
+    },
+    {
+      "label": "夫",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "オーディンの追放された妻",
+        "claimIds": ["gow-freya-work", "gow-freya-cmp"]
+      },
+      "inMyth": {
+        "text": "オーズの妻で、旅に出た夫を思って泣く",
+        "claimIds": ["gow-freya-myth"]
+      }
+    },
+    {
+      "label": "バルドルの母",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の子として守る",
+        "claimIds": ["gow-freya-work", "gow-freya-cmp"]
+      },
+      "inMyth": {
+        "text": "母はフリッグで、万物に誓わせた",
+        "claimIds": ["gow-freya-myth-frigg"]
+      }
+    },
+    {
+      "label": "森の魔女",
+      "verdict": "original",
+      "inWork": {
+        "text": "正体を隠してクレイトス親子を助ける",
+        "claimIds": ["gow-freya-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-freya-work",

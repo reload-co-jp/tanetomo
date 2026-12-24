@@ -80,6 +80,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "愛される神",
+      "verdict": "common",
+      "inWork": {
+        "text": "誰からも愛される",
+        "claimIds": ["kami-balder-work"]
+      },
+      "inMyth": {
+        "text": "美しく輝かしく、光が射すといわれた",
+        "claimIds": ["kami-balder-myth-light"]
+      }
+    },
+    {
+      "label": "フリングホルニの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "姓として名乗る",
+        "claimIds": ["kami-balder-work"]
+      },
+      "inMyth": {
+        "text": "亡骸を載せた、最も大きな船の名",
+        "claimIds": ["kami-balder-myth-ship"]
+      }
+    },
+    {
+      "label": "ロキとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "幼なじみで親友",
+        "claimIds": ["kami-balder-work", "kami-balder-cmp"]
+      },
+      "inMyth": {
+        "text": "ロキの策略で命を落とす",
+        "claimIds": ["kami-balder-myth-loki"]
+      }
+    },
+    {
+      "label": "破壊神の力",
+      "verdict": "original",
+      "inWork": {
+        "text": "感情が不安定になると目覚める力をもつ",
+        "claimIds": ["kami-balder-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-balder-work",

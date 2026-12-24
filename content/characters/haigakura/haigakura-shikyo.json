@@ -39,6 +39,44 @@
       "claimIds": ["hg-skyo-work", "hg-skyo-myth", "hg-skyo-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "四つの凶神",
+      "verdict": "common",
+      "inWork": {
+        "text": "渾沌・窮奇・饕餮ほかの四匹",
+        "claimIds": ["hg-skyo-work"]
+      },
+      "inMyth": {
+        "text": "渾敦・窮奇・檮杌・饕餮",
+        "claimIds": ["hg-skyo-myth"]
+      }
+    },
+    {
+      "label": "去った理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "二山を沈めて他国へ逃げ出した",
+        "claimIds": ["hg-skyo-work", "hg-skyo-cmp"]
+      },
+      "inMyth": {
+        "text": "舜により四方の果てに追放された",
+        "claimIds": ["hg-skyo-myth"]
+      }
+    },
+    {
+      "label": "追放後の扱い",
+      "verdict": "different",
+      "inWork": {
+        "text": "人柱を解放するため連れ戻される",
+        "claimIds": ["hg-skyo-work", "hg-skyo-cmp"]
+      },
+      "inMyth": {
+        "text": "果ての地で魑魅を防ぐ役を負う",
+        "claimIds": ["hg-skyo-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hg-skyo-work",

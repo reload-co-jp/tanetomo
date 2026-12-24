@@ -57,6 +57,52 @@
       "claimIds": ["stk-lb-myth-oath", "stk-lb-work", "stk-lb-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "大きな耳",
+      "verdict": "common",
+      "inWork": {
+        "text": "長い腕と大きな耳をもつ",
+        "claimIds": ["stk-lb-work"]
+      },
+      "inMyth": {
+        "text": "呂布に「この大耳め」とののしられた",
+        "claimIds": ["stk-lb-myth-ears"]
+      }
+    },
+    {
+      "label": "義兄弟の契り",
+      "verdict": "common",
+      "inWork": {
+        "text": "関羽・張飛と契り、「長兄」と呼ばれる",
+        "claimIds": ["stk-lb-work"]
+      },
+      "inMyth": {
+        "text": "桃園で誓い、長兄となった",
+        "claimIds": ["stk-lb-myth-oath"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "べらんめえ口調の型破りな人物",
+        "claimIds": ["stk-lb-work", "stk-lb-cmp-1"]
+      },
+      "inMyth": {
+        "text": "徳の人",
+        "claimIds": ["stk-lb-myth-oath", "stk-lb-cmp-1"]
+      }
+    },
+    {
+      "label": "侠の頭",
+      "verdict": "original",
+      "inWork": {
+        "text": "夜は「鬼嚢」として民を助ける",
+        "claimIds": ["stk-lb-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "stk-lb-work",

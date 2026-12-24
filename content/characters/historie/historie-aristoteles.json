@@ -39,6 +39,48 @@
       "claimIds": ["hs-aristotle-myth", "hs-aristotle-work", "hs-aristotle-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ミエザの学校",
+      "verdict": "common",
+      "inWork": {
+        "text": "マケドニアで「ミエザの学校」を開く",
+        "claimIds": ["hs-aristotle-work"]
+      },
+      "inMyth": {
+        "text": "ミエザ近くのニンフの聖域が学びの場となった",
+        "claimIds": ["hs-aristotle-myth"]
+      }
+    },
+    {
+      "label": "フィリッポスとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "友人として迎えられる",
+        "claimIds": ["hs-aristotle-work"]
+      },
+      "inMyth": {
+        "text": "謝礼を払って招かれた高名な哲学者",
+        "claimIds": ["hs-aristotle-myth"]
+      }
+    },
+    {
+      "label": "追われる身",
+      "verdict": "original",
+      "inWork": {
+        "text": "スパイ容疑でペルシアに追われる",
+        "claimIds": ["hs-aristotle-work"]
+      }
+    },
+    {
+      "label": "エウメネスとの縁",
+      "verdict": "original",
+      "inWork": {
+        "text": "早くからエウメネスと知り合う",
+        "claimIds": ["hs-aristotle-work", "hs-aristotle-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-aristotle-work",

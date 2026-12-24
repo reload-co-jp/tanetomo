@@ -81,6 +81,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "炉の女神・処女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "三大処女神の一人で竈の炎を司る",
+        "claimIds": ["dm-hestia-work-virgin"]
+      },
+      "inMyth": {
+        "text": "家の中心に座を占め、生涯処女でいると誓った",
+        "claimIds": ["dm-hestia-myth-hearth", "dm-hestia-myth-virgin"]
+      }
+    },
+    {
+      "label": "恋愛への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "ベルに好意を寄せる",
+        "claimIds": ["dm-hestia-cmp-love", "dm-hestia-work"]
+      },
+      "inMyth": {
+        "text": "ポセイドンとアポロンの求婚を拒んだ",
+        "claimIds": ["dm-hestia-myth-virgin"]
+      }
+    },
+    {
+      "label": "家を支える女神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "眷族ひとりから始まるファミリアの主神",
+        "claimIds": ["dm-hestia-work", "dm-hestia-cmp-home"]
+      },
+      "inMyth": {
+        "text": "家の中心に座り、あらゆる神殿で誉れを受ける",
+        "claimIds": ["dm-hestia-myth-hearth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-hestia-work",

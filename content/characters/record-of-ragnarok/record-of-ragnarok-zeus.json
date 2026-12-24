@@ -82,6 +82,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々の父",
+      "verdict": "common",
+      "inWork": {
+        "text": "「全宇宙の父」と呼ばれる",
+        "claimIds": ["ror-zeus-work", "ror-zeus-cmp-father"]
+      },
+      "inMyth": {
+        "text": "「神々と人間の父」と呼ばれる",
+        "claimIds": ["ror-zeus-myth-kids"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "武器を持たず、肉体で戦う",
+        "claimIds": ["ror-zeus-work-fist", "ror-zeus-cmp-weapon"]
+      },
+      "inMyth": {
+        "text": "キュクロプスから授かった雷霆",
+        "claimIds": ["ror-zeus-myth-cyclopes"]
+      }
+    },
+    {
+      "label": "最高神",
+      "verdict": "common",
+      "inWork": {
+        "text": "ギリシャ神話の最高神",
+        "claimIds": ["ror-zeus-work"]
+      },
+      "inMyth": {
+        "text": "ティタンに勝ち、天空を得た",
+        "claimIds": ["ror-zeus-myth-lot"]
+      }
+    },
+    {
+      "label": "最終形態",
+      "verdict": "original",
+      "inWork": {
+        "text": "「阿陀磨須（アダマス）」と呼ばれる姿",
+        "claimIds": ["ror-zeus-work-fist"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-zeus-work",

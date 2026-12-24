@@ -41,6 +41,52 @@
       "claimIds": ["ta-shiki-work", "ta-shiki-myth", "ta-shiki-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "桃太郎の敵",
+      "verdict": "common",
+      "inWork": {
+        "text": "桃太郎機関に襲われる鬼",
+        "claimIds": ["ta-shiki-work"]
+      },
+      "inMyth": {
+        "text": "桃太郎に退治される鬼",
+        "claimIds": ["ta-shiki-myth"]
+      }
+    },
+    {
+      "label": "物語での立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "主人公",
+        "claimIds": ["ta-shiki-work", "ta-shiki-cmp"]
+      },
+      "inMyth": {
+        "text": "降参させられる相手",
+        "claimIds": ["ta-shiki-myth"]
+      }
+    },
+    {
+      "label": "奪われるもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "桃太郎機関に養父を奪われる",
+        "claimIds": ["ta-shiki-work"]
+      },
+      "inMyth": {
+        "text": "宝物を持ち帰られる",
+        "claimIds": ["ta-shiki-myth"]
+      }
+    },
+    {
+      "label": "血の能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "血液で銃器を作り出す",
+        "claimIds": ["ta-shiki-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ta-shiki-work",

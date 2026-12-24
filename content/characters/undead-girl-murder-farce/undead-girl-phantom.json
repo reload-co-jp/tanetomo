@@ -69,6 +69,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "エリックという名",
+      "verdict": "common",
+      "inWork": {
+        "text": "本名はエリックだが、呼ばれるのを嫌がる",
+        "claimIds": ["undead-girl-phantom-work-1"]
+      },
+      "inMyth": {
+        "text": "名前をもたず、エリックは偶然ついた名と語る",
+        "claimIds": ["undead-girl-phantom-myth-mask"]
+      }
+    },
+    {
+      "label": "顔",
+      "verdict": "common",
+      "inWork": {
+        "text": "右の顔面がただれている",
+        "claimIds": ["undead-girl-phantom-work-1"]
+      },
+      "inMyth": {
+        "text": "仮面の下の顔がクリスティーヌを恐怖させる",
+        "claimIds": ["undead-girl-phantom-myth-mask"]
+      }
+    },
+    {
+      "label": "オペラ座での暮らし",
+      "verdict": "common",
+      "inWork": {
+        "text": "20年間オペラ座で暮らす",
+        "claimIds": ["undead-girl-phantom-work-1"]
+      },
+      "inMyth": {
+        "text": "オペラ座の地下の湖の先に住む",
+        "claimIds": ["undead-girl-phantom-myth-mask"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "different",
+      "inWork": {
+        "text": "ルパンにひかれ、部下になる",
+        "claimIds": ["undead-girl-phantom-work-2"]
+      },
+      "inMyth": {
+        "text": "クリスティーヌを解放し、3週間後に死が伝えられる",
+        "claimIds": ["undead-girl-phantom-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "undead-girl-phantom-work-1",

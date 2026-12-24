@@ -62,6 +62,44 @@
       "claimIds": ["fgo-nero-cmp", "fgo-nero-myth-domus"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "少女の姿のセイバー",
+        "claimIds": ["fgo-nero-work"]
+      },
+      "inMyth": {
+        "text": "舞台に立って歌った皇帝",
+        "claimIds": ["fgo-nero-myth-stage"]
+      }
+    },
+    {
+      "label": "芸術への熱中",
+      "verdict": "common",
+      "inWork": {
+        "text": "芸術家としての面を前に出す",
+        "claimIds": ["fgo-nero-work", "fgo-nero-cmp"]
+      },
+      "inMyth": {
+        "text": "歌と竪琴に熱中し、自ら舞台に立った",
+        "claimIds": ["fgo-nero-myth-stage"]
+      }
+    },
+    {
+      "label": "黄金の館",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦いの場に出現させる黄金劇場",
+        "claimIds": ["fgo-nero-work"]
+      },
+      "inMyth": {
+        "text": "大火ののちに再建した宮殿",
+        "claimIds": ["fgo-nero-myth-domus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-nero-work",

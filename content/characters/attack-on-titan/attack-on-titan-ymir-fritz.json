@@ -92,6 +92,72 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "巨人の祖",
+      "verdict": "common",
+      "inWork": {
+        "text": "巨人になる「ユミルの民」の祖先",
+        "claimIds": [
+          "aot-ymir-fritz-work",
+          "aot-ymir-fritz-work-people",
+          "aot-ymir-fritz-cmp-ancestor"
+        ]
+      },
+      "inMyth": {
+        "text": "霜の巨人の種族はユミルから出た",
+        "claimIds": ["aot-ymir-fritz-myth-origin"]
+      }
+    },
+    {
+      "label": "死後に分けられる体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王の命令で亡骸が切り刻まれ、娘たちに食われる",
+        "claimIds": ["aot-ymir-fritz-work-death", "aot-ymir-fritz-cmp-body"]
+      },
+      "inMyth": {
+        "text": "神々が血から海、肉から大地、頭蓋骨から天を作った",
+        "claimIds": ["aot-ymir-fritz-myth-body"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "両親を殺され、舌を抜かれた奴隷の少女",
+        "claimIds": ["aot-ymir-fritz-work-slave", "aot-ymir-fritz-cmp-diff"]
+      },
+      "inMyth": {
+        "text": "神ではなく、邪悪な霜の巨人とされる",
+        "claimIds": ["aot-ymir-fritz-myth-evil"]
+      }
+    },
+    {
+      "label": "力の始まり",
+      "verdict": "different",
+      "inWork": {
+        "text": "「大地の悪魔」と契約して力を得たと伝えられる",
+        "claimIds": ["aot-ymir-fritz-work"]
+      },
+      "inMyth": {
+        "text": "熱が霜に触れて溶けた滴から生まれた",
+        "claimIds": ["aot-ymir-fritz-myth-origin"]
+      }
+    },
+    {
+      "label": "死",
+      "verdict": "different",
+      "inWork": {
+        "text": "巨人化を果たした13年後に死亡する",
+        "claimIds": ["aot-ymir-fritz-work-death"]
+      },
+      "inMyth": {
+        "text": "オーディンら三兄弟に殺された",
+        "claimIds": ["aot-ymir-fritz-myth-slain"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aot-ymir-fritz-work",

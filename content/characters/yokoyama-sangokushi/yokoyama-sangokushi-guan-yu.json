@@ -58,6 +58,48 @@
       "claimIds": ["yks-gy-myth-pass", "yks-gy-work", "yks-gy-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "五関の突破",
+      "verdict": "common",
+      "inWork": {
+        "text": "五関の太守たちを斬る",
+        "claimIds": ["yks-gy-work-pass"]
+      },
+      "inMyth": {
+        "text": "五つの関所で六人の将を斬る",
+        "claimIds": ["yks-gy-myth-pass"]
+      }
+    },
+    {
+      "label": "劉備のもとへ",
+      "verdict": "common",
+      "inWork": {
+        "text": "曹操のもとから玄徳へ戻る",
+        "claimIds": ["yks-gy-work-pass"]
+      },
+      "inMyth": {
+        "text": "曹操の財宝を残し、夫人たちを守って旅立つ",
+        "claimIds": ["yks-gy-myth-pass"]
+      }
+    },
+    {
+      "label": "塾の先生",
+      "verdict": "original",
+      "inWork": {
+        "text": "子供たちに学問を教えていた",
+        "claimIds": ["yks-gy-work"]
+      }
+    },
+    {
+      "label": "武器の移り変わり",
+      "verdict": "original",
+      "inWork": {
+        "text": "初めは刀剣、のちに青龍偃月刀を使う",
+        "claimIds": ["yks-gy-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yks-gy-work",

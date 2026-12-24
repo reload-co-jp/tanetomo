@@ -58,6 +58,56 @@
       "claimIds": ["lpn-as-myth-arrest", "lpn-as-work", "lpn-as-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ルパンとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "ルパンの本に触発された現代の泥棒",
+        "claimIds": ["lpn-as-work"]
+      },
+      "inMyth": {
+        "text": "怪盗ルパン本人",
+        "claimIds": ["lpn-as-myth-arrest"]
+      }
+    },
+    {
+      "label": "ラウールの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "息子の名",
+        "claimIds": ["lpn-as-work-raoul"]
+      },
+      "inMyth": {
+        "text": "若いルパンが名乗った名「ラウール・ダンドレジー」",
+        "claimIds": ["lpn-as-myth-raoul"]
+      }
+    },
+    {
+      "label": "正体を隠す手口",
+      "verdict": "common",
+      "inWork": {
+        "text": "持ち前の魅力を武器に人を欺く",
+        "claimIds": ["lpn-as-work", "lpn-as-cmp-1"]
+      },
+      "inMyth": {
+        "text": "偽名で客船に乗り込む",
+        "claimIds": ["lpn-as-myth-arrest"]
+      }
+    },
+    {
+      "label": "盗みの目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "父の汚名をすすぎ、復讐する",
+        "claimIds": ["lpn-as-work", "lpn-as-cmp-1"]
+      },
+      "inMyth": {
+        "text": "伯爵夫人をめぐる冒険に巻き込まれる",
+        "claimIds": ["lpn-as-myth-raoul"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lpn-as-work",

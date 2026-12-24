@@ -49,6 +49,44 @@
       "claimIds": ["sh09-ia-myth-escape", "sh09-ia-work", "sh09-ia-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "特別な相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "ホームズのかつての敵で、心にかかる女性",
+        "claimIds": ["sh09-ia-work"]
+      },
+      "inMyth": {
+        "text": "「あの女性」と呼ばれる",
+        "claimIds": ["sh09-ia-myth-woman"]
+      }
+    },
+    {
+      "label": "一枚上手をいく",
+      "verdict": "common",
+      "inWork": {
+        "text": "シアン化物の容器を持ち去る",
+        "claimIds": ["sh09-ia-work"]
+      },
+      "inMyth": {
+        "text": "計略を見抜き、写真を持って去る",
+        "claimIds": ["sh09-ia-myth-escape"]
+      }
+    },
+    {
+      "label": "モリアーティとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "教授に威圧され、その手先として働く",
+        "claimIds": ["sh09-ia-work", "sh09-ia-cmp-1"]
+      },
+      "inMyth": {
+        "text": "関わりはなく、夫とイギリスを去る",
+        "claimIds": ["sh09-ia-myth-escape", "sh09-ia-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sh09-ia-work",

@@ -61,6 +61,44 @@
       "claimIds": ["fgo-xiangyu-cmp", "fgo-xiangyu-myth-gaixia"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "人馬一体の異形",
+        "claimIds": ["fgo-xiangyu-work"]
+      },
+      "inMyth": {
+        "text": "身の丈八尺あまりの人間",
+        "claimIds": ["fgo-xiangyu-myth-hegemon"]
+      }
+    },
+    {
+      "label": "並外れた強さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "バーサーカーとして戦う",
+        "claimIds": ["fgo-xiangyu-work"]
+      },
+      "inMyth": {
+        "text": "鼎を持ち上げるほどの力があった",
+        "claimIds": ["fgo-xiangyu-myth-hegemon"]
+      }
+    },
+    {
+      "label": "虞美人との絆",
+      "verdict": "common",
+      "inWork": {
+        "text": "項羽を愛する虞美人も登場する",
+        "claimIds": ["fgo-xiangyu-work", "fgo-xiangyu-cmp"]
+      },
+      "inMyth": {
+        "text": "垓下で囲まれ、虞美人を前に悲歌をうたった",
+        "claimIds": ["fgo-xiangyu-myth-gaixia"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-xiangyu-work",

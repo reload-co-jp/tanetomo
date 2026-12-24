@@ -40,6 +40,32 @@
       "claimIds": ["lb-pisces-myth", "lb-pisces-work", "lb-pisces-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "魚座",
+      "verdict": "common",
+      "inWork": {
+        "text": "「魚」の座を与えられる",
+        "claimIds": ["lb-pisces-work"]
+      },
+      "inMyth": {
+        "text": "ディオネを背に乗せた二匹の魚が星々のあいだにいる",
+        "claimIds": ["lb-pisces-myth"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "意思を持つ魔法で、龍のプロトタイプ",
+        "claimIds": ["lb-pisces-work"]
+      },
+      "inMyth": {
+        "text": "女神を救った魚",
+        "claimIds": ["lb-pisces-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-pisces-work",

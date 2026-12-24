@@ -62,6 +62,44 @@
       "claimIds": ["dh-phil-myth-pyre-variant", "dh-phil-cmp-satyr"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "本名はピロクテテス",
+        "claimIds": ["dh-phil-work"]
+      },
+      "inMyth": {
+        "text": "火葬の薪に火をつけたと伝わるピロクテテス",
+        "claimIds": ["dh-phil-myth-pyre-variant"]
+      }
+    },
+    {
+      "label": "種族",
+      "verdict": "different",
+      "inWork": {
+        "text": "半人半獣のサテュロス",
+        "claimIds": ["dh-phil-work", "dh-phil-cmp-satyr"]
+      },
+      "inMyth": {
+        "text": "人間",
+        "claimIds": ["dh-phil-myth-pyre-variant", "dh-phil-cmp-satyr"]
+      }
+    },
+    {
+      "label": "ヘラクレスとの関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "英雄に育てる師",
+        "claimIds": ["dh-phil-work", "dh-phil-cmp-role"]
+      },
+      "inMyth": {
+        "text": "火をつけて最期を見送った（ポイアスとする伝えもある）",
+        "claimIds": ["dh-phil-myth-pyre", "dh-phil-myth-pyre-variant"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dh-phil-work",

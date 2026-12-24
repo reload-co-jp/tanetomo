@@ -70,6 +70,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人間になりたい願い",
+      "verdict": "common",
+      "inWork": {
+        "text": "人間になることを望む",
+        "claimIds": ["ponyo-work"]
+      },
+      "inMyth": {
+        "text": "王子の愛と魂を求め、足を得る",
+        "claimIds": ["ponyo-myth-wish"]
+      }
+    },
+    {
+      "label": "泡になる条件",
+      "verdict": "common",
+      "inWork": {
+        "text": "思いが揺らげば泡になる",
+        "claimIds": ["ponyo-work-foam"]
+      },
+      "inMyth": {
+        "text": "王子が別の姫と結婚し、泡となる",
+        "claimIds": ["ponyo-myth-foam"]
+      }
+    },
+    {
+      "label": "人間になる代償",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔法を失う",
+        "claimIds": ["ponyo-work-foam"]
+      },
+      "inMyth": {
+        "text": "声を失い、歩くたびに痛みが走る",
+        "claimIds": ["ponyo-myth-wish"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "宗介の思いが揺らがず、幸福に終わる",
+        "claimIds": ["ponyo-cmp", "ponyo-work-foam"]
+      },
+      "inMyth": {
+        "text": "海に身を投げる",
+        "claimIds": ["ponyo-myth-foam"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ponyo-work",

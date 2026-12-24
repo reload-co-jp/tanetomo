@@ -41,6 +41,44 @@
       "claimIds": ["lb-myth-crab", "lb-kk-work", "lb-kk-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "巨大な蟹",
+      "verdict": "common",
+      "inWork": {
+        "text": "「蟹」の座を与えられたキングクラブ",
+        "claimIds": ["lb-kk-work"]
+      },
+      "inMyth": {
+        "text": "ヒュドラに加勢した巨大な蟹",
+        "claimIds": ["lb-myth-crab"]
+      }
+    },
+    {
+      "label": "強さ",
+      "verdict": "different",
+      "inWork": {
+        "text": "十二星随一の防御力を誇る",
+        "claimIds": ["lb-kk-work"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスに殺される",
+        "claimIds": ["lb-myth-crab"]
+      }
+    },
+    {
+      "label": "味方する相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ルファスに信頼される",
+        "claimIds": ["lb-kk-work"]
+      },
+      "inMyth": {
+        "text": "ヒュドラを助け、ヘラクレスの足をかむ",
+        "claimIds": ["lb-myth-crab"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-kk-work",

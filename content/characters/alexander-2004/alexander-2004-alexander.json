@@ -71,6 +71,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アキレウスへのあこがれ",
+      "verdict": "common",
+      "inWork": {
+        "text": "親友にアキレウスとたとえられ、友をパトロクロスと呼ぶ",
+        "claimIds": ["ax04-ax-work-achilles"]
+      },
+      "inMyth": {
+        "text": "トロイアでアキレウスの墓石に香油を注ぎ、その幸運をたたえた",
+        "claimIds": ["ax04-ax-myth-achilles"]
+      }
+    },
+    {
+      "label": "アキレウスになぞらえる場面",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "友が先に死ねば後を追うと誓う、二人だけの約束になる",
+        "claimIds": ["ax04-ax-work-achilles", "ax04-ax-cmp-1"]
+      },
+      "inMyth": {
+        "text": "墓前で、忠実な友と偉大な詩人を得たことを幸いだと述べた",
+        "claimIds": ["ax04-ax-myth-achilles"]
+      }
+    },
+    {
+      "label": "ゼウスの子",
+      "verdict": "common",
+      "inWork": {
+        "text": "シーワのアモンの神託でゼウスの子と宣言される",
+        "claimIds": ["ax04-ax-work"]
+      },
+      "inMyth": {
+        "text": "アモン神殿の神官に「神の子よ」と呼びかけられた",
+        "claimIds": ["ax04-ax-myth-amun"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ax04-ax-work",

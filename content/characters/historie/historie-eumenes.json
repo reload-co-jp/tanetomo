@@ -65,6 +65,56 @@
       "claimIds": ["hs-eumenes-myth-hephaestion", "hs-eumenes-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カルディアの出身",
+      "verdict": "common",
+      "inWork": {
+        "text": "カルディアの実力者のもとで育つ",
+        "claimIds": ["hs-eumenes-work"]
+      },
+      "inMyth": {
+        "text": "カルディアのエウメネス",
+        "claimIds": ["hs-eumenes-myth-origin"]
+      }
+    },
+    {
+      "label": "生まれ",
+      "verdict": "different",
+      "inWork": {
+        "text": "スキタイ人で、奴隷身分に落ちる",
+        "claimIds": ["hs-eumenes-work", "hs-eumenes-cmp"]
+      },
+      "inMyth": {
+        "text": "貧しい荷車引きの子とも、王の知人の子とも伝わる",
+        "claimIds": ["hs-eumenes-myth-origin"]
+      }
+    },
+    {
+      "label": "見いだした王",
+      "verdict": "common",
+      "inWork": {
+        "text": "フィリッポスの誘いでマケドニアへ行く",
+        "claimIds": ["hs-eumenes-philip"]
+      },
+      "inMyth": {
+        "text": "カルディアを訪れたフィリッポスに取り立てられた",
+        "claimIds": ["hs-eumenes-myth-origin"]
+      }
+    },
+    {
+      "label": "書記官",
+      "verdict": "common",
+      "inWork": {
+        "text": "書記官見習いとなる",
+        "claimIds": ["hs-eumenes-work", "hs-eumenes-philip"]
+      },
+      "inMyth": {
+        "text": "書記官長となり、王の友人たちと同じほど重んじられた",
+        "claimIds": ["hs-eumenes-myth-secretary"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-eumenes-work",

@@ -57,6 +57,40 @@
       "claimIds": ["dc-kid-cmp", "dc-kid-myth-holmes"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "怪盗",
+      "verdict": "common",
+      "inWork": {
+        "text": "「平成のアルセーヌ・ルパン」と呼ばれる",
+        "claimIds": ["dc-kid-work"]
+      },
+      "inMyth": {
+        "text": "偽名で客船に乗り込み、誰がルパンかと探られる",
+        "claimIds": ["dc-kid-myth-lupin"]
+      }
+    },
+    {
+      "label": "名探偵との対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "名探偵と対決する怪盗として描かれる",
+        "claimIds": ["dc-kid-work", "dc-kid-cmp"]
+      },
+      "inMyth": {
+        "text": "短編でシャーロック・ホームズと出会う",
+        "claimIds": ["dc-kid-myth-holmes"]
+      }
+    },
+    {
+      "label": "正体と継承",
+      "verdict": "original",
+      "inWork": {
+        "text": "正体は黒羽快斗で、初代は父の盗一",
+        "claimIds": ["dc-kid-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dc-kid-work",

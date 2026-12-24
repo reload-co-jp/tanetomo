@@ -67,6 +67,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鬼の姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "頭に2本の角が生える",
+        "claimIds": ["yb-onimaru-work"]
+      },
+      "inMyth": {
+        "text": "頭に1本か2本の角をもつ大男",
+        "claimIds": ["yb-onimaru-oni"]
+      }
+    },
+    {
+      "label": "風神と雷神",
+      "verdict": "common",
+      "inWork": {
+        "text": "風神剣が雷神剣に相対する",
+        "claimIds": ["yb-onimaru-work"]
+      },
+      "inMyth": {
+        "text": "風神と雷神は対をなす",
+        "claimIds": ["yb-onimaru-fujin"]
+      }
+    },
+    {
+      "label": "風神の表れ方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "魔剣に宿り、持ち主をのむ",
+        "claimIds": ["yb-onimaru-work"]
+      },
+      "inMyth": {
+        "text": "風袋を持った青鬼として描かれる",
+        "claimIds": ["yb-onimaru-fujin"]
+      }
+    },
+    {
+      "label": "人間に戻る",
+      "verdict": "original",
+      "inWork": {
+        "text": "角を切られ、邪気が抜けて戻る",
+        "claimIds": ["yb-onimaru-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-onimaru-work",

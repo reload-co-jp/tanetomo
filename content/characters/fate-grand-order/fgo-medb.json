@@ -62,6 +62,44 @@
       "claimIds": ["fgo-medb-cmp", "fgo-medb-myth-cu"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "コノートの女王",
+      "verdict": "common",
+      "inWork": {
+        "text": "ライダーとして現れる女王",
+        "claimIds": ["fgo-medb-work"]
+      },
+      "inMyth": {
+        "text": "軍勢を率いてアルスターへ遠征した",
+        "claimIds": ["fgo-medb-myth-tain"]
+      }
+    },
+    {
+      "label": "クー・フーリンとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "執着し、聖杯で〔オルタ〕を生み出す",
+        "claimIds": ["fgo-medb-work", "fgo-medb-cmp"]
+      },
+      "inMyth": {
+        "text": "ひとりで軍勢を食い止める敵",
+        "claimIds": ["fgo-medb-myth-cu"]
+      }
+    },
+    {
+      "label": "求めるもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "クー・フーリン",
+        "claimIds": ["fgo-medb-work"]
+      },
+      "inMyth": {
+        "text": "名牛ドン・クアルンゲ",
+        "claimIds": ["fgo-medb-myth-tain"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-medb-work",

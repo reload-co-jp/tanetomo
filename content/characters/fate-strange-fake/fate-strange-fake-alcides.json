@@ -78,6 +78,56 @@
       "claimIds": ["fsf-al-myth-name", "fsf-al-work", "fsf-al-cmp-taboo"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アルケイデスの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "英雄の名を捨て、人としての幼名を名乗る",
+        "claimIds": ["fsf-al-work", "fsf-al-cmp-name"]
+      },
+      "inMyth": {
+        "text": "巫女に「ヘラクレス」と呼ばれる前の名",
+        "claimIds": ["fsf-al-myth-name"]
+      }
+    },
+    {
+      "label": "子殺し",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「幼子を手にかける」禁忌が、変質により可能になる",
+        "claimIds": ["fsf-al-work", "fsf-al-cmp-taboo"]
+      },
+      "inMyth": {
+        "text": "ヘラによる狂気で、わが子を火に投げこんだ",
+        "claimIds": ["fsf-al-myth-name"]
+      }
+    },
+    {
+      "label": "十二の功業",
+      "verdict": "common",
+      "inWork": {
+        "text": "試練をねじ伏せた証を具現化する宝具",
+        "claimIds": ["fsf-al-work"]
+      },
+      "inMyth": {
+        "text": "エウリュステウスに十二年仕えて果たした功業",
+        "claimIds": ["fsf-al-myth-name"]
+      }
+    },
+    {
+      "label": "神々への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "復讐を聖杯に賭ける",
+        "claimIds": ["fsf-al-work", "fsf-al-cmp-name"]
+      },
+      "inMyth": {
+        "text": "神託に従い、不死を約束された",
+        "claimIds": ["fsf-al-myth-name"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsf-al-work",

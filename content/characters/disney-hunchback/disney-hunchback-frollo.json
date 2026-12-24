@@ -69,6 +69,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "身分",
+      "verdict": "different",
+      "inWork": {
+        "text": "パリの法務を司る判事",
+        "claimIds": ["hb96-fr-work", "hb96-fr-cmp-1"]
+      },
+      "inMyth": {
+        "text": "大聖堂の聖職者",
+        "claimIds": ["hb96-fr-myth-adopt", "hb96-fr-cmp-1"]
+      }
+    },
+    {
+      "label": "カジモドを育てる理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "母を死なせた罪を恐れ、しぶしぶ引き取る",
+        "claimIds": ["hb96-fr-work-birth"]
+      },
+      "inMyth": {
+        "text": "捨て子台の子を自ら引き取った",
+        "claimIds": ["hb96-fr-myth-adopt"]
+      }
+    },
+    {
+      "label": "塔からの転落",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "足場を失い、取り乱して落ちる",
+        "claimIds": ["hb96-fr-work-end"]
+      },
+      "inMyth": {
+        "text": "笑っているところをカジモドに突き落とされた",
+        "claimIds": ["hb96-fr-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hb96-fr-work",

@@ -66,6 +66,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "双子",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "カノンの双子の兄",
+        "claimIds": ["saint-seiya-saga-work-1"]
+      },
+      "inMyth": {
+        "text": "カストルとポリュデウケスの兄弟",
+        "claimIds": ["saint-seiya-saga-myth-twins"]
+      }
+    },
+    {
+      "label": "二つの存在",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "善と悪の人格が一人の中にある",
+        "claimIds": ["saint-seiya-saga-work-2", "saint-seiya-saga-cmp"]
+      },
+      "inMyth": {
+        "text": "二人で死と不死を分け合う",
+        "claimIds": ["saint-seiya-saga-myth-twins"]
+      }
+    },
+    {
+      "label": "兄弟への思い",
+      "verdict": "different",
+      "inWork": {
+        "text": "悪の人格に苦しみ、教皇になりすます",
+        "claimIds": ["saint-seiya-saga-work-2"]
+      },
+      "inMyth": {
+        "text": "兄弟のために、不死を一人で受けることを拒む",
+        "claimIds": ["saint-seiya-saga-myth-twins"]
+      }
+    },
+    {
+      "label": "アテナの殺害未遂",
+      "verdict": "original",
+      "inWork": {
+        "text": "赤子のアテナを殺そうとする",
+        "claimIds": ["saint-seiya-saga-work-2"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "saint-seiya-saga-work-1",

@@ -53,6 +53,36 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "乱世の奸雄",
+      "verdict": "common",
+      "inWork": {
+        "text": "乱世の奸雄と評される",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-work-1"]
+      },
+      "inMyth": {
+        "text": "許劭に「乱世の奸雄」と評される",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-myth-kan"]
+      }
+    },
+    {
+      "label": "非情さ",
+      "verdict": "original",
+      "inWork": {
+        "text": "目的のためなら手段を選ばず、恩人の呂伯奢も手にかける",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-work-1"]
+      }
+    },
+    {
+      "label": "玄徳との関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "最も敵視する最大のライバル",
+        "claimIds": ["yokoyama-sangokushi-cao-cao-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yokoyama-sangokushi-cao-cao-work-1",

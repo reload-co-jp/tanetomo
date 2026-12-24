@@ -40,6 +40,40 @@
       "claimIds": ["gow-hel-work", "gow-hel-myth", "gow-hel-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "死者の国",
+      "verdict": "common",
+      "inWork": {
+        "text": "凍てついた死者の国",
+        "claimIds": ["gow-hel-work"]
+      },
+      "inMyth": {
+        "text": "ヘルが治める、病や老いで死んだ者の住まい",
+        "claimIds": ["gow-hel-myth"]
+      }
+    },
+    {
+      "label": "戦死者の行き先",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヴァルハラへ行くべき魂まで来てしまう",
+        "claimIds": ["gow-hel-work", "gow-hel-cmp"]
+      },
+      "inMyth": {
+        "text": "戦死者はヴァルハラに集う",
+        "claimIds": ["gow-hel-myth"]
+      }
+    },
+    {
+      "label": "満員の冥府",
+      "verdict": "original",
+      "inWork": {
+        "text": "魂があふれ、冥府として機能しなくなる",
+        "claimIds": ["gow-hel-work", "gow-hel-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-hel-work",

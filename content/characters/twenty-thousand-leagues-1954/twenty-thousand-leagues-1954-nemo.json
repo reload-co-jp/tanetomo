@@ -67,6 +67,56 @@
       "claimIds": ["tl54-nm-myth-dakkar", "tl54-nm-work-past", "tl54-nm-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "陸を捨てた船長",
+      "verdict": "common",
+      "inWork": {
+        "text": "自ら文明から身を引いた",
+        "claimIds": ["tl54-nm-work"]
+      },
+      "inMyth": {
+        "text": "陸の人間社会と縁を切った",
+        "claimIds": ["tl54-nm-myth-nautilus"]
+      }
+    },
+    {
+      "label": "家族を失った過去",
+      "verdict": "common",
+      "inWork": {
+        "text": "妻と息子を殺される",
+        "claimIds": ["tl54-nm-work-past"]
+      },
+      "inMyth": {
+        "text": "戦いで家族を失った",
+        "claimIds": ["tl54-nm-myth-dakkar"]
+      }
+    },
+    {
+      "label": "過去の語り方",
+      "verdict": "different",
+      "inWork": {
+        "text": "国の名を伏せる",
+        "claimIds": ["tl54-nm-work-past", "tl54-nm-cmp-1"]
+      },
+      "inMyth": {
+        "text": "インドの王子ダカールと明かす",
+        "claimIds": ["tl54-nm-myth-dakkar", "tl54-nm-cmp-1"]
+      }
+    },
+    {
+      "label": "家族を失った理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "発見の秘密を明かさせるため",
+        "claimIds": ["tl54-nm-work-past"]
+      },
+      "inMyth": {
+        "text": "インド大反乱でイギリスと戦ったため",
+        "claimIds": ["tl54-nm-myth-dakkar"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tl54-nm-work",

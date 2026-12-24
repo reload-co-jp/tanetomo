@@ -62,6 +62,52 @@
       "claimIds": ["drifters-hb-cmp", "drifters-hb-work"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ザマの敗北",
+      "verdict": "common",
+      "inWork": {
+        "text": "スキピオに敗れた戦いを引きずる",
+        "claimIds": ["drifters-hb-work"]
+      },
+      "inMyth": {
+        "text": "ザマの戦いでスキピオの軍に敗れた",
+        "claimIds": ["drifters-hb-myth-zama"]
+      }
+    },
+    {
+      "label": "戦術の才",
+      "verdict": "common",
+      "inWork": {
+        "text": "信長の軍事顧問の役を果たす",
+        "claimIds": ["drifters-hb-work-senile"]
+      },
+      "inMyth": {
+        "text": "カンナエでローマ軍を計画どおり挟み撃ちにした",
+        "claimIds": ["drifters-hb-myth-cannae"]
+      }
+    },
+    {
+      "label": "宿敵との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦術を「盗用」したと口げんかする",
+        "claimIds": ["drifters-hb-work", "drifters-hb-cmp"]
+      },
+      "inMyth": {
+        "text": "戦場で戦い、敗れた",
+        "claimIds": ["drifters-hb-myth-zama"]
+      }
+    },
+    {
+      "label": "老いの描写",
+      "verdict": "original",
+      "inWork": {
+        "text": "スキピオと離れ、呆けたようになる",
+        "claimIds": ["drifters-hb-work-senile"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "drifters-hb-work",

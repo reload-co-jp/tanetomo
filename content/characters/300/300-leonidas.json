@@ -103,6 +103,68 @@
       "claimIds": ["s3-le-myth-carneia", "s3-le-work", "s3-le-cmp-carneia"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "兵の人数",
+      "verdict": "common",
+      "inWork": {
+        "text": "跡継ぎの息子を残せる者を中心に300人を集める",
+        "claimIds": ["s3-le-work"]
+      },
+      "inMyth": {
+        "text": "法の定める300人を、息子のいる市民から自ら選んだ",
+        "claimIds": ["s3-le-myth-300"]
+      }
+    },
+    {
+      "label": "出陣のいきさつ",
+      "verdict": "different",
+      "inWork": {
+        "text": "動員を禁じられ、禁を押し切るように出陣する",
+        "claimIds": ["s3-le-work", "s3-le-cmp-carneia"]
+      },
+      "inMyth": {
+        "text": "カルネイア祭が済めば全軍が続く予定の、正式な先遣隊だった",
+        "claimIds": ["s3-le-myth-carneia"]
+      }
+    },
+    {
+      "label": "使者を穴に落とす話",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "レオニダス自身が使者を底なしの穴に投げ込む",
+        "claimIds": ["s3-le-work-herald", "s3-le-cmp-herald"]
+      },
+      "inMyth": {
+        "text": "ダレイオスの代の逸話で、スパルタでは使者を井戸に投げ込んだ",
+        "claimIds": ["s3-le-myth-herald"]
+      }
+    },
+    {
+      "label": "裏切り者エフィアルテス",
+      "verdict": "different",
+      "inWork": {
+        "text": "従軍を断られたスパルタ人で、恨みから山道を教える",
+        "claimIds": ["s3-le-work-ephialtes", "s3-le-cmp-ephialtes"]
+      },
+      "inMyth": {
+        "text": "マリス人で、王からの褒美を期待して山道を教えた",
+        "claimIds": ["s3-le-myth-ephialtes"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "槍を投げてクセルクセスを傷つけ、矢の一斉射撃に倒れる",
+        "claimIds": ["s3-le-work-death"]
+      },
+      "inMyth": {
+        "text": "剣で奮戦して倒れ、遺体は首を切られ磔にされた",
+        "claimIds": ["s3-le-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "s3-le-work",

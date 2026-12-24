@@ -39,6 +39,44 @@
       "claimIds": ["sy-tgk-work", "sy-tgk-myth", "sy-tgk-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "平和な理想郷",
+      "verdict": "common",
+      "inWork": {
+        "text": "人間と妖怪が共存していた",
+        "claimIds": ["sy-tgk-work"]
+      },
+      "inMyth": {
+        "text": "戦乱を逃れた人々が暮らす",
+        "claimIds": ["sy-tgk-myth"]
+      }
+    },
+    {
+      "label": "失われ方",
+      "verdict": "different",
+      "inWork": {
+        "text": "妖怪の暴走で混沌と化す",
+        "claimIds": ["sy-tgk-work"]
+      },
+      "inMyth": {
+        "text": "村は変わらず、道が二度と見つからない",
+        "claimIds": ["sy-tgk-myth"]
+      }
+    },
+    {
+      "label": "広さ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "物語の舞台となる世界全体",
+        "claimIds": ["sy-tgk-work", "sy-tgk-cmp"]
+      },
+      "inMyth": {
+        "text": "洞穴の奥にある小さな村",
+        "claimIds": ["sy-tgk-myth", "sy-tgk-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sy-tgk-work",

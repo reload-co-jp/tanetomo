@@ -63,6 +63,40 @@
       "claimIds": ["fgo-merlin-cmp", "fgo-merlin-myth-nimue"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "王を導く魔術師",
+      "verdict": "common",
+      "inWork": {
+        "text": "冠位の資格をもつ魔術師",
+        "claimIds": ["fgo-merlin-work"]
+      },
+      "inMyth": {
+        "text": "アーサーの誕生を導き、騎士エクターに預けた",
+        "claimIds": ["fgo-merlin-myth-birth"]
+      }
+    },
+    {
+      "label": "幽閉",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "世界の果ての塔（アヴァロン）に閉じ込められている",
+        "claimIds": ["fgo-merlin-work-tower", "fgo-merlin-cmp"]
+      },
+      "inMyth": {
+        "text": "湖の乙女に岩の下へ封じ込められた",
+        "claimIds": ["fgo-merlin-myth-nimue"]
+      }
+    },
+    {
+      "label": "出自と異名",
+      "verdict": "original",
+      "inWork": {
+        "text": "「花の魔術師」を名乗る、夢魔と人間の混血",
+        "claimIds": ["fgo-merlin-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-merlin-work",

@@ -51,6 +51,64 @@
       "claimIds": ["fsn-hgw-official", "fsn-hgw-myth", "fsn-hgw-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "聖なる器の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "万能の願望機「聖杯」",
+        "claimIds": ["fsn-hgw-work", "fsn-hgw-official"]
+      },
+      "inMyth": {
+        "text": "最後の晩餐で子羊を食べた聖なる皿",
+        "claimIds": ["fsn-hgw-myth-dish"]
+      }
+    },
+    {
+      "label": "手に入れ方",
+      "verdict": "different",
+      "inWork": {
+        "text": "七組の魔術師と英霊が最後の一人まで殺し合う",
+        "claimIds": ["fsn-hgw-official", "fsn-hgw-cmp-table"]
+      },
+      "inMyth": {
+        "text": "騎士たちが誓って探索に出る",
+        "claimIds": ["fsn-hgw-myth"]
+      }
+    },
+    {
+      "label": "手にする者",
+      "verdict": "different",
+      "inWork": {
+        "text": "最後まで勝ち残った者",
+        "claimIds": ["fsn-hgw-official", "fsn-hgw-cmp-table"]
+      },
+      "inMyth": {
+        "text": "心の清らかな騎士だけが見届ける",
+        "claimIds": ["fsn-hgw-myth", "fsn-hgw-myth-heal"]
+      }
+    },
+    {
+      "label": "もたらす恵み",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "あらゆる願いを叶える",
+        "claimIds": ["fsn-hgw-official"]
+      },
+      "inMyth": {
+        "text": "食べ物で満たし、傷や病を癒やす",
+        "claimIds": ["fsn-hgw-myth", "fsn-hgw-myth-heal"]
+      }
+    },
+    {
+      "label": "英霊の召喚",
+      "verdict": "original",
+      "inWork": {
+        "text": "神話や伝説の英雄が七つのクラスで呼び出される",
+        "claimIds": ["fsn-hgw-official"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-hgw-work",

@@ -69,6 +69,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "敵に回すと恐ろしい神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ベルを手に入れるため本拠を襲撃する",
+        "claimIds": ["danmachi-apollon-work-2", "danmachi-apollon-cmp"]
+      },
+      "inMyth": {
+        "text": "怒ると陣営に矢を射かけ、疫病で人々を倒した",
+        "claimIds": ["danmachi-apollon-myth-bow"]
+      }
+    },
+    {
+      "label": "争いの動機",
+      "verdict": "different",
+      "inWork": {
+        "text": "身勝手な恋心",
+        "claimIds": ["danmachi-apollon-work-2", "danmachi-apollon-cmp"]
+      },
+      "inMyth": {
+        "text": "神官クリュセスの祈りに応えた",
+        "claimIds": ["danmachi-apollon-myth-bow"]
+      }
+    },
+    {
+      "label": "争いの結果",
+      "verdict": "different",
+      "inWork": {
+        "text": "「戦争遊戯」でヘスティア・ファミリアに敗れる",
+        "claimIds": ["danmachi-apollon-work-2"]
+      },
+      "inMyth": {
+        "text": "九日にわたって一方的に人々を倒した",
+        "claimIds": ["danmachi-apollon-myth-bow"]
+      }
+    },
+    {
+      "label": "太陽神の呼び名",
+      "verdict": "original",
+      "inWork": {
+        "text": "太陽神とも呼ばれ、冒険者を率いる",
+        "claimIds": ["danmachi-apollon-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "danmachi-apollon-work-1",

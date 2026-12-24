@@ -76,6 +76,56 @@
       "claimIds": ["hs-tk-work-fuxi", "hs-tk-myth-fuxi", "hs-tk-cmp-fuxi"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "周の軍師",
+      "verdict": "common",
+      "inWork": {
+        "text": "周を率いて戦う軍師",
+        "claimIds": ["hs-tk-work"]
+      },
+      "inMyth": {
+        "text": "西伯の師となり、殷を傾ける謀をめぐらした",
+        "claimIds": ["hs-tk-myth-shiji", "hs-tk-myth-strategy"]
+      }
+    },
+    {
+      "label": "策士",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "卑怯な手も使う策士",
+        "claimIds": ["hs-tk-work", "hs-tk-cmp-strategy"]
+      },
+      "inMyth": {
+        "text": "兵法を語る者がみな祖と仰ぐ",
+        "claimIds": ["hs-tk-myth-strategy"]
+      }
+    },
+    {
+      "label": "年齢と出会い",
+      "verdict": "different",
+      "inWork": {
+        "text": "12歳で家族を失い、仙人界で修業する",
+        "claimIds": ["hs-tk-work-origin"]
+      },
+      "inMyth": {
+        "text": "年老いて、釣りをしながら西伯に近づいた",
+        "claimIds": ["hs-tk-myth-shiji"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "物語の終盤で伏羲だと明かされる",
+        "claimIds": ["hs-tk-work-fuxi", "hs-tk-cmp-fuxi"]
+      },
+      "inMyth": {
+        "text": "伏羲（包犠氏）は八卦を作った別の古代の王",
+        "claimIds": ["hs-tk-myth-fuxi"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-tk-work",
