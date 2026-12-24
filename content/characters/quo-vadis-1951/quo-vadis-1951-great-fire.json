@@ -1,0 +1,167 @@
+{
+  "id": "quo-vadis-1951-great-fire",
+  "slug": "quo-vadis-1951-great-fire",
+  "kind": "event",
+  "name": "ローマの大火とキリスト教徒の迫害",
+  "alternativeNames": ["ローマ大火"],
+  "workId": "quo-vadis-1951",
+  "workLocation": "中盤から終盤",
+  "spoiler": "中盤から終盤の展開",
+  "seoTitle": "映画『クォ・ヴァディス』ローマの大火は史実？タキトゥスの記録と比較",
+  "seoDescription": "映画『クォ・ヴァディス』でネロがローマを焼き、キリスト教徒に罪を着せる事件の元ネタを解説。タキトゥス『年代記』が伝える紀元64年の大火と比べます。",
+  "hook": {
+    "text": "皇帝が都に火を放ち、燃えるローマを前に歌う。あまりに有名なこの場面を、当時の歴史家は「噂」として書きとめている。",
+    "claimIds": ["quo-vadis-1951-great-fire-w", "quo-vadis-1951-great-fire-f1"]
+  },
+  "description": {
+    "text": "ネロがローマの都を焼き払い、その罪をキリスト教徒に着せる事件。捕らえられた信徒たちは競技場に引き出され、ライオンの餌食にされる。",
+    "claimIds": ["quo-vadis-1951-great-fire-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "紀元64年のローマ大火と、その後のキリスト教徒の処刑がもと。古代の歴史家タキトゥスは放火を断定していないが、映画はネロを放火の張本人として描いている。",
+    "claimIds": [
+      "quo-vadis-1951-great-fire-w",
+      "quo-vadis-1951-great-fire-f1",
+      "quo-vadis-1951-great-fire-e"
+    ]
+  },
+  "originNoun": "歴史書",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "nero",
+      "label": "紀元64年のローマ大火",
+      "inWork": {
+        "text": "ネロがローマを焼き、キリスト教徒に罪を着せる。",
+        "claimIds": ["quo-vadis-1951-great-fire-w"]
+      },
+      "inMyth": {
+        "text": "タキトゥスによれば、大火は命令によるものだという噂を消すため、ネロはキリスト教徒に罪を着せて処刑した。",
+        "claimIds": ["quo-vadis-1951-great-fire-f1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "label": "ペトロニウスの最期",
+      "inWork": {
+        "text": "皇帝をあざける手紙を書き、手首の血管を切って死ぬ。",
+        "claimIds": ["quo-vadis-1951-great-fire-w2"]
+      },
+      "inMyth": {
+        "text": "タキトゥスによれば、ペトロニウスは血管を切っては縛り、友人と語らいながら死に、ネロの乱行を書いた文書に封をして送った。",
+        "claimIds": ["quo-vadis-1951-great-fire-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "タキトゥスは、都が燃えている最中にネロが私的な舞台でトロイアの滅亡を歌ったという話を、広まった噂として伝える。映画は、この黒い噂をそのまま事件の筋に取り入れたといえる。",
+      "claimIds": [
+        "quo-vadis-1951-great-fire-w",
+        "quo-vadis-1951-great-fire-f1",
+        "quo-vadis-1951-great-fire-e"
+      ]
+    },
+    {
+      "text": "皇帝の側近ペトロニウスの皮肉な最期も、もとは『年代記』にある。命を捨てる場面まで趣味のよさを通した人物として、古代でも特別な筆づかいで描かれていた。",
+      "claimIds": [
+        "quo-vadis-1951-great-fire-w2",
+        "quo-vadis-1951-great-fire-f2"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "火をつけた者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ネロ",
+        "claimIds": ["quo-vadis-1951-great-fire-w"]
+      },
+      "inMyth": {
+        "text": "ネロの命令だという噂",
+        "claimIds": ["quo-vadis-1951-great-fire-f1"]
+      }
+    },
+    {
+      "label": "罪を着せられた人々",
+      "verdict": "common",
+      "inWork": {
+        "text": "キリスト教徒",
+        "claimIds": ["quo-vadis-1951-great-fire-w"]
+      },
+      "inMyth": {
+        "text": "キリスト教徒",
+        "claimIds": ["quo-vadis-1951-great-fire-f1"]
+      }
+    },
+    {
+      "label": "ペトロニウスの手紙",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ネロの歌や詩の退屈さをなじる",
+        "claimIds": ["quo-vadis-1951-great-fire-w2"]
+      },
+      "inMyth": {
+        "text": "ネロの乱行を書き記す",
+        "claimIds": ["quo-vadis-1951-great-fire-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "quo-vadis-1951-great-fire-w",
+      "text": "ネロはローマを焼いてキリスト教徒のせいにし、捕らえた信徒を競技場で殺すよう命じる。一部はライオンに殺される。",
+      "classification": "creative",
+      "sourceIds": ["work-quo-vadis-1951", "wikipedia-en-quo-vadis-1951"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「Quo Vadis (1951 film)」：Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "quo-vadis-1951-great-fire-w2",
+      "text": "ネロの側近ペトロニウスは、皇帝をあざける手紙を書いて手首の血管を切り、自ら命を絶つ。手紙では、母と妻の殺害やローマを焼いたことよりも、退屈な詩や歌を聞かされたことが許せないとなじる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-quo-vadis-1951",
+        "wikiquote-en-quo-vadis-1951",
+        "wikipedia-en-quo-vadis-1951"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Quo Vadis (1951 film)」：Petronius、Wikipedia「Quo Vadis (1951 film)」：Plot",
+      "note": "Wikiquote 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "quo-vadis-1951-great-fire-f1",
+      "text": "ローマの大火の際、ネロが私的な舞台でトロイアの滅亡を歌ったという噂が広まった。大火は命令によるものだという疑いを消すため、ネロはキリスト教徒に罪を着せ、処刑した。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』15.38–44"
+    },
+    {
+      "id": "quo-vadis-1951-great-fire-f2",
+      "text": "ペトロニウスは切った血管を縛ってはまた開き、友人と軽い詩を楽しみながら死んだ。ネロの乱行を書き記し、封をしてネロに送った。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』16.18–19"
+    },
+    {
+      "id": "quo-vadis-1951-great-fire-e",
+      "text": "映画は、古代に広まった放火の噂を、物語の中の事実として採用したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-quo-vadis-1951",
+    "wikipedia-en-quo-vadis-1951",
+    "wikiquote-en-quo-vadis-1951",
+    "tacitus-annals"
+  ],
+  "articleIds": []
+}

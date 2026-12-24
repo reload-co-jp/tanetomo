@@ -1,0 +1,134 @@
+{
+  "id": "hero-2002-royal-audience",
+  "slug": "hero-2002-royal-audience",
+  "kind": "event",
+  "name": "秦王の前まで進む刺客",
+  "alternativeNames": ["秦王暗殺計画", "十歩の間合い"],
+  "workId": "hero-2002",
+  "workLocation": "秦の宮殿での謁見",
+  "spoiler": "結末",
+  "seoTitle": "映画『HERO』秦王暗殺の元ネタは？荊軻と地図に隠した短剣",
+  "seoDescription": "映画『HERO』で無名が秦王の十歩先まで近づく展開の元ネタを解説。『史記』が伝える刺客・荊軻の暗殺未遂と、地図に隠した短剣の場面を比べます。",
+  "hook": {
+    "text": "手柄を見せれば、王の近くへ行ける。二千年以上前の刺客も、同じ考えで秦の宮殿に入った。ただし、その最後の一歩は正反対だった。",
+    "claimIds": ["hero-2002-royal-audience-w", "hero-2002-royal-audience-f1"]
+  },
+  "description": {
+    "text": "三人の刺客を倒したと称する無名が、その武器を証拠に秦王への謁見を許され、わずか十歩の距離まで近づく出来事。必殺の間合いに入りながら、無名は秦王を殺さない道を選ぶ。",
+    "claimIds": ["hero-2002-royal-audience-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『史記』刺客列伝の荊軻による秦王暗殺未遂を思わせる。手柄や贈り物を示して王に近づく計画は共通するが、荊軻は失敗し、無名は自ら思いとどまる。",
+    "claimIds": [
+      "hero-2002-royal-audience-w",
+      "hero-2002-royal-audience-f1",
+      "hero-2002-royal-audience-e"
+    ]
+  },
+  "originNoun": "歴史書",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "qin-shi-huang",
+      "label": "荊軻の暗殺未遂",
+      "inWork": {
+        "text": "倒した刺客の武器を見せて近づき、暗殺をやめる。",
+        "claimIds": ["hero-2002-royal-audience-w"]
+      },
+      "inMyth": {
+        "text": "荊軻は秦の逃亡将軍の首と領地の地図を手みやげに王に会い、地図を開ききったところに隠した短剣で襲うが、失敗して殺される。",
+        "claimIds": ["hero-2002-royal-audience-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "荊軻の場面では、王の袖がちぎれ、柱の周りを逃げ回り、長い剣がなかなか抜けない。殿上の臣下は武器を持てず、素手で防ぐしかなかった。息をのむ追いかけっこである。",
+      "claimIds": ["hero-2002-royal-audience-f1"]
+    },
+    {
+      "text": "映画には追いかけっこがない。向かい合って語るうちに、無名は天下が一つになる意味を考え始める。刀を抜く瞬間ではなく、抜かない決断が見せ場になる。",
+      "claimIds": [
+        "hero-2002-royal-audience-w",
+        "hero-2002-royal-audience-f1",
+        "hero-2002-royal-audience-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "近づく手段",
+      "verdict": "common",
+      "inWork": {
+        "text": "刺客たちの武器を証拠に出す",
+        "claimIds": ["hero-2002-royal-audience-w"]
+      },
+      "inMyth": {
+        "text": "将軍の首と地図を献上する",
+        "claimIds": ["hero-2002-royal-audience-f1"]
+      }
+    },
+    {
+      "label": "暗殺の結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "自ら思いとどまる",
+        "claimIds": ["hero-2002-royal-audience-w"]
+      },
+      "inMyth": {
+        "text": "短剣が届かず失敗する",
+        "claimIds": ["hero-2002-royal-audience-f1"]
+      }
+    },
+    {
+      "label": "刺客の最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "処刑される",
+        "claimIds": ["hero-2002-royal-audience-w"]
+      },
+      "inMyth": {
+        "text": "その場で殺される",
+        "claimIds": ["hero-2002-royal-audience-f1"]
+      }
+    },
+    {
+      "label": "死後の扱い",
+      "verdict": "original",
+      "inWork": {
+        "text": "英雄として手厚く葬られる",
+        "claimIds": ["hero-2002-royal-audience-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hero-2002-royal-audience-w",
+      "text": "暗殺を恐れる秦王は百歩以内に人を近づけないが、無名は刺客たちの武器を示して十歩まで近づくことを許される。十歩以内なら必ず仕留める技を持ちながら、中国の統一と平和を重んじて暗殺をやめる。処刑され、英雄として葬られる。",
+      "classification": "creative",
+      "sourceIds": ["work-hero-2002", "wikipedia-en-hero-2002"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「Hero (2002 film)」：Plot、Cast",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hero-2002-royal-audience-f1",
+      "text": "荊軻は秦から逃げた樊於期の首と、燕の督亢の地図を持って秦王に会う。地図を開ききると短剣が現れ、王の袖をつかんで襲うが、袖がちぎれる。王は柱の周りを逃げ、武器を持てない臣下は素手で防いだ。荊軻は剣を抜いた王に斬られ、殺された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻86 刺客列伝"
+    },
+    {
+      "id": "hero-2002-royal-audience-e",
+      "text": "映画の謁見は、荊軻の物語を踏まえつつ、殺さない刺客を描いたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-hero-2002", "wikipedia-en-hero-2002", "shiji"],
+  "articleIds": []
+}

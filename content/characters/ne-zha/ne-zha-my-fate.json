@@ -1,0 +1,131 @@
+{
+  "id": "ne-zha-my-fate",
+  "slug": "ne-zha-my-fate",
+  "kind": "line",
+  "name": "自分の運命は天ではなく自分が決めると叫ぶセリフ",
+  "alternativeNames": ["我命由我不由天"],
+  "workId": "ne-zha",
+  "speakerId": "ne-zha-nezha",
+  "workLocation": "終盤、天雷に立ち向かう展開",
+  "spoiler": "終盤の展開",
+  "seoTitle": "ナタ「我命由我不由天」の元ネタは？『抱朴子』が引く道教の言葉",
+  "seoDescription": "映画『ナタ 魔童降臨』の名セリフ「我命由我不由天（私の運命は天でなく私が決める）」の元ネタを解説。葛洪『抱朴子』が引く「我命在我不在天」と、命の意味の違いを比べます。",
+  "hook": {
+    "text": "生まれたときから、三年後に死ぬと決められた子ども。その哪吒が叫ぶ反抗の言葉は、現代の脚本家がゼロから考えたものではない。よく似た言葉が、4世紀ごろの不老不死の指南書に残っている。",
+    "claimIds": ["ne-zha-my-fate-w", "ne-zha-my-fate-f1"]
+  },
+  "description": {
+    "text": "天雷に滅ぼされる定めを負った哪吒が、自分の運命は天ではなく自分が決めると言い切る、映画を代表するセリフ。原語では「我命由我不由天」という。",
+    "claimIds": ["ne-zha-my-fate-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "東晋の葛洪が『抱朴子』に引いた「我命在我不在天」と、ほとんど同じ形の言葉である。ただし道教の本で語られる「命」は主に寿命のこと。映画はそれを、生まれで決まる運命への反抗に読みかえている。",
+    "claimIds": [
+      "ne-zha-my-fate-w",
+      "ne-zha-my-fate-f1",
+      "ne-zha-my-fate-f2",
+      "ne-zha-my-fate-e"
+    ]
+  },
+  "originNoun": "道教の書物",
+  "motifs": [
+    {
+      "aspect": "line",
+      "label": "「我命在我不在天」",
+      "inWork": {
+        "text": "自分の運命は自分で決める、天が決めるのではないと宣言する。",
+        "claimIds": ["ne-zha-my-fate-w"]
+      },
+      "inMyth": {
+        "text": "『抱朴子』は『亀甲文』の言葉として「我が命は我に在りて天に在らず、還丹、金と成りて億万年」を引く。",
+        "claimIds": ["ne-zha-my-fate-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『抱朴子』でこの言葉に続くのは、丹薬を作って億万年を生きるという話である。命を延ばせるのは天ではなく自分の修行だ、という自信の表れといえる。",
+      "claimIds": ["ne-zha-my-fate-f1", "ne-zha-my-fate-f2"]
+    },
+    {
+      "text": "映画の哪吒が抗うのは、三年で終わる寿命だけではない。魔の生まれだから悪者になる、という決めつけにも抗っている。古い言葉の「命」の幅を広げたことで、現代の観客にも届くセリフになった。",
+      "claimIds": ["ne-zha-my-fate-w", "ne-zha-my-fate-f2", "ne-zha-my-fate-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "言葉の形",
+      "verdict": "common",
+      "inWork": {
+        "text": "我命由我不由天",
+        "claimIds": ["ne-zha-my-fate-w"]
+      },
+      "inMyth": {
+        "text": "我命在我不在天",
+        "claimIds": ["ne-zha-my-fate-f1"]
+      }
+    },
+    {
+      "label": "「命」の意味",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "生まれで決められた運命",
+        "claimIds": ["ne-zha-my-fate-w"]
+      },
+      "inMyth": {
+        "text": "主に人の生命・寿命",
+        "claimIds": ["ne-zha-my-fate-f2"]
+      }
+    },
+    {
+      "label": "どう実現するか",
+      "verdict": "different",
+      "inWork": {
+        "text": "定められた天雷に立ち向かう",
+        "claimIds": ["ne-zha-my-fate-w"]
+      },
+      "inMyth": {
+        "text": "金丹を作り、億万年を生きる",
+        "claimIds": ["ne-zha-my-fate-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "ne-zha-my-fate-w",
+      "text": "魔丸の生まれで天雷に滅ぼされる定めの哪吒は、「我命由我不由天」と言い、魔か仙かは自分が決めると宣言する。",
+      "classification": "creative",
+      "sourceIds": ["work-ne-zha", "nezha-chen-minzhen"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "儒家網掲載論考の冒頭および第1節（映画のセリフの引用）",
+      "note": "映画のセリフを引用した論考で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "ne-zha-my-fate-f1",
+      "text": "葛洪は『抱朴子』内篇で、『亀甲文』の言葉として「我命在我不在天，還丹成金億萬年」を引いている。",
+      "classification": "fact",
+      "sourceIds": ["baopuzi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『抱朴子』内篇 巻16「黄白」"
+    },
+    {
+      "id": "ne-zha-my-fate-f2",
+      "text": "道教の「我が命は我に在り」という類の言葉でいう「命」は主に生命を指し、映画のセリフの「命」が運命を指すのとは異なる。",
+      "classification": "scholarship",
+      "sourceIds": ["nezha-chen-minzhen"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1節「我命由我不由天：道教の宣言」"
+    },
+    {
+      "id": "ne-zha-my-fate-e",
+      "text": "映画のセリフは、長生を求める道教の言葉を、決められた運命への反抗の言葉に読みかえたものといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-ne-zha", "nezha-chen-minzhen", "baopuzi"],
+  "articleIds": []
+}

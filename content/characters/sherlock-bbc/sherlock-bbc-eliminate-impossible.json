@@ -1,0 +1,139 @@
+{
+  "id": "sherlock-bbc-eliminate-impossible",
+  "slug": "sherlock-bbc-eliminate-impossible",
+  "kind": "line",
+  "name": "不可能を取り除けば残ったものが答えだと説くセリフ",
+  "alternativeNames": [
+    "When you have eliminated the impossible",
+    "不可能を消去していく推理"
+  ],
+  "workId": "sherlock-bbc",
+  "speakerId": "sherlock-bbc-sherlock",
+  "workLocation": "特別編『忌まわしき花嫁』",
+  "seoTitle": "SHERLOCK「不可能を取り除けば」の元ネタは？原作ホームズの消去法の名言",
+  "seoDescription": "『SHERLOCK』の特別編でシャーロックが語る「不可能なものを取り除く」推理の元ネタを解説。原作『四つの署名』でホームズがワトソンに説いた名言と比べます。",
+  "hook": {
+    "text": "死んだはずの花嫁が人を殺した。そんな怪談を前に、シャーロックは驚きもせず、まず「ありえないもの」を捨てろと言う。推理の合言葉として有名なこの考え方は、原作の2作目にはもう登場している。",
+    "claimIds": [
+      "sherlock-bbc-eliminate-impossible-w",
+      "sherlock-bbc-eliminate-impossible-f1"
+    ]
+  },
+  "description": {
+    "text": "幽霊の仕業に見える事件で、シャーロックがジョンに、頭を使って不可能なもの、つまり幽霊を取り除き、残ったものをよく見ろと説くセリフ。",
+    "claimIds": ["sherlock-bbc-eliminate-impossible-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『四つの署名』でホームズがワトソンに繰り返し説く名言を踏まえている。原作のホームズは「どんなにありそうになくても」残ったものが真実だと言う。本作では幽霊という具体的な「不可能」に当てはめている。",
+    "claimIds": [
+      "sherlock-bbc-eliminate-impossible-w",
+      "sherlock-bbc-eliminate-impossible-f1",
+      "sherlock-bbc-eliminate-impossible-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "sherlock-holmes",
+      "label": "消去法の名言",
+      "inWork": {
+        "text": "不可能なものを取り除き、残ったものを観察せよと説く。",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-w"]
+      },
+      "inMyth": {
+        "text": "『四つの署名』のホームズは、不可能を取り除けば、残ったものがいかにありそうになくても真実のはずだと語る。",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のホームズは、閉ざされた部屋に犯人がどう入ったかをこの理屈で説明する。扉でも窓でも煙突でもないなら、残る道は一つというわけだ。本作は同じ理屈を、幽霊退治に使っている。",
+      "claimIds": [
+        "sherlock-bbc-eliminate-impossible-w",
+        "sherlock-bbc-eliminate-impossible-f1",
+        "sherlock-bbc-eliminate-impossible-e"
+      ]
+    },
+    {
+      "text": "原作では、自分の教えを使おうとしないワトソンに「何度言ったことか」と首を振る。本作でも、頭を使えというきつい言い方になっていて、二人の関係まで引き継いでいる。",
+      "claimIds": [
+        "sherlock-bbc-eliminate-impossible-w",
+        "sherlock-bbc-eliminate-impossible-f1",
+        "sherlock-bbc-eliminate-impossible-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "推理の考え方",
+      "verdict": "common",
+      "inWork": {
+        "text": "不可能を取り除き、残りを見る",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-w"]
+      },
+      "inMyth": {
+        "text": "不可能を除けば残りが真実",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-f1"]
+      }
+    },
+    {
+      "label": "取り除く「不可能」",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幽霊",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-w"]
+      },
+      "inMyth": {
+        "text": "扉や窓、煙突からの侵入",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-f1"]
+      }
+    },
+    {
+      "label": "聞き手",
+      "verdict": "common",
+      "inWork": {
+        "text": "ジョン・ワトソン",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-w"]
+      },
+      "inMyth": {
+        "text": "ワトソン",
+        "claimIds": ["sherlock-bbc-eliminate-impossible-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-bbc-eliminate-impossible-w",
+      "text": "シャーロックはジョンに、頭を使って不可能なもの、この場合は幽霊を取り除き、残ったものを観察しろと言う。それはレストレードにも解けるほど明らかな答えだという。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-bbc", "wikiquote-en-sherlock-bbc"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Sherlock (TV series)」：The Abominable Bride",
+      "note": "Wikiquote 英語版の記述で確認。作品本編での照合は未実施。セリフは要旨で示す。"
+    },
+    {
+      "id": "sherlock-bbc-eliminate-impossible-f1",
+      "text": "ホームズはワトソンに、不可能なものを取り除けば、残ったものがどんなにありそうになくても真実のはずだと何度言ったことか、と語る。犯人は扉からも窓からも煙突からも来ておらず、部屋に隠れてもいなかったと続ける。",
+      "classification": "fact",
+      "sourceIds": ["doyle-sign-of-four"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『四つの署名』第6章"
+    },
+    {
+      "id": "sherlock-bbc-eliminate-impossible-e",
+      "text": "原作の名言を、幽霊という具体的な不可能に当てはめて使っていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-bbc",
+    "wikiquote-en-sherlock-bbc",
+    "doyle-sign-of-four"
+  ],
+  "articleIds": []
+}

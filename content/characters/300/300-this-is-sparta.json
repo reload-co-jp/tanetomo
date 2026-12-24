@@ -1,0 +1,138 @@
+{
+  "id": "300-this-is-sparta",
+  "slug": "300-this-is-sparta",
+  "kind": "line",
+  "name": "「これがスパルタだ」と使者を蹴り落とすセリフ",
+  "alternativeNames": ["This is Sparta"],
+  "workId": "300",
+  "speakerId": "300-leonidas",
+  "workLocation": "序盤、ペルシアの使者を井戸に蹴り落とす場面",
+  "seoTitle": "300「This is Sparta!」の元ネタは？使者を井戸に投げ込んだスパルタの逸話",
+  "seoDescription": "映画『300』でレオニダスが「これがスパルタだ」と叫び、使者を井戸に蹴り落とす場面の元ネタを解説。ヘロドトス『歴史』が伝える、土と水を求めた使者の逸話と比べます。",
+  "hook": {
+    "text": "降伏を求めた使者が、王の一蹴りで井戸の底へ消える。やりすぎに見えるこの場面は、映画の思いつきではない。スパルタ人が使者を井戸に投げ込んだ話は、古代の歴史書に載っている。",
+    "claimIds": ["300-this-is-sparta-w", "300-this-is-sparta-f1"]
+  },
+  "description": {
+    "text": "服従のしるしに土と水を差し出せと求めるペルシアの使者を、レオニダスが井戸の縁に追いつめ、「これがスパルタだ」と叫んで蹴り落とすセリフ。その直前には、土と水なら下にたっぷりあると言い放つ。",
+    "claimIds": ["300-this-is-sparta-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "井戸の底で土と水を探せという皮肉は、ヘロドトスが伝えるスパルタ人の言葉とほぼ同じである。ただし原典の使者を送ったのは、クセルクセスの父ダレイオスだった。映画は、ひと世代前の事件をレオニダスの場面に移した形になっている。",
+    "claimIds": [
+      "300-this-is-sparta-w",
+      "300-this-is-sparta-f1",
+      "300-this-is-sparta-e"
+    ]
+  },
+  "originNoun": "歴史書",
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "leonidas",
+      "label": "井戸に投げ込まれた使者",
+      "inWork": {
+        "text": "土と水なら下にたっぷりあると言い、使者を井戸に蹴り落とす。",
+        "claimIds": ["300-this-is-sparta-w"]
+      },
+      "inMyth": {
+        "text": "ヘロドトスによれば、スパルタ人はダレイオスの使者を井戸に投げ込み、そこから土と水を取って王のもとへ運べと言った。",
+        "claimIds": ["300-this-is-sparta-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ヘロドトスによれば、クセルクセスはこの前例があったため、アテナイとスパルタには使者を送らなかった。つまり、レオニダスとクセルクセスの戦いの前に、映画のような使者の訪問はなかったことになる。",
+      "claimIds": ["300-this-is-sparta-w", "300-this-is-sparta-f1"]
+    },
+    {
+      "text": "原典には続きがある。使者を殺したスパルタは、伝令の祖タルテュビオスの怒りを受けたとされる。映画では王の強さを示す場面だが、古代の語り手にとっては、報いを招く行いでもあった。",
+      "claimIds": ["300-this-is-sparta-w", "300-this-is-sparta-f2"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "使者の最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "井戸に落とされる",
+        "claimIds": ["300-this-is-sparta-w"]
+      },
+      "inMyth": {
+        "text": "井戸に投げ込まれる",
+        "claimIds": ["300-this-is-sparta-f1"]
+      }
+    },
+    {
+      "label": "使者を送った王",
+      "verdict": "different",
+      "inWork": {
+        "text": "クセルクセス",
+        "claimIds": ["300-this-is-sparta-w"]
+      },
+      "inMyth": {
+        "text": "父のダレイオス",
+        "claimIds": ["300-this-is-sparta-f1"]
+      }
+    },
+    {
+      "label": "土と水の皮肉",
+      "verdict": "common",
+      "inWork": {
+        "text": "下にたっぷりあると言う",
+        "claimIds": ["300-this-is-sparta-w"]
+      },
+      "inMyth": {
+        "text": "井戸から取って運べと言う",
+        "claimIds": ["300-this-is-sparta-f1"]
+      }
+    },
+    {
+      "label": "「これがスパルタだ」の叫び",
+      "verdict": "original",
+      "inWork": {
+        "text": "蹴り落とす直前に叫ぶ",
+        "claimIds": ["300-this-is-sparta-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "300-this-is-sparta-w",
+      "text": "クセルクセスへの服従のしるしに土と水を求める使者に、レオニダスは剣を向け、土と水なら下にたっぷりあると井戸を示す。正気の沙汰ではないと言われると、「これがスパルタだ」と叫んで使者を井戸に蹴り落とす。",
+      "classification": "creative",
+      "sourceIds": ["work-300", "wikiquote-en-300"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「300 (film)」：レオニダスとペルシアの使者の会話",
+      "note": "Wikiquote 英語版の記述で確認。作品本編での照合は未実施。セリフは要旨で示す。"
+    },
+    {
+      "id": "300-this-is-sparta-f1",
+      "text": "かつてダレイオスが土と水を求めて使者を送ったとき、アテナイ人は使者を処刑の穴に、スパルタ人は井戸に投げ込み、そこから土と水を取って王に運べと言った。このためクセルクセスは両国には使者を送らなかった。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』7.133"
+    },
+    {
+      "id": "300-this-is-sparta-f2",
+      "text": "使者を殺したスパルタ人には、アガメムノンの伝令タルテュビオスの怒りが下った。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』7.134"
+    },
+    {
+      "id": "300-this-is-sparta-e",
+      "text": "映画のセリフは、ダレイオスの使者の逸話を、レオニダスとクセルクセスの対決の始まりに移したものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-300", "wikiquote-en-300", "herodotus-histories"],
+  "articleIds": []
+}

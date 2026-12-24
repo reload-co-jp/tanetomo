@@ -1,0 +1,140 @@
+{
+  "id": "frankenstein-1931-awakening",
+  "slug": "frankenstein-1931-awakening",
+  "kind": "event",
+  "name": "嵐の夜の怪物の目覚め",
+  "alternativeNames": ["It's alive!", "生命創造の実験"],
+  "workId": "frankenstein-1931",
+  "workLocation": "前半、山奥の塔の実験室",
+  "seoTitle": "映画『フランケンシュタイン』雷で目覚める怪物の元ネタは？原作にない電撃装置",
+  "seoDescription": "1931年の映画『フランケンシュタイン』で怪物が雷の力で目覚める場面の元ネタを解説。ろうそくの消えかけた静かな部屋で目を開ける、原作の場面と比べます。",
+  "hook": {
+    "text": "雷鳴、火花、「生きている！」の叫び。怪物誕生といえばこの光景だが、原作の小説には、雷の装置も歓喜の叫びも出てこない。",
+    "claimIds": [
+      "frankenstein-1931-awakening-w",
+      "frankenstein-1931-awakening-f1"
+    ]
+  },
+  "description": {
+    "text": "若い科学者ヘンリーが、つなぎ合わせた死体に、嵐の雷の力で高圧電流を浴びせて命を与える出来事。動き出した手を見て、ヘンリーは「生きている」と叫んで狂喜する。",
+    "claimIds": ["frankenstein-1931-awakening-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "シェリーの原作で、ヴィクターが生命の火花を与えて怪物を目覚めさせる場面がもと。映画は、具体的に書かれていなかった方法を、雷と電気の派手な実験に変えた。",
+    "claimIds": [
+      "frankenstein-1931-awakening-w",
+      "frankenstein-1931-awakening-f1",
+      "frankenstein-1931-awakening-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "frankensteins-creature",
+      "label": "怪物の目覚め",
+      "inWork": {
+        "text": "嵐の雷光で高圧電流を浴び、命を得る。",
+        "claimIds": ["frankenstein-1931-awakening-w"]
+      },
+      "inMyth": {
+        "text": "原作では、11月のわびしい夜、雨が窓を打ち、ろうそくが燃え尽きかけた午前1時に、怪物がにごった黄色い目を開く。",
+        "claimIds": ["frankenstein-1931-awakening-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のヴィクターは、怪物の目が開いた瞬間、喜ぶどころか嫌悪に襲われて部屋から逃げ出す。映画のヘンリーは正反対で、友人たちの前で成功に酔いしれる。",
+      "claimIds": [
+        "frankenstein-1931-awakening-w",
+        "frankenstein-1931-awakening-f1",
+        "frankenstein-1931-awakening-e"
+      ]
+    },
+    {
+      "text": "原作の実験はたった一人の秘密だが、映画では恩師や婚約者が見守る。隠された罪だった誕生が、目撃者のいる見世物になった。",
+      "claimIds": [
+        "frankenstein-1931-awakening-w",
+        "frankenstein-1931-awakening-f1",
+        "frankenstein-1931-awakening-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "天気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "雷鳴とどろく嵐",
+        "claimIds": ["frankenstein-1931-awakening-w"]
+      },
+      "inMyth": {
+        "text": "窓を打つ寂しい雨",
+        "claimIds": ["frankenstein-1931-awakening-f1"]
+      }
+    },
+    {
+      "label": "使う力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "雷光による高圧電流",
+        "claimIds": ["frankenstein-1931-awakening-w"]
+      },
+      "inMyth": {
+        "text": "「生命の火花」とだけ記される",
+        "claimIds": ["frankenstein-1931-awakening-f1"]
+      }
+    },
+    {
+      "label": "作り手の反応",
+      "verdict": "different",
+      "inWork": {
+        "text": "狂喜する",
+        "claimIds": ["frankenstein-1931-awakening-w"]
+      },
+      "inMyth": {
+        "text": "嫌悪して逃げ出す",
+        "claimIds": ["frankenstein-1931-awakening-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "frankenstein-1931-awakening-w",
+      "text": "エリザベス、ヴィクター、ウォルドマン教授が立ち会う中、ヘンリーは嵐の雷光を利用した高圧電流で死体に命を与える。動き出したのを見て「生きている」と何度も叫び、狂喜する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-frankenstein-1931",
+        "wikipedia-ja-frankenstein-1931",
+        "wikiquote-en-frankenstein-1931"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「フランケンシュタイン (1931年の映画)」：ストーリー、Wikiquote「Frankenstein (1931 film)」：Henry",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "frankenstein-1931-awakening-f1",
+      "text": "11月のわびしい夜の午前1時、ろうそくが燃え尽きかけたころ、ヴィクターは生命の火花を与えようとし、怪物のにごった黄色い目が開くのを見る。恐怖と嫌悪に満たされ、部屋から飛び出す。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』第5章"
+    },
+    {
+      "id": "frankenstein-1931-awakening-e",
+      "text": "雷と電気による誕生の光景は、映画が原作のあいまいな記述を視覚化したものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-frankenstein-1931",
+    "wikipedia-ja-frankenstein-1931",
+    "wikiquote-en-frankenstein-1931",
+    "shelley-frankenstein"
+  ],
+  "articleIds": []
+}

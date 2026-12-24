@@ -1,0 +1,133 @@
+{
+  "id": "yokoyama-sangokushi-ma-su",
+  "slug": "yokoyama-sangokushi-ma-su",
+  "kind": "event",
+  "name": "泣いて馬謖を斬る",
+  "alternativeNames": ["泣いて馬謖を斬る", "街亭の戦い"],
+  "workId": "yokoyama-sangokushi",
+  "workLocation": "孔明の北伐、街亭の敗戦の後",
+  "spoiler": "物語後半の展開",
+  "seoTitle": "横山光輝『三国志』泣いて馬謖を斬るの元ネタは？孔明が泣いた本当の理由",
+  "seoDescription": "横山光輝『三国志』の「泣いて馬謖を斬る」の元ネタを解説。『三国志演義』で孔明が「馬謖のために泣いたのではない」と語る、涙の意外な理由を紹介します。",
+  "hook": {
+    "text": "かわいい弟子を斬る、師の涙。だが『三国志演義』の孔明は、はっきりこう言う。馬謖のために泣いたのではない、と。",
+    "claimIds": ["yokoyama-sangokushi-ma-su-w", "yokoyama-sangokushi-ma-su-f1"]
+  },
+  "description": {
+    "text": "街亭の守りを任された馬謖が、副将の王平の忠告を聞かず山の上に陣を敷いて大敗し、孔明が軍の決まりを守るため、弟子同然の馬謖を処刑する出来事。",
+    "claimIds": ["yokoyama-sangokushi-ma-su-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『三国志演義』第96回の場面をもとにしている。山上の布陣、王平の忠告、軍法による処刑という筋は演義のとおりである。",
+    "claimIds": [
+      "yokoyama-sangokushi-ma-su-w",
+      "yokoyama-sangokushi-ma-su-f1",
+      "yokoyama-sangokushi-ma-su-e"
+    ]
+  },
+  "originNoun": "歴史小説",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "zhuge-liang",
+      "label": "馬謖の処刑",
+      "inWork": {
+        "text": "街亭で大敗した馬謖を、責任を取らせて処刑する。",
+        "claimIds": ["yokoyama-sangokushi-ma-su-w"]
+      },
+      "inMyth": {
+        "text": "演義では、孔明が涙を流しながら馬謖を斬らせ、届けられた首を見て大声で泣く。",
+        "claimIds": ["yokoyama-sangokushi-ma-su-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "演義で泣く理由を問われた孔明は、劉備が死の間際に「馬謖は言葉が実力以上で、大きな仕事を任せてはならない」と言い残したのを思い出したと答える。涙は、忠告を忘れた自分への悔いだった。",
+      "claimIds": ["yokoyama-sangokushi-ma-su-f1"]
+    },
+    {
+      "text": "この故事は、規律のためには情を捨てて処罰するという意味のことわざになった。演義まで読むと、任せた側の失敗という、もう一つの苦みが見えてくる。",
+      "claimIds": [
+        "yokoyama-sangokushi-ma-su-w",
+        "yokoyama-sangokushi-ma-su-f1",
+        "yokoyama-sangokushi-ma-su-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "敗戦の原因",
+      "verdict": "common",
+      "inWork": {
+        "text": "王平の忠告を聞かず山上に布陣",
+        "claimIds": ["yokoyama-sangokushi-ma-su-w"]
+      },
+      "inMyth": {
+        "text": "王平の忠告を聞かず敗れる",
+        "claimIds": ["yokoyama-sangokushi-ma-su-f1"]
+      }
+    },
+    {
+      "label": "処刑の理由",
+      "verdict": "common",
+      "inWork": {
+        "text": "敗戦の責任をとる",
+        "claimIds": ["yokoyama-sangokushi-ma-su-w"]
+      },
+      "inMyth": {
+        "text": "軍の決まりを正すため",
+        "claimIds": ["yokoyama-sangokushi-ma-su-f1"]
+      }
+    },
+    {
+      "label": "孔明と馬謖",
+      "verdict": "common",
+      "inWork": {
+        "text": "孔明を師父と仰ぐ",
+        "claimIds": ["yokoyama-sangokushi-ma-su-w"]
+      },
+      "inMyth": {
+        "text": "父と子、兄弟のような仲",
+        "claimIds": ["yokoyama-sangokushi-ma-su-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-ma-su-w",
+      "text": "孔明を師父と仰ぐ馬謖は、街亭の戦いの大将を務めたが、功を焦って失態を犯し、蜀軍は総撤退となった。副将の王平は山頂への布陣をいさめていた。馬謖は責任をとる形で処刑され、「泣いて馬謖を斬る」の語源となった。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：馬謖・王平の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-ma-su-f1",
+      "text": "孔明は王平の言葉を聞かなかった馬謖を責め、軍法を明らかにするため、涙を流して斬らせる。首を見て大泣きした理由を蔣琬に問われると、馬謖のためではなく、「馬謖は言葉が実を越えている、大きく用いるな」という先帝の言葉を思い、自分の不明を恨んで泣くのだと答える。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第96回"
+    },
+    {
+      "id": "yokoyama-sangokushi-ma-su-e",
+      "text": "演義の孔明の涙は、弟子への情と、人を見誤った自責の両方として読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "sanguo-yanyi"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,129 @@
+{
+  "id": "wizard-of-oz-1939-melting",
+  "slug": "wizard-of-oz-1939-melting",
+  "kind": "event",
+  "name": "水で溶ける西の魔女",
+  "alternativeNames": ["I'm melting!"],
+  "workId": "wizard-of-oz-1939",
+  "workLocation": "終盤、魔女の城",
+  "spoiler": "終盤の展開",
+  "seoTitle": "『オズの魔法使』西の魔女が水で溶ける場面の元ネタは？原作のドロシーの怒り",
+  "seoDescription": "1939年の映画『オズの魔法使』で西の悪い魔女が水で溶ける場面の元ネタを解説。原作のドロシーは、盗まれた靴に怒って自分から水を浴びせます。",
+  "hook": {
+    "text": "魔女はなぜ、水なんかで溶けるのか。そしてドロシーは、わざと水をかけたのか。答えは、映画と原作で違う。",
+    "claimIds": ["wizard-of-oz-1939-melting-w", "wizard-of-oz-1939-melting-f1"]
+  },
+  "description": {
+    "text": "追いつめられたドロシーが、燃えるかかしの火を消そうとしてバケツの水をかけ、そばにいた西の悪い魔女まで水を浴びて溶けてしまう事件。",
+    "claimIds": ["wizard-of-oz-1939-melting-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ボームの原作で、ドロシーの水を浴びた魔女が溶ける場面がもと。映画は、怒って水をかけた原作のドロシーを、友達を助けようとしたドロシーに変えた。",
+    "claimIds": [
+      "wizard-of-oz-1939-melting-w",
+      "wizard-of-oz-1939-melting-f1",
+      "wizard-of-oz-1939-melting-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "wicked-witch-of-the-west",
+      "label": "水で溶ける魔女",
+      "inWork": {
+        "text": "かかしの火を消す水がかかり、溶けて消える。",
+        "claimIds": ["wizard-of-oz-1939-melting-w"]
+      },
+      "inMyth": {
+        "text": "原作では、片方の銀の靴を奪われたドロシーが怒って水を浴びせ、魔女は「褐色の砂糖」のように溶ける。",
+        "claimIds": ["wizard-of-oz-1939-melting-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の魔女は、ドロシーが風呂に入るときには決して近づかず、水に触れない。読者には前もって手がかりが出ているが、ドロシー自身は溶けるのを見て驚き、おびえる。",
+      "claimIds": ["wizard-of-oz-1939-melting-f1"]
+    },
+    {
+      "text": "原作のドロシーは、溶けた魔女の跡にもう一杯の水をかけて掃き出し、靴をふいてはき直す。映画では、魔女の家来たちが喜び、ほうきを渡す。",
+      "claimIds": [
+        "wizard-of-oz-1939-melting-w",
+        "wizard-of-oz-1939-melting-f1",
+        "wizard-of-oz-1939-melting-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "魔女の弱点",
+      "verdict": "common",
+      "inWork": {
+        "text": "水",
+        "claimIds": ["wizard-of-oz-1939-melting-w"]
+      },
+      "inMyth": {
+        "text": "水",
+        "claimIds": ["wizard-of-oz-1939-melting-f1"]
+      }
+    },
+    {
+      "label": "水をかけた理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "かかしの火を消すため",
+        "claimIds": ["wizard-of-oz-1939-melting-w"]
+      },
+      "inMyth": {
+        "text": "靴を奪われた怒り",
+        "claimIds": ["wizard-of-oz-1939-melting-f1"]
+      }
+    },
+    {
+      "label": "魔女の最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "溶けて消える",
+        "claimIds": ["wizard-of-oz-1939-melting-w"]
+      },
+      "inMyth": {
+        "text": "溶けて形がなくなる",
+        "claimIds": ["wizard-of-oz-1939-melting-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "wizard-of-oz-1939-melting-w",
+      "text": "魔女がかかしの腕に火をつけると、ドロシーはバケツの水をかけて火を消そうとし、思いがけず魔女にも水がかかる。魔女は溶けて消え、家来のウィンキーたちは喜んでドロシーにほうきを渡す。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939", "wikipedia-en-wizard-of-oz"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「The Wizard of Oz」：Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "wizard-of-oz-1939-melting-f1",
+      "text": "魔女は水をひどく恐れ、ドロシーが風呂に入るときには近づかない。銀の靴の片方を奪われて怒ったドロシーがバケツの水を浴びせると、魔女は褐色の砂糖のように溶ける。ドロシーは溶けたものをもう一杯の水で流して戸口から掃き出し、靴を取り戻す。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第12章"
+    },
+    {
+      "id": "wizard-of-oz-1939-melting-e",
+      "text": "映画は偶然の出来事にすることで、ドロシーの優しさを際立たせたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-wizard-of-oz-1939",
+    "wikipedia-en-wizard-of-oz",
+    "baum-wonderful-wizard-of-oz"
+  ],
+  "articleIds": []
+}

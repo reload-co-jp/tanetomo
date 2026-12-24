@@ -1,0 +1,140 @@
+{
+  "id": "disney-hunchback-festival",
+  "slug": "disney-hunchback-festival",
+  "kind": "event",
+  "name": "道化の祭りとさらし者",
+  "alternativeNames": ["道化の祭り", "愚者の祭り"],
+  "workId": "disney-hunchback",
+  "workLocation": "序盤、ノートルダム大聖堂前の広場",
+  "seoTitle": "『ノートルダムの鐘』道化の祭りの元ネタは？原作のさらし台と一杯の水",
+  "seoDescription": "ディズニー映画『ノートルダムの鐘』でカジモドが祭りで辱められる場面の元ネタを解説。ユゴーの原作にある「らんちき法王」選びと、さらし台の水の場面を比べます。",
+  "hook": {
+    "text": "王に選ばれた数分後に、笑いものにされる。映画では一続きのこの場面は、原作では別々の日に起きた、二つの出来事だった。",
+    "claimIds": ["disney-hunchback-festival-w", "disney-hunchback-festival-f1"]
+  },
+  "description": {
+    "text": "初めて大聖堂の外へ出たカジモドが、道化の祭りで人々にもてはやされる。しかし兵士のあおりで一転して辱めを受け、エスメラルダに助けられる。",
+    "claimIds": ["disney-hunchback-festival-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ユゴーの原作にある、カジモドが祭りの「法王」に選ばれる場面と、広場のさらし台で鞭打たれる場面を、一つの出来事にまとめたものと読める。",
+    "claimIds": [
+      "disney-hunchback-festival-w",
+      "disney-hunchback-festival-f1",
+      "disney-hunchback-festival-f2",
+      "disney-hunchback-festival-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "quasimodo",
+      "label": "らんちき法王とさらし台",
+      "inWork": {
+        "text": "祭りでもてはやされた後に辱められ、助けられる。",
+        "claimIds": ["disney-hunchback-festival-w"]
+      },
+      "inMyth": {
+        "text": "原作では、いちばん奇怪な顔として祭りの法王に選ばれる。別の日にさらし台で鞭打たれ、エスメラルダが水を飲ませる。",
+        "claimIds": [
+          "disney-hunchback-festival-f1",
+          "disney-hunchback-festival-f2"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作でカジモドがさらし台に立つのは、エスメラルダをさらおうとした罪のためである。自分を襲った相手に水を与える彼女の優しさに、カジモドは初めて涙を流す。",
+      "claimIds": ["disney-hunchback-festival-f2"]
+    },
+    {
+      "text": "映画は彼を、外の世界にあこがれる心優しい若者として描く。誘拐の罪が消えたことで、群衆の残酷さとエスメラルダの勇気が、はっきりした対比になった。",
+      "claimIds": [
+        "disney-hunchback-festival-w",
+        "disney-hunchback-festival-f2",
+        "disney-hunchback-festival-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "祭りでの扱い",
+      "verdict": "common",
+      "inWork": {
+        "text": "姿をもてはやされる",
+        "claimIds": ["disney-hunchback-festival-w"]
+      },
+      "inMyth": {
+        "text": "奇怪な顔で法王に選ばれる",
+        "claimIds": ["disney-hunchback-festival-f1"]
+      }
+    },
+    {
+      "label": "辱めを受ける理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "兵士にあおられた群衆",
+        "claimIds": ["disney-hunchback-festival-w"]
+      },
+      "inMyth": {
+        "text": "誘拐未遂の刑罰",
+        "claimIds": ["disney-hunchback-festival-f2"]
+      }
+    },
+    {
+      "label": "助ける人",
+      "verdict": "common",
+      "inWork": {
+        "text": "エスメラルダ",
+        "claimIds": ["disney-hunchback-festival-w"]
+      },
+      "inMyth": {
+        "text": "エスメラルダ",
+        "claimIds": ["disney-hunchback-festival-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-hunchback-festival-w",
+      "text": "石像たちに背中を押されて道化の祭りに出かけたカジモドは、初めは姿をもてはやされるが、フロローの衛兵にあおられた群衆に辱められ、エスメラルダに助けられる。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-hunchback", "wikipedia-en-disney-hunchback"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「The Hunchback of Notre Dame (1996 film)」：Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-hunchback-festival-f1",
+      "text": "カジモドは、いちばん奇怪な顔を競う催しで「らんちき法王」に選ばれる。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1編 第5章"
+    },
+    {
+      "id": "disney-hunchback-festival-f2",
+      "text": "エスメラルダの誘拐未遂で捕らえられたカジモドは、さらし台で鞭打たれる。水を求める彼にエスメラルダが水筒の水を飲ませると、カジモドは涙を流す。",
+      "classification": "fact",
+      "sourceIds": ["hugo-notre-dame-de-paris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2編 第4章、第6編 第4章"
+    },
+    {
+      "id": "disney-hunchback-festival-e",
+      "text": "映画は原作の二つの場面を一つにまとめ、カジモドの罪を取り除いたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-hunchback",
+    "wikipedia-en-disney-hunchback",
+    "hugo-notre-dame-de-paris"
+  ],
+  "articleIds": []
+}

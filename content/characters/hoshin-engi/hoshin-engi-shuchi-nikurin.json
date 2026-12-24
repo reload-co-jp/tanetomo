@@ -1,0 +1,132 @@
+{
+  "id": "hoshin-engi-shuchi-nikurin",
+  "slug": "hoshin-engi-shuchi-nikurin",
+  "kind": "event",
+  "name": "妲己の酒池肉林",
+  "alternativeNames": ["酒池肉林"],
+  "workId": "hoshin-engi",
+  "workLocation": "殷の都・朝歌",
+  "seoTitle": "藤崎竜『封神演義』酒池肉林の元ネタは？『史記』が記す紂王の宴",
+  "seoDescription": "藤崎竜の漫画『封神演義』で妲己が開く「酒池肉林」の元ネタを解説。酒の池と肉の林で遊んだと『史記』が伝える紂王の宴と、いさめた諸侯の最期を比べます。",
+  "hook": {
+    "text": "今も四字熟語として使われる「酒池肉林」。言い出したのは誰なのか。漫画では妲己、歴史書では紂王である。",
+    "claimIds": [
+      "hoshin-engi-shuchi-nikurin-w",
+      "hoshin-engi-shuchi-nikurin-f1"
+    ]
+  },
+  "description": {
+    "text": "妲己が思いついた、ぜいたくの限りを尽くす宴。これをいさめた四大諸侯の姜桓楚と鄂崇禹は、殺されてしまう。",
+    "claimIds": ["hoshin-engi-shuchi-nikurin-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『史記』殷本紀が伝える紂王の宴がもと。原典で宴を開くのは紂王だが、漫画では妲己の発案とされ、国を傾ける悪女の役割がいっそう強められている。",
+    "claimIds": [
+      "hoshin-engi-shuchi-nikurin-w",
+      "hoshin-engi-shuchi-nikurin-f1",
+      "hoshin-engi-shuchi-nikurin-e"
+    ]
+  },
+  "originNoun": "歴史書",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "daji",
+      "label": "紂王の酒池肉林",
+      "inWork": {
+        "text": "妲己が発案し、いさめた諸侯が殺される。",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-w"]
+      },
+      "inMyth": {
+        "text": "『史記』によれば、妲己を愛した紂王は、酒を池に、肉を林に見立て、夜通しの宴を開いた。",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』では、紂王を強くいさめた鄂侯が殺され、干し肉にされたと記される。漫画で宴をいさめた諸侯が殺される展開は、この暴政の記録と重なる。",
+      "claimIds": [
+        "hoshin-engi-shuchi-nikurin-w",
+        "hoshin-engi-shuchi-nikurin-f1",
+        "hoshin-engi-shuchi-nikurin-e"
+      ]
+    },
+    {
+      "text": "「酒池肉林」という言葉には、みだらな響きがつきまとう。しかし元の文の「肉」は、林のようにつるされた食べ物の肉である。",
+      "claimIds": [
+        "hoshin-engi-shuchi-nikurin-w",
+        "hoshin-engi-shuchi-nikurin-f1",
+        "hoshin-engi-shuchi-nikurin-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "宴を開く人",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "発案は妲己",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-w"]
+      },
+      "inMyth": {
+        "text": "紂王",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-f1"]
+      }
+    },
+    {
+      "label": "いさめた諸侯",
+      "verdict": "common",
+      "inWork": {
+        "text": "姜桓楚と鄂崇禹が殺される",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-w"]
+      },
+      "inMyth": {
+        "text": "鄂侯が殺される",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-f1"]
+      }
+    },
+    {
+      "label": "妲己の立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "王のそばにいる",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-w"]
+      },
+      "inMyth": {
+        "text": "紂王がその言葉に従う",
+        "claimIds": ["hoshin-engi-shuchi-nikurin-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hoshin-engi-shuchi-nikurin-w",
+      "text": "酒池肉林は妲己が発案した宴で、これをいさめた四大諸侯の姜桓楚と鄂崇禹が殺害される。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi", "wikipedia-ja-hoshin-engi-manga"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「封神演義 (漫画)」：姜桓楚・鄂崇禹・周保の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hoshin-engi-shuchi-nikurin-f1",
+      "text": "紂王は妲己を愛してその言葉に従い、「酒を以て池と為し、肉を県けて林と為し」、長夜の宴を開いた。九侯の娘を殺して九侯を塩漬けにし、強くいさめた鄂侯を干し肉にした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻3 殷本紀"
+    },
+    {
+      "id": "hoshin-engi-shuchi-nikurin-e",
+      "text": "発案者を妲己にすることで、悪女としての役割を強めたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-hoshin-engi", "wikipedia-ja-hoshin-engi-manga", "shiji"],
+  "articleIds": []
+}

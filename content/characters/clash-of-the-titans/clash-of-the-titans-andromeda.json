@@ -1,0 +1,151 @@
+{
+  "id": "clash-of-the-titans-andromeda",
+  "slug": "clash-of-the-titans-andromeda",
+  "kind": "event",
+  "name": "アンドロメダの生贄とクラーケン",
+  "alternativeNames": ["クラーケンの襲来"],
+  "workId": "clash-of-the-titans",
+  "workLocation": "終盤のアルゴス",
+  "spoiler": "終盤の展開",
+  "seoTitle": "『タイタンの戦い』クラーケンの元ネタは？アンドロメダを襲う海の怪物",
+  "seoDescription": "映画『タイタンの戦い』でアンドロメダがクラーケンの生贄にされる事件の元ネタを解説。ギリシャ神話の海の怪物ケートスや、王妃カシオペイアの自慢話と比べます。",
+  "hook": {
+    "text": "ギリシャ神話に、クラーケンはいない。それでも、生贄の王女と海の怪物、英雄の登場という筋は、古代の神話そのものである。",
+    "claimIds": [
+      "clash-of-the-titans-andromeda-w",
+      "clash-of-the-titans-andromeda-f1"
+    ]
+  },
+  "description": {
+    "text": "王妃カシオペアが娘アンドロメダの美しさを女神と比べて自慢したため、冥界の王ハデスが、王女を差し出さなければ海の怪物クラーケンに都を滅ぼさせると迫る事件。ペルセウスが怪物を石に変えて救う。",
+    "claimIds": ["clash-of-the-titans-andromeda-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ペルセウスが海の怪物からアンドロメダを救う神話がもと。母の自慢が災いを招く流れは原典と同じだが、怪物の名、怒る神、倒し方が変えられている。",
+    "claimIds": [
+      "clash-of-the-titans-andromeda-w",
+      "clash-of-the-titans-andromeda-f1",
+      "clash-of-the-titans-andromeda-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "andromeda",
+      "label": "海の怪物への生贄",
+      "inWork": {
+        "text": "クラーケンに捧げられ、ペルセウスに救われる。",
+        "claimIds": ["clash-of-the-titans-andromeda-w"]
+      },
+      "inMyth": {
+        "text": "『ビブリオテーケー』では、岩に縛られて海の怪物の餌食にされるところを、ペルセウスに救われる。",
+        "claimIds": ["clash-of-the-titans-andromeda-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典で比べる相手は海のニンフのネレイデスで、怒って怪物を送るのは海神ポセイドンである。映画は冥界の王ハデスを脅し役にして、神々と人間の対立という物語に作りかえた。",
+      "claimIds": [
+        "clash-of-the-titans-andromeda-w",
+        "clash-of-the-titans-andromeda-f1",
+        "clash-of-the-titans-andromeda-e"
+      ]
+    },
+    {
+      "text": "原典のペルセウスは、救ったら妻にするという約束を王と交わしてから戦う。映画のペルセウスは、王としてとどまってほしいという王女の願いを断る。",
+      "claimIds": [
+        "clash-of-the-titans-andromeda-w",
+        "clash-of-the-titans-andromeda-f1",
+        "clash-of-the-titans-andromeda-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "災いのきっかけ",
+      "verdict": "common",
+      "inWork": {
+        "text": "王妃が娘の美しさを自慢",
+        "claimIds": ["clash-of-the-titans-andromeda-w"]
+      },
+      "inMyth": {
+        "text": "王妃が自分の美しさを自慢",
+        "claimIds": ["clash-of-the-titans-andromeda-f1"]
+      }
+    },
+    {
+      "label": "怪物を送る神",
+      "verdict": "different",
+      "inWork": {
+        "text": "ハデス",
+        "claimIds": ["clash-of-the-titans-andromeda-w"]
+      },
+      "inMyth": {
+        "text": "ポセイドン",
+        "claimIds": ["clash-of-the-titans-andromeda-f1"]
+      }
+    },
+    {
+      "label": "怪物の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "クラーケン",
+        "claimIds": ["clash-of-the-titans-andromeda-w"]
+      },
+      "inMyth": {
+        "text": "名のない海の怪物",
+        "claimIds": ["clash-of-the-titans-andromeda-f1"]
+      }
+    },
+    {
+      "label": "救出のあと",
+      "verdict": "different",
+      "inWork": {
+        "text": "王女のもとを去る",
+        "claimIds": ["clash-of-the-titans-andromeda-w"]
+      },
+      "inMyth": {
+        "text": "王女を妻にする約束をする",
+        "claimIds": ["clash-of-the-titans-andromeda-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "clash-of-the-titans-andromeda-w",
+      "text": "王妃カシオペアが娘アンドロメダをアフロディテより美しいと誇ると、ハデスは10日後の日食の日にクラーケンを放つと宣言し、王女を生贄に求める。ペルセウスはメデューサの首でクラーケンを石に変えて王女を救い、アルゴスに王としてとどまる願いは断る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-clash-of-the-titans",
+        "wikipedia-ja-clash-of-the-titans-2010"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「タイタンの戦い (2010年の映画)」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "clash-of-the-titans-andromeda-f1",
+      "text": "エチオピア王ケペウスの妃カシオペイアがネレイデスより美しいと誇ったため、ポセイドンは高潮と海の怪物を送った。生贄として岩に縛られたアンドロメダを見たペルセウスは、妻にもらう約束で怪物を倒し、救い出した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.3"
+    },
+    {
+      "id": "clash-of-the-titans-andromeda-e",
+      "text": "映画は神話の救出劇を、神々への人間の反抗という物語に合わせて組みかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-clash-of-the-titans",
+    "wikipedia-ja-clash-of-the-titans-2010",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

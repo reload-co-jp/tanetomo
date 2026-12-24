@@ -1,0 +1,132 @@
+{
+  "id": "paripi-koumei-stone-sentinel",
+  "slug": "paripi-koumei-stone-sentinel",
+  "kind": "event",
+  "name": "ライブハウスの石兵八陣",
+  "alternativeNames": ["石兵八陣", "八陣図"],
+  "workId": "paripi-koumei",
+  "workLocation": "渋谷のイベント「L.R.N.」",
+  "seoTitle": "『パリピ孔明』石兵八陣の元ネタは？陸遜が迷い込んだ石の迷路",
+  "seoDescription": "『パリピ孔明』のイベントで孔明が使う「石兵八陣」の元ネタを解説。『三国志演義』で呉の陸遜を迷わせた魚腹浦の石の陣と、現代版の集客の策を比べます。",
+  "hook": {
+    "text": "人気歌手の引き立て役にされた新人を、どう勝たせるか。孔明が渋谷に持ちこんだのは、かつて敵の大将を迷わせた、石だけの陣だった。",
+    "claimIds": [
+      "paripi-koumei-stone-sentinel-w",
+      "paripi-koumei-stone-sentinel-f1"
+    ]
+  },
+  "description": {
+    "text": "人気歌手ミア西表の当て馬として、同じ時間帯に出演させられた英子。その不利を覆すため、孔明が会場で使う集客の策。現代版の「石兵八陣」と呼ばれる。",
+    "claimIds": ["paripi-koumei-stone-sentinel-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『三国志演義』第84回で、呉の陸遜を迷わせた石の陣がもと。敵を閉じ込めて退却させるための仕掛けを、客を集める策に変えている。",
+    "claimIds": [
+      "paripi-koumei-stone-sentinel-w",
+      "paripi-koumei-stone-sentinel-f1",
+      "paripi-koumei-stone-sentinel-e"
+    ]
+  },
+  "originNoun": "歴史小説",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "zhuge-liang",
+      "label": "石兵八陣（八陣図）",
+      "inWork": {
+        "text": "イベントの客を集めるための策として使う。",
+        "claimIds": ["paripi-koumei-stone-sentinel-w"]
+      },
+      "inMyth": {
+        "text": "演義では、魚腹浦に石を積んだ陣に踏み込んだ陸遜が、突然の嵐の中で出口を失う。",
+        "claimIds": ["paripi-koumei-stone-sentinel-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "演義で陸遜を助け出すのは、孔明のしゅうとの黄承彦である。誰も出すなと頼まれていたのに、見かねて生きて出られる門から案内した。",
+      "claimIds": ["paripi-koumei-stone-sentinel-f1"]
+    },
+    {
+      "text": "原典の石の陣は、兵を一人も置かずに十万の精兵に匹敵するといわれる。人手も金もない小さな出演者を勝たせる策として、この故事が選ばれたのはよく似合っている。",
+      "claimIds": [
+        "paripi-koumei-stone-sentinel-w",
+        "paripi-koumei-stone-sentinel-f1",
+        "paripi-koumei-stone-sentinel-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "仕掛ける人",
+      "verdict": "common",
+      "inWork": {
+        "text": "諸葛孔明",
+        "claimIds": ["paripi-koumei-stone-sentinel-w"]
+      },
+      "inMyth": {
+        "text": "諸葛孔明",
+        "claimIds": ["paripi-koumei-stone-sentinel-f1"]
+      }
+    },
+    {
+      "label": "場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "渋谷のライブハウス",
+        "claimIds": ["paripi-koumei-stone-sentinel-w"]
+      },
+      "inMyth": {
+        "text": "長江のほとりの魚腹浦",
+        "claimIds": ["paripi-koumei-stone-sentinel-f1"]
+      }
+    },
+    {
+      "label": "ねらい",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "客を集める",
+        "claimIds": ["paripi-koumei-stone-sentinel-w"]
+      },
+      "inMyth": {
+        "text": "追ってくる敵将を迷わせる",
+        "claimIds": ["paripi-koumei-stone-sentinel-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "paripi-koumei-stone-sentinel-w",
+      "text": "ミア西表は、渋谷のライブハウスのイベントで英子を当て馬にしようと同じ時間帯に出演させるが、孔明の現代版「石兵八陣」の策で逆に踏み台にされる。石兵八陣は「L.R.N.」での集客のために孔明が使った策である。",
+      "classification": "creative",
+      "sourceIds": ["work-paripi-koumei", "wikipedia-ja-paripi-koumei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「パリピ孔明」：ミア西表の項、用語の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "paripi-koumei-stone-sentinel-f1",
+      "text": "魚腹浦の石の陣に入った陸遜は、突然の狂風と砂ぼこりの中で出口を失う。孔明のしゅうと黄承彦が現れ、十万の精兵に匹敵する「八陣図」だと教え、生門から外へ導く。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第84回"
+    },
+    {
+      "id": "paripi-koumei-stone-sentinel-e",
+      "text": "人を惑わせる石の陣を、ライブハウスの集客術に読みかえたものといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-paripi-koumei",
+    "wikipedia-ja-paripi-koumei",
+    "sanguo-yanyi"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,154 @@
+{
+  "id": "sherlock-bbc-reichenbach",
+  "slug": "sherlock-bbc-reichenbach",
+  "kind": "event",
+  "name": "病院の屋上での対決と転落",
+  "alternativeNames": ["ライヘンバッハ・ヒーロー", "The Reichenbach Fall"],
+  "workId": "sherlock-bbc",
+  "workLocation": "シーズン2 第3話「ライヘンバッハ・ヒーロー」",
+  "spoiler": "シーズン2の結末",
+  "seoTitle": "SHERLOCK「ライヘンバッハ・ヒーロー」の元ネタは？滝から屋上へ移った最後の事件",
+  "seoDescription": "『SHERLOCK』シーズン2最終話で、シャーロックが病院の屋上から飛び降りる展開の元ネタを解説。原作「最後の事件」のライヘンバッハの滝の対決と比べます。",
+  "hook": {
+    "text": "滝が出てこないのに、題名は「ライヘンバッハ」。スイスの滝で起きた名探偵の死は、現代のロンドンでは、病院の屋上からの転落になった。",
+    "claimIds": ["sherlock-bbc-reichenbach-w", "sherlock-bbc-reichenbach-f1"]
+  },
+  "description": {
+    "text": "モリアーティに追いつめられたシャーロックが、聖バーソロミュー病院の屋上で対決する事件。友人たちの命を守るため、シャーロックはジョンの見ている前で屋上から飛び降りる。",
+    "claimIds": ["sherlock-bbc-reichenbach-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ホームズとモリアーティがライヘンバッハの滝で対決する、原作「最後の事件」を現代に移したもの。英語の fall には「滝」と「転落」の両方の意味があり、題名がそのまま仕掛けの説明にもなっている。",
+    "claimIds": [
+      "sherlock-bbc-reichenbach-w",
+      "sherlock-bbc-reichenbach-f1",
+      "sherlock-bbc-reichenbach-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "sherlock-holmes",
+      "label": "ライヘンバッハの滝の対決",
+      "inWork": {
+        "text": "病院の屋上でモリアーティと対決し、飛び降りる。",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      },
+      "inMyth": {
+        "text": "原作では、滝の上の狭い小道で対決した二人の姿が消え、ともに滝壺に落ちたと考えられた。",
+        "claimIds": ["sherlock-bbc-reichenbach-f1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "moriarty",
+      "label": "モリアーティの最期",
+      "inWork": {
+        "text": "シャーロックの逃げ道をふさぐため、自ら命を絶つ。",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      },
+      "inMyth": {
+        "text": "ホームズとともに滝壺に落ちたとされる。",
+        "claimIds": ["sherlock-bbc-reichenbach-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のワトソンは、二人が落ちる瞬間を見ていない。宿へ呼び戻され、戻ったときには登山杖だけが残っていた。本作のジョンは、友人の転落を目の前で見せられる。残された者の衝撃は、いっそう強くなった。",
+      "claimIds": [
+        "sherlock-bbc-reichenbach-w",
+        "sherlock-bbc-reichenbach-f1",
+        "sherlock-bbc-reichenbach-e"
+      ]
+    },
+    {
+      "text": "原作のホームズは、宿敵を倒す代償として命を落としたと語られる。本作のシャーロックが守るのは友人たちの命であり、偽物の探偵という汚名まで引き受ける。",
+      "claimIds": [
+        "sherlock-bbc-reichenbach-w",
+        "sherlock-bbc-reichenbach-f1",
+        "sherlock-bbc-reichenbach-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "対決の場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ロンドンの病院の屋上",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      },
+      "inMyth": {
+        "text": "スイスのライヘンバッハの滝",
+        "claimIds": ["sherlock-bbc-reichenbach-f1"]
+      }
+    },
+    {
+      "label": "ワトソンの立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "転落を目の前で見る",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      },
+      "inMyth": {
+        "text": "戻ると二人の姿がない",
+        "claimIds": ["sherlock-bbc-reichenbach-f1"]
+      }
+    },
+    {
+      "label": "モリアーティ",
+      "verdict": "different",
+      "inWork": {
+        "text": "屋上で自ら命を絶つ",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      },
+      "inMyth": {
+        "text": "ともに滝壺に落ちたとされる",
+        "claimIds": ["sherlock-bbc-reichenbach-f1"]
+      }
+    },
+    {
+      "label": "探偵の汚名",
+      "verdict": "original",
+      "inWork": {
+        "text": "偽物だと名乗って飛び降りる",
+        "claimIds": ["sherlock-bbc-reichenbach-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-bbc-reichenbach-w",
+      "text": "モリアーティは、シャーロックが自殺しなければジョン、ハドソン夫人、レストレードを殺し屋に殺させると脅し、自ら命を絶って逃げ道をふさぐ。シャーロックは自分は偽物だったとジョンに電話で告げ、ジョンの前で聖バーソロミュー病院の屋上から飛び降りる。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-bbc", "wikipedia-en-the-reichenbach-fall"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「The Reichenbach Fall」：Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-bbc-reichenbach-f1",
+      "text": "宿に呼び戻されたワトソンが滝に戻ると、ホームズの登山杖だけが残っていた。滝の上の小道で対決したホームズとモリアーティは、ともに滝壺に落ちたと考えられた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "sherlock-bbc-reichenbach-e",
+      "text": "題名の fall は、原作の「滝」と本作の「転落」をかけた言葉と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-bbc",
+    "wikipedia-en-the-reichenbach-fall",
+    "doyle-final-problem"
+  ],
+  "articleIds": []
+}

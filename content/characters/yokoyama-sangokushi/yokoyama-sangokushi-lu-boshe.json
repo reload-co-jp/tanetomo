@@ -1,0 +1,134 @@
+{
+  "id": "yokoyama-sangokushi-lu-boshe",
+  "slug": "yokoyama-sangokushi-lu-boshe",
+  "kind": "event",
+  "name": "呂伯奢一家の殺害",
+  "alternativeNames": ["呂伯奢の一件"],
+  "workId": "yokoyama-sangokushi",
+  "workLocation": "序盤、董卓から逃げる曹操の逃避行",
+  "seoTitle": "横山光輝『三国志』呂伯奢事件の元ネタは？曹操が恩人一家を殺した理由",
+  "seoDescription": "横山光輝『三国志』で曹操が呂伯奢一家を殺す事件の元ネタを解説。『三国志演義』第4回の「天下の人に背かれるより」という言葉と比べます。",
+  "hook": {
+    "text": "かくまってくれた家の台所から、「縛って殺そう」という声が聞こえる。追われる曹操が刀を抜いたとき、縛られていたのは一頭の豚だった。",
+    "claimIds": [
+      "yokoyama-sangokushi-lu-boshe-w",
+      "yokoyama-sangokushi-lu-boshe-f1"
+    ]
+  },
+  "description": {
+    "text": "逃亡中の曹操が、かくまってくれた呂伯奢の家族を自分を殺すつもりだと勘違いして斬り、誤りと分かったあと、帰ってきた呂伯奢まで手にかける事件。",
+    "claimIds": ["yokoyama-sangokushi-lu-boshe-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『三国志演義』第4回の場面をもとにしている。勘違いで家族を、口封じで恩人本人を殺すという流れは、演義の曹操を「悪役」として印象づける場面でもある。",
+    "claimIds": [
+      "yokoyama-sangokushi-lu-boshe-w",
+      "yokoyama-sangokushi-lu-boshe-f1",
+      "yokoyama-sangokushi-lu-boshe-e"
+    ]
+  },
+  "originNoun": "歴史小説",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "cao-cao",
+      "label": "呂伯奢一家の殺害",
+      "inWork": {
+        "text": "恩人の家族を勘違いで殺し、そのあと呂伯奢も殺す。",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-w"]
+      },
+      "inMyth": {
+        "text": "演義では、豚を殺す相談を自分への襲撃と思い込んで一家を斬り、酒を買って戻った呂伯奢も殺す。",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "演義の曹操は「わしが天下の人に背こうとも、天下の人がわしに背くことは許さない」と言い放ち、同行の陳宮は言葉を失う。のちに陳宮は曹操のもとを去り、敵に回る。",
+      "claimIds": ["yokoyama-sangokushi-lu-boshe-f1"]
+    },
+    {
+      "text": "横山版の曹操は、冷酷さを持ちながら、敗れても立ち上がる魅力的な英傑としても描かれる。この事件は、目的のためなら手段を選ばない彼の一面を、早くから読者に突きつける。",
+      "claimIds": [
+        "yokoyama-sangokushi-lu-boshe-w",
+        "yokoyama-sangokushi-lu-boshe-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "きっかけ",
+      "verdict": "common",
+      "inWork": {
+        "text": "殺されると勘違いする",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-w"]
+      },
+      "inMyth": {
+        "text": "豚を殺す声を襲撃と思う",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-f1"]
+      }
+    },
+    {
+      "label": "呂伯奢本人",
+      "verdict": "common",
+      "inWork": {
+        "text": "口封じのために殺す",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-w"]
+      },
+      "inMyth": {
+        "text": "告げ口を恐れて殺す",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-f1"]
+      }
+    },
+    {
+      "label": "曹操の言い分",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分に背くことは許さない",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-w"]
+      },
+      "inMyth": {
+        "text": "天下の人に背かせない",
+        "claimIds": ["yokoyama-sangokushi-lu-boshe-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-lu-boshe-w",
+      "text": "曹操は、自身を匿ってくれた恩人の呂伯奢を「自分を殺そうとしている」と勘違いしてその家族を殺し、誤解と分かっても自分の行為を正当化する。呂伯奢も、訴えられる心配を断つために殺害し、天下の人間が自分に背くことは許さないと言い放つ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：曹操の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-boshe-f1",
+      "text": "曹操は「縛って殺す」という声を聞いて呂伯奢の家族を斬るが、台所にいたのは殺されるために縛られた豚だった。帰ってきた呂伯奢も殺し、「寧教我負天下人，休教天下人負我」と言うと、陳宮は黙り込んだ。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第4回"
+    },
+    {
+      "id": "yokoyama-sangokushi-lu-boshe-e",
+      "text": "事件は、曹操の非情さを序盤で示す役割を、演義から受け継いでいると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "sanguo-yanyi"
+  ],
+  "articleIds": []
+}

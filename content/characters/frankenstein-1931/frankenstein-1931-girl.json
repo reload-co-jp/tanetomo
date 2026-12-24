@@ -1,0 +1,133 @@
+{
+  "id": "frankenstein-1931-girl",
+  "slug": "frankenstein-1931-girl",
+  "kind": "event",
+  "name": "湖に投げこまれた少女",
+  "alternativeNames": ["少女マリアの死"],
+  "workId": "frankenstein-1931",
+  "workLocation": "後半、村外れの湖",
+  "spoiler": "後半の展開",
+  "seoTitle": "映画『フランケンシュタイン』少女と湖の場面の元ネタは？原作では少女を救う怪物",
+  "seoDescription": "1931年の映画『フランケンシュタイン』で怪物が少女マリアを湖に投げる場面の元ネタを解説。原作では反対に、川でおぼれる少女を助けた怪物が撃たれます。",
+  "hook": {
+    "text": "花で遊んでくれた少女を、怪物は湖へ投げてしまう。原作の怪物も水辺で少女に出会うが、やったことは正反対だった。",
+    "claimIds": ["frankenstein-1931-girl-w", "frankenstein-1931-girl-f1"]
+  },
+  "description": {
+    "text": "塔から逃げた怪物が、村外れで少女マリアと仲よくなるが、不意に湖へ投げこんで死なせてしまう事件。父親の訴えで村人たちが怪物狩りに立ち上がる。",
+    "claimIds": ["frankenstein-1931-girl-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作で、川に落ちた少女を怪物が助ける場面を裏返したものと読める。水辺で怪物と少女が出会い、その結果、怪物が人間から攻撃される点は共通する。",
+    "claimIds": [
+      "frankenstein-1931-girl-w",
+      "frankenstein-1931-girl-f1",
+      "frankenstein-1931-girl-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "frankensteins-creature",
+      "label": "川から救われた少女",
+      "inWork": {
+        "text": "湖に投げこみ、少女を死なせる。",
+        "claimIds": ["frankenstein-1931-girl-w"]
+      },
+      "inMyth": {
+        "text": "原作では、急流に落ちた少女を必死に助けるが、駆けつけた男に銃で撃たれる。",
+        "claimIds": ["frankenstein-1931-girl-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の怪物は、命を救った見返りが銃弾だったと嘆き、人間への憎しみを燃やす。善意が誤解されるという悲しみが、怪物を復讐へ向かわせる。",
+      "claimIds": [
+        "frankenstein-1931-girl-w",
+        "frankenstein-1931-girl-f1",
+        "frankenstein-1931-girl-e"
+      ]
+    },
+    {
+      "text": "映画の怪物は、悪意ではなく無知のために少女を死なせる。どちらの怪物も、水辺の出来事をきっかけに、人間の世界へ戻る道を失ってしまう。",
+      "claimIds": [
+        "frankenstein-1931-girl-w",
+        "frankenstein-1931-girl-f1",
+        "frankenstein-1931-girl-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "少女との出会い",
+      "verdict": "common",
+      "inWork": {
+        "text": "水辺で出会う",
+        "claimIds": ["frankenstein-1931-girl-w"]
+      },
+      "inMyth": {
+        "text": "水辺で出会う",
+        "claimIds": ["frankenstein-1931-girl-f1"]
+      }
+    },
+    {
+      "label": "怪物の行動",
+      "verdict": "different",
+      "inWork": {
+        "text": "湖に投げこむ",
+        "claimIds": ["frankenstein-1931-girl-w"]
+      },
+      "inMyth": {
+        "text": "川から助ける",
+        "claimIds": ["frankenstein-1931-girl-f1"]
+      }
+    },
+    {
+      "label": "人間の反応",
+      "verdict": "common",
+      "inWork": {
+        "text": "村人が怪物を追う",
+        "claimIds": ["frankenstein-1931-girl-w"]
+      },
+      "inMyth": {
+        "text": "男が銃で撃つ",
+        "claimIds": ["frankenstein-1931-girl-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "frankenstein-1931-girl-w",
+      "text": "塔から逃げた怪物は、村外れで出会った少女マリアと交流するが、不意に湖へ投げこんで溺死させてしまう。父の訴えを受けた市長は、村人を率いて怪物狩りに乗り出す。",
+      "classification": "creative",
+      "sourceIds": ["work-frankenstein-1931", "wikipedia-ja-frankenstein-1931"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「フランケンシュタイン (1931年の映画)」：ストーリー",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "frankenstein-1931-girl-f1",
+      "text": "怪物は、足をすべらせて急流に落ちた少女を苦労して助け、息を吹き返させようとする。そこへ現れた男が少女を奪い、近づいた怪物を銃で撃つ。怪物は、人を救った報いがこの傷かと嘆く。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』第16章"
+    },
+    {
+      "id": "frankenstein-1931-girl-e",
+      "text": "映画の場面は、原作の救助の場面を反転させたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-frankenstein-1931",
+    "wikipedia-ja-frankenstein-1931",
+    "shelley-frankenstein"
+  ],
+  "articleIds": []
+}
