@@ -458,5 +458,60 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Marie_Antoinette",
     "urlLabel": "Wikisource（英語原文）",
     "notes": "マリー・アントワネットの裁判と処刑の経緯の確認に使用。20世紀初めの事典であり、人物の評価は当時の見方にもとづく。"
+  },
+  {
+    "id": "mactutor-al-tusi",
+    "title": "Nasir al-Din al-Tusi（MacTutor）",
+    "author": "J. J. O’Connor、E. F. Robertson",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/",
+    "urlLabel": "MacTutor History of Mathematics（セント・アンドルーズ大学）",
+    "notes": "セント・アンドルーズ大学の数学史サイトの伝記。トゥースィーの生地、修学、フレグとの関係、マラーゲの天文台の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-jaadugar",
+    "title": "天幕のジャードゥーガル（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E5%B9%95%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%89%E3%82%A5%E3%83%BC%E3%82%AC%E3%83%AB",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、制作の経緯、登場人物の設定の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-toregene",
+    "title": "ドレゲネ（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AC%E3%82%B2%E3%83%8D",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "『集史』などが伝えるドレゲネの出自の異説の確認に使用。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-yomi-no-tsugai",
+    "title": "黄泉のツガイ（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E6%B3%89%E3%81%AE%E3%83%84%E3%82%AC%E3%82%A4",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、手長と足長・オシラサマなどの設定の確認に使用。原作での照合は未実施。",
+    "reliability": "general"
+  },
+  {
+    "id": "wikipedia-ja-tenaga-ashinaga",
+    "title": "手長足長（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E9%95%B7%E8%B6%B3%E9%95%B7",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "会津・鳥海山など各地の手長足長の伝説の確認に使用。各地の伝説の記述は、村上健司『妖怪事典』や地元の解説を出典としている。",
+    "reliability": "general"
   }
 ]

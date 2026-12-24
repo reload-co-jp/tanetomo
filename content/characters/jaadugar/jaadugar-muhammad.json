@@ -1,0 +1,166 @@
+{
+  "id": "jaadugar-muhammad",
+  "slug": "jaadugar-muhammad",
+  "kind": "character",
+  "name": "ムハンマド",
+  "reading": "むはんまど",
+  "alternativeNames": [],
+  "workId": "jaadugar",
+  "seoTitle": "ムハンマド（天幕のジャードゥーガル）の元ネタは？学者トゥースィー",
+  "seoDescription": "『天幕のジャードゥーガル』でシタラに学ぶ大切さを教える少年ムハンマドの元ネタは、13世紀の大学者ナスィールッディーン・トゥースィー。トゥース生まれでマラーゲの天文台を築いた史実の生涯と比べます。",
+  "hook": {
+    "text": "「勉強して賢くなれば、困ったときに何をすればいいかわかる」。奴隷の少女シタラにそう教えた坊ちゃんは、のちに歴史に名を残す。モデルとされるのは、天文台を築き、惑星の運行表を作った13世紀の大学者トゥースィーである。",
+    "claimIds": ["ja-muhammad-work", "ja-muhammad-model", "ja-tusi-maragha"]
+  },
+  "description": {
+    "text": "トゥースの学者一家の息子で、奥方ファーティマの子。聡明な少年で、幼いシタラに学ぶことの大切さを説き、自身はさらに学問を深めるためニーシャプールへ旅立つ。",
+    "claimIds": ["ja-muhammad-work"]
+  },
+  "nameOrigin": {
+    "text": "史実のトゥースィーの本名も「ムハンマド」。「トゥースィー」は、生まれた町トゥースにちなむ呼び名である。",
+    "claimIds": ["ja-tusi-life"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "13世紀のペルシアの学者ナスィールッディーン・トゥースィーがモデル。作品の本編では明言されないが、アニメ公式サイトに寄せられた研究者のコメントが、ムハンマドはトゥースィーその人だと述べている。トゥースに生まれ、ニーシャプールへ学びに出る歩みは史実のトゥースィーと重なる。一方、父が早くに亡くなり、母ファーティマがシタラを引き取って育てたという家族の物語は、作品の創作である。",
+    "claimIds": [
+      "ja-muhammad-model",
+      "ja-muhammad-work",
+      "ja-tusi-life",
+      "ja-muhammad-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "nasir-al-din-al-tusi",
+      "label": "ナスィールッディーン・トゥースィー（学問の道）",
+      "inWork": {
+        "text": "トゥースからニーシャプールへ学びに旅立つ。",
+        "claimIds": ["ja-muhammad-work"]
+      },
+      "inMyth": {
+        "text": "トゥースで学んだのち、学問の中心地ニーシャプールへ移り、哲学・医学・数学を修めた。",
+        "claimIds": ["ja-tusi-life"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "nasir-al-din-al-tusi",
+      "label": "本名ムハンマド",
+      "inWork": {
+        "text": "「ムハンマド」の名で呼ばれる。",
+        "claimIds": ["ja-muhammad-work"]
+      },
+      "inMyth": {
+        "text": "本名はムハンマド・イブン・ムハンマド・イブン・ハサン・トゥースィー。",
+        "claimIds": ["ja-tusi-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実のトゥースィーは、のちにモンゴルのフレグに仕え、その支援でマラーゲに天文台を築いた。フレグはトルイの子で、作品ではシタラが憎む一族の一人として登場する。故郷を滅ぼした側のもとで学問を大成させた師と、復讐に生きる教え子。史実を知ると、二人の道の違いがいっそう際立つ。",
+      "claimIds": ["ja-tusi-maragha", "ja-muhammad-work", "ja-muhammad-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "生まれた町",
+      "verdict": "common",
+      "inWork": {
+        "text": "トゥースの学者一家の子",
+        "claimIds": ["ja-muhammad-work"]
+      },
+      "inMyth": {
+        "text": "トゥースに生まれる",
+        "claimIds": ["ja-tusi-life"]
+      }
+    },
+    {
+      "label": "遊学",
+      "verdict": "common",
+      "inWork": {
+        "text": "ニーシャプールへ旅立つ",
+        "claimIds": ["ja-muhammad-work"]
+      },
+      "inMyth": {
+        "text": "ニーシャプールで哲学・医学・数学を学ぶ",
+        "claimIds": ["ja-tusi-life"]
+      }
+    },
+    {
+      "label": "父",
+      "verdict": "different",
+      "inWork": {
+        "text": "学者の父はすでに亡くなっている",
+        "claimIds": ["ja-muhammad-work"]
+      },
+      "inMyth": {
+        "text": "法学者の父のもとで育つ",
+        "claimIds": ["ja-tusi-life"]
+      }
+    },
+    {
+      "label": "シタラとの出会い",
+      "verdict": "original",
+      "inWork": {
+        "text": "奴隷の少女に学ぶ意味を教える",
+        "claimIds": ["ja-muhammad-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "ja-muhammad-work",
+      "text": "ムハンマドはトゥースの学者一家の奥方ファーティマの息子で、聡明な少年。学者だった父は亡くなっている。幼いシタラに学ぶことの重要性を説き、「勉強して賢くなれば、どんなに困ったことが起きたって何をすれば一番いいのかわかる」と教える。学問を深めるためニーシャプールへ旅立ち、モンゴル軍の侵攻後は消息不明となるが、のちに高名な学者になると語られる。作品にはトルイの子フレグも登場する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jaadugar",
+        "jaadugar-official",
+        "wikipedia-ja-jaadugar"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "公式サイト：INTRODUCTION・CHARACTER「ムハンマド」「フレグ」／Wikipedia「天幕のジャードゥーガル」：登場人物「ムハンマド」",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版の記述によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "ja-muhammad-model",
+      "text": "アニメ公式サイトに掲載された諫早庸一（北海道大学）のコメントは、初回に出てくるムハンマド坊ちゃんは、自身の博士論文の主人公であるナスィール・アッディーン・ムハンマド・トゥースィーその人だと述べている。",
+      "classification": "creative",
+      "sourceIds": ["jaadugar-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "NEWS「/news/034/」 研究者コメント"
+    },
+    {
+      "id": "ja-tusi-life",
+      "text": "ナスィールッディーン・トゥースィー（1201〜1274年）の本名はムハンマド・イブン・ムハンマド・イブン・ハサン・トゥースィー。トゥースに生まれ、父は十二イマーム派の法学者だった。トゥースで学んだのち、学問の中心地ニーシャプールへ移り、哲学・医学・数学を学んだ。",
+      "classification": "fact",
+      "sourceIds": ["mactutor-al-tusi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "伝記本文「Biography」前半"
+    },
+    {
+      "id": "ja-tusi-maragha",
+      "text": "トゥースィーはアラムートの城にいたときにフレグの軍の攻撃を受け、以後フレグに学問上の助言者として仕えた。フレグの同意を得て1259年にマラーゲで天文台の建設が始まり、その観測をもとに天文表『イルハン天文表』を作った。",
+      "classification": "fact",
+      "sourceIds": ["mactutor-al-tusi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "伝記本文「Biography」中盤（アラムート、マラーゲの天文台）"
+    },
+    {
+      "id": "ja-muhammad-cmp",
+      "text": "公式サイトの研究者コメントと、生地・遊学先の一致から、ムハンマドの少年時代はトゥースィーの史実を下敷きにしていると考えられる。家族やシタラとの交流は作品の創作である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-jaadugar",
+    "jaadugar-official",
+    "wikipedia-ja-jaadugar",
+    "mactutor-al-tusi"
+  ]
+}

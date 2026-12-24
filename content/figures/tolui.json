@@ -1,0 +1,56 @@
+{
+  "id": "tolui",
+  "slug": "tolui",
+  "name": "トルイ",
+  "reading": "とるい",
+  "romanized": "Tolui",
+  "alternativeNames": ["拖雷"],
+  "type": "historical",
+  "roles": ["チンギス・カンの四男", "モンケとクビライの父"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "チンギス・カンの四男で、のちの皇帝モンケとクビライの父。父の死後に国事を担い、兄オゴタイの即位後は金への遠征で大きな戦功をあげた。病に倒れたオゴタイの身代わりとなって巫者の水を飲み、まもなく世を去ったと『元朝秘史』『元史』は伝える。",
+  "relatedFigureIds": ["toregene"],
+  "relatedStoryIds": ["tolui-drinks-the-water"],
+  "articleIds": [],
+  "sourceIds": ["secret-history-mongols", "yuanshi"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "金への遠征"
+    },
+    {
+      "type": "paragraph",
+      "text": "『元史』によれば、トルイはチンギス・カンの死後、兄オゴタイの即位まで国事を担いました。金への遠征では別動隊を率いて漢水を渡り、三峯山の戦いで大雪に苦しむ金軍を破って、オゴタイに「お前でなければこの勝利はなかった」とたたえられています。",
+      "claimIds": ["fg-tolui-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "身代わりの水"
+    },
+    {
+      "type": "paragraph",
+      "text": "遠征の帰り、オゴタイが重い病にかかります。『元朝秘史』は、トルイが身代わりを申し出て巫者の水を飲み、まもなく死んだと語ります。『元史』では、水を飲んだ数日後にオゴタイは回復し、トルイは北へ帰る途中で病にかかって亡くなりました。",
+      "claimIds": ["fg-tolui-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-tolui-1",
+      "text": "トルイは太祖の死後に国事を担い、金への遠征では漢水を渡って三峯山で金軍を大破し、太宗に「汝でなければこの勝利は得られなかった」と称えられた。",
+      "classification": "fact",
+      "sourceIds": ["yuanshi"],
+      "sourceLocation": "『元史』巻115 睿宗伝",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-tolui-2",
+      "text": "オゴタイの病の際、『元朝秘史』はトルイが身代わりとして水を飲みまもなく死んだとし、『元史』は水を飲んだ数日後に太宗が回復し、トルイは北へ帰る途中に病死したとする。",
+      "classification": "fact",
+      "sourceIds": ["secret-history-mongols", "yuanshi"],
+      "sourceLocation": "元朝秘史: 十五巻本 巻14／元史: 巻115 睿宗伝",
+      "verificationStatus": "verified"
+    }
+  ]
+}

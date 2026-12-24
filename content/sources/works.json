@@ -1290,5 +1290,45 @@
     "publishedPeriod": "2003年（PC版）、2006年（テレビアニメ）",
     "publisher": "ニトロプラス",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版「斬魔大聖デモンベイン」の記述でも確認している。"
+  },
+  {
+    "id": "work-jaadugar",
+    "title": "天幕のジャードゥーガル",
+    "author": "トマトスープ",
+    "type": "work",
+    "publishedPeriod": "2021年〜（漫画）、2026年（テレビアニメ）",
+    "publisher": "秋田書店",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は公式サイトと Wikipedia 日本語版「天幕のジャードゥーガル」の記述で確認している。"
+  },
+  {
+    "id": "jaadugar-official",
+    "title": "TVアニメ『天幕のジャードゥーガル』公式サイト",
+    "author": "天幕のジャードゥーガル製作委員会",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://anime-jaadugar.com/",
+    "urlLabel": "TVアニメ『天幕のジャードゥーガル』公式サイト",
+    "notes": "作品の公式サイト。INTRODUCTION と CHARACTER で作品の基本設定と登場人物を確認した。NEWS（/news/034/）には研究者のコメントが掲載されている。"
+  },
+  {
+    "id": "work-yomi-no-tsugai",
+    "title": "黄泉のツガイ",
+    "author": "荒川弘",
+    "type": "work",
+    "publishedPeriod": "2021年〜（漫画）、2026年（テレビアニメ）",
+    "publisher": "スクウェア・エニックス",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は公式サイトと Wikipedia 日本語版「黄泉のツガイ」の記述で確認している。"
+  },
+  {
+    "id": "yomi-no-tsugai-official",
+    "title": "TVアニメ「黄泉のツガイ」公式サイト",
+    "author": "Project TSUGAI",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://yominotsugai.com/character/",
+    "urlLabel": "TVアニメ「黄泉のツガイ」公式サイト",
+    "notes": "作品の公式サイト。CHARACTER で人物とツガイの紹介を確認した。"
   }
 ]

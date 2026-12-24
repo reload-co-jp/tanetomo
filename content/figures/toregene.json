@@ -1,0 +1,56 @@
+{
+  "id": "toregene",
+  "slug": "toregene",
+  "name": "ドレゲネ",
+  "reading": "どれげね",
+  "romanized": "Töregene",
+  "alternativeNames": ["トレゲネ", "脱列哥那", "昭慈皇后"],
+  "type": "historical",
+  "roles": ["オゴタイの皇后", "グユクの母"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "モンゴル帝国第2代皇帝オゴタイの皇后で、第3代皇帝グユクの母（1246年没）。1241年にオゴタイが没すると、5年にわたって国政を執り、1246年にグユクを皇帝に立てた。『元史』は乃馬真（ナイマン）氏の出身で、名を脱列哥那と記す。",
+  "relatedFigureIds": ["fatima-khatun", "tolui"],
+  "relatedStoryIds": ["regency-of-toregene", "trial-of-fatima"],
+  "articleIds": [],
+  "sourceIds": ["yuanshi", "juvayni-world-conqueror"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "国政を執った皇后"
+    },
+    {
+      "type": "paragraph",
+      "text": "オゴタイの死後、一族は、皇子たちの母であるドレゲネが次の皇帝の決定まで国政を執ることを認めました。ジュヴァイニーは彼女を、非常に賢く有能な女性だったと記しています。称制は5年におよび、1246年に息子グユクが皇帝に立てられました。",
+      "claimIds": ["fg-toregene-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "重臣たちとの対立"
+    },
+    {
+      "type": "paragraph",
+      "text": "実権を握ったドレゲネは、以前から恨みを抱いていた重臣たちを追い落とそうとします。チンカイとヤラワチは皇子コデンのもとへ逃れました。ジュヴァイニーは、あらゆる政務が側近ファーティマの助言と才覚に委ねられていたとも伝えます。",
+      "claimIds": ["fg-toregene-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-toregene-1",
+      "text": "オゴタイの死後、諸王は皇子たちの母ドレゲネが国政を執ることを認めた。ジュヴァイニーは賢く有能な女性と記す。称制は5年におよび、1246年にグユクが立てられた。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror", "yuanshi"],
+      "sourceLocation": "世界征服者の歴史: Boyle 英訳第1巻 第34章 p.240／元史: 巻114 后妃伝「昭慈皇后」",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-toregene-2",
+      "text": "ドレゲネは恨みのある重臣を捕らえようとし、チンカイとヤラワチはコデンのもとへ逃れた。政務はファーティマの助言と才覚に委ねられた。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "sourceLocation": "Boyle 英訳第1巻 第34章 pp.241–243",
+      "verificationStatus": "verified"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "jaadugar-sitara",
+  "slug": "jaadugar-sitara",
+  "kind": "character",
+  "name": "シタラ（ファーティマ）",
+  "reading": "したら",
+  "alternativeNames": ["シタラ", "ファーティマ"],
+  "workId": "jaadugar",
+  "seoTitle": "シタラ（天幕のジャードゥーガル）の元ネタは？史実のファーティマ",
+  "seoDescription": "『天幕のジャードゥーガル』の主人公シタラの元ネタは、モンゴル帝国の皇后ドレゲネに仕えた実在の女性ファーティマ・ハトゥン。捕虜から側近になった史実の生涯と、作品の設定の違いを史料をもとに解説します。",
+  "hook": {
+    "text": "捕虜として連れてこられた異国の女性が、皇后の腹心となり、大臣たちを差しおいて命令を出す。13世紀の歴史書は、モンゴル帝国にそんな女性がいたと伝えている。名はファーティマ。ではなぜ『天幕のジャードゥーガル』の主人公は「シタラ」という別の名をもっているのだろうか？",
+    "claimIds": ["ja-fatima-myth", "ja-sitara-work"]
+  },
+  "description": {
+    "text": "本作の主人公。母を亡くした奴隷の少女で、トゥースの学者一家に引き取られて学問を身につける。モンゴル軍にすべてを奪われて捕虜となり、恩人の名「ファーティマ」を名乗って王族に取り入り、第六妃ドレゲネとともに帝国への復讐を目指す。",
+    "claimIds": ["ja-sitara-work"]
+  },
+  "nameOrigin": {
+    "text": "「シタラ」は「星」を意味し、学者イブン・スィーナーゆかりの女性の名から取られている。物語の中で名乗る「ファーティマ」は、史実のファーティマ・ハトゥンと同じ名である。",
+    "claimIds": ["ja-sitara-name", "ja-fatima-myth"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "モンゴル帝国の皇后ドレゲネに仕えた実在の女性、ファーティマ・ハトゥンを題材にした主人公。イラン東部でモンゴル軍の捕虜となり、やがてドレゲネの側近になる歩みは、ジュヴァイニーの『世界征服者の歴史』が伝える姿と重なる。一方、もとは「シタラ」という奴隷の少女で、亡き恩人の名を受け継いで「ファーティマ」になったという出自は作品の創作である。史書が抜け目のない女性として描く人物を、作品は学問を支えに復讐を志す、不器用な少女として描き直している。",
+    "claimIds": [
+      "ja-sitara-work",
+      "ja-sitara-name",
+      "ja-fatima-myth",
+      "ja-sitara-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "fatima-khatun",
+      "label": "ファーティマ・ハトゥン（捕虜から側近へ）",
+      "inWork": {
+        "text": "トゥースを襲ったモンゴル軍の捕虜となり、のちにドレゲネの侍女となる。",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "マシュハドの聖廟の地が占領されたときに捕虜となり、カラコルムでドレゲネの寵愛を得た。",
+        "claimIds": ["ja-fatima-myth"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "fatima-khatun",
+      "label": "ファーティマという名",
+      "inWork": {
+        "text": "学者の未亡人だった亡き主人の名を受け継ぎ、学者の娘として振る舞う。",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "歴史書は、ドレゲネの腹心だった女性をファーティマの名で伝える。",
+        "claimIds": ["ja-fatima-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『世界征服者の歴史』は、ファーティマを抜け目のなさと狡猾さで成り上がった女性として語る。作品は同じ歩みを、すべてを奪われた側の視点から描き、その動機を復讐と、知への憧れに求めている。史書の言葉の少ない部分を、創作の「シタラ」の人生で埋めた形だ。",
+      "claimIds": ["ja-fatima-myth", "ja-sitara-work", "ja-sitara-cmp"]
+    },
+    {
+      "text": "史書のファーティマは、魔術でコデンを病気にしたと訴えられて命を落とす。「魔術師」を意味する「ジャードゥーガル」という題名は、この最期を思い起こさせる。",
+      "claimIds": ["ja-fatima-death", "ja-sitara-name", "ja-sitara-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "捕虜になる",
+      "verdict": "common",
+      "inWork": {
+        "text": "トゥースでモンゴル軍に捕らえられる",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "マシュハドの聖廟の地の占領で捕虜になる",
+        "claimIds": ["ja-fatima-myth"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "奴隷の少女が、恩人の名を名乗る",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "聖廟の名家の血筋と称していた",
+        "claimIds": ["ja-fatima-claim"]
+      }
+    },
+    {
+      "label": "ドレゲネとの関係",
+      "verdict": "common",
+      "inWork": {
+        "text": "侍女となり、復讐をともに誓う",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "内密の相談相手となり、強い影響力をもつ",
+        "claimIds": ["ja-fatima-myth"]
+      }
+    },
+    {
+      "label": "取り入る手がかり",
+      "verdict": "different",
+      "inWork": {
+        "text": "ペルシアで身につけた学問の知識",
+        "claimIds": ["ja-sitara-work"]
+      },
+      "inMyth": {
+        "text": "抜け目のなさと狡猾さ",
+        "claimIds": ["ja-fatima-claim"]
+      }
+    },
+    {
+      "label": "帝国への復讐",
+      "verdict": "original",
+      "inWork": {
+        "text": "帝国を内側から崩そうと決意する",
+        "claimIds": ["ja-sitara-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "ja-sitara-work",
+      "text": "シタラは母を亡くした奴隷の少女で、トゥースの学者一家の奥方ファーティマに引き取られ、教養を身につける。モンゴル軍にすべてを奪われて捕虜となり、奥方の名「ファーティマ」を名乗って学者の娘として振る舞い、王族に取り入って帝国を内側から崩そうと決意する。のちに第六妃ドレゲネの侍女となり、ともに復讐を誓う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jaadugar",
+        "jaadugar-official",
+        "wikipedia-ja-jaadugar"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "公式サイト：INTRODUCTION・CHARACTER／Wikipedia「天幕のジャードゥーガル」：登場人物",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版の記述によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "ja-sitara-name",
+      "text": "シタラは「星」の意で、イブン・スィーナーゆかりの女性の名から取られた。題名の「ジャードゥーガル」はペルシア語で「魔術師」「魔女」を意味する。作者は、史書のファーティマを奴隷出身という出自に変えて主人公に据えた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jaadugar",
+        "jaadugar-official",
+        "wikipedia-ja-jaadugar"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「天幕のジャードゥーガル」：概要、制作、登場人物「シタラ／ファーティマ」",
+      "note": "Wikipedia 日本語版の記述で確認。単行本・作者インタビューでの照合は未実施。"
+    },
+    {
+      "id": "ja-fatima-myth",
+      "text": "ファーティマは、マシュハドのイマーム廟のある地がモンゴル軍に占領されたときに捕虜となり、カラコルムに来た。オゴタイの治世のあいだドレゲネの宮廷に出入りし、その後さらに寵愛を受けて、内密の相談相手となり、自由に命令を出せるほどの影響力をもった。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Boyle 英訳第1巻 第35章「ファーティマ・ハトゥンについて」 pp.244–245"
+    },
+    {
+      "id": "ja-fatima-claim",
+      "text": "『世界征服者の歴史』は、ファーティマを抜け目のなさと狡猾さに長けた女性と評し、カラコルムの市場で仲介業をしていたと記す。また、彼女は聖廟の偉大なサイイド（預言者の子孫）の血筋だと称していたという。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Boyle 英訳第1巻 第35章 pp.244–245"
+    },
+    {
+      "id": "ja-fatima-death",
+      "text": "グユクが即位すると、サマルカンド出身のシラという人物が、ファーティマがコデンに魔術をかけたと示唆した。ドレゲネは引き渡しを何度も拒んだが、ついに応じた。ファーティマは厳しい責めを受けて自白させられ、フェルトに巻かれて川に投げ込まれた。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Boyle 英訳第1巻 第35章 pp.245–246"
+    },
+    {
+      "id": "ja-sitara-cmp",
+      "text": "作品は、史書が狡猾な女性として伝えるファーティマの歩みを、奪われた側の少女の視点から描き直している。題名の「魔女」は、魔術の疑いをかけられた史実の最期とも響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-jaadugar",
+    "jaadugar-official",
+    "wikipedia-ja-jaadugar",
+    "juvayni-world-conqueror"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "oshirasama-girl-and-horse",
+    "title": "馬と夫婦になった娘",
+    "mythologyIds": ["tono-monogatari"],
+    "figureIds": ["oshirasama"],
+    "summary": "昔、貧しい百姓の娘が飼い馬を愛し、夜ごと厩に行って寝て、ついに馬と夫婦になった。これを知った父は、馬を桑の木につり下げて殺してしまう。娘が死んだ馬の首にすがって泣くと、父は斧でその首を切り落とした。すると娘は馬の首に乗ったまま天に昇り去り、この時からオシラサマという神になったという。",
+    "sourceIds": ["yanagita-tono-monogatari"],
+    "sourceLocation": "『遠野物語』第69話"
+  },
+  {
+    "id": "zashiki-warashi-leaves",
+    "title": "ザシキワラシが去った家",
+    "mythologyIds": ["tono-monogatari"],
+    "figureIds": ["zashiki-warashi"],
+    "summary": "山口孫左衛門の家には、童女の神が二人いると言い伝えられていた。ある年、村の男が橋のほとりで見なれない二人の娘に出会う。どこから来たかと問うと「孫左衛門のところから来た」と答え、別の村の豪農の家へ行くという。男が孫左衛門の家も終わりだと思っていると、まもなく一家の主従二十数人が毒茸にあたり、七歳の女の子一人を残して一日のうちに死に絶えた。",
+    "sourceIds": ["yanagita-tono-monogatari"],
+    "sourceLocation": "『遠野物語』第18話"
+  },
+  {
+    "id": "mayoiga-red-bowl",
+    "title": "マヨイガと赤い椀",
+    "mythologyIds": ["tono-monogatari"],
+    "figureIds": [],
+    "summary": "蕗を採りに谷の奥へ入った女が、立派な黒い門の家を見つける。庭には花が咲き、座敷では鉄瓶の湯がたぎっているのに、人の姿がない。恐ろしくなって逃げ帰ると、後日、川上から赤い椀が流れてきた。穀物を量る器にすると、いつまでも穀物が尽きず、家は栄えた。山中のこの不思議な家をマヨイガといい、無欲で何も盗らなかったため、椀のほうから流れて来たのだろうという。",
+    "sourceIds": ["yanagita-tono-monogatari"],
+    "sourceLocation": "『遠野物語』第63話"
+  },
+  {
+    "id": "kappa-of-obagofuchi",
+    "title": "姥子淵の川童",
+    "mythologyIds": ["tono-monogatari"],
+    "figureIds": ["kappa"],
+    "summary": "小烏瀬川の姥子淵で、馬を冷やしに来た家の馬を川童が水へ引き込もうとし、逆に馬に引きずられて厩まで来てしまう。川童は伏せた馬槽に隠れたが、手が見えて見つかった。村人は殺すか許すか相談した末、今後は村の馬にいたずらをしないと固く約束させて放してやった。",
+    "sourceIds": ["yanagita-tono-monogatari"],
+    "sourceLocation": "『遠野物語』第58話"
+  }
+]

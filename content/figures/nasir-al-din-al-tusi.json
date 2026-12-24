@@ -1,0 +1,56 @@
+{
+  "id": "nasir-al-din-al-tusi",
+  "slug": "nasir-al-din-al-tusi",
+  "name": "ナスィールッディーン・トゥースィー",
+  "reading": "なすぃーるっでぃーん・とぅーすぃー",
+  "romanized": "Naṣīr al-Dīn al-Ṭūsī",
+  "alternativeNames": ["トゥースィー"],
+  "type": "historical",
+  "roles": ["天文学者", "数学者", "哲学者"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "13世紀のペルシアの学者（1201〜1274年）。トゥースに生まれ、ニーシャプールで哲学・医学・数学を学んだ。のちにモンゴルのフレグに仕え、その支援を受けてマラーゲに天文台を築き、観測をもとに『イルハン天文表』を作った。",
+  "relatedFigureIds": ["tolui"],
+  "relatedStoryIds": ["maragha-observatory"],
+  "articleIds": [],
+  "sourceIds": ["mactutor-al-tusi"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "トゥースからニーシャプールへ"
+    },
+    {
+      "type": "paragraph",
+      "text": "本名はムハンマド・イブン・ムハンマド・イブン・ハサン・トゥースィー。1201年にトゥースで生まれ、父は十二イマーム派の法学者でした。おじから論理学や自然学を教わり、のちに学問の中心地ニーシャプールへ移って、哲学・医学・数学を学びます。",
+      "claimIds": ["fg-nasir-al-din-al-tusi-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "モンゴルのもとで築いた天文台"
+    },
+    {
+      "type": "paragraph",
+      "text": "モンゴル軍の侵攻ののち、トゥースィーはイスマーイール派のもとに身を寄せ、多くの著作を書きました。アラムートがフレグに攻め落とされると助言者として迎えられ、1259年からマラーゲに天文台を築きます。書物を集めた図書館も備えた、天文学にとどまらない学問の拠点でした。",
+      "claimIds": ["fg-nasir-al-din-al-tusi-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nasir-al-din-al-tusi-1",
+      "text": "1201年トゥース生まれで、父は十二イマーム派の法学者。おじから論理学・自然学などを学び、ニーシャプールで哲学・医学・数学を修めた。",
+      "classification": "fact",
+      "sourceIds": ["mactutor-al-tusi"],
+      "sourceLocation": "伝記本文「Biography」前半",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-nasir-al-din-al-tusi-2",
+      "text": "トゥースィーはイスマーイール派のもとで著作を行い、アラムート陥落後はフレグの学問上の助言者となった。1259年に始まったマラーゲの天文台は図書館を備え、科学・数学・哲学の研究も行われた。",
+      "classification": "fact",
+      "sourceIds": ["mactutor-al-tusi"],
+      "sourceLocation": "伝記本文「Biography」中盤",
+      "verificationStatus": "verified"
+    }
+  ]
+}

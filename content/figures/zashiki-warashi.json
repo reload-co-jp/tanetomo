@@ -1,0 +1,55 @@
+{
+  "id": "zashiki-warashi",
+  "slug": "zashiki-warashi",
+  "name": "ザシキワラシ",
+  "reading": "ざしきわらし",
+  "alternativeNames": ["座敷わらし", "座敷童子", "座敷童衆"],
+  "type": "god",
+  "roles": ["家の神"],
+  "mythologyIds": ["tono-monogatari"],
+  "description": "旧家に住むという子どもの姿の神。『遠野物語』によれば、多くは十二、三歳ほどの童児で、ときどき人に姿を見せる。この神の宿る家は「富貴自在」とされ、二人の童女が去った旧家は、まもなく毒茸の中毒で一家がほとんど死に絶えたと語られる。",
+  "relatedFigureIds": ["oshirasama"],
+  "relatedStoryIds": ["zashiki-warashi-leaves"],
+  "articleIds": [],
+  "sourceIds": ["yanagita-tono-monogatari"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "廊下で出会う子ども"
+    },
+    {
+      "type": "paragraph",
+      "text": "『遠野物語』によれば、ザシキワラシの住む旧家は少なくなく、多くは十二、三歳ほどの童児です。休暇で帰省した女学生が廊下で男の子のザシキワラシに行き逢って驚いた話や、誰もいない部屋から紙の音や鼻を鳴らす音が聞こえた話が語られています。",
+      "claimIds": ["fg-zashiki-warashi-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "去った家の末路"
+    },
+    {
+      "type": "paragraph",
+      "text": "この神の宿る家は「富貴自在」だといいます。反対に、二人の童女のザシキワラシが別の家へ移っていくのを村の男が見た山口孫左衛門の家では、まもなく主従二十数人が毒茸にあたって死に絶え、残ったのは七歳の女の子だけでした。",
+      "claimIds": ["fg-zashiki-warashi-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-zashiki-warashi-1",
+      "text": "ザシキワラシは旧家に住む神で、多くは十二、三歳ほどの童児。女学生が廊下で男の子に行き逢った話、無人の部屋から紙の音や鼻を鳴らす音がした話がある。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第17話",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-zashiki-warashi-2",
+      "text": "ザシキワラシの宿る家は富貴自在とされる。童女の神二人が去った山口孫左衛門の家では、主従二十数人が茸の毒で死に絶え、七歳の女の子一人が残った。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第17話・第18話",
+      "verificationStatus": "verified"
+    }
+  ]
+}
