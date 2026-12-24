@@ -1,0 +1,78 @@
+{
+  "id": "nicolas-flamel",
+  "slug": "nicolas-flamel",
+  "name": "ニコラ・フラメル",
+  "reading": "にこら・ふらめる",
+  "originalName": "Nicolas Flamel",
+  "romanized": "Nicolas Flamel",
+  "alternativeNames": ["ニコラス・フラメル"],
+  "type": "historical",
+  "roles": ["書記", "伝説の錬金術師"],
+  "mythologyIds": ["alchemy"],
+  "description": "14〜15世紀のパリで書記を営んだ実在の人物（1418年没）。妻ペルネルとともに教会などへの寄付で知られた。死後約200年たった17世紀に、賢者の石で金をつくった錬金術師として語られるようになり、伝説の人物となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『アブラハムの書』の図"
+    },
+    {
+      "type": "paragraph",
+      "text": "フラメルの名で刊行された『象形寓意図の書』は、彼が手に入れた不思議な書物の話から始まります。7枚ごとに文字のない頁があり、そこには蛇にのみこまれる杖、蛇がはりつけにされた十字架、蛇の這い出る荒野の泉が描かれていたといいます。",
+      "claimIds": ["fg-nicolas-flamel-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "赤い石で金をつくる"
+    },
+    {
+      "type": "paragraph",
+      "text": "同書によれば、フラメルは長い探究の末に書物を読み解き、1382年、「赤い石」を使って水銀をほとんど同じ量の金に変えました。",
+      "claimIds": ["fg-nicolas-flamel-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "史実のフラメル"
+    },
+    {
+      "type": "paragraph",
+      "text": "もっとも、実際のフラメルが錬金術に関わっていたことを示す証拠は知られていません。錬金術師としての名声は、17世紀の書物が生んだものと考えられています。",
+      "claimIds": ["fg-nicolas-flamel-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nicolas-flamel-1",
+      "text": "『アブラハムの書』は3×7枚の葉からなり、7枚目ごとに文字がなく絵だけがあった。最初の7枚目には杖とそれをのみこむ蛇、2番目には蛇がはりつけにされた十字架、最後には泉から蛇が這い出る荒野が描かれていた。",
+      "classification": "fact",
+      "sourceIds": ["flamel-hieroglyphical-figures"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『象形寓意図の書』序",
+      "note": "フラメル名義の書物の記述であり、史実ではない。"
+    },
+    {
+      "id": "fg-nicolas-flamel-2",
+      "text": "フラメルは1382年1月17日に水銀を銀に変え、同年4月25日に「赤い石」を使って水銀をほとんど同じ量の金に変えたと語る。",
+      "classification": "fact",
+      "sourceIds": ["flamel-hieroglyphical-figures"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『象形寓意図の書』序",
+      "note": "フラメル名義の書物の記述であり、史実ではない。"
+    },
+    {
+      "id": "fg-nicolas-flamel-3",
+      "text": "史実のフラメルはパリで書記を営み、1418年に没した。錬金術に関わったことを示す証拠はなく、錬金術師としての伝説は17世紀に現れた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nicolas-flamel"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Nicolas Flamel」：Life／Posthumous reputation as an alchemist",
+      "note": "Wikipedia 英語版で確認。脚注の研究書（Dixon 1994、Wilkins 1993）は未確認。"
+    }
+  ],
+  "relatedFigureIds": ["paracelsus"],
+  "relatedStoryIds": ["flamels-projection"],
+  "articleIds": [],
+  "sourceIds": ["flamel-hieroglyphical-figures", "wikipedia-en-nicolas-flamel"]
+}

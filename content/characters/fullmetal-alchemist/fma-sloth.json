@@ -1,0 +1,210 @@
+{
+  "id": "fma-sloth",
+  "slug": "fma-sloth",
+  "kind": "character",
+  "name": "スロウス",
+  "reading": "すろうす",
+  "alternativeNames": ["怠惰"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "スロウス（鋼の錬金術師）の元ネタは？七つの大罪「怠惰」と速さ",
+  "seoDescription": "『鋼の錬金術師』のスロウスの元ネタは、キリスト教の七つの大罪の一つ「怠惰」。面倒くさがりなのに最速という矛盾を、ダンテ『神曲』煉獄篇で怠惰の魂たちが走り続ける場面と比べて解説します。",
+  "hook": {
+    "text": "「めんどくせー」が口癖の怠惰の化身は、なぜか「最速のホムンクルス」。この矛盾には、よく似た先例がある。ダンテの『神曲』で、怠惰の罪を犯した者たちは、休むことなく走り続けているのだ。",
+    "claimIds": ["fma-sloth-work", "fma-sloth-dante"]
+  },
+  "description": {
+    "text": "「怠惰」の名をもつホムンクルス。「めんどくせー」が口癖の大男で、怪力と頑丈な体をもつ。長年にわたり地下のトンネルを掘り続けてきた。実は、目で追えないほど速く動くことができる。",
+    "claimIds": ["fma-sloth-work", "fma-sloth-work-story"]
+  },
+  "nameOrigin": {
+    "text": "英語の sloth（怠惰）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-sloth-work", "fma-sloth-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「怠惰」を名にもつ。面倒くさがりの性格は罪の名のとおりだが、働き続ける役目と最速の体は、怠惰とは正反対に見える。『神曲』でも怠惰の者たちは走ることで罪を清めており、「怠惰」と「速さ」の組み合わせは両者に共通する。",
+    "claimIds": [
+      "fma-sloth-work",
+      "fma-sloth-work-story",
+      "fma-sloth-dante",
+      "fma-sloth-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "怠惰（七つの大罪）",
+      "inWork": {
+        "text": "「怠惰（sloth）」の名をもち、5番目に造られた。右肩の後ろにウロボロスの紋章がある。",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "怠惰は、体の労苦をともなうために、自分の霊的な善を悲しみ、避けようとする罪とされる。",
+        "claimIds": ["fma-sloth-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の怠惰",
+      "inWork": {
+        "text": "目で追えないほどの超高速で移動する。",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "煉獄の第4の環道では、怠惰の罪を犯した魂たちの群れが、「急げ、急げ」と叫びながら走っている。立ち止まることができないため、ダンテたちに非礼を詫びながら走り去る。",
+        "claimIds": ["fma-sloth-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-sloth-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の魂たちは、怠けた時間を取り戻そうと自ら望んで走る。スロウスは命じられるまま働き、面倒だと言いながら速さを使う。同じように休みなく動いていても、そこに自分の意志があるかどうかが大きく違う。",
+      "claimIds": [
+        "fma-sloth-work",
+        "fma-sloth-work-story",
+        "fma-sloth-dante",
+        "fma-sloth-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "怠惰（sloth）",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "七つの罪源の一つ",
+        "claimIds": ["fma-sloth-sin"]
+      }
+    },
+    {
+      "label": "速さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "最速のホムンクルス",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "怠惰の者たちが走り続ける",
+        "claimIds": ["fma-sloth-dante"]
+      }
+    },
+    {
+      "label": "動く理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "命じられた役目だから",
+        "claimIds": ["fma-sloth-work-story"]
+      },
+      "inMyth": {
+        "text": "怠けた時間を取り戻したいから",
+        "claimIds": ["fma-sloth-dante"]
+      }
+    },
+    {
+      "label": "怠惰の中身",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "何をするのも面倒くさい",
+        "claimIds": ["fma-sloth-work"]
+      },
+      "inMyth": {
+        "text": "労苦を嫌い、霊的な善を避ける",
+        "claimIds": ["fma-sloth-sin"]
+      }
+    },
+    {
+      "label": "トンネル掘り",
+      "verdict": "original",
+      "inWork": {
+        "text": "100年以上、地下を掘り続ける",
+        "claimIds": ["fma-sloth-work-story"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-sloth-work",
+      "text": "「怠惰（sloth）」の名をもち、5番目に造られたホムンクルス。「お父様」の魂から切り離された。右肩の後ろにウロボロスの紋章がある。非常に大柄な男で、「めんどくせー」が口癖。超高速で移動する「最速のホムンクルス」だが、速すぎて自分では方向を操れない。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：スロウス",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-sloth-work-story",
+      "text": "国土錬成陣のトンネルを、少なくとも100年以上掘り続けた。約束の日にアームストロング少佐やカーティス夫妻らと戦い、「生きてるのもめんどくせえ」と言い残して消滅した。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：スロウス",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-sloth-dante",
+      "text": "煉獄の第4の環道では、怠惰の罪を犯した魂たちの群れが、「急げ、急げ」と叫びながら走っている。立ち止まることができないため、ダンテたちに非礼を詫びながら走り去る。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第18歌88〜129行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-sloth-sin",
+      "text": "怠惰は、体の労苦をともなうために、自分の霊的な善を悲しみ、避けようとする罪とされる。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第2部の1・第84問第4項"
+    },
+    {
+      "id": "fma-sloth-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-sloth-cmp",
+      "text": "「怠惰」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "aquinas-summa",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

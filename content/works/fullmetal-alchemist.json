@@ -1,0 +1,83 @@
+{
+  "id": "fullmetal-alchemist",
+  "slug": "fullmetal-alchemist",
+  "title": "鋼の錬金術師",
+  "reading": "はがねのれんきんじゅつし",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime", "film"],
+  "author": "荒川弘",
+  "period": "2001〜2010年（『月刊少年ガンガン』連載、全27巻）、2003〜2004年・2009〜2010年（テレビアニメ）",
+  "description": "錬金術が発達した世界で、失った体を取り戻すために旅をするエルリック兄弟を描く漫画。賢者の石、ホムンクルス、ホーエンハイムなど、西洋の錬金術の伝説に由来する名前や設定が数多く登場する。",
+  "world": "舞台は、19世紀の産業革命期のヨーロッパを思わせる架空の世界。錬金術は物質を理解し、分解し、別のものに再構築する学問として発達しています。何かを得るには同じだけの代価が必要だという「等価交換」が、その大原則です。\n\n軍が力をもつ国アメストリスでは、優れた錬金術師が「国家錬金術師」として軍に所属し、二つ名を与えられます。人を作り出す「人体錬成」は、固く禁じられています。",
+  "synopsis": "エドワードとアルフォンスのエルリック兄弟は、亡くなった母にもう一度会いたい一心で、禁忌とされる人体錬成に手を出します。錬成は失敗し、エドワードは左足を、アルフォンスは全身を失いました。エドワードは自分の右腕を代価に、弟の魂を鎧に定着させます。\n\n国家錬金術師となったエドワードは、鎧の体の弟とともに、元の体に戻る手がかりとなる「賢者の石」を求めて旅に出ます。その行く手に、ホムンクルスと名乗る者たちが現れます。",
+  "highlights": [
+    {
+      "title": "ホーエンハイムという名前",
+      "text": "兄弟の父の姓は、放浪の医師パラケルススの本名と同じです。錬金術の知識を医療に結びつけるところまで、二人の姿は重なります。"
+    },
+    {
+      "title": "フラスコの中の小人",
+      "text": "血から生まれ、生まれながらに知識をもち、ガラスの外に憧れる。作品のホムンクルスには、錬金術書とゲーテの『ファウスト』が描いた姿の両方が見えます。"
+    },
+    {
+      "title": "七つの大罪の名をもつ者たち",
+      "text": "ラスト、グリード、プライドなど、敵となるホムンクルスの名は、キリスト教の七つの大罪にちなみます。罪の名と性格や最期を照らし合わせると、それぞれの読みかえ方が見えてきます。"
+    },
+    {
+      "title": "赤いコートの紋章",
+      "text": "エドワードの背中にある蛇と十字の紋章は、賢者の石をつくったと伝えられるフラメルの名で呼ばれる印です。"
+    }
+  ],
+  "mythologyIds": ["alchemy"],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "hagaren-official",
+    "gangan-hagaren",
+    "wikipedia-ja-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "fandom-fma-flamel",
+    "pseudo-paracelsus-de-natura-rerum",
+    "theatrum-paracelsicum-de-natura-rerum",
+    "dsb-paracelsus",
+    "goethe-faust-2",
+    "flamel-hieroglyphical-figures",
+    "gregory-moralia",
+    "aquinas-summa",
+    "dante-purgatorio"
+  ],
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "錬金術の伝説と七つの大罪"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の敵となるホムンクルスには、二つの元ネタが重なっています。一つは、錬金術の書物が伝える人造の小人[ホムンクルス](/figures/homunculus/)。もう一つは、キリスト教で語られてきた[七つの大罪](/articles/seven-deadly-sins/)です。造り主の「お父様」がフラスコの中の小人として生まれ、その魂を七つに分けて罪の名をもつ者たちを造る、という形で結びつけられています。",
+      "claimIds": ["fma-work-homunculi", "fma-work-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-work-homunculi",
+      "text": "「お父様」はフラスコの中の小人（ホムンクルス）として生まれ、自らの魂を七つに分けて、傲慢・色欲・強欲・嫉妬・怠惰・暴食・憤怒の名をもつホムンクルスたちを造った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：お父様／フラスコの中の小人",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-work-cmp",
+      "text": "作品のホムンクルスは、錬金術の人造人間の伝説と、キリスト教の七つの大罪を組み合わせたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
+}

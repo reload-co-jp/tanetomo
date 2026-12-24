@@ -1,0 +1,262 @@
+{
+  "id": "fma-father",
+  "slug": "fma-father",
+  "kind": "character",
+  "name": "お父様（フラスコの中の小人）",
+  "reading": "おとうさま",
+  "alternativeNames": ["フラスコの中の小人", "ホムンクルス"],
+  "workId": "fullmetal-alchemist",
+  "seoTitle": "お父様（鋼の錬金術師）の元ネタは？フラスコの中の小人の伝説",
+  "seoDescription": "『鋼の錬金術師』のお父様、フラスコの中の小人の元ネタは、錬金術の人造人間ホムンクルス。血で養う製法、生まれながらの知識、ガラスの外への憧れを、錬金術書やゲーテの『ファウスト』と比べます。",
+  "hook": {
+    "text": "フラスコの中でしか生きられない、全知の小人。『鋼の錬金術師』の「お父様」の始まりの姿は、錬金術の古い書物が語るホムンクルスとよく似ている。人の血で育ち、学ばずしてすべての秘密を知る。そしてゲーテの描いた小人もまた、ガラスを割って外へ出たいと願っていた。",
+    "claimIds": [
+      "fma-father-work",
+      "fma-father-make",
+      "fma-father-know",
+      "fma-father-faust"
+    ]
+  },
+  "description": {
+    "text": "ホムンクルスたちを生み出した、物語最大の敵。もとはクセルクセス王国の錬金術師がホーエンハイムの血から作った「フラスコの中の小人」で、自由な体を手に入れ、さらに完全な存在になろうとする。",
+    "claimIds": ["fma-father-work", "fma-father-work-out"]
+  },
+  "nameOrigin": {
+    "text": "「お父様」は、彼から生まれたホムンクルスたちの呼び名。「ホムンクルス」は錬金術で作られる小さな人間を指す語で、作品はこれを「フラスコの中の小人」と言い表している。",
+    "claimIds": ["fma-father-work", "fma-father-work-sins", "fma-father-make"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "錬金術の伝説にある人造の小人、ホムンクルスをもとにしたキャラクター。人の血と結びついた誕生と、生まれながらの知識は、パラケルススの名で伝わる『事物の本性について』の記述と重なる。ガラスの中に閉じ込められ、外の世界に憧れる姿は、ゲーテ『ファウスト』第二部のホムンクルスに近い。王国を滅ぼし、神を取り込もうとする野望は作品独自のものである。",
+    "claimIds": [
+      "fma-father-work",
+      "fma-father-work-out",
+      "fma-father-make",
+      "fma-father-know",
+      "fma-father-faust",
+      "fma-father-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "ホーエンハイムの血から偶然作り出された。",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で動き出したものを、人の血の秘薬で養うと小さな子どもになる。",
+        "claimIds": ["fma-father-make"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "homunculus",
+      "label": "ホムンクルスの全知",
+      "inWork": {
+        "text": "生まれたときから人智を超えた知識をもつ。",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "あらゆる秘密を知り、誰からも学ぶ必要がない。",
+        "claimIds": ["fma-father-know"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "homunculus",
+      "label": "『ファウスト』のホムンクルス",
+      "inWork": {
+        "text": "フラスコの中でしか生きられず、外へ出るために王をだます。",
+        "claimIds": ["fma-father-work", "fma-father-work-out"]
+      },
+      "inMyth": {
+        "text": "ゲーテのホムンクルスは、自分のガラスを打ち砕きたいと願う。",
+        "claimIds": ["fma-father-faust"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ゲーテのホムンクルスは、ガラスが砕けて海に溶けこむことで、命の始まりへ向かう。お父様はその逆に、他者の命を奪って自分の体を作り、さらに大きなものを自分の中に取り込もうとする。同じ「外に出たい」という願いが、正反対の道をたどった姿として読むことができる。",
+      "claimIds": [
+        "fma-father-faust",
+        "fma-father-faust-end",
+        "fma-father-work-out",
+        "fma-father-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "材料",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "奴隷だったホーエンハイムの血",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "人の精液。育てるときに血の秘薬を使う",
+        "claimIds": ["fma-father-make"]
+      }
+    },
+    {
+      "label": "知識",
+      "verdict": "common",
+      "inWork": {
+        "text": "生まれながらに人智を超えた知識をもつ",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "学ばずにあらゆる秘密を知る",
+        "claimIds": ["fma-father-know"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "黒い影のような丸い姿",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "はじめは透明で、のちに小さな子どもの姿",
+        "claimIds": ["fma-father-make"]
+      }
+    },
+    {
+      "label": "ガラスの中",
+      "verdict": "common",
+      "inWork": {
+        "text": "フラスコの中でしか生きられない",
+        "claimIds": ["fma-father-work"]
+      },
+      "inMyth": {
+        "text": "『ファウスト』では、閉じた空間を必要とする",
+        "claimIds": ["fma-father-faust"]
+      }
+    },
+    {
+      "label": "外に出る方法",
+      "verdict": "different",
+      "inWork": {
+        "text": "一国の民を賢者の石に変え、体を得る",
+        "claimIds": ["fma-father-work-out"]
+      },
+      "inMyth": {
+        "text": "『ファウスト』では、ガラスが砕けて海に注がれる",
+        "claimIds": ["fma-father-faust-end"]
+      }
+    },
+    {
+      "label": "七つの大罪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の魂を七つに分け、大罪の名をもつ者たちを造る",
+        "claimIds": ["fma-father-work-sins"]
+      },
+      "inMyth": {
+        "text": "傲慢という根から七つの罪が生まれる",
+        "claimIds": ["fma-father-sins"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-father-work",
+      "text": "クセルクセス王国の錬金術師が、奴隷だったホーエンハイムの血を使って偶然作り出した存在。自らを「フラスコの中の小人（ホムンクルス）」と呼び、黒い影のような丸い姿をしていた。フラスコの中でしか生きられず、生まれながらに人智を超えた知識をもっていた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：お父様／フラスコの中の小人",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-father-work-out",
+      "text": "フラスコの外で自由になるため、不老不死を望む王をだまして国民を賢者の石に変え、ホーエンハイムの血の情報をもとにした「容れ物」の体を得た。のちに星の「真理の扉」を開いて「神」を取り込み、完全な存在になろうとした。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：お父様／フラスコの中の小人",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-father-work-sins",
+      "text": "自らの魂を「傲慢」「色欲」「強欲」「嫉妬」「怠惰」「暴食」「憤怒」の七つに分け、その名をもつホムンクルスたちを生み出した。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：お父様／フラスコの中の小人",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-father-make",
+      "text": "『事物の本性について』は、密閉した容器で人の精液を腐敗させ、動き出した透明なものを人の血の秘薬で養うと、小さな子どもになると記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "『事物の本性について』は真作かどうかが疑われており、とくに製法を記す第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-father-know",
+      "text": "同書は、ホムンクルスから育った者はあらゆる隠された秘密を知り、技が生まれつき備わっているため学ぶ必要がないと記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124〜125頁）",
+      "note": "『事物の本性について』は真作かどうかが疑われており、とくに製法を記す第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-father-faust",
+      "text": "ゲーテ『ファウスト』第二部のホムンクルスは、「人工のものは閉じた空間を必要とする」と語ってガラス器の中で生き、本当の意味で生まれるために自分のガラスを打ち砕きたいと願う。",
+      "classification": "fact",
+      "sourceIds": ["goethe-faust-2"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ファウスト』第二部第2幕「実験室」「古典的ヴァルプルギスの夜」"
+    },
+    {
+      "id": "fma-father-faust-end",
+      "text": "旅の終わりに、ホムンクルスはガラテーアの玉座で砕け、その光は海に注がれる。",
+      "classification": "fact",
+      "sourceIds": ["goethe-faust-2"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ファウスト』第二部第2幕「エーゲ海の岩の入り江」"
+    },
+    {
+      "id": "fma-father-sins",
+      "text": "グレゴリウス1世は、傲慢をすべての悪の根とし、虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲の七つの主要な罪がそこから生まれるとした。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
+      "id": "fma-father-cmp",
+      "text": "ホムンクルスという名、血との関わり、生まれながらの知識、ガラスの中という条件の一致から、お父様は錬金術書と文学が伝えるホムンクルス像を踏まえていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『ファウスト』などを参照したことを示す発言は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "pseudo-paracelsus-de-natura-rerum",
+    "goethe-faust-2",
+    "gregory-moralia"
+  ],
+  "articleIds": ["seven-deadly-sins"]
+}

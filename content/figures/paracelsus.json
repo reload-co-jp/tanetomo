@@ -1,0 +1,81 @@
+{
+  "id": "paracelsus",
+  "slug": "paracelsus",
+  "name": "パラケルスス",
+  "reading": "ぱらけるすす",
+  "originalName": "Theophrastus von Hohenheim",
+  "romanized": "Paracelsus",
+  "alternativeNames": ["テオフラストゥス・フォン・ホーエンハイム"],
+  "type": "historical",
+  "roles": ["医師", "錬金術師"],
+  "mythologyIds": ["alchemy"],
+  "description": "スイスのアインジーデルンに生まれた医師（1493年頃〜1541年）。本名はテオフラストゥス・フォン・ホーエンハイム。大学で教えられていた古典医学を激しく批判し、錬金術の技を薬づくりに役立てようとした。各地を渡り歩いた生涯と、死後に広まったホムンクルスの製法などの伝説から、錬金術師の代名詞のように語られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "放浪の医師"
+    },
+    {
+      "type": "paragraph",
+      "text": "パラケルススは1527年、バーゼルの市医となり、大学でも教えました。しかし、イブン・シーナーの『医学典範』を火に投じ、慣例に反してドイツ語で講義をするなど、型破りな行動で敵を増やし、翌年には町を去りました。その後も各地を転々とし、1541年にザルツブルクで没しています。",
+      "claimIds": ["fg-paracelsus-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "金よりも薬"
+    },
+    {
+      "type": "paragraph",
+      "text": "錬金術師として有名ですが、賢者の石や金づくりそのものには、あまり関心がなかったとされます。彼にとっての錬金術は、新しい薬を生み出すための技でした。",
+      "claimIds": ["fg-paracelsus-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ホムンクルス伝説の出どころ"
+    },
+    {
+      "type": "paragraph",
+      "text": "人造の小人ホムンクルスの製法は、彼の名で伝わる『事物の本性について』に書かれています。ただし、この書は死後の1572年に初めて刊行されたもので、製法を記す第1巻は、別人による偽作とする研究があります。",
+      "claimIds": ["fg-paracelsus-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-paracelsus-1",
+      "text": "パラケルススは1493年頃にアインジーデルンで生まれ、1527年にバーゼルの市医・医学教授となった。イブン・シーナーの『医学典範』を燃やし、慣例に反してドイツ語で講義した。1528年にバーゼルを去り、1541年9月24日にザルツブルクで没した。",
+      "classification": "fact",
+      "sourceIds": ["dsb-paracelsus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Paracelsus」の項：生涯",
+      "note": "生年は1494年とする説もある。"
+    },
+    {
+      "id": "fg-paracelsus-2",
+      "text": "パラケルススは、金属変成や賢者の石、金づくりといった古典的な錬金術の問題にはあまり関心がなく、錬金術を新しい薬を生み出す技ととらえていた。",
+      "classification": "scholarship",
+      "sourceIds": ["dsb-paracelsus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Paracelsus」の項：錬金術についての記述"
+    },
+    {
+      "id": "fg-paracelsus-3",
+      "text": "『事物の本性について』は第1〜7巻が1572年に初めて刊行された。ズートホフは全体を偽作とみなし、ガンテンバインは少なくとも3人の著者によるもので、序文と第1・2巻は粗雑な偽作、第5・6・9巻は真作の可能性が高いとする。",
+      "classification": "scholarship",
+      "sourceIds": ["theatrum-paracelsicum-de-natura-rerum"],
+      "verificationStatus": "disputed",
+      "sourceLocation": "「Basic information」：刊行史・真偽",
+      "note": "研究者によって見解が分かれる。データベースの要約で確認し、論文そのものは未確認。"
+    }
+  ],
+  "relatedFigureIds": ["homunculus", "nicolas-flamel"],
+  "relatedStoryIds": ["making-of-homunculus"],
+  "articleIds": [],
+  "sourceIds": [
+    "dsb-paracelsus",
+    "theatrum-paracelsicum-de-natura-rerum",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

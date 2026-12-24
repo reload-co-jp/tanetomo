@@ -1330,5 +1330,36 @@
     "url": "https://yominotsugai.com/character/",
     "urlLabel": "TVアニメ「黄泉のツガイ」公式サイト",
     "notes": "作品の公式サイト。CHARACTER で人物とツガイの紹介を確認した。"
+  },
+  {
+    "id": "work-fullmetal-alchemist",
+    "title": "鋼の錬金術師",
+    "author": "荒川弘",
+    "type": "work",
+    "publishedPeriod": "2001〜2010年（漫画）、2003年・2009年（テレビアニメ）",
+    "publisher": "スクウェア・エニックス",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は公式サイトと Wikipedia 日本語版などの記述で確認している。"
+  },
+  {
+    "id": "hagaren-official",
+    "title": "TVアニメ「鋼の錬金術師」公式サイト",
+    "author": "鋼の錬金術師製作委員会・MBS",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://www.hagaren.jp/character/",
+    "urlLabel": "TVアニメ「鋼の錬金術師」公式サイト",
+    "notes": "2003年版テレビアニメの公式サイト。CHARACTER で人物紹介を確認した。"
+  },
+  {
+    "id": "gangan-hagaren",
+    "title": "鋼の錬金術師（月刊少年ガンガン 作品紹介）",
+    "author": "スクウェア・エニックス",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://magazine.jp.square-enix.com/gangan/introduction/hagaren/",
+    "urlLabel": "月刊少年ガンガン",
+    "notes": "出版社の作品紹介ページ。あらすじを確認した。"
   }
 ]

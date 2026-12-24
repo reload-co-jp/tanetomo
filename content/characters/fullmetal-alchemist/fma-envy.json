@@ -1,0 +1,222 @@
+{
+  "id": "fma-envy",
+  "slug": "fma-envy",
+  "kind": "character",
+  "name": "エンヴィー",
+  "reading": "えんゔぃー",
+  "alternativeNames": ["嫉妬"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "エンヴィー（鋼の錬金術師）の元ネタは？七つの大罪「嫉妬」",
+  "seoDescription": "『鋼の錬金術師』のエンヴィーの元ネタは、キリスト教の七つの大罪の一つ「嫉妬」。人間を見下しながら妬む本心と、トマス・アクィナスの説明、ダンテ『神曲』で目を縫われた魂の場面を比べます。",
+  "hook": {
+    "text": "どんな姿にもなれるホムンクルス、エンヴィー。人間を見下し続けたその心の底にあったのは、その人間への嫉妬だった。中世の神学者は、嫉妬を「他人の幸せを悲しむこと」と説明している。",
+    "claimIds": ["fma-envy-work", "fma-envy-work-story", "fma-envy-sin"]
+  },
+  "description": {
+    "text": "「嫉妬」の名をもつホムンクルス。人や動物、物にまで姿を変える力で、数々の事件を裏から引き起こす。残忍で人間を見下すが、自分が見下されることには我慢がならない。",
+    "claimIds": ["fma-envy-work"]
+  },
+  "nameOrigin": {
+    "text": "英語の envy（嫉妬）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-envy-work", "fma-envy-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「嫉妬」を名にもつ。トマス・アクィナスは嫉妬を、他人の善いところを自分の優越の妨げと感じて悲しむこととした。弱いはずの人間の強さを妬み、それを認められないエンヴィーの姿は、この説明とよく重なる。姿を変える力や本来の姿は作品独自の設定である。",
+    "claimIds": [
+      "fma-envy-work",
+      "fma-envy-work-story",
+      "fma-envy-sin",
+      "fma-envy-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "嫉妬（七つの大罪）",
+      "inWork": {
+        "text": "「嫉妬（envy）」の名をもち、4番目に造られた。左の太ももにウロボロスの紋章がある。",
+        "claimIds": ["fma-envy-work"]
+      },
+      "inMyth": {
+        "text": "嫉妬は、他人の善いところを、自分の優越の妨げになるものとして悲しむ罪とされる。",
+        "claimIds": ["fma-envy-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の嫉妬",
+      "inWork": {
+        "text": "目で見たものをもとに、人や動物、物へと自在に姿を変える。",
+        "claimIds": ["fma-envy-work-see"]
+      },
+      "inMyth": {
+        "text": "煉獄の第2の環道では、嫉妬の罪を犯した魂たちが、まぶたを鉄の針金で縫い合わされ、目の見えない人のように肩を寄せ合っている。",
+        "claimIds": ["fma-envy-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-envy-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-envy-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の嫉妬する者たちは、他人を妬みの目で見た罪のために、目を閉ざされる。エンヴィーの変身もまた、見たものを写し取る「目」の力である。他人の姿になり続けた者が、最後に自分の本心を見抜かれるという結末は、嫉妬という罪の核心を突いている。",
+      "claimIds": [
+        "fma-envy-work-see",
+        "fma-envy-work-story",
+        "fma-envy-dante",
+        "fma-envy-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "嫉妬（envy）",
+        "claimIds": ["fma-envy-work"]
+      },
+      "inMyth": {
+        "text": "七つの罪源の一つ",
+        "claimIds": ["fma-envy-sin"]
+      }
+    },
+    {
+      "label": "嫉妬の中身",
+      "verdict": "common",
+      "inWork": {
+        "text": "弱いはずの人間の強さを妬む",
+        "claimIds": ["fma-envy-work-story"]
+      },
+      "inMyth": {
+        "text": "他人の善いところを悲しむ",
+        "claimIds": ["fma-envy-sin"]
+      }
+    },
+    {
+      "label": "目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "見たものをもとに変身する",
+        "claimIds": ["fma-envy-work-see"]
+      },
+      "inMyth": {
+        "text": "まぶたを縫われ、見ることができない",
+        "claimIds": ["fma-envy-dante"]
+      }
+    },
+    {
+      "label": "仲間との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間内でも一番えげつないと評される",
+        "claimIds": ["fma-envy-work-see"]
+      },
+      "inMyth": {
+        "text": "互いに肩を寄せて支え合う",
+        "claimIds": ["fma-envy-dante"]
+      }
+    },
+    {
+      "label": "変身能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "人や動物、物に姿を変える",
+        "claimIds": ["fma-envy-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-envy-work",
+      "text": "「嫉妬（envy）」の名をもち、4番目に造られたホムンクルス。「お父様」の魂から切り離された。左の太ももにウロボロスの紋章がある。外見を自在に変える力をもち、本来の姿は巨大なトカゲに似た怪物で、それを醜いと言われることを嫌う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：エンヴィー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-envy-work-story",
+      "text": "イシュヴァールの内乱を引き起こし、ヒューズを殺害した。最後はマスタングに敗れ、人間に嫉妬しているのだとエドワードに見抜かれて、自ら命を絶った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：エンヴィー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-envy-work-see",
+      "text": "エンヴィーの変身は、自分の視覚の情報を頼りにして行われる。ラストからは「仲間内で一番えげつない」と評される。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：エンヴィー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-envy-dante",
+      "text": "煉獄の第2の環道では、嫉妬の罪を犯した魂たちが、まぶたを鉄の針金で縫い合わされ、目の見えない人のように肩を寄せ合っている。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第13歌46〜72行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-envy-sin",
+      "text": "嫉妬は、他人の善いところを、自分の優越の妨げになるものとして悲しむ罪とされる。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第2部の1・第84問第4項"
+    },
+    {
+      "id": "fma-envy-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-envy-cmp",
+      "text": "「嫉妬」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "aquinas-summa",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

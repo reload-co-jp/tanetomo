@@ -1,0 +1,29 @@
+[
+  {
+    "id": "making-of-homunculus",
+    "title": "ホムンクルスの製法",
+    "mythologyIds": ["alchemy"],
+    "figureIds": ["homunculus", "paracelsus"],
+    "summary": "人の精液を密閉した容器に入れ、「馬の胎」と呼ばれる温熱の中で40日間腐敗させると、やがて生きて動き出す。人に似ているが、透明で体がない。これを人の血の秘薬で養い、40週間同じ温度に保つと、女から生まれた子と同じ手足をもつ、ずっと小さな子どもになるという。",
+    "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+    "sourceLocation": "『事物の本性について』第1巻"
+  },
+  {
+    "id": "homunculus-in-faust",
+    "title": "ガラスの中のホムンクルス",
+    "mythologyIds": ["alchemy"],
+    "figureIds": ["homunculus"],
+    "summary": "ファウストの弟子ヴァーグナーは、数多くの物質を混ぜ合わせ、ガラス器の中に小さな人間を作り出す。ホムンクルスはすぐに言葉を話し、本当の意味で生まれたいと願って旅に出る。最後は海の女神ガラテーアの貝の車のもとで輝き、ガラスは砕けて、その光は海に注がれる。",
+    "sourceIds": ["goethe-faust-2"],
+    "sourceLocation": "『ファウスト』第二部第2幕"
+  },
+  {
+    "id": "flamels-projection",
+    "title": "フラメルの金属変成",
+    "mythologyIds": ["alchemy"],
+    "figureIds": ["nicolas-flamel"],
+    "summary": "不思議な図の描かれた『アブラハムの書』を手に入れたフラメルは、その意味を求めてサンティアゴへ巡礼し、帰り道で出会った医師から手がかりを得る。1382年1月17日に水銀を銀に、4月25日には「赤い石」で水銀を金に変えた。そばにいたのは妻ペルネルだけだったという。",
+    "sourceIds": ["flamel-hieroglyphical-figures"],
+    "sourceLocation": "『象形寓意図の書』序"
+  }
+]

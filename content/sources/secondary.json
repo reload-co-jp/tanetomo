@@ -513,5 +513,70 @@
     "urlLabel": "Wikipedia 日本語版",
     "notes": "会津・鳥海山など各地の手長足長の伝説の確認に使用。各地の伝説の記述は、村上健司『妖怪事典』や地元の解説を出典としている。",
     "reliability": "general"
+  },
+  {
+    "id": "theatrum-paracelsicum-de-natura-rerum",
+    "title": "De natura rerum（Theatrum Paracelsicum）",
+    "author": "Theatrum Paracelsicum",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://www.theatrum-paracelsicum.com/De_natura_rerum",
+    "urlLabel": "Theatrum Paracelsicum",
+    "notes": "パラケルスス関連文献の専門データベース。初版・写本の情報と、ズートホフやガンテンバイン（Ambix 67, 2020）の真偽研究の要約を確認した。論文そのものは未確認。"
+  },
+  {
+    "id": "dsb-paracelsus",
+    "title": "Paracelsus（Encyclopedia.com 掲載の科学者伝記事典）",
+    "author": "Encyclopedia.com",
+    "type": "reference",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/paracelsus",
+    "urlLabel": "Encyclopedia.com",
+    "notes": "パラケルススの生涯、名前、錬金術についての考えの確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-nicolas-flamel",
+    "title": "Nicolas Flamel（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Nicolas_Flamel",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "史実のフラメルと、死後に生まれた錬金術師伝説の区別の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-fullmetal-alchemist",
+    "title": "鋼の錬金術師（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、用語の確認に使用。原作での照合は未実施。"
+  },
+  {
+    "id": "wikipedia-ja-fullmetal-alchemist-characters",
+    "title": "鋼の錬金術師の主要な登場人物（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8B%BC%E3%81%AE%E9%8C%AC%E9%87%91%E8%A1%93%E5%B8%AB%E3%81%AE%E4%B8%BB%E8%A6%81%E3%81%AA%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "ヴァン・ホーエンハイムとお父様の設定の確認に使用。原作での照合は未実施。"
+  },
+  {
+    "id": "fandom-fma-flamel",
+    "title": "Flamel（Fullmetal Alchemist Wiki）",
+    "author": "Fullmetal Alchemist Wiki 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://fma.fandom.com/wiki/Flamel",
+    "urlLabel": "Fullmetal Alchemist Wiki",
+    "notes": "エドワードのコートとアルフォンスの鎧にある紋章の確認に使用。ファンが編集する資料で、原作での照合は未実施。"
   }
 ]

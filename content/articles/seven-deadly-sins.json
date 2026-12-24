@@ -1,21 +1,265 @@
 {
   "id": "seven-deadly-sins",
   "slug": "seven-deadly-sins",
-  "title": "七つの大罪とその由来",
-  "description": "作品でもおなじみの「七つの大罪」。その成立と由来を、神話とは異なるキリスト教の伝統から整理します。",
-  "category": "comparison",
-  "tags": ["七つの大罪"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "title": "七つの大罪とは？意味と由来、『鋼の錬金術師』ホムンクルスの元ネタを解説",
+  "description": "傲慢・嫉妬・憤怒・怠惰・強欲・暴食・色欲の「七つの大罪」は、修道士の教えから生まれました。八つの悪徳が七つになった経緯と、ダンテ『神曲』の描写、『鋼の錬金術師』のホムンクルスとの対応を解説します。",
+  "category": "character-origins",
+  "tags": ["七つの大罪", "鋼の錬金術師", "ホムンクルス", "神曲", "キリスト教"],
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
-  "mythologyIds": [],
+  "figureIds": ["homunculus"],
+  "mythologyIds": ["alchemy"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["fullmetal-alchemist", "nanatsu-no-taizai"],
   "topicIds": [],
-  "sourceIds": [],
+  "sourceIds": [
+    "cassian-institutes",
+    "gregory-moralia",
+    "aquinas-summa",
+    "dante-purgatorio",
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "work-nanatsu-no-taizai"
+  ],
   "relatedArticleIds": ["genshin-impact-goetia"],
-  "body": [],
-  "claims": []
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "七つの大罪とは",
+      "anchor": "what"
+    },
+    {
+      "type": "paragraph",
+      "text": "七つの大罪は、キリスト教で、ほかの多くの罪を生み出すもとになるとされた七つの悪徳です。現在は、傲慢・嫉妬・憤怒・怠惰・強欲・暴食・色欲の七つがよく知られています。「大罪」と訳されますが、一つひとつが最も重い罪という意味ではありません。13世紀の神学者トマス・アクィナスは、ほかの罪を引き起こす「源」になるためにこう呼ばれるのだと説明しています。",
+      "claimIds": ["sds-aquinas"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "八つの悪徳から七つの罪へ",
+      "anchor": "history"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "修道士が戦った八つの悪徳"
+    },
+    {
+      "type": "paragraph",
+      "text": "5世紀の修道士カッシアヌスは、修道士が戦うべき八つの悪徳を挙げました。暴食、淫蕩、金銭欲、怒り、悲しみ、アケーディア（心の倦怠）、虚栄、傲慢の八つです。",
+      "claimIds": ["sds-cassian"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "傲慢を根とした教皇グレゴリウス"
+    },
+    {
+      "type": "paragraph",
+      "text": "6世紀の教皇グレゴリウス1世は、これとよく似た悪徳を七つの主要な罪として示しました。虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲です。傲慢はこの七つに数えられていません。すべての罪の根であり「罪の女王」として、七つの上に置かれたのです。",
+      "claimIds": ["sds-gregory"]
+    },
+    {
+      "type": "paragraph",
+      "text": "トマス・アクィナスはグレゴリウスの七つを受け継ぎながら、「憂鬱」にあたる位置に「怠惰」を置いています。のちに虚栄に代わって傲慢が入った形が、今日よく知られる七つです。",
+      "claimIds": ["sds-aquinas", "sds-modern"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ダンテ『神曲』が描いた七つの罪",
+      "anchor": "dante"
+    },
+    {
+      "type": "paragraph",
+      "text": "14世紀の詩人ダンテは『神曲』煉獄篇で、七つの環道をもつ山を描きました。死者の魂は下から順に、傲慢、嫉妬、憤怒、怠惰、強欲、暴食、色欲の罪を清めていきます。罪ごとに異なる苦しみは、それぞれの罪の性質を映しています。",
+      "claimIds": ["sds-dante"]
+    },
+    {
+      "type": "table",
+      "caption": "『神曲』煉獄篇の七つの罪と『鋼の錬金術師』のホムンクルス",
+      "head": ["罪", "『神曲』煉獄篇", "『鋼の錬金術師』"],
+      "rows": [
+        [
+          "傲慢",
+          "重い石を背負い、身をかがめる",
+          "[プライド](/characters/fma-pride/)：最初に造られた影"
+        ],
+        [
+          "嫉妬",
+          "まぶたを針金で縫われる",
+          "[エンヴィー](/characters/fma-envy/)：見たものに姿を変える"
+        ],
+        [
+          "憤怒",
+          "濃い煙で何も見えない",
+          "[ラース](/characters/fma-wrath/)：弾丸も見切る「最強の眼」"
+        ],
+        [
+          "怠惰",
+          "休まず走り続ける",
+          "[スロウス](/characters/fma-sloth/)：「最速のホムンクルス」"
+        ],
+        [
+          "強欲",
+          "手足を縛られ、地に伏す",
+          "[グリード](/characters/fma-greed/)：体を硬くする「最強の盾」"
+        ],
+        [
+          "暴食",
+          "飢えと渇きに耐える",
+          "[グラトニー](/characters/fma-gluttony/)：何でも食べ尽くす"
+        ],
+        [
+          "色欲",
+          "炎の中を歩く",
+          "[ラスト](/characters/fma-lust/)：何でも貫く「最強の矛」"
+        ]
+      ],
+      "claimIds": ["sds-dante", "sds-fma"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『鋼の錬金術師』のホムンクルスと七つの大罪",
+      "anchor": "fma"
+    },
+    {
+      "type": "paragraph",
+      "text": "『鋼の錬金術師』のホムンクルスたちは、造り主である[お父様](/characters/fma-father/)が、自分の魂から七つの感情を切り離して生み出した存在です。最初に造られたのはプライド（傲慢）でした。傲慢をすべての罪の根としたグレゴリウスの教えと、よく響き合います。",
+      "claimIds": ["sds-fma", "sds-gregory", "sds-cmp"]
+    },
+    {
+      "type": "paragraph",
+      "text": "炎に焼かれるラスト、怠惰なのに最速のスロウスなど、『神曲』の描写と重なる部分もあります。一方で、仲間を守るグリードや、すべてを見通すラースのように、罪の名から受ける印象を裏切る人物もいます。",
+      "claimIds": ["sds-fma", "sds-dante", "sds-cmp"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "『神曲』を参照したと言えるか",
+      "text": "名前が七つの大罪に由来することは明らかですが、作者が『神曲』を参照したと語った資料は、タネトモ編集部では確認できていません。『神曲』との共通点は、同じ罪を題材にした二つの作品の比較として紹介しています。",
+      "claimIds": ["sds-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ほかの作品の七つの大罪",
+      "anchor": "others"
+    },
+    {
+      "type": "paragraph",
+      "text": "漫画『七つの大罪』では、罪の名は敵ではなく、主人公側の騎士団の称号として使われています。たとえば[マーリン](/characters/nanatsu-no-taizai-merlin/)は〈暴食の罪〉を背負う魔術師です。一方、マーリンという名は七つの罪とは別に、アーサー王伝説に由来します。",
+      "claimIds": ["sds-nnt"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "七つの大罪は、ほかの罪を生み出すもとになるとされた七つの悪徳",
+        "カッシアヌスの八つの悪徳や、グレゴリウス1世の七つの罪を経て整えられた",
+        "グレゴリウスは傲慢を、七つの罪すべての根と考えた",
+        "『鋼の錬金術師』は七つの罪をホムンクルスの名と性格に取り入れ、ときに印象を逆転させている"
+      ],
+      "claimIds": [
+        "sds-aquinas",
+        "sds-cassian",
+        "sds-gregory",
+        "sds-fma",
+        "sds-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "sds-aquinas",
+      "text": "トマス・アクィナスは、ほかの罪を生じさせる悪徳を罪源と呼び、虚栄、嫉妬、憤怒、怠惰、強欲、暴食、色欲の七つを論じる。根拠としてグレゴリウス1世を挙げ、傲慢は七つに数えず「すべての女王」とする。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第2部の1・第84問第3〜4項"
+    },
+    {
+      "id": "sds-cassian",
+      "text": "カッシアヌスは、暴食、淫蕩、金銭欲、怒り、悲しみ、アケーディア、虚栄、傲慢の八つを主要な悪徳として挙げる。",
+      "classification": "fact",
+      "sourceIds": ["cassian-institutes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『共住修道制規約』第5巻第1章"
+    },
+    {
+      "id": "sds-gregory",
+      "text": "グレゴリウス1世は傲慢を罪の女王、すべての悪の根とし、そこから虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲の七つの主要な罪が生まれるとした。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
+      "id": "sds-modern",
+      "text": "今日よく知られる七つの大罪では、グレゴリウスやアクィナスの一覧にあった虚栄の位置に傲慢が入っている。ダンテ『神曲』煉獄篇の七つの環道も、傲慢から始まる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "『神学大全』と『神曲』の一覧を編集部が比べたもの。置き換わった時期や経緯は確認していない。"
+    },
+    {
+      "id": "sds-dante",
+      "text": "煉獄の環道では、傲慢の魂は石を背負い、嫉妬の魂はまぶたを縫われ、憤怒の魂は煙に包まれ、怠惰の魂は走り、強欲の魂は地に伏し、暴食の魂は飢え、色欲の魂は炎の中を歩く。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第10〜11歌、第13歌、第16歌、第18歌、第19歌、第23歌、第25〜26歌",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "sds-fma",
+      "text": "『鋼の錬金術師』のお父様は、自分の魂を七つの大罪に分け、プライド、ラスト、グリード、エンヴィー、スロウス、グラトニー、ラースの順にホムンクルスを造った。ラストはマスタングの炎で消滅し、スロウスは最速、ラースは最強の眼、グリードは最強の盾、ラストは最強の矛をもつ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：ホムンクルス",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "sds-nnt",
+      "text": "漫画『七つの大罪』では、罪の名が騎士団〈七つの大罪〉の団員の称号に使われ、マーリンは〈暴食の罪〉を負う。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "sds-cmp",
+      "text": "『鋼の錬金術師』のホムンクルスの名は七つの大罪に由来する。人物像と『神曲』やグレゴリウスの教えとの対応は、編集部による比較である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者がこれらの書物を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "shortTitle": "七つの大罪の由来",
+  "eyecatchText": "七つの大罪",
+  "lead": "漫画やゲームでおなじみの「七つの大罪」。実は聖書にこの七つがまとめて並んでいるわけではなく、修道士たちが心の弱さを見つめる中で整えられた教えです。その成り立ちをたどり、『鋼の錬金術師』のホムンクルスたちと比べます。",
+  "characterIds": [
+    "fma-pride",
+    "fma-lust",
+    "fma-greed",
+    "fma-envy",
+    "fma-sloth",
+    "fma-gluttony",
+    "fma-wrath"
+  ]
 }

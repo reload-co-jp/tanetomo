@@ -1,0 +1,191 @@
+{
+  "id": "fma-edward",
+  "slug": "fma-edward",
+  "kind": "character",
+  "name": "エドワード・エルリック",
+  "reading": "えどわーど・えるりっく",
+  "alternativeNames": ["エド", "鋼の錬金術師"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "錬金術書",
+  "seoTitle": "エドワード（鋼の錬金術師）の紋章の元ネタは？フラメルの十字",
+  "seoDescription": "『鋼の錬金術師』のエドワード・エルリックの赤いコートにある、蛇と十字の紋章の元ネタを解説。賢者の石で金をつくったと伝えられるニコラ・フラメルの伝説と、石を求める兄弟の旅を比べます。",
+  "hook": {
+    "text": "エドワードの赤いコートの背中で目を引く、蛇のからんだ十字の紋章。よく似た図は、賢者の石で金をつくったという男、ニコラ・フラメルの書に出てくる。ただし本物のフラメルは、錬金術師ではなかったらしい。",
+    "claimIds": [
+      "fma-edward-work-coat",
+      "fma-edward-cross",
+      "fma-edward-gold",
+      "fma-edward-history"
+    ]
+  },
+  "description": {
+    "text": "史上最年少で国家錬金術師となった天才。右手と左足が鋼の義肢「機械鎧」であることから「鋼の錬金術師」と呼ばれる。元の体を取り戻すため、弟アルフォンスとともに賢者の石を求めて旅をする。",
+    "claimIds": ["fma-edward-work"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "人物そのものは作品独自の創作だが、背中の紋章と旅の目的に、フラメルをめぐる錬金術伝説の要素が使われていると考えられる。フラメルの名で刊行された書物は、蛇がはりつけにされた十字架の図と、「赤い石」で水銀を金に変えた話を伝えている。翼と冠を加えた紋章の形は、書物の記述にはない。",
+    "claimIds": [
+      "fma-edward-work",
+      "fma-edward-work-coat",
+      "fma-edward-cross",
+      "fma-edward-gold",
+      "fma-edward-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "nicolas-flamel",
+      "label": "ニコラ・フラメルの蛇と十字架",
+      "inWork": {
+        "text": "赤いコートの背中に、蛇のからむ十字と翼、冠の紋章がある。",
+        "claimIds": ["fma-edward-work-coat"]
+      },
+      "inMyth": {
+        "text": "『アブラハムの書』に、蛇がはりつけにされた十字架が描かれていた。",
+        "claimIds": ["fma-edward-cross"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "nicolas-flamel",
+      "label": "賢者の石の探究",
+      "inWork": {
+        "text": "元の体を取り戻すため、賢者の石を求めて旅をする。",
+        "claimIds": ["fma-edward-work"]
+      },
+      "inMyth": {
+        "text": "長い探究の末、「赤い石」で水銀を金に変えたと語る。",
+        "claimIds": ["fma-edward-gold"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "フラメルの物語は、探し求めた石を完成させ、金を手にする成功の物語である。エドワードは石の正体を知り、使わないことを選ぶ。伝説が「手に入れること」を語るのに対し、作品は「何を代価にするのか」を問いかけている。",
+      "claimIds": ["fma-edward-gold", "fma-edward-work-stone", "fma-edward-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "蛇と十字",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "翼と冠を加えた紋章",
+        "claimIds": ["fma-edward-work-coat"]
+      },
+      "inMyth": {
+        "text": "蛇がはりつけにされた十字架",
+        "claimIds": ["fma-edward-cross"]
+      }
+    },
+    {
+      "label": "石を求める理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "失った体を取り戻すため",
+        "claimIds": ["fma-edward-work"]
+      },
+      "inMyth": {
+        "text": "金属を銀や金に変えるため",
+        "claimIds": ["fma-edward-gold"]
+      }
+    },
+    {
+      "label": "石の結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "材料を知り、使わないと誓う",
+        "claimIds": ["fma-edward-work-stone"]
+      },
+      "inMyth": {
+        "text": "石を完成させ、金をつくる",
+        "claimIds": ["fma-edward-gold"]
+      }
+    },
+    {
+      "label": "鋼の義肢",
+      "verdict": "original",
+      "inWork": {
+        "text": "右手と左足が機械鎧",
+        "claimIds": ["fma-edward-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-edward-work",
+      "text": "エドワード・エルリックは史上最年少で国家錬金術師の称号を得た天才。「鋼の錬金術師」の二つ名は、右手と左足が鋼の義肢「機械鎧」であることに由来する。元の体を取り戻すため、弟とともに賢者の石を求めて旅をしている。",
+      "classification": "creative",
+      "sourceIds": ["work-fullmetal-alchemist", "hagaren-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "公式サイト：CHARACTER「エドワード・エルリック」"
+    },
+    {
+      "id": "fma-edward-work-stone",
+      "text": "兄弟は、賢者の石の材料が生きた人間であることを知り、体を取り戻すために石は使わないと誓う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-edward-work-coat",
+      "text": "エドワードの赤いコートの背中には、蛇のからむ十字に翼と冠を組み合わせた紋章がある。同じ紋章はアルフォンスの鎧の左肩にもある。",
+      "classification": "creative",
+      "sourceIds": ["work-fullmetal-alchemist", "fandom-fma-flamel"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Fullmetal Alchemist Wiki「Flamel」",
+      "note": "ファンが編集する資料で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-edward-cross",
+      "text": "『象形寓意図の書』によれば、フラメルが手に入れた『アブラハムの書』には、蛇がはりつけにされた十字架の絵があった。",
+      "classification": "fact",
+      "sourceIds": ["flamel-hieroglyphical-figures"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『象形寓意図の書』序",
+      "note": "フラメル名義の書物の記述であり、史実ではない。"
+    },
+    {
+      "id": "fma-edward-gold",
+      "text": "同書でフラメルは、1382年に「赤い石」を使って水銀を金に変えたと語る。",
+      "classification": "fact",
+      "sourceIds": ["flamel-hieroglyphical-figures"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『象形寓意図の書』序",
+      "note": "フラメル名義の書物の記述であり、史実ではない。"
+    },
+    {
+      "id": "fma-edward-history",
+      "text": "史実のフラメルはパリの書記で、錬金術に関わった証拠はない。錬金術師としての伝説は17世紀に現れた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nicolas-flamel"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Nicolas Flamel」：Posthumous reputation as an alchemist",
+      "note": "Wikipedia 英語版で確認。脚注の研究書は未確認。"
+    },
+    {
+      "id": "fma-edward-cmp",
+      "text": "蛇と十字の組み合わせから、エドワードの紋章は、フラメルと結びつけられてきた図像を取り入れたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者がこの紋章の由来を語った発言は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "hagaren-official",
+    "wikipedia-ja-fullmetal-alchemist",
+    "fandom-fma-flamel",
+    "flamel-hieroglyphical-figures",
+    "wikipedia-en-nicolas-flamel"
+  ],
+  "articleIds": []
+}

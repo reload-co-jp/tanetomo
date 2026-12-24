@@ -1,0 +1,36 @@
+{
+  "id": "alchemy",
+  "slug": "alchemy",
+  "name": "西洋の錬金術伝説",
+  "reading": "せいようのれんきんじゅつでんせつ",
+  "region": "フランス・スイス・ドイツ語圏",
+  "period": "14〜19世紀（実在の人物と、その死後に広まった伝説）",
+  "description": "金をつくる「賢者の石」、ガラス器の中で育つ小さな人間ホムンクルス。医師パラケルススや書記フラメルといった実在の人物の名に、後世の書物が不思議な力を結びつけていった、錬金術をめぐる伝説。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介するパラケルススとニコラ・フラメルは、どちらも実在の人物です。しかし、二人を伝説の錬金術師にした書物は、本人の著作かどうかが疑われています。ホムンクルスの製法を記す『事物の本性について』はパラケルススの死後に、フラメルが金をつくったと語る『象形寓意図の書』は17世紀に刊行されました。",
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "ホムンクルスはその後も文学に受け継がれ、ゲーテの『ファウスト』第二部では、ガラス器の中で生まれ、外へ出たいと願う存在として描かれます。タネトモでは、史実の人物の姿と、のちの書物が語る伝説を分けて紹介します。",
+      "claimIds": []
+    }
+  ],
+  "figureIds": ["paracelsus", "homunculus", "nicolas-flamel"],
+  "storyIds": [
+    "making-of-homunculus",
+    "homunculus-in-faust",
+    "flamels-projection"
+  ],
+  "sourceIds": [
+    "pseudo-paracelsus-de-natura-rerum",
+    "theatrum-paracelsicum-de-natura-rerum",
+    "dsb-paracelsus",
+    "goethe-faust-2",
+    "flamel-hieroglyphical-figures"
+  ],
+  "kind": "legend",
+  "order": 51
+}
