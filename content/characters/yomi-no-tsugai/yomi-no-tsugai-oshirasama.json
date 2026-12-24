@@ -1,0 +1,174 @@
+{
+  "id": "yomi-no-tsugai-oshirasama",
+  "slug": "yomi-no-tsugai-oshirasama",
+  "kind": "character",
+  "name": "オシラサマ",
+  "reading": "おしらさま",
+  "alternativeNames": [],
+  "workId": "yomi-no-tsugai",
+  "seoTitle": "オシラサマ（黄泉のツガイ）の元ネタは？遠野物語の馬と娘",
+  "seoDescription": "『黄泉のツガイ』のオシラサマの元ネタは、『遠野物語』などに伝わる東北の家の神。馬と夫婦になった娘が天に昇って神になったという悲しい由来と、若い女性と白馬の姿をした明るいツガイを比べます。",
+  "hook": {
+    "text": "若い女性と白馬。子ども好きで明るい『黄泉のツガイ』のオシラサマが、なぜ「馬」と一組なのか。答えは『遠野物語』にある。馬を愛し、夫婦になった娘の、あまりに悲しい物語だ。",
+    "claimIds": ["yt-oshira-work", "yt-oshira-69"]
+  },
+  "description": {
+    "text": "若い女性と白馬の姿をしたツガイで、左右様の古い友人。人間とのんびり暮らす神様のような存在で、明るく子ども好き。ある農家の女性たちと代々契約を結んでいる。",
+    "claimIds": ["yt-oshira-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "東北地方で家ごとに祀られてきた神、オシラサマをもとにしたツガイ。若い女性と白馬という一組の姿は、『遠野物語』第69話の、馬と夫婦になった娘が、殺された馬の首に乗って天に昇り、オシラサマになったという由来譚を思わせる。農家の女性と代々契約を結ぶという設定も、旧家で祀られてきた家の神という性格と重なる。明朗快活な人柄や、左右様と旧友であることは作品独自の描写である。",
+    "claimIds": [
+      "yt-oshira-work",
+      "yt-oshira-69",
+      "yt-oshira-14",
+      "yt-oshira-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "oshirasama",
+      "label": "オシラサマ（娘と馬）",
+      "inWork": {
+        "text": "若い女性と白馬の姿をしている。",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "馬と夫婦になった娘が、切り落とされた馬の首に乗って天に昇り、オシラサマになったという。",
+        "claimIds": ["yt-oshira-69"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "oshirasama",
+      "label": "家で祀られる神",
+      "inWork": {
+        "text": "ある農家の女性と、先祖代々契約を結んでいる。",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "旧家に祀られ、正月十五日に里の人々が集まって祭る。",
+        "claimIds": ["yt-oshira-14"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『遠野物語』の由来譚は、父が馬を桑の木につり下げて殺し、すがりつく娘の前でその首を斧で切り落とす、痛ましい話である。作品では娘と馬が仲よく寄り添う一組として現れ、伝承で引き裂かれた二人が、ツガイの姿でともに過ごしているようにも読める。",
+      "claimIds": ["yt-oshira-69", "yt-oshira-work", "yt-oshira-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "若い女性と白馬",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "桑の木を削って顔を描いた、布を着せた像",
+        "claimIds": ["yt-oshira-14"]
+      }
+    },
+    {
+      "label": "一組であること",
+      "verdict": "common",
+      "inWork": {
+        "text": "女性と馬で一組のツガイ",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "「双神なり」と注記される",
+        "claimIds": ["yt-oshira-14"]
+      }
+    },
+    {
+      "label": "馬との縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "白馬を伴う",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "馬と夫婦になった娘の話から生まれた神",
+        "claimIds": ["yt-oshira-69"]
+      }
+    },
+    {
+      "label": "家とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "農家の女性と代々契約を結ぶ",
+        "claimIds": ["yt-oshira-work"]
+      },
+      "inMyth": {
+        "text": "村の旧家などに祀られる",
+        "claimIds": ["yt-oshira-14"]
+      }
+    },
+    {
+      "label": "左右様との友情",
+      "verdict": "original",
+      "inWork": {
+        "text": "左右様の古い友人",
+        "claimIds": ["yt-oshira-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yt-oshira-work",
+      "text": "オシラサマは若い女性と白馬の姿をしているツガイで、左右様の旧い友人。人間とのんびり過ごす神様レベルのツガイで、明朗快活で子ども好き。先祖代々、とある農家の女性と契約を結んでおり、現在の主の孫娘とも生前契約をしている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yomi-no-tsugai",
+        "yomi-no-tsugai-official",
+        "wikipedia-ja-yomi-no-tsugai"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "公式サイト：CHARACTER「オシラサマ」／Wikipedia「黄泉のツガイ」：登場人物「オシラサマ」",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版の記述によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "yt-oshira-69",
+      "text": "昔、貧しい百姓の娘が飼い馬を愛し、ついに夫婦になった。父は馬を桑の木につり下げて殺し、死んだ馬の首にすがって泣く娘を見て、斧で馬の首を切り落とした。娘はその首に乗ったまま天に昇り去った。オシラサマはこの時から成った神で、馬をつり下げた桑の枝でその神の像を作ったという。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『遠野物語』第69話"
+    },
+    {
+      "id": "yt-oshira-14",
+      "text": "オシラサマの像は、オクナイサマと同じく桑の木を削って顔を描き、四角い布の真ん中に穴をあけて上から通し、衣裳とする。正月十五日に里人が集まって祭る。土淵村山口などの旧家「大同」に祀られていた。注に「オシラサマは双神なり」とある。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『遠野物語』第14話と注、第69話"
+    },
+    {
+      "id": "yt-oshira-cmp",
+      "text": "名前と、女性と馬という組み合わせの一致から、作品のオシラサマは『遠野物語』などに伝わる馬と娘の由来譚を踏まえていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が参照した資料を明言した発言は確認していない。"
+    }
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-yomi-no-tsugai",
+    "yomi-no-tsugai-official",
+    "wikipedia-ja-yomi-no-tsugai",
+    "yanagita-tono-monogatari"
+  ],
+  "officialImage": {
+    "pageUrl": "https://yominotsugai.com/character/oshirasama.html",
+    "imageUrl": "https://yominotsugai.com/assets/img/character/detail/ph_oshirasama_nrw.webp",
+    "label": "TVアニメ「黄泉のツガイ」公式サイト",
+    "copyright": "©Hiromu Arakawa/SQUARE ENIX, Project TSUGAI"
+  },
+  "imageId": "official-character-yomi-no-tsugai-oshirasama"
+}

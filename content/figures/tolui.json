@@ -1,0 +1,16 @@
+{
+  "id": "tolui",
+  "slug": "tolui",
+  "name": "トルイ",
+  "reading": "とるい",
+  "romanized": "Tolui",
+  "alternativeNames": ["拖雷"],
+  "type": "historical",
+  "roles": ["チンギス・カンの四男", "モンケとクビライの父"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "チンギス・カンの四男で、のちの皇帝モンケとクビライの父。父の死後に国事を担い、兄オゴタイの即位後は金への遠征で大きな戦功をあげた。病に倒れたオゴタイの身代わりとなって巫者の水を飲み、まもなく世を去ったと『元朝秘史』『元史』は伝える。",
+  "relatedFigureIds": ["toregene"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["secret-history-mongols", "yuanshi"]
+}

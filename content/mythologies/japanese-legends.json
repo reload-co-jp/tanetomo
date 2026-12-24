@@ -25,7 +25,9 @@
     "kaguya-hime",
     "nue",
     "kibitsuhiko",
-    "ura"
+    "ura",
+    "tenaga-ashinaga",
+    "oshirasama"
   ],
   "storyIds": [
     "ushiwaka-at-sojo-ga-tani",
@@ -44,7 +46,8 @@
     "kojidan",
     "taiheiki",
     "taketori-monogatari",
-    "heike-monogatari"
+    "heike-monogatari",
+    "yanagita-tono-monogatari"
   ],
   "kind": "legend",
   "order": 15

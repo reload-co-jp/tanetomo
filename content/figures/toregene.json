@@ -1,0 +1,16 @@
+{
+  "id": "toregene",
+  "slug": "toregene",
+  "name": "ドレゲネ",
+  "reading": "どれげね",
+  "romanized": "Töregene",
+  "alternativeNames": ["トレゲネ", "脱列哥那", "昭慈皇后"],
+  "type": "historical",
+  "roles": ["オゴタイの皇后", "グユクの母"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "モンゴル帝国第2代皇帝オゴタイの皇后で、第3代皇帝グユクの母（1246年没）。1241年にオゴタイが没すると、5年にわたって国政を執り、1246年にグユクを皇帝に立てた。『元史』は乃馬真（ナイマン）氏の出身で、名を脱列哥那と記す。",
+  "relatedFigureIds": ["fatima-khatun", "tolui"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["yuanshi", "juvayni-world-conqueror"]
+}

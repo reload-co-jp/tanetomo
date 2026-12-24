@@ -1,0 +1,15 @@
+{
+  "id": "tenaga-ashinaga",
+  "slug": "tenaga-ashinaga",
+  "name": "手長足長",
+  "reading": "てながあしなが",
+  "alternativeNames": ["手長", "足長"],
+  "type": "giant",
+  "roles": ["巨人"],
+  "mythologyIds": ["japanese-legends"],
+  "description": "東北や北陸などに伝わる、手足が異常に長い巨人。手の長い「手長」と足の長い「足長」の一組として語られることが多い。会津では、空を雲で覆って作物を枯らしたため、旅の僧侶によって磐梯山に封じられたといい、鳥海山では旅人をさらって食べたという。手の長い人と足の長い人の国は、中国の『山海経』にも見える。",
+  "relatedFigureIds": ["oshirasama"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-tenaga-ashinaga", "shanhaijing"]
+}

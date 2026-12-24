@@ -1,0 +1,17 @@
+{
+  "id": "fatima-khatun",
+  "slug": "fatima-khatun",
+  "name": "ファーティマ・ハトゥン",
+  "reading": "ふぁーてぃま・はとぅん",
+  "originalName": "فاطمه خاتون",
+  "romanized": "Fāṭima Khātūn",
+  "alternativeNames": ["ファーティマ"],
+  "type": "historical",
+  "roles": ["皇后ドレゲネの側近"],
+  "mythologyIds": ["mongol-empire"],
+  "description": "モンゴル帝国の皇后ドレゲネに仕えたペルシア出身の女性（1246年没）。モンゴル軍の捕虜となってカラコルムに来たのち、ドレゲネの腹心として国政に大きな影響力をもった。グユクの即位後、その弟コデンに魔術をかけたと訴えられ、処刑された。ジュヴァイニーの『世界征服者の歴史』に独立した章がある。",
+  "relatedFigureIds": ["toregene"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["juvayni-world-conqueror"]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "oshirasama",
+  "slug": "oshirasama",
+  "name": "オシラサマ",
+  "reading": "おしらさま",
+  "alternativeNames": ["おしら様"],
+  "type": "god",
+  "roles": ["家の神"],
+  "mythologyIds": ["japanese-legends"],
+  "description": "東北地方の家々で祀られてきた神。桑の木を削って顔を描いた像に、布の衣裳を着せて祀る。『遠野物語』は、馬と夫婦になった娘が、父に切り落とされた馬の首に乗って天に昇り、オシラサマになったという由来を伝えている。",
+  "relatedFigureIds": ["tenaga-ashinaga"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["yanagita-tono-monogatari"]
+}

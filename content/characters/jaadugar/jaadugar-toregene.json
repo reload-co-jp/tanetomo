@@ -1,0 +1,173 @@
+{
+  "id": "jaadugar-toregene",
+  "slug": "jaadugar-toregene",
+  "kind": "character",
+  "name": "ドレゲネ",
+  "reading": "どれげね",
+  "alternativeNames": [],
+  "workId": "jaadugar",
+  "seoTitle": "ドレゲネ（天幕のジャードゥーガル）の元ネタは？史実の皇后",
+  "seoDescription": "『天幕のジャードゥーガル』のドレゲネの元ネタは、モンゴル帝国第2代皇帝オゴタイの皇后ドレゲネ。夫の死後5年にわたって国政を執った史実と、夫と帝国を憎む作品のドレゲネを『元史』などをもとに比べます。",
+  "hook": {
+    "text": "皇帝が世を去ったあと、世界最大の帝国を5年ものあいだ動かしたのは、一人の皇后だった。『元史』が伝えるドレゲネである。『天幕のジャードゥーガル』は、その彼女の胸の内に、帝国と夫への深い恨みを置いた。",
+    "claimIds": ["ja-toregene-myth", "ja-toregene-work"]
+  },
+  "description": {
+    "text": "オゴタイの第六妃で、ナイマン族の出身。最初の夫ダイル・ウスンをモンゴルに討たれ、その討伐を指揮したオゴタイの妃とされた。モンゴルへの恨みを胸に秘め、シタラとの出会いをきっかけに、ともに帝国に抗う決意を固める。",
+    "claimIds": ["ja-toregene-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "モンゴル帝国第2代皇帝オゴタイの皇后で、第3代皇帝グユクの母である、実在のドレゲネ本人として描かれる。『元史』が記すナイマン（乃馬真）の出自と、『集史』が伝えるメルキト族の長ダイル・ウスンの妃だったという経歴は、作品ではナイマン族からメルキト族へ嫁いだ過去として一つにまとめられている。前の夫を討たれた恨みから帝国への復讐を志すという心の内は、史料の少ない部分を埋めた作品の創作である。",
+    "claimIds": [
+      "ja-toregene-myth",
+      "ja-toregene-merkit",
+      "ja-toregene-work",
+      "ja-toregene-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "toregene",
+      "label": "ドレゲネ（オゴタイの皇后）",
+      "inWork": {
+        "text": "オゴタイの第六妃で、グユクの母。",
+        "claimIds": ["ja-toregene-work"]
+      },
+      "inMyth": {
+        "text": "オゴタイの皇后で、のちの第3代皇帝グユクを生んだ。",
+        "claimIds": ["ja-toregene-myth"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "toregene",
+      "label": "メルキト族の長の妃だった過去",
+      "inWork": {
+        "text": "メルキト族の長ダイル・ウスンに嫁ぐが、部族はモンゴルに討たれ、オゴタイの妃となる。",
+        "claimIds": ["ja-toregene-work"]
+      },
+      "inMyth": {
+        "text": "『集史』では、ダイル・ウスンの妃だったが、メルキト討伐で捕らえられオゴタイに与えられたとされる。",
+        "claimIds": ["ja-toregene-merkit"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史書のドレゲネは、皇帝亡きあとに国政を執り、息子グユクを皇帝に立てた政治家として現れる。作品はその前の時代にさかのぼり、部族を滅ぼされて敵の妃となった女性の孤独から物語を始めている。",
+      "claimIds": ["ja-toregene-myth", "ja-toregene-work", "ja-toregene-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "オゴタイの第六妃で、グユクの母",
+        "claimIds": ["ja-toregene-work"]
+      },
+      "inMyth": {
+        "text": "「六皇后」と呼ばれ、グユクを生む",
+        "claimIds": ["ja-toregene-sixth", "ja-toregene-myth"]
+      }
+    },
+    {
+      "label": "最初の夫",
+      "verdict": "common",
+      "inWork": {
+        "text": "メルキト族の長ダイル・ウスン",
+        "claimIds": ["ja-toregene-work"]
+      },
+      "inMyth": {
+        "text": "『集史』ではダイル・ウスンの妃とされる",
+        "claimIds": ["ja-toregene-merkit"]
+      }
+    },
+    {
+      "label": "ファーティマとの関係",
+      "verdict": "common",
+      "inWork": {
+        "text": "シタラ（ファーティマ）を侍女とし、結託する",
+        "claimIds": ["ja-toregene-work"]
+      },
+      "inMyth": {
+        "text": "国政をファーティマの助言と才覚に委ねる",
+        "claimIds": ["ja-toregene-fatima"]
+      }
+    },
+    {
+      "label": "帝国への恨み",
+      "verdict": "original",
+      "inWork": {
+        "text": "夫を敵視し、帝国への復讐を志す",
+        "claimIds": ["ja-toregene-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "ja-toregene-work",
+      "text": "ドレゲネはナイマン族の出身で、オゴタイの第六妃。メルキト族の長ダイル・ウスンに嫁いだが、部族はモンゴルに降伏し、ダイルらはオゴタイの指揮する軍に討たれた。オゴタイの妃となってグユクを産むが、モンゴルへの深い恨みを秘めて夫を敵視し、シタラと出会ってともに帝国に抗う決意を固める。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jaadugar",
+        "jaadugar-official",
+        "wikipedia-ja-jaadugar"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "公式サイト：CHARACTER「ドレゲネ」「ダイル」／Wikipedia「天幕のジャードゥーガル」：登場人物",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版の記述によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "ja-toregene-myth",
+      "text": "太宗（オゴタイ）の昭慈皇后は名を脱列哥那（ドレゲネ）といい、乃馬真氏で、定宗（グユク）を生んだ。1241年に太宗が没すると、皇后は称制して国政を5年執り、丙午の年（1246年）に諸王百官を集めて定宗を立てた。",
+      "classification": "fact",
+      "sourceIds": ["yuanshi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『元史』巻114 后妃伝「昭慈皇后」"
+    },
+    {
+      "id": "ja-toregene-sixth",
+      "text": "オゴタイの死後の壬寅の年（1242年）春、六皇后の乃馬真氏が称制を始めた。",
+      "classification": "fact",
+      "sourceIds": ["yuanshi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『元史』巻2 太宗本紀・定宗本紀"
+    },
+    {
+      "id": "ja-toregene-merkit",
+      "text": "『集史』は、ドレゲネをウハズ・メルキト族の出身とし、部族長ダイル・ウスンの妃、またはトクトア・ベキの子の妃だったが、メルキト討伐で捕らえられてオゴタイに与えられたと伝える。『元史』はナイマン族の出身とする。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-toregene"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ドレゲネ」：生涯「出自」",
+      "note": "『集史』本文での照合は未実施。『元史』の記述は巻114で確認した。"
+    },
+    {
+      "id": "ja-toregene-fatima",
+      "text": "ドレゲネの時代、ファーティマはその側で大きな影響力を得て、国のあらゆる政務がその助言と才覚に委ねられたという。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Boyle 英訳第1巻 第34章 p.243"
+    },
+    {
+      "id": "ja-toregene-cmp",
+      "text": "作品は、史料に残らないドレゲネの心情を、部族を滅ぼされた恨みとして描き、のちに国政を握る皇后の動機を創作で補っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-jaadugar",
+    "jaadugar-official",
+    "wikipedia-ja-jaadugar",
+    "yuanshi",
+    "wikipedia-ja-toregene",
+    "juvayni-world-conqueror"
+  ]
+}

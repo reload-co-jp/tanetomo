@@ -1,0 +1,172 @@
+{
+  "id": "jaadugar-tolui",
+  "slug": "jaadugar-tolui",
+  "kind": "character",
+  "name": "トルイ",
+  "reading": "とるい",
+  "alternativeNames": [],
+  "workId": "jaadugar",
+  "seoTitle": "トルイ（天幕のジャードゥーガル）の元ネタは？兄の身代わりの伝承",
+  "seoDescription": "『天幕のジャードゥーガル』のトルイの元ネタは、チンギス・カンの四男トルイ。兄オゴタイの病を引き受けて呪いの水を飲んだという『元朝秘史』『元史』の記述と、作品での描かれ方を比べます（作品の展開に触れます）。",
+  "hook": {
+    "text": "病に倒れた兄の皇帝を救うため、巫者がまじないをかけた水を飲みほし、身代わりとなって死ぬ。『元朝秘史』が語るトルイの最期は、まるで美しい兄弟愛の物語だ。だが、もしその水に別の誰かの思惑が混じっていたとしたら？",
+    "claimIds": ["ja-tolui-myth", "ja-tolui-work"]
+  },
+  "description": {
+    "text": "チンギス・カンの第四皇子。帝国最大の軍事力をもち、他国への侵攻を繰り返す。シタラの暮らすトゥースを制圧した軍を率い、学者一家の『原論』の写本を奪った。",
+    "claimIds": ["ja-tolui-work"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "チンギス・カンの四男で、のちの皇帝モンケとクビライの父である、実在のトルイ本人として描かれる。病の兄オゴタイの身代わりに水を飲んで世を去るという最期は、『元朝秘史』と『元史』の記述に沿っている。史書では巫者の水によって兄の災いを引き受けた話として語られるが、作品はその水を、トルイ家の力を警戒するオゴタイの妃ボラクチンが仕込んだものとし、宮廷の謀略として描き直している。",
+    "claimIds": [
+      "ja-tolui-myth",
+      "ja-tolui-yuanshi",
+      "ja-tolui-work",
+      "ja-tolui-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "tolui",
+      "label": "トルイ（兄の身代わり）",
+      "inWork": {
+        "text": "病に倒れた兄オゴタイの身代わりとなるため、「悪霊を封じた水」を飲んで急死する。",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "病の兄の身代わりを申し出て、巫者がまじないを唱えた水を飲み、まもなく死んだ。",
+        "claimIds": ["ja-tolui-myth"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "tolui",
+      "label": "チンギス・カンの四男",
+      "inWork": {
+        "text": "帝国最大の軍事力をもつ第四皇子。",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "太祖の第四子で、太祖の死後、国事を担った。",
+        "claimIds": ["ja-tolui-yuanshi"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『元朝秘史』では、トルイは自分から身代わりを申し出て水を飲み、残される妻子を兄に託して死ぬ。『元史』では、水を飲んだあと兄は回復し、トルイは北へ帰る途中で病死する。作品は「水を飲んで死んだ」という史書の謎めいた記述に、毒と政治の思惑という答えを与えている。",
+      "claimIds": [
+        "ja-tolui-myth",
+        "ja-tolui-yuanshi",
+        "ja-tolui-work",
+        "ja-tolui-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "生まれ",
+      "verdict": "common",
+      "inWork": {
+        "text": "チンギス・カンの第四皇子",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "太祖（チンギス・カン）の第四子",
+        "claimIds": ["ja-tolui-yuanshi"]
+      }
+    },
+    {
+      "label": "身代わりの水",
+      "verdict": "common",
+      "inWork": {
+        "text": "病の兄を救うため、水を飲む",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "巫者がまじないを唱えた水を飲む",
+        "claimIds": ["ja-tolui-myth"]
+      }
+    },
+    {
+      "label": "水の正体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ボラクチンが仕込んだ水",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "巫者が祓いやまじないに用いた水",
+        "claimIds": ["ja-tolui-myth", "ja-tolui-yuanshi"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "水を飲んで急死する",
+        "claimIds": ["ja-tolui-work"]
+      },
+      "inMyth": {
+        "text": "『元史』では数日後、北へ帰る途中で病死",
+        "claimIds": ["ja-tolui-yuanshi"]
+      }
+    },
+    {
+      "label": "『原論』の写本",
+      "verdict": "original",
+      "inWork": {
+        "text": "学者一家から写本を奪う",
+        "claimIds": ["ja-tolui-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "ja-tolui-work",
+      "text": "トルイはモンゴル帝国皇帝チンギス・カンの第四皇子で、帝国最大の軍事力をもち、他国への侵攻を繰り返す。トゥースを制圧した軍勢を指揮し、『原論』の写本を奪った。金との戦いののち、病に倒れたオゴタイの身代わりとなるため、ボラクチンが仕込んだ「悪霊を封じた水」を飲んで急死する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jaadugar",
+        "jaadugar-official",
+        "wikipedia-ja-jaadugar"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "公式サイト：CHARACTER「トルイ」／Wikipedia「天幕のジャードゥーガル」：登場人物「トルイ」",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版の記述によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "ja-tolui-myth",
+      "text": "金への遠征中、オゴタイが病で口がきけなくなった。巫者は金国の山川の神の祟りであり、親族が身代わりになるほかないと占った。トルイは身代わりを申し出て、巫者がまじないを唱えた水を飲み、妻子を兄に託して、まもなく死んだ。",
+      "classification": "fact",
+      "sourceIds": ["secret-history-mongols"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『元朝秘史』十五巻本 巻14（卯年の金国遠征の段）"
+    },
+    {
+      "id": "ja-tolui-yuanshi",
+      "text": "トルイ（拖雷）は太祖の第四子で、太祖の死後に国事を担った。太宗（オゴタイ）が重病になると、天地に祈って身代わりを願い、巫者が祓いに用いた水を飲んだ。数日で太宗は回復し、トルイはともに北へ帰る途中で病にかかって没した。長子は憲宗（モンケ）、四子は世祖（クビライ）。",
+      "classification": "fact",
+      "sourceIds": ["yuanshi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『元史』巻115 睿宗伝"
+    },
+    {
+      "id": "ja-tolui-cmp",
+      "text": "作品は、史書が身代わりの物語として伝えるトルイの死を、皇帝の家とトルイ家の力関係をめぐる謀略として読みかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "articleIds": [],
+  "sourceIds": [
+    "work-jaadugar",
+    "jaadugar-official",
+    "wikipedia-ja-jaadugar",
+    "secret-history-mongols",
+    "yuanshi"
+  ]
+}

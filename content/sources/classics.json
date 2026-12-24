@@ -1401,5 +1401,49 @@
     "url": "https://www.hplovecraft.com/writings/texts/fiction/rw.aspx",
     "urlLabel": "The H. P. Lovecraft Archive（英語原文）",
     "notes": "先祖の館を修復して移り住んだ語り手が、壁の中を走る鼠の音に導かれて、館の地下に隠された一族の秘密にたどり着く短編。章立てはなく、箇所は場面で示す。"
+  },
+  {
+    "id": "juvayni-world-conqueror",
+    "title": "世界征服者の歴史",
+    "originalTitle": "Tārīkh-i Jahān-gushāy",
+    "author": "アラーウッディーン・アターマリク・ジュヴァイニー",
+    "translator": "J. A. ボイル英訳（The History of the World-Conqueror, 1958）",
+    "type": "primary",
+    "publishedPeriod": "13世紀",
+    "url": "https://archive.org/details/historyoftheworl011691mbp",
+    "urlLabel": "Internet Archive（Boyle 英訳 第1巻）",
+    "notes": "モンゴル帝国に仕えたペルシアの歴史家ジュヴァイニーが、チンギス・カンとその後継者たちの征服を記した歴史書。ファーティマ・ハトゥンについて独立した章がある。箇所は Boyle 英訳第1巻の章とページで示す。"
+  },
+  {
+    "id": "yuanshi",
+    "title": "元史",
+    "originalTitle": "元史",
+    "author": "宋濂ほか",
+    "type": "primary",
+    "publishedPeriod": "1370年（明）",
+    "url": "https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2",
+    "urlLabel": "Wikisource（原文）",
+    "notes": "モンゴル帝国と元の歴史を記した正史。箇所は巻と伝の名で示す。"
+  },
+  {
+    "id": "secret-history-mongols",
+    "title": "元朝秘史",
+    "originalTitle": "元朝秘史（モンゴル秘史）",
+    "author": "作者不詳",
+    "type": "primary",
+    "publishedPeriod": "13世紀（漢字音写・漢訳本は明代）",
+    "url": "https://zh.wikisource.org/wiki/%E5%85%83%E6%9C%9D%E7%A7%98%E5%8F%B2",
+    "urlLabel": "Wikisource（明代の漢訳・十五巻本）",
+    "notes": "チンギス・カンの祖先からオゴタイの時代までを語るモンゴルの歴史書。モンゴル語原文を漢字で音写し、漢訳を付けた形で伝わる。箇所は Wikisource 掲載の十五巻本の巻で示す。"
+  },
+  {
+    "id": "yanagita-tono-monogatari",
+    "title": "遠野物語",
+    "author": "柳田国男",
+    "type": "primary",
+    "publishedPeriod": "1910年",
+    "url": "https://www.aozora.gr.jp/cards/001566/files/52504_49667.html",
+    "urlLabel": "青空文庫",
+    "notes": "岩手県遠野の佐々木鏡石（喜善）が語った土地の伝承を、柳田国男が書きとめた説話集。箇所は話の番号で示す。"
   }
 ]
