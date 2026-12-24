@@ -1,0 +1,205 @@
+{
+  "id": "fma-pride",
+  "slug": "fma-pride",
+  "kind": "character",
+  "name": "プライド",
+  "reading": "ぷらいど",
+  "alternativeNames": ["傲慢", "セリム・ブラッドレイ", "始まりのホムンクルス"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "プライド（鋼の錬金術師）の元ネタは？七つの大罪「傲慢」",
+  "seoDescription": "『鋼の錬金術師』のプライドことセリム・ブラッドレイの元ネタは、キリスト教の七つの大罪の一つ「傲慢」。最初のホムンクルスという設定と、傲慢をすべての罪の根とした教えのつながりを解説します。",
+  "hook": {
+    "text": "最初に生まれたホムンクルスは、なぜ「傲慢」なのか。6世紀の教皇グレゴリウス1世は、傲慢こそすべての罪の根であり、七つの罪はそこから生まれると説いた。",
+    "claimIds": ["fma-pride-work", "fma-pride-sin"]
+  },
+  "description": {
+    "text": "「傲慢」の名をもつ「始まりのホムンクルス」。大総統の養子セリム・ブラッドレイとして暮らす少年の姿をしているが、本体は無数の目と口をもつ巨大な影である。",
+    "claimIds": ["fma-pride-work"]
+  },
+  "nameOrigin": {
+    "text": "英語の pride（傲慢）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-pride-work", "fma-pride-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「傲慢」を名にもつ。グレゴリウス1世は傲慢を「罪の女王」と呼び、ほかの罪がそこから生まれる根とした。最初に造られ、ホムンクルスたちを率いるプライドの立場は、この教えとよく合う。少年の姿や影の体は作品独自の設定である。",
+    "claimIds": [
+      "fma-pride-work",
+      "fma-pride-work-story",
+      "fma-pride-sin",
+      "fma-pride-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "傲慢（七つの大罪）",
+      "inWork": {
+        "text": "「傲慢（pride）」の名をもち、1番目に造られた。「お父様」の本来の姿に似せて造られた。",
+        "claimIds": ["fma-pride-work"]
+      },
+      "inMyth": {
+        "text": "傲慢は「罪の女王」であり、すべての悪の根とされる。虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲の七つの主要な罪は、この根から生まれるという。",
+        "claimIds": ["fma-pride-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の傲慢",
+      "inWork": {
+        "text": "巨大な影を自在に操り、相手を切り裂き、飲み込む。",
+        "claimIds": ["fma-pride-work", "fma-pride-work-swallow"]
+      },
+      "inMyth": {
+        "text": "煉獄の第1の環道では、傲慢の罪を犯した魂たちが、重い石を背負い、体を折り曲げて歩いている。",
+        "claimIds": ["fma-pride-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-pride-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-pride-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の傲慢な者たちは、重い石に押しつぶされ、低く身をかがめることで謙虚さを学ぶ。プライドもまた、力を失って小さな子どもに戻り、人の手で育てられることになる。高みから引き下ろされて、やり直す機会を得るという流れが重なって見える。",
+      "claimIds": ["fma-pride-work-story", "fma-pride-dante", "fma-pride-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "傲慢（pride）",
+        "claimIds": ["fma-pride-work"]
+      },
+      "inMyth": {
+        "text": "すべての悪の根とされる罪",
+        "claimIds": ["fma-pride-sin"]
+      }
+    },
+    {
+      "label": "ほかの罪との関係",
+      "verdict": "common",
+      "inWork": {
+        "text": "最初に造られ、ほかのホムンクルスを率いる",
+        "claimIds": ["fma-pride-work"]
+      },
+      "inMyth": {
+        "text": "七つの罪が生まれ出る根",
+        "claimIds": ["fma-pride-sin"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "記憶のない子どもに戻り、育て直される",
+        "claimIds": ["fma-pride-work-story"]
+      },
+      "inMyth": {
+        "text": "石を背負って身を低くし、罪を清める",
+        "claimIds": ["fma-pride-dante"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "少年の姿と、無数の目をもつ影",
+        "claimIds": ["fma-pride-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-pride-work",
+      "text": "「傲慢（pride）」の名をもち、最初に造られたホムンクルス。「お父様」の魂から切り離され、その本来の姿に似せてある。大総統の養子セリム・ブラッドレイとして暮らすが、本体は無数の目と鋭い歯の口をもつ影で、自在に形を変える。ホムンクルスたちのリーダー的存在である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：プライド",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-pride-work-story",
+      "text": "ホーエンハイムは、傲慢こそが「お父様」の本質であり、だから最初に切り離されたと指摘する。約束の日のあと、ホムンクルスでただ一人生き残り、記憶のない子どもとしてブラッドレイ夫人に育てられる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：プライド",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-pride-work-swallow",
+      "text": "プライドの影は槍のように伸ばして攻撃でき、相手を飲み込んで命ごと取り込むこともできる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：プライド",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-pride-dante",
+      "text": "煉獄の第1の環道では、傲慢の罪を犯した魂たちが、重い石を背負い、体を折り曲げて歩いている。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第10歌115〜139行、第11歌52〜72行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-pride-sin",
+      "text": "傲慢は「罪の女王」であり、すべての悪の根とされる。虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲の七つの主要な罪は、この根から生まれるという。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
+      "id": "fma-pride-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-pride-cmp",
+      "text": "「傲慢」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "gregory-moralia",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

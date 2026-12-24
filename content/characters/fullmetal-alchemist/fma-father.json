@@ -151,11 +151,15 @@
       }
     },
     {
-      "label": "七つの感情",
-      "verdict": "original",
+      "label": "七つの大罪",
+      "verdict": "arranged",
       "inWork": {
-        "text": "自分の魂を七つに分け、大罪の名をもつ者たちを作る",
+        "text": "自分の魂を七つに分け、大罪の名をもつ者たちを造る",
         "claimIds": ["fma-father-work-sins"]
+      },
+      "inMyth": {
+        "text": "傲慢という根から七つの罪が生まれる",
+        "claimIds": ["fma-father-sins"]
       }
     }
   ],
@@ -231,6 +235,14 @@
       "sourceLocation": "『ファウスト』第二部第2幕「エーゲ海の岩の入り江」"
     },
     {
+      "id": "fma-father-sins",
+      "text": "グレゴリウス1世は、傲慢をすべての悪の根とし、虚栄、嫉妬、憤怒、憂鬱、強欲、暴食、色欲の七つの主要な罪がそこから生まれるとした。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
       "id": "fma-father-cmp",
       "text": "ホムンクルスという名、血との関わり、生まれながらの知識、ガラスの中という条件の一致から、お父様は錬金術書と文学が伝えるホムンクルス像を踏まえていると考えられる。",
       "classification": "editorial",
@@ -243,7 +255,8 @@
     "work-fullmetal-alchemist",
     "wikipedia-ja-fullmetal-alchemist-characters",
     "pseudo-paracelsus-de-natura-rerum",
-    "goethe-faust-2"
+    "goethe-faust-2",
+    "gregory-moralia"
   ],
-  "articleIds": []
+  "articleIds": ["seven-deadly-sins"]
 }

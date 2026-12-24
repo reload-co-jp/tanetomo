@@ -1,0 +1,222 @@
+{
+  "id": "fma-greed",
+  "slug": "fma-greed",
+  "kind": "character",
+  "name": "グリード",
+  "reading": "ぐりーど",
+  "alternativeNames": ["強欲"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "グリード（鋼の錬金術師）の元ネタは？七つの大罪「強欲」",
+  "seoDescription": "『鋼の錬金術師』のグリードの元ネタは、キリスト教の七つの大罪の一つ「強欲」。思いやりを失わせるとされた罪が、仲間を守る男になるまでを、グレゴリウスの教えやダンテ『神曲』と比べて解説します。",
+  "hook": {
+    "text": "金も女も命も、この世のすべてが欲しい。そう言い切った男が、最後に「なんもいらねぇや」と満ち足りて消えていく。七つの大罪の「強欲」は、どうして仲間を守る男になったのか。",
+    "claimIds": ["fma-greed-work", "fma-greed-work-story"]
+  },
+  "description": {
+    "text": "「強欲」の名をもつホムンクルス。欲望のままに生きるため「お父様」のもとを去り、はみ出し者の部下たちを束ねる。体をダイヤモンド並みの硬さに変える「最強の盾」を使う。",
+    "claimIds": ["fma-greed-work"]
+  },
+  "nameOrigin": {
+    "text": "英語の greed（強欲）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-greed-work", "fma-greed-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「強欲」を名にもつ。原典の強欲は、富などの外にあるものを際限なく求める罪で、人への思いやりを失わせるとされる。作品のグリードは欲しがる心を仲間にまで広げ、「自分のもの」だからこそ部下を守る。罪が思いやりに変わる、大胆な読みかえである。",
+    "claimIds": [
+      "fma-greed-work",
+      "fma-greed-work-story",
+      "fma-greed-sin",
+      "fma-greed-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "強欲（七つの大罪）",
+      "inWork": {
+        "text": "「強欲（greed）」の名をもち、3番目に造られた。左手の甲にウロボロスの紋章がある。",
+        "claimIds": ["fma-greed-work"]
+      },
+      "inMyth": {
+        "text": "強欲からは、裏切り、詐欺、偽り、不安、暴力、そして思いやりを拒むかたくなな心が生まれるとされる。",
+        "claimIds": ["fma-greed-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の強欲",
+      "inWork": {
+        "text": "体をダイヤモンド並みに硬くして、攻撃をはね返す。",
+        "claimIds": ["fma-greed-work"]
+      },
+      "inMyth": {
+        "text": "煉獄の第5の環道では、強欲の罪を犯した魂たちが地面にうつぶせになり、手足を縛られたまま動けずにいる。地上のものにばかり目を向けていたためだという。",
+        "claimIds": ["fma-greed-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-greed-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-greed-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "グレゴリウスは、強欲から裏切りや偽りが生まれるとした。グリードはその反対に、嘘をつかないことを信条とし、その信条を一度だけ破るのも仲間を救うためである。欲を捨てるのではなく、欲を突きつめた先に仲間を見つける点に、作品独自の面白さがある。",
+      "claimIds": [
+        "fma-greed-work-lie",
+        "fma-greed-work-story",
+        "fma-greed-sin",
+        "fma-greed-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "強欲（greed）",
+        "claimIds": ["fma-greed-work"]
+      },
+      "inMyth": {
+        "text": "七つの主要な罪の一つ",
+        "claimIds": ["fma-greed-sin"]
+      }
+    },
+    {
+      "label": "他人への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "所有物だと言って部下を守る",
+        "claimIds": ["fma-greed-work"]
+      },
+      "inMyth": {
+        "text": "思いやりを拒む、かたくなな心を生む",
+        "claimIds": ["fma-greed-sin"]
+      }
+    },
+    {
+      "label": "自由",
+      "verdict": "different",
+      "inWork": {
+        "text": "造り主のもとを去り、自由に生きる",
+        "claimIds": ["fma-greed-work-story"]
+      },
+      "inMyth": {
+        "text": "手足を縛られ、地に伏して動けない",
+        "claimIds": ["fma-greed-dante"]
+      }
+    },
+    {
+      "label": "欲の終わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "仲間こそ望みだったと知り、満足する",
+        "claimIds": ["fma-greed-work-story"]
+      },
+      "inMyth": {
+        "text": "地上のものへの執着を清める",
+        "claimIds": ["fma-greed-dante"]
+      }
+    },
+    {
+      "label": "最強の盾",
+      "verdict": "original",
+      "inWork": {
+        "text": "炭素の結びつきを変えて体を硬くする",
+        "claimIds": ["fma-greed-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-greed-work",
+      "text": "「強欲（greed）」の名をもち、3番目に造られたホムンクルス。「お父様」の魂から切り離された。左手の甲にウロボロスの紋章がある。この世のあらゆるものを欲しがり、部下を自分の所有物と言いながら守ろうとする。体内の炭素の結びつきを変え、体をダイヤモンド並みに硬くする「最強の盾」を能力とする。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グリード",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-greed-work-story",
+      "text": "約100年前に「お父様」のもとを去った。のちに賢者の石に戻され、シン国の皇子リンの体に宿って復活する。最後は本当に欲しかったものが仲間だったと認め、リンを巻き込まないよう自分から離れて「お父様」に抗い、「なんもいらねぇや」と満足して消滅した。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グリード",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-greed-work-lie",
+      "text": "グリードは嘘をつかないことを信条とするが、最後の戦いでリンを巻き込まずに離れる際、その信条を破った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グリード",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-greed-dante",
+      "text": "煉獄の第5の環道では、強欲の罪を犯した魂たちが地面にうつぶせになり、手足を縛られたまま動けずにいる。地上のものにばかり目を向けていたためだという。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第19歌70〜75行、112〜126行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-greed-sin",
+      "text": "強欲からは、裏切り、詐欺、偽り、不安、暴力、そして思いやりを拒むかたくなな心が生まれるとされる。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
+      "id": "fma-greed-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-greed-cmp",
+      "text": "「強欲」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "gregory-moralia",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

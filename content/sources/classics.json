@@ -1480,5 +1480,50 @@
     "url": "https://alchemywebsite.com/flam_h0.html",
     "urlLabel": "The Alchemy Website",
     "notes": "フラメルの名で17世紀に刊行された錬金術書。『アブラハムの書』の入手と、金属を銀や金に変えた次第を一人称で語る。実際にフラメルが書いたものとは考えられていない。英訳の電子テキストを参照した。"
+  },
+  {
+    "id": "gregory-moralia",
+    "title": "ヨブ記講解（道徳論）",
+    "originalTitle": "Moralia in Iob",
+    "author": "グレゴリウス1世",
+    "type": "translation",
+    "publishedPeriod": "6世紀末",
+    "url": "http://www.lectionarycentral.com/GregoryMoralia/Book31.html",
+    "urlLabel": "Lectionary Central",
+    "notes": "教皇グレゴリウス1世による『ヨブ記』の注解。第31巻で、傲慢を根とする七つの主要な罪を挙げる。英訳の電子テキストを参照した。"
+  },
+  {
+    "id": "cassian-institutes",
+    "title": "共住修道制規約",
+    "originalTitle": "De institutis coenobiorum",
+    "author": "ヨハネス・カッシアヌス",
+    "type": "translation",
+    "publishedPeriod": "5世紀前半",
+    "url": "https://www.newadvent.org/fathers/350705.htm",
+    "urlLabel": "New Advent",
+    "notes": "修道士の生活と心の戦いを説いた書。第5巻以下で八つの主要な悪徳を論じる。英訳の電子テキストを参照した。"
+  },
+  {
+    "id": "aquinas-summa",
+    "title": "神学大全",
+    "originalTitle": "Summa Theologiae",
+    "author": "トマス・アクィナス",
+    "type": "translation",
+    "publishedPeriod": "13世紀後半",
+    "url": "https://www.newadvent.org/summa/2084.htm",
+    "urlLabel": "New Advent",
+    "notes": "第2部の1・第84問で、七つの罪源がなぜ「源」と呼ばれるのかを論じる。英訳の電子テキストを参照した。"
+  },
+  {
+    "id": "dante-purgatorio",
+    "title": "神曲 煉獄篇",
+    "originalTitle": "Purgatorio",
+    "author": "ダンテ・アリギエーリ",
+    "translator": "H. W. ロングフェロー（英訳）",
+    "type": "translation",
+    "publishedPeriod": "14世紀前半",
+    "url": "https://www.gutenberg.org/ebooks/1002",
+    "urlLabel": "Project Gutenberg",
+    "notes": "七つの罪を清める煉獄の山を描く。ロングフェロー訳を参照した。箇所は歌と行で示す。"
   }
 ]

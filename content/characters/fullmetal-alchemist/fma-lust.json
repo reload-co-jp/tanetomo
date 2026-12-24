@@ -1,0 +1,194 @@
+{
+  "id": "fma-lust",
+  "slug": "fma-lust",
+  "kind": "character",
+  "name": "ラスト",
+  "reading": "らすと",
+  "alternativeNames": ["色欲", "ソラリス"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "ラスト（鋼の錬金術師）の元ネタは？七つの大罪「色欲」と炎",
+  "seoDescription": "『鋼の錬金術師』のラストの元ネタは、キリスト教の七つの大罪の一つ「色欲」。焔の錬金術師に焼かれる最期と、ダンテ『神曲』煉獄篇で色欲の罪を清める炎の場面を比べ、共通点と違いを解説します。",
+  "hook": {
+    "text": "すべてを貫く爪をもつ美女ラストは、焔の錬金術師の炎に焼かれて消える。ダンテの『神曲』で、色欲の罪を清めるものもまた、燃えさかる炎だった。",
+    "claimIds": ["fma-lust-work", "fma-lust-work-story", "fma-lust-dante"]
+  },
+  "description": {
+    "text": "「色欲」の名をもつホムンクルス。冷静で謀略に長けた美女で、指先を鋭い刃に変えて伸ばす「最強の矛」を使う。グラトニーと行動をともにすることが多い。",
+    "claimIds": ["fma-lust-work"]
+  },
+  "nameOrigin": {
+    "text": "英語の lust（色欲）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-lust-work", "fma-lust-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「色欲」を名にもつ。原典の色欲は心の中の欲望を指すが、作品はそれを冷徹な美女の姿にした。ただし、欲に溺れるのではなく、計画のために人を誘う側として描かれる。炎による最期は、『神曲』で色欲の罪が炎によって清められる場面を思い起こさせる。",
+    "claimIds": [
+      "fma-lust-work",
+      "fma-lust-work-story",
+      "fma-lust-sin",
+      "fma-lust-dante",
+      "fma-lust-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "色欲（七つの大罪）",
+      "inWork": {
+        "text": "「色欲（lust）」の名をもち、2番目に造られた。胸元にウロボロスの紋章がある。",
+        "claimIds": ["fma-lust-work"]
+      },
+      "inMyth": {
+        "text": "色欲は、種の存続に関わる体の快楽を、度を越えて求める罪とされる。",
+        "claimIds": ["fma-lust-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の色欲",
+      "inWork": {
+        "text": "指先を鋭い刃に変え、最後は炎に焼かれて消滅する。",
+        "claimIds": ["fma-lust-work", "fma-lust-work-story"]
+      },
+      "inMyth": {
+        "text": "煉獄の最後の環道では、崖から炎が噴き出し、色欲の罪を犯した魂たちがその中を歩いて罪を清めている。",
+        "claimIds": ["fma-lust-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-lust-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-lust-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の炎は、魂を清めて天国へ送り出すためのものである。ラストを焼く炎にはそのような救いはなく、敗れた者の終わりを告げる。同じ炎でも、与えられた意味は大きく異なる。",
+      "claimIds": ["fma-lust-work-story", "fma-lust-dante", "fma-lust-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "色欲（lust）",
+        "claimIds": ["fma-lust-work"]
+      },
+      "inMyth": {
+        "text": "七つの罪源の一つ",
+        "claimIds": ["fma-lust-sin"]
+      }
+    },
+    {
+      "label": "色欲の表れ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "情報を得るため、名を偽って男に近づく",
+        "claimIds": ["fma-lust-work-story"]
+      },
+      "inMyth": {
+        "text": "体の快楽を度を越えて求める",
+        "claimIds": ["fma-lust-sin"]
+      }
+    },
+    {
+      "label": "炎",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "マスタングの炎で消滅する",
+        "claimIds": ["fma-lust-work-story"]
+      },
+      "inMyth": {
+        "text": "炎の中を歩き、罪を清める",
+        "claimIds": ["fma-lust-dante"]
+      }
+    },
+    {
+      "label": "最強の矛",
+      "verdict": "original",
+      "inWork": {
+        "text": "指先が何でも貫く刃になる",
+        "claimIds": ["fma-lust-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-lust-work",
+      "text": "「色欲（lust）」の名をもち、2番目に造られたホムンクルス。「お父様」の魂から切り離された。胸元にウロボロスの紋章がある。冷静で謀略に長けた美女で、指先を伸縮自在の鋭い刃に変える「最強の矛」を能力とする。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：ラスト",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-lust-work-story",
+      "text": "ソラリスと名乗ってハボックに近づき、マスタングたちの動きを探った。第三研究所でマスタングの炎に繰り返し焼かれ、賢者の石の再生能力を使い果たして消滅した。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：ラスト",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-lust-dante",
+      "text": "煉獄の最後の環道では、崖から炎が噴き出し、色欲の罪を犯した魂たちがその中を歩いて罪を清めている。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第25歌109〜124行、第26歌",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-lust-sin",
+      "text": "色欲は、種の存続に関わる体の快楽を、度を越えて求める罪とされる。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第2部の1・第84問第4項"
+    },
+    {
+      "id": "fma-lust-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-lust-cmp",
+      "text": "「色欲」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "aquinas-summa",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

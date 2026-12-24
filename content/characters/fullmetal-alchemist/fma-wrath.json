@@ -1,0 +1,205 @@
+{
+  "id": "fma-wrath",
+  "slug": "fma-wrath",
+  "kind": "character",
+  "name": "ラース（キング・ブラッドレイ）",
+  "reading": "らーす",
+  "alternativeNames": ["キング・ブラッドレイ", "大総統", "憤怒"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "ラース（鋼の錬金術師）の元ネタは？七つの大罪「憤怒」",
+  "seoDescription": "『鋼の錬金術師』のラースこと大総統キング・ブラッドレイの元ネタは、キリスト教の七つの大罪の一つ「憤怒」。最強の眼をもつ冷徹な姿と、ダンテ『神曲』で煙に視界を奪われる魂の場面を比べます。",
+  "hook": {
+    "text": "一国を治める大総統キング・ブラッドレイの正体は、「憤怒」のホムンクルス、ラース。弾丸さえ見切る「最強の眼」をもつ。ところがダンテの『神曲』では、憤怒の罪を犯した者たちは、煙に視界を奪われている。",
+    "claimIds": ["fma-wrath-work", "fma-wrath-dante"]
+  },
+  "description": {
+    "text": "アメストリス軍の大総統キング・ブラッドレイの正体。「憤怒」の名をもつホムンクルスで、銃弾の軌道も見切る「最強の眼」と剣技で敵を圧倒する。もとは普通の人間だった。",
+    "claimIds": ["fma-wrath-work", "fma-wrath-work-story"]
+  },
+  "nameOrigin": {
+    "text": "英語の wrath（憤怒）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-wrath-work", "fma-wrath-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「憤怒」を名にもつ。しかし、普段の彼は怒りをあらわにするより、冷徹な現実主義者としてふるまう。『神曲』では憤怒の者たちが煙で何も見えなくなるのに対し、ラースはすべてを見通す眼をもつ。罪の名とは逆の印象を与える点が特徴的である。",
+    "claimIds": [
+      "fma-wrath-work",
+      "fma-wrath-work-story",
+      "fma-wrath-dante",
+      "fma-wrath-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "憤怒（七つの大罪）",
+      "inWork": {
+        "text": "「憤怒（wrath）」の名をもち、7番目に造られた。左目にウロボロスの紋章がある。",
+        "claimIds": ["fma-wrath-work"]
+      },
+      "inMyth": {
+        "text": "憤怒からは、争い、高ぶる心、侮辱、叫び、憤り、冒瀆が生まれるとされる。",
+        "claimIds": ["fma-wrath-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の憤怒",
+      "inWork": {
+        "text": "銃弾の軌道さえ見切る「最強の眼」をもつ。",
+        "claimIds": ["fma-wrath-work"]
+      },
+      "inMyth": {
+        "text": "煉獄の第3の環道は、夜よりも暗く、目を開けていられないほど濃い煙に包まれている。憤怒の罪を犯した魂たちは、その中で平和と憐れみを祈りながら、怒りの結び目をほどいている。",
+        "claimIds": ["fma-wrath-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "人間の体に賢者の石を注入して造られた。",
+        "claimIds": ["fma-wrath-work-story"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-wrath-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の煙は、怒りが人の目をくらませることを思わせる。ラースはその反対に、誰よりもよく見える眼をもち、冷静に相手を斬る。怒りに我を忘れる者ではなく、怒りを研ぎすませて刃にした者として、憤怒を描き直したと読むことができる。",
+      "claimIds": ["fma-wrath-work", "fma-wrath-dante", "fma-wrath-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "憤怒（wrath）",
+        "claimIds": ["fma-wrath-work"]
+      },
+      "inMyth": {
+        "text": "七つの主要な罪の一つ",
+        "claimIds": ["fma-wrath-sin"]
+      }
+    },
+    {
+      "label": "目",
+      "verdict": "different",
+      "inWork": {
+        "text": "弾丸も見切る「最強の眼」",
+        "claimIds": ["fma-wrath-work"]
+      },
+      "inMyth": {
+        "text": "煙に包まれ、目を開けていられない",
+        "claimIds": ["fma-wrath-dante"]
+      }
+    },
+    {
+      "label": "怒りの表れ",
+      "verdict": "different",
+      "inWork": {
+        "text": "冷酷な現実主義者",
+        "claimIds": ["fma-wrath-work"]
+      },
+      "inMyth": {
+        "text": "争い、侮辱、叫びを生む",
+        "claimIds": ["fma-wrath-sin"]
+      }
+    },
+    {
+      "label": "人工の体",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間に賢者の石を注入して造られる",
+        "claimIds": ["fma-wrath-work-story"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られる",
+        "claimIds": ["fma-wrath-homunculus"]
+      }
+    },
+    {
+      "label": "大総統の地位",
+      "verdict": "original",
+      "inWork": {
+        "text": "軍と国家の頂点に立つ",
+        "claimIds": ["fma-wrath-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-wrath-work",
+      "text": "アメストリス軍の大総統キング・ブラッドレイの正体は、7番目に造られた「憤怒（wrath）」のホムンクルス、ラース。眼帯で隠した左目にウロボロスの紋章がある。銃弾の軌道さえ見切る「最強の眼」をもつ。冷酷な現実主義者として描かれる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：キング・ブラッドレイ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-wrath-work-story",
+      "text": "もとは大総統候補として育てられた普通の人間で、賢者の石を体に注入されてホムンクルスになった。魂が一つしかないため再生できず、人間と同じように老いる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：キング・ブラッドレイ",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-wrath-dante",
+      "text": "煉獄の第3の環道は、夜よりも暗く、目を開けていられないほど濃い煙に包まれている。憤怒の罪を犯した魂たちは、その中で平和と憐れみを祈りながら、怒りの結び目をほどいている。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第16歌1〜24行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-wrath-sin",
+      "text": "憤怒からは、争い、高ぶる心、侮辱、叫び、憤り、冒瀆が生まれるとされる。",
+      "classification": "fact",
+      "sourceIds": ["gregory-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヨブ記講解』第31巻87〜89節"
+    },
+    {
+      "id": "fma-wrath-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-wrath-cmp",
+      "text": "「憤怒」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "gregory-moralia",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "fma-gluttony",
+  "slug": "fma-gluttony",
+  "kind": "character",
+  "name": "グラトニー",
+  "reading": "ぐらとにー",
+  "alternativeNames": ["暴食"],
+  "workId": "fullmetal-alchemist",
+  "originNoun": "キリスト教",
+  "seoTitle": "グラトニー（鋼の錬金術師）の元ネタは？七つの大罪「暴食」",
+  "seoDescription": "『鋼の錬金術師』のグラトニーの元ネタは、キリスト教の七つの大罪の一つ「暴食」。何でも食べ尽くすのに満たされない姿と、ダンテ『神曲』煉獄篇で飢えに耐える魂たちの場面を比べて解説します。",
+  "hook": {
+    "text": "いつもおなかを空かせ、何を食べても満たされないグラトニー。ダンテの『神曲』では、暴食の罪を犯した者たちは、骨と皮ばかりにやせて飢えに耐えている。",
+    "claimIds": ["fma-gluttony-work", "fma-gluttony-dante"]
+  },
+  "description": {
+    "text": "「暴食」の名をもつホムンクルス。丸い体に子どものような無邪気さをもち、「食べていい？」が口癖。どんなものでも際限なく食べることができ、ラストを慕っている。",
+    "claimIds": ["fma-gluttony-work"]
+  },
+  "nameOrigin": {
+    "text": "英語の gluttony（暴食）から。キリスト教で「七つの大罪」と呼ばれる罪の一つにあたる。",
+    "claimIds": ["fma-gluttony-work", "fma-gluttony-sin"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "キリスト教の七つの大罪の一つ「暴食」を名にもつ。食べたいという欲が度を越した罪が、文字どおり何でも食べ尽くす力として描かれる。その腹の正体が、作られそこなった「真理の扉」であるという設定は作品独自のものである。",
+    "claimIds": [
+      "fma-gluttony-work",
+      "fma-gluttony-work-story",
+      "fma-gluttony-sin",
+      "fma-gluttony-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "label": "暴食（七つの大罪）",
+      "inWork": {
+        "text": "「暴食（gluttony）」の名をもち、6番目に造られた。舌にウロボロスの紋章がある。",
+        "claimIds": ["fma-gluttony-work"]
+      },
+      "inMyth": {
+        "text": "暴食は、食べ物や飲み物という、体を保つための善いものを、度を越えて求める罪とされる。",
+        "claimIds": ["fma-gluttony-sin"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "label": "『神曲』煉獄篇の暴食",
+      "inWork": {
+        "text": "あらゆるものを無限に食べ、鋭い嗅覚で相手を探す。",
+        "claimIds": ["fma-gluttony-work", "fma-gluttony-work-story"]
+      },
+      "inMyth": {
+        "text": "煉獄の第6の環道では、暴食の罪を犯した魂たちが、果実と水の香りに食欲をかき立てられながら、骨の形が見えるほどやせ、飢えと渇きの中で清められている。",
+        "claimIds": ["fma-gluttony-dante"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "homunculus",
+      "label": "ホムンクルス（人造の小人）",
+      "inWork": {
+        "text": "「お父様」が自分の魂から切り離して造った。",
+        "claimIds": ["fma-gluttony-work"]
+      },
+      "inMyth": {
+        "text": "容器の中で精液から作られ、人の血の秘薬で養われる。",
+        "claimIds": ["fma-gluttony-homunculus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『神曲』の暴食の者たちは、香りに誘われながら食べることができない。グラトニーはすべてを食べることができるのに、満たされることがない。食べられない飢えと、食べても終わらない飢え。正反対の姿が、同じ罪の苦しさを表している。",
+      "claimIds": [
+        "fma-gluttony-work",
+        "fma-gluttony-dante",
+        "fma-gluttony-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "罪の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "暴食（gluttony）",
+        "claimIds": ["fma-gluttony-work"]
+      },
+      "inMyth": {
+        "text": "七つの罪源の一つ",
+        "claimIds": ["fma-gluttony-sin"]
+      }
+    },
+    {
+      "label": "飢え",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "食べ続けても、いつも空腹",
+        "claimIds": ["fma-gluttony-work"]
+      },
+      "inMyth": {
+        "text": "罰として飢えと渇きに耐える",
+        "claimIds": ["fma-gluttony-dante"]
+      }
+    },
+    {
+      "label": "体つき",
+      "verdict": "different",
+      "inWork": {
+        "text": "丸い体",
+        "claimIds": ["fma-gluttony-work-body"]
+      },
+      "inMyth": {
+        "text": "骨の形が見えるほどやせている",
+        "claimIds": ["fma-gluttony-dante"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "食べる側から、取り込まれる側になる",
+        "claimIds": ["fma-gluttony-work-story"]
+      },
+      "inMyth": {
+        "text": "飢えを通して罪を清める",
+        "claimIds": ["fma-gluttony-dante"]
+      }
+    },
+    {
+      "label": "腹の中の世界",
+      "verdict": "original",
+      "inWork": {
+        "text": "血の海が広がる「擬似・真理の扉」",
+        "claimIds": ["fma-gluttony-work-story"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-gluttony-work",
+      "text": "「暴食（gluttony）」の名をもち、6番目に造られたホムンクルス。「お父様」の魂から切り離された。舌にウロボロスの紋章がある。いつも空腹で、「食べていい？」が口癖。材料や量を問わず、あらゆるものを無限に食べることができる。ラストを慕っている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グラトニー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-gluttony-work-story",
+      "text": "その正体は、「お父様」が真理の扉を作ろうとして失敗した「擬似・真理の扉」。飲み込まれたものは、血の海が広がる果てしない暗闇に送られる。最後は、その嗅覚を欲したプライドに取り込まれ、ラストに助けを求めながら消滅した。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グラトニー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-gluttony-work-body",
+      "text": "グラトニーは坊主頭に丸顔の太った男の姿で、小柄だが腕力が強い。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：グラトニー",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-gluttony-dante",
+      "text": "煉獄の第6の環道では、暴食の罪を犯した魂たちが、果実と水の香りに食欲をかき立てられながら、骨の形が見えるほどやせ、飢えと渇きの中で清められている。",
+      "classification": "fact",
+      "sourceIds": ["dante-purgatorio"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神曲』煉獄篇 第23歌22〜36行、61〜72行",
+      "note": "英訳（ロングフェロー訳）で確認。"
+    },
+    {
+      "id": "fma-gluttony-sin",
+      "text": "暴食は、食べ物や飲み物という、体を保つための善いものを、度を越えて求める罪とされる。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第2部の1・第84問第4項"
+    },
+    {
+      "id": "fma-gluttony-homunculus",
+      "text": "『事物の本性について』は、密閉した容器の中で人の精液から小さな人間を作り、人の血の秘薬で養う方法を記す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-paracelsus-de-natura-rerum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『事物の本性について』第1巻（ウェイト英訳第1巻124頁）",
+      "note": "パラケルススの名で伝わるが、第1巻は偽作とする研究がある。"
+    },
+    {
+      "id": "fma-gluttony-cmp",
+      "text": "「暴食」という名の一致から、キリスト教の七つの大罪をもとにした人物であることは明らかである。『神曲』との比較は編集部による読みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が『神曲』を参照したことを示す発言は確認していない。"
+    }
+  ],
+  "articleIds": ["seven-deadly-sins"],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "dante-purgatorio",
+    "aquinas-summa",
+    "pseudo-paracelsus-de-natura-rerum"
+  ]
+}
