@@ -4,7 +4,7 @@ import { getCharacterImage, getWorksByIds } from "./content/repository"
 import { kindLabel } from "./entryKind"
 import { paths } from "./site"
 
-/** キャラクター・設定・事件の一覧用タイル（「元ネタ：〜」を主役にする） */
+/** キャラクター・設定・事件・セリフの一覧用タイル（「元ネタ：〜」を主役にする） */
 export const characterTile = (character: Character): Tile => {
   const work = getWorksByIds([character.workId])[0]
   const [main, ...rest] = character.motifs

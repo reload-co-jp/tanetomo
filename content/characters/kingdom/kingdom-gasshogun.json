@@ -1,0 +1,202 @@
+{
+  "id": "kingdom-gasshogun",
+  "slug": "kingdom-gasshogun",
+  "kind": "event",
+  "name": "合従軍の侵攻（函谷関・蕞の戦い）",
+  "reading": "がっしょうぐんのしんこう",
+  "alternativeNames": ["合従軍編", "函谷関の戦い", "蕞の戦い"],
+  "workId": "kingdom",
+  "workLocation": "原作第25〜34巻（合従軍編）",
+  "spoiler": "合従軍編の結末",
+  "seoTitle": "合従軍（キングダム）の元ネタは？函谷関と蕞の戦いの史実との違い",
+  "seoDescription": "『キングダム』合従軍編の元ネタは、紀元前241年に諸国が秦を攻めた戦い。『史記』がわずか数行ずつ伝える函谷関と蕞の戦いを紹介し、参加国や総大将、李牧の役割を作品と比べます。",
+  "hook": {
+    "text": "原作でおよそ10巻をかけて描かれる、秦の存亡をかけた大決戦。ところが『史記』の秦の年代記は、この戦いをほんの一、二行で片づけている。しかも、攻めてきた国の顔ぶれは、巻によって食い違う。",
+    "claimIds": ["kd-gassho-w1", "kd-gassho-f1", "kd-gassho-f3"]
+  },
+  "description": {
+    "text": "楚の宰相・春申君を総大将、趙の李牧を参謀とする諸国の連合軍「合従軍」が、秦へ一斉に攻め込む事件。秦は国中の戦力を集めて国門・函谷関で迎え撃つ。その裏で李牧の別動隊が都・咸陽へ迫り、秦王の嬴政みずから、最後の城・蕞で民とともに戦う。",
+    "claimIds": ["kd-gassho-w1", "kd-gassho-w2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "紀元前241年（始皇六年）に諸国の連合軍が秦を攻めた、『史記』の記事をもとにした事件である。楚を中心とする連合、函谷関と蕞という戦場、秦が守りきる結果は『史記』と重なる。二つの戦場を一つの作戦に結びつけた李牧の策や、嬴政の出陣は、『史記』のこの戦いの記事には見えない。",
+    "claimIds": [
+      "kd-gassho-w1",
+      "kd-gassho-w2",
+      "kd-gassho-f1",
+      "kd-gassho-f2",
+      "kd-gassho-f3",
+      "kd-gassho-f4",
+      "kd-gassho-e"
+    ]
+  },
+  "originNoun": "史書",
+  "motifs": [
+    {
+      "aspect": "plot",
+      "label": "函谷関の戦い（紀元前241年）",
+      "inWork": {
+        "text": "春申君を総大将とする合従軍を、秦軍が函谷関で迎え撃ち、守りきる。",
+        "claimIds": ["kd-gassho-w1"]
+      },
+      "inMyth": {
+        "text": "楚王を盟主とし、春申君が取りしきる諸侯の軍が函谷関まで攻め寄せたが、秦が兵を出すと、みな敗走した。",
+        "claimIds": ["kd-gassho-f2"]
+      }
+    },
+    {
+      "aspect": "place",
+      "label": "蕞の攻防",
+      "inWork": {
+        "text": "李牧の別動隊が咸陽を目指し、最後の城・蕞に攻めかかる。",
+        "claimIds": ["kd-gassho-w2"]
+      },
+      "inMyth": {
+        "text": "趙の龐煖が趙・楚・魏・燕の精兵を率いて秦の蕞を攻めたが、落とせなかった。",
+        "claimIds": ["kd-gassho-f3"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』は、この年の戦いを別々の巻に短く記す。楚の春申君の伝は函谷関での敗走を、趙の歴史を記した巻は龐煖の蕞攻めを伝える。作品は、ばらばらの記事を「函谷関は囮、本命は蕞」という一続きの作戦に組み立てたと読める。",
+      "claimIds": [
+        "kd-gassho-w1",
+        "kd-gassho-w2",
+        "kd-gassho-f2",
+        "kd-gassho-f3",
+        "kd-gassho-e"
+      ]
+    },
+    {
+      "text": "蕞が落ちなかったことは『史記』にあるが、どう守られたのかは書かれていない。王が民を励まして戦うという作品の山場は、その空白に置かれている。",
+      "claimIds": [
+        "kd-gassho-w2",
+        "kd-gassho-f3",
+        "kd-gassho-f4",
+        "kd-gassho-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "連合の中心",
+      "verdict": "common",
+      "inWork": {
+        "text": "楚の春申君が総大将",
+        "claimIds": ["kd-gassho-w1"]
+      },
+      "inMyth": {
+        "text": "楚王が盟主、春申君が取りしきる",
+        "claimIds": ["kd-gassho-f2"]
+      }
+    },
+    {
+      "label": "攻めた国",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "楚・趙・魏・韓・燕。斉は離脱",
+        "claimIds": ["kd-gassho-w1"]
+      },
+      "inMyth": {
+        "text": "巻6は韓・魏・趙・衛・楚、巻43は趙・楚・魏・燕",
+        "claimIds": ["kd-gassho-f1", "kd-gassho-f3"]
+      }
+    },
+    {
+      "label": "蕞を攻めた将",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "李牧が率い、龐煖も加わる",
+        "claimIds": ["kd-gassho-w2"]
+      },
+      "inMyth": {
+        "text": "龐煖が率いる",
+        "claimIds": ["kd-gassho-f3"]
+      }
+    },
+    {
+      "label": "蕞を守った者",
+      "verdict": "original",
+      "inWork": {
+        "text": "嬴政と信、武器を取った民",
+        "claimIds": ["kd-gassho-w2"]
+      }
+    },
+    {
+      "label": "戦いのあと",
+      "verdict": "common",
+      "inWork": {
+        "text": "連合軍は退き、斉を攻めて解散",
+        "claimIds": ["kd-gassho-w2"]
+      },
+      "inMyth": {
+        "text": "龐煖は蕞を落とせず、転じて斉を攻めた",
+        "claimIds": ["kd-gassho-f3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-gassho-w1",
+      "text": "始皇六年、春申君を総大将、李牧を参謀とする楚・趙・魏・韓・燕・斉の合従軍が秦へ侵攻する。秦は斉を離脱させ、全戦力を動員して函谷関で迎え撃ち、守りきる。原作の第25〜34巻で描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダム」：合従軍編",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-gassho-w2",
+      "text": "李牧の別動隊が武関の内側から咸陽へ迫り、嬴政は自ら出陣して、咸陽を守る最後の城・蕞で信らと合流する。民兵となった住民とともに七日目まで持ちこたえ、山の民の援軍で形勢が逆転する。信は龐煖に深手を負わせて退かせる。合従軍は撤退し、斉へ攻め込んだのち解散した。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダム」：合従軍編（蕞攻防戦）",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-gassho-f1",
+      "text": "始皇六年、韓・魏・趙・衛・楚がともに秦を攻めて寿陵を取った。秦が兵を出すと、五国の兵は引き揚げた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇6年条）"
+    },
+    {
+      "id": "kd-gassho-f2",
+      "text": "春申君が相となって22年、諸侯は合従して西の秦を攻め、楚王が盟主となり、春申君が取りしきった。函谷関に至ったが、秦が兵を出して攻めると、諸侯の兵はみな敗走した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻78 春申君列伝"
+    },
+    {
+      "id": "kd-gassho-f3",
+      "text": "趙の悼襄王の四年、龐煖は趙・楚・魏・燕の精兵を率いて秦の蕞を攻めたが落とせず、転じて斉を攻め、饒安を取った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻43 趙世家（悼襄王4年条）"
+    },
+    {
+      "id": "kd-gassho-f4",
+      "text": "この戦いを伝える秦始皇本紀・春申君列伝・趙世家の記事は、李牧の参加や秦王の出陣、蕞がどう守られたかを記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6（始皇6年条）・巻43（悼襄王4年条）・巻78"
+    },
+    {
+      "id": "kd-gassho-e",
+      "text": "作品は『史記』の別々の記事を一つの作戦としてつなぎ、記録のない部分に李牧の策と嬴政の出陣を置いたと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者がこの構成の意図を語った資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom", "shiji"],
+  "articleIds": []
+}

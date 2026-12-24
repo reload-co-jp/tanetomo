@@ -1,0 +1,142 @@
+{
+  "id": "disney-alice-all-mad-here",
+  "slug": "disney-alice-all-mad-here",
+  "kind": "line",
+  "name": "ここの住人は変わり者ばかりだと教えるセリフ",
+  "alternativeNames": ["ここではみんな狂ってる", "We're all mad here"],
+  "workId": "disney-alice",
+  "speakerId": "disney-alice-cheshire-cat",
+  "workLocation": "アリスとチェシャ猫が出会う場面",
+  "seoTitle": "チェシャ猫「みんな狂ってる」の元ネタは？ディズニーと原作アリスの違い",
+  "seoDescription": "ディズニー『ふしぎの国のアリス』でチェシャ猫が、ここはほとんど皆おかしいと教えるセリフの元ネタを解説。原作第6章の問答と比べると、映画で消えた理屈が見えてきます。",
+  "hook": {
+    "text": "おかしな人のところへは行きたくないと言うアリスに、チェシャ猫は、それは無理だと笑う。原作の猫はさらに踏みこんで、アリスにこう言い渡す。きみもおかしいのだ、と。",
+    "claimIds": ["disney-alice-all-mad-here-w", "disney-alice-all-mad-here-f1"]
+  },
+  "description": {
+    "text": "アリスが、おかしな人たちのところへは行きたくないと言うと、チェシャ猫が、それは仕方がない、ここではほとんど皆がおかしいのだからと答える。",
+    "claimIds": ["disney-alice-all-mad-here-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作の第6章で、チェシャ猫がアリスに語る言葉をもとにしている。「みんな」が「ほとんど皆」に変わり、アリス自身を名指しする理屈は出てこない。",
+    "claimIds": [
+      "disney-alice-all-mad-here-w",
+      "disney-alice-all-mad-here-f1",
+      "disney-alice-all-mad-here-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "cheshire-cat",
+      "label": "チェシャ猫の問答",
+      "inWork": {
+        "text": "ここではほとんど皆がおかしいと教える。",
+        "claimIds": ["disney-alice-all-mad-here-w"]
+      },
+      "inMyth": {
+        "text": "原作のチェシャ猫は、ここではみんなおかしい、わたしもきみもおかしいと言う。なぜ分かるのかと聞くアリスに、そうでなければここへ来ないはずだと答える。",
+        "claimIds": ["disney-alice-all-mad-here-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の答えは、理屈のようで理屈になっていない。ここにいる者はみなおかしい、だからここへ来たきみもおかしい、という堂々めぐりである。言葉遊びで常識を揺さぶる、原作らしい問答といえる。",
+      "claimIds": [
+        "disney-alice-all-mad-here-f1",
+        "disney-alice-all-mad-here-e"
+      ]
+    },
+    {
+      "text": "映画では、猫がつかみどころなくアリスをからかう調子が前に出る。このあとアリスは、おかしなお茶会へ向かう。",
+      "claimIds": [
+        "disney-alice-all-mad-here-w",
+        "disney-alice-all-mad-here-w2",
+        "disney-alice-all-mad-here-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "おかしい者の範囲",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ほとんど皆",
+        "claimIds": ["disney-alice-all-mad-here-w"]
+      },
+      "inMyth": {
+        "text": "みんな。猫もアリスも含む",
+        "claimIds": ["disney-alice-all-mad-here-f1"]
+      }
+    },
+    {
+      "label": "話のきっかけ",
+      "verdict": "common",
+      "inWork": {
+        "text": "おかしな人の所へは行きたくない",
+        "claimIds": ["disney-alice-all-mad-here-w"]
+      },
+      "inMyth": {
+        "text": "おかしな人の所へは行きたくない",
+        "claimIds": ["disney-alice-all-mad-here-f1"]
+      }
+    },
+    {
+      "label": "行き先",
+      "verdict": "common",
+      "inWork": {
+        "text": "帽子屋か三月ウサギ",
+        "claimIds": [
+          "disney-alice-all-mad-here-w",
+          "disney-alice-all-mad-here-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "帽子屋か三月ウサギ",
+        "claimIds": ["disney-alice-all-mad-here-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-alice-all-mad-here-w",
+      "text": "三月ウサギもおかしいと聞いて、おかしな人たちのところへは行きたくないと言うアリスに、チェシャ猫は、それは仕方がない、ここではほとんど皆がおかしいと答える。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-alice", "wikiquote-en-disney-alice"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Alice in Wonderland (1951 film)」：アリスとチェシャ猫の会話",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "disney-alice-all-mad-here-w2",
+      "text": "アリスはチェシャ猫に、帽子屋と三月ウサギを訪ねるよう勧められ、お茶会に加わる。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-alice"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "disney-alice-all-mad-here-f1",
+      "text": "チェシャ猫は、帽子屋と三月ウサギはどちらもおかしいと教える。おかしな人の所へは行きたくないと言うアリスに、ここではみんなおかしい、わたしもきみもおかしい、そうでなければここへ来ないはずだと答える。",
+      "classification": "fact",
+      "sourceIds": ["carroll-alice"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『不思議の国のアリス』第6章"
+    },
+    {
+      "id": "disney-alice-all-mad-here-e",
+      "text": "映画は原作の問答から、アリス自身もおかしいとする堂々めぐりの理屈を省き、猫のからかいとして短くまとめたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-alice",
+    "wikiquote-en-disney-alice",
+    "carroll-alice"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,149 @@
+{
+  "id": "laputa-indra-arrow",
+  "slug": "laputa-indra-arrow",
+  "kind": "line",
+  "name": "天の火とインドラの矢を語るセリフ",
+  "alternativeNames": ["インドラの矢", "天の火", "ラピュタの雷"],
+  "workId": "laputa",
+  "speakerId": "laputa-muska",
+  "workLocation": "ラピュタの兵器の威力を見せつける場面",
+  "spoiler": "終盤の展開",
+  "seoTitle": "ラピュタ「インドラの矢」の元ネタは？ソドムとゴモラの火と古代インド叙事詩",
+  "seoDescription": "『天空の城ラピュタ』でムスカが語る「天の火」と「インドラの矢」の元ネタを解説。旧約聖書でソドムとゴモラを滅ぼした火と、『ラーマーヤナ』のインドラの武器を原典で確かめます。",
+  "hook": {
+    "text": "空から放たれた光が、海の上で大爆発を起こす。ムスカはその力を、聖書とインド叙事詩に出てくる神の武器だと言ってのける。では、原典の火と矢は、どんなものだったのか。",
+    "claimIds": [
+      "laputa-indra-arrow-w",
+      "laputa-indra-arrow-gen",
+      "laputa-indra-arrow-ram"
+    ]
+  },
+  "description": {
+    "text": "ムスカがラピュタの兵器の威力を見せつけながら、その正体を語るセリフ。旧約聖書でソドムとゴモラを滅ぼした天の火も、『ラーマーヤナ』が伝えるインドラの矢も、このラピュタの雷のことだと言う。",
+    "claimIds": ["laputa-indra-arrow-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "作中のセリフが元ネタを名指ししている、珍しい例である。聖書の神の罰と、インド神話の神の武器という別々の話を、「どちらもラピュタの兵器の記憶だった」と結びつけたところが作品の創作である。",
+    "claimIds": [
+      "laputa-indra-arrow-w",
+      "laputa-indra-arrow-gen",
+      "laputa-indra-arrow-ram",
+      "laputa-indra-arrow-e"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "line",
+      "label": "ソドムとゴモラを滅ぼした火",
+      "inWork": {
+        "text": "ソドムとゴモラを滅ぼした天の火は、ラピュタの雷だったと語る。",
+        "claimIds": ["laputa-indra-arrow-w"]
+      },
+      "inMyth": {
+        "text": "『創世記』では、主がソドムとゴモラの上に、天から硫黄と火を降らせ、町と住民、地に生えるものを滅ぼした。",
+        "claimIds": ["laputa-indra-arrow-gen"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "indra",
+      "label": "インドラの武器",
+      "inWork": {
+        "text": "『ラーマーヤナ』ではインドラの矢として伝わると語る。",
+        "claimIds": ["laputa-indra-arrow-w"]
+      },
+      "inMyth": {
+        "text": "『ラーマーヤナ』では、聖仙ヴィシュヴァーミトラがラーマに数々の神の武器を授け、その中にインドラの雷電の武器がある。",
+        "claimIds": ["laputa-indra-arrow-ram"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の二つの話に、直接のつながりはない。『創世記』の火は罪深い町への神の罰であり、『ラーマーヤナ』の武器は、魔物と戦う王子に授けられる力である。セリフは、天から降る破壊の力という一点で両者を重ねている。",
+      "claimIds": [
+        "laputa-indra-arrow-w",
+        "laputa-indra-arrow-gen",
+        "laputa-indra-arrow-ram",
+        "laputa-indra-arrow-e"
+      ]
+    },
+    {
+      "text": "セリフの中では、神の名を借りることで、兵器の恐ろしさと、それを手にしたムスカの思い上がりが同時に伝わる。",
+      "claimIds": ["laputa-indra-arrow-w", "laputa-indra-arrow-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "火を放つ者",
+      "verdict": "different",
+      "inWork": {
+        "text": "ラピュタの兵器を操る人間",
+        "claimIds": ["laputa-indra-arrow-w"]
+      },
+      "inMyth": {
+        "text": "聖書では主、叙事詩では神々の武器",
+        "claimIds": ["laputa-indra-arrow-gen", "laputa-indra-arrow-ram"]
+      }
+    },
+    {
+      "label": "降ってくるもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "大爆発を起こす光",
+        "claimIds": ["laputa-indra-arrow-w"]
+      },
+      "inMyth": {
+        "text": "天からの硫黄と火",
+        "claimIds": ["laputa-indra-arrow-gen"]
+      }
+    },
+    {
+      "label": "二つの話の関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "どちらも同じ兵器の記憶だとする",
+        "claimIds": ["laputa-indra-arrow-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "laputa-indra-arrow-w",
+      "text": "ラピュタの兵器は大爆発を生む光弾を放つ。ムスカはこれを「ラピュタの雷」と称し、旧約聖書のソドムとゴモラを焼き払った天の火や、『ラーマーヤナ』のインドラの矢の正体だと語る。",
+      "classification": "creative",
+      "sourceIds": ["work-laputa", "wikipedia-ja-laputa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「天空の城ラピュタ」：ラピュタの設定",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。セリフは要旨で示す。"
+    },
+    {
+      "id": "laputa-indra-arrow-gen",
+      "text": "主は天から硫黄と火をソドムとゴモラの上に降らせ、町々と低地一帯、住民と地に生えるものを滅ぼした。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『創世記』19:24–25"
+    },
+    {
+      "id": "laputa-indra-arrow-ram",
+      "text": "ヴィシュヴァーミトラはラーマに多くの神の武器を授けた。その中にインドラの雷電の武器が挙げられている。",
+      "classification": "fact",
+      "sourceIds": ["ramayana"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ラーマーヤナ』第1巻 第29章（グリフィス訳「The Celestial Arms」）"
+    },
+    {
+      "id": "laputa-indra-arrow-e",
+      "text": "セリフは、天から降る破壊の力という共通点で、別々の伝承を一つの兵器に結びつけていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-laputa", "wikipedia-ja-laputa", "genesis", "ramayana"],
+  "articleIds": []
+}

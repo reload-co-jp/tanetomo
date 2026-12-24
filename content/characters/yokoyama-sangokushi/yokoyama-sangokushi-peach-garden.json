@@ -1,0 +1,207 @@
+{
+  "id": "yokoyama-sangokushi-peach-garden",
+  "slug": "yokoyama-sangokushi-peach-garden",
+  "kind": "event",
+  "name": "桃園の誓い",
+  "reading": "とうえんのちかい",
+  "alternativeNames": ["桃園結義"],
+  "workId": "yokoyama-sangokushi",
+  "workLocation": "物語の序盤",
+  "seoTitle": "桃園の誓い（横山光輝『三国志』）の元ネタは？演義の創作と正史の違い",
+  "seoDescription": "横山光輝『三国志』の桃園の誓いの元ネタは『三国志演義』第1回。誓いの言葉を原典で確かめ、正史が三人の仲をどう記しているか、出会う前の関羽と張飛の設定の違いも比べます。",
+  "hook": {
+    "text": "生まれた日は違っても、死ぬ日は同じでありたい。三国志でもっとも有名な誓いは、実は歴史書には出てこない。では三人の絆は、まるごと作り話なのか。正史には、かえって驚くような一文がある。",
+    "claimIds": [
+      "yokoyama-sangokushi-peach-garden-f1",
+      "yokoyama-sangokushi-peach-garden-f2",
+      "yokoyama-sangokushi-peach-garden-f3"
+    ]
+  },
+  "description": {
+    "text": "玄徳（劉備）、関羽、張飛の三人が、桃園で義兄弟の契りを結ぶ出来事。漢王朝の復興をめざす物語の出発点になる。",
+    "claimIds": ["yokoyama-sangokushi-peach-garden-w"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "『三国志演義』第1回の名場面をもとにした出来事である。三人が義兄弟になる筋は原典どおりで、出会う前の関羽と張飛の暮らしは、作品独自の設定に変わっている。",
+    "claimIds": [
+      "yokoyama-sangokushi-peach-garden-w",
+      "yokoyama-sangokushi-peach-garden-w2",
+      "yokoyama-sangokushi-peach-garden-f1",
+      "yokoyama-sangokushi-peach-garden-f4",
+      "yokoyama-sangokushi-peach-garden-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "liu-bei",
+      "label": "『三国志演義』の桃園結義",
+      "inWork": {
+        "text": "桃園の誓いによって、三人は義兄弟となる。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w"]
+      },
+      "inMyth": {
+        "text": "張飛の屋敷の裏の桃園で天地をまつり、同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願うと誓う。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "guan-yu",
+      "label": "次兄・関羽",
+      "inWork": {
+        "text": "子どもに学問を教えていたが、誓いを経て玄徳に従う。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w2"]
+      },
+      "inMyth": {
+        "text": "悪い豪族を殺して故郷を離れ、五、六年各地をさすらった末に、義勇兵の募集に応じようとしていた。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f4"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "zhang-fei",
+      "label": "末弟・張飛",
+      "inWork": {
+        "text": "仕えた家を黄巾賊に滅ぼされ、仇を討つ機会をうかがっていた。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w2"]
+      },
+      "inMyth": {
+        "text": "涿郡に代々住み、荘園をもち、酒と豚肉を商っていた。",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f4"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "正史『三国志』の関羽の伝と張飛の伝に、桃園の誓いは出てこない。ただし関羽の伝には、劉備が二人と同じ寝台で休み、情愛は兄弟のようだったとある。張飛が年上の関羽を兄として敬ったことも記されている。演義の名場面は、こうした記事をふくらませたものと読める。",
+      "claimIds": [
+        "yokoyama-sangokushi-peach-garden-f1",
+        "yokoyama-sangokushi-peach-garden-f2",
+        "yokoyama-sangokushi-peach-garden-f3",
+        "yokoyama-sangokushi-peach-garden-e"
+      ]
+    },
+    {
+      "text": "演義の張飛は、出会った時点で財産のある商売人であり、桃園もその屋敷の裏にある。作品の張飛は主家を失った武人に変わり、黄巾賊と戦う理由が、仇討ちという形ではっきりしている。",
+      "claimIds": [
+        "yokoyama-sangokushi-peach-garden-w2",
+        "yokoyama-sangokushi-peach-garden-f1",
+        "yokoyama-sangokushi-peach-garden-f4",
+        "yokoyama-sangokushi-peach-garden-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "義兄弟の契り",
+      "verdict": "common",
+      "inWork": {
+        "text": "桃園で三人が結ぶ",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w"]
+      },
+      "inMyth": {
+        "text": "張飛の屋敷の裏の桃園で結ぶ",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f1"]
+      }
+    },
+    {
+      "label": "出会う前の関羽",
+      "verdict": "different",
+      "inWork": {
+        "text": "子どもに学問を教える",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w2"]
+      },
+      "inMyth": {
+        "text": "人を殺して逃げ、各地をさすらう",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f4"]
+      }
+    },
+    {
+      "label": "出会う前の張飛",
+      "verdict": "different",
+      "inWork": {
+        "text": "主家の仇を狙う武人",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-w2"]
+      },
+      "inMyth": {
+        "text": "荘園をもち、酒と豚肉を商う",
+        "claimIds": ["yokoyama-sangokushi-peach-garden-f4"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-peach-garden-w",
+      "text": "劉備は、桃園の誓いで義兄弟の契りを結んだ関羽・張飛とともに、漢王朝の復興をめざして立ち上がる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：登場人物",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-w2",
+      "text": "関羽ははじめ、子どもを相手に塾を開いて学問を教えていた。張飛は鴻家に仕えていたが、主家を黄巾賊に滅ぼされ、仇を討つため黄巾賊に入って機会をうかがっていたところで玄徳と出会った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：関羽、張飛の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-f1",
+      "text": "三人は張飛の屋敷の裏の桃園で、黒牛と白馬を供えて天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-f2",
+      "text": "劉備は関羽・張飛と同じ寝台で休み、情愛は兄弟のようだった。張飛は、数歳年上の関羽に兄として仕えた。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻36 蜀書 関羽伝・張飛伝"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-f3",
+      "text": "正史の関羽伝・張飛伝は、桃園で義兄弟の誓いを立てたとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻36 蜀書 関羽伝・張飛伝"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-f4",
+      "text": "関羽は、力にものを言わせる土地の豪族を殺して逃げ、五、六年各地をさすらっていたと語る。張飛は、代々涿郡に住み、荘園をもち、酒を売り豚をさばいていると名乗る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "yokoyama-sangokushi-peach-garden-e",
+      "text": "演義の桃園の場面は正史の記事をふくらませたもので、作品はそれを受け継ぎながら、関羽と張飛の前歴を描き変えていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が前歴を変えた意図を語った資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "sanguo-yanyi",
+    "sanguozhi"
+  ],
+  "articleIds": []
+}

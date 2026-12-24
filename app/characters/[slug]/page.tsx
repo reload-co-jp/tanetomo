@@ -28,18 +28,20 @@ import {
   getCharactersForWork,
   getCharactersWithSameMotif,
   getFiguresByIds,
+  getLinesBySpeaker,
   getMotifFigures,
   getMythologies,
   getMythologiesByIds,
   getOriginArticlesForCharacter,
   getSourcesByIds,
+  getSpeaker,
   getStoriesForFigure,
   getWorksByIds,
 } from "@/lib/content/repository"
 import { stripInline } from "@/lib/content/text"
 import { characterTile } from "@/lib/characterTile"
 import {
-  kindLabel,
+  entrySubject,
   kindsLabel,
   relationLabel,
   usedAspects,
@@ -140,12 +142,8 @@ const characterTitle = (character: Character, work?: Work) =>
  */
 const characterDescription = (character: Character, work?: Work) => {
   if (character.seoDescription) return character.seoDescription
-  const subject =
-    character.kind === "character"
-      ? character.name
-      : `${kindLabel(character)}「${character.name}」`
   const head = characterDescriptionHead({
-    subject,
+    subject: entrySubject(character),
     workTitle: work?.title ?? "",
     origins: originRefs(character, 3),
     labels: character.motifs.map((m) => m.label),
@@ -263,8 +261,10 @@ const Page = async ({ params }: Props) => {
   const directArticles = getArticlesForCharacter(character)
   const originArticles = getOriginArticlesForCharacter(character)
   const sameMotif = getCharactersWithSameMotif(character, 8)
+  const speaker = getSpeaker(character)
+  const lines = getLinesBySpeaker(character)
   const sameWork = getCharactersForWork(work).filter(
-    (c) => c.id !== character.id
+    (c) => c.id !== character.id && !lines.includes(c)
   )
   const sources = getSourcesByIds(character.sourceIds)
   const claims = character.claims
@@ -303,15 +303,16 @@ const Page = async ({ params }: Props) => {
         )}
         <p className="t-char__lead" style={{ marginTop: 12 }}>
           『{work?.title}』の
-          {character.kind !== "character" && `${kindLabel(character)}`}
-          <strong>
-            {character.kind === "character"
-              ? character.name
-              : `「${character.name}」`}
-          </strong>
+          <strong>{entrySubject(character)}</strong>
           {character.reading && `（${character.reading}）`}
           の主な元ネタは、<strong>{main.label}</strong>です。
         </p>
+        {character.spoiler && (
+          <p className="t-disclaimer" role="note">
+            ※ このページは『{work?.title}』の{character.spoiler}
+            に触れています（ネタバレ注意）。
+          </p>
+        )}
       </PageHeader>
 
       <div className="t-two-col">
@@ -331,6 +332,32 @@ const Page = async ({ params }: Props) => {
             <p className="t-char__block">
               <EvidenceText value={character.description} claims={claims} />
             </p>
+            {(speaker || character.workLocation) && (
+              <dl className="t-relation" style={{ marginTop: 16 }}>
+                {speaker && (
+                  <>
+                    <dt>話し手</dt>
+                    <dd>
+                      <Link href={paths.character(speaker.slug)}>
+                        {speaker.name}
+                      </Link>
+                    </dd>
+                  </>
+                )}
+                {character.workLocation && (
+                  <>
+                    <dt>作品での該当箇所</dt>
+                    <dd>{character.workLocation}</dd>
+                  </>
+                )}
+              </dl>
+            )}
+            {character.kind === "line" && !character.verbatim && (
+              <p className="t-disclaimer">
+                ※
+                セリフは要旨で示しています。原作での一字一句の照合は行っていません。
+              </p>
+            )}
           </Section>
 
           {character.nameOrigin && (
@@ -487,6 +514,11 @@ const Page = async ({ params }: Props) => {
         </div>
 
         <aside aria-label="関連するキャラクター・設定">
+          {lines.length > 0 && (
+            <Section title={`${character.name}のセリフと元ネタ`} id="lines">
+              <TileList items={lines.map(characterTile)} />
+            </Section>
+          )}
           {sameMotif.length > 0 && (
             <Section
               title={`同じ元ネタの${kindsLabel(sameMotif)}`}

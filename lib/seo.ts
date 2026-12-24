@@ -245,7 +245,7 @@ export const workPageHeading = (
   entryCount: number
 ) => (entryCount > 0 ? `『${title}』${kinds}の元ネタ` : `『${title}』の元ネタ`)
 
-/** 件数の助数詞。キャラクターだけなら「人」、設定・事件を含むなら「件」 */
+/** 件数の助数詞。キャラクターだけなら「人」、設定・事件・セリフを含むなら「件」 */
 const entryCounter = (kinds: string, n: number) =>
   `${n}${kinds === "キャラクター" ? "人" : "件"}`
 
@@ -544,15 +544,19 @@ export const workJsonLd = (
   })
 }
 
-/** キャラクターは Person、事件は Event、設定は Thing として表す */
+/** キャラクターは Person、事件は Event、原文どおりのセリフは Quotation、設定と要旨で示すセリフは Thing として表す */
 const entityTypes = {
   character: "Person",
   setting: "Thing",
   event: "Event",
+  line: "Quotation",
 } as const
 
 const characterEntity = (character: Character) => ({
-  "@type": entityTypes[character.kind],
+  "@type":
+    character.kind === "line" && !character.verbatim
+      ? "Thing"
+      : entityTypes[character.kind],
   "@id": `${absoluteUrl(paths.character(character.slug))}#entity`,
   name: character.name,
   ...(character.alternativeNames.length > 0

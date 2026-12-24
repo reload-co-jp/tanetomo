@@ -621,6 +621,36 @@ export const validateContent = (
     refs(f, "articleIds", character.articleIds, articles, "article")
     if (character.imageId && !images.has(character.imageId))
       error(f, `imageId: 存在しない画像「${character.imageId}」`)
+    if (character.kind === "line") {
+      const speaker = characters.get(character.speakerId ?? "")
+      if (!speaker)
+        error(
+          f,
+          `speakerId: セリフの話し手「${character.speakerId ?? "未指定"}」が見つかりません`
+        )
+      else if (
+        speaker.kind !== "character" ||
+        speaker.workId !== character.workId
+      )
+        error(f, "speakerId: 同じ作品のキャラクターを指定してください")
+      if (!character.workLocation)
+        error(f, "workLocation: セリフには作品での該当箇所が必要です")
+      if (
+        character.verbatim &&
+        !character.claims.some(
+          (c) =>
+            c.classification === "creative" &&
+            c.verificationStatus === "verified" &&
+            character.description.claimIds.includes(c.id)
+        )
+      )
+        error(
+          f,
+          "verbatim: 原文どおりの引用には、description に確認済み（verified）の作品の主張が必要です"
+        )
+    } else if (character.speakerId || character.verbatim) {
+      error(f, "speakerId・verbatim は kind が line のときだけ指定できます")
+    }
     const claimIds = checkClaims(f, character, true)
     const used = new Set<string>()
     const checkEvidence = (

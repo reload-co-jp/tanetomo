@@ -1,0 +1,138 @@
+{
+  "id": "300-dine-in-hell",
+  "slug": "300-dine-in-hell",
+  "kind": "line",
+  "name": "今夜は地獄で夕食だと告げるセリフ",
+  "alternativeNames": ["Tonight we dine in hell"],
+  "workId": "300",
+  "speakerId": "300-leonidas",
+  "workLocation": "戦いを前に兵を鼓舞する場面",
+  "seoTitle": "300「今夜は地獄で夕食だ」の元ネタは？レオニダスが兵に語った古代の逸話",
+  "seoDescription": "映画『300』でレオニダスが兵に告げる「地獄で夕食」のセリフは、古代ギリシャの歴史書が伝える逸話がもと。ディオドロス『歴史叢書』の記述と、映画の場面を比べます。",
+  "hook": {
+    "text": "たっぷり朝食をとれ、夕食は地獄だ。映画らしい大げさな決めゼリフに聞こえるが、これは2000年以上前の歴史書に載っている話である。違うのは、行き先の名前だけだ。",
+    "claimIds": ["300-dine-in-hell-w", "300-dine-in-hell-f1"]
+  },
+  "description": {
+    "text": "レオニダスがスパルタの兵たちに、朝食をしっかり食べておけ、今夜の夕食は地獄でとるのだからと告げるセリフ。映画の宣伝文句にも使われた。",
+    "claimIds": ["300-dine-in-hell-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "テルモピュライの最後の戦いを前にしたレオニダスの言葉として、古代の歴史家ディオドロスが伝える逸話をもとにしたと読めるセリフである。死者の国ハデスは、英語のセリフでは「地獄（Hell）」に置きかわっている。",
+    "claimIds": [
+      "300-dine-in-hell-w",
+      "300-dine-in-hell-f1",
+      "300-dine-in-hell-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "leonidas",
+      "label": "最後の朝食の逸話",
+      "inWork": {
+        "text": "朝食をとれ、今夜は地獄で夕食だと兵に告げる。",
+        "claimIds": ["300-dine-in-hell-w"]
+      },
+      "inMyth": {
+        "text": "ディオドロスによれば、レオニダスは兵士たちの意気込みを喜び、ハデスで夕食をとることになるのだから、急いで朝食の支度をせよと命じ、自分も食事をとった。",
+        "claimIds": ["300-dine-in-hell-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ギリシャ神話のハデスは、死んだ者がみな行く世界で、悪人が罰を受けるためだけの場所ではない。「地獄」という言葉になったことで、セリフは死の覚悟に加えて、荒々しい挑発のようにも響く。",
+      "claimIds": [
+        "300-dine-in-hell-w",
+        "300-dine-in-hell-f1",
+        "300-dine-in-hell-e"
+      ]
+    },
+    {
+      "text": "ヘロドトスは、同じ戦いのスパルタ人の言葉として、敵の矢が太陽を隠すなら日陰で戦えるという別の逸話を伝える。死を前にした短く機知のある言葉が、この戦いの語りの柱になっている。",
+      "claimIds": ["300-dine-in-hell-f2", "300-dine-in-hell-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "話し手",
+      "verdict": "common",
+      "inWork": {
+        "text": "レオニダス",
+        "claimIds": ["300-dine-in-hell-w"]
+      },
+      "inMyth": {
+        "text": "レオニダス",
+        "claimIds": ["300-dine-in-hell-f1"]
+      }
+    },
+    {
+      "label": "夕食の場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "地獄（Hell）",
+        "claimIds": ["300-dine-in-hell-w"]
+      },
+      "inMyth": {
+        "text": "ハデス（死者の国）",
+        "claimIds": ["300-dine-in-hell-f1"]
+      }
+    },
+    {
+      "label": "朝食",
+      "verdict": "common",
+      "inWork": {
+        "text": "しっかり食べておけと命じる",
+        "claimIds": ["300-dine-in-hell-w"]
+      },
+      "inMyth": {
+        "text": "急いで支度せよと命じ、自分も食べる",
+        "claimIds": ["300-dine-in-hell-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "300-dine-in-hell-w",
+      "text": "レオニダスはスパルタ兵に、朝食の支度をしてたっぷり食べよ、今夜は地獄で夕食をとるのだからと告げる。同じ文句は宣伝にも使われた。",
+      "classification": "creative",
+      "sourceIds": ["work-300", "wikiquote-en-300"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「300 (film)」：King Leonidas、Taglines",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "300-dine-in-hell-f1",
+      "text": "背後に回りこまれたことを知ったレオニダスは、兵士たちの意気込みを喜び、ハデスで夕食をとることになるのだから急いで朝食の支度をせよと命じ、自らも食事をとった。",
+      "classification": "fact",
+      "sourceIds": ["diodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『歴史叢書』11.9.4"
+    },
+    {
+      "id": "300-dine-in-hell-f2",
+      "text": "ペルシア軍の矢で太陽が隠れると聞いたスパルタ人ディエネケスは、それなら日陰で戦えると答えた。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』7.226"
+    },
+    {
+      "id": "300-dine-in-hell-e",
+      "text": "セリフは古代の逸話を受け継ぎ、死者の国ハデスを現代の観客に伝わりやすい「地獄」に置きかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-300",
+    "wikiquote-en-300",
+    "diodorus-library",
+    "herodotus-histories"
+  ],
+  "articleIds": []
+}

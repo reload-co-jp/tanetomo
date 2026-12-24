@@ -394,6 +394,14 @@ export const getCharactersForArticle = (article: Article): Character[] => {
   return [...explicit, ...viaFigure]
 }
 
+/** 話し手がこのキャラクターのセリフ */
+export const getLinesBySpeaker = (character: Character): Character[] =>
+  getCharacters().filter((c) => c.speakerId === character.id)
+
+/** セリフの話し手 */
+export const getSpeaker = (entry: Character): Character | undefined =>
+  getCharacters().find((c) => c.id === entry.speakerId)
+
 /**
  * 同じ人物・怪物を元ネタにした、ほかのキャラクター。
  * 主な元ネタ（最初のモチーフ）が同じもの → 共有する元ネタの数が多いもの →
