@@ -73,6 +73,52 @@
       "claimIds": ["nrjr-myth-sansukumi", "nrjr-work-sannin", "nrjr-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "歌舞伎から着想を得た名",
+        "claimIds": ["nrjr-work-origin"]
+      },
+      "inMyth": {
+        "text": "妖術使い「児雷也」",
+        "claimIds": ["nrjr-myth"]
+      }
+    },
+    {
+      "label": "蝦蟇の術",
+      "verdict": "common",
+      "inWork": {
+        "text": "蝦蟇を口寄せする「蝦蟇仙人」",
+        "claimIds": ["nrjr-work"]
+      },
+      "inMyth": {
+        "text": "蝦蟇の精霊から妖術を授かった",
+        "claimIds": ["nrjr-myth"]
+      }
+    },
+    {
+      "label": "三人の関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「伝説の三忍」と呼ばれる仲間",
+        "claimIds": ["nrjr-work-sannin"]
+      },
+      "inMyth": {
+        "text": "蝦蟇・蛇・蛞蝓が三すくみをなす",
+        "claimIds": ["nrjr-myth-sansukumi"]
+      }
+    },
+    {
+      "label": "ナルトの師",
+      "verdict": "original",
+      "inWork": {
+        "text": "主人公の師となる",
+        "claimIds": ["nrjr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nrjr-work",

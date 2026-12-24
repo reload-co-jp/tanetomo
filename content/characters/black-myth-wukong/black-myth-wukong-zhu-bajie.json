@@ -105,6 +105,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "金鐃",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "八戒が閉じこめられている",
+        "claimIds": ["bmw-zb-work", "bmw-zb-cmp-cymbals"]
+      },
+      "inMyth": {
+        "text": "小雷音寺で悟空が閉じこめられた",
+        "claimIds": ["bmw-zb-myth-cymbals"]
+      }
+    },
+    {
+      "label": "蜘蛛の妖怪との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "一族の母・紫蛛児とかつて恋人どうし",
+        "claimIds": ["bmw-zb-work-spider", "bmw-zb-cmp-spider"]
+      },
+      "inMyth": {
+        "text": "水浴び中の七人の女の妖怪に戯れた",
+        "claimIds": ["bmw-zb-myth-spider"]
+      }
+    },
+    {
+      "label": "色恋への弱さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "別れた恋人と目を交わし、悲しげに背を向ける",
+        "claimIds": ["bmw-zb-work-spider"]
+      },
+      "inMyth": {
+        "text": "嫦娥に戯れて下界に落とされ、旅の後も色情が残る",
+        "claimIds": ["bmw-zb-myth-origin", "bmw-zb-myth-end"]
+      }
+    },
+    {
+      "label": "悟空の仲間",
+      "verdict": "common",
+      "inWork": {
+        "text": "悟空の旧友として宝具集めの旅に加わる",
+        "claimIds": ["bmw-zb-work"]
+      },
+      "inMyth": {
+        "text": "荷を担いで旅した功で浄壇使者に任じられた",
+        "claimIds": ["bmw-zb-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "bmw-zb-work",

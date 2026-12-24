@@ -58,6 +58,32 @@
       "claimIds": ["yks-zf-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "義兄弟の契り",
+      "verdict": "common",
+      "inWork": {
+        "text": "劉備・関羽と契り、義勇軍に立つ",
+        "claimIds": ["yks-zf-work"]
+      },
+      "inMyth": {
+        "text": "自分の屋敷の裏の桃園で契る",
+        "claimIds": ["yks-zf-myth-oath"]
+      }
+    },
+    {
+      "label": "長坂橋",
+      "verdict": "common",
+      "inWork": {
+        "text": "一人で曹操軍の前に立ちふさがる",
+        "claimIds": ["yks-zf-work-bridge"]
+      },
+      "inMyth": {
+        "text": "ただ一騎で大喝し、軍を退かせる",
+        "claimIds": ["yks-zf-myth-bridge"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yks-zf-work",

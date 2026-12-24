@@ -65,6 +65,52 @@
       "claimIds": ["yb-amakusa-hist1", "yb-amakusa-work", "yb-amakusa-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "一揆の指導者",
+      "verdict": "common",
+      "inWork": {
+        "text": "「島原の乱」の首謀者",
+        "claimIds": ["yb-amakusa-work"]
+      },
+      "inMyth": {
+        "text": "籠城する一揆勢に四郎の名で掟書が出された",
+        "claimIds": ["yb-amakusa-hist1"]
+      }
+    },
+    {
+      "label": "九尾の狐",
+      "verdict": "common",
+      "inWork": {
+        "text": "本性は九尾の狐",
+        "claimIds": ["yb-amakusa-work"]
+      },
+      "inMyth": {
+        "text": "九本の尾をもち、人を食う狐のような獣",
+        "claimIds": ["yb-amakusa-nine"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "魂を呼び込まれてよみがえる",
+        "claimIds": ["yb-amakusa-work"]
+      },
+      "inMyth": {
+        "text": "原城で細川勢に討ち取られる",
+        "claimIds": ["yb-amakusa-hist2"]
+      }
+    },
+    {
+      "label": "化け合戦",
+      "verdict": "original",
+      "inWork": {
+        "text": "変化の玉で刃と化け合戦をする",
+        "claimIds": ["yb-amakusa-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-amakusa-work",

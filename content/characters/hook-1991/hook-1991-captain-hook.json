@@ -63,6 +63,56 @@
       "claimIds": ["hk91-ch-myth-end", "hk91-ch-work-end", "hk91-ch-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ワニとの因縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分の手を食べたワニを、はく製にしている",
+        "claimIds": ["hk91-ch-work-end"]
+      },
+      "inMyth": {
+        "text": "右手を食べたワニにつけ狙われる",
+        "claimIds": ["hk91-ch-myth-croc"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "はく製のワニに飲みこまれる",
+        "claimIds": ["hk91-ch-work-end", "hk91-ch-cmp-1"]
+      },
+      "inMyth": {
+        "text": "満足して生きたワニのもとへ落ちていく",
+        "claimIds": ["hk91-ch-myth-end"]
+      }
+    },
+    {
+      "label": "ピーターとの対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "宿敵ピーターと最後の決戦に臨む",
+        "claimIds": ["hk91-ch-work"]
+      },
+      "inMyth": {
+        "text": "ピーターに切り落とされた右手の仇を狙う",
+        "claimIds": ["hk91-ch-myth-croc"]
+      }
+    },
+    {
+      "label": "戦いぶり",
+      "verdict": "different",
+      "inWork": {
+        "text": "降伏したふりをして刺そうとする",
+        "claimIds": ["hk91-ch-work-end"]
+      },
+      "inMyth": {
+        "text": "相手の行儀の悪さをあざけり、作法にこだわる",
+        "claimIds": ["hk91-ch-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hk91-ch-work",

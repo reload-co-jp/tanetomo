@@ -58,6 +58,56 @@
       "claimIds": ["hozuki-mt-cmp", "hozuki-mt-work", "hozuki-mt-myth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鬼との勝負",
+      "verdict": "different",
+      "inWork": {
+        "text": "鬼灯の金棒の一振りで惨敗する",
+        "claimIds": ["hozuki-mt-work"]
+      },
+      "inMyth": {
+        "text": "鬼を降参させ、宝物を持ち帰った",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    },
+    {
+      "label": "犬・猿・雉",
+      "verdict": "common",
+      "inWork": {
+        "text": "シロ、柿助、ルリオの3匹",
+        "claimIds": ["hozuki-mt-work-companions"]
+      },
+      "inMyth": {
+        "text": "黍団子をもらって家来になった",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    },
+    {
+      "label": "お供のその後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "地獄に就職して亡者を罰する",
+        "claimIds": ["hozuki-mt-work-companions"]
+      },
+      "inMyth": {
+        "text": "主人とともに鬼ヶ島で戦った",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    },
+    {
+      "label": "桃とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "桃源郷で桃の手入れをする",
+        "claimIds": ["hozuki-mt-work-job"]
+      },
+      "inMyth": {
+        "text": "桃から生まれた",
+        "claimIds": ["hozuki-mt-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hozuki-mt-work",

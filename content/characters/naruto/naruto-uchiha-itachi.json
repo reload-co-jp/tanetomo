@@ -93,6 +93,57 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三貴子の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "月読・天照・須佐能乎の三つの術",
+        "claimIds": [
+          "n-itachi-work-tsukuyomi",
+          "n-itachi-work-amaterasu",
+          "n-itachi-work-totsuka",
+          "n-itachi-cmp-three"
+        ]
+      },
+      "inMyth": {
+        "text": "禊で左の目・右の目・鼻から生まれた三神",
+        "claimIds": ["n-itachi-myth-three"]
+      }
+    },
+    {
+      "label": "月読",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "相手を幻術に落とす瞳術",
+        "claimIds": ["n-itachi-work-tsukuyomi"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治める神",
+        "claimIds": ["n-itachi-myth-tsukuyomi"]
+      }
+    },
+    {
+      "label": "十拳剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "蛇にまつわる大蛇丸を封印する剣",
+        "claimIds": ["n-itachi-work-totsuka", "n-itachi-cmp-orochi"]
+      },
+      "inMyth": {
+        "text": "スサノオがヤマタノオロチを斬った剣",
+        "claimIds": ["n-itachi-myth-orochi"]
+      }
+    },
+    {
+      "label": "一族を滅ぼした理由",
+      "verdict": "original",
+      "inWork": {
+        "text": "里と弟を守るための任務だった",
+        "claimIds": ["n-itachi-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "n-itachi-work",

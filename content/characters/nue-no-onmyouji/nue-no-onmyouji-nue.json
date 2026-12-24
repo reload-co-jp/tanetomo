@@ -39,6 +39,44 @@
       "claimIds": ["nue-cmp", "nue-myth-yorimasa"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "美しい若い女性・夜島沙鵺子",
+        "claimIds": ["nue-work"]
+      },
+      "inMyth": {
+        "text": "頭は猿、胴は狸、尾は蛇、手足は虎",
+        "claimIds": ["nue-myth-yorimasa"]
+      }
+    },
+    {
+      "label": "人に封じられる",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "学校に封印されていた",
+        "claimIds": ["nue-work"]
+      },
+      "inMyth": {
+        "text": "源頼政に射落とされる",
+        "claimIds": ["nue-myth-yorimasa"]
+      }
+    },
+    {
+      "label": "人との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "夜島学郎と契約を結ぶ味方",
+        "claimIds": ["nue-work", "nue-cmp"]
+      },
+      "inMyth": {
+        "text": "天皇を悩ませた怪物",
+        "claimIds": ["nue-myth-yorimasa"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nue-work",

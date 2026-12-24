@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { ArticleList } from "@/components/article/ArticleCard"
 import { ArticleBody } from "@/components/article/ArticleBody"
 import { ClaimList, SourceList } from "@/components/article/SourceList"
+import { ComparisonTable } from "@/components/character/ComparisonTable"
 import { EvidenceText } from "@/components/character/EvidenceText"
 import { OriginSummary } from "@/components/character/OriginSummary"
 import { AdSlot } from "@/components/common/AdSlot"
@@ -247,13 +248,9 @@ const styles = css`
     font-weight: 600;
     font-size: 0.85rem;
   }
-  .t-compare {
-    padding-left: 1.4em;
-    max-width: 40em;
-    line-height: 1.9;
-  }
-  .t-compare li + li {
-    margin-top: 8px;
+  .t-compare__title {
+    font-size: 1.05rem;
+    margin: 24px 0 8px;
   }
 `
 
@@ -388,6 +385,20 @@ const Page = async ({ params }: Props) => {
             )}
           </Section>
 
+          <Section title="元ネタとの比較" en="Comparison" id="comparison">
+            <ComparisonTable character={character} />
+            {character.comparison.length > 0 && (
+              <>
+                <h3 className="t-compare__title">違いと共通点のまとめ</h3>
+                {character.comparison.map((c, i) => (
+                  <p key={i} className="t-char__block">
+                    <EvidenceText value={c} claims={claims} />
+                  </p>
+                ))}
+              </>
+            )}
+          </Section>
+
           <AdSlot slot={site.adSlots.inArticle} variant="in-article" />
 
           <Section title="モチーフ（元ネタ）" en="Motifs" id="motifs">
@@ -430,22 +441,6 @@ const Page = async ({ params }: Props) => {
               )
             })}
           </Section>
-
-          {character.comparison.length > 0 && (
-            <Section
-              title="作品と原典の違い・共通点"
-              en="Comparison"
-              id="comparison"
-            >
-              <ul className="t-compare">
-                {character.comparison.map((c, i) => (
-                  <li key={i}>
-                    <EvidenceText value={c} claims={claims} />
-                  </li>
-                ))}
-              </ul>
-            </Section>
-          )}
 
           {character.body.length > 0 && (
             <Section title="詳しい解説" en="Notes" id="notes">

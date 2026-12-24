@@ -54,6 +54,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "死者の魂",
+      "verdict": "common",
+      "inWork": {
+        "text": "敗者の魂を扱う",
+        "claimIds": ["jj-darby-work", "jj-darby-work-osiris"]
+      },
+      "inMyth": {
+        "text": "死者が玉座の前に導かれる",
+        "claimIds": ["jj-darby-myth-judge"]
+      }
+    },
+    {
+      "label": "魂の決め方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "賭けで敗北を認めた者の魂を奪う",
+        "claimIds": ["jj-darby-work-osiris"]
+      },
+      "inMyth": {
+        "text": "心臓を天秤で量ったのちに迎える",
+        "claimIds": ["jj-darby-myth-judge"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "イカサマの達人のギャンブラー",
+        "claimIds": ["jj-darby-work"]
+      },
+      "inMyth": {
+        "text": "殺されて冥界の王となった神",
+        "claimIds": ["jj-darby-myth-osiris", "jj-darby-myth-judge"]
+      }
+    },
+    {
+      "label": "魂のコイン",
+      "verdict": "original",
+      "inWork": {
+        "text": "奪った魂をコインにする",
+        "claimIds": ["jj-darby-work-osiris"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-darby-work",

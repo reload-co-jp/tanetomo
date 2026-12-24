@@ -87,6 +87,60 @@
       "claimIds": ["ror-shiva-work-dance", "ror-shiva-cmp-dance"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三つの目",
+      "verdict": "common",
+      "inWork": {
+        "text": "額と目の下に合わせて3つの目",
+        "claimIds": ["ror-shiva-work-look"]
+      },
+      "inMyth": {
+        "text": "三つの目をもつ神",
+        "claimIds": ["ror-shiva-myth-eyes"]
+      }
+    },
+    {
+      "label": "ルドラとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "幼なじみで唯一無二の友",
+        "claimIds": ["ror-shiva-work-rudra", "ror-shiva-cmp-rudra"]
+      },
+      "inMyth": {
+        "text": "「彼はルドラでありシヴァである」と讃えられる",
+        "claimIds": ["ror-shiva-myth-rudra"]
+      }
+    },
+    {
+      "label": "神々の頂点",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "1116柱の頂点に立つ",
+        "claimIds": ["ror-shiva-work"]
+      },
+      "inMyth": {
+        "text": "ルドラたちの主とされた",
+        "claimIds": ["ror-shiva-myth-eyes"]
+      }
+    },
+    {
+      "label": "踊りの王",
+      "verdict": "original",
+      "inWork": {
+        "text": "「踊りの王」になる夢をもつ",
+        "claimIds": ["ror-shiva-work-dance", "ror-shiva-cmp-dance"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "original",
+      "inWork": {
+        "text": "4本の腕で、武器を使わず戦う",
+        "claimIds": ["ror-shiva-work-body", "ror-shiva-work-look"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-shiva-work",

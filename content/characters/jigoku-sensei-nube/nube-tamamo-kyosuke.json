@@ -59,6 +59,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "狐の妖怪",
+      "verdict": "common",
+      "inWork": {
+        "text": "400歳の妖狐",
+        "claimIds": ["nb-tamamo-work"]
+      },
+      "inMyth": {
+        "text": "九尾の狐",
+        "claimIds": ["nb-tamamo-myth"]
+      }
+    },
+    {
+      "label": "九本の尾",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神である九尾の狐から尾を一本与えられる",
+        "claimIds": ["nb-tamamo-work"]
+      },
+      "inMyth": {
+        "text": "狐自身が九本の尾をもつ",
+        "claimIds": ["nb-tamamo-myth"]
+      }
+    },
+    {
+      "label": "人との関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人に化けるため、自分に合う髑髏を求める",
+        "claimIds": ["nb-tamamo-work"]
+      },
+      "inMyth": {
+        "text": "赤子の声で鳴き、人を食う",
+        "claimIds": ["nb-tamamo-myth"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "original",
+      "inWork": {
+        "text": "美女に化けたとされる玉藻前の名をもつ",
+        "claimIds": ["nb-tamamo-name", "nb-tamamo-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nb-tamamo-work",

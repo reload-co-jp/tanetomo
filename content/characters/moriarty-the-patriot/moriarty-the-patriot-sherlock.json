@@ -62,6 +62,32 @@
       "claimIds": ["mp-sherlock-cmp", "mp-sherlock-myth-reichenbach"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "諮問探偵",
+      "verdict": "common",
+      "inWork": {
+        "text": "諮問探偵",
+        "claimIds": ["mp-sherlock-work"]
+      },
+      "inMyth": {
+        "text": "自ら「諮問探偵」と名乗る",
+        "claimIds": ["mp-sherlock-myth-consult"]
+      }
+    },
+    {
+      "label": "モリアーティとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "友人であり好敵手",
+        "claimIds": ["mp-sherlock-work", "mp-sherlock-cmp"]
+      },
+      "inMyth": {
+        "text": "滝の上で対決する宿敵",
+        "claimIds": ["mp-sherlock-myth-reichenbach"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mp-sherlock-work",

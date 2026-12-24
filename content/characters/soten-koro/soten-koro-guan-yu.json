@@ -48,6 +48,40 @@
       "claimIds": ["stk-gy-work", "stk-gy-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "武勇",
+      "verdict": "common",
+      "inWork": {
+        "text": "呂布と互角に渡り合う",
+        "claimIds": ["stk-gy-work"]
+      },
+      "inMyth": {
+        "text": "温かい酒が冷めないうちに華雄を討った",
+        "claimIds": ["stk-gy-myth-wine"]
+      }
+    },
+    {
+      "label": "神へ昇る存在",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "曹操の対極で神へ昇りつめる",
+        "claimIds": ["stk-gy-work", "stk-gy-cmp-1"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』のこの場面では一騎打ちの武将",
+        "claimIds": ["stk-gy-myth-wine"]
+      }
+    },
+    {
+      "label": "義侠集団の頭目",
+      "verdict": "original",
+      "inWork": {
+        "text": "「美髯団」の頭目として登場する",
+        "claimIds": ["stk-gy-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "stk-gy-work",

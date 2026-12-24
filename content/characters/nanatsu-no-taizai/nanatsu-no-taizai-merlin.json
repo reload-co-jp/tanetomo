@@ -72,6 +72,52 @@
       "claimIds": ["nnt-mr-myth-sword", "nnt-mr-work-sword", "nnt-mr-cmp-2"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アーサー王の師",
+      "verdict": "common",
+      "inWork": {
+        "text": "「友であり、師でもある」と信頼される",
+        "claimIds": ["nnt-mr-work-arthur"]
+      },
+      "inMyth": {
+        "text": "誕生から即位までを導く",
+        "claimIds": ["nnt-mr-myth-birth", "nnt-mr-myth-sword", "nnt-mr-cmp-1"]
+      }
+    },
+    {
+      "label": "石の剣とエクスカリバー",
+      "verdict": "different",
+      "inWork": {
+        "text": "岩から抜いた剣がエクスカリバー",
+        "claimIds": ["nnt-mr-work-sword", "nnt-mr-cmp-2"]
+      },
+      "inMyth": {
+        "text": "二つは別の剣",
+        "claimIds": ["nnt-mr-myth-sword", "nnt-mr-cmp-2"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "賢者の都で実験体となった天才児",
+        "claimIds": ["nnt-mr-work-arthur", "nnt-mr-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ユーサー王に仕え、姿を変えさせた魔術師",
+        "claimIds": ["nnt-mr-myth-birth"]
+      }
+    },
+    {
+      "label": "暴食の罪",
+      "verdict": "original",
+      "inWork": {
+        "text": "印となる獣は豚で、「マーリン」は本名ではない",
+        "claimIds": ["nnt-mr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nnt-mr-work",

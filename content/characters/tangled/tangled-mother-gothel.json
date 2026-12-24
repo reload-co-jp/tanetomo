@@ -70,6 +70,68 @@
       "claimIds": ["tg-mg-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "塔に隔てる",
+      "verdict": "common",
+      "inWork": {
+        "text": "外は危険だと言い聞かせて育てる",
+        "claimIds": ["tg-mg-work"]
+      },
+      "inMyth": {
+        "text": "世間から隔てて育てた",
+        "claimIds": ["tg-mg-myth-name"]
+      }
+    },
+    {
+      "label": "子を得た方法",
+      "verdict": "different",
+      "inWork": {
+        "text": "城から赤ん坊をさらう",
+        "claimIds": ["tg-mg-work"]
+      },
+      "inMyth": {
+        "text": "野菜を盗んだ父から、代償に受け取る",
+        "claimIds": ["tg-mg-myth-mother"]
+      }
+    },
+    {
+      "label": "髪を切る者",
+      "verdict": "different",
+      "inWork": {
+        "text": "ユージーンが切り、魔法が失われる",
+        "claimIds": ["tg-mg-work-end", "tg-mg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "魔女が罰として切る",
+        "claimIds": ["tg-mg-myth-name", "tg-mg-cmp-1"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "急速に老い、塵となって消える",
+        "claimIds": ["tg-mg-work-end"]
+      },
+      "inMyth": {
+        "text": "娘を追放し、王子を塔におびき寄せる",
+        "claimIds": ["tg-mg-myth-name"]
+      }
+    },
+    {
+      "label": "目的",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "髪の力で若さを保つ",
+        "claimIds": ["tg-mg-work"]
+      },
+      "inMyth": {
+        "text": "母親のように世話をすると言う",
+        "claimIds": ["tg-mg-myth-mother"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tg-mg-work",

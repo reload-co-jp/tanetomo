@@ -61,6 +61,44 @@
       "claimIds": ["h2-pr-myth-chain", "h2-pr-work", "h2-pr-cmp-revenge"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゼウスによる幽閉",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分を幽閉した神々を恨む",
+        "claimIds": ["h2-pr-work"]
+      },
+      "inMyth": {
+        "text": "鎖で縛られ、鷲に肝臓を食われた",
+        "claimIds": ["h2-pr-myth-chain"]
+      }
+    },
+    {
+      "label": "ゼウスへの反抗",
+      "verdict": "common",
+      "inWork": {
+        "text": "オリュンポス攻めの軍を率いる",
+        "claimIds": ["h2-pr-work"]
+      },
+      "inMyth": {
+        "text": "牛の切り分けでゼウスを欺こうとした",
+        "claimIds": ["h2-pr-myth-mecone"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "different",
+      "inWork": {
+        "text": "復讐を望み、クロノスにつく",
+        "claimIds": ["h2-pr-work", "h2-pr-cmp-revenge"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスに解放され、ゼウスも怒りを収めた",
+        "claimIds": ["h2-pr-myth-chain"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-pr-work",

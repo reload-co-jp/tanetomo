@@ -69,6 +69,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "プロメテウスへの罰",
+      "verdict": "common",
+      "inWork": {
+        "text": "崖に鎖でつなぎ、責め苦を与える",
+        "claimIds": ["kaos-zeus-work"]
+      },
+      "inMyth": {
+        "text": "鎖で縛り、鷲に肝臓を食わせた",
+        "claimIds": ["kaos-pr-myth-chain"]
+      }
+    },
+    {
+      "label": "王座を奪われる予言",
+      "verdict": "common",
+      "inWork": {
+        "text": "「一族は倒れる」という予言を恐れる",
+        "claimIds": ["kaos-zeus-work-prophecy", "kaos-zeus-cmp-prophecy"]
+      },
+      "inMyth": {
+        "text": "王となる息子の誕生を恐れ、妻メティスを呑み込んだ",
+        "claimIds": ["kaos-zeus-myth-metis"]
+      }
+    },
+    {
+      "label": "予言への対処",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "運命の女神たちを滅ぼす",
+        "claimIds": ["kaos-zeus-work-fates"]
+      },
+      "inMyth": {
+        "text": "妻を呑み込んで防ぐ",
+        "claimIds": ["kaos-zeus-myth-metis"]
+      }
+    },
+    {
+      "label": "老いの兆し",
+      "verdict": "original",
+      "inWork": {
+        "text": "額に現れた小さなしわにおびえる",
+        "claimIds": ["kaos-zeus-work-prophecy"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kaos-zeus-work",

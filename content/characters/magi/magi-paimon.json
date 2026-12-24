@@ -47,6 +47,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ジンのパイモン",
+        "claimIds": ["magi-paimon-work-1"]
+      },
+      "inMyth": {
+        "text": "第9の霊パイモン",
+        "claimIds": ["magi-paimon-myth-nine"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "扇を通じた風の力",
+        "claimIds": ["magi-paimon-work-1", "magi-paimon-cmp"]
+      },
+      "inMyth": {
+        "text": "学問を教え、隠されたことを明かす",
+        "claimIds": ["magi-paimon-myth-nine"]
+      }
+    },
+    {
+      "label": "仕える相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "皇女・練白瑛",
+        "claimIds": ["magi-paimon-work-1"]
+      },
+      "inMyth": {
+        "text": "ルシファーによく従う",
+        "claimIds": ["magi-paimon-myth-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-paimon-work-1",

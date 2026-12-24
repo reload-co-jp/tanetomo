@@ -48,6 +48,44 @@
       "claimIds": ["lb-pollux-myth", "lb-pollux-work", "lb-pollux-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "双子",
+      "verdict": "common",
+      "inWork": {
+        "text": "「双子」の座をもつ妖精兄妹",
+        "claimIds": ["lb-pollux-work"]
+      },
+      "inMyth": {
+        "text": "カストルとポルックスの兄弟",
+        "claimIds": ["lb-pollux-myth"]
+      }
+    },
+    {
+      "label": "性別",
+      "verdict": "different",
+      "inWork": {
+        "text": "兄をもつ妹",
+        "claimIds": ["lb-pollux-work"]
+      },
+      "inMyth": {
+        "text": "兄弟の一人",
+        "claimIds": ["lb-pollux-myth"]
+      }
+    },
+    {
+      "label": "死者とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死んだ英雄たちを呼び出す",
+        "claimIds": ["lb-pollux-work"]
+      },
+      "inMyth": {
+        "text": "死んだ兄弟のため、不死の受け入れを拒む",
+        "claimIds": ["lb-pollux-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-pollux-work",

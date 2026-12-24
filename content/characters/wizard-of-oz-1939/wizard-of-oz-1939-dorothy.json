@@ -63,6 +63,68 @@
       "claimIds": ["wo-dg-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "竜巻でオズへ",
+      "verdict": "common",
+      "inWork": {
+        "text": "家が東の悪い魔女の上に落ちる",
+        "claimIds": ["wo-dg-work"]
+      },
+      "inMyth": {
+        "text": "東の悪い魔女が家の下敷きになる",
+        "claimIds": ["wo-dg-myth-shoes"]
+      }
+    },
+    {
+      "label": "靴の色",
+      "verdict": "different",
+      "inWork": {
+        "text": "ルビーの靴",
+        "claimIds": ["wo-dg-work"]
+      },
+      "inMyth": {
+        "text": "銀の靴。映画の制作前に変えられた",
+        "claimIds": ["wo-dg-myth-shoes", "wo-dg-ruby"]
+      }
+    },
+    {
+      "label": "かかとを3回",
+      "verdict": "common",
+      "inWork": {
+        "text": "打ち鳴らし、「おうちがいちばん」と唱える",
+        "claimIds": ["wo-dg-work-end"]
+      },
+      "inMyth": {
+        "text": "打ち合わせて命じ、カンザスへ帰る",
+        "claimIds": ["wo-dg-myth-home"]
+      }
+    },
+    {
+      "label": "靴を渡す魔女",
+      "verdict": "different",
+      "inWork": {
+        "text": "グリンダ",
+        "claimIds": ["wo-dg-work"]
+      },
+      "inMyth": {
+        "text": "北の魔女",
+        "claimIds": ["wo-dg-myth-shoes"]
+      }
+    },
+    {
+      "label": "オズの国",
+      "verdict": "different",
+      "inWork": {
+        "text": "ベッドで目覚め、夢だと言われる",
+        "claimIds": ["wo-dg-work-end"]
+      },
+      "inMyth": {
+        "text": "帰って「オズの国から帰ってきた」と告げる",
+        "claimIds": ["wo-dg-myth-home"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "wo-dg-work",

@@ -62,6 +62,32 @@
       "claimIds": ["p5-crow-cmp", "p5-crow-myth-loki"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "裏切りの神",
+      "verdict": "common",
+      "inWork": {
+        "text": "真のペルソナがロキ",
+        "claimIds": ["p5-crow-work"]
+      },
+      "inMyth": {
+        "text": "「悪だくみの張本人」と呼ばれる",
+        "claimIds": ["p5-crow-myth-loki"]
+      }
+    },
+    {
+      "label": "二つの顔",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "義賊ロビン・フッドの面ももつ",
+        "claimIds": ["p5-crow-work", "p5-crow-cmp"]
+      },
+      "inMyth": {
+        "text": "神々を窮地に陥れては救い出す",
+        "claimIds": ["p5-crow-myth-trick"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p5-crow-work",

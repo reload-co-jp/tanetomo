@@ -58,6 +58,44 @@
       "claimIds": ["ss-poseidon-myth-pride", "ss-poseidon-cmp-pride"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "海の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "海を支配する神",
+        "claimIds": ["ss-poseidon-work"]
+      },
+      "inMyth": {
+        "text": "くじ引きで海を得た",
+        "claimIds": ["ss-poseidon-myth-sea"]
+      }
+    },
+    {
+      "label": "アテナとの対立",
+      "verdict": "common",
+      "inWork": {
+        "text": "アテナと敵対する",
+        "claimIds": ["ss-poseidon-work"]
+      },
+      "inMyth": {
+        "text": "アッティカをめぐって争い、敗れて水浸しにした",
+        "claimIds": ["ss-poseidon-myth-attica"]
+      }
+    },
+    {
+      "label": "誇り高さ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神々の戦いで敵役となる",
+        "claimIds": ["ss-poseidon-work", "ss-poseidon-cmp-pride"]
+      },
+      "inMyth": {
+        "text": "ゼウスと同等の名誉をもつと言い張る",
+        "claimIds": ["ss-poseidon-myth-pride"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-poseidon-work",

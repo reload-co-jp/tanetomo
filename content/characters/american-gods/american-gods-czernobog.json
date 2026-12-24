@@ -39,6 +39,40 @@
       "claimIds": ["amg-cz-myth-black", "amg-cz-work", "amg-cz-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神の性格",
+      "verdict": "common",
+      "inWork": {
+        "text": "スラヴの闇の神",
+        "claimIds": ["amg-cz-work"]
+      },
+      "inMyth": {
+        "text": "不運をもたらす悪い神で、「黒い神」と呼ばれた",
+        "claimIds": ["amg-cz-myth-black"]
+      }
+    },
+    {
+      "label": "対になる神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "光の神ベロボグの双子の兄弟とされる",
+        "claimIds": ["amg-cz-work", "amg-cz-cmp-1"]
+      },
+      "inMyth": {
+        "text": "宴では善い神と悪い神の名を唱えたとあるが、善い神の名は記されない",
+        "claimIds": ["amg-cz-myth-black"]
+      }
+    },
+    {
+      "label": "現代での姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "三人のゾーリャ姉妹を身内にもち、逮捕されたシャドウの脱出を助ける",
+        "claimIds": ["amg-cz-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "amg-cz-work",

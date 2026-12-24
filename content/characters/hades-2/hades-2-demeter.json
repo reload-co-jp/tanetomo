@@ -39,6 +39,40 @@
       "claimIds": ["h2-dem-cmp", "h2-dem-myth-famine"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女神デメテル",
+      "verdict": "common",
+      "inWork": {
+        "text": "オリュンポスの神",
+        "claimIds": ["h2-dem-work"]
+      },
+      "inMyth": {
+        "text": "実りを左右する女神",
+        "claimIds": ["h2-dem-myth-famine"]
+      }
+    },
+    {
+      "label": "実りと冬",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "敵を凍えさせる冷気の力",
+        "claimIds": ["h2-dem-work", "h2-dem-cmp"]
+      },
+      "inMyth": {
+        "text": "娘に会うまで実りをもたらさないと誓った",
+        "claimIds": ["h2-dem-myth-famine"]
+      }
+    },
+    {
+      "label": "メリノエへの加勢",
+      "verdict": "original",
+      "inWork": {
+        "text": "主人公に恩恵を授けて戦いを助ける",
+        "claimIds": ["h2-dem-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-dem-work",

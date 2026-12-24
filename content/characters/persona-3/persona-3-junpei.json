@@ -62,6 +62,44 @@
       "claimIds": ["p3-junpei-cmp", "p3-junpei-myth-thoth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "最初のペルソナ",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヘルメス",
+        "claimIds": ["p3-junpei-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスとマイアの子ヘルメス",
+        "claimIds": ["p3-junpei-myth-herald"]
+      }
+    },
+    {
+      "label": "トリスメギストス",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "のちに得るペルソナ",
+        "claimIds": ["p3-junpei-work", "p3-junpei-cmp"]
+      },
+      "inMyth": {
+        "text": "トトがヘルメスの名で呼ばれた",
+        "claimIds": ["p3-junpei-myth-thoth"]
+      }
+    },
+    {
+      "label": "アルカナと役目",
+      "verdict": "different",
+      "inWork": {
+        "text": "「魔術師」のアルカナ",
+        "claimIds": ["p3-junpei-work"]
+      },
+      "inMyth": {
+        "text": "神々の伝令",
+        "claimIds": ["p3-junpei-myth-herald"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-junpei-work",

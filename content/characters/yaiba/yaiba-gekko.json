@@ -41,6 +41,44 @@
       "claimIds": ["yb-gekko-myth", "yb-gekko-work", "yb-gekko-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月のウサギ",
+      "verdict": "common",
+      "inWork": {
+        "text": "月から来たウサギの武人",
+        "claimIds": ["yb-gekko-work", "yb-gekko-s2"]
+      },
+      "inMyth": {
+        "text": "帝釈天が兎を月へ昇らせた",
+        "claimIds": ["yb-gekko-myth"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "粗暴でひねくれ、忠誠心が低い",
+        "claimIds": ["yb-gekko-work"]
+      },
+      "inMyth": {
+        "text": "自らの身を食料として捧げる",
+        "claimIds": ["yb-gekko-myth"]
+      }
+    },
+    {
+      "label": "月での立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "反乱に失敗し、囚われる",
+        "claimIds": ["yb-gekko-work", "yb-gekko-s2"]
+      },
+      "inMyth": {
+        "text": "捨て身の行いにより月へ昇る",
+        "claimIds": ["yb-gekko-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-gekko-work",

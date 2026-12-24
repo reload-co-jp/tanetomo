@@ -78,6 +78,56 @@
       "claimIds": ["fsf-hi-myth-belt", "fsf-hi-work", "fsf-hi-cmp-belt"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アマゾンの女王",
+      "verdict": "common",
+      "inWork": {
+        "text": "馬に乗って戦うアマゾネスの女王",
+        "claimIds": ["fsf-hi-work"]
+      },
+      "inMyth": {
+        "text": "戦にすぐれたアマゾンを率いる女王",
+        "claimIds": ["fsf-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "軍神の帯",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の能力を高める宝具",
+        "claimIds": ["fsf-hi-work", "fsf-hi-cmp-belt"]
+      },
+      "inMyth": {
+        "text": "ほかの誰よりも優れているしるしで、ヘラクレスに奪われた",
+        "claimIds": ["fsf-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "ヘラクレスとの因縁",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "相手を外道と呼び、獲物とみなす",
+        "claimIds": ["fsf-hi-work", "fsf-hi-cmp-grudge"]
+      },
+      "inMyth": {
+        "text": "ヘラの言いふらしによる誤解から殺された",
+        "claimIds": ["fsf-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "十代後半の外見の少女",
+        "claimIds": ["fsf-hi-work"]
+      },
+      "inMyth": {
+        "text": "右の乳房を切り取っていた戦士の一族",
+        "claimIds": ["fsf-hi-myth-belt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsf-hi-work",

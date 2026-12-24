@@ -39,6 +39,52 @@
       "claimIds": ["smt5-koshi-work", "smt5-koshi-myth", "smt5-koshi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ツクヨミ",
+      "verdict": "common",
+      "inWork": {
+        "text": "正体は天津神ツクヨミ",
+        "claimIds": ["smt5-koshi-work"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐の右の目から生まれた",
+        "claimIds": ["smt5-koshi-myth"]
+      }
+    },
+    {
+      "label": "治める者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "日本の内閣総理大臣",
+        "claimIds": ["smt5-koshi-work"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治めるよう命じられた",
+        "claimIds": ["smt5-koshi-myth"]
+      }
+    },
+    {
+      "label": "スサノオとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アオガミの原型となる",
+        "claimIds": ["smt5-koshi-work"]
+      },
+      "inMyth": {
+        "text": "鼻から生まれた弟神",
+        "claimIds": ["smt5-koshi-myth"]
+      }
+    },
+    {
+      "label": "世界の創世",
+      "verdict": "original",
+      "inWork": {
+        "text": "多神教の世界をつくろうとする",
+        "claimIds": ["smt5-koshi-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "smt5-koshi-work",

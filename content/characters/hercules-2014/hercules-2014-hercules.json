@@ -81,6 +81,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゼウスの子",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "本当かどうかはっきりせず、疑う者も多い",
+        "claimIds": ["hc14-he-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスとアルクメネの子",
+        "claimIds": ["hc14-he-myth-birth"]
+      }
+    },
+    {
+      "label": "狂気と子殺し",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人間の陰謀として語り直される",
+        "claimIds": ["hc14-he-work", "hc14-he-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ヘラの嫉妬で狂気に陥った",
+        "claimIds": ["hc14-he-myth-madness"]
+      }
+    },
+    {
+      "label": "十二の難業",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "すでに語られる伝説として扱われる",
+        "claimIds": ["hc14-he-work", "hc14-he-cmp-2"]
+      },
+      "inMyth": {
+        "text": "十の難業に二つが加わって十二となった",
+        "claimIds": ["hc14-he-myth-labors", "hc14-he-myth-twelve"]
+      }
+    },
+    {
+      "label": "並外れた怪力",
+      "verdict": "common",
+      "inWork": {
+        "text": "人並み外れた怪力をもつ",
+        "claimIds": ["hc14-he-work"]
+      },
+      "inMyth": {
+        "text": "「強きヘラクレス」と語られる",
+        "claimIds": ["hc14-he-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hc14-he-work",

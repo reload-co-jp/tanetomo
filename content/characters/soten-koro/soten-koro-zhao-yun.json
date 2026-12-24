@@ -47,6 +47,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "単騎駆け",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "袁紹の陣営を単騎で通り抜ける",
+        "claimIds": ["soten-koro-zhao-yun-work-1", "soten-koro-zhao-yun-cmp"]
+      },
+      "inMyth": {
+        "text": "阿斗を抱いて敵陣を突破した",
+        "claimIds": ["soten-koro-zhao-yun-myth-ride"]
+      }
+    },
+    {
+      "label": "単騎で駆ける理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "公孫瓚の陣営に加わるため",
+        "claimIds": ["soten-koro-zhao-yun-work-1"]
+      },
+      "inMyth": {
+        "text": "主君の夫人と子を救うため",
+        "claimIds": ["soten-koro-zhao-yun-myth-ride"]
+      }
+    },
+    {
+      "label": "失明",
+      "verdict": "original",
+      "inWork": {
+        "text": "母の喪で一時失明し、劉備との再会で治る",
+        "claimIds": ["soten-koro-zhao-yun-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "soten-koro-zhao-yun-work-1",

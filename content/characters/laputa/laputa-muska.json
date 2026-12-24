@@ -49,6 +49,32 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "空からの支配",
+      "verdict": "common",
+      "inWork": {
+        "text": "ラピュタの力で全世界に君臨しようとする",
+        "claimIds": ["laputa-muska-work", "laputa-muska-cmp"]
+      },
+      "inMyth": {
+        "text": "反抗する町を島で押しつぶすこともできる",
+        "claimIds": ["laputa-muska-myth"]
+      }
+    },
+    {
+      "label": "支配者としての立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "王家の子孫で、王座を狙う大佐",
+        "claimIds": ["laputa-muska-work"]
+      },
+      "inMyth": {
+        "text": "島と地上の国をすでに治める王",
+        "claimIds": ["laputa-muska-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "laputa-muska-work",

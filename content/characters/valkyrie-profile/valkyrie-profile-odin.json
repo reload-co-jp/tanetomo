@@ -82,6 +82,56 @@
       "claimIds": ["vp-od-work", "vp-od-myth-ragnarok", "vp-od-cmp-2"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アース神族の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "アース神族の王",
+        "claimIds": ["vp-od-work"]
+      },
+      "inMyth": {
+        "text": "アース神族で最も高く最も古い神",
+        "claimIds": ["vp-od-myth-chief"]
+      }
+    },
+    {
+      "label": "戦死者を集める",
+      "verdict": "common",
+      "inWork": {
+        "text": "英雄の魂をエインフェリアとして集めさせる",
+        "claimIds": ["vp-od-work-lenneth"]
+      },
+      "inMyth": {
+        "text": "戦死者がエインヘリャルとしてヴァルハラに集う",
+        "claimIds": ["vp-od-myth-einherjar"]
+      }
+    },
+    {
+      "label": "予言を告げる首",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「ユーミルの首」",
+        "claimIds": ["vp-od-work"]
+      },
+      "inMyth": {
+        "text": "ミームの首",
+        "claimIds": ["vp-od-myth-head"]
+      }
+    },
+    {
+      "label": "ラグナロクの相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヴァン神族との最終戦争",
+        "claimIds": ["vp-od-work"]
+      },
+      "inMyth": {
+        "text": "ムスペルの子らやスルト、狼、大蛇、ロキ、巨人たち",
+        "claimIds": ["vp-od-myth-ragnarok"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "vp-od-work",

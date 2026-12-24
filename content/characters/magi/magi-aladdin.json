@@ -43,6 +43,52 @@
       "claimIds": ["magi-aladdin-myth", "magi-aladdin-work", "magi-aladdin-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『千夜一夜物語』にちなむアラジン",
+        "claimIds": ["magi-names-aladdin", "magi-aladdin-work"]
+      },
+      "inMyth": {
+        "text": "アラジン",
+        "claimIds": ["magi-aladdin-myth"]
+      }
+    },
+    {
+      "label": "ジンの宿る道具",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "笛",
+        "claimIds": ["magi-aladdin-work", "magi-aladdin-cmp"]
+      },
+      "inMyth": {
+        "text": "古いランプ",
+        "claimIds": ["magi-aladdin-myth"]
+      }
+    },
+    {
+      "label": "ジンとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "友情で結ばれる",
+        "claimIds": ["magi-aladdin-work", "magi-aladdin-cmp"]
+      },
+      "inMyth": {
+        "text": "主人としてジンの力で富を得る",
+        "claimIds": ["magi-aladdin-myth"]
+      }
+    },
+    {
+      "label": "マギ",
+      "verdict": "original",
+      "inWork": {
+        "text": "創世の魔法使い「マギ」の一人",
+        "claimIds": ["magi-aladdin-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-names-aladdin",

@@ -63,6 +63,64 @@
       "claimIds": ["tp-js-myth-escape", "tp-js-work-end", "tp-js-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "サイボーグの機械を備える",
+        "claimIds": ["tp-js-work"]
+      },
+      "inMyth": {
+        "text": "左脚を失い、松葉杖をつく",
+        "claimIds": ["tp-js-myth-leg"]
+      }
+    },
+    {
+      "label": "表の顔",
+      "verdict": "common",
+      "inWork": {
+        "text": "船のコック",
+        "claimIds": ["tp-js-work"]
+      },
+      "inMyth": {
+        "text": "港の酒場の主人",
+        "claimIds": ["tp-js-myth-leg"]
+      }
+    },
+    {
+      "label": "ひそかに去る",
+      "verdict": "common",
+      "inWork": {
+        "text": "宝の一部を渡し、星々へ去る",
+        "claimIds": ["tp-js-work-end"]
+      },
+      "inMyth": {
+        "text": "金貨の袋を持って船を去る",
+        "claimIds": ["tp-js-myth-escape"]
+      }
+    },
+    {
+      "label": "宝と少年",
+      "verdict": "different",
+      "inWork": {
+        "text": "宝を捨ててジムを救う",
+        "claimIds": ["tp-js-work-end", "tp-js-cmp-1"]
+      },
+      "inMyth": {
+        "text": "金貨を手にして姿を消す",
+        "claimIds": ["tp-js-myth-escape", "tp-js-cmp-1"]
+      }
+    },
+    {
+      "label": "ペット",
+      "verdict": "original",
+      "inWork": {
+        "text": "姿を変えるモーフを連れている",
+        "claimIds": ["tp-js-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tp-js-work",

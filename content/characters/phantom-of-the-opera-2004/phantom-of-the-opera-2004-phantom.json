@@ -80,6 +80,68 @@
       "claimIds": ["po04-ph-myth-end", "po04-ph-work-end", "po04-ph-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "地下の住まい",
+      "verdict": "common",
+      "inWork": {
+        "text": "劇場の地下に住み、クリスティーヌを招く",
+        "claimIds": ["po04-ph-work"]
+      },
+      "inMyth": {
+        "text": "地下の湖を渡った住まいに招く",
+        "claimIds": ["po04-ph-myth-mask"]
+      }
+    },
+    {
+      "label": "仮面をはがす",
+      "verdict": "common",
+      "inWork": {
+        "text": "好奇心から仮面を外される",
+        "claimIds": ["po04-ph-work"]
+      },
+      "inMyth": {
+        "text": "衝動を抑えきれず、はぎ取られる",
+        "claimIds": ["po04-ph-myth-mask"]
+      }
+    },
+    {
+      "label": "シャンデリアの落下",
+      "verdict": "different",
+      "inWork": {
+        "text": "自作オペラの最中に、追跡をはばむため落とす",
+        "claimIds": ["po04-ph-work-chandelier"]
+      },
+      "inMyth": {
+        "text": "『ファウスト』の上演中に落ち、死者が出る",
+        "claimIds": ["po04-ph-myth-chandelier"]
+      }
+    },
+    {
+      "label": "口づけと解放",
+      "verdict": "common",
+      "inWork": {
+        "text": "口づけに心を動かされ、二人を去らせる",
+        "claimIds": ["po04-ph-work-end"]
+      },
+      "inMyth": {
+        "text": "額への口づけを受け、二人を解放する",
+        "claimIds": ["po04-ph-myth-end"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "different",
+      "inWork": {
+        "text": "生きていることがほのめかされる",
+        "claimIds": ["po04-ph-work-end", "po04-ph-cmp-1"]
+      },
+      "inMyth": {
+        "text": "死亡の広告が新聞に載る",
+        "claimIds": ["po04-ph-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "po04-ph-work",

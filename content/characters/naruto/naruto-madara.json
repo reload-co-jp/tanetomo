@@ -47,6 +47,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月読の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "計画の最終段階「無限月読」",
+        "claimIds": ["naruto-madara-work-1", "naruto-madara-cmp"]
+      },
+      "inMyth": {
+        "text": "月読命",
+        "claimIds": ["naruto-madara-myth-tsuku"]
+      }
+    },
+    {
+      "label": "目とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "瞳の力による幻術",
+        "claimIds": ["naruto-madara-work-1", "naruto-madara-cmp"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐の右の目から生まれた",
+        "claimIds": ["naruto-madara-myth-tsuku"]
+      }
+    },
+    {
+      "label": "夜の支配",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「月の眼計画」を進める",
+        "claimIds": ["naruto-madara-work-1"]
+      },
+      "inMyth": {
+        "text": "夜の食国を治めるよう命じられた",
+        "claimIds": ["naruto-madara-myth-tsuku"]
+      }
+    },
+    {
+      "label": "柱間との因縁",
+      "verdict": "original",
+      "inWork": {
+        "text": "宿敵に敗れて死んだとされ、復活する",
+        "claimIds": ["naruto-madara-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "naruto-madara-work-1",

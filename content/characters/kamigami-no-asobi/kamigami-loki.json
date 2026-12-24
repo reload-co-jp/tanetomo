@@ -39,6 +39,32 @@
       "claimIds": ["kami-loki-cmp", "kami-loki-myth-trick"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "いたずら好き",
+      "verdict": "common",
+      "inWork": {
+        "text": "いたずら好きの神",
+        "claimIds": ["kami-loki-work"]
+      },
+      "inMyth": {
+        "text": "悪知恵にたけ、神々を窮地に陥れる",
+        "claimIds": ["kami-loki-myth-trick"]
+      }
+    },
+    {
+      "label": "仲間との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "バルドルの親友で、友情に厚い",
+        "claimIds": ["kami-loki-work", "kami-loki-cmp"]
+      },
+      "inMyth": {
+        "text": "神々を陥れては救い出す、信用できない味方",
+        "claimIds": ["kami-loki-myth-trick"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-loki-work",

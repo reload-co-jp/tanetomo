@@ -64,6 +64,52 @@
       "claimIds": ["fgo-ja-myth-banner", "fgo-ja-myth-death", "fgo-ja-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人を殺すこと",
+      "verdict": "different",
+      "inWork": {
+        "text": "復讐者として戦う",
+        "claimIds": ["fgo-ja-work", "fgo-ja-cmp"]
+      },
+      "inMyth": {
+        "text": "一人も殺したことはないと述べた",
+        "claimIds": ["fgo-ja-myth-banner"]
+      }
+    },
+    {
+      "label": "オルレアン",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "特異点「邪竜百年戦争 オルレアン」に現れる",
+        "claimIds": ["fgo-ja-work"]
+      },
+      "inMyth": {
+        "text": "声に従い、オルレアンの包囲を解くよう求められた",
+        "claimIds": ["fgo-ja-myth-voices"]
+      }
+    },
+    {
+      "label": "火刑の受けとめ方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "その最期から復讐を望む姿が生まれる",
+        "claimIds": ["fgo-ja-work", "fgo-ja-cmp"]
+      },
+      "inMyth": {
+        "text": "ルーアンで火刑に処された",
+        "claimIds": ["fgo-ja-myth-death"]
+      }
+    },
+    {
+      "label": "召喚の経緯",
+      "verdict": "original",
+      "inWork": {
+        "text": "聖杯にかけられた歪んだ願望から生まれる",
+        "claimIds": ["fgo-ja-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-ja-work",

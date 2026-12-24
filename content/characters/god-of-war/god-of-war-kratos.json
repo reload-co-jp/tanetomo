@@ -39,6 +39,44 @@
       "claimIds": ["gow-kratos-myth", "gow-kratos-work", "gow-kratos-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "クレイトス",
+        "claimIds": ["gow-kratos-work"]
+      },
+      "inMyth": {
+        "text": "「力」を意味するクラトス",
+        "claimIds": ["gow-kratos-myth"]
+      }
+    },
+    {
+      "label": "神々との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "ギリシャの神々に復讐する",
+        "claimIds": ["gow-kratos-work", "gow-kratos-cmp"]
+      },
+      "inMyth": {
+        "text": "つねにゼウスのそばにいる",
+        "claimIds": ["gow-kratos-myth"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "different",
+      "inWork": {
+        "text": "妻フェイと息子アトレウス",
+        "claimIds": ["gow-kratos-work"]
+      },
+      "inMyth": {
+        "text": "ゼロス・ニケ・ビアのきょうだい",
+        "claimIds": ["gow-kratos-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-kratos-work",

@@ -85,6 +85,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "闡教の弟子",
+      "verdict": "common",
+      "inWork": {
+        "text": "太乙真人の弟弟子",
+        "claimIds": ["nz2-sg-work"]
+      },
+      "inMyth": {
+        "text": "闡教に属し、姜子牙を師兄と呼ぶ",
+        "claimIds": ["nz2-sg-myth-tempt", "nz2-sg-myth-end"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "妖族の出身のため重用されず、苦しむ",
+        "claimIds": ["nz2-sg-work", "nz2-sg-cmp-role"]
+      },
+      "inMyth": {
+        "text": "逆賊を助けた悪役",
+        "claimIds": ["nz2-sg-myth-end"]
+      }
+    },
+    {
+      "label": "東海とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "龍族と協力し、陳塘関の守りを任される",
+        "claimIds": ["nz2-sg-work", "nz2-sg-work-guard"]
+      },
+      "inMyth": {
+        "text": "東海を司る分水将軍に封じられた",
+        "claimIds": ["nz2-sg-myth-end"]
+      }
+    },
+    {
+      "label": "鶴を使う相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "無量仙翁と弟子の鶴童",
+        "claimIds": ["nz2-sg-work-wuliang", "nz2-sg-cmp-crane"]
+      },
+      "inMyth": {
+        "text": "南極仙翁の命で白鶴童子が首をくわえ去った",
+        "claimIds": ["nz2-sg-myth-tempt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nz2-sg-work",

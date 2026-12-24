@@ -57,6 +57,40 @@
       "claimIds": ["kd-eisei-cmp", "kd-eisei-myth-chengjiao"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "秦の若き王",
+      "verdict": "common",
+      "inWork": {
+        "text": "中華統一を目指す若き王",
+        "claimIds": ["kd-eisei-work"]
+      },
+      "inMyth": {
+        "text": "天下を統一し、「皇帝」と号した",
+        "claimIds": ["kd-eisei-myth-emperor"]
+      }
+    },
+    {
+      "label": "成蟜の反乱",
+      "verdict": "different",
+      "inWork": {
+        "text": "王位を奪った異母弟から取り戻す",
+        "claimIds": ["kd-eisei-work", "kd-eisei-cmp"]
+      },
+      "inMyth": {
+        "text": "弟は出征先で反乱を起こし、屯留で死んだ",
+        "claimIds": ["kd-eisei-myth-chengjiao"]
+      }
+    },
+    {
+      "label": "信との出会い",
+      "verdict": "original",
+      "inWork": {
+        "text": "信の助けで王位を取り戻す",
+        "claimIds": ["kd-eisei-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kd-eisei-work",

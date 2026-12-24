@@ -42,6 +42,56 @@
       "claimIds": ["ta-kikan-work", "ta-kikan-myth", "ta-kikan-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鬼と戦う側",
+      "verdict": "common",
+      "inWork": {
+        "text": "桃太郎の子孫の組織",
+        "claimIds": ["ta-kikan-work"]
+      },
+      "inMyth": {
+        "text": "鬼ヶ島へ鬼退治に出た桃太郎",
+        "claimIds": ["ta-kikan-myth"]
+      }
+    },
+    {
+      "label": "語りの視点",
+      "verdict": "different",
+      "inWork": {
+        "text": "鬼側から敵として描かれる",
+        "claimIds": ["ta-kikan-work", "ta-kikan-cmp"]
+      },
+      "inMyth": {
+        "text": "桃太郎を英雄として語る",
+        "claimIds": ["ta-kikan-myth"]
+      }
+    },
+    {
+      "label": "時代と規模",
+      "verdict": "different",
+      "inWork": {
+        "text": "現代の機関",
+        "claimIds": ["ta-kikan-work"]
+      },
+      "inMyth": {
+        "text": "犬・猿・雉を連れた一行",
+        "claimIds": ["ta-kikan-myth"]
+      }
+    },
+    {
+      "label": "戦いの決着",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦いが子孫の代まで続く",
+        "claimIds": ["ta-kikan-work"]
+      },
+      "inMyth": {
+        "text": "鬼を降参させ、宝物を持ち帰る",
+        "claimIds": ["ta-kikan-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ta-kikan-work",

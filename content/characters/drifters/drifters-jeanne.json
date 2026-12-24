@@ -67,6 +67,56 @@
       "claimIds": ["dft-ja-myth-banner", "dft-ja-work", "dft-ja-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "火刑",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "記憶が炎を放つ能力と憎しみに変わる",
+        "claimIds": ["dft-ja-work-fire", "dft-ja-cmp-1"]
+      },
+      "inMyth": {
+        "text": "1431年5月30日にルーアンで処刑された",
+        "claimIds": ["dft-ja-myth-death"]
+      }
+    },
+    {
+      "label": "人を殺すこと",
+      "verdict": "different",
+      "inWork": {
+        "text": "兵士を虐殺する",
+        "claimIds": ["dft-ja-work", "dft-ja-cmp-1"]
+      },
+      "inMyth": {
+        "text": "一人も殺したことはないと述べた",
+        "claimIds": ["dft-ja-myth-banner"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "炎と投げナイフ",
+        "claimIds": ["dft-ja-work-fire"]
+      },
+      "inMyth": {
+        "text": "剣より旗を好み、自ら旗を掲げた",
+        "claimIds": ["dft-ja-myth-banner"]
+      }
+    },
+    {
+      "label": "異端・魔女の烙印",
+      "verdict": "common",
+      "inWork": {
+        "text": "魔女として貶められて死ぬ",
+        "claimIds": ["dft-ja-work"]
+      },
+      "inMyth": {
+        "text": "戻り異端として処刑された",
+        "claimIds": ["dft-ja-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dft-ja-work",

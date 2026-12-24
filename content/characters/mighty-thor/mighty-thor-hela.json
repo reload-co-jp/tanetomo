@@ -91,6 +91,56 @@
       "claimIds": ["mt-he-myth-hel", "mt-he-work", "mt-he-cmp-exile"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "父",
+      "verdict": "different",
+      "inWork": {
+        "text": "オーディンの第一子",
+        "claimIds": ["mt-he-work", "mt-he-cmp-parent"]
+      },
+      "inMyth": {
+        "text": "ロキの娘",
+        "claimIds": ["mt-he-myth-hel", "mt-he-cmp-parent"]
+      }
+    },
+    {
+      "label": "死者の国への追放",
+      "verdict": "common",
+      "inWork": {
+        "text": "反抗してヘルへ追放される",
+        "claimIds": ["mt-he-work", "mt-he-cmp-exile"]
+      },
+      "inMyth": {
+        "text": "オーディンがニヴルヘイムに投げ込んだ",
+        "claimIds": ["mt-he-myth-hel"]
+      }
+    },
+    {
+      "label": "異様な姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "黒と緑の衣装に際立つアイメイク",
+        "claimIds": ["mt-he-work"]
+      },
+      "inMyth": {
+        "text": "体の半分が青黒く、半分が肌の色",
+        "claimIds": ["mt-he-myth-hel"]
+      }
+    },
+    {
+      "label": "スルトとラグナロク",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "復活したスルトの一撃で滅びる",
+        "claimIds": ["mt-he-work-ragnarok"]
+      },
+      "inMyth": {
+        "text": "スルトが火を放ち、全世界を焼き尽くす",
+        "claimIds": ["mt-he-myth-ragnarok"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mt-he-work",

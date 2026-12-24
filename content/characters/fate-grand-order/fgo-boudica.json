@@ -67,6 +67,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "反乱の理由",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分と娘たちを辱めたローマに反乱を起こす",
+        "claimIds": ["fgo-boudica-work"]
+      },
+      "inMyth": {
+        "text": "王国を略奪され、本人は鞭打たれ、娘は辱められた",
+        "claimIds": ["fgo-boudica-myth-cause"]
+      }
+    },
+    {
+      "label": "戦車",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "味方を守る宝具",
+        "claimIds": ["fgo-boudica-work-np", "fgo-boudica-cmp"]
+      },
+      "inMyth": {
+        "text": "娘を乗せて部族を回り、復讐を訴えた",
+        "claimIds": ["fgo-boudica-myth-chariot"]
+      }
+    },
+    {
+      "label": "前に出る性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "料理や子守が得意な、慈愛の女王",
+        "claimIds": ["fgo-boudica-work-mother", "fgo-boudica-cmp"]
+      },
+      "inMyth": {
+        "text": "復讐を訴えて戦いへ導く女王",
+        "claimIds": ["fgo-boudica-myth-chariot"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ネロの軍に敗れて落命した",
+        "claimIds": ["fgo-boudica-work"]
+      },
+      "inMyth": {
+        "text": "大敗したのち、毒を飲んで命を絶った",
+        "claimIds": ["fgo-boudica-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-boudica-work",

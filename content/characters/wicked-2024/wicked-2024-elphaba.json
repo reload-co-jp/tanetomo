@@ -71,6 +71,56 @@
       "claimIds": ["wk-el-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "翼のあるサル",
+      "verdict": "common",
+      "inWork": {
+        "text": "魔法で衛兵のサルに翼を生やしてしまう",
+        "claimIds": ["wk-el-work-end"]
+      },
+      "inMyth": {
+        "text": "金の帽子の魔力で呼び出し、従える",
+        "claimIds": ["wk-el-myth-eye"]
+      }
+    },
+    {
+      "label": "緑の肌",
+      "verdict": "different",
+      "inWork": {
+        "text": "緑の薬のために緑色で生まれる",
+        "claimIds": ["wk-el-work"]
+      },
+      "inMyth": {
+        "text": "原作に肌の色の記述はなく、1939年の映画から始まる",
+        "claimIds": ["wk-el-myth-green"]
+      }
+    },
+    {
+      "label": "「悪い魔女」の呼び名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "オズの正体を知って逃げ、告発される",
+        "claimIds": ["wk-el-work-end"]
+      },
+      "inMyth": {
+        "text": "ウィンキーたちを奴隷にする西の国の支配者",
+        "claimIds": ["wk-el-myth-melt"]
+      }
+    },
+    {
+      "label": "物語での立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "学生時代から描かれる主人公",
+        "claimIds": ["wk-el-work", "wk-el-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ドロシーたちを捕らえ、水で溶ける敵",
+        "claimIds": ["wk-el-myth-eye", "wk-el-myth-melt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "wk-el-work",

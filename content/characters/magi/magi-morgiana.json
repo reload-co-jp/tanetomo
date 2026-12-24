@@ -55,6 +55,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『千夜一夜物語』にちなむモルジアナ",
+        "claimIds": ["magi-names-morgiana", "magi-morgiana-work"]
+      },
+      "inMyth": {
+        "text": "モルジアナ",
+        "claimIds": ["magi-morgiana-myth"]
+      }
+    },
+    {
+      "label": "奴隷の身分",
+      "verdict": "common",
+      "inWork": {
+        "text": "元は奴隷",
+        "claimIds": ["magi-morgiana-work"]
+      },
+      "inMyth": {
+        "text": "アリババの女奴隷",
+        "claimIds": ["magi-morgiana-myth"]
+      }
+    },
+    {
+      "label": "救う側",
+      "verdict": "different",
+      "inWork": {
+        "text": "アリババに救われる",
+        "claimIds": ["magi-morgiana-work", "magi-morgiana-cmp"]
+      },
+      "inMyth": {
+        "text": "盗賊を退治してアリババを救う",
+        "claimIds": ["magi-morgiana-myth"]
+      }
+    },
+    {
+      "label": "アリババへの忠誠",
+      "verdict": "common",
+      "inWork": {
+        "text": "眷族となって従う",
+        "claimIds": ["magi-morgiana-work"]
+      },
+      "inMyth": {
+        "text": "首領を倒し、自由の身となる",
+        "claimIds": ["magi-morgiana-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-names-morgiana",

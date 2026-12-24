@@ -66,6 +66,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "並ぶ者のない武勇",
+      "verdict": "common",
+      "inWork": {
+        "text": "超人的な武勇を誇る",
+        "claimIds": ["soten-koro-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "三人に囲まれても倒されなかった",
+        "claimIds": ["soten-koro-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "label": "方天画戟",
+      "verdict": "common",
+      "inWork": {
+        "text": "扱う武器の一つ",
+        "claimIds": ["soten-koro-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "手にして登場する武器",
+        "claimIds": ["soten-koro-lu-bu-myth-ge"]
+      }
+    },
+    {
+      "label": "評され方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「純粋戦士」「哀しい男」",
+        "claimIds": ["soten-koro-lu-bu-work-1", "soten-koro-lu-bu-cmp"]
+      },
+      "inMyth": {
+        "text": "「人中呂布」",
+        "claimIds": ["soten-koro-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "label": "「龍」への憧れ",
+      "verdict": "original",
+      "inWork": {
+        "text": "「龍」になることをめざす",
+        "claimIds": ["soten-koro-lu-bu-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "soten-koro-lu-bu-work-1",

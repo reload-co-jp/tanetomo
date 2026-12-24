@@ -63,6 +63,64 @@
       "claimIds": ["gi-fr-myth-water", "gi-fr-work-prophecy", "gi-fr-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "水神の神名「フォカロルス」",
+        "claimIds": ["gi-fr-work", "gi-fr-cmp"]
+      },
+      "inMyth": {
+        "text": "悪魔フォカロル",
+        "claimIds": ["gi-fr-myth"]
+      }
+    },
+    {
+      "label": "水の支配",
+      "verdict": "common",
+      "inWork": {
+        "text": "水神として国を治める",
+        "claimIds": ["gi-fr-work"]
+      },
+      "inMyth": {
+        "text": "風と海を支配する",
+        "claimIds": ["gi-fr-myth"]
+      }
+    },
+    {
+      "label": "水に沈む災い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "大洪水で人々が水に溶けるという予言",
+        "claimIds": ["gi-fr-work-prophecy", "gi-fr-cmp"]
+      },
+      "inMyth": {
+        "text": "人を水に沈め、軍船を転覆させる",
+        "claimIds": ["gi-fr-myth-water"]
+      }
+    },
+    {
+      "label": "水への向き合い方",
+      "verdict": "different",
+      "inWork": {
+        "text": "自らを処刑して予言から人々を救おうとする",
+        "claimIds": ["gi-fr-work-prophecy"]
+      },
+      "inMyth": {
+        "text": "自ら人を殺して沈める",
+        "claimIds": ["gi-fr-myth-water"]
+      }
+    },
+    {
+      "label": "二つに分かれた身",
+      "verdict": "original",
+      "inWork": {
+        "text": "人性の半身が水神を演じ続ける",
+        "claimIds": ["gi-fr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-fr-work",

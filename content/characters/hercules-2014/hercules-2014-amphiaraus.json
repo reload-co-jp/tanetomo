@@ -39,6 +39,44 @@
       "claimIds": ["hc14-am-myth-seer", "hc14-am-work", "hc14-am-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "予言者",
+      "verdict": "common",
+      "inWork": {
+        "text": "アルゴスの予言者",
+        "claimIds": ["hc14-am-work"]
+      },
+      "inMyth": {
+        "text": "アルゴスの遠征の結末を見通す",
+        "claimIds": ["hc14-am-myth-seer"]
+      }
+    },
+    {
+      "label": "ともに戦う相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヘラクレスの傭兵団",
+        "claimIds": ["hc14-am-work", "hc14-am-cmp-1"]
+      },
+      "inMyth": {
+        "text": "テーバイを攻めるアドラストスの遠征",
+        "claimIds": ["hc14-am-myth-seer", "hc14-am-cmp-1"]
+      }
+    },
+    {
+      "label": "戦いへの姿勢",
+      "verdict": "different",
+      "inWork": {
+        "text": "英雄に自分を信じるよう励ます",
+        "claimIds": ["hc14-am-work"]
+      },
+      "inMyth": {
+        "text": "全員が死ぬと見通し、出陣をこばんだ",
+        "claimIds": ["hc14-am-myth-seer"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hc14-am-work",

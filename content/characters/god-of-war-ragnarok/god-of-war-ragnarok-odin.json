@@ -105,6 +105,68 @@
       "claimIds": ["gwr-od-myth-frigg", "gwr-od-work-freya", "gwr-od-cmp-freya"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "片目を失った理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "ラグナロクを防ぐ答えを裂け目に求めた",
+        "claimIds": ["gwr-od-work", "gwr-od-cmp-eye"]
+      },
+      "inMyth": {
+        "text": "知恵の泉の水を飲む担保に差し出した",
+        "claimIds": ["gwr-od-myth-eye"]
+      }
+    },
+    {
+      "label": "ワタリガラス",
+      "verdict": "common",
+      "inWork": {
+        "text": "フギンとムニンらが見張りの目となる",
+        "claimIds": ["gwr-od-work"]
+      },
+      "inMyth": {
+        "text": "二羽が世界を飛び、見聞きした知らせをささやく",
+        "claimIds": ["gwr-od-myth-ravens"]
+      }
+    },
+    {
+      "label": "死の運命への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "手段を選ばず避けようとする",
+        "claimIds": ["gwr-od-work", "gwr-od-cmp-fate"]
+      },
+      "inMyth": {
+        "text": "武装して先頭に立ち、狼と戦う",
+        "claimIds": ["gwr-od-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "魂を石に封じられ、砕かれる",
+        "claimIds": ["gwr-od-work-end"]
+      },
+      "inMyth": {
+        "text": "フェンリル狼に呑みこまれる",
+        "claimIds": ["gwr-od-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "妻",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "元妻フレイヤ",
+        "claimIds": ["gwr-od-work-freya", "gwr-od-cmp-freya"]
+      },
+      "inMyth": {
+        "text": "妻はフリッグ。フレイヤは別の男の妻",
+        "claimIds": ["gwr-od-myth-frigg"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gwr-od-work",

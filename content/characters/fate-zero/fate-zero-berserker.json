@@ -62,6 +62,48 @@
       "claimIds": ["fz-lancelot-cmp", "fz-lancelot-myth-fall"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "真名はランスロット",
+        "claimIds": ["fz-lancelot-work"]
+      },
+      "inMyth": {
+        "text": "ベンウィックのバン王の子",
+        "claimIds": ["fz-lancelot-myth-ban"]
+      }
+    },
+    {
+      "label": "王への裏切り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王に裁かれることを望み続ける",
+        "claimIds": ["fz-lancelot-work-guilt", "fz-lancelot-cmp"]
+      },
+      "inMyth": {
+        "text": "王妃との関係が明かされ、アーサーと戦った",
+        "claimIds": ["fz-lancelot-myth-fall"]
+      }
+    },
+    {
+      "label": "狂化",
+      "verdict": "original",
+      "inWork": {
+        "text": "罪悪感が狂気として現れる",
+        "claimIds": ["fz-lancelot-work", "fz-lancelot-cmp"]
+      }
+    },
+    {
+      "label": "武器の力",
+      "verdict": "original",
+      "inWork": {
+        "text": "手にしたものを自分の宝具にする",
+        "claimIds": ["fz-lancelot-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fz-lancelot-work",

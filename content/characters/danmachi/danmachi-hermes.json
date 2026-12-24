@@ -85,6 +85,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "策略家",
+      "verdict": "common",
+      "inWork": {
+        "text": "策略によってヘスティアが攫われる",
+        "claimIds": ["dm-hermes-work-scheme"]
+      },
+      "inMyth": {
+        "text": "アポロンの牛を盗み、ゼウスの前でもしらを切った",
+        "claimIds": ["dm-hermes-myth-cattle"]
+      }
+    },
+    {
+      "label": "上位の神の使い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ギルドの主神ウラノスの命で動く",
+        "claimIds": ["dm-hermes-work-ouranos", "dm-hermes-cmp-trick"]
+      },
+      "inMyth": {
+        "text": "ゼウスにより冥界の神々への伝令に任じられた",
+        "claimIds": ["dm-hermes-myth-herald"]
+      }
+    },
+    {
+      "label": "アンドロメダの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "団長アスフィ・アル・アンドロメダ",
+        "claimIds": ["dm-hermes-work", "dm-hermes-cmp-andromeda"]
+      },
+      "inMyth": {
+        "text": "自分が鎌を与えたペルセウスが救った王女の名",
+        "claimIds": ["dm-hermes-myth-perseus", "dm-hermes-myth-andromeda"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-hermes-work",

@@ -53,6 +53,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "王との結びつき",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王子の精神にひそむ別人格",
+        "claimIds": ["historie-hephaistion-work-1", "historie-hephaistion-cmp"]
+      },
+      "inMyth": {
+        "text": "「アレクサンドロスを愛する者」と呼ばれた親友",
+        "claimIds": ["historie-hephaistion-myth-friend"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "凶暴な人格",
+        "claimIds": ["historie-hephaistion-work-1"]
+      },
+      "inMyth": {
+        "text": "王に深く愛され、死を悼まれた友",
+        "claimIds": ["historie-hephaistion-myth-death"]
+      }
+    },
+    {
+      "label": "誕生",
+      "verdict": "original",
+      "inWork": {
+        "text": "母が「心の友」として手鏡を差し出し、生まれた",
+        "claimIds": ["historie-hephaistion-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "historie-hephaistion-work-1",

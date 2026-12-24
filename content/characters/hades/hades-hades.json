@@ -70,6 +70,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥界の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "冥界を治め、怪物を放つ",
+        "claimIds": ["hds-ha-work"]
+      },
+      "inMyth": {
+        "text": "くじで冥界の支配を割り当てられた",
+        "claimIds": ["hds-ha-myth-lot"]
+      }
+    },
+    {
+      "label": "ザクロの種",
+      "verdict": "common",
+      "inWork": {
+        "text": "食べたため、冥界を離れられる期間が限られる",
+        "claimIds": ["hds-ha-work-persephone"]
+      },
+      "inMyth": {
+        "text": "ひそかに食べさせ、一年の三分の一を冥界で過ごさせた",
+        "claimIds": ["hds-ha-myth-pomegranate"]
+      }
+    },
+    {
+      "label": "ペルセポネとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "館で名を口にすることを禁じる",
+        "claimIds": ["hds-ha-work-persephone"]
+      },
+      "inMyth": {
+        "text": "冥界の妻として手もとに引き留めた",
+        "claimIds": ["hds-ha-myth-pomegranate"]
+      }
+    },
+    {
+      "label": "息子ザグレウス",
+      "verdict": "original",
+      "inWork": {
+        "text": "脱出をめざす息子を妨げる",
+        "claimIds": ["hds-ha-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hds-ha-work",

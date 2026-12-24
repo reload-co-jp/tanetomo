@@ -87,6 +87,44 @@
       "claimIds": ["fsn-caster-myth-drugs", "fsn-caster-cmp-witch"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "魔術の使い手",
+      "verdict": "common",
+      "inWork": {
+        "text": "魔術師のクラスで召喚される",
+        "claimIds": ["fsn-caster-work", "fsn-caster-cmp-witch"]
+      },
+      "inMyth": {
+        "text": "薬の力をもち、「魔女」と呼ばれる",
+        "claimIds": ["fsn-caster-myth-witch", "fsn-caster-myth-drugs"]
+      }
+    },
+    {
+      "label": "契約と誓い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "あらゆる魔術の契約を打ち消す短剣をもつ",
+        "claimIds": ["fsn-caster-work-rulebreaker", "fsn-caster-cmp-oath"]
+      },
+      "inMyth": {
+        "text": "結婚の誓いを信じて助けたのに、裏切られた",
+        "claimIds": ["fsn-caster-myth-oath", "fsn-caster-myth-corinth"]
+      }
+    },
+    {
+      "label": "力の使いどころ",
+      "verdict": "different",
+      "inWork": {
+        "text": "契約や効果を無効にする",
+        "claimIds": ["fsn-caster-work-rulebreaker"]
+      },
+      "inMyth": {
+        "text": "竜を薬で眠らせ、毒の衣で花嫁を焼き殺した",
+        "claimIds": ["fsn-caster-myth-drugs", "fsn-caster-myth-corinth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-caster-work",

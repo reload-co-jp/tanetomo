@@ -67,6 +67,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "八岐大蛇退治",
+      "verdict": "common",
+      "inWork": {
+        "text": "8本の首をもつ大蛇を退治する",
+        "claimIds": ["nt59-su-work-orochi"]
+      },
+      "inMyth": {
+        "text": "酒で酔わせ、十拳剣で斬り散らした",
+        "claimIds": ["nt59-su-myth-orochi"]
+      }
+    },
+    {
+      "label": "父に疎まれる",
+      "verdict": "common",
+      "inWork": {
+        "text": "伊邪那岐に疎まれていたと語られる",
+        "claimIds": ["nt59-su-work"]
+      },
+      "inMyth": {
+        "text": "命に従わず、泣き続けて追放された",
+        "claimIds": ["nt59-su-myth-weep"]
+      }
+    },
+    {
+      "label": "一人二役",
+      "verdict": "original",
+      "inWork": {
+        "text": "日本武尊と同じ俳優が演じる",
+        "claimIds": ["nt59-su-work-orochi", "nt59-su-cmp-1"]
+      }
+    },
+    {
+      "label": "語られ方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "媼や倭姫が語る劇中劇として描かれる",
+        "claimIds": ["nt59-su-work", "nt59-su-work-orochi"]
+      },
+      "inMyth": {
+        "text": "神代の出来事としてじかに語られる",
+        "claimIds": ["nt59-su-myth-orochi", "nt59-su-myth-weep"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nt59-su-work",

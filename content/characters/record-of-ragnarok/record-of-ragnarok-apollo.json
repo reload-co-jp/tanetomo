@@ -66,6 +66,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "神器「アルテミスの糸」",
+        "claimIds": ["ror-apollo-work", "ror-apollo-cmp"]
+      },
+      "inMyth": {
+        "text": "弓矢",
+        "claimIds": ["ror-apollo-myth-bow"]
+      }
+    },
+    {
+      "label": "アルテミスとの縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "神器に双子の名がつく",
+        "claimIds": ["ror-apollo-work", "ror-apollo-cmp"]
+      },
+      "inMyth": {
+        "text": "アルテミスとともにレトから生まれた",
+        "claimIds": ["ror-apollo-myth-twin"]
+      }
+    },
+    {
+      "label": "人間との戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "レオニダスと一対一で戦い、勝利する",
+        "claimIds": ["ror-apollo-work"]
+      },
+      "inMyth": {
+        "text": "ギリシャ軍に疫病の矢を射かける",
+        "claimIds": ["ror-apollo-myth-bow"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-apollo-work",

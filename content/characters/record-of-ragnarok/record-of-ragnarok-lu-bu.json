@@ -117,6 +117,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "最強の武人",
+      "verdict": "common",
+      "inWork": {
+        "text": "「中華最強の武人」",
+        "claimIds": ["ror-lb-work"]
+      },
+      "inMyth": {
+        "text": "「飛将」と号し、「人中呂布」と称えられた",
+        "claimIds": ["ror-lb-myth-name", "ror-lb-myth-tiger"]
+      }
+    },
+    {
+      "label": "方天戟",
+      "verdict": "common",
+      "inWork": {
+        "text": "神器錬成された方天戟",
+        "claimIds": ["ror-lb-work-weapon"]
+      },
+      "inMyth": {
+        "text": "『三国志演義』で方天画戟を手にする",
+        "claimIds": ["ror-lb-myth-halberd"]
+      }
+    },
+    {
+      "label": "赤兎馬",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死後も駆けつける相棒",
+        "claimIds": ["ror-lb-work-round", "ror-lb-cmp-redhare"]
+      },
+      "inMyth": {
+        "text": "養父を裏切る代価となり、のちに盗まれる",
+        "claimIds": ["ror-lb-myth-redhare", "ror-lb-myth-capture"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "退屈し、自ら終止符を打つため敗れる",
+        "claimIds": ["ror-lb-work-past", "ror-lb-cmp-death"]
+      },
+      "inMyth": {
+        "text": "命乞いをするが、縊り殺される",
+        "claimIds": ["ror-lb-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-lb-work",

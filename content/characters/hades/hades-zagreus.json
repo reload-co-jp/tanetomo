@@ -62,6 +62,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前と母",
+      "verdict": "common",
+      "inWork": {
+        "text": "ザグレウス。ペルセポネの息子",
+        "claimIds": ["hd-zg-work"]
+      },
+      "inMyth": {
+        "text": "ペルセポネが産んだ子ザグレウス",
+        "claimIds": ["hd-zg-myth-birth"]
+      }
+    },
+    {
+      "label": "父",
+      "verdict": "different",
+      "inWork": {
+        "text": "冥界の王ハデス",
+        "claimIds": ["hd-zg-work", "hd-zg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "蛇の姿で交わったゼウス",
+        "claimIds": ["hd-zg-myth-birth"]
+      }
+    },
+    {
+      "label": "死と再生",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "力尽きるたびに館へ戻り、やり直す",
+        "claimIds": ["hd-zg-work", "hd-zg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ティタンたちに八つ裂きにされる",
+        "claimIds": ["hd-zg-myth-death"]
+      }
+    },
+    {
+      "label": "冥界からの脱出",
+      "verdict": "original",
+      "inWork": {
+        "text": "母に会うため人間の世界をめざす",
+        "claimIds": ["hd-zg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hd-zg-work",

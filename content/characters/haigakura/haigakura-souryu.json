@@ -39,6 +39,56 @@
       "claimIds": ["hg-sr-work", "hg-sr-myth", "hg-sr-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "共工の臣",
+      "verdict": "common",
+      "inWork": {
+        "text": "共工の腹心",
+        "claimIds": ["hg-sr-work"]
+      },
+      "inMyth": {
+        "text": "共工の臣・相柳氏",
+        "claimIds": ["hg-sr-myth"]
+      }
+    },
+    {
+      "label": "九つの首",
+      "verdict": "common",
+      "inWork": {
+        "text": "九つの顔をもつ",
+        "claimIds": ["hg-sr-work"]
+      },
+      "inMyth": {
+        "text": "九つの首に人の顔、蛇の体",
+        "claimIds": ["hg-sr-myth"]
+      }
+    },
+    {
+      "label": "体の数",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "体も九つあり、九人いる",
+        "claimIds": ["hg-sr-work", "hg-sr-cmp"]
+      },
+      "inMyth": {
+        "text": "一つの体に九つの首",
+        "claimIds": ["hg-sr-myth"]
+      }
+    },
+    {
+      "label": "水との関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "水の邪神で龍神",
+        "claimIds": ["hg-sr-work"]
+      },
+      "inMyth": {
+        "text": "触れた所が沼や谷になる",
+        "claimIds": ["hg-sr-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hg-sr-work",

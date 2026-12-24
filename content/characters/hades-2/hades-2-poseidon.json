@@ -39,6 +39,32 @@
       "claimIds": ["h2-pos-cmp", "h2-pos-myth-lot"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "海の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "敵を押し流す水の力を与える",
+        "claimIds": ["h2-pos-work"]
+      },
+      "inMyth": {
+        "text": "くじで海を得た",
+        "claimIds": ["h2-pos-myth-lot"]
+      }
+    },
+    {
+      "label": "オリュンポスの兄弟",
+      "verdict": "common",
+      "inWork": {
+        "text": "ゼウスとともにメリノエを助ける",
+        "claimIds": ["h2-pos-work", "h2-pos-cmp"]
+      },
+      "inMyth": {
+        "text": "ゼウス、ハデスと世界を分けた兄弟",
+        "claimIds": ["h2-pos-myth-lot"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-pos-work",

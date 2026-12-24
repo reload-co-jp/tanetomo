@@ -78,6 +78,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "弁慶を名乗る常陸坊海尊",
+        "claimIds": ["fgo-benkei-work"]
+      },
+      "inMyth": {
+        "text": "弁慶と海尊は別の人物",
+        "claimIds": ["fgo-benkei-myth-death", "fgo-benkei-myth-kaison"]
+      }
+    },
+    {
+      "label": "弁慶の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "海尊がその名を背負う",
+        "claimIds": ["fgo-benkei-work", "fgo-benkei-cmp"]
+      },
+      "inMyth": {
+        "text": "太刀を集めて牛若に敗れ、主従の契りを結んだ",
+        "claimIds": ["fgo-benkei-myth-swords"]
+      }
+    },
+    {
+      "label": "衣川での運命",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "二人の運命を一人に重ねる",
+        "claimIds": ["fgo-benkei-work", "fgo-benkei-cmp"]
+      },
+      "inMyth": {
+        "text": "弁慶は立ったまま死に、海尊は寺へ出て戻らなかった",
+        "claimIds": ["fgo-benkei-myth-death", "fgo-benkei-myth-kaison"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-benkei-work",

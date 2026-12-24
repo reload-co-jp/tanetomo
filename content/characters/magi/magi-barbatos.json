@@ -47,6 +47,32 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "剣に宿るジン、バルバトス",
+        "claimIds": ["magi-barbatos-work-1"]
+      },
+      "inMyth": {
+        "text": "第8の霊バルバトス",
+        "claimIds": ["magi-barbatos-myth-eight"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "三叉の槍となり、衝撃波を放つ",
+        "claimIds": ["magi-barbatos-work-1", "magi-barbatos-cmp"]
+      },
+      "inMyth": {
+        "text": "動物の声を理解させ、友を和解させる",
+        "claimIds": ["magi-barbatos-myth-eight"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-barbatos-work-1",

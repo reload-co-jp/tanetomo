@@ -55,6 +55,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "生まれ",
+      "verdict": "different",
+      "inWork": {
+        "text": "ゼウスが雲から作った誕生祝い",
+        "claimIds": ["dh-pegasus-work"]
+      },
+      "inMyth": {
+        "text": "メデューサの首が切られたとき、その体から生まれた",
+        "claimIds": ["dh-pegasus-myth-birth"]
+      }
+    },
+    {
+      "label": "乗り手",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヘラクレス",
+        "claimIds": ["dh-pegasus-work"]
+      },
+      "inMyth": {
+        "text": "キマイラを倒したベレロポン",
+        "claimIds": ["dh-pegasus-myth-bellerophon"]
+      }
+    },
+    {
+      "label": "ゼウスとの縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "ゼウスの手で生み出される",
+        "claimIds": ["dh-pegasus-work", "dh-pegasus-cmp"]
+      },
+      "inMyth": {
+        "text": "ゼウスの館に住み、雷鳴と稲妻を運ぶ",
+        "claimIds": ["dh-pegasus-myth-zeus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dh-pegasus-work",

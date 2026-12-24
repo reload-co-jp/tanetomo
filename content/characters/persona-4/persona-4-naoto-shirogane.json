@@ -49,6 +49,44 @@
       "claimIds": ["p4-naoto-myth", "p4-naoto-work-male", "p4-naoto-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "装いを変える",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "男性として振る舞う女性",
+        "claimIds": ["p4-naoto-work-male", "p4-naoto-cmp"]
+      },
+      "inMyth": {
+        "text": "少女の姿に装った男性",
+        "claimIds": ["p4-naoto-myth"]
+      }
+    },
+    {
+      "label": "装う目的",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "探偵の世界で生きる「探偵王子」となる",
+        "claimIds": ["p4-naoto-work", "p4-naoto-work-male"]
+      },
+      "inMyth": {
+        "text": "敵の宴にまぎれこみ、討ち取る",
+        "claimIds": ["p4-naoto-myth"]
+      }
+    },
+    {
+      "label": "名",
+      "verdict": "common",
+      "inWork": {
+        "text": "ペルソナがヤマトタケルとなる",
+        "claimIds": ["p4-naoto-work-persona"]
+      },
+      "inMyth": {
+        "text": "討った相手から「倭建」の名を献じられた",
+        "claimIds": ["p4-naoto-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p4-naoto-work",

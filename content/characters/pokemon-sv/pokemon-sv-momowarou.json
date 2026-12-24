@@ -52,6 +52,44 @@
       "claimIds": ["pk-momo-work", "pk-momo-myth", "pk-momo-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "桃と老夫婦",
+      "verdict": "common",
+      "inWork": {
+        "text": "老夫婦に育てられた、桃の姿のポケモン",
+        "claimIds": ["pk-momo-work"]
+      },
+      "inMyth": {
+        "text": "桃から生まれ、老夫婦に育てられた",
+        "claimIds": ["pk-momo-myth"]
+      }
+    },
+    {
+      "label": "家来をつくる餅",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "毒の「くさりもち」で操る",
+        "claimIds": ["pk-momo-work"]
+      },
+      "inMyth": {
+        "text": "黍団子を分け与える",
+        "claimIds": ["pk-momo-myth"]
+      }
+    },
+    {
+      "label": "鬼との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "鬼のお面を奪おうとし、返り討ちにあう",
+        "claimIds": ["pk-momo-work", "pk-momo-cmp"]
+      },
+      "inMyth": {
+        "text": "鬼を降参させ、宝物を持ち帰る",
+        "claimIds": ["pk-momo-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "pk-momo-work",

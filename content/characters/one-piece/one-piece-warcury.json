@@ -39,6 +39,44 @@
       "claimIds": ["op-warcury-work", "op-warcury-myth", "op-warcury-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "大猪",
+      "verdict": "common",
+      "inWork": {
+        "text": "二対の牙を持つ大猪に変身する",
+        "claimIds": ["op-warcury-work"]
+      },
+      "inMyth": {
+        "text": "封豨",
+        "claimIds": ["op-warcury-myth"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "世界を支配する五老星",
+        "claimIds": ["op-warcury-work", "op-warcury-cmp"]
+      },
+      "inMyth": {
+        "text": "民の害となる怪物",
+        "claimIds": ["op-warcury-myth"]
+      }
+    },
+    {
+      "label": "強さ",
+      "verdict": "different",
+      "inWork": {
+        "text": "「ギア5」の攻撃も通用しない",
+        "claimIds": ["op-warcury-work"]
+      },
+      "inMyth": {
+        "text": "羿に生け捕りにされた",
+        "claimIds": ["op-warcury-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-warcury-work",

@@ -61,6 +61,44 @@
       "claimIds": ["qv51-nr-myth-fire", "qv51-nr-work", "qv51-nr-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "キリスト教徒の迫害",
+      "verdict": "common",
+      "inWork": {
+        "text": "大火の罪を着せて虐殺する",
+        "claimIds": ["qv51-nr-work"]
+      },
+      "inMyth": {
+        "text": "罪を着せて処刑した",
+        "claimIds": ["qv51-nr-myth-fire"]
+      }
+    },
+    {
+      "label": "大火の原因",
+      "verdict": "different",
+      "inWork": {
+        "text": "ネロ自身がローマを焼き払う",
+        "claimIds": ["qv51-nr-work", "qv51-nr-cmp-1"]
+      },
+      "inMyth": {
+        "text": "燃える都で歌ったという噂が伝わるだけ",
+        "claimIds": ["qv51-nr-myth-fire", "qv51-nr-cmp-1"]
+      }
+    },
+    {
+      "label": "歌う皇帝",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "理性を失っていく暴君として描かれる",
+        "claimIds": ["qv51-nr-work"]
+      },
+      "inMyth": {
+        "text": "歌と竪琴に熱中し、舞台に立った",
+        "claimIds": ["qv51-nr-myth-stage"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "qv51-nr-work",

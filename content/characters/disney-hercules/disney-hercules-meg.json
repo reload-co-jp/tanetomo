@@ -57,6 +57,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ヘラクレスの相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヘラクレスと愛し合う",
+        "claimIds": ["dh-meg-work", "dh-meg-cmp"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスの最初の妻",
+        "claimIds": ["dh-meg-myth-wife"]
+      }
+    },
+    {
+      "label": "出会い",
+      "verdict": "different",
+      "inWork": {
+        "text": "ハデスの手下として近づく",
+        "claimIds": ["dh-meg-work"]
+      },
+      "inMyth": {
+        "text": "父クレオンが戦いの褒美として与えた",
+        "claimIds": ["dh-meg-myth-wife"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "愛が成就する",
+        "claimIds": ["dh-meg-cmp", "dh-meg-work"]
+      },
+      "inMyth": {
+        "text": "夫が狂気に陥り、子どもたちを火に投げ込んだ",
+        "claimIds": ["dh-meg-myth-madness"]
+      }
+    },
+    {
+      "label": "魂の取引",
+      "verdict": "original",
+      "inWork": {
+        "text": "死んだ恋人を救うため、ハデスに魂を売っていた",
+        "claimIds": ["dh-meg-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dh-meg-work",

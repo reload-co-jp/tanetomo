@@ -67,6 +67,52 @@
       "claimIds": ["nt59-yt-myth-fire", "nt59-yt-work-sword", "nt59-yt-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女装の計略",
+      "verdict": "common",
+      "inWork": {
+        "text": "女装して近づき、熊曽を討つ",
+        "claimIds": ["nt59-yt-work"]
+      },
+      "inMyth": {
+        "text": "叔母の衣装で少女に化け、兄弟を討った",
+        "claimIds": ["nt59-yt-myth-kumaso"]
+      }
+    },
+    {
+      "label": "名を贈られる",
+      "verdict": "common",
+      "inWork": {
+        "text": "熊曽の弟から「日本武尊」の名を受ける",
+        "claimIds": ["nt59-yt-work"]
+      },
+      "inMyth": {
+        "text": "熊曾建から「倭建」の名を献じられた",
+        "claimIds": ["nt59-yt-myth-kumaso"]
+      }
+    },
+    {
+      "label": "剣と袋",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "倭姫が、天皇からと偽って剣を渡す",
+        "claimIds": ["nt59-yt-work-sword", "nt59-yt-cmp-1"]
+      },
+      "inMyth": {
+        "text": "野火のなかで剣と、袋の火打石を使った",
+        "claimIds": ["nt59-yt-myth-fire"]
+      }
+    },
+    {
+      "label": "弟橘姫との出会い",
+      "verdict": "original",
+      "inWork": {
+        "text": "伊勢で巫女の弟橘姫に出会う",
+        "claimIds": ["nt59-yt-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nt59-yt-work",

@@ -41,6 +41,40 @@
       "claimIds": ["kh-js-eunuch", "kh-js-work", "kh-js-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "後宮の管理",
+      "verdict": "common",
+      "inWork": {
+        "text": "後宮を管理する宦官",
+        "claimIds": ["kh-js-work"]
+      },
+      "inMyth": {
+        "text": "寺人が後宮の戒めをつかさどった",
+        "claimIds": ["kh-js-eunuch"]
+      }
+    },
+    {
+      "label": "身分のいつわり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "正体は皇族で、宦官は仮の姿",
+        "claimIds": ["kh-js-work", "kh-js-cmp"]
+      },
+      "inMyth": {
+        "text": "後漢では去勢者だけが宦官に採られた",
+        "claimIds": ["kh-js-eunuch"]
+      }
+    },
+    {
+      "label": "美貌",
+      "verdict": "original",
+      "inWork": {
+        "text": "「天女の微笑み」と形容される",
+        "claimIds": ["kh-js-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kh-js-work",

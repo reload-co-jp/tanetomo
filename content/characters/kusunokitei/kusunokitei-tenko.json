@@ -39,6 +39,40 @@
       "claimIds": ["ku-tenko-myth", "ku-tenko-work", "ku-tenko-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "九尾の狐",
+      "verdict": "common",
+      "inWork": {
+        "text": "九尾の狐",
+        "claimIds": ["ku-tenko-work"]
+      },
+      "inMyth": {
+        "text": "九本の尾をもつ獣",
+        "claimIds": ["ku-tenko-myth"]
+      }
+    },
+    {
+      "label": "人との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "神社に祀られる",
+        "claimIds": ["ku-tenko-work", "ku-tenko-cmp"]
+      },
+      "inMyth": {
+        "text": "鳴き声で惑わし、人を食う",
+        "claimIds": ["ku-tenko-myth"]
+      }
+    },
+    {
+      "label": "山神との関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "山神とライバル関係にある",
+        "claimIds": ["ku-tenko-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ku-tenko-work",

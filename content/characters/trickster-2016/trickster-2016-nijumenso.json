@@ -67,6 +67,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "変装の達人",
+      "verdict": "common",
+      "inWork": {
+        "text": "経歴不明の変装の達人",
+        "claimIds": ["trk-nj-work"]
+      },
+      "inMyth": {
+        "text": "二十の顔をもち、本当の顔は誰も知らない",
+        "claimIds": ["trk-nj-myth-faces"]
+      }
+    },
+    {
+      "label": "人を殺さない",
+      "verdict": "common",
+      "inWork": {
+        "text": "人は殺さない主義",
+        "claimIds": ["trk-nj-work"]
+      },
+      "inMyth": {
+        "text": "人を傷つけず、血がきらい",
+        "claimIds": ["trk-nj-myth-blood"]
+      }
+    },
+    {
+      "label": "起こす事件",
+      "verdict": "different",
+      "inWork": {
+        "text": "明智を挑発する大がかりな事件",
+        "claimIds": ["trk-nj-work"]
+      },
+      "inMyth": {
+        "text": "宝石や美術品を盗む",
+        "claimIds": ["trk-nj-myth-blood"]
+      }
+    },
+    {
+      "label": "明智との因縁",
+      "verdict": "original",
+      "inWork": {
+        "text": "過去の因縁が加えられる",
+        "claimIds": ["trk-nj-work", "trk-nj-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "trk-nj-work",

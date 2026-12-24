@@ -58,6 +58,52 @@
       "claimIds": ["yb-kojiro-nitenki", "yb-kojiro-work", "yb-kojiro-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "武蔵の相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "武蔵の永遠のライバル",
+        "claimIds": ["yb-kojiro-work"]
+      },
+      "inMyth": {
+        "text": "武蔵が大きな木刀で破った相手",
+        "claimIds": ["yb-kojiro-nitenki"]
+      }
+    },
+    {
+      "label": "長い太刀",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "どこまでも伸びる妖刀「物干し竿」",
+        "claimIds": ["yb-kojiro-work"]
+      },
+      "inMyth": {
+        "text": "刃渡り三尺あまりの太刀",
+        "claimIds": ["yb-kojiro-nitenki"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "佐々木小次郎",
+        "claimIds": ["yb-kojiro-work"]
+      },
+      "inMyth": {
+        "text": "史料では「岩流」「岩流小次郎」とも記される",
+        "claimIds": ["yb-kojiro-name"]
+      }
+    },
+    {
+      "label": "時空の穴",
+      "verdict": "original",
+      "inWork": {
+        "text": "柄紐を解くと過去への穴が開く",
+        "claimIds": ["yb-kojiro-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-kojiro-work",

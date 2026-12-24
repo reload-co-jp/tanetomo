@@ -102,6 +102,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三姉妹",
+      "verdict": "common",
+      "inWork": {
+        "text": "「ゴルゴン三姉妹」の次女",
+        "claimIds": ["op-sandersonia-work", "op-sandersonia-work-origin"]
+      },
+      "inMyth": {
+        "text": "ゴルゴンの三姉妹",
+        "claimIds": ["op-sandersonia-myth"]
+      }
+    },
+    {
+      "label": "蛇の姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悪魔の実で半人半蛇に変身する",
+        "claimIds": ["op-sandersonia-work"]
+      },
+      "inMyth": {
+        "text": "メデューサが罰として髪を蛇に変えられた",
+        "claimIds": ["op-sandersonia-myth-punish"]
+      }
+    },
+    {
+      "label": "石化の力",
+      "verdict": "different",
+      "inWork": {
+        "text": "アナコンダに変身して戦う",
+        "claimIds": ["op-sandersonia-work"]
+      },
+      "inMyth": {
+        "text": "見た者を石に変える",
+        "claimIds": ["op-sandersonia-myth-stone"]
+      }
+    },
+    {
+      "label": "強いられた境遇",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "奴隷とされ、悪魔の実を無理やり食べさせられる",
+        "claimIds": ["op-sandersonia-work-slave"]
+      },
+      "inMyth": {
+        "text": "女神の罰で姿を変えられた",
+        "claimIds": ["op-sandersonia-myth-punish"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-sandersonia-work",

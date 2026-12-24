@@ -71,6 +71,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "妻を取り戻す冥界下り",
+      "verdict": "common",
+      "inWork": {
+        "text": "死んだ妻を追って冥界に入る",
+        "claimIds": ["kaos-or-work-death", "kaos-or-work-descent"]
+      },
+      "inMyth": {
+        "text": "歌でハデスとペルセポネに願い、妻を返してもらう",
+        "claimIds": ["kaos-or-myth-descent"]
+      }
+    },
+    {
+      "label": "妻の死因",
+      "verdict": "different",
+      "inWork": {
+        "text": "トラックにはねられる",
+        "claimIds": ["kaos-or-work-death"]
+      },
+      "inMyth": {
+        "text": "蛇にかかとをかまれる",
+        "claimIds": ["kaos-or-myth-descent"]
+      }
+    },
+    {
+      "label": "二人の結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "地上に戻るが、別々の道を歩む",
+        "claimIds": ["kaos-or-work-end", "kaos-or-cmp"]
+      },
+      "inMyth": {
+        "text": "振り返ったため、妻が再び冥界へ落ちる",
+        "claimIds": ["kaos-or-myth-descent"]
+      }
+    },
+    {
+      "label": "ディオニュソス",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "妻と再会する方法を教える",
+        "claimIds": ["kaos-or-work-death"]
+      },
+      "inMyth": {
+        "text": "秘儀の歌い手の死を悲しみ、信女を罰する",
+        "claimIds": ["kaos-or-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kaos-or-work-death",

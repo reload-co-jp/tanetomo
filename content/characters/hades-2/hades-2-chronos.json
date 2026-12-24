@@ -85,6 +85,56 @@
       "claimIds": ["h2-cr-myth-swallow", "h2-cr-work", "h2-cr-cmp-time"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "子に倒された父",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分の子どもたちに打ち倒された過去をもつ",
+        "claimIds": ["h2-cr-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスに打ち倒され、位を奪われた",
+        "claimIds": ["h2-cr-myth-swallow"]
+      }
+    },
+    {
+      "label": "タルタロス",
+      "verdict": "common",
+      "inWork": {
+        "text": "メリノエがタルタロスで対決する",
+        "claimIds": ["h2-cr-work"]
+      },
+      "inMyth": {
+        "text": "ティタンたちが投げこまれ、鎖につながれた",
+        "claimIds": ["h2-cr-myth-tartarus"]
+      }
+    },
+    {
+      "label": "「時」の力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "時を操って生き返る",
+        "claimIds": ["h2-cr-work", "h2-cr-cmp-time"]
+      },
+      "inMyth": {
+        "text": "時の神としては描かれていない",
+        "claimIds": ["h2-cr-myth-swallow", "h2-cr-cmp-time"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "孫たちとの未来を垣間見て悔い改める",
+        "claimIds": ["h2-cr-work-end", "h2-cr-cmp-end"]
+      },
+      "inMyth": {
+        "text": "力で打ち倒される",
+        "claimIds": ["h2-cr-myth-swallow"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-cr-work",

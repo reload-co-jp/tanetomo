@@ -66,6 +66,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "銀河を走る列車",
+      "verdict": "common",
+      "inWork": {
+        "text": "999号で星々を旅する",
+        "claimIds": ["ge-tetsuro-work", "ge-tetsuro-work-origin"]
+      },
+      "inMyth": {
+        "text": "ジョバンニが銀河を走る列車に乗る",
+        "claimIds": ["ge-tetsuro-myth"]
+      }
+    },
+    {
+      "label": "旅の連れ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "謎の美女メーテル",
+        "claimIds": ["ge-tetsuro-work"]
+      },
+      "inMyth": {
+        "text": "友人カムパネルラ",
+        "claimIds": ["ge-tetsuro-myth"]
+      }
+    },
+    {
+      "label": "旅の目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "機械の体をもらえる星へ行く",
+        "claimIds": ["ge-tetsuro-work", "ge-tetsuro-cmp"]
+      },
+      "inMyth": {
+        "text": "「ほんとうの天上」へも行ける切符をもつ",
+        "claimIds": ["ge-tetsuro-myth"]
+      }
+    },
+    {
+      "label": "旅の性質",
+      "verdict": "different",
+      "inWork": {
+        "text": "現実の宇宙の旅",
+        "claimIds": ["ge-tetsuro-work"]
+      },
+      "inMyth": {
+        "text": "夢の旅で、目覚めると友の死を知る",
+        "claimIds": ["ge-tetsuro-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ge-tetsuro-work",

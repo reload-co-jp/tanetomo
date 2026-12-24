@@ -97,6 +97,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "何の化身か",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔王になる宿命を負う「魔丸」",
+        "claimIds": ["nz2-nezha-work", "nz2-nezha-work-pearl"]
+      },
+      "inMyth": {
+        "text": "霊珠子の化身",
+        "claimIds": ["nz2-nezha-myth-birth"]
+      }
+    },
+    {
+      "label": "敖丙との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "親友として一緒に天災に立ち向かう",
+        "claimIds": ["nz2-nezha-work-friend", "nz2-nezha-cmp-friend"]
+      },
+      "inMyth": {
+        "text": "打ち殺して筋を抜き取った",
+        "claimIds": ["nz2-nezha-myth-aobing"]
+      }
+    },
+    {
+      "label": "蓮による再生",
+      "verdict": "common",
+      "inWork": {
+        "text": "七色宝蓮で肉体を再生される",
+        "claimIds": ["nz2-nezha-work-lotus"]
+      },
+      "inMyth": {
+        "text": "蓮の花と荷葉で体を作られ、よみがえった",
+        "claimIds": ["nz2-nezha-myth-lotus"]
+      }
+    },
+    {
+      "label": "死の理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "天の雷で肉体を失う",
+        "claimIds": ["nz2-nezha-work-lotus"]
+      },
+      "inMyth": {
+        "text": "敖丙を殺した責めを負い、骨肉を父母に返した",
+        "claimIds": ["nz2-nezha-myth-lotus"]
+      }
+    },
+    {
+      "label": "両親との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "家族愛が描かれる",
+        "claimIds": ["nz2-nezha-work-family"]
+      },
+      "inMyth": {
+        "text": "関係は良いとは言えない",
+        "claimIds": ["nz2-nezha-work-family"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nz2-nezha-work",

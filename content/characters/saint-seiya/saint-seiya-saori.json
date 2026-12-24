@@ -59,6 +59,44 @@
       "claimIds": ["ss-saori-myth-attica"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女神アテナ",
+      "verdict": "common",
+      "inWork": {
+        "text": "女神アテナとされる少女",
+        "claimIds": ["ss-saori-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスの娘アテナ",
+        "claimIds": ["ss-saori-myth-aegis"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "different",
+      "inWork": {
+        "text": "聖闘士たちに守られる",
+        "claimIds": ["ss-saori-work", "ss-saori-cmp-protect"]
+      },
+      "inMyth": {
+        "text": "自ら武装して戦場に臨む",
+        "claimIds": ["ss-saori-myth-aegis"]
+      }
+    },
+    {
+      "label": "戦士とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "聖闘士たちが仕える",
+        "claimIds": ["ss-saori-work"]
+      },
+      "inMyth": {
+        "text": "ペルセウスやベレロポンを導き、助けた",
+        "claimIds": ["ss-saori-myth-perseus", "ss-saori-myth-bridle"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-saori-work",

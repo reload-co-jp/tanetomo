@@ -78,6 +78,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥界の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "死者の国の神",
+        "claimIds": ["dh-hades-work"]
+      },
+      "inMyth": {
+        "text": "くじで霧深い闇を得た",
+        "claimIds": ["dh-hades-myth-lot"]
+      }
+    },
+    {
+      "label": "兄弟の順",
+      "verdict": "different",
+      "inWork": {
+        "text": "ゼウスの弟",
+        "claimIds": ["dh-hades-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスより先に生まれた",
+        "claimIds": ["dh-hades-myth-kids", "dh-hades-cmp-elder"]
+      }
+    },
+    {
+      "label": "ティタンとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "タイタン族を解き放ち、味方につける",
+        "claimIds": ["dh-hades-work-titans", "dh-hades-cmp-villain"]
+      },
+      "inMyth": {
+        "text": "兄弟とともにティタンと戦い、タルタロスに閉じ込めた",
+        "claimIds": ["dh-hades-myth-titans"]
+      }
+    },
+    {
+      "label": "オリンポスへの反逆",
+      "verdict": "original",
+      "inWork": {
+        "text": "予言を受け、オリンポス乗っ取りをたくらむ",
+        "claimIds": ["dh-hades-work", "dh-hades-cmp-villain"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dh-hades-work",

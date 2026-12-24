@@ -48,6 +48,56 @@
       "claimIds": ["gi-zl-myth", "gi-zl-work", "gi-zl-cmp-form"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "岩神モラクス",
+        "claimIds": ["gi-zl-work"]
+      },
+      "inMyth": {
+        "text": "悪魔モラクス",
+        "claimIds": ["gi-zl-myth"]
+      }
+    },
+    {
+      "label": "石とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "岩の神",
+        "claimIds": ["gi-zl-work", "gi-zl-cmp"]
+      },
+      "inMyth": {
+        "text": "宝石の効能に通じる",
+        "claimIds": ["gi-zl-myth"]
+      }
+    },
+    {
+      "label": "人々からの扱い",
+      "verdict": "different",
+      "inWork": {
+        "text": "「岩王帝君」と称えられる神",
+        "claimIds": ["gi-zl-work", "gi-zl-cmp-form"]
+      },
+      "inMyth": {
+        "text": "呼び出されて学問を教える悪魔",
+        "claimIds": ["gi-zl-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "葬儀屋の客卿として人の姿で暮らす",
+        "claimIds": ["gi-zl-work"]
+      },
+      "inMyth": {
+        "text": "人の顔をもつ大きな雄牛",
+        "claimIds": ["gi-zl-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-zl-work",

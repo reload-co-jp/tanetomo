@@ -72,6 +72,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "覆面の剣士",
+      "verdict": "common",
+      "inWork": {
+        "text": "圧政から民衆を守るゾロ",
+        "claimIds": ["moz-dg-work"]
+      },
+      "inMyth": {
+        "text": "軍曹を剣で打ち負かすゾロ",
+        "claimIds": ["moz-dg-myth-sergeant"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "貴族ドン・ディエゴ",
+        "claimIds": ["moz-dg-work"]
+      },
+      "inMyth": {
+        "text": "貴族ドン・ディエゴ",
+        "claimIds": ["moz-dg-myth-mask"]
+      }
+    },
+    {
+      "label": "正体が知られる時",
+      "verdict": "different",
+      "inWork": {
+        "text": "冒頭で敵に見破られる",
+        "claimIds": ["moz-dg-work", "moz-dg-cmp-1"]
+      },
+      "inMyth": {
+        "text": "物語の最後に自ら覆面を取る",
+        "claimIds": ["moz-dg-myth-mask"]
+      }
+    },
+    {
+      "label": "後継者",
+      "verdict": "original",
+      "inWork": {
+        "text": "弟子を鍛え、ゾロの名を譲る",
+        "claimIds": ["moz-dg-work-mentor", "moz-dg-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "moz-dg-work",

@@ -39,6 +39,32 @@
       "claimIds": ["h2-medea-cmp", "h2-medea-myth-drug"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "魔女",
+      "verdict": "common",
+      "inWork": {
+        "text": "地上のエピュラで出会う魔女",
+        "claimIds": ["h2-medea-work"]
+      },
+      "inMyth": {
+        "text": "薬の力を使いこなす",
+        "claimIds": ["h2-medea-myth-drug"]
+      }
+    },
+    {
+      "label": "授ける力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "敵を呪う力をメリノエに授ける",
+        "claimIds": ["h2-medea-work"]
+      },
+      "inMyth": {
+        "text": "傷つかなくなる薬をイアソンに与えた",
+        "claimIds": ["h2-medea-myth-drug"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-medea-work",

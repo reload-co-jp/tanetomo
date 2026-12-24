@@ -97,6 +97,68 @@
       "claimIds": ["op-boa-hancock-myth-punish", "op-boa-hancock-cmp-curse"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゴルゴン三姉妹",
+      "verdict": "common",
+      "inWork": {
+        "text": "三姉妹の長女",
+        "claimIds": ["op-boa-hancock-work"]
+      },
+      "inMyth": {
+        "text": "ステンノ・エウリュアレ・メデューサ",
+        "claimIds": ["op-boa-hancock-myth-sisters"]
+      }
+    },
+    {
+      "label": "石化",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分に見惚れた者を石にする",
+        "claimIds": ["op-boa-hancock-work-stone", "op-boa-hancock-cmp-beauty"]
+      },
+      "inMyth": {
+        "text": "見た者を石に変える",
+        "claimIds": ["op-boa-hancock-myth-stone"]
+      }
+    },
+    {
+      "label": "美しさ",
+      "verdict": "common",
+      "inWork": {
+        "text": "見惚れさせるほどの美貌",
+        "claimIds": ["op-boa-hancock-work-stone", "op-boa-hancock-cmp-beauty"]
+      },
+      "inMyth": {
+        "text": "多くの求婚者がいた",
+        "claimIds": ["op-boa-hancock-myth-beauty"]
+      }
+    },
+    {
+      "label": "呪い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "背中の紋章を隠すための作り話",
+        "claimIds": ["op-boa-hancock-work-curse"]
+      },
+      "inMyth": {
+        "text": "女神の罰として髪を蛇に変えられた",
+        "claimIds": ["op-boa-hancock-myth-punish"]
+      }
+    },
+    {
+      "label": "姉妹の順",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "長女",
+        "claimIds": ["op-boa-hancock-work", "op-boa-hancock-cmp-order"]
+      },
+      "inMyth": {
+        "text": "メデューサは最後に挙げられる",
+        "claimIds": ["op-boa-hancock-myth-sisters", "op-boa-hancock-cmp-order"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-boa-hancock-work",

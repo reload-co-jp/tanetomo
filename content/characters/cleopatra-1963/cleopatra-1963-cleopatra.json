@@ -62,6 +62,44 @@
       "claimIds": ["cl63-cl-myth-carpet", "cl63-cl-work", "cl63-cl-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カエサルとの対面",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "絨毯にくるまれて現れる",
+        "claimIds": ["cl63-cl-cmp-1", "cl63-cl-work"]
+      },
+      "inMyth": {
+        "text": "寝具袋に横たわり、紐で縛って運び込まれた",
+        "claimIds": ["cl63-cl-myth-carpet"]
+      }
+    },
+    {
+      "label": "タルソスの御座船",
+      "verdict": "common",
+      "inWork": {
+        "text": "王の御座船でアントニウスと会い、恋に落ちる",
+        "claimIds": ["cl63-cl-work-antony"]
+      },
+      "inMyth": {
+        "text": "金色の船尾に紫の帆を張った船で川をさかのぼった",
+        "claimIds": ["cl63-cl-myth-barge"]
+      }
+    },
+    {
+      "label": "アントニウスを迎える姿勢",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "出国を何度も拒んだ末に、船の上で会う",
+        "claimIds": ["cl63-cl-work-antony"]
+      },
+      "inMyth": {
+        "text": "アフロディテのように装って天蓋の下に横たわった",
+        "claimIds": ["cl63-cl-myth-barge"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "cl63-cl-work",

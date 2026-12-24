@@ -86,6 +86,56 @@
       "claimIds": ["ror-odin-myth-ragnarok", "ror-odin-cmp-wish"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "片目",
+      "verdict": "common",
+      "inWork": {
+        "text": "眼帯をつける",
+        "claimIds": ["ror-odin-work"]
+      },
+      "inMyth": {
+        "text": "泉の水を飲むため片目を差し出した",
+        "claimIds": ["ror-odin-myth-eye"]
+      }
+    },
+    {
+      "label": "フギンとムニン",
+      "verdict": "common",
+      "inWork": {
+        "text": "両肩に乗せる",
+        "claimIds": ["ror-odin-work"]
+      },
+      "inMyth": {
+        "text": "肩にとまり、世界の知らせを耳打ちする",
+        "claimIds": ["ror-odin-myth-ravens"]
+      }
+    },
+    {
+      "label": "ラグナロク",
+      "verdict": "different",
+      "inWork": {
+        "text": "「我が宿願」と語る",
+        "claimIds": ["ror-odin-work", "ror-odin-cmp-wish"]
+      },
+      "inMyth": {
+        "text": "フェンリル狼に呑まれて死ぬ",
+        "claimIds": ["ror-odin-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "最高神",
+      "verdict": "common",
+      "inWork": {
+        "text": "北欧の最高神",
+        "claimIds": ["ror-odin-work"]
+      },
+      "inMyth": {
+        "text": "神々が父のように仕える",
+        "claimIds": ["ror-odin-myth-chief"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-odin-work",

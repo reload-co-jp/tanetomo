@@ -81,6 +81,56 @@
       "claimIds": ["hs-scarlet-cmp-name"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "父の死と叔父",
+      "verdict": "common",
+      "inWork": {
+        "text": "父王がその弟クローディアスに殺される",
+        "claimIds": ["hs-scarlet-work"]
+      },
+      "inMyth": {
+        "text": "父王が弟クローディアスに殺された",
+        "claimIds": ["hs-scarlet-myth-ghost"]
+      }
+    },
+    {
+      "label": "父が殺される方法",
+      "verdict": "different",
+      "inWork": {
+        "text": "反逆の罪を着せられて処刑される",
+        "claimIds": ["hs-scarlet-work"]
+      },
+      "inMyth": {
+        "text": "庭で眠るあいだに耳へ毒を注がれた",
+        "claimIds": ["hs-scarlet-myth-ghost"]
+      }
+    },
+    {
+      "label": "死後の国",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "主人公が目覚め、旅する舞台",
+        "claimIds": ["hs-scarlet-work", "hs-scarlet-cmp"]
+      },
+      "inMyth": {
+        "text": "「旅人が一人として帰らぬ未知の国」と語るだけ",
+        "claimIds": ["hs-scarlet-myth-country"]
+      }
+    },
+    {
+      "label": "毒",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "舞踏会で盛られ、死者の国へ落ちるきっかけ",
+        "claimIds": ["hs-scarlet-work"]
+      },
+      "inMyth": {
+        "text": "毒を塗った剣と毒の杯が結末をもたらす",
+        "claimIds": ["hs-scarlet-myth-end"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-scarlet-work",

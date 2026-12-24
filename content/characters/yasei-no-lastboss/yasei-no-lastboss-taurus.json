@@ -43,6 +43,32 @@
       "claimIds": ["lb-taurus-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アステリオスの名",
+      "verdict": "common",
+      "inWork": {
+        "text": "本名はアステリオス",
+        "claimIds": ["lb-taurus-work"]
+      },
+      "inMyth": {
+        "text": "アステリオスと名づけられ、ミノタウロスと呼ばれる",
+        "claimIds": ["lb-taurus-myth"]
+      }
+    },
+    {
+      "label": "座と居場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「牡牛」の座を与えられる",
+        "claimIds": ["lb-taurus-work"]
+      },
+      "inMyth": {
+        "text": "ラビュリントスに閉じこめられる",
+        "claimIds": ["lb-taurus-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-taurus-work",

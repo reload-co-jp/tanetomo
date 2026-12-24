@@ -50,6 +50,48 @@
       "claimIds": ["jj-alessi-myth", "jj-alessi-work-set", "jj-alessi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "暴力の神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "弱者をいじめて快楽を得る",
+        "claimIds": ["jj-alessi-work", "jj-alessi-work-set"]
+      },
+      "inMyth": {
+        "text": "策略でオシリスを殺し、遺体を切り分けた",
+        "claimIds": ["jj-alessi-myth"]
+      }
+    },
+    {
+      "label": "若い者を襲う",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "相手を子どもに戻して襲う",
+        "claimIds": ["jj-alessi-work-set", "jj-alessi-cmp"]
+      },
+      "inMyth": {
+        "text": "若いホルスの目を奪った",
+        "claimIds": ["jj-alessi-myth-eye"]
+      }
+    },
+    {
+      "label": "影の能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "影に触れた相手を若返らせる",
+        "claimIds": ["jj-alessi-work-set"]
+      }
+    },
+    {
+      "label": "エジプト9栄神",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードの暗示をもつ刺客の一人",
+        "claimIds": ["jj-alessi-work-nine"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jj-alessi-work",

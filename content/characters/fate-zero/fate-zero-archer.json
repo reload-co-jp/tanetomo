@@ -69,6 +69,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "最古の英雄王",
+      "verdict": "common",
+      "inWork": {
+        "text": "真名はギルガメッシュ",
+        "claimIds": ["fate-zero-archer-work-1"]
+      },
+      "inMyth": {
+        "text": "ウルクの王で、三分の二は神",
+        "claimIds": ["fate-zero-archer-myth-king"]
+      }
+    },
+    {
+      "label": "蛇と不死の草",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "蛇の抜け殻の化石が召喚の触媒になる",
+        "claimIds": ["fate-zero-archer-work-2", "fate-zero-archer-cmp"]
+      },
+      "inMyth": {
+        "text": "若返りの草を手に入れるが、蛇に奪われた",
+        "claimIds": ["fate-zero-archer-myth-herb"]
+      }
+    },
+    {
+      "label": "求めるもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "聖杯には願わず、財を奪う賊を裁く",
+        "claimIds": ["fate-zero-archer-work-1"]
+      },
+      "inMyth": {
+        "text": "不死を求めて旅をした",
+        "claimIds": ["fate-zero-archer-myth-herb"]
+      }
+    },
+    {
+      "label": "王の財宝",
+      "verdict": "original",
+      "inWork": {
+        "text": "宝物庫から無数の財宝を呼び出す",
+        "claimIds": ["fate-zero-archer-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fate-zero-archer-work-1",

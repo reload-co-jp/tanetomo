@@ -39,6 +39,32 @@
       "claimIds": ["h2-hes-cmp", "h2-hes-myth-hearth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "炉の火",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "敵を焼き焦がす炎",
+        "claimIds": ["h2-hes-work", "h2-hes-cmp"]
+      },
+      "inMyth": {
+        "text": "家の中心に座を占める炉の女神",
+        "claimIds": ["h2-hes-myth-hearth"]
+      }
+    },
+    {
+      "label": "役割",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦いのための力を授ける",
+        "claimIds": ["h2-hes-work"]
+      },
+      "inMyth": {
+        "text": "あらゆる神殿で誉れを受ける",
+        "claimIds": ["h2-hes-myth-hearth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-hes-work",

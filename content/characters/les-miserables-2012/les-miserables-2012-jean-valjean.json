@@ -64,6 +64,56 @@
       "claimIds": ["lm12-jv-myth-prison", "lm12-jv-work", "lm12-jv-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "罪と刑",
+      "verdict": "common",
+      "inWork": {
+        "text": "パンを盗んだ罪と脱獄の企てで19年の刑",
+        "claimIds": ["lm12-jv-work"]
+      },
+      "inMyth": {
+        "text": "パン1つの盗みと脱獄の企てで19年を過ごした",
+        "claimIds": ["lm12-jv-myth-prison"]
+      }
+    },
+    {
+      "label": "司教の赦し",
+      "verdict": "common",
+      "inWork": {
+        "text": "銀の食器は与えたものだと言われる",
+        "claimIds": ["lm12-jv-work"]
+      },
+      "inMyth": {
+        "text": "銀の燭台も渡され、正直に生きるよう告げられた",
+        "claimIds": ["lm12-jv-myth-bishop"]
+      }
+    },
+    {
+      "label": "ジャベールを逃がす",
+      "verdict": "common",
+      "inWork": {
+        "text": "撃ったふりをして逃がす",
+        "claimIds": ["lm12-jv-work-javert"]
+      },
+      "inMyth": {
+        "text": "縛めを解き、空に向けて撃った",
+        "claimIds": ["lm12-jv-myth-javert"]
+      }
+    },
+    {
+      "label": "語り方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ミュージカルの歌で生涯を描く",
+        "claimIds": ["lm12-jv-cmp-1", "lm12-jv-work"]
+      },
+      "inMyth": {
+        "text": "小説として生涯を語る",
+        "claimIds": ["lm12-jv-myth-bishop", "lm12-jv-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lm12-jv-work",

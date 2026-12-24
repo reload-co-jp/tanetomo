@@ -77,6 +77,56 @@
       "claimIds": ["ror-poseidon-myth-lot", "ror-poseidon-cmp-zeus"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "海の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "「海のゼウス」と呼ばれる海の神",
+        "claimIds": ["ror-poseidon-work"]
+      },
+      "inMyth": {
+        "text": "くじで海を得た",
+        "claimIds": ["ror-poseidon-myth-lot"]
+      }
+    },
+    {
+      "label": "三叉の矛",
+      "verdict": "common",
+      "inWork": {
+        "text": "神器トライデント",
+        "claimIds": ["ror-poseidon-work-trident"]
+      },
+      "inMyth": {
+        "text": "キュクロプスから授かった",
+        "claimIds": ["ror-poseidon-myth-cyclopes"]
+      }
+    },
+    {
+      "label": "荒々しさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「大海の暴君」の異名をもつ",
+        "claimIds": ["ror-poseidon-work"]
+      },
+      "inMyth": {
+        "text": "防壁を波に押し流した",
+        "claimIds": ["ror-poseidon-myth-trident"]
+      }
+    },
+    {
+      "label": "相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "佐々木小次郎に敗れる",
+        "claimIds": ["ror-poseidon-work-round"]
+      },
+      "inMyth": {
+        "text": "アカイア勢の築いた防壁を壊す",
+        "claimIds": ["ror-poseidon-myth-trident"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-poseidon-work",

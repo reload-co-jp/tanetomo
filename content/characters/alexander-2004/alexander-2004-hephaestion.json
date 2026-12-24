@@ -57,6 +57,52 @@
       "claimIds": ["alx04-hp-myth-death", "alx04-hp-work", "alx04-hp-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アキレウスとパトロクロス",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アレクサンドロスから「自分のパトロクロス」と呼ばれる",
+        "claimIds": ["alx04-hp-work"]
+      },
+      "inMyth": {
+        "text": "アレクサンドロスが墓前で、アキレウスは忠実な友を得たとたたえた",
+        "claimIds": ["alx04-hp-myth-achilles"]
+      }
+    },
+    {
+      "label": "死因と場所",
+      "verdict": "different",
+      "inWork": {
+        "text": "インドから持ち帰ったチフスで死ぬ",
+        "claimIds": ["alx04-hp-work"]
+      },
+      "inMyth": {
+        "text": "エクバタナで熱病により死んだ",
+        "claimIds": ["alx04-hp-myth-death"]
+      }
+    },
+    {
+      "label": "王の悲嘆",
+      "verdict": "common",
+      "inWork": {
+        "text": "その死がアレクサンドロスを深く悲しませる",
+        "claimIds": ["alx04-hp-work"]
+      },
+      "inMyth": {
+        "text": "王は医師を磔にし、馬のたてがみを切らせて喪に服した",
+        "claimIds": ["alx04-hp-myth-death"]
+      }
+    },
+    {
+      "label": "ロクサネへの嫉妬",
+      "verdict": "original",
+      "inWork": {
+        "text": "アレクサンドロスの結婚に強い嫉妬を見せる",
+        "claimIds": ["alx04-hp-work", "alx04-hp-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "alx04-hp-work",

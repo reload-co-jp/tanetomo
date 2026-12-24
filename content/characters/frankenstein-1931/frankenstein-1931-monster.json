@@ -68,6 +68,52 @@
       "claimIds": ["fk31-mo-myth-birth", "fk31-mo-work-life", "fk31-mo-cmp-2"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "人が造った命",
+      "verdict": "common",
+      "inWork": {
+        "text": "科学者が人工の体に命を与える",
+        "claimIds": ["fk31-mo-work", "fk31-mo-work-life"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが命のない体に命を吹き込む",
+        "claimIds": ["fk31-mo-myth-birth"]
+      }
+    },
+    {
+      "label": "命を与える方法",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "嵐の夜、雷と電気装置で目覚めさせる",
+        "claimIds": ["fk31-mo-work-life", "fk31-mo-cmp-2"]
+      },
+      "inMyth": {
+        "text": "「存在の火花」とだけ書かれ、方法は伏せられる",
+        "claimIds": ["fk31-mo-myth-birth", "fk31-mo-cmp-2"]
+      }
+    },
+    {
+      "label": "知性と言葉",
+      "verdict": "different",
+      "inWork": {
+        "text": "犯罪者の脳を与えられ、ほとんど話さない",
+        "claimIds": ["fk31-mo-work", "fk31-mo-cmp-1"]
+      },
+      "inMyth": {
+        "text": "独学で言葉と文字を覚え、書物を読む",
+        "claimIds": ["fk31-mo-myth-language"]
+      }
+    },
+    {
+      "label": "助手フリッツ",
+      "verdict": "original",
+      "inWork": {
+        "text": "脳を取り違える助手が登場する",
+        "claimIds": ["fk31-mo-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fk31-mo-work",

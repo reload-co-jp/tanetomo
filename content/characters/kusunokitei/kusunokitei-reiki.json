@@ -44,6 +44,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "四霊の一柱",
+      "verdict": "common",
+      "inWork": {
+        "text": "応龍・麒麟・鳳凰とともに四霊をなす",
+        "claimIds": ["ku-reiki-work", "ku-shirei-work"]
+      },
+      "inMyth": {
+        "text": "麟・鳳・亀・龍を四霊と呼ぶ",
+        "claimIds": ["ku-reiki-myth"]
+      }
+    },
+    {
+      "label": "めでたいしるし",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "福引や懸賞などの幸運をもたらす",
+        "claimIds": ["ku-reiki-work"]
+      },
+      "inMyth": {
+        "text": "飼いならせば人の情が失われないと説く",
+        "claimIds": ["ku-reiki-myth"]
+      }
+    },
+    {
+      "label": "暮らしぶり",
+      "verdict": "original",
+      "inWork": {
+        "text": "家の池に住み、日本酒と芋焼酎を好む",
+        "claimIds": ["ku-reiki-work", "ku-reiki-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ku-reiki-work",

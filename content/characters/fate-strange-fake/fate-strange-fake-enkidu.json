@@ -104,6 +104,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々による創造",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々に造られた神造兵器",
+        "claimIds": ["fsf-en-work"]
+      },
+      "inMyth": {
+        "text": "女神アルルが粘土から造った",
+        "claimIds": ["fsf-en-myth-creation"]
+      }
+    },
+    {
+      "label": "造られた目的",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王の離反に危機感を抱いた神々が造る",
+        "claimIds": ["fsf-en-work", "fsf-en-cmp-weapon"]
+      },
+      "inMyth": {
+        "text": "王と張り合い、ウルクに安らぎを与えるため",
+        "claimIds": ["fsf-en-myth-creation"]
+      }
+    },
+    {
+      "label": "獣とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「獣の言葉」を理解する",
+        "claimIds": ["fsf-en-work", "fsf-en-cmp-beasts"]
+      },
+      "inMyth": {
+        "text": "獣と暮らしていたが、女と出会うと逃げられた",
+        "claimIds": ["fsf-en-myth-beasts", "fsf-en-myth-woman"]
+      }
+    },
+    {
+      "label": "シャムハトとの出会い",
+      "verdict": "common",
+      "inWork": {
+        "text": "多くの力と引き換えに知性と人の形を得る",
+        "claimIds": ["fsf-en-work"]
+      },
+      "inMyth": {
+        "text": "足が萎える代わりに、知恵を広げた",
+        "claimIds": ["fsf-en-myth-woman"]
+      }
+    },
+    {
+      "label": "ギルガメシュとの決闘",
+      "verdict": "common",
+      "inWork": {
+        "text": "広場で戦い、唯一無二の友となる",
+        "claimIds": ["fsf-en-work"]
+      },
+      "inMyth": {
+        "text": "組み合って戦い、相手の王としての偉大さを讃えた",
+        "claimIds": ["fsf-en-myth-wrestle"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsf-en-work",

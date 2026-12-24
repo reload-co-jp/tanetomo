@@ -44,6 +44,40 @@
       "claimIds": ["p3-yukari-work-persona", "p3-yukari-myth", "p3-yukari-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "イオからイシスへ",
+      "verdict": "common",
+      "inWork": {
+        "text": "ペルソナがイオからイシスに変わる",
+        "claimIds": ["p3-yukari-work-persona", "p3-yukari-cmp"]
+      },
+      "inMyth": {
+        "text": "イシスの像はイオの姿とまったく同じとされる",
+        "claimIds": ["p3-yukari-myth"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "弓道部に所属する同級生",
+        "claimIds": ["p3-yukari-work"]
+      },
+      "inMyth": {
+        "text": "牝牛の角をもつ女神",
+        "claimIds": ["p3-yukari-myth"]
+      }
+    },
+    {
+      "label": "父の死",
+      "verdict": "original",
+      "inWork": {
+        "text": "父を研究所の事故で亡くしている",
+        "claimIds": ["p3-yukari-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-yukari-work",

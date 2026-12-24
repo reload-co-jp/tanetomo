@@ -39,6 +39,32 @@
       "claimIds": ["h2-zeus-cmp", "h2-zeus-myth-bolt"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "雷の力",
+      "verdict": "common",
+      "inWork": {
+        "text": "雷の力を授ける",
+        "claimIds": ["h2-zeus-work", "h2-zeus-cmp"]
+      },
+      "inMyth": {
+        "text": "キュクロプスから雷霆を贈られた",
+        "claimIds": ["h2-zeus-myth-bolt"]
+      }
+    },
+    {
+      "label": "神々の王の戦い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "メリノエに力を貸す",
+        "claimIds": ["h2-zeus-work"]
+      },
+      "inMyth": {
+        "text": "ティタンとの戦いに雷霆を手に臨んだ",
+        "claimIds": ["h2-zeus-myth-bolt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-zeus-work",

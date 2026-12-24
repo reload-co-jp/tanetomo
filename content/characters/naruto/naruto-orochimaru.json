@@ -67,6 +67,56 @@
       "claimIds": ["nror-myth-sansukumi", "nror-work-sannin", "nror-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "大蛇丸",
+        "claimIds": ["nror-work", "nror-work-origin"]
+      },
+      "inMyth": {
+        "text": "『児雷也豪傑譚』の大蛇丸",
+        "claimIds": ["nror-myth"]
+      }
+    },
+    {
+      "label": "蛇の術",
+      "verdict": "common",
+      "inWork": {
+        "text": "蛇を口寄せし、術の多くが蛇にまつわる",
+        "claimIds": ["nror-work"]
+      },
+      "inMyth": {
+        "text": "大蛇の妖術を使う",
+        "claimIds": ["nror-myth"]
+      }
+    },
+    {
+      "label": "三人の関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「伝説の三忍」の一人で、里を抜ける",
+        "claimIds": ["nror-work", "nror-work-sannin"]
+      },
+      "inMyth": {
+        "text": "蝦蟇・蛇・蛞蝓が三すくみをなす",
+        "claimIds": ["nror-myth-sansukumi"]
+      }
+    },
+    {
+      "label": "生まれ",
+      "verdict": "different",
+      "inWork": {
+        "text": "木ノ葉隠れの里の忍",
+        "claimIds": ["nror-work"]
+      },
+      "inMyth": {
+        "text": "大蛇と男のあいだに生まれた",
+        "claimIds": ["nror-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nror-work",

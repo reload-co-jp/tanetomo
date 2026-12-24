@@ -58,6 +58,52 @@
       "claimIds": ["ror-sk-cmp", "ror-sk-work", "ror-sk-myth-duel"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "敗れた剣豪",
+      "verdict": "common",
+      "inWork": {
+        "text": "「史上最強の敗者」",
+        "claimIds": ["ror-sk-work"]
+      },
+      "inMyth": {
+        "text": "武蔵の木刀に敗れた",
+        "claimIds": ["ror-sk-myth-duel"]
+      }
+    },
+    {
+      "label": "剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「燕返し」を放ち、二刀に至る",
+        "claimIds": ["ror-sk-work-skill"]
+      },
+      "inMyth": {
+        "text": "三尺あまりの長い太刀を用いる",
+        "claimIds": ["ror-sk-myth-duel"]
+      }
+    },
+    {
+      "label": "敗北のその後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死後も鍛錬を積み、神に挑む",
+        "claimIds": ["ror-sk-work", "ror-sk-cmp"]
+      },
+      "inMyth": {
+        "text": "史料では敗れた相手として記される",
+        "claimIds": ["ror-sk-myth-duel", "ror-sk-myth-name"]
+      }
+    },
+    {
+      "label": "千手無双",
+      "verdict": "original",
+      "inWork": {
+        "text": "相手の動きをすべて先読みする",
+        "claimIds": ["ror-sk-work-skill"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-sk-work",

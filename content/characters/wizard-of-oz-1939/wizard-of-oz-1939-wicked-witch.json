@@ -57,6 +57,56 @@
       "claimIds": ["wo-ww-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "水で溶ける",
+      "verdict": "common",
+      "inWork": {
+        "text": "バケツの水を浴びて溶ける",
+        "claimIds": ["wo-ww-work"]
+      },
+      "inMyth": {
+        "text": "バケツの水を浴びて溶ける",
+        "claimIds": ["wo-ww-myth-melt"]
+      }
+    },
+    {
+      "label": "水をかける理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "火のついたかかしを助けるため",
+        "claimIds": ["wo-ww-work"]
+      },
+      "inMyth": {
+        "text": "銀の靴の片方を奪われた怒りから",
+        "claimIds": ["wo-ww-myth-melt"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "緑色の肌",
+        "claimIds": ["wo-ww-work"]
+      },
+      "inMyth": {
+        "text": "肌の色の記述はなく、遠くまで見通す一つ目",
+        "claimIds": ["wo-ww-myth-eye", "wo-ww-myth-green"]
+      }
+    },
+    {
+      "label": "翼のあるサル",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドロシーを城へさらわせる",
+        "claimIds": ["wo-ww-work"]
+      },
+      "inMyth": {
+        "text": "金の帽子の魔力で呼び、捕らえさせる",
+        "claimIds": ["wo-ww-myth-eye"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "wo-ww-work",

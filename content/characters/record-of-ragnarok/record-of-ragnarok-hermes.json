@@ -96,6 +96,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゼウスに仕える",
+      "verdict": "common",
+      "inWork": {
+        "text": "父ゼウスの執事",
+        "claimIds": ["ror-hermes-work", "ror-hermes-cmp-servant"]
+      },
+      "inMyth": {
+        "text": "ゼウスに伝令に任じられた",
+        "claimIds": ["ror-hermes-myth-herald"]
+      }
+    },
+    {
+      "label": "ずる賢さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "「狡猾な曲者」とされる",
+        "claimIds": ["ror-hermes-work-trick"]
+      },
+      "inMyth": {
+        "text": "牛を盗み、ゼウスの前でも否定した",
+        "claimIds": ["ror-hermes-myth-cattle"]
+      }
+    },
+    {
+      "label": "楽器",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "バイオリンを演奏する",
+        "claimIds": ["ror-hermes-work-violin", "ror-hermes-cmp-music"]
+      },
+      "inMyth": {
+        "text": "亀の甲羅で竪琴を発明した",
+        "claimIds": ["ror-hermes-myth-lyre"]
+      }
+    },
+    {
+      "label": "アダマスへの加担",
+      "verdict": "original",
+      "inWork": {
+        "text": "叔父の反逆に加わっていた",
+        "claimIds": ["ror-hermes-work-trick"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-hermes-work",

@@ -64,6 +64,68 @@
       "claimIds": ["tp-jh-myth-barrel", "tp-jh-work", "tp-jh-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "宿屋の子と船乗り",
+      "verdict": "common",
+      "inWork": {
+        "text": "宿に来た瀕死の海賊から警告を受ける",
+        "claimIds": ["tp-jh-work"]
+      },
+      "inMyth": {
+        "text": "宿に泊まる老水夫から頼まれる",
+        "claimIds": ["tp-jh-myth-inn"]
+      }
+    },
+    {
+      "label": "警告の相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「サイボーグに気をつけろ」",
+        "claimIds": ["tp-jh-work"]
+      },
+      "inMyth": {
+        "text": "片脚の船乗り",
+        "claimIds": ["tp-jh-myth-inn"]
+      }
+    },
+    {
+      "label": "宝の地図",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "球体から広がるホログラムの星図",
+        "claimIds": ["tp-jh-work"]
+      },
+      "inMyth": {
+        "text": "船箱にあった島の地図",
+        "claimIds": ["tp-jh-myth-map"]
+      }
+    },
+    {
+      "label": "反乱を知る",
+      "verdict": "common",
+      "inWork": {
+        "text": "シルバーと乗組員の話を立ち聞きする",
+        "claimIds": ["tp-jh-work-mutiny"]
+      },
+      "inMyth": {
+        "text": "リンゴ樽の中で計画を聞く",
+        "claimIds": ["tp-jh-myth-barrel"]
+      }
+    },
+    {
+      "label": "シルバーとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父と息子のような関係を築く",
+        "claimIds": ["tp-jh-work", "tp-jh-cmp-1"]
+      },
+      "inMyth": {
+        "text": "恐ろしい敵でありながら奇妙な縁で結ばれる",
+        "claimIds": ["tp-jh-cmp-1", "tp-jh-myth-barrel"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tp-jh-work",

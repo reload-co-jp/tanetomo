@@ -39,6 +39,40 @@
       "claimIds": ["lb-aries-myth", "lb-aries-work", "lb-aries-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "牡羊座",
+      "verdict": "common",
+      "inWork": {
+        "text": "「牡羊」の座を与えられる",
+        "claimIds": ["lb-aries-work"]
+      },
+      "inMyth": {
+        "text": "金羊毛の牡羊が星座にされた",
+        "claimIds": ["lb-aries-myth"]
+      }
+    },
+    {
+      "label": "毛の色",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "虹色",
+        "claimIds": ["lb-aries-work"]
+      },
+      "inMyth": {
+        "text": "金色",
+        "claimIds": ["lb-aries-myth"]
+      }
+    },
+    {
+      "label": "技「ハマル」",
+      "verdict": "original",
+      "inWork": {
+        "text": "相手の最大HPの半分を削る",
+        "claimIds": ["lb-aries-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lb-aries-work",

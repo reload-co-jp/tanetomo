@@ -67,6 +67,52 @@
       "claimIds": ["mbbc-mr-myth-birth", "mbbc-mr-work-friend", "mbbc-mr-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "王を支える魔術師",
+      "verdict": "common",
+      "inWork": {
+        "text": "力はアーサーを守るためのものと知る",
+        "claimIds": ["mbbc-mr-work-gift"]
+      },
+      "inMyth": {
+        "text": "アーサーの誕生を助け、エクターに預けた",
+        "claimIds": ["mbbc-mr-myth-birth"]
+      }
+    },
+    {
+      "label": "年齢と立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "同年代の召使い",
+        "claimIds": ["mbbc-mr-work-gift", "mbbc-mr-cmp-1"]
+      },
+      "inMyth": {
+        "text": "誕生にも関わる年長の魔術師",
+        "claimIds": ["mbbc-mr-myth-birth", "mbbc-mr-cmp-1"]
+      }
+    },
+    {
+      "label": "助言の届き方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "魔法を隠し、信頼を築いていく",
+        "claimIds": ["mbbc-mr-work-gift", "mbbc-mr-work-friend"]
+      },
+      "inMyth": {
+        "text": "王妃の不貞を警告するが、聞き入れられない",
+        "claimIds": ["mbbc-mr-myth-warn"]
+      }
+    },
+    {
+      "label": "魔法の禁止",
+      "verdict": "original",
+      "inWork": {
+        "text": "魔法が禁じられ、使えば処刑される",
+        "claimIds": ["mbbc-mr-work", "mbbc-mr-work-gift"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mbbc-mr-work",

@@ -58,6 +58,56 @@
       "claimIds": ["gow-baldur-cmp", "gow-baldur-myth-oath"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "傷つかない体",
+      "verdict": "common",
+      "inWork": {
+        "text": "母の魔法で傷つかない",
+        "claimIds": ["gow-baldur-work"]
+      },
+      "inMyth": {
+        "text": "母が万物に傷つけないと誓わせた",
+        "claimIds": ["gow-baldur-myth-oath"]
+      }
+    },
+    {
+      "label": "ヤドリギ",
+      "verdict": "common",
+      "inWork": {
+        "text": "矢じりが触れて魔法が解ける",
+        "claimIds": ["gow-baldur-work-mistletoe"]
+      },
+      "inMyth": {
+        "text": "誓わせなかったヤドリギに貫かれる",
+        "claimIds": ["gow-baldur-myth-oath", "gow-baldur-myth-death"]
+      }
+    },
+    {
+      "label": "母の守り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "何も感じられなくなり、母を憎む",
+        "claimIds": ["gow-baldur-work", "gow-baldur-cmp"]
+      },
+      "inMyth": {
+        "text": "母の愛情から出た守り",
+        "claimIds": ["gow-baldur-myth-oath"]
+      }
+    },
+    {
+      "label": "ヤドリギを使う者",
+      "verdict": "different",
+      "inWork": {
+        "text": "アトレウスの持つ矢じり",
+        "claimIds": ["gow-baldur-work-mistletoe"]
+      },
+      "inMyth": {
+        "text": "ロキにそそのかされた盲目のヘズ",
+        "claimIds": ["gow-baldur-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gow-baldur-work",

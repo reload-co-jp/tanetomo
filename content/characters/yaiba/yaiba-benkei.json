@@ -59,6 +59,56 @@
       "claimIds": ["yb-benkei-gikeiki", "yb-benkei-work", "yb-benkei-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "義経の家来",
+      "verdict": "common",
+      "inWork": {
+        "text": "義経の家来だった豪傑",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "牛若に敗れ、主従の契りを結ぶ",
+        "claimIds": ["yb-benkei-gikeiki"]
+      }
+    },
+    {
+      "label": "集めるもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "玉の形のものを99個",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "人から奪った太刀を九百九十九本",
+        "claimIds": ["yb-benkei-gikeiki"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "牛を媒介によみがえる",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "薙刀を杖に、立ったまま死ぬ",
+        "claimIds": ["yb-benkei-stand"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "実力はあるが頭はかなり悪い",
+        "claimIds": ["yb-benkei-work"]
+      },
+      "inMyth": {
+        "text": "無数の矢を受けながら戦い抜く",
+        "claimIds": ["yb-benkei-stand"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-benkei-work",

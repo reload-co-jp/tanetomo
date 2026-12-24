@@ -83,6 +83,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "最強の戦神",
+      "verdict": "common",
+      "inWork": {
+        "text": "北欧神話最強の戦神",
+        "claimIds": ["ror-thor-work"]
+      },
+      "inMyth": {
+        "text": "神々と人間のなかで最も強い",
+        "claimIds": ["ror-thor-myth-strong"]
+      }
+    },
+    {
+      "label": "ミョルニル",
+      "verdict": "common",
+      "inWork": {
+        "text": "巨大な戦槌",
+        "claimIds": ["ror-thor-work-weapon"]
+      },
+      "inMyth": {
+        "text": "三つの宝の一つである槌",
+        "claimIds": ["ror-thor-myth-treasures"]
+      }
+    },
+    {
+      "label": "鉄の手袋",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "槌を握り壊さないためのもの",
+        "claimIds": ["ror-thor-work-weapon", "ror-thor-cmp-gloves"]
+      },
+      "inMyth": {
+        "text": "槌の柄を扱うのに欠かせない",
+        "claimIds": ["ror-thor-myth-treasures"]
+      }
+    },
+    {
+      "label": "ラグナロク",
+      "verdict": "different",
+      "inWork": {
+        "text": "呂布に勝利する",
+        "claimIds": ["ror-thor-work-round", "ror-thor-cmp-ragnarok"]
+      },
+      "inMyth": {
+        "text": "大蛇を倒し、毒で倒れる",
+        "claimIds": ["ror-thor-myth-ragnarok"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-thor-work",

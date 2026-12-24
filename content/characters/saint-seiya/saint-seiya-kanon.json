@@ -76,6 +76,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "双子",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "サガの双子の弟",
+        "claimIds": ["saint-seiya-kanon-work-1"]
+      },
+      "inMyth": {
+        "text": "カストルとポリュデウケスの兄弟",
+        "claimIds": ["saint-seiya-kanon-myth-twins"]
+      }
+    },
+    {
+      "label": "兄弟の交代",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "兄の亡き後、双子座の戦士を継ぐ",
+        "claimIds": ["saint-seiya-kanon-work-3"]
+      },
+      "inMyth": {
+        "text": "一日おきに神々と人間のもとで過ごす",
+        "claimIds": ["saint-seiya-kanon-myth-twins"]
+      }
+    },
+    {
+      "label": "ポセイドンとアテナの対立",
+      "verdict": "common",
+      "inWork": {
+        "text": "ポセイドンを目覚めさせ、支配を企てる",
+        "claimIds": ["saint-seiya-kanon-work-2", "saint-seiya-kanon-cmp"]
+      },
+      "inMyth": {
+        "text": "アッティカをめぐって争う",
+        "claimIds": ["saint-seiya-kanon-myth-attica"]
+      }
+    },
+    {
+      "label": "改心",
+      "verdict": "original",
+      "inWork": {
+        "text": "アテナの愛に触れて味方となる",
+        "claimIds": ["saint-seiya-kanon-work-3"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "saint-seiya-kanon-work-1",

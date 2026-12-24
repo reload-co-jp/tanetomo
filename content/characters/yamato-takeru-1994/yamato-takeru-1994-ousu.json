@@ -87,6 +87,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "女装による討伐",
+      "verdict": "common",
+      "inWork": {
+        "text": "舞姫に化けてクマソを討つ",
+        "claimIds": ["ym94-os-work"]
+      },
+      "inMyth": {
+        "text": "少女の姿に装って宴にまぎれ、熊曾建を討つ",
+        "claimIds": ["ym94-os-myth-kumaso"]
+      }
+    },
+    {
+      "label": "叔母ヤマトヒメ",
+      "verdict": "common",
+      "inWork": {
+        "text": "伊勢の杜で育てられる",
+        "claimIds": ["ym94-os-work"]
+      },
+      "inMyth": {
+        "text": "衣装や草那芸剣を授かる",
+        "claimIds": ["ym94-os-myth-kumaso", "ym94-os-myth-sword"]
+      }
+    },
+    {
+      "label": "オロチと戦う者",
+      "verdict": "different",
+      "inWork": {
+        "text": "オウスがオロチを打ち破る",
+        "claimIds": ["ym94-os-work-orochi"]
+      },
+      "inMyth": {
+        "text": "須佐之男命がオロチを斬る",
+        "claimIds": ["ym94-os-myth-orochi"]
+      }
+    },
+    {
+      "label": "双子の王子",
+      "verdict": "original",
+      "inWork": {
+        "text": "不吉とされ、生まれてすぐ捨てられる",
+        "claimIds": ["ym94-os-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ym94-os-work",

@@ -62,6 +62,44 @@
       "claimIds": ["ck-kaguya-cmp", "ck-kaguya-myth-moon"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月から来た姫",
+      "verdict": "common",
+      "inWork": {
+        "text": "月から来た少女かぐや",
+        "claimIds": ["ck-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "月の都の人",
+        "claimIds": ["ck-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "人を引きつける力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ライバーとして注目を集める",
+        "claimIds": ["ck-kaguya-work", "ck-kaguya-cmp"]
+      },
+      "inMyth": {
+        "text": "帝が兵を遣わしてまで守ろうとした",
+        "claimIds": ["ck-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "「ツクヨミ」",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "活動の場となる仮想空間の名",
+        "claimIds": ["ck-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "伊耶那岐命の右の目から生まれ、夜の食国を治める神",
+        "claimIds": ["ck-kaguya-myth-tsukuyomi"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ck-kaguya-work",

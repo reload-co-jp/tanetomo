@@ -39,6 +39,56 @@
       "claimIds": ["ww17-hi-myth-belt", "ww17-hi-work", "ww17-hi-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アマゾンの女王",
+      "verdict": "common",
+      "inWork": {
+        "text": "女戦士の一族を治める",
+        "claimIds": ["ww17-hi-work"]
+      },
+      "inMyth": {
+        "text": "戦にすぐれた一族の女王ヒッポリュテ",
+        "claimIds": ["ww17-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "アレスとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間を滅ぼそうとした敵として語る",
+        "claimIds": ["ww17-hi-work"]
+      },
+      "inMyth": {
+        "text": "優れているしるしに、アレスの帯をもつ",
+        "claimIds": ["ww17-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "住む場所",
+      "verdict": "different",
+      "inWork": {
+        "text": "隠された島セミッシラ",
+        "claimIds": ["ww17-hi-work"]
+      },
+      "inMyth": {
+        "text": "テルモドン川のほとり",
+        "claimIds": ["ww17-hi-myth-belt"]
+      }
+    },
+    {
+      "label": "物語での役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "娘ダイアナに神話を語る母",
+        "claimIds": ["ww17-hi-work"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスに殺され、帯を奪われる",
+        "claimIds": ["ww17-hi-myth-belt"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ww17-hi-work",

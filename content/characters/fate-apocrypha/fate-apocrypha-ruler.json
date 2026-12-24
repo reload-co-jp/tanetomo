@@ -97,6 +97,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "旗",
+      "verdict": "common",
+      "inWork": {
+        "text": "守りを展開する宝具で、武器としても扱う",
+        "claimIds": ["fapo-jeanne-work-flag", "fapo-jeanne-cmp-flag"]
+      },
+      "inMyth": {
+        "text": "剣よりずっと好きで、殺さないために自ら掲げた",
+        "claimIds": ["fapo-jeanne-myth-banner"]
+      }
+    },
+    {
+      "label": "「乙女」の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "宝具に「ラ・ピュセル」の名をもつ",
+        "claimIds": ["fapo-jeanne-work-pucelle"]
+      },
+      "inMyth": {
+        "text": "同時代に「乙女（la Pucelle）」と呼ばれた",
+        "claimIds": ["fapo-jeanne-myth-pucelle"]
+      }
+    },
+    {
+      "label": "火刑",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自らを滅ぼす宝具「紅蓮の聖女」",
+        "claimIds": ["fapo-jeanne-work-pucelle", "fapo-jeanne-cmp-fire"]
+      },
+      "inMyth": {
+        "text": "ルーアンの旧市場広場で処刑された",
+        "claimIds": ["fapo-jeanne-myth-death"]
+      }
+    },
+    {
+      "label": "天からの使命",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "聖杯大戦の審判として召喚される",
+        "claimIds": ["fapo-jeanne-work"]
+      },
+      "inMyth": {
+        "text": "神からの声に、オルレアンの包囲を解くよう告げられた",
+        "claimIds": ["fapo-jeanne-myth-voices"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fapo-jeanne-work",

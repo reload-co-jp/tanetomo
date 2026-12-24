@@ -119,6 +119,80 @@
       "claimIds": ["kgy-kg-work-omit", "kgy-kg-work", "kgy-kg-cmp-character"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "竹から生まれる",
+      "verdict": "common",
+      "inWork": {
+        "text": "光り輝くタケノコの中から見つかる",
+        "claimIds": ["kgy-kg-work"]
+      },
+      "inMyth": {
+        "text": "光る竹の中に三寸ばかりの姿で見つかる",
+        "claimIds": ["kgy-kg-myth-birth"]
+      }
+    },
+    {
+      "label": "五人への難題",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分と比べられた宝物を持参させる",
+        "claimIds": ["kgy-kg-work-suitors"]
+      },
+      "inMyth": {
+        "text": "五つの宝物を持ってくるよう求める",
+        "claimIds": ["kgy-kg-myth-suitors"]
+      }
+    },
+    {
+      "label": "姫の人柄",
+      "verdict": "different",
+      "inWork": {
+        "text": "姫君の窮屈さを嫌うお転婆",
+        "claimIds": ["kgy-kg-work-omit", "kgy-kg-cmp-character"]
+      },
+      "inMyth": {
+        "text": "奥ゆかしく過ごし、難題で求婚者に応じる",
+        "claimIds": ["kgy-kg-myth-suitors", "kgy-kg-work-omit"]
+      }
+    },
+    {
+      "label": "帝の前で消える",
+      "verdict": "common",
+      "inWork": {
+        "text": "抱きすくめられると姿がかき消える",
+        "claimIds": ["kgy-kg-work-mikado"]
+      },
+      "inMyth": {
+        "text": "連れて行かれそうになると影になる",
+        "claimIds": ["kgy-kg-myth-mikado"]
+      }
+    },
+    {
+      "label": "羽衣と記憶",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "羽衣を着ても、振り向いて涙を浮かべる",
+        "claimIds": ["kgy-kg-work-moon", "kgy-kg-cmp-tears"]
+      },
+      "inMyth": {
+        "text": "羽衣を着ると物思いが消える",
+        "claimIds": ["kgy-kg-myth-moon"]
+      }
+    },
+    {
+      "label": "不死の薬",
+      "verdict": "different",
+      "inWork": {
+        "text": "帝に残す場面はない",
+        "claimIds": ["kgy-kg-work-omit", "kgy-kg-cmp-fuji"]
+      },
+      "inMyth": {
+        "text": "帝が富士の山頂で焼かせた",
+        "claimIds": ["kgy-kg-myth-fuji"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kgy-kg-work",

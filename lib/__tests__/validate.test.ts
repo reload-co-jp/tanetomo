@@ -183,6 +183,14 @@ describe("validateContent: characters", () => {
           inMyth: { text: "原典では", claimIds: ["c-myth"] },
         },
       ],
+      comparisonPoints: [
+        {
+          label: "名前",
+          verdict: "common",
+          inWork: { text: "作品では", claimIds: ["c-work"] },
+          inMyth: { text: "原典では", claimIds: ["c-myth"] },
+        },
+      ],
       claims: [
         {
           id: "c-work",
@@ -226,6 +234,65 @@ describe("validateContent: characters", () => {
         m.includes("原典の説明")
       )
     ).toBe(true)
+  })
+
+  describe("comparisonPoints", () => {
+    const inWork = { text: "作品では", claimIds: ["c-work"] }
+    const inMyth = { text: "原典では", claimIds: ["c-myth"] }
+    const pointErrors = (point: Record<string, unknown>) =>
+      errors(
+        data({
+          works: [work],
+          characters: [
+            character({ comparisonPoints: [{ label: "最期", ...point }] }),
+          ],
+        })
+      )
+
+    it("requires at least one point", () => {
+      expect(() => character({ comparisonPoints: [] })).toThrow()
+      expect(() => character({ comparisonPoints: undefined })).toThrow()
+    })
+
+    it("accepts an original element without the myth side", () => {
+      expect(pointErrors({ verdict: "original", inWork })).toEqual([])
+    })
+
+    it("rejects the myth side on an original element", () => {
+      expect(
+        pointErrors({ verdict: "original", inWork, inMyth }).some((m) =>
+          m.includes("inMyth は書けません")
+        )
+      ).toBe(true)
+    })
+
+    it("requires the myth side for the other verdicts", () => {
+      for (const verdict of ["common", "arranged", "different"])
+        expect(
+          pointErrors({ verdict, inWork }).some((m) =>
+            m.includes("inMyth）が必要です")
+          )
+        ).toBe(true)
+    })
+
+    it("requires a sourced claim for the myth side", () => {
+      expect(
+        pointErrors({
+          verdict: "different",
+          inWork,
+          inMyth: { text: "原典では", claimIds: ["c-work"] },
+        }).some((m) => m.includes("出典付きの主張がありません"))
+      ).toBe(true)
+    })
+
+    it("detects unknown claims", () => {
+      expect(
+        pointErrors({
+          verdict: "original",
+          inWork: { text: "作品では", claimIds: ["nothing"] },
+        }).some((m) => m.includes("nothing"))
+      ).toBe(true)
+    })
   })
 
   it("detects unknown works and motif figures", () => {

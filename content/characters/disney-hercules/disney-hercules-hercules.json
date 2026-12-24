@@ -83,6 +83,60 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "母親",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヘラ",
+        "claimIds": ["dh-hercules-work-mother"]
+      },
+      "inMyth": {
+        "text": "人間の女性アルクメネ",
+        "claimIds": ["dh-hercules-myth-birth"]
+      }
+    },
+    {
+      "label": "赤子を襲うもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "ハデスの部下に誘拐され、人間になる薬を飲まされる",
+        "claimIds": ["dh-hercules-work-potion"]
+      },
+      "inMyth": {
+        "text": "ヘラが送った二匹の大蛇を絞め殺した",
+        "claimIds": ["dh-hercules-myth-snakes"]
+      }
+    },
+    {
+      "label": "神になる条件",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "本当のヒーローになれば神に戻れる",
+        "claimIds": ["dh-hercules-work-hero"]
+      },
+      "inMyth": {
+        "text": "十の難業を果たせば不死となる",
+        "claimIds": ["dh-hercules-myth-labors"]
+      }
+    },
+    {
+      "label": "神と人間のあいだ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神から人間へ、そして真のヒーローへ",
+        "claimIds": [
+          "dh-hercules-work-potion",
+          "dh-hercules-work-hero",
+          "dh-hercules-cmp-arc"
+        ]
+      },
+      "inMyth": {
+        "text": "人間として生まれ、死後に天に昇って不死を得た",
+        "claimIds": ["dh-hercules-myth-ascend"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dh-hercules-work",

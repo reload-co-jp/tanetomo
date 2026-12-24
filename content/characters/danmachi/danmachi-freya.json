@@ -83,6 +83,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名高い女神",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々のなかでも随一の美貌をもつ",
+        "claimIds": ["dm-freya-work"]
+      },
+      "inMyth": {
+        "text": "美しく力強く、女神のなかで最も名高い",
+        "claimIds": ["dm-freya-myth-renowned"]
+      }
+    },
+    {
+      "label": "恋の力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "モンスターや神も虜にする魅了",
+        "claimIds": ["dm-freya-work-charm", "dm-freya-cmp-charm"]
+      },
+      "inMyth": {
+        "text": "恋の成就を祈る相手とされる",
+        "claimIds": ["dm-freya-myth-love"]
+      }
+    },
+    {
+      "label": "住まいの名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ファミリアの本拠「戦いの野」",
+        "claimIds": ["dm-freya-work-home", "dm-freya-cmp-home"]
+      },
+      "inMyth": {
+        "text": "天の住まいフォールクヴァング（軍勢の野）",
+        "claimIds": ["dm-freya-myth-folkvangr"]
+      }
+    },
+    {
+      "label": "ベルへの執着",
+      "verdict": "original",
+      "inWork": {
+        "text": "主人公ベルに強く執着する",
+        "claimIds": ["dm-freya-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-freya-work",

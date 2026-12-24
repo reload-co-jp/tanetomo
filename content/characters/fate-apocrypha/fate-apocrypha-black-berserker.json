@@ -74,6 +74,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "伴侶への願い",
+      "verdict": "common",
+      "inWork": {
+        "text": "「自分と同じ存在の伴侶」を聖杯に願う",
+        "claimIds": ["fapo-fran-work"]
+      },
+      "inMyth": {
+        "text": "自分と同じ生き物の女を作ってほしいと求めた",
+        "claimIds": ["fapo-fran-myth-bride"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "白いドレスを着た虚ろな瞳の少女",
+        "claimIds": ["fapo-fran-work"]
+      },
+      "inMyth": {
+        "text": "醜い生き物",
+        "claimIds": ["fapo-fran-myth-bride"]
+      }
+    },
+    {
+      "label": "雷に打たれた木",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自爆攻撃の宝具「磔刑の雷樹」",
+        "claimIds": ["fapo-fran-work-tree", "fapo-fran-cmp"]
+      },
+      "inMyth": {
+        "text": "作り手のヴィクターが少年時代に見た、焼け焦げた樫の木",
+        "claimIds": ["fapo-fran-myth-oak"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "真名を「フランケンシュタイン」とする",
+        "claimIds": ["fapo-fran-work"]
+      },
+      "inMyth": {
+        "text": "作り手の姓で、怪物自身には名前がない",
+        "claimIds": ["fapo-fran-myth-name"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fapo-fran-work",

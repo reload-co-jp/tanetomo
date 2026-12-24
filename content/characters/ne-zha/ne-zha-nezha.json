@@ -73,6 +73,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "何の化身か",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔丸の化身",
+        "claimIds": ["nz19-nz-work", "nz19-nz-cmp-1"]
+      },
+      "inMyth": {
+        "text": "霊珠子の化身",
+        "claimIds": ["nz19-nz-myth-birth"]
+      }
+    },
+    {
+      "label": "敖丙との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "鏡写しのような友",
+        "claimIds": ["nz19-nz-work-aobing", "nz19-nz-cmp-1"]
+      },
+      "inMyth": {
+        "text": "戦って殺し、筋を抜き取る",
+        "claimIds": ["nz19-nz-myth-aobing"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "common",
+      "inWork": {
+        "text": "李靖と殷夫人の子",
+        "claimIds": ["nz19-nz-work"]
+      },
+      "inMyth": {
+        "text": "李靖と殷夫人の三男",
+        "claimIds": ["nz19-nz-myth-birth"]
+      }
+    },
+    {
+      "label": "三年の呪い",
+      "verdict": "original",
+      "inWork": {
+        "text": "三年後に天雷で滅ぼされる",
+        "claimIds": ["nz19-nz-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nz19-nz-work",

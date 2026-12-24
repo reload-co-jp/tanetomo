@@ -61,6 +61,52 @@
       "claimIds": ["op-loki-cmp", "op-loki-myth-giant", "op-loki-myth-nidhogg"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "エルバフの王子ロキ",
+        "claimIds": ["op-loki-work"]
+      },
+      "inMyth": {
+        "text": "悪だくみの神ロキ",
+        "claimIds": ["op-loki-myth-giant"]
+      }
+    },
+    {
+      "label": "巨人の血",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ハラルド王の息子",
+        "claimIds": ["op-loki-work", "op-loki-cmp"]
+      },
+      "inMyth": {
+        "text": "巨人ファールバウティの子",
+        "claimIds": ["op-loki-myth-giant"]
+      }
+    },
+    {
+      "label": "ニーズヘッグ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "その姿に変身する能力をもつ",
+        "claimIds": ["op-loki-work", "op-loki-cmp"]
+      },
+      "inMyth": {
+        "text": "世界樹の根をかじる、ロキとは別の存在",
+        "claimIds": ["op-loki-myth-nidhogg"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "original",
+      "inWork": {
+        "text": "大槌ラグニルを使う",
+        "claimIds": ["op-loki-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "op-loki-work",

@@ -62,6 +62,44 @@
       "claimIds": ["sb-moriarty-cmp", "sb-moriarty-myth-reichenbach"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "犯罪の黒幕",
+      "verdict": "common",
+      "inWork": {
+        "text": "自らを「顧問犯罪者」と称する",
+        "claimIds": ["sb-moriarty-work"]
+      },
+      "inMyth": {
+        "text": "「犯罪界のナポレオン」と呼ばれる",
+        "claimIds": ["sb-moriarty-myth-napoleon"]
+      }
+    },
+    {
+      "label": "最後の対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "「ライヘンバッハ・ヒーロー」で対決する",
+        "claimIds": ["sb-moriarty-work", "sb-moriarty-cmp"]
+      },
+      "inMyth": {
+        "text": "ライヘンバッハの滝で対決する",
+        "claimIds": ["sb-moriarty-myth-reichenbach"]
+      }
+    },
+    {
+      "label": "名乗り方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分から犯罪者を名乗る",
+        "claimIds": ["sb-moriarty-work"]
+      },
+      "inMyth": {
+        "text": "ホームズがその正体を語る",
+        "claimIds": ["sb-moriarty-myth-napoleon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sb-moriarty-work",

@@ -69,6 +69,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "つなぎ合わされた体",
+      "verdict": "common",
+      "inWork": {
+        "text": "優れた部位をつなぎ合わせて造られる",
+        "claimIds": ["undead-girl-victor-work-1"]
+      },
+      "inMyth": {
+        "text": "生命のない物体に生命の火花を吹き込まれた",
+        "claimIds": ["undead-girl-victor-myth-birth"]
+      }
+    },
+    {
+      "label": "知性の成長",
+      "verdict": "common",
+      "inWork": {
+        "text": "幼児並みから急激に成長する",
+        "claimIds": ["undead-girl-victor-work-2"]
+      },
+      "inMyth": {
+        "text": "人の会話を聞いて言葉を覚え、書物を読むまでになる",
+        "claimIds": ["undead-girl-victor-myth-learn"]
+      }
+    },
+    {
+      "label": "造り手",
+      "verdict": "different",
+      "inWork": {
+        "text": "博士の手記をもとに、ボリス博士たちが造る",
+        "claimIds": ["undead-girl-victor-work-1"]
+      },
+      "inMyth": {
+        "text": "ヴィクター（・フランケンシュタイン）自身が造る",
+        "claimIds": ["undead-girl-victor-myth-birth"]
+      }
+    },
+    {
+      "label": "ヴィクターという名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人造人間の名",
+        "claimIds": ["undead-girl-victor-work-1"]
+      },
+      "inMyth": {
+        "text": "怪物を造った側の名",
+        "claimIds": ["undead-girl-victor-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "undead-girl-victor-work-1",

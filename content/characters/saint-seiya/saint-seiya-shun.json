@@ -73,6 +73,56 @@
       "claimIds": ["ss-shun-myth-rescue"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アンドロメダ",
+      "verdict": "common",
+      "inWork": {
+        "text": "アンドロメダ星座の聖衣をまとう",
+        "claimIds": ["ss-shun-work"]
+      },
+      "inMyth": {
+        "text": "エチオピアの王女アンドロメダ",
+        "claimIds": ["ss-shun-myth-bound"]
+      }
+    },
+    {
+      "label": "鎖",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "武器として使う",
+        "claimIds": ["ss-shun-work-chain", "ss-shun-cmp-chain"]
+      },
+      "inMyth": {
+        "text": "怪物の生贄として岩に縛りつけられた",
+        "claimIds": ["ss-shun-myth-bound", "ss-shun-myth-fetters"]
+      }
+    },
+    {
+      "label": "戦いでの立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "アテナを守って戦う",
+        "claimIds": ["ss-shun-work"]
+      },
+      "inMyth": {
+        "text": "ペルセウスに救われる",
+        "claimIds": ["ss-shun-myth-rescue"]
+      }
+    },
+    {
+      "label": "犠牲になる運命",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "鎖を手に、守られる側から守る側へ回る",
+        "claimIds": ["ss-shun-work-chain", "ss-shun-cmp-chain"]
+      },
+      "inMyth": {
+        "text": "母の高慢のために生贄とされる",
+        "claimIds": ["ss-shun-myth-cause", "ss-shun-myth-bound"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-shun-work",

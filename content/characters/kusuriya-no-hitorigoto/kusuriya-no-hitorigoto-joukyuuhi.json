@@ -60,6 +60,52 @@
       "claimIds": ["kh-hi-work", "kh-hi-tang", "kh-hi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "四人の妃",
+      "verdict": "common",
+      "inWork": {
+        "text": "貴妃・淑妃・徳妃・賢妃の四人",
+        "claimIds": ["kh-hi-work"]
+      },
+      "inMyth": {
+        "text": "皇后の下に四人の夫人を置いた",
+        "claimIds": ["kh-hi-tang"]
+      }
+    },
+    {
+      "label": "位",
+      "verdict": "common",
+      "inWork": {
+        "text": "正一品",
+        "claimIds": ["kh-hi-work"]
+      },
+      "inMyth": {
+        "text": "正一品",
+        "claimIds": ["kh-hi-tang"]
+      }
+    },
+    {
+      "label": "寵愛される貴妃",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "玉葉妃は男児を産み、后となる",
+        "claimIds": ["kh-hi-gyokuyou"]
+      },
+      "inMyth": {
+        "text": "楊貴妃は皇后と同じほどの礼遇を受けた",
+        "claimIds": ["kh-hi-yang"]
+      }
+    },
+    {
+      "label": "宝石の名の宮",
+      "verdict": "original",
+      "inWork": {
+        "text": "翡翠宮・水晶宮・金剛宮・柘榴宮に住む",
+        "claimIds": ["kh-hi-work", "kh-hi-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kh-hi-work",

@@ -91,6 +91,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "本名はペルセウス・ジャクソン",
+        "claimIds": ["pj-pc-work"]
+      },
+      "inMyth": {
+        "text": "英雄ペルセウス",
+        "claimIds": ["pj-pc-myth-medusa"]
+      }
+    },
+    {
+      "label": "父",
+      "verdict": "different",
+      "inWork": {
+        "text": "海の神ポセイドン",
+        "claimIds": ["pj-pc-work", "pj-pc-cmp-father"]
+      },
+      "inMyth": {
+        "text": "ゼウス",
+        "claimIds": ["pj-pc-myth-birth", "pj-pc-cmp-father"]
+      }
+    },
+    {
+      "label": "メドゥーサとの対決",
+      "verdict": "common",
+      "inWork": {
+        "text": "旅の途中で襲われる",
+        "claimIds": ["pj-pc-work-medusa"]
+      },
+      "inMyth": {
+        "text": "盾に映る姿を見て首を切った",
+        "claimIds": ["pj-pc-myth-medusa"]
+      }
+    },
+    {
+      "label": "母を苦しめる男",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "母自身が首を使って石に変える",
+        "claimIds": ["pj-pc-work-medusa", "pj-pc-cmp-mother"]
+      },
+      "inMyth": {
+        "text": "ペルセウスが首を見せて石に変える",
+        "claimIds": ["pj-pc-myth-polydectes"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "ペンから変わる剣アナクルーズモス",
+        "claimIds": ["pj-pc-work-sword"]
+      },
+      "inMyth": {
+        "text": "ヘルメスから受け取った金剛の鎌",
+        "claimIds": ["pj-pc-myth-items"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "pj-pc-work",

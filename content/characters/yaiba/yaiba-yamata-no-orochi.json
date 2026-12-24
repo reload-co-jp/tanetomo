@@ -63,6 +63,56 @@
       "claimIds": ["yb-orochi-myth-slay", "yb-orochi-work", "yb-orochi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "八つの頭",
+      "verdict": "common",
+      "inWork": {
+        "text": "本来は八つ首の姿",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "八つの頭と八つの尾",
+        "claimIds": ["yb-orochi-myth-body"]
+      }
+    },
+    {
+      "label": "大きさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "日本列島そのものがオロチと化す",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "八つの谷と八つの峰にわたる",
+        "claimIds": ["yb-orochi-myth-body"]
+      }
+    },
+    {
+      "label": "スサノオとの決着",
+      "verdict": "different",
+      "inWork": {
+        "text": "大地に封印される",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "酒で酔わされ、斬り散らされる",
+        "claimIds": ["yb-orochi-myth-slay"]
+      }
+    },
+    {
+      "label": "剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "覇王剣が封印の礎となる",
+        "claimIds": ["yb-orochi-work"]
+      },
+      "inMyth": {
+        "text": "尾の中から大刀が現れる",
+        "claimIds": ["yb-orochi-myth-slay"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-orochi-work",

@@ -82,6 +82,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥界の王",
+      "verdict": "common",
+      "inWork": {
+        "text": "「冥界の王」と呼ばれる",
+        "claimIds": ["ror-hades-work"]
+      },
+      "inMyth": {
+        "text": "くじで冥界の支配を得た",
+        "claimIds": ["ror-hades-myth-lot"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "different",
+      "inWork": {
+        "text": "二叉の槍バイデント",
+        "claimIds": ["ror-hades-work-bident", "ror-hades-cmp-weapon"]
+      },
+      "inMyth": {
+        "text": "キュクロプスから授かった兜",
+        "claimIds": ["ror-hades-myth-cyclopes"]
+      }
+    },
+    {
+      "label": "兄弟",
+      "verdict": "different",
+      "inWork": {
+        "text": "征服神アダマスという弟がいる",
+        "claimIds": ["ror-hades-work", "ror-hades-cmp-brothers"]
+      },
+      "inMyth": {
+        "text": "アダマスという兄弟はいない",
+        "claimIds": ["ror-hades-myth-kids", "ror-hades-cmp-brothers"]
+      }
+    },
+    {
+      "label": "三兄弟の長兄",
+      "verdict": "common",
+      "inWork": {
+        "text": "「ギリシャ最強三兄弟の長兄」",
+        "claimIds": ["ror-hades-work"]
+      },
+      "inMyth": {
+        "text": "ゼウス・ポセイドンの兄",
+        "claimIds": ["ror-hades-myth-kids"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-hades-work",

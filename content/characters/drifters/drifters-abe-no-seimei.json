@@ -66,6 +66,40 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "術の使い手",
+      "verdict": "common",
+      "inWork": {
+        "text": "符を用いた術に長ける",
+        "claimIds": ["drifters-as-work"]
+      },
+      "inMyth": {
+        "text": "懐紙で作った鳥を白鷺に変えて飛ばした",
+        "claimIds": ["drifters-as-myth-doma"]
+      }
+    },
+    {
+      "label": "危機への備え",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "十月機関を率い、廃棄物に対抗する",
+        "claimIds": ["drifters-as-work-org", "drifters-as-cmp"]
+      },
+      "inMyth": {
+        "text": "帝の退位を示す天変を読み取り、式神を遣わした",
+        "claimIds": ["drifters-as-myth-kazan"]
+      }
+    },
+    {
+      "label": "言葉の札",
+      "verdict": "original",
+      "inWork": {
+        "text": "たがいの言葉を理解できる札をつくる",
+        "claimIds": ["drifters-as-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "drifters-as-work",

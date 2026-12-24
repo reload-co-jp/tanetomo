@@ -72,6 +72,56 @@
       "claimIds": ["nnt-gw-myth-birth", "nnt-gw-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ゴウセル",
+        "claimIds": ["nnt-gw-work", "nnt-gw-cmp"]
+      },
+      "inMyth": {
+        "text": "サー・ゴウザー",
+        "claimIds": ["nnt-gw-myth-birth"]
+      }
+    },
+    {
+      "label": "普通でない生まれ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "魔術士が作り出した人形",
+        "claimIds": ["nnt-gw-work-doll"]
+      },
+      "inMyth": {
+        "text": "公の妃が、夫と思った別の者と交わって産んだ",
+        "claimIds": ["nnt-gw-myth-birth"]
+      }
+    },
+    {
+      "label": "罪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "〈色欲の罪〉の印をもつ",
+        "claimIds": ["nnt-gw-work"]
+      },
+      "inMyth": {
+        "text": "出生の秘密を知り、贖罪を果たして赦される",
+        "claimIds": ["nnt-gw-myth-penance"]
+      }
+    },
+    {
+      "label": "人との隔たり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "感情に乏しく、人づきあいが苦手",
+        "claimIds": ["nnt-gw-work"]
+      },
+      "inMyth": {
+        "text": "贖罪のため口をきかない",
+        "claimIds": ["nnt-gw-myth-penance"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nnt-gw-work",

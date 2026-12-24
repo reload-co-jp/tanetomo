@@ -63,6 +63,56 @@
       "claimIds": ["lm12-jt-myth-end", "lm12-jt-work-end", "lm12-jt-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "バルジャンを追う警官",
+      "verdict": "common",
+      "inWork": {
+        "text": "警察署長として追い続ける",
+        "claimIds": ["lm12-jt-work"]
+      },
+      "inMyth": {
+        "text": "社会を守る側として警察に入った",
+        "claimIds": ["lm12-jt-myth-born"]
+      }
+    },
+    {
+      "label": "見逃す決断",
+      "verdict": "common",
+      "inWork": {
+        "text": "瀕死のマリウスを見て二人を見逃す",
+        "claimIds": ["lm12-jt-work-end"]
+      },
+      "inMyth": {
+        "text": "命を救われ、自らも彼を見逃した",
+        "claimIds": ["lm12-jt-myth-end"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "自分の慈悲に心を乱され、セーヌ川に身を投げる",
+        "claimIds": ["lm12-jt-work-end"]
+      },
+      "inMyth": {
+        "text": "法と良心の板挟みで、セーヌ川に身を投げた",
+        "claimIds": ["lm12-jt-myth-end"]
+      }
+    },
+    {
+      "label": "経歴",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "徒刑場の看守だった",
+        "claimIds": ["lm12-jt-work"]
+      },
+      "inMyth": {
+        "text": "監獄の中で生まれた",
+        "claimIds": ["lm12-jt-myth-born"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lm12-jt-work",

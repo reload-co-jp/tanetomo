@@ -45,6 +45,40 @@
       "claimIds": ["kh-rr-loulan", "kh-rr-work", "kh-rr-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "楼蘭妃",
+        "claimIds": ["kh-rr-work", "kh-rr-cmp-name"]
+      },
+      "inMyth": {
+        "text": "西域の国・楼蘭",
+        "claimIds": ["kh-rr-loulan"]
+      }
+    },
+    {
+      "label": "二つの力のはざま",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "皇帝の妃で、実家の思惑も背負う",
+        "claimIds": ["kh-rr-work", "kh-rr-cmp"]
+      },
+      "inMyth": {
+        "text": "漢と匈奴のあいだにあり、匈奴の耳目となった",
+        "claimIds": ["kh-rr-loulan", "kh-rr-cmp"]
+      }
+    },
+    {
+      "label": "変わる姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "化粧と衣装で別人のように変わる",
+        "claimIds": ["kh-rr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kh-rr-work",

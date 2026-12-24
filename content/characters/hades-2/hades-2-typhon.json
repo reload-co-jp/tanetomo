@@ -80,6 +80,56 @@
       "claimIds": ["h2-ty-myth-defeat", "h2-ty-work", "h2-ty-cmp-zeus"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "怪物の父",
+      "verdict": "common",
+      "inWork": {
+        "text": "「すべての怪物の父」と呼ばれる",
+        "claimIds": ["h2-ty-work"]
+      },
+      "inMyth": {
+        "text": "ケルベロスやヒュドラの父となった",
+        "claimIds": ["h2-ty-myth-children"]
+      }
+    },
+    {
+      "label": "神々を脅かす力",
+      "verdict": "common",
+      "inWork": {
+        "text": "オリュンポス山を攻める",
+        "claimIds": ["h2-ty-work"]
+      },
+      "inMyth": {
+        "text": "神と人の王になりかねなかった",
+        "claimIds": ["h2-ty-myth-birth"]
+      }
+    },
+    {
+      "label": "倒す者",
+      "verdict": "different",
+      "inWork": {
+        "text": "メリノエとヘカテが滅ぼす方法を編み出す",
+        "claimIds": ["h2-ty-work", "h2-ty-cmp-zeus"]
+      },
+      "inMyth": {
+        "text": "ゼウスがひとりで倒した",
+        "claimIds": ["h2-ty-myth-defeat"]
+      }
+    },
+    {
+      "label": "倒された後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "倒されても絶えずよみがえる",
+        "claimIds": ["h2-ty-work"]
+      },
+      "inMyth": {
+        "text": "焼かれてタルタロスへ投げこまれた",
+        "claimIds": ["h2-ty-myth-defeat"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-ty-work",

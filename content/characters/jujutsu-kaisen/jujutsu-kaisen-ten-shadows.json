@@ -95,6 +95,56 @@
       "claimIds": ["jjk-ts-myth", "jjk-ts-work-mahoraga", "jjk-ts-cmp-sword"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "十種という数",
+      "verdict": "common",
+      "inWork": {
+        "text": "影から呼ぶ十種の式神",
+        "claimIds": ["jjk-ts-work"]
+      },
+      "inMyth": {
+        "text": "饒速日命が授かった十種の宝",
+        "claimIds": ["jjk-ts-myth"]
+      }
+    },
+    {
+      "label": "紋様の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "道返玉・足玉・生玉などの名",
+        "claimIds": ["jjk-ts-work-marks"]
+      },
+      "inMyth": {
+        "text": "十種神宝の玉・鏡・比礼の名",
+        "claimIds": ["jjk-ts-myth"]
+      }
+    },
+    {
+      "label": "八握剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "最強の式神・魔虚羅の名となる",
+        "claimIds": ["jjk-ts-work-mahoraga", "jjk-ts-cmp-sword"]
+      },
+      "inMyth": {
+        "text": "十種のうちただ一つの剣",
+        "claimIds": ["jjk-ts-myth"]
+      }
+    },
+    {
+      "label": "鵺",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "式神の一つ",
+        "claimIds": ["jjk-ts-work"]
+      },
+      "inMyth": {
+        "text": "猿・狸・蛇・虎の姿を併せもつ怪物",
+        "claimIds": ["jjk-ts-myth-nue"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jjk-ts-work",

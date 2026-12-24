@@ -59,6 +59,56 @@
       "claimIds": ["gi-rs-myth-form", "gi-rs-work", "gi-rs-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "雷神の神名「バアル」",
+        "claimIds": ["gi-rs-work-name", "gi-rs-cmp"]
+      },
+      "inMyth": {
+        "text": "第1の霊バエル",
+        "claimIds": ["gi-rs-myth"]
+      }
+    },
+    {
+      "label": "複数の姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "双子の姉の名を継ぎ、同じ姿の人形ももつ",
+        "claimIds": ["gi-rs-work", "gi-rs-work-name", "gi-rs-cmp"]
+      },
+      "inMyth": {
+        "text": "猫・ヒキガエル・人間など様々な姿で現れる",
+        "claimIds": ["gi-rs-myth-form"]
+      }
+    },
+    {
+      "label": "治める者",
+      "verdict": "common",
+      "inWork": {
+        "text": "稲妻を治める雷神",
+        "claimIds": ["gi-rs-work"]
+      },
+      "inMyth": {
+        "text": "東方を治める王",
+        "claimIds": ["gi-rs-myth"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "雷と「永遠」",
+        "claimIds": ["gi-rs-work"]
+      },
+      "inMyth": {
+        "text": "人を透明にする",
+        "claimIds": ["gi-rs-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gi-rs-work",

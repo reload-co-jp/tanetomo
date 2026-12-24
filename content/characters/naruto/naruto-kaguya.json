@@ -66,6 +66,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "カグヤ",
+        "claimIds": ["naruto-kaguya-work-1"]
+      },
+      "inMyth": {
+        "text": "かぐや姫",
+        "claimIds": ["naruto-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "月との結末",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "息子たちに敗れ、月に封印される",
+        "claimIds": ["naruto-kaguya-work-2", "naruto-kaguya-cmp"]
+      },
+      "inMyth": {
+        "text": "天人とともに月へ帰った",
+        "claimIds": ["naruto-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "人々との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "支配者となり、「鬼」と恐れられる",
+        "claimIds": ["naruto-kaguya-work-1"]
+      },
+      "inMyth": {
+        "text": "帝が大勢の兵で守ろうとした",
+        "claimIds": ["naruto-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "兎の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "十尾と化すと巨大な兎になる",
+        "claimIds": ["naruto-kaguya-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "naruto-kaguya-work-1",

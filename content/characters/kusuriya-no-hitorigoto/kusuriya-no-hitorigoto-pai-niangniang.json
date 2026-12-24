@@ -73,6 +73,52 @@
       "claimIds": ["kh-pai-ugetsu"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "白娘々",
+        "claimIds": ["kh-pai-work", "kh-pai-cmp-name"]
+      },
+      "inMyth": {
+        "text": "白娘子",
+        "claimIds": ["kh-pai-myth-snake"]
+      }
+    },
+    {
+      "label": "白い蛇",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "白い容姿から蛇神として崇められる",
+        "claimIds": ["kh-pai-work", "kh-pai-cmp"]
+      },
+      "inMyth": {
+        "text": "正体は白蛇の精",
+        "claimIds": ["kh-pai-myth-snake"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "旅芸人を装う謎の仙女",
+        "claimIds": ["kh-pai-work"]
+      },
+      "inMyth": {
+        "text": "禅師の前で白蛇の姿に戻る",
+        "claimIds": ["kh-pai-myth-snake"]
+      }
+    },
+    {
+      "label": "惑わす力",
+      "verdict": "original",
+      "inWork": {
+        "text": "痛みを消す「薬」の言葉で人々を引きつける",
+        "claimIds": ["kh-pai-pv"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kh-pai-work",

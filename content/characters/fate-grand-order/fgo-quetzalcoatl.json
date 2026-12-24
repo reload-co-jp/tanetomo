@@ -62,6 +62,52 @@
       "claimIds": ["fgo-qc-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "羽毛ある蛇の名をもつ神",
+        "claimIds": ["fgo-qc-work"]
+      },
+      "inMyth": {
+        "text": "ケツァル鳥の羽と蛇を合わせた名",
+        "claimIds": ["fgo-qc-myth-name"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "女性の姿で現界する",
+        "claimIds": ["fgo-qc-work"]
+      },
+      "inMyth": {
+        "text": "風の神で、雨の神々のために道を掃く",
+        "claimIds": ["fgo-qc-myth-wind"]
+      }
+    },
+    {
+      "label": "ルチャ・リブレ",
+      "verdict": "original",
+      "inWork": {
+        "text": "近代メキシコの格闘技を愛する",
+        "claimIds": ["fgo-qc-work", "fgo-qc-cmp"]
+      }
+    },
+    {
+      "label": "善神としての性格",
+      "verdict": "common",
+      "inWork": {
+        "text": "陽気な善神",
+        "claimIds": ["fgo-qc-work"]
+      },
+      "inMyth": {
+        "text": "トゥーラで古くから神として崇められた",
+        "claimIds": ["fgo-qc-myth-wind"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-qc-work",

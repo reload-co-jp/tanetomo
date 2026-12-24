@@ -39,6 +39,44 @@
       "claimIds": ["mlbbc-ar-myth-birth", "mlbbc-ar-work", "mlbbc-ar-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ユーサーの子",
+      "verdict": "common",
+      "inWork": {
+        "text": "キャメロットの王子で、のちに王となる",
+        "claimIds": ["mlbbc-ar-work"]
+      },
+      "inMyth": {
+        "text": "ユーサー王の子として生まれた",
+        "claimIds": ["mlbbc-ar-myth-birth"]
+      }
+    },
+    {
+      "label": "育ち",
+      "verdict": "different",
+      "inWork": {
+        "text": "父のもとで王子として育つ",
+        "claimIds": ["mlbbc-ar-work", "mlbbc-ar-cmp-1"]
+      },
+      "inMyth": {
+        "text": "騎士エクターに預けられて育つ",
+        "claimIds": ["mlbbc-ar-myth-birth"]
+      }
+    },
+    {
+      "label": "マーリンとの関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "命を救われ、従者とする",
+        "claimIds": ["mlbbc-ar-work"]
+      },
+      "inMyth": {
+        "text": "生まれるとすぐマーリンの手で運ばれる",
+        "claimIds": ["mlbbc-ar-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mlbbc-ar-work",

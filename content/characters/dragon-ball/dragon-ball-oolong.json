@@ -57,6 +57,44 @@
       "claimIds": ["db-oolong-cmp", "db-oolong-myth-gao"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "豚の姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "擬人化されたブタ。猪八戒をもとにしている",
+        "claimIds": ["db-oolong-work"]
+      },
+      "inMyth": {
+        "text": "誤って豚の胎に宿った",
+        "claimIds": ["db-oolong-myth-origin"]
+      }
+    },
+    {
+      "label": "村の娘をめぐる騒動",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "変身して村の娘たちをさらう",
+        "claimIds": ["db-oolong-work", "db-oolong-cmp"]
+      },
+      "inMyth": {
+        "text": "人の姿で高太公の娘を妻にしていた",
+        "claimIds": ["db-oolong-myth-gao"]
+      }
+    },
+    {
+      "label": "主人公との縁",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "騒動をきっかけに仲間になる",
+        "claimIds": ["db-oolong-work", "db-oolong-cmp"]
+      },
+      "inMyth": {
+        "text": "悟空と戦ったあと三蔵の弟子となった",
+        "claimIds": ["db-oolong-myth-gao"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "db-oolong-work",

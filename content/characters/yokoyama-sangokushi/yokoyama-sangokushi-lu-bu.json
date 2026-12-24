@@ -72,6 +72,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "虎牢関の戦い",
+      "verdict": "common",
+      "inWork": {
+        "text": "玄徳・張飛・関羽と互角に戦う",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-2"]
+      },
+      "inMyth": {
+        "text": "三人に囲まれても倒されない",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "label": "養父への裏切り",
+      "verdict": "common",
+      "inWork": {
+        "text": "李粛にそそのかされ、丁原から寝返る",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "李粛から名馬と金銀を贈られ、丁原を殺す",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-myth-hare"]
+      }
+    },
+    {
+      "label": "赤兎馬",
+      "verdict": "common",
+      "inWork": {
+        "text": "赤兎馬にまたがる",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-1"]
+      },
+      "inMyth": {
+        "text": "「人中呂布、馬中赤兎」と称えられる",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-myth-tiger"]
+      }
+    },
+    {
+      "label": "許褚と典韋",
+      "verdict": "original",
+      "inWork": {
+        "text": "二人をまとめて子供扱いする",
+        "claimIds": ["yokoyama-sangokushi-lu-bu-work-2"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yokoyama-sangokushi-lu-bu-work-1",

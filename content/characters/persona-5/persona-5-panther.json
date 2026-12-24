@@ -41,6 +41,44 @@
       "claimIds": ["p5-ann-myth", "p5-ann-work", "p5-ann-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カルメン",
+      "verdict": "common",
+      "inWork": {
+        "text": "最初のペルソナ",
+        "claimIds": ["p5-ann-work"]
+      },
+      "inMyth": {
+        "text": "自由に生きるカルメン",
+        "claimIds": ["p5-ann-myth"]
+      }
+    },
+    {
+      "label": "支配への反抗",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "親友を追いつめた理不尽への怒りから覚醒する",
+        "claimIds": ["p5-ann-work", "p5-ann-cmp"]
+      },
+      "inMyth": {
+        "text": "よりを戻すよう迫られても拒む",
+        "claimIds": ["p5-ann-myth"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "怪盗として戦い続ける",
+        "claimIds": ["p5-ann-work"]
+      },
+      "inMyth": {
+        "text": "ドン・ホセに刺し殺される",
+        "claimIds": ["p5-ann-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p5-ann-work",

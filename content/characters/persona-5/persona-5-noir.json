@@ -41,6 +41,44 @@
       "claimIds": ["p5-haru-work", "p5-haru-myth", "p5-haru-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ミレディ",
+      "verdict": "common",
+      "inWork": {
+        "text": "最初のペルソナ",
+        "claimIds": ["p5-haru-work"]
+      },
+      "inMyth": {
+        "text": "『三銃士』の悪女ミレディ",
+        "claimIds": ["p5-haru-myth"]
+      }
+    },
+    {
+      "label": "銃士とのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "銃士のような服に羽根つき帽子",
+        "claimIds": ["p5-haru-work", "p5-haru-cmp"]
+      },
+      "inMyth": {
+        "text": "銃士たちに裁かれる敵",
+        "claimIds": ["p5-haru-myth"]
+      }
+    },
+    {
+      "label": "人物像",
+      "verdict": "different",
+      "inWork": {
+        "text": "悪人を改心させる怪盗となる社長令嬢",
+        "claimIds": ["p5-haru-work"]
+      },
+      "inMyth": {
+        "text": "ダルタニャンの恋人を毒殺する",
+        "claimIds": ["p5-haru-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p5-haru-work",

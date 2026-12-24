@@ -58,6 +58,40 @@
       "claimIds": ["fgo-qsh-myth-xiangyu", "fgo-qsh-work", "fgo-qsh-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "皇帝",
+      "verdict": "common",
+      "inWork": {
+        "text": "中国異聞帯を治める王",
+        "claimIds": ["fgo-qsh-work"]
+      },
+      "inMyth": {
+        "text": "「皇帝」の号を定めた最初の皇帝",
+        "claimIds": ["fgo-qsh-myth-title"]
+      }
+    },
+    {
+      "label": "項羽との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "配下とし、芥ヒナコに下賜する",
+        "claimIds": ["fgo-qsh-work", "fgo-qsh-cmp"]
+      },
+      "inMyth": {
+        "text": "巡行を見た項羽が「取って代われる」と言った",
+        "claimIds": ["fgo-qsh-myth-xiangyu"]
+      }
+    },
+    {
+      "label": "異聞帯",
+      "verdict": "original",
+      "inWork": {
+        "text": "「人智統合真国 シン」を治め続けている",
+        "claimIds": ["fgo-qsh-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-qsh-work",

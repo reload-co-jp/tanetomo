@@ -43,6 +43,44 @@
       "claimIds": ["aib-usagi-myth", "aib-usagi-work", "aib-usagi-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "宇佐木柚葉。登場人物の命名は原作にちなむ",
+        "claimIds": ["aib-names-usagi", "aib-usagi-work"]
+      },
+      "inMyth": {
+        "text": "白ウサギ",
+        "claimIds": ["aib-usagi-myth"]
+      }
+    },
+    {
+      "label": "アリスとの出会い",
+      "verdict": "different",
+      "inWork": {
+        "text": "「おにごっこ」の会場で出会い、共に生きる決意をする",
+        "claimIds": ["aib-usagi-work"]
+      },
+      "inMyth": {
+        "text": "懐中時計を見て急ぐ姿を、アリスが追いかける",
+        "claimIds": ["aib-usagi-myth"]
+      }
+    },
+    {
+      "label": "役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "主人公と生を分かち合うヒロイン",
+        "claimIds": ["aib-usagi-work", "aib-usagi-cmp"]
+      },
+      "inMyth": {
+        "text": "アリスを不思議の国へ導くきっかけ",
+        "claimIds": ["aib-usagi-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aib-names-usagi",

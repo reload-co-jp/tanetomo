@@ -82,6 +82,56 @@
       "claimIds": ["yb-yaiba-myth-sword", "yb-yaiba-work", "yb-yaiba-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "オロチと剣",
+      "verdict": "common",
+      "inWork": {
+        "text": "スサノオがオロチ封印に使った覇王剣",
+        "claimIds": ["yb-yaiba-haoken"]
+      },
+      "inMyth": {
+        "text": "オロチの尾から現れた大刀",
+        "claimIds": ["yb-yaiba-myth-sword"]
+      }
+    },
+    {
+      "label": "剣の渡り方",
+      "verdict": "different",
+      "inWork": {
+        "text": "天照大神から授かる",
+        "claimIds": ["yb-yaiba-haoken"]
+      },
+      "inMyth": {
+        "text": "天照大御神に献上する",
+        "claimIds": ["yb-yaiba-myth-sword"]
+      }
+    },
+    {
+      "label": "雷神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "雷神の力が宿る剣をもつ",
+        "claimIds": ["yb-yaiba-work", "yb-yaiba-raijin-work"]
+      },
+      "inMyth": {
+        "text": "鬼の姿で太鼓を打ち鳴らす",
+        "claimIds": ["yb-yaiba-raijin"]
+      }
+    },
+    {
+      "label": "風神との対",
+      "verdict": "common",
+      "inWork": {
+        "text": "雷神剣と風神剣はもとは一つの剣",
+        "claimIds": ["yb-yaiba-haoken"]
+      },
+      "inMyth": {
+        "text": "風神と雷神は対で描かれることが多い",
+        "claimIds": ["yb-yaiba-raijin"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-yaiba-work",

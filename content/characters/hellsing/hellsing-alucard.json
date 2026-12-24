@@ -70,6 +70,44 @@
       "claimIds": ["hs-alucard-cmp", "hs-alucard-myth-vh"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドラキュラ伯爵で、名は Dracula の逆綴り",
+        "claimIds": ["hs-alucard-work"]
+      },
+      "inMyth": {
+        "text": "トランシルヴァニアの吸血鬼ドラキュラ伯爵",
+        "claimIds": ["hs-alucard-myth-mirror"]
+      }
+    },
+    {
+      "label": "ヘルシングとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "ヘルシング家に忠誠を誓って仕える",
+        "claimIds": ["hs-alucard-work", "hs-alucard-cmp"]
+      },
+      "inMyth": {
+        "text": "ヴァン・ヘルシングに追われる",
+        "claimIds": ["hs-alucard-myth-vh"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "滅びずに機関の戦力となる",
+        "claimIds": ["hs-alucard-work"]
+      },
+      "inMyth": {
+        "text": "ハーカーとモリスの刃に滅ぼされる",
+        "claimIds": ["hs-alucard-myth-vh"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hs-alucard-work",

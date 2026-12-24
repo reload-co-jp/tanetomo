@@ -63,6 +63,52 @@
       "claimIds": ["ifr-ty-myth-defeat", "ifr-ty-work", "ifr-ty-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "神々を脅かす力",
+      "verdict": "common",
+      "inWork": {
+        "text": "神々を襲い、本質を引き裂いて力を奪う",
+        "claimIds": ["ifr-ty-work"]
+      },
+      "inMyth": {
+        "text": "死すべき者と不死の者の王になりかねなかった",
+        "claimIds": ["ifr-ty-myth-birth"]
+      }
+    },
+    {
+      "label": "倒す者",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間のフェニックス",
+        "claimIds": ["ifr-ty-work-heroes", "ifr-ty-cmp-1"]
+      },
+      "inMyth": {
+        "text": "ゼウス自身",
+        "claimIds": ["ifr-ty-myth-defeat"]
+      }
+    },
+    {
+      "label": "封じられた場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "山の下に封じられ、脱出する",
+        "claimIds": ["ifr-ty-work"]
+      },
+      "inMyth": {
+        "text": "タルタロスへ投げこまれた",
+        "claimIds": ["ifr-ty-myth-defeat"]
+      }
+    },
+    {
+      "label": "英雄の堕落",
+      "verdict": "original",
+      "inWork": {
+        "text": "アキレウスら英雄の魂を堕落させる",
+        "claimIds": ["ifr-ty-work-heroes"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ifr-ty-work",

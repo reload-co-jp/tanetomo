@@ -39,6 +39,44 @@
       "claimIds": ["lxg-nm-myth-nautilus", "lxg-nm-work", "lxg-nm-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ノーチラス号",
+      "verdict": "common",
+      "inWork": {
+        "text": "潜水艦ノーチラス号の船長",
+        "claimIds": ["lxg-nm-work"]
+      },
+      "inMyth": {
+        "text": "潜水艦ノーチラス号の船長",
+        "claimIds": ["lxg-nm-myth-nautilus"]
+      }
+    },
+    {
+      "label": "人との関わり",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間に船を家として差し出す",
+        "claimIds": ["lxg-nm-work", "lxg-nm-cmp-1"]
+      },
+      "inMyth": {
+        "text": "陸の人間社会と縁を切っている",
+        "claimIds": ["lxg-nm-myth-nautilus"]
+      }
+    },
+    {
+      "label": "乗客の扱い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "同盟を乗せてともに戦う",
+        "claimIds": ["lxg-nm-work"]
+      },
+      "inMyth": {
+        "text": "二度と陸に戻らないことを条件に自由を与える",
+        "claimIds": ["lxg-nm-myth-nautilus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lxg-nm-work",

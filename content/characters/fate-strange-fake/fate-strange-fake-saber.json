@@ -67,6 +67,48 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "獅子心王",
+      "verdict": "common",
+      "inWork": {
+        "text": "イングランド王で「獅子心王」の異名をもつ",
+        "claimIds": ["fsf-saber-work"]
+      },
+      "inMyth": {
+        "text": "1189〜1199年に在位し、Coeur de Lionと呼ばれた",
+        "claimIds": ["fsf-saber-hist"]
+      }
+    },
+    {
+      "label": "アーサー王の剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "手にした武具を何でもエクスカリバーとして使う",
+        "claimIds": ["fsf-saber-work-np"]
+      },
+      "inMyth": {
+        "text": "アーサーの剣カリブルヌスをシチリア王に贈った",
+        "claimIds": ["fsf-saber-hist-caliburn"]
+      }
+    },
+    {
+      "label": "名づけの逸話",
+      "verdict": "original",
+      "inWork": {
+        "text": "食器や棒切れにもエクスカリバーと名づけたとされる",
+        "claimIds": ["fsf-saber-work-np", "fsf-saber-cmp"]
+      }
+    },
+    {
+      "label": "「彷徨える王」",
+      "verdict": "original",
+      "inWork": {
+        "text": "神話と歴史の境目をさまよった最後の王とされる",
+        "claimIds": ["fsf-saber-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsf-saber-work",

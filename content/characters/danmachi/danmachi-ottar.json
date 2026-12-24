@@ -57,6 +57,40 @@
       "claimIds": ["dm-ottar-cmp", "dm-ottar-myth-altar"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "フレイヤへの忠誠",
+      "verdict": "common",
+      "inWork": {
+        "text": "フレイヤの右腕として仕える団長",
+        "claimIds": ["dm-ottar-work"]
+      },
+      "inMyth": {
+        "text": "石を積んで祭壇を築き、女神を信じ続けた",
+        "claimIds": ["dm-ottar-myth-altar"]
+      }
+    },
+    {
+      "label": "女神との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "主神と眷族",
+        "claimIds": ["dm-ottar-work", "dm-ottar-cmp"]
+      },
+      "inMyth": {
+        "text": "加護を授ける女神と信奉者。女神は家系争いを助けた",
+        "claimIds": ["dm-ottar-myth-lineage"]
+      }
+    },
+    {
+      "label": "最強の冒険者",
+      "verdict": "original",
+      "inWork": {
+        "text": "レベル7で、オラリオ最高位",
+        "claimIds": ["dm-ottar-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dm-ottar-work",

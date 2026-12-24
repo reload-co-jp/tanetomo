@@ -68,6 +68,52 @@
       "claimIds": ["p5-joker-work", "p5-joker-myth-raoul", "p5-joker-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正体を隠す怪盗",
+      "verdict": "common",
+      "inWork": {
+        "text": "コードネームで活動する怪盗団のリーダー",
+        "claimIds": ["p5-joker-work"]
+      },
+      "inMyth": {
+        "text": "偽名で客船に乗り込む",
+        "claimIds": ["p5-joker-myth-arrest"]
+      }
+    },
+    {
+      "label": "ラウール",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ペルソナの最後の姿",
+        "claimIds": ["p5-joker-work", "p5-joker-cmp"]
+      },
+      "inMyth": {
+        "text": "若き日に名乗った名",
+        "claimIds": ["p5-joker-myth-raoul"]
+      }
+    },
+    {
+      "label": "盗みの目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "悪人を改心させる",
+        "claimIds": ["p5-joker-work", "p5-joker-cmp"]
+      },
+      "inMyth": {
+        "text": "正体を探られながら旅し、逮捕される",
+        "claimIds": ["p5-joker-myth-arrest"]
+      }
+    },
+    {
+      "label": "パレス",
+      "verdict": "original",
+      "inWork": {
+        "text": "人の欲望が生んだ異世界に潜入する",
+        "claimIds": ["p5-joker-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p5-joker-work",

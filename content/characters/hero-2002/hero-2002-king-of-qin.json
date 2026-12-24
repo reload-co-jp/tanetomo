@@ -66,6 +66,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "刺客に狙われる王",
+      "verdict": "common",
+      "inWork": {
+        "text": "数々の暗殺の企てを生き延びてきた",
+        "claimIds": ["hero-qn-work"]
+      },
+      "inMyth": {
+        "text": "荊軻に匕首で襲われた",
+        "claimIds": ["hero-qn-myth-jingke"]
+      }
+    },
+    {
+      "label": "近づく口実",
+      "verdict": "common",
+      "inWork": {
+        "text": "刺客の武器を示し、十歩まで近づく",
+        "claimIds": ["hero-qn-work", "hero-qn-cmp-1"]
+      },
+      "inMyth": {
+        "text": "首と地図を献じると称して謁見する",
+        "claimIds": ["hero-qn-myth-jingke"]
+      }
+    },
+    {
+      "label": "暗殺をやめる理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "「天下」の平和のため思いとどまるよう促される",
+        "claimIds": ["hero-qn-work-tianxia"]
+      },
+      "inMyth": {
+        "text": "袖を断ち切っただけで失敗し、斬られた",
+        "claimIds": ["hero-qn-myth-jingke"]
+      }
+    },
+    {
+      "label": "天下統一",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "天下を一つにできる唯一の王とされる",
+        "claimIds": ["hero-qn-work-tianxia"]
+      },
+      "inMyth": {
+        "text": "天下を統一し、「皇帝」の号を定めた",
+        "claimIds": ["hero-qn-myth-title"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hero-qn-work",

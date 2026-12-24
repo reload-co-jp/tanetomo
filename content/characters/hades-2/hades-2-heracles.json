@@ -39,6 +39,32 @@
       "claimIds": ["h2-heracles-cmp", "h2-heracles-myth-lion"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "怪物退治",
+      "verdict": "common",
+      "inWork": {
+        "text": "メリノエとともに怪物と戦う",
+        "claimIds": ["h2-heracles-work", "h2-heracles-cmp"]
+      },
+      "inMyth": {
+        "text": "不死身のネメアの獅子を倒した",
+        "claimIds": ["h2-heracles-myth-lion"]
+      }
+    },
+    {
+      "label": "戦う場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "地上のエピュラなどに現れる",
+        "claimIds": ["h2-heracles-work"]
+      },
+      "inMyth": {
+        "text": "課された難業として獅子の洞穴に乗り込む",
+        "claimIds": ["h2-heracles-myth-lion"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-heracles-work",

@@ -60,6 +60,56 @@
       "claimIds": ["ss-seiya-myth-bridle", "ss-seiya-cmp-athena"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ペガサス",
+      "verdict": "common",
+      "inWork": {
+        "text": "天馬星座の聖衣をまとう",
+        "claimIds": ["ss-seiya-work-pegasus"]
+      },
+      "inMyth": {
+        "text": "メデューサの首から生まれた天馬",
+        "claimIds": ["ss-seiya-myth-birth"]
+      }
+    },
+    {
+      "label": "乗り手と戦士",
+      "verdict": "different",
+      "inWork": {
+        "text": "自ら戦う戦士",
+        "claimIds": ["ss-seiya-work", "ss-seiya-cmp-horse"]
+      },
+      "inMyth": {
+        "text": "英雄ベレロポンを乗せる馬",
+        "claimIds": ["ss-seiya-myth-bellerophon"]
+      }
+    },
+    {
+      "label": "アテナとのつながり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "アテナを守る聖闘士",
+        "claimIds": ["ss-seiya-work", "ss-seiya-cmp-athena"]
+      },
+      "inMyth": {
+        "text": "アテナの手綱で捕らえられる",
+        "claimIds": ["ss-seiya-myth-bridle"]
+      }
+    },
+    {
+      "label": "仕える相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "女神アテナ",
+        "claimIds": ["ss-seiya-work"]
+      },
+      "inMyth": {
+        "text": "ゼウスに雷鳴と稲妻を運ぶ",
+        "claimIds": ["ss-seiya-myth-zeus"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ss-seiya-work",

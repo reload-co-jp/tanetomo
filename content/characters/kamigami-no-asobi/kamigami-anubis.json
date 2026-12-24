@@ -59,6 +59,40 @@
       "claimIds": ["kami-anubis-cmp", "kami-anubis-myth-scale"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "アヌビスとマアト",
+      "verdict": "common",
+      "inWork": {
+        "text": "一人の神が二つの名をもつ",
+        "claimIds": ["kami-anubis-work", "kami-anubis-cmp"]
+      },
+      "inMyth": {
+        "text": "アヌビスは、マアトの羽根を量る天秤に立ち会う",
+        "claimIds": ["kami-anubis-myth-scale"]
+      }
+    },
+    {
+      "label": "別々の神",
+      "verdict": "different",
+      "inWork": {
+        "text": "「アヌビス・マアト」という一人の神",
+        "claimIds": ["kami-anubis-work"]
+      },
+      "inMyth": {
+        "text": "アヌビスとマアトは別の神",
+        "claimIds": ["kami-anubis-myth-scale"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "人見知りで独特の言葉を話す",
+        "claimIds": ["kami-anubis-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-anubis-work",

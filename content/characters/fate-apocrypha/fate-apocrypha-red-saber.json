@@ -57,6 +57,44 @@
       "claimIds": ["fa-mordred-cmp", "fa-mordred-myth-camlann"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "性別と扱い",
+      "verdict": "different",
+      "inWork": {
+        "text": "女性扱いを嫌う騎士",
+        "claimIds": ["fa-mordred-work"]
+      },
+      "inMyth": {
+        "text": "アーサーの子として生まれた",
+        "claimIds": ["fa-mordred-myth-birth"]
+      }
+    },
+    {
+      "label": "アーサーへの叛逆",
+      "verdict": "common",
+      "inWork": {
+        "text": "宝具の名が「我が麗しき父への叛逆」",
+        "claimIds": ["fa-mordred-work"]
+      },
+      "inMyth": {
+        "text": "最後の戦いで致命傷を与え合った",
+        "claimIds": ["fa-mordred-myth-camlann"]
+      }
+    },
+    {
+      "label": "叛逆の動機",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父に認められたいという願い",
+        "claimIds": ["fa-mordred-work", "fa-mordred-cmp"]
+      },
+      "inMyth": {
+        "text": "アーサーがそれと知らずに異父姉とのあいだにもうけた子",
+        "claimIds": ["fa-mordred-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fa-mordred-work",

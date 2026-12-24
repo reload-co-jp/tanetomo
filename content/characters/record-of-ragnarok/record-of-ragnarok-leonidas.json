@@ -95,6 +95,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三百人の兵",
+      "verdict": "common",
+      "inWork": {
+        "text": "300人とともに戦死する",
+        "claimIds": ["ror-le-work-past"]
+      },
+      "inMyth": {
+        "text": "息子のいる市民300人を率いた",
+        "claimIds": ["ror-le-myth-300"]
+      }
+    },
+    {
+      "label": "出陣の経緯",
+      "verdict": "different",
+      "inWork": {
+        "text": "祭りの禁を破り、単身で出陣する",
+        "claimIds": ["ror-le-work-past", "ror-le-cmp-revolt"]
+      },
+      "inMyth": {
+        "text": "祭りの後に全軍が続く先遣隊として送り出された",
+        "claimIds": ["ror-le-myth-carneia"]
+      }
+    },
+    {
+      "label": "アポロンの神託",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神託を憎み、像を壊す",
+        "claimIds": ["ror-le-work-past", "ror-le-cmp-oracle"]
+      },
+      "inMyth": {
+        "text": "「王の一人が死ぬ」と告げられ、踏みとどまった",
+        "claimIds": ["ror-le-myth-oracle"]
+      }
+    },
+    {
+      "label": "アポロンとの戦い",
+      "verdict": "original",
+      "inWork": {
+        "text": "神アポロンと直接戦い、敗れる",
+        "claimIds": ["ror-le-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-le-work",

@@ -43,6 +43,40 @@
       "claimIds": ["aib-boshiya-myth", "aib-boshiya-work", "aib-boshiya-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "「帽子屋」の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父の店を継ぎ、商店街の人に「帽子屋（ボーシヤ）」と呼ばれた",
+        "claimIds": ["aib-boshiya-work"]
+      },
+      "inMyth": {
+        "text": "狂ったお茶会を開く帽子屋",
+        "claimIds": ["aib-boshiya-myth"]
+      }
+    },
+    {
+      "label": "終わらない日々",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "いつまで続くか分からない国で「ビーチ」を創設する",
+        "claimIds": ["aib-boshiya-work", "aib-boshiya-cmp"]
+      },
+      "inMyth": {
+        "text": "時間とけんかして6時のまま、お茶の時間が続いている",
+        "claimIds": ["aib-boshiya-myth"]
+      }
+    },
+    {
+      "label": "独裁者への変化",
+      "verdict": "original",
+      "inWork": {
+        "text": "偽りの希望で滞在者を率い、やがて独裁者と化す",
+        "claimIds": ["aib-boshiya-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "aib-names-boshiya",

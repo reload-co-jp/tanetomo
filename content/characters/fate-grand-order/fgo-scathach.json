@@ -57,6 +57,40 @@
       "claimIds": ["fgo-sca-cmp", "fgo-sca-myth-teacher"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "クー・フーリンの師",
+      "verdict": "common",
+      "inWork": {
+        "text": "影の国の女王で、槍の師",
+        "claimIds": ["fgo-sca-work"]
+      },
+      "inMyth": {
+        "text": "クー・フーリンらに戦いの技を教えた",
+        "claimIds": ["fgo-sca-myth-teacher"]
+      }
+    },
+    {
+      "label": "ゲイ・ボルグ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "師自身が2本を使う",
+        "claimIds": ["fgo-sca-work"]
+      },
+      "inMyth": {
+        "text": "クー・フーリンだけがもつ技とされた",
+        "claimIds": ["fgo-sca-myth-gaebolg"]
+      }
+    },
+    {
+      "label": "死ねない女王",
+      "verdict": "original",
+      "inWork": {
+        "text": "長く生きすぎて死ねず、死を望む",
+        "claimIds": ["fgo-sca-work", "fgo-sca-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-sca-work",

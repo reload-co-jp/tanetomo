@@ -63,6 +63,56 @@
       "claimIds": ["gs-108-myth-stone", "gs-108-work", "gs-108-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "108という数",
+      "verdict": "common",
+      "inWork": {
+        "text": "仲間になる108人のキャラクター",
+        "claimIds": ["gs-108-work"]
+      },
+      "inMyth": {
+        "text": "天罡星三十六と地煞星七十二、合わせて百八",
+        "claimIds": ["gs-108-myth-demons"]
+      }
+    },
+    {
+      "label": "名前の刻まれた石",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "石版に仲間の名が記される",
+        "claimIds": ["gs-108-work"]
+      },
+      "inMyth": {
+        "text": "天から落ちた石碣に名とあだ名が刻まれていた",
+        "claimIds": ["gs-108-myth-stone"]
+      }
+    },
+    {
+      "label": "石が現れる時期",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間が加わるたびに名が増える",
+        "claimIds": ["gs-108-work", "gs-108-cmp-1"]
+      },
+      "inMyth": {
+        "text": "百八人がそろったあとに現れる",
+        "claimIds": ["gs-108-myth-stone", "gs-108-cmp-1"]
+      }
+    },
+    {
+      "label": "物語",
+      "verdict": "different",
+      "inWork": {
+        "text": "登場人物や話の流れは独自で、人数は最高108人",
+        "claimIds": ["gs-108-work-scale"]
+      },
+      "inMyth": {
+        "text": "封じられた魔王が飛び散ることから始まる",
+        "claimIds": ["gs-108-myth-demons"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "gs-108-work",

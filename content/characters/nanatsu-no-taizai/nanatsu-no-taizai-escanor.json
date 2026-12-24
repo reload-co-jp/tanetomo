@@ -44,6 +44,44 @@
       "claimIds": ["nnt-es-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "正午に強まる力",
+      "verdict": "common",
+      "inWork": {
+        "text": "日の出から力が高まり、正午に最強となる",
+        "claimIds": ["nnt-es-work", "nnt-es-cmp"]
+      },
+      "inMyth": {
+        "text": "正午まで強さを増し、過ぎると衰えた",
+        "claimIds": ["nnt-es-myth-4"]
+      }
+    },
+    {
+      "label": "強さの幅",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "正午の1分間だけ「天上天下唯我独尊」になる",
+        "claimIds": ["nnt-es-work"]
+      },
+      "inMyth": {
+        "text": "朝から正午までの3時間に3倍に増す",
+        "claimIds": ["nnt-es-myth-20"]
+      }
+    },
+    {
+      "label": "力の落ちた姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "夜は気弱になる",
+        "claimIds": ["nnt-es-work"]
+      },
+      "inMyth": {
+        "text": "正午を過ぎると、ふつうの力に戻る",
+        "claimIds": ["nnt-es-myth-20"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nnt-es-work",

@@ -72,6 +72,52 @@
       "claimIds": ["h2-he-myth-honor", "h2-he-work", "h2-he-cmp-witch"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "若者の養い手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "赤子のメリノエを育て、修行をつける",
+        "claimIds": ["h2-he-work", "h2-he-cmp-nurse"]
+      },
+      "inMyth": {
+        "text": "ゼウスにより若者たちの養い手とされた",
+        "claimIds": ["h2-he-myth-nurse"]
+      }
+    },
+    {
+      "label": "魔術との結びつき",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔術の師として教える",
+        "claimIds": ["h2-he-work"]
+      },
+      "inMyth": {
+        "text": "『神統記』では魔術は語られない",
+        "claimIds": ["h2-he-myth-honor", "h2-he-cmp-witch"]
+      }
+    },
+    {
+      "label": "領域",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "冥界の十字路に身を寄せる",
+        "claimIds": ["h2-he-work"]
+      },
+      "inMyth": {
+        "text": "大地と海に分け前をもち、天でも栄誉を受けた",
+        "claimIds": ["h2-he-myth-honor"]
+      }
+    },
+    {
+      "label": "立ちはだかる師",
+      "verdict": "original",
+      "inWork": {
+        "text": "エレボスの最後のボスとして戦う",
+        "claimIds": ["h2-he-work-boss"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "h2-he-work",

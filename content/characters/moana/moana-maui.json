@@ -112,6 +112,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "島を釣り上げる",
+      "verdict": "common",
+      "inWork": {
+        "text": "人間のために島を引き揚げた",
+        "claimIds": ["mo-maui-work-deeds", "mo-maui-cmp-deeds"]
+      },
+      "inMyth": {
+        "text": "釣り針で海の底から大地を釣り上げた",
+        "claimIds": ["mo-maui-myth-fish"]
+      }
+    },
+    {
+      "label": "太陽と火",
+      "verdict": "common",
+      "inWork": {
+        "text": "昼を伸ばし、火を与えたと語る",
+        "claimIds": ["mo-maui-work-deeds"]
+      },
+      "inMyth": {
+        "text": "太陽を罠で捕らえ、火の女神から火を得た",
+        "claimIds": ["mo-maui-myth-sun", "mo-maui-myth-fire"]
+      }
+    },
+    {
+      "label": "変身",
+      "verdict": "common",
+      "inWork": {
+        "text": "釣り針で鷹などに姿を変える",
+        "claimIds": ["mo-maui-work-hawk"]
+      },
+      "inMyth": {
+        "text": "あらゆる鳥に変わり、鷲となって逃げた",
+        "claimIds": ["mo-maui-myth-birds"]
+      }
+    },
+    {
+      "label": "釣り針の由来",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "神に与えられた",
+        "claimIds": ["mo-maui-work"]
+      },
+      "inMyth": {
+        "text": "祖先の顎の骨を先につけた",
+        "claimIds": ["mo-maui-myth-hook"]
+      }
+    },
+    {
+      "label": "人間のための挑戦",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人間のため、テ・フィティの心を盗む",
+        "claimIds": ["mo-maui-work-heart", "mo-maui-cmp-death"]
+      },
+      "inMyth": {
+        "text": "人が死なずにすむよう、死の女神に挑んで殺された",
+        "claimIds": ["mo-maui-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "mo-maui-work",

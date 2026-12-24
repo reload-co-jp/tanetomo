@@ -71,6 +71,52 @@
       "claimIds": ["sy-goku-cmp", "sy-goku-myth-band"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "自然から生まれた",
+      "verdict": "common",
+      "inWork": {
+        "text": "大地の気から生まれた",
+        "claimIds": ["sy-goku-work"]
+      },
+      "inMyth": {
+        "text": "仙石の卵から生まれた石猿",
+        "claimIds": ["sy-goku-myth-stone"]
+      }
+    },
+    {
+      "label": "五百年の幽閉",
+      "verdict": "common",
+      "inWork": {
+        "text": "五百年のあいだ岩牢に閉じこめられる",
+        "claimIds": ["sy-goku-work"]
+      },
+      "inMyth": {
+        "text": "五行山の下に五百年押さえこまれた",
+        "claimIds": ["sy-goku-myth-mountain"]
+      }
+    },
+    {
+      "label": "頭の輪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "妖力を抑える金鈷",
+        "claimIds": ["sy-goku-work", "sy-goku-cmp"]
+      },
+      "inMyth": {
+        "text": "呪文で悟空を従わせる緊箍児",
+        "claimIds": ["sy-goku-myth-band"]
+      }
+    },
+    {
+      "label": "金色の瞳",
+      "verdict": "original",
+      "inWork": {
+        "text": "異端のしるしとして描かれる",
+        "claimIds": ["sy-goku-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sy-goku-work",

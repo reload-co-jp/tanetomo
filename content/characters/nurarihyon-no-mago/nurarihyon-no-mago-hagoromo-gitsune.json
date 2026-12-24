@@ -56,6 +56,55 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "九尾の狐",
+      "verdict": "common",
+      "inWork": {
+        "text": "九尾の狐の大妖怪",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-work-1"]
+      },
+      "inMyth": {
+        "text": "九本の尾をもつ獣",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-myth-fox"]
+      }
+    },
+    {
+      "label": "尾の数",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "転生のたびに一本ずつ増える",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-work-1"]
+      },
+      "inMyth": {
+        "text": "はじめから九本の尾をもつ",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-myth-fox"]
+      }
+    },
+    {
+      "label": "人への害",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幼い人間に取り憑いて依代とする",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-work-1"]
+      },
+      "inMyth": {
+        "text": "赤子の声で鳴き、人を食う",
+        "claimIds": ["nurarihyon-no-mago-hagoromo-gitsune-myth-fox"]
+      }
+    },
+    {
+      "label": "母としての悲願",
+      "verdict": "original",
+      "inWork": {
+        "text": "安倍晴明を産むことを願う",
+        "claimIds": [
+          "nurarihyon-no-mago-hagoromo-gitsune-work-2",
+          "nurarihyon-no-mago-hagoromo-gitsune-cmp"
+        ]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nurarihyon-no-mago-hagoromo-gitsune-work-1",

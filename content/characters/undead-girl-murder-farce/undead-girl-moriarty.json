@@ -47,6 +47,32 @@
       "claimIds": ["ugmf-moriarty-cmp", "ugmf-moriarty-myth"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "犯罪組織の首領",
+      "verdict": "common",
+      "inWork": {
+        "text": "犯罪組織《夜宴》のボス",
+        "claimIds": ["ugmf-moriarty-work"]
+      },
+      "inMyth": {
+        "text": "ロンドンの悪事の大半を陰で操る",
+        "claimIds": ["ugmf-moriarty-myth"]
+      }
+    },
+    {
+      "label": "組織の姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "怪物の組織",
+        "claimIds": ["ugmf-moriarty-work", "ugmf-moriarty-cmp"]
+      },
+      "inMyth": {
+        "text": "「犯罪界のナポレオン」が操る犯罪",
+        "claimIds": ["ugmf-moriarty-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ugmf-moriarty-work",

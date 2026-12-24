@@ -71,6 +71,56 @@
       "claimIds": ["sw-qn-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "魔法の鏡",
+      "verdict": "common",
+      "inWork": {
+        "text": "鏡が白雪姫を最も美しいと告げる",
+        "claimIds": ["sw-qn-work"]
+      },
+      "inMyth": {
+        "text": "白雪姫が7歳になると、鏡の答えが変わる",
+        "claimIds": ["sw-qn-myth-mirror"]
+      }
+    },
+    {
+      "label": "偽の心臓",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "豚の心臓だと知って激怒する",
+        "claimIds": ["sw-qn-work-end"]
+      },
+      "inMyth": {
+        "text": "イノシシの子の心臓を、本物と思って食べた",
+        "claimIds": ["sw-qn-myth-heart"]
+      }
+    },
+    {
+      "label": "白雪姫への襲撃",
+      "verdict": "different",
+      "inWork": {
+        "text": "老婆に化け、毒りんごで一度だけ襲う",
+        "claimIds": ["sw-qn-work-end", "sw-qn-cmp-1"]
+      },
+      "inMyth": {
+        "text": "自ら3度にわたって襲う",
+        "claimIds": ["sw-qn-myth-mirror", "sw-qn-cmp-1"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "崖で雷が落ち、転落する",
+        "claimIds": ["sw-qn-work-end", "sw-qn-cmp-1"]
+      },
+      "inMyth": {
+        "text": "婚礼の場で焼けた鉄の靴をはかされ、死ぬまで踊らされた",
+        "claimIds": ["sw-qn-myth-shoes"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "sw-qn-work",

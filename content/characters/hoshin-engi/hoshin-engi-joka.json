@@ -69,6 +69,44 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "妲己への命令",
+      "verdict": "common",
+      "inWork": {
+        "text": "妲己を配下にし、王朝を衰退させる",
+        "claimIds": ["hoshin-engi-joka-work-2"]
+      },
+      "inMyth": {
+        "text": "三妖に殷を滅ぼすよう命じた",
+        "claimIds": ["hoshin-engi-joka-myth-curse"]
+      }
+    },
+    {
+      "label": "命令の理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "「歴史の道標」として歴史を操る",
+        "claimIds": ["hoshin-engi-joka-work-1"]
+      },
+      "inMyth": {
+        "text": "紂王に詩で辱められたため",
+        "claimIds": ["hoshin-engi-joka-myth-curse"]
+      }
+    },
+    {
+      "label": "世界との関わり",
+      "verdict": "different",
+      "inWork": {
+        "text": "最強の力をもつ黒幕",
+        "claimIds": ["hoshin-engi-joka-work-1", "hoshin-engi-joka-cmp"]
+      },
+      "inMyth": {
+        "text": "裂けた天を五色の石で補い、天の柱を立て直した",
+        "claimIds": ["hoshin-engi-joka-myth-sky"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hoshin-engi-joka-work-1",

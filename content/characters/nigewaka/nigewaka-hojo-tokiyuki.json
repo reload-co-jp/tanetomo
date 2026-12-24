@@ -62,6 +62,52 @@
       "claimIds": ["nw-tokiyuki-end", "nw-tokiyuki-work", "nw-tokiyuki-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "中先代の乱",
+      "verdict": "common",
+      "inWork": {
+        "text": "1335年に挙兵し、鎌倉を奪還する",
+        "claimIds": ["nw-tokiyuki-work"]
+      },
+      "inMyth": {
+        "text": "五万余騎を率いて攻め上り、直義が鎌倉を落ちた",
+        "claimIds": ["nw-tokiyuki-rise"]
+      }
+    },
+    {
+      "label": "死を装う",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "乱の後、死を装って姿を消す",
+        "claimIds": ["nw-tokiyuki-work", "nw-tokiyuki-cmp"]
+      },
+      "inMyth": {
+        "text": "顔の見分けられない死骸の中にいると思われた",
+        "claimIds": ["nw-tokiyuki-end"]
+      }
+    },
+    {
+      "label": "逃げる才能",
+      "verdict": "original",
+      "inWork": {
+        "text": "逃げることに興奮を感じる性格",
+        "claimIds": ["nw-tokiyuki-work"]
+      }
+    },
+    {
+      "label": "諏訪氏の助け",
+      "verdict": "common",
+      "inWork": {
+        "text": "諏訪頼重に保護される",
+        "claimIds": ["nw-tokiyuki-work"]
+      },
+      "inMyth": {
+        "text": "諏訪三河守らが加わった",
+        "claimIds": ["nw-tokiyuki-rise"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nw-tokiyuki-work",

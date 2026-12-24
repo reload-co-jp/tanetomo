@@ -40,6 +40,48 @@
       "claimIds": ["nb-haki-myth", "nb-haki-work", "nb-haki-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "鬼の姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "巨大な体躯の赤鬼",
+        "claimIds": ["nb-haki-work"]
+      },
+      "inMyth": {
+        "text": "頭に角が生えた大男",
+        "claimIds": ["nb-haki-myth"]
+      }
+    },
+    {
+      "label": "虎の皮の褌",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「鬼のパンツ」が力の源になる",
+        "claimIds": ["nb-haki-work"]
+      },
+      "inMyth": {
+        "text": "虎の皮の褌や腰布をつける",
+        "claimIds": ["nb-haki-myth"]
+      }
+    },
+    {
+      "label": "鬼の手",
+      "verdict": "original",
+      "inWork": {
+        "text": "左手に封印され、力として使われる",
+        "claimIds": ["nb-haki-work", "nb-haki-cmp"]
+      }
+    },
+    {
+      "label": "鬼の三兄妹",
+      "verdict": "original",
+      "inWork": {
+        "text": "弟は青鬼、妹は鬼の衣をまとう",
+        "claimIds": ["nb-haki-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nb-haki-work",

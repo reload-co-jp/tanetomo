@@ -39,6 +39,44 @@
       "claimIds": ["smt5-lahmu-work", "smt5-lahmu-myth", "smt5-lahmu-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "邪神ラフム",
+        "claimIds": ["smt5-lahmu-work"]
+      },
+      "inMyth": {
+        "text": "神ラフム",
+        "claimIds": ["smt5-lahmu-myth"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "復讐心につけ入り、人を死に至らせる",
+        "claimIds": ["smt5-lahmu-work", "smt5-lahmu-cmp"]
+      },
+      "inMyth": {
+        "text": "天地に名がつく前に生まれた原初の神",
+        "claimIds": ["smt5-lahmu-myth"]
+      }
+    },
+    {
+      "label": "対になる相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "サホリに受け入れられる",
+        "claimIds": ["smt5-lahmu-work"]
+      },
+      "inMyth": {
+        "text": "ラハムとともに生まれ、名を呼ばれる",
+        "claimIds": ["smt5-lahmu-myth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "smt5-lahmu-work",

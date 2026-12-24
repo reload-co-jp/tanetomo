@@ -39,6 +39,40 @@
       "claimIds": ["magi-baal-cmp", "magi-baal-work-1", "magi-baal-myth-one"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "順番",
+      "verdict": "common",
+      "inWork": {
+        "text": "第1迷宮「バアル」",
+        "claimIds": ["magi-baal-work-1", "magi-baal-cmp"]
+      },
+      "inMyth": {
+        "text": "第1の霊バエル",
+        "claimIds": ["magi-baal-myth-one"]
+      }
+    },
+    {
+      "label": "従える者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "シンドバッドが従える最初のジン",
+        "claimIds": ["magi-baal-work-1"]
+      },
+      "inMyth": {
+        "text": "66の軍団を率いる王",
+        "claimIds": ["magi-baal-myth-one"]
+      }
+    },
+    {
+      "label": "迷宮",
+      "verdict": "original",
+      "inWork": {
+        "text": "14歳のシンドバッドが攻略した",
+        "claimIds": ["magi-baal-work-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "magi-baal-work-1",

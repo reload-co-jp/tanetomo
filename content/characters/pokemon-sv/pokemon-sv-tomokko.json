@@ -44,6 +44,52 @@
       "claimIds": ["pk-tomo-work", "pk-tomo-myth", "pk-tomo-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "三匹の動物",
+      "verdict": "common",
+      "inWork": {
+        "text": "犬・猿・雉をかたどった三匹",
+        "claimIds": ["pk-tomo-work"]
+      },
+      "inMyth": {
+        "text": "犬・猿・雉のお供",
+        "claimIds": ["pk-tomo-myth"]
+      }
+    },
+    {
+      "label": "食べ物で家来になる",
+      "verdict": "common",
+      "inWork": {
+        "text": "「くさりもち」で家来になる",
+        "claimIds": ["pk-tomo-work"]
+      },
+      "inMyth": {
+        "text": "黍団子をもらって家来になる",
+        "claimIds": ["pk-tomo-myth"]
+      }
+    },
+    {
+      "label": "善悪",
+      "verdict": "different",
+      "inWork": {
+        "text": "善良な鬼から仮面を奪った側",
+        "claimIds": ["pk-tomo-work", "pk-tomo-cmp"]
+      },
+      "inMyth": {
+        "text": "鬼ヶ島の鬼を退治する側",
+        "claimIds": ["pk-tomo-myth"]
+      }
+    },
+    {
+      "label": "誤解された英雄",
+      "verdict": "original",
+      "inWork": {
+        "text": "「ともっこさま」と崇められてきた",
+        "claimIds": ["pk-tomo-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "pk-tomo-work",

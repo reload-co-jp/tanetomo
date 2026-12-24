@@ -63,6 +63,40 @@
       "claimIds": ["fgo-ish-cmp", "fgo-ish-work"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ギルガメシュとの不和",
+      "verdict": "common",
+      "inWork": {
+        "text": "互いを嫌う険悪な関係",
+        "claimIds": ["fgo-ish-work-gil"]
+      },
+      "inMyth": {
+        "text": "求婚して拒まれた",
+        "claimIds": ["fgo-ish-myth-proposal"]
+      }
+    },
+    {
+      "label": "空から来る力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "天舟マアンナに乗り、金星の力を放つ",
+        "claimIds": ["fgo-ish-work"]
+      },
+      "inMyth": {
+        "text": "父アヌに天の牡牛を造らせて差し向けた",
+        "claimIds": ["fgo-ish-myth-bull"]
+      }
+    },
+    {
+      "label": "疑似サーヴァント",
+      "verdict": "original",
+      "inWork": {
+        "text": "依り代を得て現界するアーチャー",
+        "claimIds": ["fgo-ish-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fgo-ish-work",

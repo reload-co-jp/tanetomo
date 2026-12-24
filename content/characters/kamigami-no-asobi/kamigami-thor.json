@@ -57,6 +57,40 @@
       "claimIds": ["kami-thor-cmp", "kami-thor-myth-belt"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "雷神",
+      "verdict": "common",
+      "inWork": {
+        "text": "北欧の雷神",
+        "claimIds": ["kami-thor-work"]
+      },
+      "inMyth": {
+        "text": "神々と人間のなかで最も強い",
+        "claimIds": ["kami-thor-myth-strong"]
+      }
+    },
+    {
+      "label": "力帯の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "姓「メギンギャルズ」",
+        "claimIds": ["kami-thor-work"]
+      },
+      "inMyth": {
+        "text": "締めると神の力が半分増す帯",
+        "claimIds": ["kami-thor-myth-belt"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "寡黙で冷静",
+        "claimIds": ["kami-thor-work", "kami-thor-cmp"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-thor-work",

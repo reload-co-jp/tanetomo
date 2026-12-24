@@ -63,6 +63,52 @@
       "claimIds": ["hb96-es-myth-frame", "hb96-es-work", "hb96-es-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "カジモドを助ける",
+      "verdict": "common",
+      "inWork": {
+        "text": "道化祭でなぶられる彼を救う",
+        "claimIds": ["hb96-es-work"]
+      },
+      "inMyth": {
+        "text": "さらし台で苦しむ彼に、ただひとり水を飲ませた",
+        "claimIds": ["hb96-es-myth-water"]
+      }
+    },
+    {
+      "label": "フロロの執着",
+      "verdict": "common",
+      "inWork": {
+        "text": "情欲を抱かれ、「魔力」のせいにされる",
+        "claimIds": ["hb96-es-work-frollo"]
+      },
+      "inMyth": {
+        "text": "逢い引きの場に忍び込まれる",
+        "claimIds": ["hb96-es-myth-frame"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "フィーバスと結ばれ、カジモドに祝福される",
+        "claimIds": ["hb96-es-work", "hb96-es-cmp-1"]
+      },
+      "inMyth": {
+        "text": "罪を着せられ、魔女として死刑を宣告される",
+        "claimIds": ["hb96-es-myth-frame", "hb96-es-cmp-1"]
+      }
+    },
+    {
+      "label": "暴政への抵抗",
+      "verdict": "original",
+      "inWork": {
+        "text": "フロローの暴政に立ち向かう",
+        "claimIds": ["hb96-es-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "hb96-es-work",

@@ -127,6 +127,68 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "鶴氅・綸巾・羽扇",
+        "claimIds": ["pk-zl-work-name"]
+      },
+      "inMyth": {
+        "text": "鶴氅をまとい、綸巾と羽扇で描かれる",
+        "claimIds": ["pk-zl-myth-appearance"]
+      }
+    },
+    {
+      "label": "五丈原での死",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "平和な時代を願って病没し、渋谷に転生する",
+        "claimIds": ["pk-zl-work"]
+      },
+      "inMyth": {
+        "text": "陣中で病没し、死後も司馬懿を退けた",
+        "claimIds": ["pk-zl-myth-death", "pk-zl-myth-statue"]
+      }
+    },
+    {
+      "label": "三顧の礼",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自ら英子に軍師になると申し出る",
+        "claimIds": ["pk-zl-work", "pk-zl-cmp-visits"]
+      },
+      "inMyth": {
+        "text": "劉備が三たび訪ねてようやく会えた",
+        "claimIds": ["pk-zl-myth-threevisits"]
+      }
+    },
+    {
+      "label": "空城の計",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幼稚園を舞台にした作戦で使う",
+        "claimIds": ["pk-zl-work-tactics"]
+      },
+      "inMyth": {
+        "text": "城門を開け放ち、琴を弾いて司馬懿を退けた",
+        "claimIds": ["pk-zl-myth-emptyfort"]
+      }
+    },
+    {
+      "label": "奇門遁甲",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "口走るが、転生の術は載っていない",
+        "claimIds": ["pk-zl-work-tactics"]
+      },
+      "inMyth": {
+        "text": "風雨を呼ぶ術として東南の風を祈った",
+        "claimIds": ["pk-zl-myth-wind"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "pk-zl-work",

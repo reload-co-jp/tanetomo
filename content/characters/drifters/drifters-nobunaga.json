@@ -68,6 +68,52 @@
       "claimIds": ["dft-on-myth-atsumori", "dft-on-work-king", "dft-on-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "本能寺の変",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "事件のあと異世界に現れ、生き延びている",
+        "claimIds": ["dft-on-work"]
+      },
+      "inMyth": {
+        "text": "明智の軍勢に囲まれ、御殿の奥で自害した",
+        "claimIds": ["dft-on-myth-honnoji"]
+      }
+    },
+    {
+      "label": "「人生五十年」",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の50年が無になったと衝撃を受ける",
+        "claimIds": ["dft-on-work-king", "dft-on-cmp-1"]
+      },
+      "inMyth": {
+        "text": "「人間五十年」と敦盛を舞って出陣した",
+        "claimIds": ["dft-on-myth-atsumori"]
+      }
+    },
+    {
+      "label": "天下への立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "君主の資格がないと感じ、豊久を王に立てる",
+        "claimIds": ["dft-on-work-king"]
+      },
+      "inMyth": {
+        "text": "自ら出陣し、桶狭間で今川義元を討ち取った",
+        "claimIds": ["dft-on-myth-atsumori"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "右目に眼帯を着けている",
+        "claimIds": ["dft-on-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dft-on-work",

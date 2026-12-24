@@ -57,6 +57,52 @@
       "claimIds": ["spz-cx-myth-lieutenant", "spz-cx-work", "spz-cx-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "スパルタクスの仲間",
+      "verdict": "common",
+      "inWork": {
+        "text": "ともに養成所を倒そうとする",
+        "claimIds": ["spz-cx-work-revolt"]
+      },
+      "inMyth": {
+        "text": "反乱軍の副将となった",
+        "claimIds": ["spz-cx-myth-lieutenant"]
+      }
+    },
+    {
+      "label": "初めの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死闘を組まれるライバル",
+        "claimIds": ["spz-cx-work-revolt", "spz-cx-cmp-1"]
+      },
+      "inMyth": {
+        "text": "史料に人柄はほとんど残らない",
+        "claimIds": ["spz-cx-myth-lieutenant", "spz-cx-cmp-1"]
+      }
+    },
+    {
+      "label": "成り上がり",
+      "verdict": "original",
+      "inWork": {
+        "text": "だらしない新入りから名高い剣闘士になる",
+        "claimIds": ["spz-cx-work"]
+      }
+    },
+    {
+      "label": "語られる場面",
+      "verdict": "different",
+      "inWork": {
+        "text": "養成所での戦いが中心",
+        "claimIds": ["spz-cx-work", "spz-cx-work-revolt"]
+      },
+      "inMyth": {
+        "text": "3万の兵を率い、ガルガヌス山の近くで討たれた",
+        "claimIds": ["spz-cx-myth-death"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "spz-cx-work",

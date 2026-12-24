@@ -381,6 +381,21 @@ export const originRelations = {
 } as const
 export type OriginRelation = keyof typeof originRelations
 
+/**
+ * 比較表（comparisonPoints）の判定
+ * - common: 原典の要素をそのまま受け継いでいる（共通点）
+ * - arranged: 原典の要素を踏まえつつ、形や意味を変えている
+ * - different: 同じ事柄について、作品と原典の内容が食い違う
+ * - original: 作品が独自に加えた要素（原典側に対応する要素を示せない）
+ */
+export const comparisonVerdicts = {
+  common: "共通",
+  arranged: "アレンジ",
+  different: "違い",
+  original: "作品独自",
+} as const
+export type ComparisonVerdict = keyof typeof comparisonVerdicts
+
 /** 本文と根拠（claimIds）の組 */
 const evidenceText = z.object({
   text: z.string().min(1),
@@ -447,6 +462,27 @@ export const characterSchema = z.object({
     .min(1, "モチーフ（元ネタ）を1つ以上指定してください"),
   /** 作品と原典の違い・共通点（EDITORIAL が中心） */
   comparison: z.array(evidenceText).default([]),
+  /**
+   * 元ネタとの比較表。観点（生まれ・武器・最期など）ごとに「作品では」と
+   * 「原典では」を短く並べ、判定（verdict）を付ける。
+   * verdict が original のときは inMyth を省略し、それ以外では必須
+   */
+  comparisonPoints: z
+    .array(
+      z.object({
+        /** 比較の観点（例: 最期、武器、出自） */
+        label: z.string().min(1),
+        verdict: z.enum(
+          Object.keys(comparisonVerdicts) as [
+            ComparisonVerdict,
+            ...ComparisonVerdict[],
+          ]
+        ),
+        inWork: evidenceText,
+        inMyth: evidenceText.optional(),
+      })
+    )
+    .min(1, "元ネタとの比較（comparisonPoints）を1つ以上指定してください"),
   claims: z.array(claimSchema).default([]),
   sourceIds: ids,
   /** 詳しく解説する記事（記事側の characterIds からも自動で関連付く） */

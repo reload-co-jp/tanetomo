@@ -75,6 +75,64 @@
       "claimIds": ["tg-rp-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "長い金髪と塔",
+      "verdict": "common",
+      "inWork": {
+        "text": "金髪をもち、塔で育つ",
+        "claimIds": ["tg-rp-work"]
+      },
+      "inMyth": {
+        "text": "長い髪を窓からたらす",
+        "claimIds": ["tg-rp-myth-tower"]
+      }
+    },
+    {
+      "label": "生まれ",
+      "verdict": "different",
+      "inWork": {
+        "text": "王国の王女",
+        "claimIds": ["tg-rp-work"]
+      },
+      "inMyth": {
+        "text": "野菜を盗んだ夫婦の娘",
+        "claimIds": ["tg-rp-myth-birth"]
+      }
+    },
+    {
+      "label": "髪の魔法",
+      "verdict": "original",
+      "inWork": {
+        "text": "癒やしの花の力が髪に宿る",
+        "claimIds": ["tg-rp-work", "tg-rp-cmp-1"]
+      }
+    },
+    {
+      "label": "涙の奇跡",
+      "verdict": "common",
+      "inWork": {
+        "text": "涙でユージーンがよみがえる",
+        "claimIds": ["tg-rp-work-end"]
+      },
+      "inMyth": {
+        "text": "涙で王子の目が見えるようになる",
+        "claimIds": ["tg-rp-myth-tears"]
+      }
+    },
+    {
+      "label": "塔を出る",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "灯りを見たいと自ら願う",
+        "claimIds": ["tg-rp-work"]
+      },
+      "inMyth": {
+        "text": "王子のことを知られ、荒れ野に追放される",
+        "claimIds": ["tg-rp-myth-tears", "tg-rp-myth-tower"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tg-rp-work",

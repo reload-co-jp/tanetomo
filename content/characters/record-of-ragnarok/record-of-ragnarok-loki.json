@@ -73,6 +73,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "狡知の神",
+      "verdict": "common",
+      "inWork": {
+        "text": "言動で神々をからかう",
+        "claimIds": ["ror-loki-work"]
+      },
+      "inMyth": {
+        "text": "「悪だくみの張本人」と呼ばれる",
+        "claimIds": ["ror-loki-myth-loki"]
+      }
+    },
+    {
+      "label": "変身",
+      "verdict": "common",
+      "inWork": {
+        "text": "変身能力をもつ",
+        "claimIds": ["ror-loki-work"]
+      },
+      "inMyth": {
+        "text": "鮭に姿を変えて隠れた",
+        "claimIds": ["ror-loki-myth-salmon"]
+      }
+    },
+    {
+      "label": "ラグナロクでの立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "神側の闘士として戦う",
+        "claimIds": ["ror-loki-work-round", "ror-loki-cmp-side"]
+      },
+      "inMyth": {
+        "text": "巨人の側で神々に敵対する",
+        "claimIds": ["ror-loki-myth-ragnarok"]
+      }
+    },
+    {
+      "label": "相手と最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "人間のシモ・ヘイヘに敗れる",
+        "claimIds": ["ror-loki-work-round"]
+      },
+      "inMyth": {
+        "text": "ヘイムダルと相討ちになる",
+        "claimIds": ["ror-loki-myth-ragnarok"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ror-loki-work",

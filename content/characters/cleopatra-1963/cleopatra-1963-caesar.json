@@ -57,6 +57,32 @@
       "claimIds": ["cl63-cs-myth-rubicon", "cl63-cs-work", "cl63-cs-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "クレオパトラとの結びつき",
+      "verdict": "common",
+      "inWork": {
+        "text": "彼女に説得され、弟から王位を取り戻させる",
+        "claimIds": ["cl63-cs-work"]
+      },
+      "inMyth": {
+        "text": "寝具袋に隠れて運ばれた策略に心を奪われた",
+        "claimIds": ["cl63-cs-myth-carpet"]
+      }
+    },
+    {
+      "label": "野心の描き方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "クレオパトラとともに世界を支配する夢が語られる",
+        "claimIds": ["cl63-cs-work", "cl63-cs-cmp-1"]
+      },
+      "inMyth": {
+        "text": "「賽は投げられた」と言ってルビコン川を渡った",
+        "claimIds": ["cl63-cs-myth-rubicon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "cl63-cs-work",

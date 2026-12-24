@@ -69,6 +69,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "冥界下り",
+      "verdict": "common",
+      "inWork": {
+        "text": "毒蛇に噛まれて死んだ恋人を追う",
+        "claimIds": ["saint-seiya-orphee-work-1"]
+      },
+      "inMyth": {
+        "text": "毒蛇に嚙まれて死んだ妻を追う",
+        "claimIds": ["saint-seiya-orphee-myth-down"]
+      }
+    },
+    {
+      "label": "振り返ってはならない条件",
+      "verdict": "common",
+      "inWork": {
+        "text": "地上へ出るまで振り返れない",
+        "claimIds": ["saint-seiya-orphee-work-2"]
+      },
+      "inMyth": {
+        "text": "地上に出るまで振り返れない",
+        "claimIds": ["saint-seiya-orphee-myth-look"]
+      }
+    },
+    {
+      "label": "振り返った理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "敵の計略にかかる",
+        "claimIds": ["saint-seiya-orphee-work-2", "saint-seiya-orphee-cmp"]
+      },
+      "inMyth": {
+        "text": "自ら約束を破って振り返る",
+        "claimIds": ["saint-seiya-orphee-myth-look", "saint-seiya-orphee-cmp"]
+      }
+    },
+    {
+      "label": "失った後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "恋人の体が岩と化し、務めを捨てて姿を消す",
+        "claimIds": ["saint-seiya-orphee-work-2"]
+      },
+      "inMyth": {
+        "text": "妻が冥界に引き戻される",
+        "claimIds": ["saint-seiya-orphee-myth-look"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "saint-seiya-orphee-work-1",

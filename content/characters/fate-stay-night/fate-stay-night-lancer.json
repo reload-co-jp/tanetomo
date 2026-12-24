@@ -84,6 +84,52 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゲイ・ボルグ",
+      "verdict": "common",
+      "inWork": {
+        "text": "呪いの紅い魔槍",
+        "claimIds": ["fsn-lancer-work", "fsn-lancer-work-gaebolg"]
+      },
+      "inMyth": {
+        "text": "足の指で投げ、体内で二十四に分かれた",
+        "claimIds": ["fsn-lancer-myth-ferdiad"]
+      }
+    },
+    {
+      "label": "必殺の仕組み",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "因果を逆転させ、心臓に必ず命中する",
+        "claimIds": ["fsn-lancer-work-gaebolg", "fsn-lancer-cmp-spear"]
+      },
+      "inMyth": {
+        "text": "流れに放たれた槍をつかんで投げる技",
+        "claimIds": ["fsn-lancer-myth-unique", "fsn-lancer-myth-ferdiad"]
+      }
+    },
+    {
+      "label": "倒れない戦士",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "生き残ることに特化した「戦闘続行」",
+        "claimIds": ["fsn-lancer-work-survive", "fsn-lancer-cmp-death"]
+      },
+      "inMyth": {
+        "text": "石柱に体を結び、立ったまま死のうとした",
+        "claimIds": ["fsn-lancer-myth-death"]
+      }
+    },
+    {
+      "label": "ルーン魔術",
+      "verdict": "original",
+      "inWork": {
+        "text": "18の原初のルーンを習得している",
+        "claimIds": ["fsn-lancer-work-rune"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "fsn-lancer-work",

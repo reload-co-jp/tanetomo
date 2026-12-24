@@ -79,6 +79,52 @@
       "claimIds": ["ifr-pr-myth-mecone", "ifr-pr-work", "ifr-pr-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "ゼウスによる罰",
+      "verdict": "common",
+      "inWork": {
+        "text": "囚われの身にある",
+        "claimIds": ["ifr-pr-work"]
+      },
+      "inMyth": {
+        "text": "鎖で縛られ、鷲に肝臓を食われた",
+        "claimIds": ["ifr-pr-myth-chain"]
+      }
+    },
+    {
+      "label": "知恵比べ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ゼウスと賭けをし、解放を約束させる",
+        "claimIds": ["ifr-pr-work"]
+      },
+      "inMyth": {
+        "text": "牛の切り分けでゼウスと張り合った",
+        "claimIds": ["ifr-pr-myth-mecone"]
+      }
+    },
+    {
+      "label": "解放への道",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人間がテュポンを倒せば解放される",
+        "claimIds": ["ifr-pr-work"]
+      },
+      "inMyth": {
+        "text": "ヘラクレスが鷲を殺して解放した",
+        "claimIds": ["ifr-pr-myth-chain"]
+      }
+    },
+    {
+      "label": "語り手",
+      "verdict": "original",
+      "inWork": {
+        "text": "予知の力でフィニクスの物語を語る",
+        "claimIds": ["ifr-pr-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "ifr-pr-work",

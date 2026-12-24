@@ -57,6 +57,52 @@
       "claimIds": ["tm11-da-myth-duels", "tm11-da-work", "tm11-da-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "故郷からの旅立ち",
+      "verdict": "common",
+      "inWork": {
+        "text": "銃士を願い、ガスコーニュを出る",
+        "claimIds": ["tm11-da-work"]
+      },
+      "inMyth": {
+        "text": "黄色い馬に乗ってガスコーニュを出た",
+        "claimIds": ["tm11-da-myth-leave"]
+      }
+    },
+    {
+      "label": "三銃士との出会い",
+      "verdict": "common",
+      "inWork": {
+        "text": "三人全員を怒らせてしまう",
+        "claimIds": ["tm11-da-work"]
+      },
+      "inMyth": {
+        "text": "三人とそれぞれ決闘の約束をする",
+        "claimIds": ["tm11-da-myth-duels"]
+      }
+    },
+    {
+      "label": "銃士隊",
+      "verdict": "different",
+      "inWork": {
+        "text": "すでに解散させられている",
+        "claimIds": ["tm11-da-work", "tm11-da-cmp-1"]
+      },
+      "inMyth": {
+        "text": "銃士隊長への紹介状を持って行く",
+        "claimIds": ["tm11-da-myth-leave"]
+      }
+    },
+    {
+      "label": "飛行船",
+      "verdict": "original",
+      "inWork": {
+        "text": "ダ・ヴィンチの設計図による飛行船が登場する",
+        "claimIds": ["tm11-da-cmp-1"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "tm11-da-work",

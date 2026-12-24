@@ -87,6 +87,56 @@
       "claimIds": ["dbgm-myth-defeat", "dbgm-work", "dbgm-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "『西遊記』の牛魔王から取られている",
+        "claimIds": ["dbgm-work-origin"]
+      },
+      "inMyth": {
+        "text": "悟空らと争う妖怪・牛魔王",
+        "claimIds": ["dbgm-myth-defeat"]
+      }
+    },
+    {
+      "label": "燃える山",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分の住むフライパン山が火だるまになる",
+        "claimIds": ["dbgm-work-fire"]
+      },
+      "inMyth": {
+        "text": "火焔山が三蔵一行の行く手を阻む",
+        "claimIds": ["dbgm-myth-fan"]
+      }
+    },
+    {
+      "label": "火を消す方法",
+      "verdict": "different",
+      "inWork": {
+        "text": "亀仙人のかめはめ波で山ごと消し飛ぶ",
+        "claimIds": ["dbgm-work-fire"]
+      },
+      "inMyth": {
+        "text": "牛魔王の妻・羅刹女がもつ芭蕉扇を求める",
+        "claimIds": ["dbgm-myth-fan"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "チチの父で、亀仙人の2番弟子",
+        "claimIds": ["dbgm-work"]
+      },
+      "inMyth": {
+        "text": "哪吒に首を斬られ、天界の軍勢に引き立てられる",
+        "claimIds": ["dbgm-myth-defeat"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "dbgm-work",

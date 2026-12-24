@@ -71,6 +71,52 @@
       "claimIds": ["jjk-dp-myth-purpose", "jjk-dp-work-origin", "jjk-dp-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "脹相・壊相・血塗が登場する",
+        "claimIds": ["jjk-dp-work"]
+      },
+      "inMyth": {
+        "text": "九相の脹相・壊相・血塗相",
+        "claimIds": ["jjk-dp-myth"]
+      }
+    },
+    {
+      "label": "九という数",
+      "verdict": "common",
+      "inWork": {
+        "text": "1番から9番まで九つの呪胎",
+        "claimIds": ["jjk-dp-work"]
+      },
+      "inMyth": {
+        "text": "脹相から焼相まで九つの相",
+        "claimIds": ["jjk-dp-myth"]
+      }
+    },
+    {
+      "label": "由来",
+      "verdict": "different",
+      "inWork": {
+        "text": "呪霊の子を孕む女性から作られた",
+        "claimIds": ["jjk-dp-work-origin"]
+      },
+      "inMyth": {
+        "text": "煩悩を断つために死体を思い描く修行",
+        "claimIds": ["jjk-dp-myth-purpose"]
+      }
+    },
+    {
+      "label": "血を操る力",
+      "verdict": "original",
+      "inWork": {
+        "text": "赤血操術を使う",
+        "claimIds": ["jjk-dp-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jjk-dp-work",

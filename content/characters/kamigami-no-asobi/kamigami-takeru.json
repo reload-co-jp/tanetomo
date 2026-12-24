@@ -62,6 +62,44 @@
       "claimIds": ["kami-takeru-cmp", "kami-takeru-myth-rampage"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "荒ぶる神",
+      "verdict": "common",
+      "inWork": {
+        "text": "短気な性格",
+        "claimIds": ["kami-takeru-work", "kami-takeru-cmp"]
+      },
+      "inMyth": {
+        "text": "乱暴を恐れられ、追放された",
+        "claimIds": ["kami-takeru-myth-rampage"]
+      }
+    },
+    {
+      "label": "十拳剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "姓「戸塚」が剣の名に通じる",
+        "claimIds": ["kami-takeru-work", "kami-takeru-name"]
+      },
+      "inMyth": {
+        "text": "ヤマタノオロチを斬った剣",
+        "claimIds": ["kami-takeru-myth-orochi"]
+      }
+    },
+    {
+      "label": "月の神の弟",
+      "verdict": "common",
+      "inWork": {
+        "text": "兄の戸塚月人とともに現れる",
+        "claimIds": ["kami-takeru-work"]
+      },
+      "inMyth": {
+        "text": "姉の天照大御神を岩屋にこもらせた弟神",
+        "claimIds": ["kami-takeru-myth-rampage"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "kami-takeru-work",

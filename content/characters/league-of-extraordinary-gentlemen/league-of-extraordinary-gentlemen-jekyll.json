@@ -54,6 +54,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "薬による変身",
+      "verdict": "common",
+      "inWork": {
+        "text": "自らを実験台にして二重人格となる",
+        "claimIds": ["lxg-jk-work"]
+      },
+      "inMyth": {
+        "text": "善と悪を切り離す薬を飲んで変わる",
+        "claimIds": ["lxg-jk-myth-potion"]
+      }
+    },
+    {
+      "label": "制御できなくなる",
+      "verdict": "common",
+      "inWork": {
+        "text": "ハイドの制御に苦しむ",
+        "claimIds": ["lxg-jk-work"]
+      },
+      "inMyth": {
+        "text": "眠っているあいだにも変わってしまう",
+        "claimIds": ["lxg-jk-myth-potion"]
+      }
+    },
+    {
+      "label": "ハイドの体格",
+      "verdict": "different",
+      "inWork": {
+        "text": "並外れた怪力をもつ巨大な怪物",
+        "claimIds": ["lxg-jk-work", "lxg-jk-cmp-1"]
+      },
+      "inMyth": {
+        "text": "小柄な男",
+        "claimIds": ["lxg-jk-myth-carew", "lxg-jk-cmp-1"]
+      }
+    },
+    {
+      "label": "暴力と罪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "恩赦と引きかえに同盟に加わる",
+        "claimIds": ["lxg-jk-work"]
+      },
+      "inMyth": {
+        "text": "老紳士を殴り倒して殺す",
+        "claimIds": ["lxg-jk-myth-carew"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "lxg-jk-work",

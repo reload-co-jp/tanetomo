@@ -63,6 +63,44 @@
       "claimIds": ["cot10-me-myth-shield", "cot10-me-work", "cot10-me-cmp-1"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "盾に映して斬る",
+      "verdict": "common",
+      "inWork": {
+        "text": "盾の裏側の反射を見ながら首を斬る",
+        "claimIds": ["cot10-me-work"]
+      },
+      "inMyth": {
+        "text": "青銅の盾に映る姿を見て首を切った",
+        "claimIds": ["cot10-me-myth-shield"]
+      }
+    },
+    {
+      "label": "退治の状況",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間を次々に殺す強敵として激しく戦う",
+        "claimIds": ["cot10-me-work", "cot10-me-cmp-1"]
+      },
+      "inMyth": {
+        "text": "眠っているところを斬られる",
+        "claimIds": ["cot10-me-myth-shield"]
+      }
+    },
+    {
+      "label": "石にする力",
+      "verdict": "common",
+      "inWork": {
+        "text": "首を向けられたクラーケンが石になる",
+        "claimIds": ["cot10-me-work-kraken"]
+      },
+      "inMyth": {
+        "text": "見た者を石に変えた",
+        "claimIds": ["cot10-me-myth-stone"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "cot10-me-work",

@@ -57,6 +57,56 @@
       "claimIds": ["jgr-rien-cmp", "jgr-rien-myth-xufu"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "徐福",
+      "verdict": "common",
+      "inWork": {
+        "text": "天仙は徐福が造った人造の仙人",
+        "claimIds": ["jgr-rien-work"]
+      },
+      "inMyth": {
+        "text": "徐市（徐福）が仙人を求めて海に出た",
+        "claimIds": ["jgr-rien-myth-xufu"]
+      }
+    },
+    {
+      "label": "蓬莱",
+      "verdict": "common",
+      "inWork": {
+        "text": "天仙が住む島の中心",
+        "claimIds": ["jgr-rien-work"]
+      },
+      "inMyth": {
+        "text": "仙人が住むとされる海中の神山",
+        "claimIds": ["jgr-rien-myth-xufu"]
+      }
+    },
+    {
+      "label": "不老不死の探求",
+      "verdict": "common",
+      "inWork": {
+        "text": "将軍の命で死罪人が仙薬を探す",
+        "claimIds": ["jgr-rien-work-premise"]
+      },
+      "inMyth": {
+        "text": "始皇帝の命で数千人が仙人を求めた",
+        "claimIds": ["jgr-rien-myth-xufu"]
+      }
+    },
+    {
+      "label": "徐福のその後",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "島で仙人を造り出したとされる",
+        "claimIds": ["jgr-rien-work", "jgr-rien-cmp"]
+      },
+      "inMyth": {
+        "text": "海に入ったことまでが語られる",
+        "claimIds": ["jgr-rien-myth-xufu"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "jgr-rien-work",

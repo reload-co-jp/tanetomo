@@ -38,6 +38,40 @@
       "claimIds": ["p3-nyx-work", "p3-nyx-myth", "p3-nyx-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "死の母",
+      "verdict": "common",
+      "inWork": {
+        "text": "死をもたらし、シャドウの母とされる",
+        "claimIds": ["p3-nyx-work", "p3-nyx-cmp"]
+      },
+      "inMyth": {
+        "text": "タナトス（死）を生んだ",
+        "claimIds": ["p3-nyx-myth"]
+      }
+    },
+    {
+      "label": "世界との関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "目覚めれば全ての生命が死滅する",
+        "claimIds": ["p3-nyx-work"]
+      },
+      "inMyth": {
+        "text": "カオスから生まれた原初の神",
+        "claimIds": ["p3-nyx-myth"]
+      }
+    },
+    {
+      "label": "宣告者",
+      "verdict": "original",
+      "inWork": {
+        "text": "望月綾時が終末の日を告げる",
+        "claimIds": ["p3-nyx-work"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "p3-nyx-work",

@@ -59,6 +59,68 @@
       "claimIds": ["nnt-ml-myth-birth", "nnt-ml-work", "nnt-ml-cmp"]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "名前とリオネス",
+      "verdict": "common",
+      "inWork": {
+        "text": "リオネス王国の新王となる",
+        "claimIds": ["nnt-ml-work", "nnt-ml-work-family"]
+      },
+      "inMyth": {
+        "text": "リオネスの王メリオダス",
+        "claimIds": ["nnt-ml-myth"]
+      }
+    },
+    {
+      "label": "妻の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "エリザベス",
+        "claimIds": ["nnt-ml-work-family"]
+      },
+      "inMyth": {
+        "text": "マーク王の妹エリザベス",
+        "claimIds": ["nnt-ml-myth"]
+      }
+    },
+    {
+      "label": "息子の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "トリスタン",
+        "claimIds": ["nnt-ml-work-family"]
+      },
+      "inMyth": {
+        "text": "トリストラム",
+        "claimIds": ["nnt-ml-myth-birth"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔神王の息子で、酒場の店主",
+        "claimIds": ["nnt-ml-work"]
+      },
+      "inMyth": {
+        "text": "人間の王",
+        "claimIds": ["nnt-ml-myth"]
+      }
+    },
+    {
+      "label": "妻の運命",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "二人の間に息子が生まれ、王家を築く",
+        "claimIds": ["nnt-ml-work-family"]
+      },
+      "inMyth": {
+        "text": "森の中で子を産んで亡くなった",
+        "claimIds": ["nnt-ml-myth-birth"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "nnt-ml-work",

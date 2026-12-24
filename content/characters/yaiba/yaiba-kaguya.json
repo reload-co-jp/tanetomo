@@ -72,6 +72,56 @@
       ]
     }
   ],
+  "comparisonPoints": [
+    {
+      "label": "月から来た",
+      "verdict": "common",
+      "inWork": {
+        "text": "月星人を率いる月の女帝",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "月の都の人",
+        "claimIds": ["yb-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "宝の要求",
+      "verdict": "common",
+      "inWork": {
+        "text": "3つの宝を探すよう求める",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "五人の貴公子に五つの宝を求める",
+        "claimIds": ["yb-kaguya-myth-treasures"]
+      }
+    },
+    {
+      "label": "地球に来た目的",
+      "verdict": "different",
+      "inWork": {
+        "text": "侵略のため都を占拠する",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "翁の家で暮らし、迎えとともに帰る",
+        "claimIds": ["yb-kaguya-myth-moon"]
+      }
+    },
+    {
+      "label": "月へ戻るわけ",
+      "verdict": "different",
+      "inWork": {
+        "text": "初代龍神に撃退される",
+        "claimIds": ["yb-kaguya-work"]
+      },
+      "inMyth": {
+        "text": "八月十五日に天人が迎えに来る",
+        "claimIds": ["yb-kaguya-myth-moon"]
+      }
+    }
+  ],
   "claims": [
     {
       "id": "yb-kaguya-work",
