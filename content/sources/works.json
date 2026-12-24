@@ -1404,5 +1404,89 @@
     "url": "https://natalie.mu/comic/pp/kingdom/page/2",
     "urlLabel": "コミックナタリー 特集・インタビュー",
     "notes": "作者・原泰久が、『史記』の記述と創作の関係、羌瘣を女性として描いた理由を語る。"
+  },
+  {
+    "id": "work-golden-kamuy",
+    "title": "ゴールデンカムイ",
+    "author": "野田サトル",
+    "type": "work",
+    "publishedPeriod": "2014〜2022年（漫画）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版などで確認している。"
+  },
+  {
+    "id": "work-vinland-saga",
+    "title": "ヴィンランド・サガ",
+    "author": "幸村誠",
+    "type": "work",
+    "publishedPeriod": "2005〜2025年（漫画）、2019年・2023年（テレビアニメ）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述はアニメ公式サイトと Wikipedia 日本語版で確認している。"
+  },
+  {
+    "id": "vinland-saga-official",
+    "title": "TVアニメ「ヴィンランド・サガ」公式サイト",
+    "author": "ヴィンランド・サガ製作委員会",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://vinlandsaga.jp/character/",
+    "urlLabel": "TVアニメ「ヴィンランド・サガ」公式サイト",
+    "notes": "CHARACTER で人物紹介を確認した。"
+  },
+  {
+    "id": "work-hokuto-no-ken",
+    "title": "北斗の拳",
+    "author": "武論尊（原作）・原哲夫（漫画）",
+    "type": "work",
+    "publishedPeriod": "1983〜1988年（漫画）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版で確認している。"
+  },
+  {
+    "id": "work-evangelion",
+    "title": "新世紀エヴァンゲリオン",
+    "author": "GAINAX（原作）・庵野秀明（監督）",
+    "type": "work",
+    "publishedPeriod": "1995〜1996年（テレビアニメ）、1997年（劇場版）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版で確認している。"
+  },
+  {
+    "id": "work-strike-witches",
+    "title": "ストライクウィッチーズ",
+    "author": "島田フミカネ・Projekt Kagonish",
+    "type": "work",
+    "publishedPeriod": "2008年〜（テレビアニメ）",
+    "publisher": "KADOKAWA",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia 日本語版・英語版で確認している。"
+  },
+  {
+    "id": "work-steins-gate",
+    "title": "STEINS;GATE",
+    "author": "5pb.（現・MAGES.）",
+    "type": "work",
+    "publishedPeriod": "2009年（ゲーム）、2011年（テレビアニメ）",
+    "publisher": "5pb.",
+    "notes": "作品内の設定について述べる際の出典。設定の記述はアニメ公式サイトと Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "steins-gate-anime-official",
+    "title": "TVアニメ「STEINS;GATE」公式サイト",
+    "author": "未来ガジェット研究所",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "http://steinsgate.tv/story/index.html",
+    "urlLabel": "TVアニメ「STEINS;GATE」公式サイト",
+    "notes": "STORY で各話のあらすじを確認した。"
+  },
+  {
+    "id": "work-blue-archive",
+    "title": "ブルーアーカイブ -Blue Archive-",
+    "author": "NEXON Games",
+    "type": "work",
+    "publishedPeriod": "2021年〜（ゲーム）",
+    "publisher": "Yostar",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述などで確認している。"
   }
 ]

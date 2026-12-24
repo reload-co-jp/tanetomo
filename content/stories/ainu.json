@@ -1,0 +1,11 @@
+[
+  {
+    "id": "sending-back-the-kamuy",
+    "title": "カムイの霊を送る",
+    "mythologyIds": ["ainu"],
+    "figureIds": ["kimun-kamuy"],
+    "summary": "カムイは動物などの姿で人間の世界を訪れ、肉や毛皮をもたらす。人々は祈りや歌、踊りでもてなし、供物を捧げて、その霊をもとの世界へ送り返す。敬意をもって送られたカムイは、ふたたび恵みを携えて訪れるという。",
+    "sourceIds": ["mlit-kamuy-ainu"],
+    "sourceLocation": "解説文の全体"
+  }
+]

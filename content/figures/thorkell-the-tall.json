@@ -1,0 +1,70 @@
+{
+  "id": "thorkell-the-tall",
+  "slug": "thorkell-the-tall",
+  "name": "のっぽのトルケル",
+  "reading": "のっぽのとるける",
+  "originalName": "Þorkell inn hávi",
+  "romanized": "Thorkell the Tall",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["ヴァイキングの首領", "イースト・アングリアの伯"],
+  "mythologyIds": ["viking-age"],
+  "description": "11世紀初めにイングランドを襲った軍勢の首領。のちにイングランド王エゼルレッドの側に移り、ロンドンでデンマーク王スヴェンの軍と戦った。さらにクヌートに仕えてイースト・アングリアを任されたが、一時追放され、のちに和解した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "敵味方を変えた首領"
+    },
+    {
+      "type": "paragraph",
+      "text": "『アングロ・サクソン年代記』は、1009年に「トルケルの軍」がサンドウィッチに上陸したと記します。ところが1013年、デンマーク王スヴェンがロンドンに迫ったとき、トルケルは町を守るエゼルレッド王とともにいました。",
+      "claimIds": ["fg-thorkell-the-tall-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "クヌートのもとで"
+    },
+    {
+      "type": "paragraph",
+      "text": "クヌートがイングランド王になると、トルケルはイースト・アングリアを与えられます。1021年に追放されますが、1023年に王と和解しました。後世の伝承では、伝説的なヨーム戦士団と結びつけられ、幼いクヌートに武芸を教えたともいわれます。",
+      "claimIds": ["fg-thorkell-the-tall-2", "fg-thorkell-the-tall-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-thorkell-the-tall-1",
+      "text": "1009年にトルケルの軍がサンドウィッチに来た。1013年にスヴェンがロンドンに迫ったとき、町にはエゼルレッド王とトルケルがいて激しく抵抗した。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1009年・1013年の条"
+    },
+    {
+      "id": "fg-thorkell-the-tall-2",
+      "text": "1017年、クヌートはトルケルにイースト・アングリアを与えた。1021年に追放し、1023年に和解した。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1017年・1021年・1023年の条"
+    },
+    {
+      "id": "fg-thorkell-the-tall-3",
+      "text": "13世紀の『フラート島本』は、クヌートがトルケルから武芸を教わったと伝える。トルケルは伝説的なヨーム戦士団とも結びつけられる。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-en-cnut", "wikipedia-en-thorkell-the-tall"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-cnut: 出生と王位についての節、wikipedia-en-thorkell-the-tall: 冒頭と経歴",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": ["cnut-the-great"],
+  "relatedStoryIds": ["cnut-wins-england"],
+  "articleIds": [],
+  "sourceIds": [
+    "anglo-saxon-chronicle",
+    "wikipedia-en-cnut",
+    "wikipedia-en-thorkell-the-tall"
+  ]
+}

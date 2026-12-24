@@ -1,0 +1,78 @@
+{
+  "id": "john-titor",
+  "slug": "john-titor",
+  "name": "ジョン・タイター",
+  "reading": "じょん・たいたー",
+  "originalName": "John Titor",
+  "romanized": "John Titor",
+  "alternativeNames": ["TimeTravel_0"],
+  "type": "fictional",
+  "roles": ["自称タイムトラベラー"],
+  "mythologyIds": ["internet-legends"],
+  "description": "2000年から2001年にかけて、2036年から来たと名乗り、アメリカのネット掲示板に書き込みをした人物。未来のプログラムを直すために古いコンピューター「IBM 5100」が必要だと語り、時間旅行の仕組みや未来の出来事を説明した。正体は確定していない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "2036年から来た兵士"
+    },
+    {
+      "type": "paragraph",
+      "text": "2000年11月、時間旅行を語る掲示板に「TimeTravel_0」という名の書き込みが現れました。のちにジョン・タイターと名乗った人物は、2036年のフロリダから来た兵士で、1975年へ行って IBM 5100 を手に入れる任務の途中だと語ります。",
+      "claimIds": ["fg-john-titor-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "世界線を移る旅"
+    },
+    {
+      "type": "paragraph",
+      "text": "タイターは、時間旅行とは異なる「世界線」へ移ることだと説明しました。過去で親を殺しても、それは別の世界線の出来事なので矛盾は起きないというのです。",
+      "claimIds": ["fg-john-titor-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "残された謎"
+    },
+    {
+      "type": "paragraph",
+      "text": "予言の多くは外れ、2009年の調査はフロリダの弁護士とその兄弟による創作の可能性を指摘しました。ただし本人たちは否定しており、作者は確定していません。",
+      "claimIds": ["fg-john-titor-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-john-titor-1",
+      "text": "2000年11月に「TimeTravel_0」の名で書き込みが始まった。2036年から来たフロリダの兵士を名乗り、未来の古いプログラムを直すため、1975年に送られて IBM 5100 を入手する任務だと語った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-john-titor", "wikipedia-en-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-john-titor: 投稿についての節、wikipedia-ja-john-titor: IBM 5100 の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-john-titor-2",
+      "text": "タイターは多世界解釈を正しいとし、時間旅行は異なる世界線への移動だと説明した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "タイムトラベルの理論についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-john-titor-3",
+      "text": "予言が外れたことなどから疑問視され、2009年の調査はフロリダの弁護士ラリー・ハーバーとその兄弟の関与を指摘したが、本人たちは否定している。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-en-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "正体の調査についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["john-titor-appears"],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-john-titor", "wikipedia-en-john-titor"]
+}

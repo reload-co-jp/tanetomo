@@ -1,0 +1,70 @@
+{
+  "id": "thorfinn-karlsefni",
+  "slug": "thorfinn-karlsefni",
+  "name": "ソルフィン・カルルセヴニ",
+  "reading": "そるふぃん・かるるせゔに",
+  "originalName": "Þorfinnr karlsefni",
+  "romanized": "Thorfinn Karlsefni",
+  "alternativeNames": ["ソルフィン・ソルザルソン"],
+  "type": "historical",
+  "roles": ["アイスランドの商人", "ヴィンランドの入植者"],
+  "mythologyIds": ["viking-age"],
+  "description": "ヴィンランドへの移住を試みたと伝わるアイスランドの商人。『赤毛のエイリークのサガ』によれば、妻グズリーズや仲間とともに海を渡り、先住の人々と交易したが、やがて争いになり、三度目の冬を越して引き揚げた。現地で息子スノッリが生まれたという。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "裕福な商人"
+    },
+    {
+      "type": "paragraph",
+      "text": "サガは、カルルセヴニをよい家柄の裕福な人物で、航海をして商いをする男として紹介します。グリーンランドでグズリーズと結ばれ、豊かな土地と噂されるヴィンランドをめざしました。",
+      "claimIds": ["fg-thorfinn-karlsefni-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "交易から争いへ"
+    },
+    {
+      "type": "paragraph",
+      "text": "一行はやがて先住の人々と出会い、赤い布と毛皮を交換しました。このときカルルセヴニは、剣や槍を売ることを禁じています。",
+      "claimIds": ["fg-thorfinn-karlsefni-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "しかし、一行の牡牛が飛び出して人々を驚かせたあと、戦いが起こります。土地はよくても争いと恐れが絶えないと考えたカルルセヴニたちは、故郷へ帰ることを決めました。",
+      "claimIds": ["fg-thorfinn-karlsefni-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-thorfinn-karlsefni-1",
+      "text": "ソルフィン・カルルセヴニはよい家柄の裕福な男で、航海をして商いをしていた。仲間とともにヴィンランドをめざした。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7〜8章"
+    },
+    {
+      "id": "fg-thorfinn-karlsefni-2",
+      "text": "一行は先住の人々（スクレーリング）と赤い布と毛皮を交換した。カルルセヴニとスノッリは剣や槍を売ることを禁じた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第11章"
+    },
+    {
+      "id": "fg-thorfinn-karlsefni-3",
+      "text": "牡牛に驚いた人々は去り、三週間後に戦いとなった。一行は、土地がよくても争いと恐れが絶えないと考えて引き揚げた。息子スノッリは最初の秋に生まれた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第12〜14章"
+    }
+  ],
+  "relatedFigureIds": ["leif-erikson"],
+  "relatedStoryIds": ["karlsefni-in-vinland"],
+  "articleIds": [],
+  "sourceIds": ["eiriks-saga-rauda"]
+}

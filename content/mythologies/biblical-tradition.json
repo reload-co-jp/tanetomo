@@ -1,0 +1,30 @@
+{
+  "id": "biblical-tradition",
+  "slug": "biblical-tradition",
+  "name": "聖書とユダヤ・キリスト教の伝承",
+  "reading": "せいしょとゆだや・きりすときょうのでんしょう",
+  "region": "西アジア・ヨーロッパ",
+  "period": "聖書の各書と、その後の時代に生まれた伝承",
+  "description": "土から造られた最初の人アダム。中世の書物でその最初の妻とされたリリス。十字架上のイエスを突いたとされる兵士ロンギヌス。聖書の短い記述から、長い時間をかけて広がっていった物語。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "アダムは『創世記』に登場しますが、リリスが「アダムの最初の妻」として語られるのは中世の『ベン・シラのアルファベット』です。槍でイエスを突いた兵士も、福音書では名前が書かれていません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "後世の伝承は、聖書の余白を埋めるように育ってきました。タネトモでは、聖書に書かれていることと、のちに加わった物語を分けて紹介します。"
+    }
+  ],
+  "figureIds": ["adam", "lilith", "longinus"],
+  "storyIds": ["creation-of-adam", "lilith-leaves-adam", "lance-at-the-cross"],
+  "sourceIds": [
+    "genesis",
+    "gospel-of-john",
+    "jewish-encyclopedia-lilith",
+    "wikipedia-ja-lilith",
+    "wikipedia-en-longinus"
+  ],
+  "kind": "myth",
+  "order": 55
+}

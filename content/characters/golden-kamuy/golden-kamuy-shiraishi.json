@@ -1,0 +1,218 @@
+{
+  "id": "golden-kamuy-shiraishi",
+  "slug": "golden-kamuy-shiraishi",
+  "name": "白石由竹",
+  "reading": "しらいしよしたけ",
+  "workId": "golden-kamuy",
+  "seoTitle": "白石由竹（ゴールデンカムイ）のモデルは？昭和の脱獄王・白鳥由栄",
+  "seoDescription": "『ゴールデンカムイ』の脱獄王・白石由竹のモデルは、四度の脱獄をした白鳥由栄。名前の由来、関節を外す特技、味噌汁の脱獄の逸話と、作品独自の設定を比べます。",
+  "hook": {
+    "text": "関節を外し、どんな牢からも抜け出す「脱獄王」。漫画らしい誇張に見えるが、同じ特技をもったといわれる男が昭和の日本に実在した。",
+    "claimIds": [
+      "golden-kamuy-shiraishi-work",
+      "golden-kamuy-shiraishi-joint",
+      "golden-kamuy-shiraishi-miso",
+      "golden-kamuy-shiraishi-life"
+    ]
+  },
+  "description": {
+    "text": "刺青の囚人の一人で、「脱獄王」と呼ばれる男。関節を自在に外して狭い隙間を抜ける特技をもち、杉元・アシㇼパと行動を共にする。",
+    "claimIds": ["golden-kamuy-shiraishi-work", "golden-kamuy-shiraishi-joint"]
+  },
+  "nameOrigin": {
+    "text": "「昭和の脱獄王」白鳥由栄の名に由来する。",
+    "claimIds": ["golden-kamuy-shiraishi-name", "golden-kamuy-shiraishi-life"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "「昭和の脱獄王」白鳥由栄をモデルにした人物。名前のほか、関節を外す体質や、何度も脱獄を成功させる経歴が重なる。一方、白鳥が脱獄したのは昭和で、明治末期が舞台の作品とは時代が異なる。女性を追って監獄を渡り歩いたという動機も作品独自の設定である。",
+    "claimIds": [
+      "golden-kamuy-shiraishi-name",
+      "golden-kamuy-shiraishi-joint",
+      "golden-kamuy-shiraishi-work",
+      "golden-kamuy-shiraishi-life",
+      "golden-kamuy-shiraishi-miso",
+      "golden-kamuy-shiraishi-love",
+      "golden-kamuy-shiraishi-reason"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "shiratori-yoshie",
+      "label": "白鳥由栄",
+      "inWork": {
+        "text": "「白石由竹」という名前。",
+        "claimIds": ["golden-kamuy-shiraishi-name"]
+      },
+      "inMyth": {
+        "text": "「昭和の脱獄王」と呼ばれた白鳥由栄。",
+        "claimIds": ["golden-kamuy-shiraishi-life"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "shiratori-yoshie",
+      "label": "関節を外す体",
+      "inWork": {
+        "text": "関節を自在に脱臼させ、狭い隙間を出入りする。",
+        "claimIds": ["golden-kamuy-shiraishi-joint"]
+      },
+      "inMyth": {
+        "text": "肩や手足、腰の関節を自由に外せたという。",
+        "claimIds": ["golden-kamuy-shiraishi-miso"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "shiratori-yoshie",
+      "label": "繰り返す脱獄",
+      "inWork": {
+        "text": "各地の監獄で脱獄を重ねる。",
+        "claimIds": ["golden-kamuy-shiraishi-work"]
+      },
+      "inMyth": {
+        "text": "四つの刑務所から脱獄した。",
+        "claimIds": ["golden-kamuy-shiraishi-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "体の特技と「脱獄王」の呼び名は実在の白鳥から受け継がれている。いっぽう、脱獄の動機は大きく変えられ、情けなくも憎めない人物として描かれている。",
+      "claimIds": [
+        "golden-kamuy-shiraishi-joint",
+        "golden-kamuy-shiraishi-life",
+        "golden-kamuy-shiraishi-miso",
+        "golden-kamuy-shiraishi-love",
+        "golden-kamuy-shiraishi-reason",
+        "golden-kamuy-shiraishi-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "呼び名",
+      "verdict": "common",
+      "inWork": {
+        "text": "脱獄王",
+        "claimIds": ["golden-kamuy-shiraishi-work"]
+      },
+      "inMyth": {
+        "text": "昭和の脱獄王",
+        "claimIds": ["golden-kamuy-shiraishi-life"]
+      }
+    },
+    {
+      "label": "関節",
+      "verdict": "common",
+      "inWork": {
+        "text": "自在に外して隙間を抜ける",
+        "claimIds": ["golden-kamuy-shiraishi-joint"]
+      },
+      "inMyth": {
+        "text": "自由に脱臼できたという",
+        "claimIds": ["golden-kamuy-shiraishi-miso"]
+      }
+    },
+    {
+      "label": "脱獄の動機",
+      "verdict": "different",
+      "inWork": {
+        "text": "絵で見た女性を探すため",
+        "claimIds": ["golden-kamuy-shiraishi-love"]
+      },
+      "inMyth": {
+        "text": "厳しい処遇への反発",
+        "claimIds": ["golden-kamuy-shiraishi-reason"]
+      }
+    },
+    {
+      "label": "時代",
+      "verdict": "different",
+      "inWork": {
+        "text": "明治末期",
+        "claimIds": ["golden-kamuy-shiraishi-work"]
+      },
+      "inMyth": {
+        "text": "昭和11〜22年",
+        "claimIds": ["golden-kamuy-shiraishi-life"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "golden-kamuy-shiraishi-work",
+      "text": "刺青の囚人の一人で、通称「脱獄王」。各地の監獄に入っては脱獄を繰り返した。杉元たちに捕らえられたのち、行動を共にする。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-joint",
+      "text": "関節を自在に脱臼させて狭い隙間を出入りし、脱獄用の道具を体の中に隠し持つ。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-love",
+      "text": "脱獄を繰り返したのは、絵で見た女性に恋をし、彼女を探して各地の監獄を渡り歩いたためである。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-name",
+      "text": "名前の由来は「昭和の脱獄王」白鳥由栄である。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-life",
+      "text": "白鳥由栄は1936年から1947年にかけて、青森・秋田・網走・札幌の刑務所から四度脱獄し、「昭和の脱獄王」と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shiratori-yoshie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭と「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-miso",
+      "text": "白鳥は肩や手足、腰の関節を自由に脱臼できたという。網走では鉄格子に味噌汁を垂らして腐らせ、脱獄した。",
+      "classification": "fact",
+      "sourceIds": ["gendai-shiratori-golden-kamuy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "網走監獄の第4舎24房についての記述"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-reason",
+      "text": "白鳥は、刑務所での厳しい処遇への反発を脱獄の動機として語った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shiratori-yoshie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "青森・秋田・網走の各刑務所の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-shiraishi-cmp",
+      "text": "恋を理由に脱獄を重ねるという設定は、実在の脱獄の深刻な背景を、喜劇的な人物像へ置き換えたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-golden-kamuy",
+    "wikipedia-ja-golden-kamuy",
+    "wikipedia-ja-shiratori-yoshie",
+    "gendai-shiratori-golden-kamuy"
+  ],
+  "articleIds": []
+}

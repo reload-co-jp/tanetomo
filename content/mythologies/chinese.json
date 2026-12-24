@@ -30,7 +30,9 @@
     "daji",
     "ao-bing",
     "shen-gongbao",
-    "bai-niangzi"
+    "bai-niangzi",
+    "beidou",
+    "nandou"
   ],
   "storyIds": [
     "nuwa-mends-heaven",
@@ -42,7 +44,8 @@
     "daji-and-the-fox",
     "nezha-and-ao-bing",
     "shen-gongbao-tempts-jiang-ziya",
-    "white-snake-leifeng-pagoda"
+    "white-snake-leifeng-pagoda",
+    "guan-lu-and-the-two-stars"
   ],
   "sourceIds": [
     "shanhaijing",
@@ -50,7 +53,8 @@
     "shiji",
     "yijing-xici",
     "xiyouji",
-    "fengshen-yanyi"
+    "fengshen-yanyi",
+    "soushenji"
   ],
   "order": 8
 }

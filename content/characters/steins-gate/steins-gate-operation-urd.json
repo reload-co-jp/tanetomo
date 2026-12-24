@@ -1,0 +1,177 @@
+{
+  "id": "steins-gate-operation-urd",
+  "slug": "steins-gate-operation-urd",
+  "kind": "setting",
+  "name": "オペレーション・ウルド",
+  "reading": "おぺれーしょん・うるど",
+  "workId": "steins-gate",
+  "seoTitle": "オペレーション・ウルド（シュタインズ・ゲート）の元ネタは？運命の女神",
+  "seoDescription": "『STEINS;GATE』の作戦名オペレーション・ウルドの元ネタは、北欧神話の運命の女神ノルンの一人ウルズ。エッダの記述と「過去を司る女神」という呼び方の違いを解説します。",
+  "hook": {
+    "text": "過去を変える作戦に、岡部がつけた名は「ウルド」。北欧神話で、人の運命を定める女神の名である。",
+    "claimIds": [
+      "steins-gate-operation-urd-work",
+      "steins-gate-operation-urd-volu"
+    ]
+  },
+  "description": {
+    "text": "岡部倫太郎が、過去へメールを送る実験につけた作戦名。「過去を司る女神作戦」と書いて「オペレーション・ウルド」と読ませる。",
+    "claimIds": [
+      "steins-gate-operation-urd-work",
+      "steins-gate-operation-urd-dmail"
+    ]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "北欧神話の運命の女神ノルンの一人、ウルズ（ウルド）の名を借りた作戦名。運命を定める女神の名は、過去を変えて運命に挑む計画によく合う。ただし原典のノルンは、過去へさかのぼって運命を変えるのではなく、人の命と運命を定める存在である。",
+    "claimIds": [
+      "steins-gate-operation-urd-work",
+      "steins-gate-operation-urd-dmail",
+      "steins-gate-operation-urd-volu",
+      "steins-gate-operation-urd-gylf",
+      "steins-gate-operation-urd-name",
+      "steins-gate-operation-urd-cmp"
+    ]
+  },
+  "originNoun": "北欧神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "norns",
+      "label": "運命の女神ウルズ",
+      "inWork": {
+        "text": "作戦名「オペレーション・ウルド」。",
+        "claimIds": ["steins-gate-operation-urd-work"]
+      },
+      "inMyth": {
+        "text": "世界樹の下から来た三人の乙女の一人。",
+        "claimIds": ["steins-gate-operation-urd-volu"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "norns",
+      "label": "運命を定める者",
+      "inWork": {
+        "text": "過去へメールを送り、運命を変えようとする。",
+        "claimIds": [
+          "steins-gate-operation-urd-work",
+          "steins-gate-operation-urd-dmail"
+        ]
+      },
+      "inMyth": {
+        "text": "ノルンは人の命と運命を定める。",
+        "claimIds": [
+          "steins-gate-operation-urd-volu",
+          "steins-gate-operation-urd-gylf"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話の人間は、ノルンの定めた運命から逃れられない。その女神の名を掲げて、決まった結末を書きかえようとするところに、岡部らしい大げさな名づけと物語の主題が重なって見える。",
+      "claimIds": [
+        "steins-gate-operation-urd-work",
+        "steins-gate-operation-urd-dmail",
+        "steins-gate-operation-urd-volu",
+        "steins-gate-operation-urd-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "女神の役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「過去を司る」とされる",
+        "claimIds": ["steins-gate-operation-urd-work"]
+      },
+      "inMyth": {
+        "text": "名は「運命」を意味し、過去形と結びつけて説明される",
+        "claimIds": ["steins-gate-operation-urd-name"]
+      }
+    },
+    {
+      "label": "運命との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "過去を変えて運命を動かす",
+        "claimIds": ["steins-gate-operation-urd-dmail"]
+      },
+      "inMyth": {
+        "text": "運命を定める",
+        "claimIds": [
+          "steins-gate-operation-urd-volu",
+          "steins-gate-operation-urd-gylf"
+        ]
+      }
+    },
+    {
+      "label": "手段",
+      "verdict": "original",
+      "inWork": {
+        "text": "過去へ送るメール",
+        "claimIds": ["steins-gate-operation-urd-dmail"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "steins-gate-operation-urd-work",
+      "text": "岡部が「過去を司る女神作戦（オペレーション・ウルド）」と呼ぶ計画。過去へメールを送る実験を再開する際に告げられる。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "steins-gate-anime-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "steins-gate-operation-urd-dmail",
+      "text": "過去へメールを送ると過去が変わり、世界線が移動する。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "wikipedia-ja-steins-gate"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-operation-urd-volu",
+      "text": "世界樹の下から来た三人の乙女はウルズ、ヴェルザンディ、スクルドで、人の子らの命と運命を定めた。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」20節"
+    },
+    {
+      "id": "steins-gate-operation-urd-gylf",
+      "text": "三人のノルンは人の寿命を定める。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ギュルヴィたぶらかし」15章"
+    },
+    {
+      "id": "steins-gate-operation-urd-name",
+      "text": "「ウルズ」の名は「運命」を意味する。動詞「なる」の過去形に由来し、「なったもの」を表すともよく説明される。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-norns"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "名前の語源についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-operation-urd-cmp",
+      "text": "エッダのこの箇所は、三人を過去・現在・未来に割り当ててはいない。ウルズを「過去」と結びつけるのは名前の語源に基づく理解で、作品はそれに沿って名づけていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-steins-gate",
+    "steins-gate-anime-official",
+    "wikipedia-ja-steins-gate",
+    "poetic-edda",
+    "snorri-edda",
+    "wikipedia-en-norns"
+  ],
+  "articleIds": []
+}

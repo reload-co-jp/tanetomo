@@ -1,0 +1,209 @@
+{
+  "id": "golden-kamuy-hijikata",
+  "slug": "golden-kamuy-hijikata",
+  "name": "土方歳三",
+  "reading": "ひじかたとしぞう",
+  "workId": "golden-kamuy",
+  "seoTitle": "土方歳三（ゴールデンカムイ）の元ネタは？史実の最期と生存説",
+  "seoDescription": "『ゴールデンカムイ』の土方歳三は、実在の新選組副長その人。箱館での戦死、埋葬場所や生存説といった史実・伝承と、老いて生き延びた作品の設定を比べて解説します。",
+  "hook": {
+    "text": "新選組副長・土方歳三は、箱館で戦死した。だが『ゴールデンカムイ』の土方は、70歳を超えてなお刀を手に戦う。死んだはずの男は、どのように「生き延びた」のだろうか。",
+    "claimIds": [
+      "golden-kamuy-hijikata-death",
+      "golden-kamuy-hijikata-work",
+      "golden-kamuy-hijikata-age"
+    ]
+  },
+  "description": {
+    "text": "刺青の囚人たちを率いて網走監獄を脱獄した、元新選組副長。箱館で死んだはずが密かに生き延び、70歳を超えた今も蝦夷共和国の夢を追う。",
+    "claimIds": [
+      "golden-kamuy-hijikata-work",
+      "golden-kamuy-hijikata-age",
+      "golden-kamuy-hijikata-dream"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の新選組副長・土方歳三本人として登場する。「鬼の副長」という立場や、蝦夷地での戦いの経歴を受け継ぐ。一方、史実では箱館で戦死しているのに対し、作品では生き延びて長く幽閉されていたことになっている。埋葬場所が確定せず、生存説まで語られてきた人物だからこそ成り立つ「その後」の物語といえる。",
+    "claimIds": [
+      "golden-kamuy-hijikata-work",
+      "golden-kamuy-hijikata-dream",
+      "golden-kamuy-hijikata-life",
+      "golden-kamuy-hijikata-death",
+      "golden-kamuy-hijikata-legend",
+      "golden-kamuy-hijikata-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "hijikata-toshizo",
+      "label": "新選組の「鬼の副長」",
+      "inWork": {
+        "text": "元新選組副長で、刺青の囚人たちを率いる。",
+        "claimIds": ["golden-kamuy-hijikata-work"]
+      },
+      "inMyth": {
+        "text": "新選組副長として局長・近藤勇を支えた。",
+        "claimIds": ["golden-kamuy-hijikata-life"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "hijikata-toshizo",
+      "label": "箱館戦争と生存説",
+      "inWork": {
+        "text": "箱館から密かに落ち延び、監獄に幽閉されていた。",
+        "claimIds": ["golden-kamuy-hijikata-work"]
+      },
+      "inMyth": {
+        "text": "箱館で戦死したが、埋葬場所は確定せず、生存説も語られる。",
+        "claimIds": [
+          "golden-kamuy-hijikata-death",
+          "golden-kamuy-hijikata-legend"
+        ]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "hijikata-toshizo",
+      "label": "蝦夷地の新政権",
+      "inWork": {
+        "text": "蝦夷共和国の再興をめざす。",
+        "claimIds": ["golden-kamuy-hijikata-dream"]
+      },
+      "inMyth": {
+        "text": "榎本武揚を総裁とする蝦夷地の政権で、陸軍奉行並を務めた。",
+        "claimIds": ["golden-kamuy-hijikata-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作品の土方は、史実の経歴を戦死の直前まで受け継ぎ、そこから先を創作で描いている。若くして散った人物が老いた姿で現れる意外さが、このキャラクターの大きな魅力になっている。",
+      "claimIds": [
+        "golden-kamuy-hijikata-work",
+        "golden-kamuy-hijikata-age",
+        "golden-kamuy-hijikata-death",
+        "golden-kamuy-hijikata-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "元新選組副長",
+        "claimIds": ["golden-kamuy-hijikata-work"]
+      },
+      "inMyth": {
+        "text": "新選組副長",
+        "claimIds": ["golden-kamuy-hijikata-life"]
+      }
+    },
+    {
+      "label": "箱館戦争のあと",
+      "verdict": "different",
+      "inWork": {
+        "text": "密かに生き延び、幽閉される",
+        "claimIds": ["golden-kamuy-hijikata-work"]
+      },
+      "inMyth": {
+        "text": "明治2年5月11日に戦死",
+        "claimIds": ["golden-kamuy-hijikata-death"]
+      }
+    },
+    {
+      "label": "年齢",
+      "verdict": "different",
+      "inWork": {
+        "text": "70歳を超えた老人",
+        "claimIds": ["golden-kamuy-hijikata-age"]
+      },
+      "inMyth": {
+        "text": "数え35歳で没した",
+        "claimIds": ["golden-kamuy-hijikata-death"]
+      }
+    },
+    {
+      "label": "蝦夷地への思い",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "蝦夷共和国の再興をめざす",
+        "claimIds": ["golden-kamuy-hijikata-dream"]
+      },
+      "inMyth": {
+        "text": "蝦夷地の政権の幹部",
+        "claimIds": ["golden-kamuy-hijikata-life"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "golden-kamuy-hijikata-work",
+      "text": "元新選組副長で「鬼の副長」と呼ばれる。箱館から密かに落ち延び、月形の樺戸集治監、のちに網走監獄に幽閉されていた。刺青の囚人の脱獄を主導した。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-age",
+      "text": "齢は70を越え、銀白色の長髪と顎髭をもつ。若々しさから、人魚の肉を食べて不老不死になったと噂される。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-dream",
+      "text": "潰えた蝦夷共和国の再興をめざし、かつての盟友・永倉新八らと金塊を追う。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-life",
+      "text": "土方歳三は新選組副長で、旧幕府軍の指揮官として戊辰戦争を戦い、蝦夷地の政権では陸軍奉行並を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "本文「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-death",
+      "text": "明治2年5月11日、箱館で戦死した。数え35歳だった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭と箱館戦争の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-legend",
+      "text": "埋葬場所は確定しておらず、ロシアへ落ち延びたとする生存説も語られる。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "埋葬場所・生存説についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-hijikata-cmp",
+      "text": "作品は、史実では途切れた土方の生涯を「もし生き延びていたら」と引き延ばした創作と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-golden-kamuy",
+    "wikipedia-ja-golden-kamuy",
+    "wikipedia-ja-hijikata-toshizo"
+  ],
+  "articleIds": []
+}

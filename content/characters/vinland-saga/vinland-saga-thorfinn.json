@@ -1,0 +1,229 @@
+{
+  "id": "vinland-saga-thorfinn",
+  "slug": "vinland-saga-thorfinn",
+  "name": "トルフィン",
+  "reading": "とるふぃん",
+  "workId": "vinland-saga",
+  "spoiler": "奴隷編以降のトルフィンの変化",
+  "seoTitle": "トルフィン（ヴィンランド・サガ）のモデルは？サガの商人カルルセヴニ",
+  "seoDescription": "『ヴィンランド・サガ』の主人公トルフィンのモデルは、アイスランドの商人ソルフィン・カルルセヴニ。『赤毛のエイリークのサガ』が伝えるヴィンランド入植と作品の違いを解説します。",
+  "hook": {
+    "text": "短剣を手に、父の仇を追うトルフィン。だが、モデルとなったサガの人物は戦士ではなく、裕福な商人だった。しかも彼は、出会った人々に「剣を売るな」と命じている。",
+    "claimIds": [
+      "vinland-saga-thorfinn-work",
+      "vinland-saga-thorfinn-model",
+      "vinland-saga-thorfinn-merchant",
+      "vinland-saga-thorfinn-vinland"
+    ]
+  },
+  "description": {
+    "text": "主人公。父の仇を討つためヴァイキングの一団で育つが、復讐の相手を失い奴隷となる。やがて暴力を捨て、争いのない国をヴィンランドにつくろうと志す。",
+    "claimIds": ["vinland-saga-thorfinn-work", "vinland-saga-thorfinn-peace"]
+  },
+  "nameOrigin": {
+    "text": "サガに登場する商人ソルフィン（トルフィン）・カルルセヴニの名に由来する。",
+    "claimIds": [
+      "vinland-saga-thorfinn-model",
+      "vinland-saga-thorfinn-merchant"
+    ]
+  },
+  "relation": {
+    "type": "model",
+    "text": "ヴィンランドへ渡ったと伝わるアイスランドの商人、ソルフィン・カルルセヴニがモデル。名前と出身地、ヴィンランドをめざすこと、グズリーズとの縁が重なる。一方、父の復讐に生きる戦士としての前半生は作品独自の物語である。",
+    "claimIds": [
+      "vinland-saga-thorfinn-model",
+      "vinland-saga-thorfinn-work",
+      "vinland-saga-thorfinn-peace",
+      "vinland-saga-thorfinn-wife",
+      "vinland-saga-thorfinn-merchant",
+      "vinland-saga-thorfinn-vinland",
+      "vinland-saga-thorfinn-gudrid",
+      "vinland-saga-thorfinn-cmp"
+    ]
+  },
+  "originNoun": "サガ",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "thorfinn-karlsefni",
+      "label": "ソルフィン・カルルセヴニ",
+      "inWork": {
+        "text": "アイスランド育ちのトルフィン。",
+        "claimIds": [
+          "vinland-saga-thorfinn-work",
+          "vinland-saga-thorfinn-model"
+        ]
+      },
+      "inMyth": {
+        "text": "アイスランドの裕福な商人ソルフィン。",
+        "claimIds": ["vinland-saga-thorfinn-merchant"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "thorfinn-karlsefni",
+      "label": "ヴィンランドへの入植",
+      "inWork": {
+        "text": "ヴィンランドでの国づくりをめざす。",
+        "claimIds": ["vinland-saga-thorfinn-peace"]
+      },
+      "inMyth": {
+        "text": "仲間とヴィンランドへ渡り、先住の人々と交易した。",
+        "claimIds": ["vinland-saga-thorfinn-vinland"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "thorfinn-karlsefni",
+      "label": "武器から離れる姿勢",
+      "inWork": {
+        "text": "暴力を嫌うようになる。",
+        "claimIds": ["vinland-saga-thorfinn-peace"]
+      },
+      "inMyth": {
+        "text": "先住の人々に剣や槍を売ることを禁じた。",
+        "claimIds": ["vinland-saga-thorfinn-vinland"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "サガはカルルセヴニの少年時代を詳しく語らない。作品はその前に戦士としての過酷な半生を置き、なぜ彼が新しい土地をめざすのかを描いている。",
+      "claimIds": [
+        "vinland-saga-thorfinn-work",
+        "vinland-saga-thorfinn-peace",
+        "vinland-saga-thorfinn-merchant",
+        "vinland-saga-thorfinn-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "出身",
+      "verdict": "common",
+      "inWork": {
+        "text": "アイスランド",
+        "claimIds": ["vinland-saga-thorfinn-work"]
+      },
+      "inMyth": {
+        "text": "アイスランド",
+        "claimIds": ["vinland-saga-thorfinn-merchant"]
+      }
+    },
+    {
+      "label": "若いころ",
+      "verdict": "different",
+      "inWork": {
+        "text": "仇を追う戦士",
+        "claimIds": ["vinland-saga-thorfinn-work"]
+      },
+      "inMyth": {
+        "text": "航海して商いをする",
+        "claimIds": ["vinland-saga-thorfinn-merchant"]
+      }
+    },
+    {
+      "label": "ヴィンランド",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "争いのない国をつくろうとする",
+        "claimIds": ["vinland-saga-thorfinn-peace"]
+      },
+      "inMyth": {
+        "text": "移住を試み、交易する",
+        "claimIds": ["vinland-saga-thorfinn-vinland"]
+      }
+    },
+    {
+      "label": "グズリーズ",
+      "verdict": "common",
+      "inWork": {
+        "text": "旅の途中で出会う",
+        "claimIds": ["vinland-saga-thorfinn-wife"]
+      },
+      "inMyth": {
+        "text": "カルルセヴニの妻",
+        "claimIds": ["vinland-saga-thorfinn-gudrid"]
+      }
+    },
+    {
+      "label": "父の復讐",
+      "verdict": "original",
+      "inWork": {
+        "text": "アシェラッドを仇として追う",
+        "claimIds": ["vinland-saga-thorfinn-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vinland-saga-thorfinn-work",
+      "text": "アイスランドで育ち、父トールズやレイフから聞いたヴィンランドに憧れる。父の仇アシェラッドを討つため戦場に身を置くが、のちに奴隷となる。小柄で敏捷、短剣を使う。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "vinland-saga-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "vinland-saga-thorfinn-peace",
+      "text": "農場での生活のなかで暴力を嫌うようになり、ヴィンランドでの国づくりをめざす。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorfinn-wife",
+      "text": "旅の途中で、レイフの義妹グズリーズと出会う。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorfinn-model",
+      "text": "モデルは、11世紀に実在したといわれるアイスランド商人ソルフィン・ソルザルソンである。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorfinn-merchant",
+      "text": "ソルフィン・カルルセヴニは、よい家柄の裕福な男で、航海をして商いをしていた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7章"
+    },
+    {
+      "id": "vinland-saga-thorfinn-vinland",
+      "text": "カルルセヴニは仲間とヴィンランドへ渡り、先住の人々と交易した。剣や槍を売ることは禁じた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8〜11章"
+    },
+    {
+      "id": "vinland-saga-thorfinn-gudrid",
+      "text": "サガでは、グズリーズがカルルセヴニの妻となる。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7章・第16章"
+    },
+    {
+      "id": "vinland-saga-thorfinn-cmp",
+      "text": "サガの人物は商人であり、復讐に生きた少年時代は作品が加えたものである。武器の売買を禁じた逸話は、暴力から離れようとする主人公の姿と響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vinland-saga",
+    "vinland-saga-official",
+    "wikipedia-ja-vinland-saga",
+    "eiriks-saga-rauda"
+  ],
+  "articleIds": []
+}

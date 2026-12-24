@@ -1,0 +1,160 @@
+{
+  "id": "blue-archive-shiroko-anubis",
+  "slug": "blue-archive-shiroko-anubis",
+  "name": "アヌビス（シロコ＊テラー）",
+  "reading": "あぬびす",
+  "alternativeNames": ["シロコ＊テラー", "砂狼シロコ"],
+  "workId": "blue-archive",
+  "spoiler": "最終編の物語とシロコ＊テラーの正体",
+  "seoTitle": "シロコ＊テラー（ブルーアーカイブ）の元ネタは？死者の神アヌビス",
+  "seoDescription": "『ブルーアーカイブ』のシロコ＊テラーの元ネタは、エジプト神話の神アヌビス。死者の審判に立ち会う神の名が、別の世界から来たシロコにどう重ねられているかを解説します。",
+  "hook": {
+    "text": "仲間思いの砂狼シロコと同じ顔をした少女が、世界を滅ぼす側に立つ。彼女に与えられた名は「アヌビス」。死者の審判に立ち会う、エジプトの神の名である。",
+    "claimIds": [
+      "blue-archive-shiroko-anubis-work",
+      "blue-archive-shiroko-anubis-scale"
+    ]
+  },
+  "description": {
+    "text": "別の世界からやって来た、もう一人の砂狼シロコ。「アヌビス」とも呼ばれ、「色彩」の側に立ってキヴォトスに終わりをもたらそうとする。",
+    "claimIds": [
+      "blue-archive-shiroko-anubis-work",
+      "blue-archive-shiroko-anubis-name"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "死者の審判に立ち会うエジプトの神アヌビスの名が、別の世界から来たシロコの呼び名に使われている。死に関わる神の名は、世界の終わりを背負った彼女の立場に重なる。いっぽう、物語のアヌビスは救い出される存在でもあり、これは作品独自の展開である。",
+    "claimIds": [
+      "blue-archive-shiroko-anubis-work",
+      "blue-archive-shiroko-anubis-rescue",
+      "blue-archive-shiroko-anubis-scale",
+      "blue-archive-shiroko-anubis-cmp"
+    ]
+  },
+  "originNoun": "エジプト神話",
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "anubis",
+      "label": "死者を導く神アヌビス",
+      "inWork": {
+        "text": "別の世界のシロコが「アヌビス」と呼ばれる。",
+        "claimIds": ["blue-archive-shiroko-anubis-work"]
+      },
+      "inMyth": {
+        "text": "ジャッカルの頭をもち、死者の審判に立ち会う神。",
+        "claimIds": ["blue-archive-shiroko-anubis-scale"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "anubis",
+      "label": "終わりに立ち会う者",
+      "inWork": {
+        "text": "キヴォトスに滅びをもたらす側に立つ。",
+        "claimIds": ["blue-archive-shiroko-anubis-work"]
+      },
+      "inMyth": {
+        "text": "死者の心臓を量る天秤に立ち会う。",
+        "claimIds": ["blue-archive-shiroko-anubis-scale"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のアヌビスは、人を滅ぼす神ではなく、死者の審判に立ち会う神である。作品は死の神としての名の響きを使いながら、最後には彼女自身を救いの手の届く場所に置いている。",
+      "claimIds": [
+        "blue-archive-shiroko-anubis-work",
+        "blue-archive-shiroko-anubis-rescue",
+        "blue-archive-shiroko-anubis-scale",
+        "blue-archive-shiroko-anubis-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "死との関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "世界に滅びをもたらす側に立つ",
+        "claimIds": ["blue-archive-shiroko-anubis-work"]
+      },
+      "inMyth": {
+        "text": "死者の審判に立ち会う",
+        "claimIds": ["blue-archive-shiroko-anubis-scale"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "もう一人の「砂狼」シロコ",
+        "claimIds": [
+          "blue-archive-shiroko-anubis-work",
+          "blue-archive-shiroko-anubis-name"
+        ]
+      },
+      "inMyth": {
+        "text": "ジャッカルの頭をもつ神",
+        "claimIds": ["blue-archive-shiroko-anubis-scale"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "original",
+      "inWork": {
+        "text": "救い出され、新しい道を歩む",
+        "claimIds": ["blue-archive-shiroko-anubis-rescue"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "blue-archive-shiroko-anubis-work",
+      "text": "別の世界の砂狼シロコで、「アヌビス」とも呼ばれる。より大きな力「色彩」に仕え、キヴォトスを脅かす。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-en-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-shiroko-anubis-rescue",
+      "text": "戦いののち、別の世界の先生の願いを受けて救い出され、新しい道を歩み始める。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-en-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-shiroko-anubis-name",
+      "text": "物語では「シロコ＊テラー」の名で現れる。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-ja-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-shiroko-anubis-scale",
+      "text": "「死者の書」の挿絵では、ジャッカルの頭のアヌビスが、死者の心臓を量る天秤に立ち会う。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "blue-archive-shiroko-anubis-cmp",
+      "text": "終わりを迎えた世界から来た者に、死者の審判に立ち会う神の名を重ねた設定と読める。姓の「砂狼」と、砂漠のイヌ科の動物の頭をもつ神も響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-blue-archive",
+    "wikipedia-en-blue-archive",
+    "wikipedia-ja-blue-archive",
+    "book-of-the-dead"
+  ],
+  "articleIds": []
+}

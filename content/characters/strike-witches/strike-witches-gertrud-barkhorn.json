@@ -1,0 +1,220 @@
+{
+  "id": "strike-witches-gertrud-barkhorn",
+  "slug": "strike-witches-gertrud-barkhorn",
+  "name": "ゲルトルート・バルクホルン",
+  "reading": "げるとるーと・ばるくほるん",
+  "workId": "strike-witches",
+  "seoTitle": "ゲルトルート・バルクホルンの元ネタは？史上2位の撃墜王",
+  "seoDescription": "『ストライクウィッチーズ』のゲルトルート・バルクホルンの元ネタは、認定撃墜数史上2位のゲルハルト・バルクホルン。ハルトマンとの関係など、史実と作品を比べて解説します。",
+  "hook": {
+    "text": "だらしない相棒を叱る堅物のエース。この名コンビには、実在のモデルがいる。史上ただ二人、認定撃墜数が300を超えたパイロットたちだ。",
+    "claimIds": [
+      "strike-witches-gertrud-barkhorn-strict",
+      "strike-witches-gertrud-barkhorn-work",
+      "strike-witches-gertrud-barkhorn-life"
+    ]
+  },
+  "description": {
+    "text": "第501統合戦闘航空団のウィッチ。規律を重んじる堅物の大尉で、自由気ままなハルトマンの面倒を見る。妹を何よりも大切にしている。",
+    "claimIds": [
+      "strike-witches-gertrud-barkhorn-work",
+      "strike-witches-gertrud-barkhorn-strict",
+      "strike-witches-gertrud-barkhorn-sister"
+    ]
+  },
+  "relation": {
+    "type": "model",
+    "text": "ドイツの戦闘機パイロット、ゲルハルト・バルクホルンがモデル。名前と第52戦闘航空団の出身であることが重なり、ハルトマンと並ぶエースという立場も共通する。厳格な性格、妹への愛情、怪力の魔法は作品が加えた個性である。",
+    "claimIds": [
+      "strike-witches-gertrud-barkhorn-work",
+      "strike-witches-gertrud-barkhorn-strict",
+      "strike-witches-gertrud-barkhorn-sister",
+      "strike-witches-gertrud-barkhorn-power",
+      "strike-witches-gertrud-barkhorn-named",
+      "strike-witches-gertrud-barkhorn-life",
+      "strike-witches-gertrud-barkhorn-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "gerhard-barkhorn",
+      "label": "ゲルハルト・バルクホルン",
+      "inWork": {
+        "text": "ゲルトルート・バルクホルン。登場人物の名は実在のパイロットにちなむ。",
+        "claimIds": ["strike-witches-gertrud-barkhorn-named"]
+      },
+      "inMyth": {
+        "text": "ドイツの戦闘機パイロット、ゲルハルト・バルクホルン。",
+        "claimIds": ["strike-witches-gertrud-barkhorn-life"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "gerhard-barkhorn",
+      "label": "ハルトマンと並ぶエース",
+      "inWork": {
+        "text": "ハルトマンと同じ部隊の出身で、高い撃墜数を誇る。",
+        "claimIds": ["strike-witches-gertrud-barkhorn-work"]
+      },
+      "inMyth": {
+        "text": "認定撃墜数は、ハルトマンに次ぐ史上2位。",
+        "claimIds": ["strike-witches-gertrud-barkhorn-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実では、認定撃墜数が300を超えたのはハルトマンとバルクホルンの二人だけだった。作品は同じ部屋で暮らす正反対の二人として描き、数字の上での並びを、にぎやかな友情に変えている。",
+      "claimIds": [
+        "strike-witches-gertrud-barkhorn-work",
+        "strike-witches-gertrud-barkhorn-strict",
+        "strike-witches-gertrud-barkhorn-life",
+        "strike-witches-gertrud-barkhorn-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "所属部隊",
+      "verdict": "common",
+      "inWork": {
+        "text": "第52戦闘航空団の出身",
+        "claimIds": ["strike-witches-gertrud-barkhorn-work"]
+      },
+      "inMyth": {
+        "text": "第52戦闘航空団など",
+        "claimIds": ["strike-witches-gertrud-barkhorn-life"]
+      }
+    },
+    {
+      "label": "ハルトマンとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "世話を焼き、叱る戦友",
+        "claimIds": ["strike-witches-gertrud-barkhorn-strict"]
+      },
+      "inMyth": {
+        "text": "撃墜数で並び立つ二人",
+        "claimIds": ["strike-witches-gertrud-barkhorn-life"]
+      }
+    },
+    {
+      "label": "戦った相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "異形の敵ネウロイ",
+        "claimIds": ["strike-witches-gertrud-barkhorn-work"]
+      },
+      "inMyth": {
+        "text": "東部戦線の敵機",
+        "claimIds": ["strike-witches-gertrud-barkhorn-enemy"]
+      }
+    },
+    {
+      "label": "怪力",
+      "verdict": "original",
+      "inWork": {
+        "text": "重い機関銃を両手で扱う",
+        "claimIds": ["strike-witches-gertrud-barkhorn-power"]
+      }
+    },
+    {
+      "label": "妹",
+      "verdict": "original",
+      "inWork": {
+        "text": "負傷した妹を大切にする",
+        "claimIds": ["strike-witches-gertrud-barkhorn-sister"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "strike-witches-gertrud-barkhorn-work",
+      "text": "カールスラント空軍の第52戦闘航空団出身のウィッチ。18歳の大尉で、高い撃墜数を誇る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-strict",
+      "text": "規律に厳しく、だらしのないハルトマンをよく叱る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-sister",
+      "text": "戦いで負傷した妹クリスティアーネを深く愛し、妹に似た宮藤芳佳を気にかける。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-power",
+      "text": "固有魔法は怪力で、重い機関銃を両手に持って戦う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-named",
+      "text": "登場人物の名は実在のパイロットにちなみ、ストライカーユニットは実在の航空機をもとにしている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-life",
+      "text": "ゲルハルト・バルクホルンは第52戦闘航空団などで戦い、ハルトマンに次ぐ301機の撃墜を認定された。300機を超えたのはこの二人だけである。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-gerhard-barkhorn"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-enemy",
+      "text": "バルクホルンの撃墜は、すべて東部戦線でのものである。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-gerhard-barkhorn"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-gertrud-barkhorn-cmp",
+      "text": "部隊の仲間であり、並び立つ戦績をもつ二人という史実の関係が、作品の名コンビに生かされていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-strike-witches",
+    "wikipedia-en-strike-witches-characters",
+    "wikipedia-en-gerhard-barkhorn"
+  ],
+  "articleIds": []
+}

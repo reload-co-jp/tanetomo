@@ -1,0 +1,71 @@
+{
+  "id": "hijikata-toshizo",
+  "slug": "hijikata-toshizo",
+  "name": "土方歳三",
+  "reading": "ひじかたとしぞう",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["新選組副長", "旧幕府軍の指揮官"],
+  "mythologyIds": ["modern-japan"],
+  "description": "幕末の新選組副長（1835〜1869年）。武蔵国多摩郡石田村の豪農の家に生まれ、局長・近藤勇の右腕として新選組を支えた。戊辰戦争では旧幕府軍の指揮官として各地を転戦し、蝦夷地で陸軍奉行並となった。明治2年5月11日、箱館で戦死した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "箱館での最期"
+    },
+    {
+      "type": "paragraph",
+      "text": "戊辰戦争が始まると、土方は旧幕府軍とともに北へ向かい、蝦夷地の五稜郭に入りました。榎本武揚を総裁とする政権では陸軍奉行並を務めています。",
+      "claimIds": ["fg-hijikata-toshizo-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "明治2年（1869年）5月11日、新政府軍の箱館総攻撃のなか、孤立した弁天台場の味方を救うため出陣し、戦死しました。",
+      "claimIds": ["fg-hijikata-toshizo-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "遺体の行方と生存説"
+    },
+    {
+      "type": "paragraph",
+      "text": "遺体が埋葬された場所は確定していません。生き延びてロシアへ渡ったとする話も語られていますが、史実とは認められていません。",
+      "claimIds": ["fg-hijikata-toshizo-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-hijikata-toshizo-1",
+      "text": "土方歳三は天保6年（1835年）に武蔵国多摩郡石田村で生まれ、新選組副長となった。蝦夷地の榎本武揚の政権では陸軍奉行並を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "本文「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-hijikata-toshizo-2",
+      "text": "明治2年5月11日、新政府軍の箱館総攻撃のなか、孤立した弁天台場を救うため出陣し、戦死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "箱館戦争についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-hijikata-toshizo-3",
+      "text": "埋葬場所は確定しておらず、ロシアへ落ち延びたとする生存説も語られる。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "埋葬場所・生存説についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["death-of-hijikata"],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-hijikata-toshizo"]
+}

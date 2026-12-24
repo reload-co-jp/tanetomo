@@ -1,0 +1,57 @@
+{
+  "id": "norns",
+  "slug": "norns",
+  "name": "ノルン",
+  "reading": "のるん",
+  "originalName": "nornir",
+  "romanized": "Norns",
+  "alternativeNames": ["ウルズ", "ヴェルザンディ", "スクルド"],
+  "type": "god",
+  "roles": ["運命の女神"],
+  "mythologyIds": ["norse"],
+  "description": "北欧神話で人の運命を定める女性たち。世界樹のそばの泉のほとりに住むウルズ、ヴェルザンディ、スクルドの三人がよく知られる。スノッリは、このほかにも、生まれてくる子のもとを訪れて寿命を定めるノルンが大勢いると語る。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "泉のほとりの三人"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古エッダ』の「巫女の予言」は、世界樹の下から来た三人の賢い乙女がウルズ、ヴェルザンディ、スクルドと呼ばれ、人の子らの命と運命を定めたと歌います。",
+      "claimIds": ["fg-norns-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大勢のノルン"
+    },
+    {
+      "type": "paragraph",
+      "text": "『散文エッダ』によれば、ノルンは三人だけではありません。子どもが生まれるたびに訪れて寿命を定める者たちがおり、神々の血筋、妖精の血筋、小人の血筋の者がいるといいます。",
+      "claimIds": ["fg-norns-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-norns-1",
+      "text": "世界樹の下から来た三人の乙女はウルズ、ヴェルザンディ、スクルドで、掟を定め、人の子らの命と運命を定めた。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」20節"
+    },
+    {
+      "id": "fg-norns-2",
+      "text": "ウルズ、ヴェルザンディ、スクルドの三人は人の寿命を定め、ノルンと呼ばれる。ほかにも子どもの誕生のたびに訪れるノルンが多くいて、神々・妖精・小人の血筋の者がいる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ギュルヴィたぶらかし」15章"
+    }
+  ],
+  "relatedFigureIds": ["odin"],
+  "relatedStoryIds": ["norns-at-the-well"],
+  "articleIds": [],
+  "sourceIds": ["poetic-edda", "snorri-edda"]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "steins-gate-john-titor",
+  "slug": "steins-gate-john-titor",
+  "name": "ジョン・タイター",
+  "reading": "じょん・たいたー",
+  "workId": "steins-gate",
+  "spoiler": "ジョン・タイターの正体",
+  "seoTitle": "ジョン・タイター（シュタインズ・ゲート）の元ネタは？実在した書き込み",
+  "seoDescription": "『STEINS;GATE』のジョン・タイターの元ネタは、2000年に2036年から来たと名乗った自称タイムトラベラー。世界線の説明や正体について、現実の書き込みと作品を比べます。",
+  "hook": {
+    "text": "ゲームのために作られた架空の未来人。そう思うかもしれない。だがジョン・タイターを名乗る書き込みは、2000年のアメリカの掲示板に本当に残されている。",
+    "claimIds": ["steins-gate-john-titor-work", "steins-gate-john-titor-post"]
+  },
+  "description": {
+    "text": "ネット掲示板に現れた、2036年から来たと名乗る人物。時間を支配しようとする組織の存在を警告し、岡部倫太郎に「救世主になってほしい」と呼びかける。",
+    "claimIds": ["steins-gate-john-titor-work", "steins-gate-john-titor-savior"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "2000年にアメリカの掲示板に現れた、同じ名の自称タイムトラベラーをもとにしている。2036年から来たという主張や、「世界線」を移る時間旅行の説明を受け継ぐ。一方、現れる時と場所を2010年の日本に移し、正体を物語の登場人物とした点は作品独自の設定である。",
+    "claimIds": [
+      "steins-gate-john-titor-work",
+      "steins-gate-john-titor-suzuha",
+      "steins-gate-john-titor-core",
+      "steins-gate-john-titor-post",
+      "steins-gate-john-titor-line",
+      "steins-gate-john-titor-cmp"
+    ]
+  },
+  "originNoun": "現実の書き込み",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "john-titor",
+      "label": "ジョン・タイター",
+      "inWork": {
+        "text": "掲示板に現れる未来人ジョン・タイター。",
+        "claimIds": ["steins-gate-john-titor-work"]
+      },
+      "inMyth": {
+        "text": "2036年から来たと名乗り、掲示板に書き込んだ人物。",
+        "claimIds": ["steins-gate-john-titor-post"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "john-titor",
+      "label": "世界線",
+      "inWork": {
+        "text": "過去を変えると別の世界線へ移る。",
+        "claimIds": ["steins-gate-john-titor-core"]
+      },
+      "inMyth": {
+        "text": "時間旅行は、異なる世界線への移動だと説明した。",
+        "claimIds": ["steins-gate-john-titor-line"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "現実のタイターの正体は今も確定していない。作品は「もし本当に未来人だったら」という仮定から、書き込みの主に名前と顔と使命を与えた。",
+      "claimIds": [
+        "steins-gate-john-titor-suzuha",
+        "steins-gate-john-titor-hoax",
+        "steins-gate-john-titor-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "現れた場所",
+      "verdict": "common",
+      "inWork": {
+        "text": "ネット掲示板",
+        "claimIds": ["steins-gate-john-titor-work"]
+      },
+      "inMyth": {
+        "text": "アメリカのネット掲示板",
+        "claimIds": ["steins-gate-john-titor-post"]
+      }
+    },
+    {
+      "label": "時間旅行の説明",
+      "verdict": "common",
+      "inWork": {
+        "text": "世界線の移動",
+        "claimIds": ["steins-gate-john-titor-core"]
+      },
+      "inMyth": {
+        "text": "異なる世界線への移動",
+        "claimIds": ["steins-gate-john-titor-line"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "未来から来た鈴羽",
+        "claimIds": ["steins-gate-john-titor-suzuha"]
+      },
+      "inMyth": {
+        "text": "不明。創作とする調査がある",
+        "claimIds": ["steins-gate-john-titor-hoax"]
+      }
+    },
+    {
+      "label": "岡部への依頼",
+      "verdict": "original",
+      "inWork": {
+        "text": "救世主になってほしいと頼む",
+        "claimIds": ["steins-gate-john-titor-savior"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "steins-gate-john-titor-work",
+      "text": "ネット掲示板に現れ、未来人を自称する人物。研究機関SERNを警戒するよう書き込み、岡部と連絡を取る。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "wikipedia-ja-steins-gate"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-savior",
+      "text": "岡部に「救世主になってほしい」というメールを送る。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "steins-gate-anime-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "steins-gate-john-titor-suzuha",
+      "text": "その正体は、未来から来た阿万音鈴羽である。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "wikipedia-en-steins-gate-characters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-core",
+      "text": "物語の核には、ネット上に現れた自称未来人ジョン・タイターの語った内容が組み込まれている。",
+      "classification": "creative",
+      "sourceIds": ["work-steins-gate", "wikipedia-ja-steins-gate"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-post",
+      "text": "2000年11月、2036年から来たと名乗る人物がアメリカの掲示板に書き込みを始めた。フロリダの兵士だと語った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-john-titor", "wikipedia-en-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-john-titor: 投稿についての節、wikipedia-ja-john-titor: 概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-line",
+      "text": "タイターは、時間旅行は異なる世界線への移動だと説明した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "タイムトラベルの理論についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-hoax",
+      "text": "2009年の調査は、フロリダの弁護士とその兄弟による創作の可能性を指摘した。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-en-john-titor"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "正体の調査についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "steins-gate-john-titor-cmp",
+      "text": "正体不明の書き込みという現実の謎に、物語の側から一つの「答え」を与えた設定と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-steins-gate",
+    "wikipedia-ja-steins-gate",
+    "steins-gate-anime-official",
+    "wikipedia-en-steins-gate-characters",
+    "wikipedia-ja-john-titor",
+    "wikipedia-en-john-titor"
+  ],
+  "articleIds": []
+}

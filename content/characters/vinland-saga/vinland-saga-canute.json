@@ -1,0 +1,177 @@
+{
+  "id": "vinland-saga-canute",
+  "slug": "vinland-saga-canute",
+  "name": "クヌート",
+  "reading": "くぬーと",
+  "alternativeNames": ["カヌート"],
+  "workId": "vinland-saga",
+  "spoiler": "スヴェン王の死とクヌートの即位",
+  "seoTitle": "クヌート（ヴィンランド・サガ）は実在した？史実のクヌート大王との違い",
+  "seoDescription": "『ヴィンランド・サガ』のクヌートは、イングランド、デンマーク、ノルウェーの王となった実在の人物。年代記が伝える即位の経緯と、作品の創作を比べて解説します。",
+  "hook": {
+    "text": "従者の陰に隠れ、口もきけなかった王子が、やがて北の海をまたぐ大国の王になる。『ヴィンランド・サガ』のクヌートは、三つの国を治めた実在の王である。",
+    "claimIds": [
+      "vinland-saga-canute-work",
+      "vinland-saga-canute-king",
+      "vinland-saga-canute-empire"
+    ]
+  },
+  "description": {
+    "text": "デンマーク王スヴェンの息子。人前で口もきけない臆病な王子だったが、従者ラグナルの死を機に、王として生きる覚悟を固める。",
+    "claimIds": ["vinland-saga-canute-work", "vinland-saga-canute-king"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "11世紀に実在したデンマークの王子で、のちにイングランドなどの王となったクヌートその人として登場する。父スヴェンの死後に軍を率い、イングランドを手に入れる大筋は史実と重なる。臆病な性格や、父の死の真相は作品が加えた物語である。",
+    "claimIds": [
+      "vinland-saga-canute-work",
+      "vinland-saga-canute-king",
+      "vinland-saga-canute-chosen",
+      "vinland-saga-canute-england",
+      "vinland-saga-canute-empire",
+      "vinland-saga-canute-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "cnut-the-great",
+      "label": "デンマークの王子",
+      "inWork": {
+        "text": "王位継承権第二位の王子。",
+        "claimIds": ["vinland-saga-canute-work"]
+      },
+      "inMyth": {
+        "text": "スヴェンの死後、艦隊に王として選ばれた。",
+        "claimIds": ["vinland-saga-canute-chosen"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "cnut-the-great",
+      "label": "イングランドの征服",
+      "inWork": {
+        "text": "父の死後、イングランドとデンマークの王となる。",
+        "claimIds": ["vinland-saga-canute-king"]
+      },
+      "inMyth": {
+        "text": "エドマンド王の死を受けて、イングランド全土を治めた。",
+        "claimIds": ["vinland-saga-canute-england"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "年代記はクヌートの内面をほとんど語らない。作品はその空白に、気弱な王子が冷徹な王へ変わっていく過程を描き入れている。",
+      "claimIds": [
+        "vinland-saga-canute-work",
+        "vinland-saga-canute-chosen",
+        "vinland-saga-canute-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "父",
+      "verdict": "common",
+      "inWork": {
+        "text": "デンマーク王スヴェン",
+        "claimIds": ["vinland-saga-canute-king"]
+      },
+      "inMyth": {
+        "text": "デンマーク王スヴェン",
+        "claimIds": ["vinland-saga-canute-chosen"]
+      }
+    },
+    {
+      "label": "王になる過程",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父の殺害後、代理を宣言する",
+        "claimIds": ["vinland-saga-canute-king"]
+      },
+      "inMyth": {
+        "text": "父の死後、艦隊に王に選ばれる",
+        "claimIds": ["vinland-saga-canute-chosen"]
+      }
+    },
+    {
+      "label": "支配した国",
+      "verdict": "common",
+      "inWork": {
+        "text": "イングランドとデンマーク",
+        "claimIds": ["vinland-saga-canute-king"]
+      },
+      "inMyth": {
+        "text": "ノルウェーを加えた三国",
+        "claimIds": ["vinland-saga-canute-empire"]
+      }
+    },
+    {
+      "label": "従者ラグナルの死",
+      "verdict": "original",
+      "inWork": {
+        "text": "王として目覚めるきっかけ",
+        "claimIds": ["vinland-saga-canute-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vinland-saga-canute-work",
+      "text": "デンマークの王位継承権第二位の王子。臆病な性格で、従者ラグナル以外とは口をきかない。ラグナルの死をきっかけに、王位を継ぐ者として生きる覚悟を決める。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "vinland-saga-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "vinland-saga-canute-king",
+      "text": "アシェラッドが父スヴェン王を殺したのち、王の代理を宣言する。その後、イングランドとデンマークの王となる。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-canute-chosen",
+      "text": "スヴェンが没すると、艦隊の者たちは皆クヌートを王に選んだ。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1014年の条"
+    },
+    {
+      "id": "vinland-saga-canute-england",
+      "text": "エドマンド王と国を分けたのち、エドマンドの死を受けて、1017年にイングランド全土の統治を引き受けた。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1016年・1017年の条"
+    },
+    {
+      "id": "vinland-saga-canute-empire",
+      "text": "クヌートはイングランド、デンマーク、ノルウェーの王となり、その支配は北海帝国とも呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-cnut"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-canute-cmp",
+      "text": "従者の死による変貌や、父王の死をめぐる陰謀は、史実の王の即位に人間的な葛藤を与える創作と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vinland-saga",
+    "vinland-saga-official",
+    "wikipedia-ja-vinland-saga",
+    "anglo-saxon-chronicle",
+    "wikipedia-en-cnut"
+  ],
+  "articleIds": []
+}

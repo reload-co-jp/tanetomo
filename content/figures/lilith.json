@@ -1,0 +1,58 @@
+{
+  "id": "lilith",
+  "slug": "lilith",
+  "name": "リリス",
+  "reading": "りりす",
+  "originalName": "לִילִית",
+  "romanized": "Lilith",
+  "alternativeNames": [],
+  "type": "demon",
+  "roles": ["夜の魔女", "アダムの最初の妻"],
+  "mythologyIds": ["biblical-tradition"],
+  "description": "ユダヤの伝承に登場する女性の悪霊。『イザヤ書』に名が見え、のちの文献では長い髪や翼をもつ夜の存在として語られる。中世の『ベン・シラのアルファベット』では、アダムと対等であることを求めて彼のもとを去った、最初の妻とされる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "夜の悪霊"
+    },
+    {
+      "type": "paragraph",
+      "text": "リリスの名は『イザヤ書』34章の、荒れ果てた土地の描写に現れます。聖書以後の文献では夜の悪霊として詳しく語られ、長い髪で人を惑わすとされました。",
+      "claimIds": ["fg-lilith-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アダムのもとを去った妻"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ベン・シラのアルファベット』は、リリスをアダムと同じ土から造られた最初の妻とします。対等に扱われることを求めたリリスはアダムと争い、彼のもとを去りました。三人の天使が連れ戻しに行きますが、リリスは帰ることを拒みます。",
+      "claimIds": ["fg-lilith-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-lilith-1",
+      "text": "リリスの名は『イザヤ書』34:14に見える。聖書以後の文献では夜の悪霊として詳しく語られ、長い髪をもつ誘惑者とされる。",
+      "classification": "fact",
+      "sourceIds": ["jewish-encyclopedia-lilith"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「LILITH」の項：聖書と聖書以後の文献についての記述"
+    },
+    {
+      "id": "fg-lilith-2",
+      "text": "『ベン・シラのアルファベット』では、リリスはアダムと同じ土から造られた最初の妻で、対等を求めて争い、去った。三人の天使が遣わされたが、戻ることを拒んだ。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-lilith"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『ベン・シラのアルファベット』についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": ["adam"],
+  "relatedStoryIds": ["lilith-leaves-adam"],
+  "articleIds": [],
+  "sourceIds": ["jewish-encyclopedia-lilith", "wikipedia-ja-lilith"]
+}

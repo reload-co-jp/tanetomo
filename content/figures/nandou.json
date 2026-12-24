@@ -1,0 +1,39 @@
+{
+  "id": "nandou",
+  "slug": "nandou",
+  "name": "南斗",
+  "reading": "なんと",
+  "originalName": "南斗",
+  "romanized": "Nándǒu",
+  "alternativeNames": ["南斗星君", "南斗六星"],
+  "type": "personification",
+  "roles": ["生を司る星"],
+  "mythologyIds": ["chinese"],
+  "description": "南斗六星を神格化した存在。『捜神記』では、北斗と囲碁を打つ人の姿で現れ、早死にする運命の青年を哀れんで、寿命を十九歳から九十歳に書きかえる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "十九を九十に"
+    },
+    {
+      "type": "paragraph",
+      "text": "酒と干し肉のもてなしを受けた南斗は、「ごちそうになって情けをかけないわけにはいくまい」と北斗をなだめます。帳簿には青年の寿命が十九歳と書かれていましたが、南斗は筆をとり、九十歳まで生きられるようにしてやりました。",
+      "claimIds": ["fg-nandou-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nandou-1",
+      "text": "南側の人は、酒と干し肉をもらって情けをかけないのかと言い、寿命が十九歳とある文書に筆を入れて、九十歳まで生きられるようにした。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    }
+  ],
+  "relatedFigureIds": ["beidou"],
+  "relatedStoryIds": ["guan-lu-and-the-two-stars"],
+  "articleIds": [],
+  "sourceIds": ["soushenji"]
+}

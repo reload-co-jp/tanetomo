@@ -1,0 +1,161 @@
+{
+  "id": "vinland-saga-vinland",
+  "slug": "vinland-saga-vinland",
+  "kind": "setting",
+  "name": "ヴィンランド",
+  "reading": "ゔぃんらんど",
+  "workId": "vinland-saga",
+  "seoTitle": "ヴィンランドとは？『ヴィンランド・サガ』の舞台とサガの記述",
+  "seoDescription": "『ヴィンランド・サガ』のヴィンランドの元ネタは、『赤毛のエイリークのサガ』が語る海の向こうの豊かな土地。レイフの発見とカルルセヴニの入植を、作品と比べて解説します。",
+  "hook": {
+    "text": "争いのない土地としてトルフィンがめざすヴィンランド。だが、もとになったサガで入植者たちを待っていたのは、終わりの見えない争いだった。",
+    "claimIds": ["vinland-saga-vinland-goal", "vinland-saga-vinland-fear"]
+  },
+  "description": {
+    "text": "はるか西の海の向こうにあると語られる豊かな土地。幼いトルフィンの憧れであり、のちに争いのない国をつくる目標の地となる。",
+    "claimIds": ["vinland-saga-vinland-work", "vinland-saga-vinland-goal"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "サガに語られる海の向こうの土地ヴィンランドを、そのまま物語の目的地としている。豊かな土地という評判も、レイフが語り手となることもサガと重なる。作品はそこに、戦いや奴隷制度から逃れられる場所という理想を重ねた。",
+    "claimIds": [
+      "vinland-saga-vinland-work",
+      "vinland-saga-vinland-goal",
+      "vinland-saga-vinland-leif",
+      "vinland-saga-vinland-name",
+      "vinland-saga-vinland-cmp"
+    ]
+  },
+  "originNoun": "サガ",
+  "motifs": [
+    {
+      "aspect": "place",
+      "figureId": "leif-erikson",
+      "label": "レイフが見つけた土地",
+      "inWork": {
+        "text": "レイフの語る新大陸。",
+        "claimIds": ["vinland-saga-vinland-work"]
+      },
+      "inMyth": {
+        "text": "野生の小麦とぶどうの木が茂る土地に、レイフがたどり着いた。",
+        "claimIds": ["vinland-saga-vinland-leif"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "thorfinn-karlsefni",
+      "label": "移住の試み",
+      "inWork": {
+        "text": "トルフィンが国づくりをめざす。",
+        "claimIds": ["vinland-saga-vinland-goal"]
+      },
+      "inMyth": {
+        "text": "カルルセヴニの一行が移住を試みたが、争いの末に引き揚げた。",
+        "claimIds": ["vinland-saga-vinland-fear"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "サガのヴィンランドは、豊かではあっても争いから自由な土地ではなかった。先住の人々との関係をどう築くかという問いは、理想を掲げる作品の旅にも重く響く。",
+      "claimIds": [
+        "vinland-saga-vinland-goal",
+        "vinland-saga-vinland-fear",
+        "vinland-saga-vinland-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "土地の評判",
+      "verdict": "common",
+      "inWork": {
+        "text": "豊かで憧れの新大陸",
+        "claimIds": ["vinland-saga-vinland-work"]
+      },
+      "inMyth": {
+        "text": "小麦とぶどうの茂るよき土地",
+        "claimIds": ["vinland-saga-vinland-leif", "vinland-saga-vinland-name"]
+      }
+    },
+    {
+      "label": "レイフの役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "トルフィンに旅の話を聞かせる",
+        "claimIds": ["vinland-saga-vinland-work"]
+      },
+      "inMyth": {
+        "text": "流されて偶然たどり着く",
+        "claimIds": ["vinland-saga-vinland-leif"]
+      }
+    },
+    {
+      "label": "めざす理由",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "争いのない国をつくる",
+        "claimIds": ["vinland-saga-vinland-goal"]
+      },
+      "inMyth": {
+        "text": "よい土地が見つかると期待する",
+        "claimIds": ["vinland-saga-vinland-name"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vinland-saga-vinland-work",
+      "text": "トルフィンが父トールズや冒険者レイフから聞かされた新大陸で、その地に足を踏み入れたいと憧れる。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "vinland-saga-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "vinland-saga-vinland-goal",
+      "text": "成長したトルフィンは、ヴィンランドでの国づくりをめざす。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-vinland-leif",
+      "text": "レイフは海で流された末に、野生の小麦とぶどうの木が茂る未知の土地に着いた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第5章"
+    },
+    {
+      "id": "vinland-saga-vinland-name",
+      "text": "サガは、人々が「よき土地ヴィンランド」をめざす航海の準備をし、そこでよい土地が見つかると語り合ったと記す。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8章"
+    },
+    {
+      "id": "vinland-saga-vinland-fear",
+      "text": "カルルセヴニの一行は、先住の人々との戦いを経て、土地はよくても争いと恐れが絶えないと考え、引き揚げた。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第12〜13章"
+    },
+    {
+      "id": "vinland-saga-vinland-cmp",
+      "text": "サガのヴィンランドは豊かな土地であり、争いのない国という理想は、作品が主人公の願いとして重ねたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vinland-saga",
+    "vinland-saga-official",
+    "wikipedia-ja-vinland-saga",
+    "eiriks-saga-rauda"
+  ],
+  "articleIds": []
+}

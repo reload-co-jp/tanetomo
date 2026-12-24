@@ -1,0 +1,58 @@
+{
+  "id": "cnut-the-great",
+  "slug": "cnut-the-great",
+  "name": "クヌート1世",
+  "reading": "くぬーといっせい",
+  "originalName": "Knútr inn ríki",
+  "romanized": "Cnut",
+  "alternativeNames": ["クヌート大王", "カヌート"],
+  "type": "historical",
+  "roles": ["イングランド王", "デンマーク王", "ノルウェー王"],
+  "mythologyIds": ["viking-age"],
+  "description": "デンマーク王スヴェンの息子で、イングランド、デンマーク、ノルウェーの王となった人物（1035年没）。その支配は「北海帝国」とも呼ばれる。父の死後、エドマンド王との戦いを経て、1017年にイングランド全土を治めた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "イングランドを手に入れる"
+    },
+    {
+      "type": "paragraph",
+      "text": "『アングロ・サクソン年代記』によれば、父スヴェンが没すると、艦隊の者たちは皆クヌートを王に選びました。1016年、クヌートはエドマンド王と国を分け合う約束を結びます。同じ年にエドマンドが世を去り、翌年クヌートはイングランド全土の統治を引き受けました。",
+      "claimIds": ["fg-cnut-the-great-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "北海をまたぐ王"
+    },
+    {
+      "type": "paragraph",
+      "text": "1018年にデンマーク王、1028年にはノルウェー王となり、海をはさんだ三つの国を治めました。",
+      "claimIds": ["fg-cnut-the-great-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-cnut-the-great-1",
+      "text": "スヴェンの死後、艦隊は皆クヌートを王に選んだ。1016年にエドマンド王と国を分け、同年エドマンドが没し、1017年にクヌートがイングランド全土の統治を引き受けた。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1014年・1016年・1017年の条"
+    },
+    {
+      "id": "fg-cnut-the-great-2",
+      "text": "クヌートは1016年からイングランド、1018年からデンマーク、1028年からノルウェーの王で、1035年に没した。三国は北海帝国とも呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-cnut"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": ["thorkell-the-tall"],
+  "relatedStoryIds": ["cnut-wins-england"],
+  "articleIds": [],
+  "sourceIds": ["anglo-saxon-chronicle", "wikipedia-en-cnut"]
+}

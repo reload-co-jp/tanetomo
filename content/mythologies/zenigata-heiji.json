@@ -1,0 +1,20 @@
+{
+  "id": "zenigata-heiji",
+  "slug": "zenigata-heiji",
+  "name": "『銭形平次捕物控』",
+  "reading": "ぜにがたへいじとりものひかえ",
+  "region": "日本",
+  "period": "1931年に第1話を発表",
+  "description": "銭を投げて悪人を捕らえる江戸の岡っ引き・銭形平次。野村胡堂が生み、映画やテレビドラマでも親しまれた捕物帳の名作。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "第1話「金色の処女」は、平次の「最初の手柄話」として語られます。難しい捕物になると、平次は腹巻から銭を取り出し、相手の顔に投げつけてひるんだところを捕らえました。"
+    }
+  ],
+  "figureIds": ["zenigata-heiji"],
+  "storyIds": ["heiji-throws-coins"],
+  "sourceIds": ["nomura-zenigata-heiji"],
+  "kind": "literature",
+  "order": 56
+}

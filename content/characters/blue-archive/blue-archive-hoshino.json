@@ -1,0 +1,212 @@
+{
+  "id": "blue-archive-hoshino",
+  "slug": "blue-archive-hoshino",
+  "name": "小鳥遊ホシノ",
+  "reading": "たかなしほしの",
+  "workId": "blue-archive",
+  "spoiler": "アビドス高等学校の物語の後半（ホシノの過去と「暁のホルス」）",
+  "seoTitle": "小鳥遊ホシノ（ブルーアーカイブ）の元ネタは？ホルスの目とエジプト神話",
+  "seoDescription": "『ブルーアーカイブ』の小鳥遊ホシノの元ネタは、エジプト神話の神ホルス。ヘイローの形「ホルスの目」や盾の名、セトとの争いを、神話の記述と比べて解説します。",
+  "hook": {
+    "text": "昼寝が好きな、のんびり屋の先輩。だがその頭上には、古代エジプトの人々が身を守るために身につけた「ホルスの目」が浮かんでいる。",
+    "claimIds": [
+      "blue-archive-hoshino-work",
+      "blue-archive-hoshino-halo",
+      "blue-archive-hoshino-amulet"
+    ]
+  },
+  "description": {
+    "text": "アビドス高等学校の3年生。のんびりした口調で居眠りばかりしているが、いざとなれば盾を構えて後輩たちの前に立つ、頼れる最上級生。",
+    "claimIds": ["blue-archive-hoshino-work", "blue-archive-hoshino-shield"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "エジプト神話の神ホルスの名と、その目をかたどった護符がモチーフ。ヘイローの形、盾に書かれた名、そして物語で明かされるもう一つの名に使われている。ホルスの宿敵セトの名をもつ存在が現れるのも、神話の争いを踏まえたものといえる。",
+    "claimIds": [
+      "blue-archive-hoshino-halo",
+      "blue-archive-hoshino-shield",
+      "blue-archive-hoshino-dawn",
+      "blue-archive-hoshino-eye",
+      "blue-archive-hoshino-amulet",
+      "blue-archive-hoshino-cmp"
+    ]
+  },
+  "originNoun": "エジプト神話",
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "horus",
+      "label": "ホルスの目",
+      "inWork": {
+        "text": "ヘイローが「ホルスの目」の形をしている。",
+        "claimIds": ["blue-archive-hoshino-halo"]
+      },
+      "inMyth": {
+        "text": "セトに奪われて癒やされた目で、守りの護符とされた。",
+        "claimIds": ["blue-archive-hoshino-eye", "blue-archive-hoshino-amulet"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "horus",
+      "label": "守りのしるし",
+      "inWork": {
+        "text": "「IRON HORUS」と書かれた盾を使う。",
+        "claimIds": ["blue-archive-hoshino-shield"]
+      },
+      "inMyth": {
+        "text": "ホルスの目は、守りの力をもつ護符とされた。",
+        "claimIds": ["blue-archive-hoshino-amulet"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "horus",
+      "label": "ホルスとセトの争い",
+      "inWork": {
+        "text": "「暁のホルス」として目覚め、「セトの憤怒」が現れる。",
+        "claimIds": ["blue-archive-hoshino-dawn"]
+      },
+      "inMyth": {
+        "text": "ホルスはセトと王位を争った。",
+        "claimIds": ["blue-archive-hoshino-eye"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のホルスは、奪われた目を取り戻し、癒やされる。後輩や先生に支えられて立ち直るホシノの物語も、「失ったものからの回復」として読むと、ホルスの目の意味と響き合う。",
+      "claimIds": [
+        "blue-archive-hoshino-dawn",
+        "blue-archive-hoshino-shield",
+        "blue-archive-hoshino-eye",
+        "blue-archive-hoshino-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "ホルスの目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヘイローの形",
+        "claimIds": ["blue-archive-hoshino-halo"]
+      },
+      "inMyth": {
+        "text": "奪われ、癒やされた神の目",
+        "claimIds": ["blue-archive-hoshino-eye"]
+      }
+    },
+    {
+      "label": "守りの力",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "盾で仲間を守る",
+        "claimIds": ["blue-archive-hoshino-shield"]
+      },
+      "inMyth": {
+        "text": "身を守る護符",
+        "claimIds": ["blue-archive-hoshino-amulet"]
+      }
+    },
+    {
+      "label": "セトとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「セトの憤怒」が現れる",
+        "claimIds": ["blue-archive-hoshino-dawn"]
+      },
+      "inMyth": {
+        "text": "王位を争う宿敵",
+        "claimIds": ["blue-archive-hoshino-eye"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "左右の瞳の色が違う少女",
+        "claimIds": ["blue-archive-hoshino-halo"]
+      },
+      "inMyth": {
+        "text": "隼の頭をもつ神",
+        "claimIds": ["blue-archive-hoshino-falcon"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "blue-archive-hoshino-work",
+      "text": "アビドス高等学校の3年生で、廃校対策委員会の一員。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "baidu-takanashi-hoshino"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia と Baidu Baike の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-hoshino-halo",
+      "text": "青い左目と金色の右目をもち、ヘイローは「ホルスの目」の形をしている。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "baidu-takanashi-hoshino"],
+      "verificationStatus": "partially_verified",
+      "note": "Baidu Baike の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-hoshino-shield",
+      "text": "先輩が遺した折り畳み式の盾を使う。盾には「IRON HORUS」と書かれている。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "baidu-takanashi-hoshino"],
+      "verificationStatus": "partially_verified",
+      "note": "Baidu Baike の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-hoshino-dawn",
+      "text": "物語の後半で「暁のホルス」として目覚め、それとともに「セトの憤怒」と呼ばれる神が現れる。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-en-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版の「Horus of Dawn」「Fury of Set」の記述で確認。日本語の表記と作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-hoshino-eye",
+      "text": "「ホルスとセトの争い」では、王位を争うなかでセトがホルスの目を奪い、女神ハトホルが癒やす。",
+      "classification": "fact",
+      "sourceIds": ["contendings-horus-seth"],
+      "verificationStatus": "verified",
+      "sourceLocation": "チェスター・ビーティー・パピルス第1「ホルスとセトの争い」"
+    },
+    {
+      "id": "blue-archive-hoshino-amulet",
+      "text": "ホルスの目は、守りと癒やしの力をもつしるしとされ、護符に広く使われた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-eye-of-horus"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-hoshino-falcon",
+      "text": "ホルスは隼の頭をもつ姿で描かれる。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "blue-archive-hoshino-cmp",
+      "text": "盾で仲間を守る役割は、守りの護符であるホルスの目とよく合う。大切なものを失った過去も、目を奪われたホルスの神話と重ねて読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-blue-archive",
+    "baidu-takanashi-hoshino",
+    "wikipedia-en-blue-archive",
+    "contendings-horus-seth",
+    "wikipedia-en-eye-of-horus",
+    "book-of-the-dead"
+  ],
+  "articleIds": []
+}

@@ -1610,5 +1610,61 @@
     "publishedPeriod": "15世紀以降の写本",
     "url": "https://www.alchemywebsite.com/rscroll.html",
     "urlLabel": "The Alchemy Website"
+  },
+  {
+    "id": "eiriks-saga-rauda",
+    "title": "赤毛のエイリークのサガ",
+    "originalTitle": "Eiríks saga rauða",
+    "author": "作者不詳",
+    "translator": "J. セフトン（英訳、1880年）",
+    "type": "translation",
+    "publishedPeriod": "13世紀に成立",
+    "url": "http://www.sagadb.org/eiriks_saga_rauda.en",
+    "urlLabel": "Icelandic Saga Database",
+    "notes": "グリーンランドに移り住んだエイリークの一族と、カルルセヴニのヴィンランド遠征を語る散文の物語。英訳を参照し、章番号も英訳に従う。もう一つの「ヴィンランドのサガ」である『グリーンランド人のサガ』とは内容に違いがある。"
+  },
+  {
+    "id": "anglo-saxon-chronicle",
+    "title": "アングロ・サクソン年代記",
+    "originalTitle": "The Anglo-Saxon Chronicle",
+    "author": "作者不詳（複数の修道院で書き継がれた）",
+    "translator": "J. イングラム（英訳）",
+    "type": "translation",
+    "publishedPeriod": "9〜12世紀に書き継がれた",
+    "url": "https://www.gutenberg.org/ebooks/657",
+    "urlLabel": "Project Gutenberg",
+    "notes": "イングランドの出来事を年ごとに記した年代記。古英語からの英訳を参照した。箇所は年の条で示す。"
+  },
+  {
+    "id": "soushenji",
+    "title": "捜神記",
+    "originalTitle": "搜神記",
+    "author": "干宝（伝）",
+    "type": "primary",
+    "publishedPeriod": "4世紀（東晋）。現行本は後世の編集を経ている",
+    "url": "https://zh.wikisource.org/wiki/%E6%90%9C%E7%A5%9E%E8%A8%98/%E7%AC%AC03%E5%8D%B7",
+    "urlLabel": "Wikisource（原文・巻三）",
+    "notes": "中国の不思議な話を集めた書。巻三に、占いの名人・管輅の教えに従った青年が、北斗と南斗に寿命を延ばしてもらう話がある。漢文の原文を参照した。"
+  },
+  {
+    "id": "gospel-of-john",
+    "title": "ヨハネによる福音書（新約聖書）",
+    "originalTitle": "Κατὰ Ἰωάννην Εὐαγγέλιον",
+    "author": "作者不詳（伝統的に使徒ヨハネの作とされた）",
+    "type": "primary",
+    "publishedPeriod": "1世紀末頃",
+    "url": "https://www.gutenberg.org/ebooks/10",
+    "urlLabel": "Project Gutenberg（欽定訳聖書）",
+    "notes": "新約聖書の四つの福音書の一つ。十字架上のイエスの脇腹を兵士が槍で突く場面を伝える。欽定訳を参照した。箇所は「章:節」で示す。"
+  },
+  {
+    "id": "nomura-zenigata-heiji",
+    "title": "銭形平次捕物控 金色の処女",
+    "author": "野村胡堂",
+    "type": "primary",
+    "publishedPeriod": "1931年",
+    "url": "https://www.aozora.gr.jp/cards/001670/card56372.html",
+    "urlLabel": "青空文庫",
+    "notes": "シリーズの第1話。銭形平次の「最初の手柄話」とされ、投げ銭の技と、綽名の由来が語られる。"
   }
 ]
