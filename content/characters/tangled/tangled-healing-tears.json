@@ -1,0 +1,133 @@
+{
+  "id": "tangled-healing-tears",
+  "slug": "tangled-healing-tears",
+  "kind": "event",
+  "name": "涙がユージーンを救う場面",
+  "alternativeNames": ["いやしの涙"],
+  "workId": "tangled",
+  "workLocation": "終盤、塔の中",
+  "spoiler": "結末",
+  "seoTitle": "『塔の上のラプンツェル』涙の奇跡の元ネタは？グリム童話の再会の場面",
+  "seoDescription": "ディズニー映画『塔の上のラプンツェル』で涙がユージーンを救う場面の元ネタを解説。グリム童話で、二粒の涙が王子の目を治す結末と比べます。",
+  "hook": {
+    "text": "髪を切られ、魔法はもう使えない。それでも最後に奇跡を起こしたのは、涙だった。これは映画だけの奇跡ではない。グリム童話でも、最後に人を癒やすのは涙である。",
+    "claimIds": ["tangled-healing-tears-w", "tangled-healing-tears-f1"]
+  },
+  "description": {
+    "text": "ゴーテルに刺されたユージーンが、ラプンツェルを自由にするため、魔法の髪を切り落とす。瀕死の彼を前に流した涙に、残っていた魔法の力が宿り、ユージーンが息を吹き返す出来事。",
+    "claimIds": ["tangled-healing-tears-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "グリム童話「ラプンツェル」の結末で、涙が王子の目を治す場面をもとにしたと読める。癒やしの力は原典では涙だけにあり、映画はそれを髪の魔法と結びつけた。",
+    "claimIds": [
+      "tangled-healing-tears-w",
+      "tangled-healing-tears-f1",
+      "tangled-healing-tears-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "rapunzel",
+      "label": "王子の目を治す涙",
+      "inWork": {
+        "text": "涙に残った魔法が、瀕死のユージーンを救う。",
+        "claimIds": ["tangled-healing-tears-w"]
+      },
+      "inMyth": {
+        "text": "グリム童話では、荒野で再会したラプンツェルの涙が二粒、王子の目に落ちると、王子は再び見えるようになる。",
+        "claimIds": ["tangled-healing-tears-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典で髪を切るのは魔女である。怒った魔女が切った髪を使って王子をだまし、塔から飛び降りた王子はいばらで目を傷つける。映画では、相手の男性が彼女の自由のために髪を切る。同じ「断髪」の意味が、罰から解放へと変わった。",
+      "claimIds": [
+        "tangled-healing-tears-w",
+        "tangled-healing-tears-f1",
+        "tangled-healing-tears-e"
+      ]
+    },
+    {
+      "text": "原典の王子は何年も森をさまよい、双子を産んだラプンツェルと荒野で再会する。映画は長い放浪を省き、塔の中のわずかな時間に別れと再会を詰めこんだ。",
+      "claimIds": [
+        "tangled-healing-tears-w",
+        "tangled-healing-tears-f1",
+        "tangled-healing-tears-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "奇跡を起こすもの",
+      "verdict": "common",
+      "inWork": {
+        "text": "ラプンツェルの涙",
+        "claimIds": ["tangled-healing-tears-w"]
+      },
+      "inMyth": {
+        "text": "ラプンツェルの涙",
+        "claimIds": ["tangled-healing-tears-f1"]
+      }
+    },
+    {
+      "label": "救われる傷",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "刺された傷",
+        "claimIds": ["tangled-healing-tears-w"]
+      },
+      "inMyth": {
+        "text": "見えなくなった目",
+        "claimIds": ["tangled-healing-tears-f1"]
+      }
+    },
+    {
+      "label": "髪を切る人",
+      "verdict": "different",
+      "inWork": {
+        "text": "ユージーン",
+        "claimIds": ["tangled-healing-tears-w"]
+      },
+      "inMyth": {
+        "text": "魔女",
+        "claimIds": ["tangled-healing-tears-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "tangled-healing-tears-w",
+      "text": "ゴーテルに刺されたユージーンは、ラプンツェルを解放するため魔法の金髪を切り落とす。力を失ったゴーテルは塔から落ちて消え、瀕死のユージーンは、ラプンツェルの涙に残された魔法の力で回復する。",
+      "classification": "creative",
+      "sourceIds": ["work-tangled", "wikipedia-ja-tangled"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「塔の上のラプンツェル」：あらすじ、原作からの翻案",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "tangled-healing-tears-f1",
+      "text": "魔女はラプンツェルの髪を切って荒野へ追いやり、その髪で王子を塔に引き上げる。飛び降りた王子はいばらで目をつぶし、何年も森をさまよう。双子と暮らすラプンツェルと再会すると、彼女の涙が二粒目に落ち、王子は再び見えるようになった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 12「ラプンツェル」"
+    },
+    {
+      "id": "tangled-healing-tears-e",
+      "text": "映画は原典の癒やしの涙を、髪の魔法の最後の名残として描き直したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-tangled",
+    "wikipedia-ja-tangled",
+    "grimm-household-tales"
+  ],
+  "articleIds": []
+}

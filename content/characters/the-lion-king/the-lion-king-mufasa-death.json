@@ -1,0 +1,162 @@
+{
+  "id": "the-lion-king-mufasa-death",
+  "slug": "the-lion-king-mufasa-death",
+  "kind": "event",
+  "name": "ムファサの死と父の幻",
+  "alternativeNames": ["ムファサの死"],
+  "workId": "the-lion-king",
+  "workLocation": "前半のヌーの暴走と、中盤の星空の場面",
+  "spoiler": "前半から中盤の展開",
+  "seoTitle": "『ライオン・キング』ムファサの死の元ネタは？『ハムレット』の父の亡霊",
+  "seoDescription": "ディズニー映画『ライオン・キング』で、叔父スカーがムファサを殺し、父の幻がシンバを導く展開の元ネタを解説。『ハムレット』の王殺しと亡霊の場面と比べます。",
+  "hook": {
+    "text": "弟が王である兄を殺し、王座につく。そして死んだ父が息子の前に現れる。舞台をデンマークからサバンナに移せば、『ハムレット』の始まりそのものだ。",
+    "claimIds": [
+      "the-lion-king-mufasa-death-w",
+      "the-lion-king-mufasa-death-f1"
+    ]
+  },
+  "description": {
+    "text": "叔父スカーが、ヌーの暴走に巻きこまれた兄ムファサを崖から落として殺し、王座を奪う事件。のちに、逃げ出して暮らすシンバの前に父の幻が現れ、自分が何者かを思い出せと呼びかける。",
+    "claimIds": ["the-lion-king-mufasa-death-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "シェイクスピア『ハムレット』の王殺しと父の亡霊が下敷きの一つ。制作では、プロデューサーのドンリーが筋の近さを指摘し、『ハムレット』の要素が意識された。",
+    "claimIds": [
+      "the-lion-king-mufasa-death-w",
+      "the-lion-king-mufasa-death-w2",
+      "the-lion-king-mufasa-death-f1"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "hamlet",
+      "label": "王殺しと父の亡霊",
+      "inWork": {
+        "text": "叔父が父を殺し、死んだ父の幻が息子を導く。",
+        "claimIds": ["the-lion-king-mufasa-death-w"]
+      },
+      "inMyth": {
+        "text": "『ハムレット』では、弟のクローディアスが眠る王の耳に毒を注いで殺し、父の亡霊が息子に真相を告げる。",
+        "claimIds": ["the-lion-king-mufasa-death-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ハムレットの父の亡霊は、復讐せよと命じ、「わたしを忘れるな」と言い残して去る。ムファサの幻が求めるのは復讐ではなく、自分が誰かを思い出し、王の務めを引き受けることである。",
+      "claimIds": [
+        "the-lion-king-mufasa-death-w",
+        "the-lion-king-mufasa-death-f1"
+      ]
+    },
+    {
+      "text": "ハムレットは亡霊から父が殺されたと知る。シンバは逆に、自分のせいで父が死んだと叔父に信じこまされている。だからこそ、父の呼びかけは彼を罪の意識から救い出す。",
+      "claimIds": [
+        "the-lion-king-mufasa-death-w",
+        "the-lion-king-mufasa-death-f1",
+        "the-lion-king-mufasa-death-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "王を殺す者",
+      "verdict": "common",
+      "inWork": {
+        "text": "弟のスカー",
+        "claimIds": ["the-lion-king-mufasa-death-w"]
+      },
+      "inMyth": {
+        "text": "弟のクローディアス",
+        "claimIds": ["the-lion-king-mufasa-death-f1"]
+      }
+    },
+    {
+      "label": "殺し方",
+      "verdict": "different",
+      "inWork": {
+        "text": "崖から落とす",
+        "claimIds": ["the-lion-king-mufasa-death-w"]
+      },
+      "inMyth": {
+        "text": "耳に毒を注ぐ",
+        "claimIds": ["the-lion-king-mufasa-death-f1"]
+      }
+    },
+    {
+      "label": "死んだ父の言葉",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分が何者か思い出せ",
+        "claimIds": ["the-lion-king-mufasa-death-w"]
+      },
+      "inMyth": {
+        "text": "わたしを忘れるな",
+        "claimIds": ["the-lion-king-mufasa-death-f1"]
+      }
+    },
+    {
+      "label": "父が求めること",
+      "verdict": "different",
+      "inWork": {
+        "text": "王として生きる",
+        "claimIds": ["the-lion-king-mufasa-death-w"]
+      },
+      "inMyth": {
+        "text": "殺しの復讐",
+        "claimIds": ["the-lion-king-mufasa-death-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "the-lion-king-mufasa-death-w",
+      "text": "スカーは王座を奪うため、ヌーの暴走を起こしてムファサを殺し、シンバには父の死は自分のせいだと思いこませる。成長したシンバの前にムファサの幻が現れ、自分が何者かを思い出せと呼びかける。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-the-lion-king",
+        "wikipedia-ja-lion-king-1994",
+        "wikiquote-en-lion-king"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「ライオン・キング」：ストーリー、Wikiquote「The Lion King」：ムファサの幻の場面",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "the-lion-king-mufasa-death-w2",
+      "text": "制作中、アソシエイト・プロデューサーのモーリーン・ドンリーは、筋が『ハムレット』に似ていると指摘した。監督のアラーズは、カッツェンバーグから『ハムレット』をできるだけ入れるよう求められたと回想している。",
+      "classification": "creative",
+      "sourceIds": ["work-the-lion-king", "wikipedia-en-lion-king-1994"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「The Lion King」：Development",
+      "note": "Wikipedia 英語版の記述で確認。元の取材記事での照合は未実施。"
+    },
+    {
+      "id": "the-lion-king-mufasa-death-f1",
+      "text": "亡霊は、庭で眠っていたところを弟に耳へ毒を注がれて殺されたと語り、復讐を求める。夜明けが近づくと「さらば、わたしを忘れるな」と告げて去る。",
+      "classification": "fact",
+      "sourceIds": ["shakespeare-hamlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ハムレット』第1幕第5場"
+    },
+    {
+      "id": "the-lion-king-mufasa-death-e",
+      "text": "復讐を命じる亡霊を、自分らしさを取り戻させる父の幻に変えたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-the-lion-king",
+    "wikipedia-ja-lion-king-1994",
+    "wikiquote-en-lion-king",
+    "wikipedia-en-lion-king-1994",
+    "shakespeare-hamlet"
+  ],
+  "articleIds": []
+}

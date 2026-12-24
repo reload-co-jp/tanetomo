@@ -1,0 +1,148 @@
+{
+  "id": "hellsing-bird-of-hermes",
+  "slug": "hellsing-bird-of-hermes",
+  "kind": "line",
+  "name": "ヘルメスの鳥と名乗るセリフ",
+  "alternativeNames": [
+    "The Bird of Hermes",
+    "ヘルメスの鳥",
+    "私はヘルメスの鳥"
+  ],
+  "workId": "hellsing",
+  "speakerId": "hellsing-alucard",
+  "workLocation": "OVA版、拘束制御術式「零号」解放の場面",
+  "spoiler": "ロンドン決戦の展開",
+  "seoTitle": "HELLSING「私はヘルメスの鳥」の元ネタは？錬金術の巻物リプリー・スクロール",
+  "seoDescription": "『HELLSING』でアーカードが零号解放のときに唱える「ヘルメスの鳥」の元ネタを解説。自分の翼を食べる鳥を描いた錬金術の巻物、リプリー・スクロールの詩と比べます。",
+  "hook": {
+    "text": "自分の翼を食べる鳥。アーカードが最大の力を解き放つときに名乗るのは、そんな奇妙な鳥の名である。その正体は吸血鬼の伝説ではなく、賢者の石の作り方を描いた錬金術の巻物の中にいる。",
+    "claimIds": ["hellsing-bird-of-hermes-w", "hellsing-bird-of-hermes-f1"]
+  },
+  "description": {
+    "text": "主人インテグラの命令で最後の拘束を解くとき、アーカードが「私はヘルメスの鳥」と唱えるセリフ。続けて、自らの翼を食べる鳥だと語ると、棺の封印が壊れ、すさまじい力が解き放たれる。",
+    "claimIds": ["hellsing-bird-of-hermes-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "15世紀のイングランドの錬金術師ジョージ・リプリーの名で伝わる「リプリー・スクロール」の詩句を、ほぼそのまま使っている。もとは賢者の石を作る過程のたとえだった言葉が、主人に飼いならされた吸血鬼の名乗りになった。",
+    "claimIds": [
+      "hellsing-bird-of-hermes-w",
+      "hellsing-bird-of-hermes-f1",
+      "hellsing-bird-of-hermes-e"
+    ]
+  },
+  "originNoun": "錬金術書",
+  "motifs": [
+    {
+      "aspect": "line",
+      "label": "ヘルメスの鳥",
+      "inWork": {
+        "text": "自分はヘルメスの鳥であり、自らの翼を食べると唱える。",
+        "claimIds": ["hellsing-bird-of-hermes-w"]
+      },
+      "inMyth": {
+        "text": "リプリー・スクロールには「ヘルメスの鳥はわが名、わが翼を食らいてわれを馴らす」という意味の英語の詩句がある。",
+        "claimIds": ["hellsing-bird-of-hermes-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "巻物の詩では、翼を食べた鳥は動かず安定したものとなり、羽がすべて抜けると石のようにじっと立つ。白と赤の石が死者を生き返らせるとも続く。不死の怪物が名乗る言葉として、不気味なほどよく合う。",
+      "claimIds": [
+        "hellsing-bird-of-hermes-w",
+        "hellsing-bird-of-hermes-f1",
+        "hellsing-bird-of-hermes-f2",
+        "hellsing-bird-of-hermes-e"
+      ]
+    },
+    {
+      "text": "自分で自分の翼を食べて「馴らす」という言葉は、強すぎる力を封じてヘルシング家に仕えるアーカードの立場とも重なって読める。",
+      "claimIds": [
+        "hellsing-bird-of-hermes-w",
+        "hellsing-bird-of-hermes-f1",
+        "hellsing-bird-of-hermes-f2",
+        "hellsing-bird-of-hermes-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名乗る者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "吸血鬼アーカード",
+        "claimIds": ["hellsing-bird-of-hermes-w"]
+      },
+      "inMyth": {
+        "text": "詩に登場する鳥",
+        "claimIds": ["hellsing-bird-of-hermes-f1"]
+      }
+    },
+    {
+      "label": "翼を食べる",
+      "verdict": "common",
+      "inWork": {
+        "text": "自らの翼を食べると語る",
+        "claimIds": ["hellsing-bird-of-hermes-w"]
+      },
+      "inMyth": {
+        "text": "翼を食べて自らを馴らす",
+        "claimIds": ["hellsing-bird-of-hermes-f1"]
+      }
+    },
+    {
+      "label": "言葉の役割",
+      "verdict": "different",
+      "inWork": {
+        "text": "封じた力を解き放つ合図",
+        "claimIds": ["hellsing-bird-of-hermes-w"]
+      },
+      "inMyth": {
+        "text": "賢者の石を作る過程のたとえ",
+        "claimIds": ["hellsing-bird-of-hermes-f1", "hellsing-bird-of-hermes-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hellsing-bird-of-hermes-w",
+      "text": "インテグラが拘束制御術式の零号解放を命じると、アーカードは自分はヘルメスの鳥だと唱え、棺の封印が壊れる。さらに、自らの翼を食べるヘルメスの鳥がここに立つと続ける。",
+      "classification": "creative",
+      "sourceIds": ["work-hellsing", "wikiquote-en-hellsing-ultimate"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Hellsing Ultimate」：零号解放の場面",
+      "note": "Wikiquote 英語版にある英語版OVAの書き起こしで確認。原作漫画・日本語版での照合は未実施。セリフは要旨で示す。"
+    },
+    {
+      "id": "hellsing-bird-of-hermes-f1",
+      "text": "リプリー・スクロールには「The bird of Hermes is my name eating my wings to make me tame」（ヘルメスの鳥はわが名、わが翼を食らいてわれを馴らす）という詩句がある。",
+      "classification": "fact",
+      "sourceIds": ["ripley-scroll"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻物の詩句（末尾に近い鳥の図の銘）"
+    },
+    {
+      "id": "hellsing-bird-of-hermes-f2",
+      "text": "巻物の詩は、翼を食べるヘルメスの鳥が安定したものとなり、羽がすべて去ると石のように静かに立つと歌い、死者を生き返らせる白と赤の石に触れる。",
+      "classification": "fact",
+      "sourceIds": ["ripley-scroll"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻物の詩句（「In the sea without lees」以下）"
+    },
+    {
+      "id": "hellsing-bird-of-hermes-e",
+      "text": "錬金術の詩句が、力を封じられて主人に仕える不死の吸血鬼を言い表す言葉として使われていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-hellsing",
+    "wikiquote-en-hellsing-ultimate",
+    "ripley-scroll"
+  ],
+  "articleIds": []
+}

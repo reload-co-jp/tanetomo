@@ -1580,5 +1580,35 @@
     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
     "urlLabel": "LacusCurtius（C. H. Oldfather 英訳）",
     "notes": "神話の時代から紀元前1世紀までを扱う世界史。箇所は「巻.章.節」で示す。"
+  },
+  {
+    "id": "plutarch-moralia",
+    "title": "モラリア「スパルタ人たちの名言」",
+    "author": "プルタルコス",
+    "type": "primary",
+    "reliability": "primary",
+    "publishedPeriod": "1〜2世紀",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2008.01.0197%3Achapter%3D51",
+    "urlLabel": "Perseus Digital Library"
+  },
+  {
+    "id": "baopuzi",
+    "title": "抱朴子 内篇",
+    "author": "葛洪",
+    "type": "primary",
+    "reliability": "primary",
+    "publishedPeriod": "4世紀",
+    "url": "https://zh.wikisource.org/wiki/%E6%8A%B1%E6%9C%B4%E5%AD%90/%E5%8D%B716",
+    "urlLabel": "維基文庫（中国語版ウィキソース）"
+  },
+  {
+    "id": "ripley-scroll",
+    "title": "リプリー・スクロール（Ripley Scroll）",
+    "author": "伝ジョージ・リプリー",
+    "type": "primary",
+    "reliability": "primary",
+    "publishedPeriod": "15世紀以降の写本",
+    "url": "https://www.alchemywebsite.com/rscroll.html",
+    "urlLabel": "The Alchemy Website"
   }
 ]

@@ -1,0 +1,137 @@
+{
+  "id": "god-of-war-baldur-death",
+  "slug": "god-of-war-baldur-death",
+  "kind": "event",
+  "name": "バルドルの死",
+  "alternativeNames": ["ヤドリギの矢"],
+  "workId": "god-of-war-2018",
+  "workLocation": "終盤、ミズガルズでの決戦",
+  "spoiler": "終盤の展開",
+  "seoTitle": "『ゴッド・オブ・ウォー』バルドルの死の元ネタは？ヤドリギと母の呪文",
+  "seoDescription": "ゲーム『ゴッド・オブ・ウォー』でヤドリギの矢がバルドルの不死を破る展開の元ネタを解説。盲目の神ヘズの一投で死ぬ、北欧神話の場面と比べます。",
+  "hook": {
+    "text": "何をしても傷つかない神を倒したのは、小さなヤドリギだった。北欧神話でも最も有名なこの弱点を、ゲームは少年の矢筒に忍ばせた。",
+    "claimIds": ["god-of-war-baldur-death-w", "god-of-war-baldur-death-f1"]
+  },
+  "description": {
+    "text": "母フレイヤの呪文で不死となり、何も感じられなくなったバルドルが、アトレウスのヤドリギの矢に貫かれて呪文を破られる出来事。その後も母を殺そうとしたため、クレイトスに討たれる。",
+    "claimIds": ["god-of-war-baldur-death-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "北欧神話で、ヤドリギだけが光の神バルドルを傷つけたという話がもと。原典では悪だくみによる悲劇だが、ゲームでは母の愛が息子を苦しめる物語に変わっている。",
+    "claimIds": [
+      "god-of-war-baldur-death-w",
+      "god-of-war-baldur-death-f1",
+      "god-of-war-baldur-death-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "baldr",
+      "label": "ヤドリギによる死",
+      "inWork": {
+        "text": "ヤドリギの矢で不死の呪文が破れ、討たれる。",
+        "claimIds": ["god-of-war-baldur-death-w"]
+      },
+      "inMyth": {
+        "text": "原典では、ロキにそそのかされた盲目の神ヘズがヤドリギを投げ、バルドルは倒れて死ぬ。",
+        "claimIds": ["god-of-war-baldur-death-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の母フリッグは、世界中のものにバルドルを傷つけないと誓わせるが、若すぎるヤドリギだけは誓わせなかった。その秘密をロキが聞き出す。",
+      "claimIds": ["god-of-war-baldur-death-f1"]
+    },
+    {
+      "text": "ゲームのバルドルは、不死の代わりに痛みも喜びも感じられない。守られたことを恨み、母を殺そうとする息子という設定が、同じく父を殺したクレイトスの物語と重なる。",
+      "claimIds": ["god-of-war-baldur-death-w", "god-of-war-baldur-death-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "弱点",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヤドリギ",
+        "claimIds": ["god-of-war-baldur-death-w"]
+      },
+      "inMyth": {
+        "text": "ヤドリギ",
+        "claimIds": ["god-of-war-baldur-death-f1"]
+      }
+    },
+    {
+      "label": "母の守り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "不死の呪文をかける",
+        "claimIds": ["god-of-war-baldur-death-w"]
+      },
+      "inMyth": {
+        "text": "万物に誓いを立てさせる",
+        "claimIds": ["god-of-war-baldur-death-f1"]
+      }
+    },
+    {
+      "label": "手を下す者",
+      "verdict": "different",
+      "inWork": {
+        "text": "クレイトス",
+        "claimIds": ["god-of-war-baldur-death-w"]
+      },
+      "inMyth": {
+        "text": "ロキにだまされたヘズ",
+        "claimIds": ["god-of-war-baldur-death-f1"]
+      }
+    },
+    {
+      "label": "母との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "母を殺そうとする",
+        "claimIds": ["god-of-war-baldur-death-w"]
+      },
+      "inMyth": {
+        "text": "母に深く愛される",
+        "claimIds": ["god-of-war-baldur-death-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "god-of-war-baldur-death-w",
+      "text": "フレイヤは息子の死の予言を避けるため不死の呪文をかけるが、バルドルは痛みも喜びも感じられなくなり、母を恨む。弱点はヤドリギだけだった。アトレウスのヤドリギの矢で呪文が破れ、母の首を絞めたバルドルをクレイトスが殺す。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018", "wikipedia-en-god-of-war-2018"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「God of War (2018 video game)」：Setting、Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "god-of-war-baldur-death-f1",
+      "text": "フリッグは万物にバルドルを傷つけないと誓わせたが、ヤドリギは若すぎると見て誓わせなかった。それを知ったロキは盲目のヘズにヤドリギを渡して投げさせ、バルドルは倒れて死んだ。神々にとって最大の不幸だったという。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文のエッダ』「ギュルヴィのたぶらかし」49章"
+    },
+    {
+      "id": "god-of-war-baldur-death-e",
+      "text": "守ろうとする親の愛が子を苦しめるという、ゲーム全体の主題に合わせて作りかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-god-of-war-2018",
+    "wikipedia-en-god-of-war-2018",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}

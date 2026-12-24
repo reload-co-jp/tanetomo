@@ -1,0 +1,152 @@
+{
+  "id": "alexander-2004-cleitus",
+  "slug": "alexander-2004-cleitus",
+  "kind": "event",
+  "name": "クレイトス殺害事件",
+  "alternativeNames": ["黒のクレイトスの死"],
+  "workId": "alexander-2004",
+  "workLocation": "後半、インド遠征中の酒宴",
+  "spoiler": "後半の展開",
+  "seoTitle": "映画『アレキサンダー』クレイトス殺害は史実？プルタルコスが伝える酒宴の悲劇",
+  "seoDescription": "映画『アレキサンダー』で王が酒宴でクレイトスを殺す事件の元ネタを解説。プルタルコス『英雄伝』が伝える、命の恩人を手にかけた夜と比べます。",
+  "hook": {
+    "text": "大王が酔って殺したのは、敵ではなく、かつて自分の命を救った味方だった。映画でも苦い印象を残すこの夜は、古代の伝記にくわしく書かれている。",
+    "claimIds": ["alexander-2004-cleitus-w", "alexander-2004-cleitus-f1"]
+  },
+  "description": {
+    "text": "インド遠征中の酒宴で、酔って激高したアレクサンドロスが、将軍「黒のクレイトス」を殺してしまう事件。のちに王は、クレイトスは真実を語った、自分は暴君だと悔やむ。",
+    "claimIds": ["alexander-2004-cleitus-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "プルタルコスらが伝える史実の事件を描いている。酒の席で王の東方かぶれを責めたクレイトスが、怒った王に殺されるという骨組みは原典どおりだが、映画では場所がインドに移されている。",
+    "claimIds": [
+      "alexander-2004-cleitus-w",
+      "alexander-2004-cleitus-f1",
+      "alexander-2004-cleitus-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "alexander",
+      "label": "クレイトスの死",
+      "inWork": {
+        "text": "酒宴で怒り、クレイトスを殺す。",
+        "claimIds": ["alexander-2004-cleitus-w"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、酒に酔ったクレイトスが王のペルシア風の装いや跪拝を責めたため、王は怒りを抑えられなくなった。",
+        "claimIds": ["alexander-2004-cleitus-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "プルタルコスは、グラニコス川の戦いでアレクサンドロスが斬られそうになったとき、クレイトスが槍で敵を倒して救ったと記す。王が手にかけたのは命の恩人だった。",
+      "claimIds": ["alexander-2004-cleitus-f1", "alexander-2004-cleitus-f2"]
+    },
+    {
+      "text": "プルタルコスはこの事件を、王の怒りと深酒が招いた不運とみている。映画の王が自分を暴君と責める場面も、栄光の裏にあるもろさを示すものと読める。",
+      "claimIds": [
+        "alexander-2004-cleitus-w",
+        "alexander-2004-cleitus-f1",
+        "alexander-2004-cleitus-f2",
+        "alexander-2004-cleitus-f3",
+        "alexander-2004-cleitus-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "きっかけ",
+      "verdict": "common",
+      "inWork": {
+        "text": "酒宴での激しい怒り",
+        "claimIds": ["alexander-2004-cleitus-w"]
+      },
+      "inMyth": {
+        "text": "酒宴での口論と激しい怒り",
+        "claimIds": ["alexander-2004-cleitus-f1"]
+      }
+    },
+    {
+      "label": "二人の過去",
+      "verdict": "common",
+      "inWork": {
+        "text": "王に仕えてきた将軍",
+        "claimIds": ["alexander-2004-cleitus-w"]
+      },
+      "inMyth": {
+        "text": "戦場で王の命を救った将軍",
+        "claimIds": ["alexander-2004-cleitus-f2"]
+      }
+    },
+    {
+      "label": "場所",
+      "verdict": "different",
+      "inWork": {
+        "text": "インド",
+        "claimIds": ["alexander-2004-cleitus-w"]
+      },
+      "inMyth": {
+        "text": "インド遠征より前",
+        "claimIds": ["alexander-2004-cleitus-f3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "alexander-2004-cleitus-w",
+      "text": "アレクサンドロスは、インドで酔って激怒し、クレイトスを殺害する。王は、クレイトスの言ったことは真実だ、自分は暴君だと口にする。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-alexander-2004",
+        "wikipedia-en-alexander-2004",
+        "wikiquote-en-alexander-2004"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「Alexander (2004 film)」：Plot、Wikiquote「Alexander (film)」：Alexander",
+      "note": "Wikipedia 英語版と Wikiquote 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "alexander-2004-cleitus-f1",
+      "text": "酒宴で、マケドニア人を笑いものにする歌に怒ったクレイトスは、王のペルシア風の帯や衣、跪拝を責めた。怒りを抑えられなくなったアレクサンドロスは、クレイトスを殺した。プルタルコスは、王の怒りと深酒が招いた不運とみる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 50–51章"
+    },
+    {
+      "id": "alexander-2004-cleitus-f2",
+      "text": "グラニコス川の戦いで、敵がアレクサンドロスに二の太刀を浴びせようとしたとき、黒のクレイトスが槍で刺して防いだ。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 16章"
+    },
+    {
+      "id": "alexander-2004-cleitus-f3",
+      "text": "プルタルコスは、クレイトスの死をインド遠征の話より前に置いている。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アレクサンドロス伝 50–51章、57章以下"
+    },
+    {
+      "id": "alexander-2004-cleitus-e",
+      "text": "映画は場所を移しつつ、王が忠臣を酒の席で殺したという事件の骨組みを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-alexander-2004",
+    "wikipedia-en-alexander-2004",
+    "wikiquote-en-alexander-2004",
+    "plutarch-lives"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,142 @@
+{
+  "id": "phantom-of-the-opera-2004-chandelier",
+  "slug": "phantom-of-the-opera-2004-chandelier",
+  "kind": "event",
+  "name": "シャンデリアの落下",
+  "alternativeNames": ["落ちるシャンデリア"],
+  "workId": "phantom-of-the-opera-2004",
+  "workLocation": "終盤、『ドンファンの勝利』の上演中",
+  "spoiler": "終盤の展開",
+  "seoTitle": "映画『オペラ座の怪人』シャンデリア落下の元ネタは？原作では『ファウスト』の夜",
+  "seoDescription": "2004年の映画『オペラ座の怪人』でシャンデリアが落ちる場面の元ネタを解説。ガストン・ルルーの原作では、いつ、なぜ落ちたのかを比べます。",
+  "hook": {
+    "text": "怪人といえば、落ちるシャンデリア。ところが原作で落ちるのは、物語のまだ中ほど。しかも怪人は、自分のせいではないと言い張る。",
+    "claimIds": [
+      "phantom-of-the-opera-2004-chandelier-w",
+      "phantom-of-the-opera-2004-chandelier-f1"
+    ]
+  },
+  "description": {
+    "text": "舞台の上でクリスティーヌに仮面をはがされた怪人が、オペラ座の大シャンデリアを客席へ落とし、混乱の中で彼女を連れ去る事件。",
+    "claimIds": ["phantom-of-the-opera-2004-chandelier-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ルルーの原作で、『ファウスト』の上演中にシャンデリアが客席へ落ちる事件がもと。映画はこれを終盤へ移し、怪人の正体がさらされる瞬間と結びつけた。",
+    "claimIds": [
+      "phantom-of-the-opera-2004-chandelier-w",
+      "phantom-of-the-opera-2004-chandelier-f1",
+      "phantom-of-the-opera-2004-chandelier-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "erik",
+      "label": "『ファウスト』の夜の落下事故",
+      "inWork": {
+        "text": "仮面をはがされた怪人が、客席へ落とす。",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-w"]
+      },
+      "inMyth": {
+        "text": "原作では、怪人の要求を無視して上演した夜、歌姫カルロッタの声がつぶれた直後に落ち、女性が一人亡くなる。",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の落下は、支配人たちへの脅しである。怪人の声が、彼女の歌でシャンデリアが落ちそうだと告げたとたん、天井の大きな塊が客席へ崩れ落ちる。",
+      "claimIds": ["phantom-of-the-opera-2004-chandelier-f1"]
+    },
+    {
+      "text": "原作の怪人は、後にペルシャ人に問われると、古くてすり減っていたから自然に落ちたのだと笑ってごまかす。映画の怪人は、逃げるための手段として、はっきり自分の手で落とす。",
+      "claimIds": [
+        "phantom-of-the-opera-2004-chandelier-w",
+        "phantom-of-the-opera-2004-chandelier-f2"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "上演中の演目",
+      "verdict": "different",
+      "inWork": {
+        "text": "『ドンファンの勝利』",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-w"]
+      },
+      "inMyth": {
+        "text": "『ファウスト』",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-f1"]
+      }
+    },
+    {
+      "label": "落ちる時期",
+      "verdict": "different",
+      "inWork": {
+        "text": "物語の終盤",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-w"]
+      },
+      "inMyth": {
+        "text": "物語の中ほど",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-f1"]
+      }
+    },
+    {
+      "label": "きっかけ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "仮面をはがされる",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-w"]
+      },
+      "inMyth": {
+        "text": "要求を無視される",
+        "claimIds": ["phantom-of-the-opera-2004-chandelier-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "phantom-of-the-opera-2004-chandelier-w",
+      "text": "怪人作のオペラ『ドンファンの勝利』の上演中、クリスティーヌが怪人の仮面を取り、観衆の前に顔をさらす。観客が叫ぶ中、怪人はシャンデリアを落下させ、オペラ座は混乱に陥る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-phantom-of-the-opera-2004",
+        "wikipedia-ja-phantom-of-the-opera-2004"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「オペラ座の怪人 (2004年の映画)」：ストーリー",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "phantom-of-the-opera-2004-chandelier-f1",
+      "text": "怪人の要求を退けて『ファウスト』を上演した夜、カルロッタの声がヒキガエルのようにつぶれる。怪人の声が、彼女の歌でシャンデリアが落ちると告げると、シャンデリアは客席へ落ち、多くの負傷者と一人の死者を出した。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』第7章"
+    },
+    {
+      "id": "phantom-of-the-opera-2004-chandelier-f2",
+      "text": "シャンデリアのことを問われた怪人は、古くてすり減っていたので自然に落ちたのだと笑って答える。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』ペルシャ人の手記"
+    },
+    {
+      "id": "phantom-of-the-opera-2004-chandelier-e",
+      "text": "映画は、脅しの事件だった落下を、怪人の悲劇の頂点に移したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-phantom-of-the-opera-2004",
+    "wikipedia-ja-phantom-of-the-opera-2004",
+    "leroux-phantom-of-the-opera"
+  ],
+  "articleIds": []
+}

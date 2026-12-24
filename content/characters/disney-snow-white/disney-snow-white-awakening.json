@@ -1,0 +1,132 @@
+{
+  "id": "disney-snow-white-awakening",
+  "slug": "disney-snow-white-awakening",
+  "kind": "event",
+  "name": "毒りんごと目覚めのキス",
+  "alternativeNames": ["王子のキス"],
+  "workId": "disney-snow-white",
+  "workLocation": "終盤、森のガラスの棺",
+  "spoiler": "結末",
+  "seoTitle": "ディズニー『白雪姫』王子のキスの元ネタは？グリム童話ではキスで目覚めない",
+  "seoDescription": "ディズニー映画『白雪姫』で王子のキスが姫を目覚めさせる結末の元ネタを解説。グリム童話では、つまずいた拍子に毒りんごのかけらが飛び出します。",
+  "hook": {
+    "text": "白雪姫は王子のキスで目を覚ます。誰もが知る結末だが、グリム童話の白雪姫は、キスでは目覚めない。",
+    "claimIds": [
+      "disney-snow-white-awakening-w",
+      "disney-snow-white-awakening-f1"
+    ]
+  },
+  "description": {
+    "text": "老婆に化けた女王の毒りんごで息絶えた白雪姫が、ガラスの棺に寝かされ、やがて王子のキスで目を覚ます出来事。",
+    "claimIds": ["disney-snow-white-awakening-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "グリム童話「白雪姫」の毒りんごとガラスの棺がもと。目覚めのきっかけは、偶然の出来事から、愛のしるしのキスへと変えられた。",
+    "claimIds": [
+      "disney-snow-white-awakening-w",
+      "disney-snow-white-awakening-f1",
+      "disney-snow-white-awakening-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "snow-white",
+      "label": "毒りんごとガラスの棺",
+      "inWork": {
+        "text": "毒りんごで眠り、王子のキスで目覚める。",
+        "claimIds": ["disney-snow-white-awakening-w"]
+      },
+      "inMyth": {
+        "text": "グリム童話では、棺を運ぶ家来がつまずき、その揺れでのどのりんごが飛び出して生き返る。",
+        "claimIds": ["disney-snow-white-awakening-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の王子は、棺の中の姫に心を奪われ、小人に頼みこんで棺ごと譲り受ける。キスの代わりにあるのは、運ぶ途中のつまずきという偶然だった。",
+      "claimIds": ["disney-snow-white-awakening-f1"]
+    },
+    {
+      "text": "原典の女王は、りんごの前にひもと毒の櫛でも姫を殺そうとする。映画は三度の襲撃をりんご一つにしぼり、目覚めの場面と一直線に結んだ。",
+      "claimIds": [
+        "disney-snow-white-awakening-w",
+        "disney-snow-white-awakening-f1",
+        "disney-snow-white-awakening-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "眠りの原因",
+      "verdict": "common",
+      "inWork": {
+        "text": "毒りんご",
+        "claimIds": ["disney-snow-white-awakening-w"]
+      },
+      "inMyth": {
+        "text": "毒りんごのかけら",
+        "claimIds": ["disney-snow-white-awakening-f1"]
+      }
+    },
+    {
+      "label": "姫を寝かせる場所",
+      "verdict": "common",
+      "inWork": {
+        "text": "ガラスの棺",
+        "claimIds": ["disney-snow-white-awakening-w"]
+      },
+      "inMyth": {
+        "text": "ガラスの棺",
+        "claimIds": ["disney-snow-white-awakening-f1"]
+      }
+    },
+    {
+      "label": "目覚めのきっかけ",
+      "verdict": "different",
+      "inWork": {
+        "text": "王子のキス",
+        "claimIds": ["disney-snow-white-awakening-w"]
+      },
+      "inMyth": {
+        "text": "棺が揺れ、りんごが飛び出す",
+        "claimIds": ["disney-snow-white-awakening-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-snow-white-awakening-w",
+      "text": "老婆に化けた女王の毒リンゴを口にして白雪姫は息絶え、小人たちは彼女をガラスの棺に安置する。のちに王子の口づけによって、姫は息を吹き返す。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white", "wikipedia-ja-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「白雪姫 (1937年の映画)」：ストーリー",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-snow-white-awakening-f1",
+      "text": "女王は胸ひも、毒の櫛、毒りんごの順に白雪姫をねらう。王子がガラスの棺を譲り受けて運ばせると、家来が木の根につまずき、その揺れでのどのりんごのかけらが飛び出して、白雪姫は生き返る。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "disney-snow-white-awakening-e",
+      "text": "目覚めを偶然からキスに変えたことで、恋物語としての結末がはっきりしたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-snow-white",
+    "wikipedia-ja-disney-snow-white",
+    "grimm-household-tales"
+  ],
+  "articleIds": []
+}

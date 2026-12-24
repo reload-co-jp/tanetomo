@@ -1,0 +1,122 @@
+{
+  "id": "kingdom-seikyo-rebellion",
+  "slug": "kingdom-seikyo-rebellion",
+  "kind": "event",
+  "name": "成蟜の反乱",
+  "alternativeNames": ["王弟反乱", "王都奪還", "王弟謀反"],
+  "workId": "kingdom",
+  "workLocation": "序盤の王都奪還編と、始皇八年の王弟謀反編",
+  "spoiler": "成蟜の結末",
+  "seoTitle": "『キングダム』成蟜の反乱は史実？『史記』が伝える屯留の謀反との違い",
+  "seoDescription": "『キングダム』の王弟・成蟜の反乱の元ネタを解説。序盤の王都奪還編と、始皇八年の屯留の事件を、『史記』秦始皇本紀のわずかな記録と比べます。",
+  "hook": {
+    "text": "物語の最初の敵となる王弟、成蟜。『史記』に残る彼の反乱は一度きりで、しかも場所は都ではない。",
+    "claimIds": ["kingdom-seikyo-rebellion-w", "kingdom-seikyo-rebellion-f1"]
+  },
+  "description": {
+    "text": "秦王・政の弟の成蟜が、実力者・呂不韋の留守をついて王位を奪おうとする事件。政は信や山の民とともに王都を取り戻す。のちに成蟜は屯留で、本人の意思に反して反乱の首謀者に仕立てられる。",
+    "claimIds": ["kingdom-seikyo-rebellion-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『史記』が記す王弟・成蟜の反乱がもと。史書の事件は始皇八年の屯留で起きた一度だけで、作品は序盤の反乱を加え、屯留の事件にも独自の事情を与えている。",
+    "claimIds": [
+      "kingdom-seikyo-rebellion-w",
+      "kingdom-seikyo-rebellion-f1",
+      "kingdom-seikyo-rebellion-e"
+    ]
+  },
+  "originNoun": "歴史書",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "qin-shi-huang",
+      "label": "長安君成蟜の反乱",
+      "inWork": {
+        "text": "序盤に王位を狙い、後に屯留で反乱の首謀者にされる。",
+        "claimIds": ["kingdom-seikyo-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "『史記』によれば、始皇八年、趙を攻めた王弟の長安君成蟜がそむき、屯留で死んだ。",
+        "claimIds": ["kingdom-seikyo-rebellion-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の記録はとても短く、成蟜がなぜそむいたのかは書かれていない。軍の役人は処刑され、住民は遠い臨洮へ移された。",
+      "claimIds": ["kingdom-seikyo-rebellion-f1"]
+    },
+    {
+      "text": "作品の成蟜は、兄を憎む少年から、秦を支える味方へと変わる。だから屯留の事件は裏切りではなく、罠にはめられた悲劇になる。史書の空白を、成長の物語で埋めた形である。",
+      "claimIds": [
+        "kingdom-seikyo-rebellion-w",
+        "kingdom-seikyo-rebellion-f1",
+        "kingdom-seikyo-rebellion-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "屯留の反乱",
+      "verdict": "common",
+      "inWork": {
+        "text": "始皇八年に起きる",
+        "claimIds": ["kingdom-seikyo-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "始皇八年に起きる",
+        "claimIds": ["kingdom-seikyo-rebellion-f1"]
+      }
+    },
+    {
+      "label": "首謀者",
+      "verdict": "different",
+      "inWork": {
+        "text": "成蟜は罠にはめられる",
+        "claimIds": ["kingdom-seikyo-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "成蟜がそむいたと記される",
+        "claimIds": ["kingdom-seikyo-rebellion-f1"]
+      }
+    },
+    {
+      "label": "王都での反乱",
+      "verdict": "original",
+      "inWork": {
+        "text": "序盤に成蟜が王位を狙う",
+        "claimIds": ["kingdom-seikyo-rebellion-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kingdom-seikyo-rebellion-w",
+      "text": "成蟜は竭氏と組み、呂不韋の不在をついてクーデターを起こすが、政は山の民の助力で王都を奪還する。後に解放されて兄に協力し、大きく成長する。始皇八年、屯留で代官の蒲鶮に捕らえられ、反乱軍の首謀者に仕立てられる。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダムの登場人物一覧」：嬴政・成蟜の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kingdom-seikyo-rebellion-f1",
+      "text": "始皇八年、王弟の長安君成蟜は軍を率いて趙を攻め、そむいて屯留で死んだ。軍の役人はみな斬られ、住民は臨洮へ移された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀"
+    },
+    {
+      "id": "kingdom-seikyo-rebellion-e",
+      "text": "作品は、史書が理由を語らない反乱を、陰謀に巻きこまれた王弟の物語として補ったと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom-characters", "shiji"],
+  "articleIds": []
+}

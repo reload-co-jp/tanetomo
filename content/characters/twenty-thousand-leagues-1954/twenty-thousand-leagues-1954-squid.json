@@ -1,0 +1,144 @@
+{
+  "id": "twenty-thousand-leagues-1954-squid",
+  "slug": "twenty-thousand-leagues-1954-squid",
+  "kind": "event",
+  "name": "巨大イカとの戦い",
+  "alternativeNames": ["大イカの襲撃"],
+  "workId": "twenty-thousand-leagues-1954",
+  "workLocation": "後半、嵐の海上",
+  "spoiler": "後半の展開",
+  "seoTitle": "映画『海底二万哩』巨大イカの元ネタは？原作でネモが助けた相手",
+  "seoDescription": "1954年の映画『海底二万哩』の見せ場、巨大イカとの戦いの元ネタを解説。原作の怪物の群れとの戦いと、助ける人・助けられる人が逆になった理由を比べます。",
+  "hook": {
+    "text": "触手に捕まったネモ船長を、銛打ちのネッドが助ける。映画史に残る名場面だが、原作で助けられたのは、ネッドの方だった。",
+    "claimIds": [
+      "twenty-thousand-leagues-1954-squid-w",
+      "twenty-thousand-leagues-1954-squid-f1"
+    ]
+  },
+  "description": {
+    "text": "軍艦の砲撃を避けて深く潜ったノーチラス号が、巨大なイカに襲われる事件。電気でも追い払えず、ネモたちは嵐の海面に出て戦い、触手に捕まったネモをネッドが救う。",
+    "claimIds": ["twenty-thousand-leagues-1954-squid-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ヴェルヌの原作で、ノーチラス号が巨大な怪物の群れに襲われる場面がもと。映画は敵を一匹にしぼり、救う人と救われる人を入れかえた。",
+    "claimIds": [
+      "twenty-thousand-leagues-1954-squid-w",
+      "twenty-thousand-leagues-1954-squid-f1",
+      "twenty-thousand-leagues-1954-squid-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "captain-nemo",
+      "label": "巨大な頭足類との戦い",
+      "inWork": {
+        "text": "イカに捕まり、ネッドに救われる。",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-w"]
+      },
+      "inMyth": {
+        "text": "原作では怪物の群れと斧で戦い、倒れたネッドをネモが救って、これで恩返しができたと言う。",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のネモは、この前に鮫からネッドに命を救われている。だから今度はネモがネッドを救い、貸し借りが清算される。映画はこの借りを省き、対立していた二人の関係を変える事件にした。",
+      "claimIds": [
+        "twenty-thousand-leagues-1954-squid-w",
+        "twenty-thousand-leagues-1954-squid-f1",
+        "twenty-thousand-leagues-1954-squid-f2",
+        "twenty-thousand-leagues-1954-squid-e"
+      ]
+    },
+    {
+      "text": "原作では、船員が一人さらわれて海へ消える。ネモは血にまみれたまま海を見つめ、大粒の涙を流す。勝利の場面ではなく、仲間を失った場面として終わる。",
+      "claimIds": ["twenty-thousand-leagues-1954-squid-f1"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "怪物の数",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "一匹",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-w"]
+      },
+      "inMyth": {
+        "text": "何匹もの群れ",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-f1"]
+      }
+    },
+    {
+      "label": "救われる人",
+      "verdict": "different",
+      "inWork": {
+        "text": "ネモ船長",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-w"]
+      },
+      "inMyth": {
+        "text": "ネッド・ランド",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-f1"]
+      }
+    },
+    {
+      "label": "電気による攻撃",
+      "verdict": "common",
+      "inWork": {
+        "text": "効かない",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-w"]
+      },
+      "inMyth": {
+        "text": "電気の弾が効かない",
+        "claimIds": ["twenty-thousand-leagues-1954-squid-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "twenty-thousand-leagues-1954-squid-w",
+      "text": "軍艦に攻撃されて深く潜ったノーチラス号は巨大イカに襲われる。電撃では追い払えず、ネモたちは海面に出て戦う。触手に捕まったネモを、脱走していたネッドが銛でイカを仕留めて救う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-twenty-thousand-leagues-1954",
+        "wikipedia-en-twenty-thousand-leagues-1954"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「20,000 Leagues Under the Sea (1954 film)」：Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "twenty-thousand-leagues-1954-squid-f1",
+      "text": "ノーチラス号は巨大な頭足類の群れに襲われ、電気の弾が柔らかい肉に効かないため、斧で戦う。船員の一人がさらわれる。ネモは倒れたネッドを救い、これで借りを返したと言い、海を見つめて大粒の涙を流す。",
+      "classification": "fact",
+      "sourceIds": ["verne-twenty-thousand-leagues"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海底二万里』第2部 第18章"
+    },
+    {
+      "id": "twenty-thousand-leagues-1954-squid-f2",
+      "text": "真珠採りのインド人を助けようとしたネモが鮫に襲われたとき、ネッドが銛で鮫を仕留めて救った。",
+      "classification": "fact",
+      "sourceIds": ["verne-twenty-thousand-leagues"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海底二万里』第2部 第3章"
+    },
+    {
+      "id": "twenty-thousand-leagues-1954-squid-e",
+      "text": "映画は、貸し借りの話を、反発する二人が近づくきっかけに変えたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-twenty-thousand-leagues-1954",
+    "wikipedia-en-twenty-thousand-leagues-1954",
+    "verne-twenty-thousand-leagues"
+  ],
+  "articleIds": []
+}

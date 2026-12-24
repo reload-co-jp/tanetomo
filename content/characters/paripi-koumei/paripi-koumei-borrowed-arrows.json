@@ -1,0 +1,133 @@
+{
+  "id": "paripi-koumei-borrowed-arrows",
+  "slug": "paripi-koumei-borrowed-arrows",
+  "kind": "event",
+  "name": "10万イイネを集める草船借箭",
+  "alternativeNames": ["草船借箭", "10万イイネ企画"],
+  "workId": "paripi-koumei",
+  "workLocation": "アニメ第11話「草船借箭」、原作の10万イイネ企画",
+  "spoiler": "10万イイネ企画の結末",
+  "seoTitle": "『パリピ孔明』草船借箭の元ネタは？10万本の矢が10万イイネになった理由",
+  "seoDescription": "『パリピ孔明』の「草船借箭」の元ネタを解説。『三国志演義』で孔明が霧の夜に藁の船で敵から矢を集めた計略と、現代の10万イイネ企画を比べます。",
+  "hook": {
+    "text": "10万の「イイネ」を集めろ。現代の渋谷で出されたこの難題は、1800年前に孔明が出された難題と、数字までそっくりである。",
+    "claimIds": [
+      "paripi-koumei-borrowed-arrows-w",
+      "paripi-koumei-borrowed-arrows-f1"
+    ]
+  },
+  "description": {
+    "text": "夏フェス出演をかけた「10万イイネ企画」で、英子を支える孔明が、三国時代の計略「草船借箭」になぞらえた策を仕掛ける出来事。アニメではこの故事の名が、そのまま第11話の題名になっている。",
+    "claimIds": ["paripi-koumei-borrowed-arrows-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『三国志演義』第46回で、孔明が十万本の矢を敵から手に入れた計略を、現代の人気集めに置きかえている。自分で作らず、相手の力を借りて数をそろえるという発想が共通する。",
+    "claimIds": [
+      "paripi-koumei-borrowed-arrows-w",
+      "paripi-koumei-borrowed-arrows-f1",
+      "paripi-koumei-borrowed-arrows-e"
+    ]
+  },
+  "originNoun": "歴史小説",
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "zhuge-liang",
+      "label": "草船借箭",
+      "inWork": {
+        "text": "10万イイネを集める難題に、故事になぞらえた策で挑む。",
+        "claimIds": ["paripi-koumei-borrowed-arrows-w"]
+      },
+      "inMyth": {
+        "text": "演義では、藁束を積んだ船を霧の夜に曹操軍へ近づけ、射かけられた矢を集めて十万本をそろえる。",
+        "claimIds": ["paripi-koumei-borrowed-arrows-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "演義の難題を出すのは、孔明の才能を恐れる味方の周瑜である。十日で十万本の矢を用意しろと言われた孔明は、三日で足りると答えて見せる。",
+      "claimIds": ["paripi-koumei-borrowed-arrows-f1"]
+    },
+    {
+      "text": "矢は武器であり、敵の攻撃そのものでもある。それを逆に受け取って自分の力にする計略を、人の注目を奪い合うSNSの世界に重ねた着眼が面白い。",
+      "claimIds": [
+        "paripi-koumei-borrowed-arrows-w",
+        "paripi-koumei-borrowed-arrows-f1",
+        "paripi-koumei-borrowed-arrows-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "集める数",
+      "verdict": "common",
+      "inWork": {
+        "text": "10万のイイネ",
+        "claimIds": ["paripi-koumei-borrowed-arrows-w"]
+      },
+      "inMyth": {
+        "text": "10万本の矢",
+        "claimIds": ["paripi-koumei-borrowed-arrows-f1"]
+      }
+    },
+    {
+      "label": "集めるもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "SNSの支持",
+        "claimIds": ["paripi-koumei-borrowed-arrows-w"]
+      },
+      "inMyth": {
+        "text": "敵が射かけた矢",
+        "claimIds": ["paripi-koumei-borrowed-arrows-f1"]
+      }
+    },
+    {
+      "label": "策を立てる人",
+      "verdict": "common",
+      "inWork": {
+        "text": "諸葛孔明",
+        "claimIds": ["paripi-koumei-borrowed-arrows-w"]
+      },
+      "inMyth": {
+        "text": "諸葛孔明",
+        "claimIds": ["paripi-koumei-borrowed-arrows-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "paripi-koumei-borrowed-arrows-w",
+      "text": "アニメ第11話の題名は「草船借箭」で、原作では周瑜が草船借箭の逸話に登場する。英子は「10万イイネ企画」に挑み、AZALEAなどのグループと競う。",
+      "classification": "creative",
+      "sourceIds": ["work-paripi-koumei", "wikipedia-ja-paripi-koumei"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「パリピ孔明」：登場人物、用語、テレビアニメ各話リスト",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "paripi-koumei-borrowed-arrows-f1",
+      "text": "周瑜が十日のうちに十万本の矢を作るよう求めると、孔明は三日でよいと答える。藁束を並べた二十隻の船を霧の深い夜に曹操の陣へ近づけ、射かけられた矢を集めて十万本余りを得た。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第46回"
+    },
+    {
+      "id": "paripi-koumei-borrowed-arrows-e",
+      "text": "10万という数と、他者の力を借りる発想を重ねて、故事を現代の企画に移したものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-paripi-koumei",
+    "wikipedia-ja-paripi-koumei",
+    "sanguo-yanyi"
+  ],
+  "articleIds": []
+}

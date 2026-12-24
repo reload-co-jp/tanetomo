@@ -1,0 +1,126 @@
+{
+  "id": "300-come-and-get-them",
+  "slug": "300-come-and-get-them",
+  "kind": "line",
+  "name": "武器が欲しければ取りに来いと挑発するセリフ",
+  "alternativeNames": ["Come and get them", "モーロン・ラベ", "ΜΟΛΩΝ ΛΑΒΕ"],
+  "workId": "300",
+  "speakerId": "300-leonidas",
+  "workLocation": "ペルシア軍との最初の戦いの直前",
+  "seoTitle": "300「取りに来い」の元ネタは？レオニダスの返事「モーロン・ラベ」",
+  "seoDescription": "映画『300』でレオニダスがペルシア軍を挑発する「取りに来い」の元ネタを解説。プルタルコスが伝える、武器を渡せというクセルクセスへの短い返事と比べます。",
+  "hook": {
+    "text": "大軍を前にして、王が返したのはたったひと言。「取りに来い」。このセリフの原形は、古代の名言集に収められたレオニダス本人の返事である。",
+    "claimIds": ["300-come-and-get-them-w", "300-come-and-get-them-f1"]
+  },
+  "description": {
+    "text": "ペルシア軍との最初の戦いで、隊列の先頭に立ったレオニダスが敵に向かって「取りに来い」と叫ぶセリフ。直後に、ペルシア軍が突撃してくる。",
+    "claimIds": ["300-come-and-get-them-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "プルタルコスの『スパルタ人たちの名言』に収められた、レオニダスの有名な返事をもとにしたと読めるセリフ。原典では手紙のやりとりだった言葉が、映画では戦場で敵に浴びせる叫びになっている。",
+    "claimIds": [
+      "300-come-and-get-them-w",
+      "300-come-and-get-them-f1",
+      "300-come-and-get-them-e"
+    ]
+  },
+  "originNoun": "名言集",
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "leonidas",
+      "label": "「来て取れ」（モーロン・ラベ）",
+      "inWork": {
+        "text": "隊列の先頭で、ペルシア軍に取りに来いと叫ぶ。",
+        "claimIds": ["300-come-and-get-them-w"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、武器を渡せと書き送ってきたクセルクセスに、レオニダスは「来て取れ」と書いて返した。",
+        "claimIds": ["300-come-and-get-them-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の面白さは、長い脅しに二語で答える短さにある。スパルタ人の口数の少なさは古代から名高く、映画も短い叫びにすることで、その味わいを残している。",
+      "claimIds": [
+        "300-come-and-get-them-w",
+        "300-come-and-get-them-f1",
+        "300-come-and-get-them-e"
+      ]
+    },
+    {
+      "text": "この返事はヘロドトス『歴史』ではなく、レオニダスの死から数百年後のプルタルコスの名で伝わる名言集に見える。本人の言葉そのものというより、後世が語り継いだレオニダス像と考えるのがよい。",
+      "claimIds": ["300-come-and-get-them-f1", "300-come-and-get-them-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "話し手",
+      "verdict": "common",
+      "inWork": {
+        "text": "レオニダス",
+        "claimIds": ["300-come-and-get-them-w"]
+      },
+      "inMyth": {
+        "text": "レオニダス",
+        "claimIds": ["300-come-and-get-them-f1"]
+      }
+    },
+    {
+      "label": "伝え方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦場で敵軍に叫ぶ",
+        "claimIds": ["300-come-and-get-them-w"]
+      },
+      "inMyth": {
+        "text": "手紙で返事を書く",
+        "claimIds": ["300-come-and-get-them-f1"]
+      }
+    },
+    {
+      "label": "相手の要求",
+      "verdict": "common",
+      "inWork": {
+        "text": "武器を捨てよ",
+        "claimIds": ["300-come-and-get-them-w"]
+      },
+      "inMyth": {
+        "text": "武器を引き渡せ",
+        "claimIds": ["300-come-and-get-them-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "300-come-and-get-them-w",
+      "text": "ペルシアの将校が武器を捨てるよう求めると、スパルタ側の槍が将校を倒す。隊列の先頭に立つレオニダスは、ペルシア人に向かって「取りに来い」と叫ぶ。ペルシア軍は突撃の合図を鳴らし、スパルタ軍へ向かってくる。",
+      "classification": "creative",
+      "sourceIds": ["work-300", "wikiquote-en-300"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「300 (film)」：最初の戦いの場面",
+      "note": "Wikiquote 英語版の記述で確認。作品本編での照合は未実施。セリフは要旨で示す。"
+    },
+    {
+      "id": "300-come-and-get-them-f1",
+      "text": "クセルクセスが「武器を引き渡せ」と書き送ると、レオニダスは「来て取れ」と書いて返した。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-moralia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『スパルタ人たちの名言』レオニダスの項（225C–D）"
+    },
+    {
+      "id": "300-come-and-get-them-e",
+      "text": "映画のセリフは、プルタルコスの名言集が伝える返事を、戦場の叫びに置きかえたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-300", "wikiquote-en-300", "plutarch-moralia"],
+  "articleIds": []
+}

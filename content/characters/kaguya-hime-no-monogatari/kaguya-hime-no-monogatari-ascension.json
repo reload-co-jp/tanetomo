@@ -1,0 +1,160 @@
+{
+  "id": "kaguya-hime-no-monogatari-ascension",
+  "slug": "kaguya-hime-no-monogatari-ascension",
+  "kind": "event",
+  "name": "月からの迎え",
+  "alternativeNames": ["かぐや姫の昇天"],
+  "workId": "kaguya-hime-no-monogatari",
+  "workLocation": "8月15日の満月の夜",
+  "spoiler": "結末",
+  "seoTitle": "『かぐや姫の物語』月からの迎えの元ネタは？天の羽衣と消える記憶",
+  "seoDescription": "『かぐや姫の物語』の結末、月からの迎えの元ネタを解説。『竹取物語』で羽衣を着た姫の心がどう変わるか、映画で描かれない帝への手紙や不死の薬とともに比べます。",
+  "hook": {
+    "text": "羽衣を着た瞬間、姫は悲しみを忘れる。千年前の物語にもあるこの残酷な仕組みに、映画はひと粒の涙を付け加えた。",
+    "claimIds": [
+      "kaguya-hime-no-monogatari-ascension-w",
+      "kaguya-hime-no-monogatari-ascension-f1"
+    ]
+  },
+  "description": {
+    "text": "8月15日の満月の夜、雲に乗った天人の一行がかぐや姫を迎えに来る出来事。武士たちは眠らされ、羽衣をまとった姫は地上の記憶を失って月へ帰っていく。",
+    "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『竹取物語』の「かぐや姫の昇天」を描いている。満月の夜の迎え、動けなくなる守り手、心を変える羽衣は原典どおりである。",
+    "claimIds": [
+      "kaguya-hime-no-monogatari-ascension-w",
+      "kaguya-hime-no-monogatari-ascension-f1",
+      "kaguya-hime-no-monogatari-ascension-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "kaguya-hime",
+      "label": "かぐや姫の昇天",
+      "inWork": {
+        "text": "天人に迎えられ、羽衣を着せられて月へ帰る。",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+      },
+      "inMyth": {
+        "text": "『竹取物語』でも、羽衣を着せられた姫から翁をいとおしく思う心が消え、車に乗って昇っていく。",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の姫は、羽衣を着る前に帝への手紙と不死の薬を残す。薬は後に山の上で焼かれ、富士山の名の由来話につながる。",
+      "claimIds": [
+        "kaguya-hime-no-monogatari-ascension-f1",
+        "kaguya-hime-no-monogatari-ascension-f2"
+      ]
+    },
+    {
+      "text": "映画では、姫は羽衣をまとうまで、少しだけ待ってほしいと頼む。媼と翁との別れに時間を使うことで、地上への思いを断ち切る羽衣の冷たさが際立つ。",
+      "claimIds": [
+        "kaguya-hime-no-monogatari-ascension-w",
+        "kaguya-hime-no-monogatari-ascension-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "迎えの夜",
+      "verdict": "common",
+      "inWork": {
+        "text": "8月15日の満月",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+      },
+      "inMyth": {
+        "text": "8月15日の夜",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-f1"]
+      }
+    },
+    {
+      "label": "地上の守り",
+      "verdict": "common",
+      "inWork": {
+        "text": "武士たちが眠らされる",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+      },
+      "inMyth": {
+        "text": "武士たちの戦う気力が失せる",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-f1"]
+      }
+    },
+    {
+      "label": "羽衣の働き",
+      "verdict": "common",
+      "inWork": {
+        "text": "地上の記憶を失わせる",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+      },
+      "inMyth": {
+        "text": "翁を思う心を失わせる",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-f1"]
+      }
+    },
+    {
+      "label": "残すもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "翁と媼に別れを告げる",
+        "claimIds": ["kaguya-hime-no-monogatari-ascension-w"]
+      },
+      "inMyth": {
+        "text": "帝への手紙と不死の薬",
+        "claimIds": [
+          "kaguya-hime-no-monogatari-ascension-f1",
+          "kaguya-hime-no-monogatari-ascension-f2"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaguya-hime-no-monogatari-ascension-w",
+      "text": "8月15日の満月の夜、雲に乗った天人の一行が現れ、守りの者たちを眠らせる。姫は羽衣をまとう前に少しの猶予を願い、翁と媼に泣きながら別れを告げる。羽衣は地上の記憶を失わせるもので、女官が姫に着せる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kaguya-hime-no-monogatari",
+        "wikipedia-ja-kaguya-hime-no-monogatari"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「かぐや姫の物語」：ラスト、女官の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-ascension-f1",
+      "text": "8月15日の夜、雲に乗った天人が降りてくると、守る者たちは戦う気を失った。姫は帝への手紙に不死の薬を添え、天の羽衣を着せられると、翁を気の毒だと思う心も失せ、車に乗って昇天した。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』かぐや姫の昇天"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-ascension-f2",
+      "text": "帝は不死の薬と手紙を駿河の国の山の頂で焼かせた。そこからその山を「ふじの山」と名づけたという。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』ふじの山"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-ascension-e",
+      "text": "映画は、帝とのやりとりより、翁・媼や地上の暮らしとの別れに重心を置いたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-kaguya-hime-no-monogatari",
+    "wikipedia-ja-kaguya-hime-no-monogatari",
+    "taketori-monogatari"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,125 @@
+{
+  "id": "nyaruko-crawling-chaos",
+  "slug": "nyaruko-crawling-chaos",
+  "kind": "line",
+  "name": "「いつもニコニコ」と名乗る這いよる混沌の口上",
+  "alternativeNames": ["いつもニコニコあなたの隣に這いよる混沌"],
+  "workId": "nyaruko",
+  "speakerId": "nyaruko-nyaruko",
+  "workLocation": "ニャル子の名乗り",
+  "seoTitle": "「いつもニコニコあなたの隣に這いよる混沌」の元ネタは？ラヴクラフトの一節",
+  "seoDescription": "『這いよれ！ニャル子さん』の名乗り「這いよる混沌」の元ネタを解説。ラヴクラフトの散文詩「ナイアルラトホテップ」冒頭の the crawling chaos と比べます。",
+  "hook": {
+    "text": "笑顔で隣に寄ってくる「混沌」とは何なのか。かわいらしい名乗りの後ろ半分は、100年ほど前のアメリカの怪奇作家が、世界の終わりを予感させる言葉として書いたものだ。",
+    "claimIds": ["nyaruko-crawling-chaos-w", "nyaruko-crawling-chaos-f1"]
+  },
+  "description": {
+    "text": "ニャル子が「いつもニコニコ、あなたの隣に」と前置きして、自分を「這いよる混沌」と名乗る口上。関連アニメでは、この口上のもじりがタイトルコールにも使われた。",
+    "claimIds": ["nyaruko-crawling-chaos-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ラヴクラフトの散文詩「ナイアルラトホテップ」の冒頭にある the crawling chaos を、そのまま自己紹介に使っている。原典では恐怖を呼ぶ呼び名に、親しげな決まり文句をつなげた落差が笑いになる。",
+    "claimIds": [
+      "nyaruko-crawling-chaos-w",
+      "nyaruko-crawling-chaos-f1",
+      "nyaruko-crawling-chaos-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "nyarlathotep",
+      "label": "這い寄る混沌",
+      "inWork": {
+        "text": "いつもニコニコと笑顔で隣にいる、這いよる混沌だと名乗る。",
+        "claimIds": ["nyaruko-crawling-chaos-w"]
+      },
+      "inMyth": {
+        "text": "散文詩の語り手は、冒頭で「ナイアルラトホテップ……這い寄る混沌」とつぶやく。",
+        "claimIds": ["nyaruko-crawling-chaos-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の散文詩では、ナイアルラトホテップの名とともに、世の中を覆う不安が語られる。人々を脅かすはずの存在が、笑顔で隣にいてくれるヒロインになる。名乗りひとつに、作品全体の発想が詰まっている。",
+      "claimIds": [
+        "nyaruko-crawling-chaos-w",
+        "nyaruko-crawling-chaos-f1",
+        "nyaruko-crawling-chaos-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "呼び名",
+      "verdict": "common",
+      "inWork": {
+        "text": "這いよる混沌",
+        "claimIds": ["nyaruko-crawling-chaos-w"]
+      },
+      "inMyth": {
+        "text": "the crawling chaos（這い寄る混沌）",
+        "claimIds": ["nyaruko-crawling-chaos-f1"]
+      }
+    },
+    {
+      "label": "名を告げる者",
+      "verdict": "different",
+      "inWork": {
+        "text": "本人が名乗る",
+        "claimIds": ["nyaruko-crawling-chaos-w"]
+      },
+      "inMyth": {
+        "text": "詩の語り手がつぶやく",
+        "claimIds": ["nyaruko-crawling-chaos-f1"]
+      }
+    },
+    {
+      "label": "雰囲気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "笑顔で親しげ",
+        "claimIds": ["nyaruko-crawling-chaos-w"]
+      },
+      "inMyth": {
+        "text": "恐ろしい緊張に満ちる",
+        "claimIds": ["nyaruko-crawling-chaos-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "nyaruko-crawling-chaos-w",
+      "text": "ニャル子には「いつもニコニコあなたの隣に這いよる混沌」という台詞があり、短編アニメのタイトルコールはこれをもじったものである。",
+      "classification": "creative",
+      "sourceIds": ["work-nyaruko", "wikipedia-ja-nyaruko"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「這いよれ! ニャル子さん」：『這いよる! ニャルアニ』の節",
+      "note": "Wikipedia 日本語版の記述で確認。原作小説での照合は未実施。"
+    },
+    {
+      "id": "nyaruko-crawling-chaos-f1",
+      "text": "「ナイアルラトホテップ」は「Nyarlathotep . . . the crawling chaos」という言葉で始まり、続けて世の中の恐ろしい緊張が語られる。",
+      "classification": "fact",
+      "sourceIds": ["lovecraft-nyarlathotep"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ナイアルラトホテップ」冒頭"
+    },
+    {
+      "id": "nyaruko-crawling-chaos-e",
+      "text": "恐怖の対象の呼び名を、親しみやすい自己紹介に変えたパロディと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-nyaruko",
+    "wikipedia-ja-nyaruko",
+    "lovecraft-nyarlathotep"
+  ],
+  "articleIds": []
+}

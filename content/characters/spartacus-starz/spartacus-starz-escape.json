@@ -1,0 +1,132 @@
+{
+  "id": "spartacus-starz-escape",
+  "slug": "spartacus-starz-escape",
+  "kind": "event",
+  "name": "剣闘士養成所からの脱走",
+  "alternativeNames": ["バティアトゥス家の反乱", "Kill Them All"],
+  "workId": "spartacus-starz",
+  "workLocation": "第1シーズン 最終話",
+  "spoiler": "第1シーズンの結末",
+  "seoTitle": "ドラマ『スパルタカス』養成所からの脱走は史実？包丁と串で始まった反乱",
+  "seoDescription": "ドラマ『スパルタカス』第1シーズン最終話の反乱の元ネタを解説。プルタルコスが伝える、剣闘士78人が台所の包丁と串を手に逃げ出した事件と比べます。",
+  "hook": {
+    "text": "ローマを震え上がらせた奴隷戦争。その最初の武器は剣ではなく、台所の包丁と焼き串だった。",
+    "claimIds": ["spartacus-starz-escape-w", "spartacus-starz-escape-f1"]
+  },
+  "description": {
+    "text": "主人たちの前で戦わされていたスパルタカスとクリクススが手を組み、仲間の剣闘士とともにバティアトゥスの屋敷を血に染めて脱出する事件。",
+    "claimIds": ["spartacus-starz-escape-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "紀元前73年、カプアの養成所から剣闘士たちが脱走した史実の事件がもと。養成所の主の名も原典にある。ドラマは、ひそかな脱走を、主人への復讐を果たす総決起として描いた。",
+    "claimIds": [
+      "spartacus-starz-escape-w",
+      "spartacus-starz-escape-f1",
+      "spartacus-starz-escape-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "spartacus",
+      "label": "カプアの剣闘士の脱走",
+      "inWork": {
+        "text": "見世物の戦いの場で反乱を起こし、屋敷を制圧して去る。",
+        "claimIds": ["spartacus-starz-escape-w"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、計画が漏れたため78人が先手を打ち、台所の包丁と串を奪って逃げ、途中で剣闘士の武器を積んだ荷車を手に入れた。",
+        "claimIds": ["spartacus-starz-escape-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の200人の計画は漏れてしまい、間に合った78人だけが逃げ出した。武器もその場しのぎである。ドラマのような華々しい決起というより、追いつめられた末の賭けだった。",
+      "claimIds": [
+        "spartacus-starz-escape-w",
+        "spartacus-starz-escape-f1",
+        "spartacus-starz-escape-e"
+      ]
+    },
+    {
+      "text": "プルタルコスは、剣闘士たちに罪はなく、主人の残酷さのために閉じ込められていたと書く。反乱の原因を主人の側に見る目は、ドラマとも通じる。",
+      "claimIds": [
+        "spartacus-starz-escape-w",
+        "spartacus-starz-escape-f1",
+        "spartacus-starz-escape-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "養成所の主",
+      "verdict": "common",
+      "inWork": {
+        "text": "バティアトゥス",
+        "claimIds": ["spartacus-starz-escape-w"]
+      },
+      "inMyth": {
+        "text": "レントゥルス・バティアトゥス",
+        "claimIds": ["spartacus-starz-escape-f1"]
+      }
+    },
+    {
+      "label": "始まり方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "観客の前の試合中に決起",
+        "claimIds": ["spartacus-starz-escape-w"]
+      },
+      "inMyth": {
+        "text": "計画が漏れ、急いで逃走",
+        "claimIds": ["spartacus-starz-escape-f1"]
+      }
+    },
+    {
+      "label": "主人の最期",
+      "verdict": "original",
+      "inWork": {
+        "text": "スパルタカスが討ち取る",
+        "claimIds": ["spartacus-starz-escape-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "spartacus-starz-escape-w",
+      "text": "カプアの有力者の前でクリクススとスパルタカスが死闘を演じる中、反乱が起こる。スパルタカスはバティアトゥスを殺し、ローマを震え上がらせると誓って、剣闘士と奴隷たちを率いて養成所を出る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-spartacus-starz",
+        "wikipedia-en-spartacus-blood-and-sand"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「Spartacus: Blood and Sand」：第13話 Kill Them All",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "spartacus-starz-escape-f1",
+      "text": "カプアのレントゥルス・バティアトゥスは、罪のない剣闘士たちを残酷に閉じ込めていた。200人の脱走計画が漏れ、先手を打った78人が包丁と串を奪って逃げた。途中で剣闘士の武器を積んだ荷車を奪って武装し、スパルタクスらを指導者に選んだ。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』クラッスス伝 8章"
+    },
+    {
+      "id": "spartacus-starz-escape-e",
+      "text": "ドラマは、史書が短く伝える脱走を、主人への復讐劇として組み立て直したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-spartacus-starz",
+    "wikipedia-en-spartacus-blood-and-sand",
+    "plutarch-lives"
+  ],
+  "articleIds": []
+}

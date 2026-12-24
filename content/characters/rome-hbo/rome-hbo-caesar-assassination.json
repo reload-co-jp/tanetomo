@@ -1,0 +1,124 @@
+{
+  "id": "rome-hbo-caesar-assassination",
+  "slug": "rome-hbo-caesar-assassination",
+  "kind": "event",
+  "name": "カエサル暗殺",
+  "alternativeNames": ["3月15日の暗殺"],
+  "workId": "rome-hbo",
+  "workLocation": "シーズン1の結末と、シーズン2の元老院",
+  "spoiler": "シーズン1の結末",
+  "seoTitle": "ドラマ『ROME』カエサル暗殺の元ネタは？プルタルコスの記録と刺し傷の数",
+  "seoDescription": "ドラマ『ROME［ローマ］』で描かれるカエサル暗殺の元ネタを解説。オクタヴィアヌスが語る「27回」と、プルタルコス『英雄伝』が伝える刺し傷の数を比べます。",
+  "hook": {
+    "text": "「27回刺された」。養父を失ったオクタヴィアヌスは、元老院でそう言い放つ。では、古代の伝記が伝える傷の数はいくつか。",
+    "claimIds": [
+      "rome-hbo-caesar-assassination-w",
+      "rome-hbo-caesar-assassination-f1"
+    ]
+  },
+  "description": {
+    "text": "カエサルが元老院の議場で、友と呼んだ男たちに刺し殺される事件。跡を継ぐオクタヴィアヌスは、のちに同じ床を指し、これが殺人でないと言う者はいるかと元老院に迫る。",
+    "claimIds": ["rome-hbo-caesar-assassination-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "紀元前44年のカエサル暗殺を描いている。大勢の元老院議員が、信頼されながら刃を向けたという骨組みは史実どおりだが、傷の数など細かな部分は原典と異なる。",
+    "claimIds": [
+      "rome-hbo-caesar-assassination-w",
+      "rome-hbo-caesar-assassination-f1",
+      "rome-hbo-caesar-assassination-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "julius-caesar",
+      "label": "カエサルの最期",
+      "inWork": {
+        "text": "元老院の議場で、友と呼んだ男たちに27回刺されたと語られる。",
+        "claimIds": ["rome-hbo-caesar-assassination-w"]
+      },
+      "inMyth": {
+        "text": "プルタルコスによれば、キンベルが衣をつかんで引き下ろしたのを合図にカスカが最初に刺し、カエサルは23か所の傷を受けた。",
+        "claimIds": ["rome-hbo-caesar-assassination-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "プルタルコスは、大勢が一人に刃を向けたため、刺した者同士も傷つけあったと書く。計画された暗殺でありながら、現場は混乱のただ中だった。",
+      "claimIds": ["rome-hbo-caesar-assassination-f1"]
+    },
+    {
+      "text": "ドラマのオクタヴィアヌスは、暗殺を「友による殺人」と言い直し、兵を議場に入れて元老院を黙らせる。事件そのものだけでなく、それをどう呼ぶかが次の権力争いになっている。",
+      "claimIds": ["rome-hbo-caesar-assassination-w"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "事件の舞台",
+      "verdict": "common",
+      "inWork": {
+        "text": "元老院の議場",
+        "claimIds": ["rome-hbo-caesar-assassination-w"]
+      },
+      "inMyth": {
+        "text": "元老院の集まり",
+        "claimIds": ["rome-hbo-caesar-assassination-f1"]
+      }
+    },
+    {
+      "label": "刺した者たち",
+      "verdict": "common",
+      "inWork": {
+        "text": "カエサルが友と呼んだ男たち",
+        "claimIds": ["rome-hbo-caesar-assassination-w"]
+      },
+      "inMyth": {
+        "text": "キンベル、カスカ、ブルトゥスら",
+        "claimIds": ["rome-hbo-caesar-assassination-f1"]
+      }
+    },
+    {
+      "label": "刺し傷の数",
+      "verdict": "different",
+      "inWork": {
+        "text": "27か所と語られる",
+        "claimIds": ["rome-hbo-caesar-assassination-w"]
+      },
+      "inMyth": {
+        "text": "23か所",
+        "claimIds": ["rome-hbo-caesar-assassination-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rome-hbo-caesar-assassination-w",
+      "text": "オクタヴィアヌスは元老院で、父はまさにこの床の上で27回刺され、友と呼んだ男たちに惨殺されたと語る。兵士たちが議場に入って剣を抜くと、議員たちは静まり返る。",
+      "classification": "creative",
+      "sourceIds": ["work-rome-hbo", "wikiquote-en-rome"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Rome (TV series)」：ブルトゥスとカッシウスを国の敵とする提案の場面",
+      "note": "Wikiquote 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rome-hbo-caesar-assassination-f1",
+      "text": "ティリウス・キンベルがカエサルの衣を両手でつかんで首から引き下ろすのを合図に、カスカが最初の一撃を加えた。ブルトゥスも刃を向けた。カエサルは23か所の傷を受けたといわれ、刺した者の多くも互いに傷つけあった。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 66章"
+    },
+    {
+      "id": "rome-hbo-caesar-assassination-e",
+      "text": "ドラマは史実の暗殺を、その後の権力争いで使われる言葉としても描いたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-rome-hbo", "wikiquote-en-rome", "plutarch-lives"],
+  "articleIds": []
+}

@@ -1,0 +1,125 @@
+{
+  "id": "nigewaka-nakasendai",
+  "slug": "nigewaka-nakasendai",
+  "kind": "event",
+  "name": "中先代の乱",
+  "alternativeNames": ["中先代の乱"],
+  "workId": "nigewaka",
+  "workLocation": "1335年の挙兵から鎌倉奪還まで",
+  "spoiler": "中先代の乱の結末",
+  "seoTitle": "『逃げ上手の若君』中先代の乱は史実？『太平記』が伝える時行の鎌倉奪還",
+  "seoDescription": "『逃げ上手の若君』の山場「中先代の乱」の元ネタを解説。北条時行の挙兵、鎌倉奪還、諏訪頼重の最期を、軍記物語『太平記』の記述と比べます。",
+  "hook": {
+    "text": "滅ぼされた一族の少年が、2年後に故郷の鎌倉を取り返す。漫画らしい逆転劇に見えるが、これは軍記物語にも書かれた出来事である。",
+    "claimIds": ["nigewaka-nakasendai-w", "nigewaka-nakasendai-f1"]
+  },
+  "description": {
+    "text": "1335年7月、諏訪頼重と北条時行が信濃で挙兵し、足利直義を追い出して鎌倉を取り戻す戦い。しかし京から来た足利尊氏に敗れ、頼重は命を落とし、時行は死んだことにして姿を消す。",
+    "claimIds": ["nigewaka-nakasendai-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "1335年に実際に起きた中先代の乱を描いている。挙兵から鎌倉奪還、尊氏の反撃、時行の失踪までの流れは『太平記』とも重なり、そこに漫画独自の敵や仲間の物語が加わる。",
+    "claimIds": [
+      "nigewaka-nakasendai-w",
+      "nigewaka-nakasendai-f1",
+      "nigewaka-nakasendai-e"
+    ]
+  },
+  "originNoun": "軍記物語",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "label": "中先代の乱",
+      "inWork": {
+        "text": "頼重と時行が挙兵し、鎌倉を取り戻すが尊氏に敗れる。",
+        "claimIds": ["nigewaka-nakasendai-w"]
+      },
+      "inMyth": {
+        "text": "『太平記』によれば、五万余騎に攻められた直義は7月16日に鎌倉を落ちるが、のちに尊氏の軍が鎌倉方を破る。",
+        "claimIds": ["nigewaka-nakasendai-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『太平記』では、敗れた大名43人が大御堂で自害し、みな顔の皮をはいでいた。誰が誰か分からず、時行もこの中にいるのだろうと人々は哀れんだ。",
+      "claimIds": ["nigewaka-nakasendai-f1"]
+    },
+    {
+      "text": "死んだと思わせて逃げのびる。漫画の「逃げ上手」という主題は、時行の生死が分からなかったという、軍記物語の一場面とぴったりかみ合っている。",
+      "claimIds": [
+        "nigewaka-nakasendai-w",
+        "nigewaka-nakasendai-f1",
+        "nigewaka-nakasendai-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "挙兵の年",
+      "verdict": "common",
+      "inWork": {
+        "text": "1335年7月",
+        "claimIds": ["nigewaka-nakasendai-w"]
+      },
+      "inMyth": {
+        "text": "建武2年（1335年）7月",
+        "claimIds": ["nigewaka-nakasendai-f1"]
+      }
+    },
+    {
+      "label": "鎌倉を出た人",
+      "verdict": "common",
+      "inWork": {
+        "text": "足利直義",
+        "claimIds": ["nigewaka-nakasendai-w"]
+      },
+      "inMyth": {
+        "text": "足利直義",
+        "claimIds": ["nigewaka-nakasendai-f1"]
+      }
+    },
+    {
+      "label": "時行の行方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "死んだことにして姿を消す",
+        "claimIds": ["nigewaka-nakasendai-w"]
+      },
+      "inMyth": {
+        "text": "自害した者の中にいると思われる",
+        "claimIds": ["nigewaka-nakasendai-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "nigewaka-nakasendai-w",
+      "text": "頼重と時行は1335年7月に挙兵し、関東庇番を破り、直義を追い出して鎌倉を奪還する。しかし援軍として来た尊氏に敗れ、乱は頼重の死で終わり、時行は死んだことになって行方をくらます。",
+      "classification": "creative",
+      "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「逃げ上手の若君」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "nigewaka-nakasendai-f1",
+      "text": "時行の軍は五万余騎で鎌倉に攻め上り、直義は7月16日の暁に鎌倉を落ちた。尊氏の軍に敗れると、主な大名43人が大御堂で自害した。みな顔の皮をはいでいて見分けがつかず、時行もその中にいるのだろうと哀れまれた。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻13「中前代蜂起事」「足利殿東国下向事付時行滅亡事」"
+    },
+    {
+      "id": "nigewaka-nakasendai-e",
+      "text": "生死が分からなくなったという記述が、逃げることを武器にする主人公像とよく合うと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": ["work-nigewaka", "wikipedia-ja-nigewaka", "taiheiki"],
+  "articleIds": []
+}

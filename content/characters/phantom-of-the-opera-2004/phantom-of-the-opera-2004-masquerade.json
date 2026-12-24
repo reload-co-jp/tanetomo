@@ -1,0 +1,134 @@
+{
+  "id": "phantom-of-the-opera-2004-masquerade",
+  "slug": "phantom-of-the-opera-2004-masquerade",
+  "kind": "event",
+  "name": "仮面舞踏会に現れる赤い死",
+  "alternativeNames": ["マスカレード", "赤死病の仮装"],
+  "workId": "phantom-of-the-opera-2004",
+  "workLocation": "中盤、オペラ座の仮面舞踏会",
+  "seoTitle": "映画『オペラ座の怪人』仮面舞踏会の元ネタは？原作とポーの「赤死病」",
+  "seoDescription": "2004年の映画『オペラ座の怪人』の仮面舞踏会に怪人が現れる場面の元ネタを解説。ルルーの原作に登場する「赤い死」の仮装と比べます。",
+  "hook": {
+    "text": "祝いの席の真ん中に、赤い死が降りてくる。階段の上の怪人の姿は、原作の舞踏会で人々の目をくぎづけにした、あの衣装そのものだ。",
+    "claimIds": [
+      "phantom-of-the-opera-2004-masquerade-w",
+      "phantom-of-the-opera-2004-masquerade-f1"
+    ]
+  },
+  "description": {
+    "text": "怪人が姿を消して3か月、浮かれる仮面舞踏会に、赤死病の仮装をした怪人が現れる出来事。自作のオペラ『ドンファンの勝利』の楽譜を突きつけ、上演を命じる。",
+    "claimIds": ["phantom-of-the-opera-2004-masquerade-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ルルーの原作「仮面舞踏会」の章で、怪人が「赤い死」に扮して現れる場面がもと。原作の怪人は人混みを歩くだけだが、映画では舞踏会を止めて支配人たちに命令する。",
+    "claimIds": [
+      "phantom-of-the-opera-2004-masquerade-w",
+      "phantom-of-the-opera-2004-masquerade-f1",
+      "phantom-of-the-opera-2004-masquerade-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "erik",
+      "label": "舞踏会を歩く赤い死",
+      "inWork": {
+        "text": "赤死病の仮装で舞踏会を中断させる。",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-w"]
+      },
+      "inMyth": {
+        "text": "原作では、赤い服に髑髏の頭の男が、「われに触れるな、われは通り過ぎる赤き死なり」と金文字で記した長いマントを引いて歩く。",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作では、髑髏の仮面に触れようとした客の手を、骨の手がつかんで放さない。仮装だと思っていたものが本物の死に見えてくる、ぞっとする瞬間である。",
+      "claimIds": ["phantom-of-the-opera-2004-masquerade-f1"]
+    },
+    {
+      "text": "仮面の宴に死が紛れこむ話は、ポーの短編「赤死病の仮面」でも知られる。原作の衣装もこの物語を思わせ、映画はその連想をさらに華やかな舞台に仕立てた。",
+      "claimIds": [
+        "phantom-of-the-opera-2004-masquerade-w",
+        "phantom-of-the-opera-2004-masquerade-f1",
+        "phantom-of-the-opera-2004-masquerade-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "仮装",
+      "verdict": "common",
+      "inWork": {
+        "text": "赤死病の仮面",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-w"]
+      },
+      "inMyth": {
+        "text": "「赤き死」と名乗る髑髏の男",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-f1"]
+      }
+    },
+    {
+      "label": "目的",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自作オペラの上演を命じる",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-w"]
+      },
+      "inMyth": {
+        "text": "人混みを歩き、姿を見せつける",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-f1"]
+      }
+    },
+    {
+      "label": "恋人たち",
+      "verdict": "common",
+      "inWork": {
+        "text": "ラウルと婚約したクリスティーヌ",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-w"]
+      },
+      "inMyth": {
+        "text": "ラウルとクリスティーヌが会う",
+        "claimIds": ["phantom-of-the-opera-2004-masquerade-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "phantom-of-the-opera-2004-masquerade-w",
+      "text": "3か月後の仮面舞踏会に、クリスティーヌはラウルからの婚約指輪を身に着けて参加する。赤死病の仮面の扮装をした怪人が舞踏会を中断させ、自作『ドンファンの勝利』の楽譜を持参して上演を求める。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-phantom-of-the-opera-2004",
+        "wikipedia-ja-phantom-of-the-opera-2004"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「オペラ座の怪人 (2004年の映画)」：ストーリー",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "phantom-of-the-opera-2004-masquerade-f1",
+      "text": "オペラ座の仮面舞踏会に、髑髏の頭に赤い服の男が現れる。引きずるマントには「われに触れるな、われは通り過ぎる赤き死なり」と金文字で記され、触れようとした客は骨の手に手首をつかまれる。ラウルは同じ舞踏会でクリスティーヌと会う。",
+      "classification": "fact",
+      "sourceIds": ["leroux-phantom-of-the-opera"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オペラ座の怪人』「仮面舞踏会」の章"
+    },
+    {
+      "id": "phantom-of-the-opera-2004-masquerade-e",
+      "text": "赤い死の仮装は、ポー「赤死病の仮面」を思わせる趣向と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-phantom-of-the-opera-2004",
+    "wikipedia-ja-phantom-of-the-opera-2004",
+    "leroux-phantom-of-the-opera"
+  ],
+  "articleIds": []
+}

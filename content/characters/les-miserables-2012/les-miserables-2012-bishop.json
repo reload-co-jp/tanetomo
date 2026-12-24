@@ -1,0 +1,136 @@
+{
+  "id": "les-miserables-2012-bishop",
+  "slug": "les-miserables-2012-bishop",
+  "kind": "event",
+  "name": "司教が銀器を与える場面",
+  "alternativeNames": ["ミリエル司教の赦し"],
+  "workId": "les-miserables-2012",
+  "workLocation": "序盤、ディーニュ",
+  "seoTitle": "『レ・ミゼラブル』司教と銀器の元ネタは？原作で渡された銀の燭台",
+  "seoDescription": "映画『レ・ミゼラブル』でジャン・バルジャンを救う司教の場面の元ネタを解説。ユゴーの原作で語られる銀の食器と燭台、「あなたの魂を買う」という言葉と比べます。",
+  "hook": {
+    "text": "泥棒をかばって、盗まれたものを「あげた」と言う。ジャン・バルジャンの人生を変えたこの嘘は、原作の小説にほぼそのままある。",
+    "claimIds": [
+      "les-miserables-2012-bishop-w",
+      "les-miserables-2012-bishop-f1"
+    ]
+  },
+  "description": {
+    "text": "銀器を盗んで捕まったジャン・バルジャンを、司教が「それは与えたものだ」とかばう出来事。正直な人間になるために使いなさいと諭され、バルジャンは生き直すことを決意する。",
+    "claimIds": ["les-miserables-2012-bishop-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ユゴーの原作で、ミリエル司教が盗みをかばい、銀の燭台まで持たせる場面を描いている。",
+    "claimIds": [
+      "les-miserables-2012-bishop-w",
+      "les-miserables-2012-bishop-f1",
+      "les-miserables-2012-bishop-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "jean-valjean",
+      "label": "司教の銀の燭台",
+      "inWork": {
+        "text": "盗んだ銀器を与えたものだと言われ、釈放される。",
+        "claimIds": ["les-miserables-2012-bishop-w"]
+      },
+      "inMyth": {
+        "text": "原作の司教は、燭台もあげたのになぜ持っていかなかったのかと言い、銀の燭台を渡して「あなたの魂を買うのです」と語る。",
+        "claimIds": ["les-miserables-2012-bishop-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の司教は、憲兵が何か言う前に、燭台を忘れているとバルジャンに声をかける。うそで守るだけでなく、さらに与えることで、疑う余地をなくしてしまう。",
+      "claimIds": ["les-miserables-2012-bishop-f1"]
+    },
+    {
+      "text": "どちらの司教も、かばった代わりに、正直な人間になるという約束を求める。赦しが、その後の長い人生を縛る重い贈り物になっている。",
+      "claimIds": [
+        "les-miserables-2012-bishop-w",
+        "les-miserables-2012-bishop-f1",
+        "les-miserables-2012-bishop-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "司教の言葉",
+      "verdict": "common",
+      "inWork": {
+        "text": "銀器は与えたもの",
+        "claimIds": ["les-miserables-2012-bishop-w"]
+      },
+      "inMyth": {
+        "text": "燭台もあげたのに",
+        "claimIds": ["les-miserables-2012-bishop-f1"]
+      }
+    },
+    {
+      "label": "求めること",
+      "verdict": "common",
+      "inWork": {
+        "text": "正直な人間になる",
+        "claimIds": ["les-miserables-2012-bishop-w"]
+      },
+      "inMyth": {
+        "text": "正直な人間になる",
+        "claimIds": ["les-miserables-2012-bishop-f1"]
+      }
+    },
+    {
+      "label": "魂への言葉",
+      "verdict": "common",
+      "inWork": {
+        "text": "魂を神のために救った",
+        "claimIds": ["les-miserables-2012-bishop-w"]
+      },
+      "inMyth": {
+        "text": "魂を買って神に捧げる",
+        "claimIds": ["les-miserables-2012-bishop-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "les-miserables-2012-bishop-w",
+      "text": "銀器を盗んで捕まり、連れ戻されたジャン・バルジャンについて、司教はこの男の言うことは本当だと言って釈放させる。銀器を使って正直な人間になるように諭し、あなたの魂を神のために救ったと告げる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-les-miserables-2012",
+        "wikipedia-en-les-miserables-2012",
+        "wikiquote-en-les-miserables-2012"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「Les Misérables (film)」：Plot、Wikiquote：司教の場面",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "les-miserables-2012-bishop-f1",
+      "text": "憲兵に連れ戻されたジャン・バルジャンに、司教は燭台もあげたのになぜ持っていかなかったのかと言う。銀の燭台を渡し、正直な人間になるために使うと約束したことを忘れるな、あなたの魂を買って神に捧げるのだと告げる。",
+      "classification": "fact",
+      "sourceIds": ["hugo-les-miserables"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1部 第2編 第12章"
+    },
+    {
+      "id": "les-miserables-2012-bishop-e",
+      "text": "映画の司教の言葉は、原作の「魂を買う」という考えを受け継いだものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-les-miserables-2012",
+    "wikipedia-en-les-miserables-2012",
+    "wikiquote-en-les-miserables-2012",
+    "hugo-les-miserables"
+  ],
+  "articleIds": []
+}

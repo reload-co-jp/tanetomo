@@ -1,0 +1,145 @@
+{
+  "id": "yokoyama-sangokushi-three-visits",
+  "slug": "yokoyama-sangokushi-three-visits",
+  "kind": "event",
+  "name": "三顧の礼",
+  "alternativeNames": ["三顧の礼", "草廬三顧"],
+  "workId": "yokoyama-sangokushi",
+  "workLocation": "玄徳が孔明の庵を訪ねる場面",
+  "seoTitle": "横山光輝『三国志』三顧の礼の元ネタは？演義と正史の違いを解説",
+  "seoDescription": "横山光輝『三国志』の名場面「三顧の礼」の元ネタを解説。『三国志演義』の昼寝を待つ場面と、正史『三国志』のわずか五文字の記録を比べます。",
+  "hook": {
+    "text": "雪の中を訪ねても留守、三度目に会えたと思えば昼寝中。劉備の根気を描いた名場面だが、正史の記録は、たった数文字しかない。",
+    "claimIds": [
+      "yokoyama-sangokushi-three-visits-w",
+      "yokoyama-sangokushi-three-visits-f1"
+    ]
+  },
+  "description": {
+    "text": "玄徳が、荊州の草廬に隠れ住む諸葛亮孔明を三度訪ね、軍師として迎える出来事。水鏡先生から「伏竜」と呼ばれた才を得たことで、玄徳は天下三分をめざして歩み始める。",
+    "claimIds": ["yokoyama-sangokushi-three-visits-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『三国志演義』の三顧の礼を描いている。正史では「合わせて三度行き、やっと会えた」と短く記されるだけで、留守や昼寝の細かな場面は、演義がふくらませたものである。",
+    "claimIds": [
+      "yokoyama-sangokushi-three-visits-w",
+      "yokoyama-sangokushi-three-visits-f1",
+      "yokoyama-sangokushi-three-visits-e"
+    ]
+  },
+  "originNoun": "歴史小説",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "zhuge-liang",
+      "label": "三顧の礼",
+      "inWork": {
+        "text": "玄徳が孔明の庵を三度訪ね、軍師に迎える。",
+        "claimIds": ["yokoyama-sangokushi-three-visits-w"]
+      },
+      "inMyth": {
+        "text": "演義では、三度目に訪ねた劉備が、昼寝中の孔明が目覚めるまで階下に立って待ち続ける。",
+        "claimIds": ["yokoyama-sangokushi-three-visits-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "演義では、待たされる兄を見た張飛が、家の裏に火をつけてでも起こすと怒り、関羽がなだめる。三兄弟の性格の違いがよく分かる場面でもある。",
+      "claimIds": ["yokoyama-sangokushi-three-visits-f1"]
+    },
+    {
+      "text": "正史の「凡そ三たび往きて、乃ち見る」には、雪も昼寝も出てこない。横山版を含めて広く知られる三顧の礼は、演義が形づくった姿といえる。",
+      "claimIds": [
+        "yokoyama-sangokushi-three-visits-w",
+        "yokoyama-sangokushi-three-visits-f1",
+        "yokoyama-sangokushi-three-visits-f2",
+        "yokoyama-sangokushi-three-visits-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "訪問の回数",
+      "verdict": "common",
+      "inWork": {
+        "text": "三度",
+        "claimIds": ["yokoyama-sangokushi-three-visits-w"]
+      },
+      "inMyth": {
+        "text": "三度",
+        "claimIds": ["yokoyama-sangokushi-three-visits-f1"]
+      }
+    },
+    {
+      "label": "孔明の異名",
+      "verdict": "common",
+      "inWork": {
+        "text": "伏竜（臥竜）",
+        "claimIds": ["yokoyama-sangokushi-three-visits-w"]
+      },
+      "inMyth": {
+        "text": "臥竜",
+        "claimIds": ["yokoyama-sangokushi-three-visits-f1"]
+      }
+    },
+    {
+      "label": "正史の書き方",
+      "verdict": "different",
+      "inWork": {
+        "text": "訪問を物語として描く",
+        "claimIds": ["yokoyama-sangokushi-three-visits-w"]
+      },
+      "inMyth": {
+        "text": "「三たび往きて乃ち見る」とだけ記す",
+        "claimIds": ["yokoyama-sangokushi-three-visits-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-three-visits-w",
+      "text": "劉備は40代後半で諸葛亮孔明を三顧の礼によって迎える。孔明は水鏡先生から「伏竜（臥龍）」と称され、荊州の草蘆に隠棲していた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：劉備・諸葛亮の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-three-visits-f1",
+      "text": "三度目に訪ねた劉備は、昼寝をする孔明が目覚めるまで階下に立って待つ。怒った張飛は家の裏に火をつけようと言い、関羽がなだめる。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第38回"
+    },
+    {
+      "id": "yokoyama-sangokushi-three-visits-f2",
+      "text": "正史の諸葛亮伝は「凡三往，乃見」（合わせて三度行って、やっと会えた）と記す。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志』蜀書 諸葛亮伝"
+    },
+    {
+      "id": "yokoyama-sangokushi-three-visits-e",
+      "text": "広く知られる三顧の礼の場面は、正史の短い記録を演義がふくらませたものを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "sanguo-yanyi",
+    "sanguozhi"
+  ],
+  "articleIds": []
+}

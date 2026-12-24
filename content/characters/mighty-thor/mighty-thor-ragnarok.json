@@ -1,0 +1,154 @@
+{
+  "id": "mighty-thor-ragnarok",
+  "slug": "mighty-thor-ragnarok",
+  "kind": "event",
+  "name": "アスガルドを滅ぼすラグナロク",
+  "alternativeNames": ["ラグナロク"],
+  "workId": "mighty-thor",
+  "workLocation": "映画『マイティ・ソー バトルロイヤル』終盤",
+  "spoiler": "『バトルロイヤル』の結末",
+  "seoTitle": "『マイティ・ソー バトルロイヤル』ラグナロクの元ネタは？自ら滅びを招くソー",
+  "seoDescription": "映画『マイティ・ソー バトルロイヤル』の結末の元ネタを解説。北欧神話でスルトの炎が世界を焼く「ラグナロク」と、ソーが自らスルトをよみがえらせる展開を比べます。",
+  "hook": {
+    "text": "世界を滅ぼす炎の巨人を、守り神の側がわざわざよみがえらせる。北欧神話の終末を、この映画は「勝つための作戦」に変えてしまった。",
+    "claimIds": ["mighty-thor-ragnarok-w", "mighty-thor-ragnarok-f1"]
+  },
+  "description": {
+    "text": "アスガルドにいる限り力を増す姉ヘラに勝つため、ソーたちが炎の巨人スルトを復活させ、故郷アスガルドごと滅ぼす出来事。ソーは、アスガルドとは場所ではなく民のことだと悟る。",
+    "claimIds": ["mighty-thor-ragnarok-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "北欧神話の終末ラグナロクがもと。炎の剣を持つスルトが神々の世界を焼くという大枠は同じだが、映画では避けられない運命が、民を救うための選択に変わっている。",
+    "claimIds": [
+      "mighty-thor-ragnarok-w",
+      "mighty-thor-ragnarok-f1",
+      "mighty-thor-ragnarok-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "thor",
+      "label": "ラグナロク",
+      "inWork": {
+        "text": "スルトを復活させ、アスガルドを滅ぼして敵を倒す。",
+        "claimIds": ["mighty-thor-ragnarok-w"]
+      },
+      "inMyth": {
+        "text": "『散文のエッダ』では、神々と巨人たちが戦って次々に倒れ、最後にスルトが炎を放って全世界を焼く。",
+        "claimIds": ["mighty-thor-ragnarok-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のトールは、大蛇ヨルムンガンドを倒した後、九歩あるいてその毒で死ぬ。映画のソーは片目を失いながら生き残り、民を船に乗せて旅立つ。",
+      "claimIds": [
+        "mighty-thor-ragnarok-w",
+        "mighty-thor-ragnarok-f1",
+        "mighty-thor-ragnarok-f2",
+        "mighty-thor-ragnarok-e"
+      ]
+    },
+    {
+      "text": "原典でも、炎の後に緑の大地が海から現れ、生き残った神々と二人の人間から新しい世界が始まる。滅びの先に再出発を置く点で、映画の結末は原典と響き合う。",
+      "claimIds": [
+        "mighty-thor-ragnarok-w",
+        "mighty-thor-ragnarok-f2",
+        "mighty-thor-ragnarok-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "世界を焼く者",
+      "verdict": "common",
+      "inWork": {
+        "text": "スルト",
+        "claimIds": ["mighty-thor-ragnarok-w"]
+      },
+      "inMyth": {
+        "text": "スルト",
+        "claimIds": ["mighty-thor-ragnarok-f1"]
+      }
+    },
+    {
+      "label": "滅びの意味",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "民を救うための作戦",
+        "claimIds": ["mighty-thor-ragnarok-w"]
+      },
+      "inMyth": {
+        "text": "前もって定められた運命",
+        "claimIds": ["mighty-thor-ragnarok-f1"]
+      }
+    },
+    {
+      "label": "雷神の最期",
+      "verdict": "different",
+      "inWork": {
+        "text": "生き残って民を率いる",
+        "claimIds": ["mighty-thor-ragnarok-w"]
+      },
+      "inMyth": {
+        "text": "大蛇の毒で死ぬ",
+        "claimIds": ["mighty-thor-ragnarok-f1"]
+      }
+    },
+    {
+      "label": "滅びの後",
+      "verdict": "common",
+      "inWork": {
+        "text": "民が船で旅立つ",
+        "claimIds": ["mighty-thor-ragnarok-w"]
+      },
+      "inMyth": {
+        "text": "新しい世界が始まる",
+        "claimIds": ["mighty-thor-ragnarok-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "mighty-thor-ragnarok-w",
+      "text": "アスガルドとは場所ではなく民だと悟ったソーは、アスガルドにいる限り力を増すヘラに対抗するため、スルトを復活させてラグナロクを引き起こす。戦いでソーは右目を失い、民は船へ避難する。",
+      "classification": "creative",
+      "sourceIds": ["work-mighty-thor", "wikipedia-ja-thor-ragnarok"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「マイティ・ソー バトルロイヤル」：ストーリー",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "mighty-thor-ragnarok-f1",
+      "text": "ラグナロクで、トールはミズガルズの大蛇を倒すが、九歩退いて毒のために死ぬ。神々が次々に倒れた後、スルトが大地に火を放ち、全世界を焼く。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文のエッダ』「ギュルヴィのたぶらかし」51章"
+    },
+    {
+      "id": "mighty-thor-ragnarok-f2",
+      "text": "その後、緑の大地が海から浮かび上がる。生き残った神々が集まり、炎を逃れた二人の人間から新しい人々が生まれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文のエッダ』「ギュルヴィのたぶらかし」53章"
+    },
+    {
+      "id": "mighty-thor-ragnarok-e",
+      "text": "映画は、定められた終末を、自ら選ぶ再出発の物語に読みかえたと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-mighty-thor",
+    "wikipedia-ja-thor-ragnarok",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}

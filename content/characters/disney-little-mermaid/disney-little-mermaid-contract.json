@@ -1,0 +1,150 @@
+{
+  "id": "disney-little-mermaid-contract",
+  "slug": "disney-little-mermaid-contract",
+  "kind": "event",
+  "name": "海の魔女との契約",
+  "alternativeNames": ["アースラとの契約"],
+  "workId": "disney-little-mermaid",
+  "workLocation": "アースラの住みか",
+  "seoTitle": "『リトル・マーメイド』アースラとの契約の元ネタは？アンデルセンの厳しい条件",
+  "seoDescription": "ディズニー映画『リトル・マーメイド』でアリエルが声と引き換えに人間になる契約の元ネタを解説。アンデルセン「人魚姫」の魔女が出した、もっと厳しい条件と比べます。",
+  "hook": {
+    "text": "声を渡せば、足をあげよう。海の魔女との取引には期限がある。アンデルセンの魔女が付けた条件は、三日の期限よりも、ずっと重かった。",
+    "claimIds": [
+      "disney-little-mermaid-contract-w",
+      "disney-little-mermaid-contract-f1"
+    ]
+  },
+  "description": {
+    "text": "人間の王子エリックに恋したアリエルが、海の魔女アースラに声を渡し、3日間だけ人間になる契約を結ぶ出来事。3日のうちにキスできなければ、アリエルはアースラのものになる。",
+    "claimIds": ["disney-little-mermaid-contract-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "アンデルセン「人魚姫」で、海の魔女が声と引き換えに薬を渡す取引がもと。映画は、期限と勝ち負けのはっきりした賭けに作りかえている。",
+    "claimIds": [
+      "disney-little-mermaid-contract-w",
+      "disney-little-mermaid-contract-f1",
+      "disney-little-mermaid-contract-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "little-mermaid",
+      "label": "海の魔女との取引",
+      "inWork": {
+        "text": "声と引き換えに、3日間だけ人間になる。",
+        "claimIds": ["disney-little-mermaid-contract-w"]
+      },
+      "inMyth": {
+        "text": "人魚姫は声を失い、一歩ごとにナイフを踏むような痛みと引き換えに、人間の足を手に入れる。",
+        "claimIds": ["disney-little-mermaid-contract-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の人魚姫は、二度と人魚の姿に戻れない。王子がほかの人と結ばれれば、その翌朝に心臓が破れて、海の泡になる。賭けに負けて魔女のものになるアリエルとは、失うものの質が違う。",
+      "claimIds": [
+        "disney-little-mermaid-contract-w",
+        "disney-little-mermaid-contract-f1",
+        "disney-little-mermaid-contract-e"
+      ]
+    },
+    {
+      "text": "原典の魔女は悪だくみのために取引するわけではない。映画のアースラは、アリエルを使って父トリトンの座を奪おうとしており、取引が海の王国全体の危機につながる。",
+      "claimIds": [
+        "disney-little-mermaid-contract-w",
+        "disney-little-mermaid-contract-f1",
+        "disney-little-mermaid-contract-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "差し出すもの",
+      "verdict": "common",
+      "inWork": {
+        "text": "声",
+        "claimIds": ["disney-little-mermaid-contract-w"]
+      },
+      "inMyth": {
+        "text": "声",
+        "claimIds": ["disney-little-mermaid-contract-f1"]
+      }
+    },
+    {
+      "label": "期限",
+      "verdict": "different",
+      "inWork": {
+        "text": "3日間",
+        "claimIds": ["disney-little-mermaid-contract-w"]
+      },
+      "inMyth": {
+        "text": "期限はない",
+        "claimIds": ["disney-little-mermaid-contract-f1"]
+      }
+    },
+    {
+      "label": "かなえる条件",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王子とキスする",
+        "claimIds": ["disney-little-mermaid-contract-w"]
+      },
+      "inMyth": {
+        "text": "王子に心から愛され結婚する",
+        "claimIds": ["disney-little-mermaid-contract-f1"]
+      }
+    },
+    {
+      "label": "失敗の代償",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔女のものになる",
+        "claimIds": ["disney-little-mermaid-contract-w"]
+      },
+      "inMyth": {
+        "text": "海の泡になる",
+        "claimIds": ["disney-little-mermaid-contract-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-little-mermaid-contract-w",
+      "text": "アースラはアリエルに、声と引き換えに3日間だけ人間にし、その間にエリックとキスを交わせるかという賭けを持ちかける。負ければアリエルはアースラのものになる。アースラは彼女を取引材料にトリトンに取って代わろうとたくらんでいる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-disney-little-mermaid",
+        "wikipedia-ja-disney-little-mermaid"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「リトル・マーメイド」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-little-mermaid-contract-f1",
+      "text": "海の魔女は、一歩ごとに鋭いナイフを踏むように痛む足と引き換えに、人魚姫の声を求める。二度と人魚には戻れず、王子がほかの人と結婚すれば、翌朝に心臓が破れて海の泡になると告げる。",
+      "classification": "fact",
+      "sourceIds": ["andersen-little-mermaid"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「人魚姫」海の魔女を訪ねる場面"
+    },
+    {
+      "id": "disney-little-mermaid-contract-e",
+      "text": "映画は取引を、期限付きの賭けと王国をめぐる陰謀に作りかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-little-mermaid",
+    "wikipedia-ja-disney-little-mermaid",
+    "andersen-little-mermaid"
+  ],
+  "articleIds": []
+}
