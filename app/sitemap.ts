@@ -10,6 +10,7 @@ import {
   getFigures,
   getImage,
   getMythologies,
+  getMythologiesWithWorkList,
   getTopics,
   getWorks,
   isFigureIndexable,
@@ -75,6 +76,9 @@ const sitemap = (): MetadataRoute.Sitemap => {
     ...getMythologies()
       .filter((m) => !m.comingSoon)
       .map((m) => entry(paths.mythology(m.slug), undefined, 0.7)),
+    ...getMythologiesWithWorkList().map((m) =>
+      entry(paths.mythologyWorks(m.slug), undefined, 0.7)
+    ),
     entry(paths.figures(), undefined, 0.6),
     ...getFigures()
       .filter(isFigureIndexable)

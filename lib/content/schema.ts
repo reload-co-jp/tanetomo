@@ -155,6 +155,11 @@ export const articleSchema = z.object({
   body: z.array(blockSchema).default([]),
   claims: z.array(claimSchema).default([]),
   figureIds: ids,
+  /**
+   * 特定の人物を主題にしない一覧記事の場合 true（例: 神話の武器一覧）。
+   * figureIds の先頭を記事の主題として扱わない
+   */
+  noSubject: z.boolean().default(false),
   mythologyIds: ids,
   storyIds: ids,
   workIds: ids,

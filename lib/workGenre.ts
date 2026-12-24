@@ -25,3 +25,23 @@ export const groupByWorkType = <T>(items: T[], workOf: (item: T) => Work) =>
 
 /** ジャンル見出しのアンカー（Section の id から作られる見出し id） */
 export const genreAnchor = (type: WorkType) => `#genre-${type}-title`
+
+/** 作品一覧の見出しに並べる媒体の順（検索でよく使われる語を先にする） */
+const mediaOrder: WorkType[] = [
+  "anime",
+  "manga",
+  "game",
+  "film",
+  "drama",
+  "novel",
+]
+
+/** 作品の媒体（主な媒体と、アニメ化などの展開先） */
+export const mediaOf = (work: Work): WorkType[] =>
+  mediaOrder.filter((t) => t === work.type || work.mediaTypes.includes(t))
+
+/** 作品群に含まれる媒体の名前（重複なし） */
+export const mediaLabels = (works: Work[]): string[] =>
+  mediaOrder
+    .filter((t) => works.some((w) => mediaOf(w).includes(t)))
+    .map((t) => workTypes[t])

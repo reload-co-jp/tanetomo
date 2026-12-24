@@ -1,21 +1,1204 @@
 {
   "id": "legendary-weapons",
   "slug": "legendary-weapons",
-  "title": "神話に登場する神器・伝説の武器",
-  "description": "ハデスの帽子やアイギスなど、神話に登場する神器・伝説の武器を原典の記述とともに紹介します。",
+  "title": "神話の武器一覧｜剣・槍・弓などの名前と持ち主を北欧・ギリシャ・日本の神話別に解説",
+  "shortTitle": "神話の武器一覧｜剣・槍・弓・盾の名前と持ち主",
+  "eyecatchText": "神話の武器",
+  "description": "グングニル、ミョルニル、草薙剣、ゲイ・ボルグ、アイギスなど神話の武器を種類別の一覧表で紹介。北欧・ギリシャ・日本・ケルト・インドの武器の名前、持ち主、特徴を原典から解説し、「最強の武器」やレーヴァテインの誤解も整理します。",
+  "lead": "必ず当たる槍グングニル、手に戻る槌ミョルニル、大蛇の尾から現れた草薙剣。ゲームやアニメでおなじみの神話の武器を、種類別・神話別の一覧にまとめました。原典で本当に語られている力と、後から広まったイメージの違いも確かめます。",
   "category": "comparison",
-  "tags": ["神器", "武器"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "神話の武器",
+    "神器",
+    "北欧神話",
+    "ギリシャ神話",
+    "日本神話",
+    "グングニル",
+    "ミョルニル",
+    "草薙剣",
+    "エクスカリバー",
+    "比較神話"
+  ],
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "status": "published",
   "featured": false,
-  "figureIds": ["athena", "hermes", "hades"],
-  "mythologyIds": ["greek"],
+  "figureIds": [
+    "thor",
+    "odin",
+    "cu-chulainn",
+    "loki",
+    "zeus",
+    "poseidon",
+    "hades",
+    "athena",
+    "heracles",
+    "apollo",
+    "perseus",
+    "hermes",
+    "hephaestus",
+    "susanoo",
+    "yamato-takeru",
+    "izanagi",
+    "lugh",
+    "nuada",
+    "arthur",
+    "indra",
+    "arjuna",
+    "karna",
+    "krishna",
+    "marduk",
+    "sun-wukong",
+    "nezha",
+    "guan-yu",
+    "zhang-fei",
+    "lu-bu"
+  ],
+  "noSubject": true,
+  "mythologyIds": [
+    "norse",
+    "greek",
+    "japanese",
+    "celtic",
+    "arthurian",
+    "indian",
+    "mesopotamian",
+    "chinese"
+  ],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": ["jujutsu-kaisen-ten-shadows"],
-  "body": [],
-  "claims": []
+  "workIds": [
+    "record-of-ragnarok",
+    "fate-stay-night",
+    "fate-apocrypha",
+    "naruto",
+    "dragon-ball",
+    "hoshin-engi"
+  ],
+  "characterIds": [],
+  "topicIds": ["divine-items"],
+  "sourceIds": [
+    "snorri-edda",
+    "poetic-edda",
+    "apollodorus-library",
+    "homer-iliad",
+    "homer-odyssey",
+    "kojiki",
+    "nihon-shoki",
+    "tain-bo-cuailnge",
+    "cath-maige-tuired",
+    "malory-morte-darthur",
+    "rigveda",
+    "mahabharata",
+    "enuma-elish",
+    "xiyouji",
+    "fengshen-yanyi",
+    "sanguo-yanyi",
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "work-fate-stay-night",
+    "work-fate-apocrypha",
+    "work-naruto",
+    "work-dragon-ball",
+    "work-hoshin-engi"
+  ],
+  "relatedArticleIds": [
+    "serpent-slayers",
+    "jujutsu-kaisen-ten-shadows",
+    "king-arthur",
+    "thor"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話の武器一覧（種類別の早見表）",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ・北欧・日本・ケルト・インドなどの神話に登場する武器を、剣・槍・弓といった種類ごとにまとめました。アーサー王伝説と、中国の『西遊記』『封神演義』『三国志演義』の武器も加えています。中国の三作は神話そのものではなく、明代の長編小説です。効果や由来は、このあとの神話ごとの一覧で原典の箇所とともに紹介します。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "剣・刀",
+      "anchor": "swords"
+    },
+    {
+      "type": "table",
+      "caption": "神話の剣・刀",
+      "head": ["武器", "持ち主", "神話・物語", "特徴"],
+      "rows": [
+        [
+          "草薙剣（天叢雲剣）",
+          "スサノオ → 天照大御神 → ヤマトタケル",
+          "日本神話",
+          "ヤマタノオロチの尾から現れた"
+        ],
+        [
+          "十拳剣",
+          "イザナギ、スサノオ、タケミカヅチなど",
+          "日本神話",
+          "複数の神が用いる長剣"
+        ],
+        [
+          "布都御魂",
+          "タケミカヅチ → 神武天皇",
+          "日本神話",
+          "倒れた軍勢を目覚めさせた"
+        ],
+        ["グラム", "シグルズ", "北欧神話", "竜ファーヴニルを倒した"],
+        [
+          "ダーインスレイヴ",
+          "ホグニ",
+          "北欧神話",
+          "抜くと必ず人が死に、傷が癒えない"
+        ],
+        ["フレイの剣", "フレイ → スキールニル", "北欧神話", "ひとりでに戦う"],
+        ["ヌアザの剣", "ヌアザ", "ケルト神話", "抜かれると誰も逃れられない"],
+        [
+          "エクスカリバー",
+          "アーサー王",
+          "アーサー王伝説",
+          "湖の乙女から授かった。鞘は出血を防ぐ"
+        ],
+        [
+          "石に刺さった剣",
+          "アーサー王",
+          "アーサー王伝説",
+          "抜いた者が正しき王とされる"
+        ]
+      ],
+      "claimIds": [
+        "lw-kusanagi",
+        "lw-murakumo",
+        "lw-yamato",
+        "lw-totsuka",
+        "lw-totsuka-take",
+        "lw-futsu",
+        "lw-gram",
+        "lw-dainsleif",
+        "lw-frey",
+        "lw-lug",
+        "lw-excalibur",
+        "lw-stone"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "槍・矛",
+      "anchor": "spears"
+    },
+    {
+      "type": "table",
+      "caption": "神話の槍・矛",
+      "head": ["武器", "持ち主", "神話・物語", "特徴"],
+      "rows": [
+        ["グングニル", "オーディン", "北欧神話", "決して的を外さない"],
+        [
+          "トライデント（三叉の矛）",
+          "ポセイドン",
+          "ギリシャ神話",
+          "大地を打って海を湧き出させた"
+        ],
+        [
+          "ゲイ・ボルグ",
+          "クー・フーリン",
+          "ケルト神話",
+          "体内で二十四に分かれる"
+        ],
+        ["ルーの槍", "ルー", "ケルト神話", "持ち主は戦いに負けない"],
+        [
+          "インドラの槍",
+          "インドラ → カルナ",
+          "インド神話",
+          "必ず敵を倒すが、カルナが使えるのは一度だけ"
+        ],
+        [
+          "天沼矛",
+          "イザナギとイザナミ",
+          "日本神話",
+          "海をかき回して最初の島を作った"
+        ],
+        ["火尖鎗", "哪吒", "『封神演義』", "太乙真人から授かった"],
+        ["方天画戟", "呂布", "『三国志演義』", "登場の場面から手にしている"]
+      ],
+      "claimIds": [
+        "lw-gungnir",
+        "lw-trident",
+        "lw-gaebolg",
+        "lw-lug",
+        "lw-shakti",
+        "lw-nuboko",
+        "lw-nezha",
+        "lw-sanguo"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "弓・投げる武器",
+      "anchor": "bows"
+    },
+    {
+      "type": "table",
+      "caption": "神話の弓・投げる武器",
+      "head": ["武器", "持ち主", "神話・物語", "特徴"],
+      "rows": [
+        ["アポロンの銀の弓", "アポロン", "ギリシャ神話", "矢が疫病をもたらす"],
+        [
+          "オデュッセウスの弓",
+          "オデュッセウス",
+          "ギリシャ神話",
+          "イピトスから贈られた友の形見"
+        ],
+        [
+          "ヘラクレスの弓矢",
+          "ヘラクレス",
+          "ギリシャ神話",
+          "矢をヒュドラの胆汁に浸した"
+        ],
+        [
+          "ガーンディーヴァ",
+          "アルジュナ",
+          "インド神話",
+          "どんな武器でも傷つかない弓"
+        ],
+        [
+          "クリシュナの円盤",
+          "クリシュナ",
+          "インド神話",
+          "投げると敵を倒して手に戻る"
+        ],
+        [
+          "天之麻迦古弓・天之波波矢",
+          "天若日子",
+          "日本神話",
+          "射た矢が天から投げ返された"
+        ],
+        ["生大刀・生弓矢", "大国主神", "日本神話", "兄弟の神々を追い払った"],
+        ["ルーの投石器", "ルー", "ケルト神話", "バロールの眼を撃ち抜いた"]
+      ],
+      "claimIds": [
+        "lw-apollo",
+        "lw-odysseus",
+        "lw-club",
+        "lw-hydra",
+        "lw-gandiva",
+        "lw-discus",
+        "lw-amewaka",
+        "lw-iku",
+        "lw-sling"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "槌・棍棒・杖",
+      "anchor": "hammers"
+    },
+    {
+      "type": "table",
+      "caption": "神話の槌・棍棒・杖",
+      "head": ["武器", "持ち主", "神話・物語", "特徴"],
+      "rows": [
+        ["ミョルニル", "トール", "北欧神話", "投げても手に戻る。柄が短い"],
+        [
+          "ヘラクレスの棍棒",
+          "ヘラクレス",
+          "ギリシャ神話",
+          "ネメアで自ら切り出した"
+        ],
+        [
+          "ヘルメスの杖",
+          "ヘルメス",
+          "ギリシャ神話",
+          "人を眠らせ、目覚めさせる"
+        ],
+        [
+          "如意金箍棒（如意棒）",
+          "孫悟空",
+          "『西遊記』",
+          "言葉に応じて伸び縮みする"
+        ]
+      ],
+      "claimIds": ["lw-mjolnir", "lw-club", "lw-hermes", "lw-ruyi"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "盾・雷・そのほか",
+      "anchor": "others"
+    },
+    {
+      "type": "table",
+      "caption": "神話の盾・雷・そのほかの武器",
+      "head": ["武器", "持ち主", "神話・物語", "特徴"],
+      "rows": [
+        ["アイギス", "アテナ", "ギリシャ神話", "ゴルゴンの首がついている"],
+        [
+          "アキレウスの盾",
+          "アキレウス",
+          "ギリシャ神話",
+          "天地や星座が彫られた五層の盾"
+        ],
+        [
+          "ケラウノス（雷霆）",
+          "ゼウス",
+          "ギリシャ神話",
+          "キュクロプスが与えた"
+        ],
+        ["ヴァジュラ（雷霆）", "インドラ", "インド神話", "竜ヴリトラを倒した"],
+        ["金剛の鎌", "ペルセウス", "ギリシャ神話", "ヘルメスから授かった"],
+        [
+          "レーヴァテイン",
+          "ロキが作り、シンモラが保管",
+          "北欧神話",
+          "九つの錠の箱に収められている"
+        ],
+        [
+          "乾坤圏",
+          "哪吒",
+          "『封神演義』",
+          "生まれたときから身につけていた金の輪"
+        ]
+      ],
+      "claimIds": [
+        "lw-aegis",
+        "lw-shield",
+        "lw-cyclopes",
+        "lw-vajra",
+        "lw-harpe",
+        "lw-laevateinn",
+        "lw-nezha"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "北欧神話の武器一覧",
+      "anchor": "norse"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "グングニルとミョルニル",
+      "anchor": "gungnir-mjolnir"
+    },
+    {
+      "type": "paragraph",
+      "text": "**グングニル**と**ミョルニル**は、同じ物語の中で生まれました。ロキがトールの妻シヴの髪を切り落とし、その償いとして小人たちに宝を作らせたのがきっかけです。[オーディン](/articles/odin/)に贈られた槍グングニルは、決して的を外さないとされます。",
+      "claimIds": ["lw-treasures", "lw-gungnir"]
+    },
+    {
+      "type": "paragraph",
+      "text": "[トール](/articles/thor/)の槌ミョルニルは、どれほど強く打っても壊れず、投げれば必ず手に戻り、懐に隠せるほど小さくもなります。ただし柄がやや短いという欠点があります。鍛えている最中に虻が小人のまぶたを刺し、ふいごの手が一瞬止まったためです。それでも神々は、宝のなかでこの槌が最もすぐれていると判定しました。",
+      "claimIds": ["lw-mjolnir"]
+    },
+    {
+      "type": "paragraph",
+      "text": "そのグングニルを手にしても、オーディンは[ラグナロク](/articles/ragnarok/)でフェンリル狼に呑まれてしまいます。",
+      "claimIds": ["lw-gungnir-last"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "グラム・ダーインスレイヴ・フレイの剣",
+      "anchor": "norse-swords"
+    },
+    {
+      "type": "paragraph",
+      "text": "**グラム**は、鍛冶師レギンが英雄シグルズのために鍛えた剣です。川の流れに立てると、流れてきた羊毛の房が切れ、鉄床も真っ二つになりました。シグルズはこの剣で竜ファーヴニルを倒します。",
+      "claimIds": ["lw-gram"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**ダーインスレイヴ**は小人が作った剣で、抜かれるたびに必ず人を死なせ、その傷は決して癒えないと語られます。**フレイの剣**はひとりでに戦う名剣でしたが、フレイは求婚の使いに立つ従者スキールニルにこれを与えてしまい、ラグナロクでは剣がないためにスルトに敗れました。",
+      "claimIds": ["lw-dainsleif", "lw-frey"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "レーヴァテインはスルトの炎の剣？",
+      "anchor": "laevateinn"
+    },
+    {
+      "type": "paragraph",
+      "text": "**レーヴァテイン**は「スルトの炎の剣」として紹介されることがあります。しかし、この名が出てくる「フィョルスヴィズルの歌」では、ロキがルーン文字とともに作り、シンモラが九つの錠をかけた箱に収めている武器です。一方、『散文エッダ』のラグナロクの場面では、スルトの剣は太陽より明るく輝くとされるだけで、名前は示されていません。",
+      "claimIds": ["lw-laevateinn", "lw-surt"]
+    },
+    {
+      "type": "paragraph",
+      "text": "武器らしくない武器としては、光の神バルドルを死なせた**ヤドリギ**があります。万物が彼を傷つけないと誓ったなかで、若いヤドリギだけが誓いを立てていませんでした。これを[ロキ](/articles/loki/)が盲目のヘズに投げさせたのです。",
+      "claimIds": ["lw-mistletoe"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギリシャ神話の武器一覧",
+      "anchor": "greek"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ゼウス・ポセイドン・ハデスの三つの武具",
+      "anchor": "three-brothers"
+    },
+    {
+      "type": "paragraph",
+      "text": "ティタンとの戦いで、一つ目の巨人キュクロプスたちは三兄弟に武具を与えました。ゼウスには雷鳴と稲妻と**雷霆（ケラウノス）**、[ポセイドン](/articles/poseidon/)には**三叉の矛（トライデント）**、[ハデス](/articles/hades/)には**兜**です。ポセイドンはのちにこの矛でアテナイのアクロポリスを打ち、海を湧き出させました。",
+      "claimIds": ["lw-cyclopes", "lw-trident"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アイギス・金剛の鎌・アキレウスの盾",
+      "anchor": "aegis"
+    },
+    {
+      "type": "paragraph",
+      "text": "**アイギス**は「イージス」の名でも知られる、[アテナ](/articles/athena/)の武具です。『イリアス』では、アテナがゴルゴンの首のついたアイギスを肩にかけて戦場へ向かいます。ゴルゴンの一人[メデューサ](/articles/medusa/)を討ったペルセウスは、ヘルメスから**金剛の鎌**を、ニンフたちから翼のあるサンダルやハデスの帽子を得ていました。",
+      "claimIds": ["lw-aegis", "lw-harpe"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**アキレウスの盾**は、鍛冶の神ヘパイストスが作った五層の大盾です。大地と天と海、太陽と満月、星座までが彫り込まれていました。",
+      "claimIds": ["lw-shield"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ヘラクレス・アポロン・オデュッセウスの弓",
+      "anchor": "greek-bows"
+    },
+    {
+      "type": "paragraph",
+      "text": "[ヘラクレス](/articles/heracles/)は剣や弓矢を神々から授かりましたが、棍棒だけは自分で切り出しています。矢はヒュドラの胆汁に浸されました。**アポロンの銀の弓**は疫病をもたらす弓で、『イリアス』の冒頭ではギリシャ軍に九日間矢が降り注ぎます。**オデュッセウスの弓**は友イピトスの形見で、戦地には持って行かず、屋敷に残してありました。",
+      "claimIds": ["lw-club", "lw-hydra", "lw-apollo", "lw-odysseus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "杖では、人を眠らせたり目覚めさせたりする**ヘルメスの杖**が『オデュッセイア』に出てきます。",
+      "claimIds": ["lw-hermes"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本神話の武器一覧",
+      "anchor": "japanese"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "草薙剣（天叢雲剣）",
+      "anchor": "kusanagi"
+    },
+    {
+      "type": "paragraph",
+      "text": "**草薙剣**は、スサノオが斬った[ヤマタノオロチ](/articles/yamata-no-orochi/)の尾から現れた剣です。スサノオはこれを天照大御神に献上しました。『日本書紀』の注に引かれた一書は、もとの名を**天叢雲剣**とし、ヤマトタケルのときに草薙剣と改めたと伝えます。",
+      "claimIds": ["lw-kusanagi", "lw-murakumo"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』では、ヤマトタケルは東征の前に、おばの倭比売命からこの剣を授かります。野原で火攻めにあうと、剣で草を刈り払い、向かい火をつけて難を逃れました。",
+      "claimIds": ["lw-yamato"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "十拳剣と布都御魂",
+      "anchor": "totsuka"
+    },
+    {
+      "type": "paragraph",
+      "text": "**十拳剣**は、イザナギが火の神を斬った剣であり、スサノオがオロチを斬った剣でもあります。タケミカヅチも十拳剣を波の上に逆さに突き立て、切っ先の前にあぐらをかいて国譲りを迫りました。持ち主が何人もいることから、一振りの剣の名ではなく、剣の種類を表す呼び方と読めます。イザナギの剣には**天之尾羽張**という固有の名があります。",
+      "claimIds": [
+        "lw-totsuka",
+        "lw-kusanagi",
+        "lw-totsuka-take",
+        "lw-totsuka-ed"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "**布都御魂**は、タケミカヅチが葦原中国を平定した刀です。熊野で神武天皇の軍勢が倒れたとき、天から降ろされて一行を目覚めさせました。『古事記』は、この刀が石上神宮にあると記しています。",
+      "claimIds": ["lw-futsu"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天沼矛と神々の弓矢",
+      "anchor": "nuboko"
+    },
+    {
+      "type": "paragraph",
+      "text": "**天沼矛**は、戦いではなく国づくりに使われた矛です。イザナギとイザナミが海をかき回し、矛の先から滴った塩が積もって最初の島になりました。",
+      "claimIds": ["lw-nuboko"]
+    },
+    {
+      "type": "paragraph",
+      "text": "弓では、天若日子が授かった**天之麻迦古弓**と**天之波波矢**があります。彼が使いの雉を射た矢は天まで届き、投げ返されて本人の命を奪いました。大国主神は、スサノオのもとから持ち出した**生大刀・生弓矢**で兄弟の神々を追い払い、国づくりを始めています。",
+      "claimIds": ["lw-amewaka", "lw-iku"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ケルト神話・アーサー王伝説の武器一覧",
+      "anchor": "celtic"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ゲイ・ボルグ**は[クー・フーリン](/articles/cu-chulainn/)の槍です。流れに放たれたものを足の指でつかんで投げると、敵の体内で二十四に分かれました。",
+      "claimIds": ["lw-gaebolg"]
+    },
+    {
+      "type": "paragraph",
+      "text": "神々の一族がもたらした四つの宝のうち、武器は二つです。**ルーの槍**を持つ者は戦いに負けず、**ヌアザの剣**は抜かれると誰も逃れられません。ゲームなどではルーの槍を「ブリューナク」、ヌアザの剣を「クラウ・ソラス」と呼ぶことがありますが、『マグ・トゥレドの戦い』で四つの宝を紹介する箇所には、固有の名は書かれていません。[ルーがバロールを討ったとき](/articles/lugh-and-balor/)に使ったのも、槍ではなく投石器でした。",
+      "claimIds": ["lw-lug", "lw-sling"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**エクスカリバー**は、[アーサー王](/articles/king-arthur/)が湖の乙女から授かった剣です。マロリーは名の意味を「鋼を断つもの」と説明し、剣よりも、身につければ血を失わない鞘のほうが十倍の値打ちがあるとマーリンに語らせています。アーサーが王と認められるきっかけになった**石に刺さった剣**は、これとは別の場面に登場します。",
+      "claimIds": ["lw-excalibur", "lw-stone"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "インド神話の武器一覧",
+      "anchor": "indian"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ヴァジュラ**は、工匠神トヴァシュトリが造ったインドラの雷霆です。インドラはこれで竜ヴリトラを倒し、せき止められていた水を解き放ちました。",
+      "claimIds": ["lw-vajra"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『マハーバーラタ』では、火の神アグニが森を焼く手助けを求めたとき、アルジュナは弓**ガーンディーヴァ**と尽きない矢筒を、クリシュナは投げると手に戻る**円盤（チャクラ）**と棍棒カウモーダキーを得ました。",
+      "claimIds": ["lw-gandiva", "lw-discus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "[カルナ](/articles/karna/)が鎧と耳飾りと引き換えに得た**インドラの槍**は、必ず敵を倒す代わりに、使えるのは一度だけでした。カルナは宿敵アルジュナのためにとっておいた槍を、別の戦士ガトートカチャに使ってしまいます。師から学んだ**ブラフマーストラ**も、呪いによって最期のときに思い出せなくなりました。",
+      "claimIds": ["lw-shakti", "lw-shakti-use", "lw-brahma"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "メソポタミア神話・中国の物語の武器",
+      "anchor": "others-region"
+    },
+    {
+      "type": "paragraph",
+      "text": "バビロニアの創世神話では、[マルドゥク](/articles/enuma-elish/)が弓矢と網と七つの風を携えて、原初の海の女神ティアマトに挑みます。",
+      "claimIds": ["lw-marduk"]
+    },
+    {
+      "type": "paragraph",
+      "text": "中国では、[孫悟空](/articles/sun-wukong/)の**如意金箍棒**が有名です。重さ一万三千五百斤の鉄の柱が、悟空の言葉で細く短くなりました。『封神演義』の哪吒は**乾坤圏**と**火尖鎗**を使い、『三国志演義』では関羽が**青龍偃月刀**、張飛が一丈八尺の矛、呂布が**方天画戟**を手にします。",
+      "claimIds": ["lw-ruyi", "lw-nezha", "lw-sanguo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話で最強の武器は？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "神話ごとに語り方が違い、別の神話の武器どうしが戦う話もないため、最強を一つに決めることはできません。ただし、原典が「必ず当たる」「負けない」と語る武器は選び出せます。",
+      "claimIds": ["lw-ed-strong"]
+    },
+    {
+      "type": "table",
+      "caption": "原典で「必中」「不敗」などと語られる武器",
+      "head": ["武器", "原典での評価", "弱点・制約"],
+      "rows": [
+        [
+          "グングニル",
+          "決して的を外さない",
+          "持ち主のオーディンはラグナロクで倒れる"
+        ],
+        [
+          "ミョルニル",
+          "神々が宝のなかで最もすぐれていると判定",
+          "柄がやや短い"
+        ],
+        ["ルーの槍", "持つ者にはどんな戦いでも勝てない", "—"],
+        ["ヌアザの剣", "抜かれると誰も逃れられない", "—"],
+        [
+          "ダーインスレイヴ",
+          "一撃は外れず、傷は癒えない",
+          "抜くたびに必ず人が死ぬ"
+        ],
+        ["インドラの槍", "必ず敵を倒す", "カルナが使えるのは一度だけ"],
+        ["クリシュナの円盤", "投げれば敵を必ず倒し、手に戻る", "—"]
+      ],
+      "claimIds": [
+        "lw-gungnir",
+        "lw-gungnir-last",
+        "lw-mjolnir",
+        "lw-lug",
+        "lw-dainsleif",
+        "lw-shakti",
+        "lw-discus"
+      ]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "強い武器には代償がある",
+      "text": "並べてみると、強力な武器ほど制約や代償とともに語られることが目立ちます。ミョルニルは柄が短く、インドラの槍は一度しか使えず、フレイは剣を手放したために命を落としました。また、キュクロプス、ヘパイストス、小人、トヴァシュトリのように、神々の武器には名のある作り手がいることが多いのも共通点です。",
+      "claimIds": [
+        "lw-ed-price",
+        "lw-ed-maker",
+        "lw-mjolnir",
+        "lw-shakti",
+        "lw-frey",
+        "lw-cyclopes",
+        "lw-shield",
+        "lw-treasures",
+        "lw-vajra"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アニメ・漫画・ゲームに登場する神話の武器",
+      "anchor": "in-works"
+    },
+    {
+      "type": "paragraph",
+      "text": "神話の武器は、名前や能力を変えながら多くの作品に登場します。原典との違いは、各キャラクターのページで詳しく比べています。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "神話の武器が登場する作品の例",
+      "head": ["武器", "作品", "使い手", "作品での姿"],
+      "rows": [
+        [
+          "ミョルニル",
+          "『終末のワルキューレ』",
+          "[トール](/characters/record-of-ragnarok-thor/)",
+          "身の丈を上回る巨大な戦槌"
+        ],
+        [
+          "ゲイ・ボルグ",
+          "『Fate/stay night』",
+          "[ランサー](/characters/fate-stay-night-lancer/)",
+          "心臓に命中した結果を先に作る、因果を逆転させる槍"
+        ],
+        [
+          "エクスカリバー",
+          "『Fate/stay night』",
+          "[セイバー](/characters/fate-stay-night-saber/)",
+          "魔力を光に変え、斬撃として放つ"
+        ],
+        [
+          "インドラの槍",
+          "『Fate/Apocrypha』",
+          "[赤のランサー](/characters/fate-apocrypha-red-lancer/)",
+          "対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」"
+        ],
+        [
+          "草薙剣",
+          "『NARUTO -ナルト-』",
+          "[うちはサスケ](/characters/naruto-uchiha-sasuke/)",
+          "「草薙の剣」の名をもつ直刀"
+        ],
+        [
+          "十拳剣",
+          "『NARUTO -ナルト-』",
+          "[うちはイタチ](/characters/naruto-uchiha-itachi/)",
+          "須佐能乎が備え、長門を封印した剣"
+        ],
+        [
+          "如意金箍棒",
+          "『ドラゴンボール』",
+          "[孫悟空](/characters/dragon-ball-son-goku/)",
+          "自在に伸び縮みする如意棒"
+        ],
+        [
+          "乾坤圏・火尖鎗",
+          "『封神演義（藤崎竜）』",
+          "[哪吒](/characters/hoshin-engi-nataku/)",
+          "武器として使う宝貝"
+        ]
+      ],
+      "claimIds": [
+        "lw-w-ror-thor-work-weapon",
+        "lw-w-fsn-lancer-work-gaebolg",
+        "lw-w-fsn-sa-work-excalibur",
+        "lw-w-fapo-karna-work-shakti",
+        "lw-w-n-sasuke-work-kusanagi",
+        "lw-w-n-itachi-work-totsuka",
+        "lw-w-db-goku-work-staff",
+        "lw-w-hs-nz-work-weapons"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "神話ごとの登場作品は、[北欧神話が元ネタの作品一覧](/sources/norse/works/)、[ギリシャ神話が元ネタの作品一覧](/sources/greek/works/)、[日本神話が元ネタの作品一覧](/sources/japanese/works/)にまとめています。",
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "lw-treasures",
+      "text": "ロキがシヴの髪を切り落とした償いとして、イーヴァルディの息子たちという小人が黄金の髪・船スキーズブラズニル・槍グングニルを作った。続いてロキとの賭けで、小人の兄弟が黄金の猪・腕輪ドラウプニル・槌ミョルニルを作った。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』詩語法 35章",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-gungnir",
+      "text": "グングニルはオーディンに贈られた槍で、決して的を外さないとされる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』詩語法 35章",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-gungnir-last",
+      "text": "ラグナロクでオーディンは黄金の兜と鎧をつけ、グングニルを手に先頭を進んでフェンリル狼に向かうが、狼に呑まれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-mjolnir",
+      "text": "ミョルニルはどれほど強く打っても壊れず、投げても失われずに手へ戻り、望めば懐に隠せるほど小さくなる。欠点は柄がやや短いことで、鍛造中に虻が小人のまぶたを刺し、ふいごの手が一瞬止まったためである。神々は宝のなかで槌が最もすぐれていると判定した。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』詩語法 35章",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。柄の短さとふいごの中断を結びつけるのは、鍛冶の場面と槌の欠点の記述を続けて読んだもの。"
+    },
+    {
+      "id": "lw-gram",
+      "text": "鍛冶師レギンが鍛えた剣グラムは、川の流れに立てると流れてきた羊毛の房を切り裂き、レギンの鉄床を真っ二つにした。シグルズはこの剣で竜ファーヴニルを倒した。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』詩語法（黄金をカワウソの賠償と呼ぶ理由の段）",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-dainsleif",
+      "text": "剣ダーインスレイヴは小人の作で、抜かれるたびに必ず人を死なせ、一撃は決して外れず、その傷は決して癒えないと、持ち主のホグニが語る。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』詩語法（ホグニとヒルドの段）",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-frey",
+      "text": "フレイは、ひとりでに戦う見事な剣を従者スキールニルに与えた。ラグナロクではその剣がないために、スルトとの戦いで倒れる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 37章・51章",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-surt",
+      "text": "ラグナロクで攻め寄せるスルトの剣は、太陽よりも明るく輝くとされる。この場面で剣の固有の名は示されない。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章",
+      "verificationStatus": "verified",
+      "note": "R. B. Anderson の英訳（1880年、Project Gutenberg）で確認した。"
+    },
+    {
+      "id": "lw-laevateinn",
+      "text": "「フィョルスヴィズルの歌」は、レーヴァテインをロプト（ロキ）が死の国の門のそばでルーン文字とともに作ったものとし、シンモラが九つの錠をかけた箱に収めていると語る。雄鶏ヴィゾーヴニルを倒せる武器とされる。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "sourceLocation": "『古エッダ』「フィョルスヴィズルの歌」41–42節（Bellows 英訳）",
+      "verificationStatus": "verified",
+      "note": "名前の形は写本によって異なると、訳者ベロウズは注記している。"
+    },
+    {
+      "id": "lw-mistletoe",
+      "text": "フリッグはあらゆるものにバルドルを傷つけないと誓わせたが、若いヤドリギには誓わせていなかった。ロキは盲目のヘズにヤドリギを投げさせ、バルドルは死んだ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-cyclopes",
+      "text": "ティタンとの戦いに際し、キュクロプスたちはゼウスに雷鳴と稲妻と雷霆を、プルトン（ハデス）に兜を、ポセイドンに三叉の矛を与えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.2.1",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-trident",
+      "text": "ポセイドンはアッティカに来て三叉の矛でアクロポリスを打ち、海を湧き出させた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』3.14.1",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-aegis",
+      "text": "アテナは武装して戦場に向かう際、ゴルゴンの首のあるアイギスを肩にかけた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』5.733–742",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-harpe",
+      "text": "ペルセウスはニンフたちから翼のあるサンダル、キビシス（袋）、ハデスの帽子を、ヘルメスから金剛の鎌を得た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.4.2",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-club",
+      "text": "ヘラクレスはヘルメスから剣、アポロンから弓矢、ヘパイストスから黄金の胸当て、アテナから衣を授かったが、棍棒はネメアで自ら切り出した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.4.11",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-hydra",
+      "text": "ヘラクレスはヒュドラを倒すと体を裂き、その胆汁に矢を浸した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』2.5.2",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-apollo",
+      "text": "クリュセスが「銀の弓の神」アポロンに祈ると、アポロンは九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』1.37–52",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-shield",
+      "text": "ヘパイストスはアキレウスのために五層の大盾を作り、大地・天・海・太陽・満月・星座などを彫り込んだ。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』18.478–489",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-odysseus",
+      "text": "オデュッセウスの弓は、エウリュトスの子イピトスから贈られたもので、もとはエウリュトスの弓だった。オデュッセウスは出征の際に持って行かず、友の形見として屋敷に残していた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "sourceLocation": "『オデュッセイア』21.11–41",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-hermes",
+      "text": "ヘルメスは、望む者の目を眠らせ、また眠る者を目覚めさせる杖をもつ。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "sourceLocation": "『オデュッセイア』5.47–48",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-kusanagi",
+      "text": "須佐之男命がヤマタノオロチの中の尾を斬ったとき十拳剣の刃が欠け、尾を裂くと中から大刀が現れた。これを天照大御神に献上した。これが草那芸之大刀（草薙剣）である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-murakumo",
+      "text": "『日本書紀』本文の注に引く一書は、草薙剣の本の名を天叢雲剣とし、大蛇の居る上につねに雲気があったためかとする。日本武皇子のときに草薙剣と改めたという。",
+      "classification": "variant",
+      "sourceIds": ["nihon-shoki"],
+      "sourceLocation": "『日本書紀』神代上 第八段 本文注",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-yamato",
+      "text": "倭建命は東征の前に倭比売命から草那芸剣と袋を授かった。相武国で野に火を放たれると、剣で草を刈り払い、袋の中の火打ちで向かい火をつけて逃れた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』中巻 景行天皇段",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-totsuka",
+      "text": "伊耶那岐命は腰の十拳剣で火の神迦具土神の首を斬った。その刀の名は天之尾羽張という。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（迦具土神の殺害）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-totsuka-take",
+      "text": "建御雷神は出雲の浜で十掬剣を抜いて波の穂に逆さに刺し立て、その切っ先の前にあぐらをかいて大国主神に国譲りを迫った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（葦原中国の平定）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-totsuka-ed",
+      "text": "『古事記』では複数の神がそれぞれ十拳剣を用いるため、十拳剣は一振りの剣の固有名ではなく、剣の種類を表す呼び方と読める。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（迦具土神の殺害、八俣の大蛇、葦原中国の平定）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-futsu",
+      "text": "熊野で神武天皇の軍が倒れたとき、建御雷神が葦原中国を平定した横刀が天から降ろされ、高倉下が献上すると軍は目を覚ました。刀の名は佐士布都神、甕布都神、布都御魂といい、石上神宮にあると記される。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』中巻 神武天皇段",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-nuboko",
+      "text": "伊耶那岐命と伊耶那美命は天つ神から授かった天沼矛を天の浮橋から指し下ろしてかき回し、引き上げた矛の先から滴った塩が積もって淤能碁呂島になった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（国生み）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-amewaka",
+      "text": "天若日子は葦原中国へ遣わされる際に天之麻迦古弓と天之波波矢を授かった。のちに使いの雉を射た矢は天まで届き、高木神が投げ返すと天若日子の胸に当たって死なせた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（天若日子）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-iku",
+      "text": "大国主神（大穴牟遅神）は須佐之男命のもとから生大刀と生弓矢を持ち出し、それで兄弟の八十神を追い払って国を作り始めた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "sourceLocation": "『古事記』上巻（根の国訪問）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-gaebolg",
+      "text": "流れに放たれたゲイ・ボルグを、クー・フーリンは足の指でつかんでフェル・ディアドに投げた。一つの穂先で入った槍は体内で二十四に分かれた。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O’Rahilly 英訳 207頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-lug",
+      "text": "ゴリアスの都からもたらされたルーの槍は、それを手にする者に対しては、どんな戦いにも勝てないとされる。フィンディアスからもたらされたヌアザの剣は、鞘から抜かれると誰も逃れられない。どちらも、この箇所に固有の名は記されていない。",
+      "classification": "fact",
+      "sourceIds": ["cath-maige-tuired"],
+      "sourceLocation": "『マグ・トゥレドの戦い』冒頭、四つの宝の段（Stokes 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-sling",
+      "text": "ルーが投石器で放った石は、バロールの眼を頭の後ろまで突き抜けさせた。",
+      "classification": "fact",
+      "sourceIds": ["cath-maige-tuired"],
+      "sourceLocation": "『マグ・トゥレドの戦い』Stokes 英訳 Revue Celtique 12, 101頁",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-stone",
+      "text": "ロンドンの教会の庭に、剣の刺さった鉄床をのせた石が現れ、「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と記されていた。アーサーがこれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-excalibur",
+      "text": "アーサーは湖の乙女から剣を授かった。マーリンは、鞘は剣の十倍の値打ちがあり、身につけているかぎりどれほど傷ついても血を失わないと告げた。湖の乙女は、剣の名エクスカリバーは「鋼を断つもの」の意味だと語る。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第25章・第2巻第3章",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-vajra",
+      "text": "ソーマを飲んだインドラは、トヴァシュトリが造った雷霆（ヴァジュラ）で、山に横たわる竜ヴリトラを打ち殺し、水を解き放った。",
+      "classification": "fact",
+      "sourceIds": ["rigveda"],
+      "sourceLocation": "『リグ・ヴェーダ』1.32.1–5",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-gandiva",
+      "text": "火の神アグニの求めに応じ、水の神ヴァルナは弓ガーンディーヴァと尽きることのない二つの矢筒をアルジュナに与えた。ガーンディーヴァはどんな武器でも傷つかないとされる。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』始まりの巻 227節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-discus",
+      "text": "アグニはクリシュナに、投げれば敵を必ず倒して手に戻る円盤を与え、ヴァルナは棍棒カウモーダキーを与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』始まりの巻 227節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-shakti",
+      "text": "カルナは鎧と耳飾りと引き換えに、必ず敵を倒す槍をインドラから得た。カルナの手では一人の強大な敵を倒したのち、インドラのもとへ戻る槍だった。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』森の巻 308節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-shakti-use",
+      "text": "カルナは、アルジュナのためにとっておいたインドラの槍を、ビーマの子ガトートカチャに投じて倒した。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』ドローナの巻 179–180節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-brahma",
+      "text": "カルナはブラフマーストラをパラシュラーマから学んだが、偽って弟子入りしたために呪われ、死の時にその記憶が失われた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "sourceLocation": "『マハーバーラタ』平和の巻 2–3節、カルナの巻 90節（Ganguli 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-marduk",
+      "text": "マルドゥクは弓矢、網、七つの風を携えてティアマトとの戦いに出陣し、倒したのち棍棒で頭蓋を砕いた。",
+      "classification": "fact",
+      "sourceIds": ["enuma-elish"],
+      "sourceLocation": "『エヌマ・エリシュ』第4粘土板（King 英訳）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-ruyi",
+      "text": "孫悟空が東海竜王のもとで見つけた鉄の柱は、悟空の言葉に応じて細く短くなり、「如意金箍棒、重一万三千五百斤」と刻まれていた。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "sourceLocation": "『西遊記』第3回",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-nezha",
+      "text": "哪吒は金の腕輪「乾坤圏」と赤い綾「混天綾」をもって生まれ、のちに太乙真人から火尖鎗と風火二輪を授かった。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "sourceLocation": "『封神演義』第12回・第14回",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-sanguo",
+      "text": "『三国志演義』で関羽は重さ八十二斤の青龍偃月刀（別名「冷艶鋸」）を、張飛は一丈八尺の鋼の矛を作らせた。呂布は方天画戟を手に登場する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "sourceLocation": "『三国志演義』第1回・第3回",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-ed-strong",
+      "text": "神話ごとに語り方が異なり、別の神話の武器どうしを戦わせた記述もないため、「最強の武器」を一つに決めることはできない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-ed-price",
+      "text": "すぐれた武器には、柄が短い、一度しか使えない、手放すと命を落とす、といった制約や代償が語られることが多い。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-ed-maker",
+      "text": "ゼウス・ポセイドンの武器はキュクロプス、アキレウスの盾はヘパイストス、グングニルとミョルニルは小人、ヴァジュラはトヴァシュトリと、神々の武器には名のある作り手がいることが多い。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "lw-w-ror-thor-work-weapon",
+      "text": "トールの神器は巨大な戦槌ミョルニル。鉄の手袋ヤールングレイプルは、覚醒前のミョルニルをトールが握り壊さないためのものとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「トール」",
+      "verificationStatus": "partially_verified",
+      "note": "トールが自身の体を上回る超巨大神器「ミョルニル」を扱うことは公式サイトで確認。鉄の手袋ヤールングレイプルの設定は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。"
+    },
+    {
+      "id": "lw-w-fsn-lancer-work-gaebolg",
+      "text": "宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、呪いの槍で因果を逆転し、「敵の心臓に命中している」という結果を作ったのちに攻撃を放つ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "lw-w-fsn-sa-work-excalibur",
+      "text": "宝具「約束された勝利の剣（エクスカリバー）」は、使い手の魔力を光に変換し斬撃として放つ。セイバーがこれを使ったことで真名が明らかになる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-stay-night"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "lw-w-fapo-karna-work-shakti",
+      "text": "赤のランサーは対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "lw-w-n-sasuke-work-kusanagi",
+      "text": "第二部からサスケは大蛇丸と同じ「草薙の剣」を有する。サスケの剣は鞘や拵えが異なり、刀身は直刀である。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。「NARUTO -ナルト-」も参照。"
+    },
+    {
+      "id": "lw-w-n-itachi-work-totsuka",
+      "text": "イタチは草薙の剣の一種で実体をもたない霊剣を所有し、サスケに取りついていた大蛇丸を封印した。また須佐能乎の十拳剣で長門を封印した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。「暁 (NARUTO)」も参照。"
+    },
+    {
+      "id": "lw-w-db-goku-work-staff",
+      "text": "如意棒は育ての親の孫悟飯から譲り受けたもので、自由自在に伸縮させたり防御に使ったりできる。主に少年期に使用。",
+      "classification": "creative",
+      "sourceIds": ["work-dragon-ball"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「孫悟空 (ドラゴンボール)」の記述で確認。"
+    },
+    {
+      "id": "lw-w-hs-nz-work-weapons",
+      "text": "哪吒の宝貝は霊珠、乾坤圏、風火輪、混天綾、金磚、火尖鎗など。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    }
+  ]
 }

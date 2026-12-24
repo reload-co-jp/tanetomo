@@ -23,6 +23,7 @@ import type {
   Topic,
   Work,
 } from "./schema"
+import { hasWorkList } from "./workList"
 
 export type WithFile<T> = T & { __file?: string }
 
@@ -180,6 +181,8 @@ export const validateContent = (
       if (m.comingSoon) routes.unpublished.add(path)
       else routes.paths.add(path)
     }
+    if (hasWorkList(m, data.figures, data.characters))
+      routes.paths.add(`/sources/${m.slug}/works/`)
   }
 
   // --- 主張（記事・キャラクター共通） ---------------------------------------

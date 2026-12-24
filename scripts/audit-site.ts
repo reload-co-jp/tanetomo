@@ -42,7 +42,14 @@ const groupDup = (key: (p: Page) => string) => {
   return [...map].filter(([, urls]) => urls.length > 1)
 }
 
-const CONTENT_TYPES = ["article", "character", "work", "figure", "mythology"]
+const CONTENT_TYPES = [
+  "article",
+  "character",
+  "work",
+  "figure",
+  "mythology",
+  "mythology-works",
+]
 const issues = {
   duplicateTitles: groupDup((p) => p.title),
   duplicateDescriptions: groupDup((p) => p.description),
