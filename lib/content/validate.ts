@@ -21,8 +21,10 @@ import type {
   Source,
   Story,
   Topic,
+  Weapon,
   Work,
 } from "./schema"
+import { hasWorkList } from "./workList"
 
 export type WithFile<T> = T & { __file?: string }
 
@@ -34,6 +36,7 @@ export type ContentData = {
   works: WithFile<Work>[]
   characters: WithFile<Character>[]
   topics: WithFile<Topic>[]
+  weapons: WithFile<Weapon>[]
   categories: WithFile<Category>[]
   sources: WithFile<Source>[]
   images: WithFile<Image>[]
@@ -118,6 +121,7 @@ export const validateContent = (
   const works = indexOf("work", data.works)
   const characters = indexOf("character", data.characters)
   const topics = indexOf("topic", data.topics)
+  const weapons = indexOf("weapon", data.weapons)
   const categories = indexOf("category", data.categories)
   const sources = indexOf("source", data.sources)
   const images = indexOf("image", data.images)
@@ -180,6 +184,8 @@ export const validateContent = (
       if (m.comingSoon) routes.unpublished.add(path)
       else routes.paths.add(path)
     }
+    if (hasWorkList(m, data.figures, data.characters))
+      routes.paths.add(`/sources/${m.slug}/works/`)
   }
 
   // --- 主張（記事・キャラクター共通） ---------------------------------------
@@ -312,7 +318,7 @@ export const validateContent = (
       const texts =
         block.type === "list"
           ? block.items
-          : block.type === "image"
+          : block.type === "image" || block.type === "weaponCharacters"
             ? []
             : block.type === "table"
               ? block.head
@@ -612,6 +618,20 @@ export const validateContent = (
     )
   }
 
+  // --- 武器 -------------------------------------------------------------------
+  for (const weapon of data.weapons) {
+    const f = weapon.__file
+    refs(f, "figureIds", weapon.figureIds, figures, "figure")
+    const article = articles.get(weapon.articleId)
+    if (article?.status !== "published")
+      error(f, `${weapon.id}: 記事「${weapon.articleId}」が公開されていません`)
+    else if (!anchorsOf(article.body).has(weapon.anchor))
+      error(
+        f,
+        `${weapon.id}: 記事に見出し「#${weapon.anchor}」が見つかりません`
+      )
+  }
+
   // --- キャラクター -----------------------------------------------------------
   for (const character of data.characters) {
     const f = character.__file
@@ -689,6 +709,13 @@ export const validateContent = (
         )
       )
         error(f, `motifs[${i}].inMyth: 原典の説明に出典付きの主張がありません`)
+    })
+    character.weapons.forEach((w, i) => {
+      if (!weapons.has(w.weaponId))
+        error(f, `weapons[${i}].weaponId: 存在しない武器「${w.weaponId}」`)
+      if (character.weapons.findIndex((x) => x.weaponId === w.weaponId) !== i)
+        error(f, `weapons[${i}]: 武器「${w.weaponId}」が重複しています`)
+      checkEvidence(`weapons[${i}]`, w, true)
     })
     character.comparison.forEach((c, i) =>
       checkEvidence(`comparison[${i}]`, c, true)

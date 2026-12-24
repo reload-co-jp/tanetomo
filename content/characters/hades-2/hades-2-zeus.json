@@ -33,6 +33,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "keraunos",
+      "relation": "wields",
+      "claimIds": ["h2-zeus-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "作品の雷の力は、原典でゼウスの武器となった雷霆にもとづく。",

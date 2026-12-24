@@ -56,6 +56,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "totsuka-no-tsurugi",
+      "relation": "name",
+      "claimIds": ["kami-takeru-name"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典の荒ぶる神の性格が、作品では短気だが兄思いの少年として描かれている。",

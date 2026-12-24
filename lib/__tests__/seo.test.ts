@@ -7,6 +7,8 @@ import {
   licenseUrl,
   metaDescription,
   mythologyPageTitle,
+  mythologyWorksDescription,
+  mythologyWorksTitle,
   originPhrase,
   workPageDescription,
   workPageHeading,
@@ -434,5 +436,23 @@ describe("作品ページの title・description（件数別）", () => {
     })
     expect(t).toContain("ギリシャ神話")
     expect(d).toContain("ギリシャ神話")
+  })
+})
+
+describe("神話別の作品一覧ページ", () => {
+  it("title に神話名・媒体（3つまで）・作品数を入れる", () => {
+    expect(
+      mythologyWorksTitle("北欧神話", ["アニメ", "漫画", "ゲーム", "映画"], 17)
+    ).toBe("北欧神話が元ネタのアニメ・漫画・ゲーム一覧｜モチーフにした17作品")
+  })
+  it("description に作品名と元ネタの人物名を入れ、140字に収める", () => {
+    const d = mythologyWorksDescription(
+      "北欧神話",
+      ["A", "B", "C", "D"],
+      ["ロキ", "オーディン", "トール", "ヘル"]
+    )
+    expect(d).toContain("『A』『B』『C』など4作品")
+    expect(d).toContain("ロキ・オーディン・トールなど")
+    expect(d.length).toBeLessThanOrEqual(140)
   })
 })

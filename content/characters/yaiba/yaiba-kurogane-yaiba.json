@@ -72,6 +72,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "kusanagi",
+      "relation": "motif",
+      "claimIds": ["yb-yaiba-haoken"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典では、剣はオロチの尾から見つかり、須佐之男命から天照大御神へ献上される。作品では逆に、天照大神がオロチ封印のためにスサノオへ剣を授けたことになっている。",

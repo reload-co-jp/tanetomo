@@ -76,6 +76,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "kusanagi",
+      "relation": "motif",
+      "claimIds": ["ym94-os-work-orochi"]
+    }
+  ],
   "comparison": [
     {
       "text": "『古事記』でヤマタノオロチと戦うのは須佐之男命で、ヤマトタケルはその尾から出た草那芸剣を受け継ぐ立場にある。本作では、ヤマトタケル自身がオロチと戦う英雄になっている。",

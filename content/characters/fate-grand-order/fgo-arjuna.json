@@ -65,6 +65,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "gandiva",
+      "relation": "wields",
+      "claimIds": ["fgo-arj-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典でアルジュナが車輪の沈んだカルナを射たことは、勝利のなかに後ろめたさを残す場面である。作品はこの葛藤をアルジュナの内面として掘り下げている。",

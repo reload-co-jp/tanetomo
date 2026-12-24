@@ -42,6 +42,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "green-dragon-blade",
+      "relation": "wields",
+      "claimIds": ["stk-gy-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "関羽はのちに「関帝」として神にまつられた。本作は、曹操を主人公としながら、関羽をその対極に立つ神のような存在として描くことで、関帝信仰につながる関羽像を物語に取りこんでいる。",

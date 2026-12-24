@@ -79,6 +79,18 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "spear-of-indra",
+      "relation": "wields",
+      "claimIds": ["fapo-karna-work-shakti"]
+    },
+    {
+      "weaponId": "brahmastra",
+      "relation": "wields",
+      "claimIds": ["fapo-karna-work-brahma"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典のカルナは、鎧と耳飾りを失ったことが最後の戦いの不利につながる。作品では鎧が宝具として健在であり、原典で引き換えに得た槍「ヴァサヴィ・シャクティ」もあわせて所持している点が、作品ならではの設定といえる。",

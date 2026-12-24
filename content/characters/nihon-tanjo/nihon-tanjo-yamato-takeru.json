@@ -61,6 +61,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "kusanagi",
+      "relation": "wields",
+      "claimIds": ["nt59-yt-work-sword"]
+    }
+  ],
   "comparison": [
     {
       "text": "本作の日本武尊は、天皇ではなく倭姫から剣を授けられ、父に疎まれる息子として描かれる。剣と袋を授けるのが叔母ヤマトヒメである点は、『古事記』の筋をそのまま受け継いでいる。",

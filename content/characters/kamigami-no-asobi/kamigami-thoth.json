@@ -51,6 +51,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "wand-of-hermes",
+      "relation": "name",
+      "claimIds": ["kami-thoth-cmp"]
+    }
+  ],
   "comparison": [
     {
       "text": "エジプトの神でありながらギリシャのヘルメスの杖「カドゥケウス」を名にもつのは、古代にトトとヘルメスが同一視されたことを踏まえていると考えられる。",

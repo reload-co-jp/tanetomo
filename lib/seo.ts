@@ -327,6 +327,33 @@ export const mythologyPageTitle = (
     : `${name}とは？${members}と解説記事`
 }
 
+/** 作品一覧ページの見出し。media は掲載作品の媒体（例: アニメ・漫画・ゲーム） */
+export const mythologyWorksHeading = (name: string, media: string[]) =>
+  `${name}が元ネタの${media.slice(0, 3).join("・")}一覧`
+
+/** 作品一覧ページの title（「北欧神話 アニメ」「日本神話 元ネタ 漫画」などの検索を想定） */
+export const mythologyWorksTitle = (
+  name: string,
+  media: string[],
+  workCount: number
+) => `${mythologyWorksHeading(name, media)}｜モチーフにした${workCount}作品`
+
+/** 作品一覧ページの description */
+export const mythologyWorksDescription = (
+  name: string,
+  workTitles: string[],
+  figureNames: string[]
+) =>
+  metaDescription(
+    `${name}をモチーフにした作品を一覧で紹介。${workTitles
+      .slice(0, 3)
+      .map((t) => `『${t}』`)
+      .join(
+        ""
+      )}など${workTitles.length}作品について、${joinNames(figureNames, 3)}を元ネタにしたキャラクターや設定がわかります。`,
+    140
+  )
+
 // --- 構造化データ（JSON-LD） ---------------------------------------------------
 
 const organizationId = `${absoluteUrl("/")}#organization`

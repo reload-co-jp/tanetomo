@@ -67,6 +67,8 @@ export const paths = {
   work: (slug: string) => `/works/${slug}/`,
   mythologies: () => "/sources/",
   mythology: (slug: string) => `/sources/${slug}/`,
+  /** その神話・伝説を元ネタにした作品の一覧 */
+  mythologyWorks: (slug: string) => `/sources/${slug}/works/`,
   figures: () => "/figures/",
   figure: (slug: string) => `/figures/${slug}/`,
   topics: () => "/topics/",

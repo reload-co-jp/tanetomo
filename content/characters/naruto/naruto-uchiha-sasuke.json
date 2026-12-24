@@ -88,6 +88,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "kusanagi",
+      "relation": "motif",
+      "claimIds": ["n-sasuke-work-kusanagi"]
+    }
+  ],
   "comparison": [
     {
       "text": "左目に「天照」が宿るという設定は、天照大御神がイザナギの左目から生まれたという『古事記』の記述と一致する。",

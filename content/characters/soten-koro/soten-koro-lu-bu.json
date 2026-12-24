@@ -55,6 +55,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "fangtian-huaji",
+      "relation": "wields",
+      "claimIds": ["soten-koro-lu-bu-work-1"]
+    }
+  ],
   "comparison": [
     {
       "text": "裏切りを重ねた武将という通説に対し、作品は「戦う以外に自分を見つけられなかった男」という理解を示す。劉備に「哀しい男」と言わせるところに、敗者への目配りが表れている。",

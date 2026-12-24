@@ -74,6 +74,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "totsuka-no-tsurugi",
+      "relation": "motif",
+      "claimIds": ["n-itachi-work-totsuka"]
+    }
+  ],
   "comparison": [
     {
       "text": "「月読」「天照」「須佐能乎」という三つの術の名は、イザナギの禊から同時に生まれた三貴子（天照大御神・月読命・須佐之男命）にそろって対応している。",

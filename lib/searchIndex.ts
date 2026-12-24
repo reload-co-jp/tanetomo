@@ -6,6 +6,7 @@ import {
   getCharactersForWork,
   getFigures,
   getMotifFigures,
+  getSubjectFigureId,
   getWorksByIds,
   getFiguresByIds,
   getMythologies,
@@ -42,7 +43,7 @@ export const buildSearchIndex = (): SearchEntry[] => [
     // 記事に登場する人物の別名でも記事を見つけられるようにする
     keywords: [
       ...a.tags,
-      ...getFiguresByIds(a.figureIds.slice(0, 1)).flatMap((f) => [
+      ...getFiguresByIds([getSubjectFigureId(a) ?? ""]).flatMap((f) => [
         f.name,
         ...f.alternativeNames,
       ]),

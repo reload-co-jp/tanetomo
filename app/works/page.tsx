@@ -7,6 +7,8 @@ import {
 } from "@/components/common/PageParts"
 import {
   getCharactersForWork,
+  getListedWorksForMythology,
+  getMythologiesWithWorkList,
   getWorkImage,
   getWorks,
 } from "@/lib/content/repository"
@@ -40,6 +42,16 @@ const Page = () => {
           }))}
         />
       </PageHeader>
+      <Section title="元ネタの神話・伝説から探す" en="Origins" id="by-origin">
+        <ChipList
+          label="元ネタの神話・伝説"
+          items={getMythologiesWithWorkList().map((m) => ({
+            href: paths.mythologyWorks(m.slug),
+            label: `${m.name}が元ネタの作品`,
+            sub: `${getListedWorksForMythology(m).length}`,
+          }))}
+        />
+      </Section>
       {groups.length === 0 && (
         <p className="t-empty">作品ページは準備中です。</p>
       )}

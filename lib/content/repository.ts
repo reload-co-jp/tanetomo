@@ -11,9 +11,13 @@ import type {
   Source,
   Story,
   Topic,
+  Weapon,
+  WeaponRelation,
   Work,
 } from "./schema"
 import { ContentData, validateContent } from "./validate"
+import { hasWorkList } from "./workList"
+import { paths } from "../site"
 
 /**
  * ビルド時にコンテンツを読み込み、ページから使うアクセサを提供する。
@@ -144,6 +148,10 @@ export const getArticlesForFigure = (figure: Figure): Article[] =>
     (a) => a.figureIds.includes(figure.id) || figure.articleIds.includes(a.id)
   )
 
+/** 記事の主題の人物（figureIds の先頭）。人物を主題にしない記事では undefined */
+export const getSubjectFigureId = (article: Article): string | undefined =>
+  article.noSubject ? undefined : article.figureIds[0]
+
 /**
  * 人物・怪物を主題として詳しく解説する記事（公開記事のみ）。
  * slug が人物と同じ記事を優先し、なければ figureIds の先頭がその人物の記事。
@@ -155,7 +163,7 @@ export const getMainArticleForFigure = (
   const articles = getArticles()
   return (
     articles.find((a) => a.slug === figure.slug) ??
-    articles.find((a) => a.figureIds[0] === figure.id)
+    articles.find((a) => getSubjectFigureId(a) === figure.id)
   )
 }
 
@@ -384,7 +392,7 @@ export const getOriginArticlesForCharacter = (
  */
 export const getCharactersForArticle = (article: Article): Character[] => {
   const explicit = getCharactersByIds(article.characterIds)
-  const subject = article.figureIds[0]
+  const subject = getSubjectFigureId(article)
   const viaFigure = getCharacters().filter(
     (c) =>
       !explicit.includes(c) &&
@@ -490,12 +498,14 @@ export const getWorksForMythology = (
   mythology: Mythology
 ): { work: Work; characters: Character[] }[] => {
   const figureIds = new Set(getFiguresForMythology(mythology).map((f) => f.id))
+  // 作品ごとに全キャラクターを並べ替え直さないよう、先に絞り込んでおく
+  const candidates = getCharacters().filter((c) =>
+    c.motifs.some((m) => m.figureId && figureIds.has(m.figureId))
+  )
   return getWorks()
     .map((work) => ({
       work,
-      characters: getCharactersForWork(work).filter((c) =>
-        c.motifs.some((m) => m.figureId && figureIds.has(m.figureId))
-      ),
+      characters: candidates.filter((c) => c.workId === work.id),
     }))
     .filter(
       (x) =>
@@ -503,3 +513,55 @@ export const getWorksForMythology = (
     )
     .sort((a, b) => b.characters.length - a.characters.length)
 }
+
+/** 作品一覧ページに載せる作品（元ネタになったキャラクター・設定を示せるものだけ） */
+const listedWorksByMythology = new Map<
+  string,
+  ReturnType<typeof getWorksForMythology>
+>()
+export const getListedWorksForMythology = (mythology: Mythology) => {
+  const cached = listedWorksByMythology.get(mythology.id)
+  if (cached) return cached
+  const listed = getWorksForMythology(mythology).filter(
+    (x) => x.characters.length > 0
+  )
+  listedWorksByMythology.set(mythology.id, listed)
+  return listed
+}
+
+let withWorkList: Mythology[] | undefined
+/** 「〇〇神話が元ネタの作品一覧」ページを持つ神話・伝説 */
+export const getMythologiesWithWorkList = (): Mythology[] =>
+  (withWorkList ??= getMythologies().filter((m) =>
+    hasWorkList(m, content().figures, content().characters)
+  ))
+
+// --- 武器 -------------------------------------------------------------------
+
+export const getWeapons = (): Weapon[] => content().weapons
+export const getWeapon = (id: string) => byId(content().weapons, id)
+
+/** 原典でその人物にゆかりのある武器 */
+export const getWeaponsForFigure = (figure: Figure): Weapon[] =>
+  getWeapons().filter((w) => w.figureIds.includes(figure.id))
+
+export type WeaponUser = { character: Character; relation: WeaponRelation }
+
+/** 武器に紐づくキャラクター（使い手 → モチーフ → 名前の由来の順） */
+export const getCharactersForWeapon = (weapon: Weapon): WeaponUser[] => {
+  const order: WeaponRelation[] = ["wields", "motif", "name"]
+  return getCharacters()
+    .flatMap((character) =>
+      character.weapons
+        .filter((w) => w.weaponId === weapon.id)
+        .map(({ relation }) => ({ character, relation }))
+    )
+    .sort((a, b) => order.indexOf(a.relation) - order.indexOf(b.relation))
+}
+
+/** 武器の表の行に付けるアンカー */
+export const weaponRowId = (weapon: Weapon) => `weapon-${weapon.id}`
+
+/** 武器を解説する記事の見出しへのリンク先 */
+export const weaponHref = (weapon: Weapon) =>
+  `${paths.article(byId(getArticles(), weapon.articleId)!.slug)}#${weapon.anchor}`

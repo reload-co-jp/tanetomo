@@ -10,6 +10,7 @@ import {
   getArticlesForMythology,
   getFiguresForMythology,
   getMythologies,
+  getMythologiesWithWorkList,
   getMythology,
   getStoriesForMythology,
   getWorksForMythology,
@@ -109,7 +110,19 @@ const Page = async ({ params }: Props) => {
         </Section>
       )}
       {works.length > 0 && (
-        <Section title={`${myth.name}を元ネタにした作品`} en="Works" id="works">
+        <Section
+          title={`${myth.name}を元ネタにした作品`}
+          en="Works"
+          id="works"
+          more={
+            getMythologiesWithWorkList().includes(myth)
+              ? {
+                  href: paths.mythologyWorks(myth.slug),
+                  label: "媒体別の一覧を見る",
+                }
+              : undefined
+          }
+        >
           <TileList
             items={works.map(({ work, characters }) => ({
               href: paths.work(work.slug),

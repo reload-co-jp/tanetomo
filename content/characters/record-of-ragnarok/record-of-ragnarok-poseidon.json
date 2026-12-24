@@ -63,6 +63,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "trident",
+      "relation": "wields",
+      "claimIds": ["ror-poseidon-work-trident"]
+    }
+  ],
   "comparison": [
     {
       "text": "三叉の矛を武器とし、ゼウスの兄とされる点は、原典の設定をそのまま踏まえている。",

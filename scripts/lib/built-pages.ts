@@ -24,6 +24,7 @@ export const pageType = (url: string): string => {
   if (url === "/figures/") return "figure-list"
   if (url.startsWith("/figures/")) return "figure"
   if (url === "/sources/") return "mythology-list"
+  if (/^\/sources\/[^/]+\/works\/$/.test(url)) return "mythology-works"
   if (url.startsWith("/sources/")) return "mythology"
   if (url.startsWith("/mythologies/")) return "legacy-redirect"
   if (url === "/topics/") return "topic-list"

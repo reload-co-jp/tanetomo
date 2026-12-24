@@ -94,6 +94,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "kusanagi",
+      "relation": "motif",
+      "claimIds": ["okm-am-work-weapons"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典の天照大御神は女神で、本作でも「慈母」と呼ばれるが、姿は白い狼である。神が獣の姿で現れるという点は原典にはなく、タイトルの「大神／狼」の掛け言葉から生まれた設定といえる。",

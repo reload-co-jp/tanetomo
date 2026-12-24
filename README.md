@@ -67,6 +67,7 @@ content/                 記事・人物などのデータ（JSON）
   works/                 作品
   characters/            作品のキャラクター（作品ごとのサブフォルダ可。ファイル名 = slug）
   topics/                テーマ
+  weapons/               神話の武器（解説記事・人物・キャラクターをつなぐ）
   categories/            記事カテゴリー
   sources/               出典（原典・研究書・Web）
   images/                画像のメタデータ（出典・作者・ライセンス）
@@ -81,20 +82,21 @@ public/                  静的ファイル（画像・favicon・OGP 画像）
 
 ## ページ
 
-| パス                                                        | 内容                                   |
-| ----------------------------------------------------------- | -------------------------------------- |
-| `/`                                                         | トップ                                 |
-| `/articles/`                                                | 記事一覧（`/articles/page/N/` で続き） |
-| `/articles/category/[slug]/`                                | カテゴリー別一覧                       |
-| `/articles/tag/[tag]/`                                      | タグ別一覧（noindex）                  |
-| `/articles/[slug]/`                                         | 記事詳細                               |
-| `/figures/`・`/figures/[slug]/`                             | 人物・怪物                             |
-| `/sources/`・`/sources/[slug]/`                             | 原典（神話・伝説・歴史・名作文学）     |
-| `/topics/`・`/topics/[slug]/`                               | テーマ                                 |
-| `/works/`・`/works/[slug]/`                                 | 作品                                   |
-| `/search/`                                                  | サイト内検索（noindex）                |
-| `/about/`・`/about/editorial-policy/`・`/about/references/` | 運営者情報・編集方針・参考文献         |
-| `/sitemap.xml`・`/robots.txt`・`/search-index.json`         | ビルド時に自動生成                     |
+| パス                                                        | 内容                                          |
+| ----------------------------------------------------------- | --------------------------------------------- |
+| `/`                                                         | トップ                                        |
+| `/articles/`                                                | 記事一覧（`/articles/page/N/` で続き）        |
+| `/articles/category/[slug]/`                                | カテゴリー別一覧                              |
+| `/articles/tag/[tag]/`                                      | タグ別一覧（noindex）                         |
+| `/articles/[slug]/`                                         | 記事詳細                                      |
+| `/figures/`・`/figures/[slug]/`                             | 人物・怪物                                    |
+| `/sources/`・`/sources/[slug]/`                             | 原典（神話・伝説・歴史・名作文学）            |
+| `/sources/[slug]/works/`                                    | 元ネタにした作品一覧（6作品以上の神話・伝説） |
+| `/topics/`・`/topics/[slug]/`                               | テーマ                                        |
+| `/works/`・`/works/[slug]/`                                 | 作品                                          |
+| `/search/`                                                  | サイト内検索（noindex）                       |
+| `/about/`・`/about/editorial-policy/`・`/about/references/` | 運営者情報・編集方針・参考文献                |
+| `/sitemap.xml`・`/robots.txt`・`/search-index.json`         | ビルド時に自動生成                            |
 
 ## 記事の追加方法
 
@@ -305,6 +307,18 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
 - `verbatim`：`true` にすると `name` を原文どおりの引用として「」付きで扱います。作品本編で一字一句を確認した場合だけ指定できます（`description` に `verified` の `creative` の主張が必要）。省略時は `name` に要旨を書き、引用符は付けません
 
 `spoiler` にネタバレの範囲（例：「合従軍編の結末」）を書くと、ページ冒頭に注意書きが表示されます。種類を問わず使えます。
+
+### 神話の武器との紐づけ
+
+武器は `content/weapons/weapons.json` に登録します（`figureIds`＝原典でゆかりの人物（持ち主・作り手など）、`articleId`・`anchor`＝解説する記事と見出し）。キャラクターの `weapons` に武器の ID・関係・根拠を書くと、キャラクターページ、ゆかりの人物のページ、武器の解説記事の対応表に自動で表示されます。
+
+```json
+"weapons": [
+  { "weaponId": "mjolnir", "relation": "wields", "claimIds": ["作品側の claim の ID"] }
+]
+```
+
+`relation` は `wields`（その武器を使う）、`motif`（持ち物や技のモチーフ）、`name`（名前の由来）のいずれかです。対応表は、記事の `body` に `{ "type": "weaponCharacters" }` を置いた位置に出力されます。
 
 設定の例は `content/characters/laputa/laputa-laputa.json`（ラピュタ）、事件の例は `content/characters/record-of-ragnarok/record-of-ragnarok-ragnarok.json`（ラグナロク）、セリフの例は `content/characters/fate-grand-order/fgo-marie-brioche.json` を参照してください。URL はキャラクターと共通の `/characters/<slug>/` です。
 

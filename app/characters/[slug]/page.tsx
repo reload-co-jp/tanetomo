@@ -5,6 +5,7 @@ import { ClaimList, SourceList } from "@/components/article/SourceList"
 import { ComparisonTable } from "@/components/character/ComparisonTable"
 import { EvidenceText } from "@/components/character/EvidenceText"
 import { OriginSummary } from "@/components/character/OriginSummary"
+import { WeaponUsers } from "@/components/article/WeaponTable"
 import { AdSlot } from "@/components/common/AdSlot"
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { ImageFigure } from "@/components/common/ImageFigure"
@@ -14,6 +15,7 @@ import { StoryList } from "@/components/common/StoryList"
 import {
   entryKinds,
   motifAspects,
+  weaponRelations,
   figureTypes,
   type Character,
   type Figure,
@@ -36,7 +38,10 @@ import {
   getSourcesByIds,
   getSpeaker,
   getStoriesForFigure,
+  getCharactersForWeapon,
+  getWeapon,
   getWorksByIds,
+  weaponHref,
 } from "@/lib/content/repository"
 import { stripInline } from "@/lib/content/text"
 import { characterTile } from "@/lib/characterTile"
@@ -270,6 +275,14 @@ const Page = async ({ params }: Props) => {
   const claims = character.claims
   const main = character.motifs[0]
   const image = getImage(character.imageId)
+  const weapons = character.weapons.flatMap(({ weaponId, relation }) => {
+    const weapon = getWeapon(weaponId)
+    if (!weapon) return []
+    const others = getCharactersForWeapon(weapon).filter(
+      (u) => u.character.id !== character.id
+    )
+    return [{ weapon, relation, others }]
+  })
 
   return (
     <>
@@ -389,6 +402,26 @@ const Page = async ({ params }: Props) => {
                         {i > 0 && "、"}
                         <Link href={paths.figure(f.slug)}>{f.name}</Link>
                       </span>
+                    ))}
+                  </dd>
+                </>
+              )}
+              {weapons.length > 0 && (
+                <>
+                  <dt>神話の武器</dt>
+                  <dd>
+                    {weapons.map(({ weapon, relation, others }) => (
+                      <div key={weapon.id}>
+                        <Link href={weaponHref(weapon)}>{weapon.name}</Link>（
+                        {weaponRelations[relation]}）
+                        {others.length > 0 && (
+                          <span className="t-meta">
+                            {" "}
+                            同じ武器のキャラクター：
+                            <WeaponUsers users={others} />
+                          </span>
+                        )}
+                      </div>
                     ))}
                   </dd>
                 </>

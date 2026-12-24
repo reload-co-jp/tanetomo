@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import { ArticleList } from "@/components/article/ArticleCard"
 import { ArticleBody } from "@/components/article/ArticleBody"
 import { ClaimList, SourceList } from "@/components/article/SourceList"
+import { WeaponUsers } from "@/components/article/WeaponTable"
 import { AdSlot } from "@/components/common/AdSlot"
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { ImageFigure } from "@/components/common/ImageFigure"
@@ -29,6 +30,9 @@ import {
   getWorksForFigure,
   getCharactersForFigure,
   getMainArticleForFigure,
+  getCharactersForWeapon,
+  getWeaponsForFigure,
+  weaponHref,
 } from "@/lib/content/repository"
 import { figureTile } from "@/lib/figureTile"
 import { characterTile } from "@/lib/characterTile"
@@ -77,6 +81,7 @@ const Page = async ({ params }: Props) => {
   const sources = getSourcesByIds(figure.sourceIds)
   const image = getImage(figure.imageId)
   const mainArticle = getMainArticleForFigure(figure)
+  const weapons = getWeaponsForFigure(figure)
 
   return (
     <>
@@ -155,6 +160,32 @@ const Page = async ({ params }: Props) => {
               ]}
             />
           </Section>
+
+          {weapons.length > 0 && (
+            <Section
+              title={`${figure.name}ゆかりの武器`}
+              en="Weapons"
+              id="weapons"
+            >
+              <InfoTable
+                rows={weapons.map((w) => {
+                  const users = getCharactersForWeapon(w)
+                  return [
+                    w.name,
+                    <>
+                      <Link href={weaponHref(w)}>武器の解説</Link>
+                      {users.length > 0 && (
+                        <>
+                          {" ／ "}この武器のキャラクター：
+                          <WeaponUsers users={users} />
+                        </>
+                      )}
+                    </>,
+                  ]
+                })}
+              />
+            </Section>
+          )}
 
           {figure.body.length > 0 && (
             <Section title="解説" en="Overview" id="overview">

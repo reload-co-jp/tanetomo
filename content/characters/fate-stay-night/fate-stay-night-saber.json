@@ -104,6 +104,18 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "excalibur",
+      "relation": "wields",
+      "claimIds": ["fsn-sa-work-excalibur"]
+    },
+    {
+      "weaponId": "sword-in-the-stone",
+      "relation": "motif",
+      "claimIds": ["fsn-sa-work-caliburn"]
+    }
+  ],
   "comparison": [
     {
       "text": "マロリーのアーサーは、ユーサー王の「息子」として生まれた男性の王である。少女が性別を偽って王になったという設定は、作品独自の大胆なアレンジといえる。",

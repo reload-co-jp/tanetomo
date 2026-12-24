@@ -59,6 +59,18 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "qiankun-ring",
+      "relation": "wields",
+      "claimIds": ["hs-nz-work-weapons"]
+    },
+    {
+      "weaponId": "fire-tipped-spear",
+      "relation": "wields",
+      "claimIds": ["hs-nz-work-weapons"]
+    }
+  ],
   "comparison": [
     {
       "text": "作品の宝貝の名や、蓮の化身としてよみがえる筋は、原典『封神演義』の哪吒をほぼそのまま踏まえている。一方、原典では師の手で蓮の体を与えられるのに対し、作品の哪吒は霊珠という「宝貝」そのものが本体の宝貝人間として描かれ、より機械的なキャラクターになっている。",

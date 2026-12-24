@@ -55,6 +55,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "serpent-spear",
+      "relation": "wields",
+      "claimIds": ["soten-koro-zhang-fei-work-1"]
+    }
+  ],
   "comparison": [
     {
       "text": "字をめぐる設定は、正史と演義の食い違いを作中の「うわさ」として取り込んだもの。史実と物語のずれを笑いに変えるところに、この作品らしさが出ている。",
