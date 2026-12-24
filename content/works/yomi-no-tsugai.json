@@ -29,7 +29,7 @@
     "label": "TVアニメ「黄泉のツガイ」公式サイト",
     "copyright": "©Hiromu Arakawa/SQUARE ENIX, Project TSUGAI"
   },
-  "mythologyIds": ["japanese-legends"],
+  "mythologyIds": ["japanese-legends", "tono-monogatari"],
   "articleIds": [],
   "sourceIds": [
     "work-yomi-no-tsugai",

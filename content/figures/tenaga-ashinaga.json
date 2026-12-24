@@ -8,8 +8,50 @@
   "roles": ["巨人"],
   "mythologyIds": ["japanese-legends"],
   "description": "東北や北陸などに伝わる、手足が異常に長い巨人。手の長い「手長」と足の長い「足長」の一組として語られることが多い。会津では、空を雲で覆って作物を枯らしたため、旅の僧侶によって磐梯山に封じられたといい、鳥海山では旅人をさらって食べたという。手の長い人と足の長い人の国は、中国の『山海経』にも見える。",
-  "relatedFigureIds": ["oshirasama"],
+  "relatedFigureIds": [],
   "relatedStoryIds": [],
   "articleIds": [],
-  "sourceIds": ["wikipedia-ja-tenaga-ashinaga", "shanhaijing"]
+  "sourceIds": ["wikipedia-ja-tenaga-ashinaga", "shanhaijing"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "磐梯山に封じられた巨人"
+    },
+    {
+      "type": "paragraph",
+      "text": "会津の伝説では、手長足長は病悩山の頂上に住みつき、空を雲で覆って作物を実らせませんでした。旅の僧侶がこれを山頂に封じて磐梯明神として祀り、山は磐梯山と呼ばれるようになります。この僧侶は弘法大師だったともいわれます。",
+      "claimIds": ["fg-tenaga-ashinaga-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "人を食う巨人、国の名となった人々"
+    },
+    {
+      "type": "paragraph",
+      "text": "秋田・山形の鳥海山では、旅人をさらって食べ、船を襲う巨人として語られます。一方、中国の地理書『山海経』には、両手に魚を持つ長臂国の人や、「長脚」とも呼ばれる長股の国が見えます。こちらは遠い国の住人で、封じられる怪物ではありません。",
+      "claimIds": ["fg-tenaga-ashinaga-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-tenaga-ashinaga-1",
+      "text": "会津の伝説では、手長足長が病悩山の頂上に住みつき、空を雲で覆って作物をできなくした。旅の僧侶（弘法大師ともいう）が山頂に封じ、磐梯明神として祀り、山は磐梯山と改められた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tenaga-ashinaga"],
+      "sourceLocation": "Wikipedia「手長足長」：各地の社伝、昔話「福島」",
+      "verificationStatus": "partially_verified",
+      "note": "原資料での照合は未実施。"
+    },
+    {
+      "id": "fg-tenaga-ashinaga-2",
+      "text": "鳥海山の手長足長は旅人をさらって食べ、船を襲ったという。『山海経』には、水中で魚を捕り両手に一匹ずつ持つ長臂国の人と、「長脚」ともいう長股の国が記される。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tenaga-ashinaga", "shanhaijing"],
+      "sourceLocation": "Wikipedia「手長足長」：「秋田・山形」／山海経: 海外南経「長臂国」・海外西経「長股之国」",
+      "verificationStatus": "partially_verified",
+      "note": "『山海経』は原文で照合。鳥海山の伝説は原資料での照合が未実施。"
+    }
+  ]
 }

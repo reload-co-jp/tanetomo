@@ -17,7 +17,12 @@
     }
   ],
   "figureIds": ["toregene", "fatima-khatun", "tolui", "nasir-al-din-al-tusi"],
-  "storyIds": [],
+  "storyIds": [
+    "tolui-drinks-the-water",
+    "regency-of-toregene",
+    "trial-of-fatima",
+    "maragha-observatory"
+  ],
   "sourceIds": [
     "secret-history-mongols",
     "juvayni-world-conqueror",

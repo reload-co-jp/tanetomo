@@ -11,7 +11,47 @@
   "mythologyIds": ["mongol-empire"],
   "description": "モンゴル帝国の皇后ドレゲネに仕えたペルシア出身の女性（1246年没）。モンゴル軍の捕虜となってカラコルムに来たのち、ドレゲネの腹心として国政に大きな影響力をもった。グユクの即位後、その弟コデンに魔術をかけたと訴えられ、処刑された。ジュヴァイニーの『世界征服者の歴史』に独立した章がある。",
   "relatedFigureIds": ["toregene"],
-  "relatedStoryIds": [],
+  "relatedStoryIds": ["regency-of-toregene", "trial-of-fatima"],
   "articleIds": [],
-  "sourceIds": ["juvayni-world-conqueror"]
+  "sourceIds": ["juvayni-world-conqueror"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "捕虜から皇后の腹心へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "ファーティマは、マシュハドの聖廟の地が占領されたときに捕虜となり、カラコルムに来ました。ジュヴァイニーは彼女を抜け目のない女性と評し、ドレゲネの内密の相談相手となって、大臣たちを差しおいて命令を出したと記しています。",
+      "claimIds": ["fg-fatima-khatun-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "魔術の疑いと最期"
+    },
+    {
+      "type": "paragraph",
+      "text": "グユクの即位後、病んだコデンに魔術をかけたと訴えられます。ドレゲネは引き渡しを何度も拒みますが、ついに応じ、ファーティマは厳しい責めの末に自白して、川に投げ込まれました。訴え出たシラも、のちに同じ魔術の罪を着せられ、犯していない罪を認めて処刑されたと書かれています。",
+      "claimIds": ["fg-fatima-khatun-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-fatima-khatun-1",
+      "text": "ファーティマは聖廟の地の占領で捕虜となりカラコルムに来た。抜け目のなさに長け、ドレゲネの内密の相談相手となり、大臣が政務から遠ざけられるなか自由に命令を出した。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "sourceLocation": "Boyle 英訳第1巻 第35章 pp.244–245",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-fatima-khatun-2",
+      "text": "ファーティマはコデンに魔術をかけたと訴えられ、ドレゲネが拒んだ末に引き渡されて自白し、川に投げ込まれた。告発したシラものちに同じ罪に問われ、犯していない罪を認めて川に投げ込まれた。",
+      "classification": "fact",
+      "sourceIds": ["juvayni-world-conqueror"],
+      "sourceLocation": "Boyle 英訳第1巻 第35章 pp.245–246",
+      "verificationStatus": "verified"
+    }
+  ]
 }

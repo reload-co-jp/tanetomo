@@ -1,0 +1,55 @@
+{
+  "id": "kappa",
+  "slug": "kappa",
+  "name": "河童",
+  "reading": "かっぱ",
+  "alternativeNames": ["川童"],
+  "type": "monster",
+  "roles": ["川の妖怪"],
+  "mythologyIds": ["tono-monogatari"],
+  "description": "川や淵にすむ妖怪。『遠野物語』では「川童」と書かれ、猿ヶ石川などに多く住むという。遠野の川童は、よその土地と違って顔が赤いとされる。馬を水に引き込もうとして失敗し、村の馬に悪さをしないと約束して放された話や、人間の女性が川童の子を産んだ話が残る。",
+  "relatedFigureIds": ["oshirasama"],
+  "relatedStoryIds": ["kappa-of-obagofuchi"],
+  "articleIds": [],
+  "sourceIds": ["yanagita-tono-monogatari"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "赤い顔の川童"
+    },
+    {
+      "type": "paragraph",
+      "text": "川童の顔は、よその土地では青いといわれますが、遠野では赤いとされます。川岸の砂に残る足跡は珍しくなく、猿のように親指が離れ、人の手の跡に似ていて、長さは三寸に満たないと書かれています。",
+      "claimIds": ["fg-kappa-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "馬を引き込もうとした川童"
+    },
+    {
+      "type": "paragraph",
+      "text": "姥子淵の川童は、馬を水に引き込もうとして逆に厩まで引きずられ、村人に捕まりました。村の馬にいたずらをしないと約束して許され、今は別の淵に住んでいるといいます。柳田は注で、川童のいる国には必ずこの話があると述べ、全国に似た話が多いことに触れています。",
+      "claimIds": ["fg-kappa-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-kappa-1",
+      "text": "よその土地では川童の顔は青いというが、遠野の川童は顔が赤い。足跡は猿の足と同じく親指が離れて人の手の跡に似て、長さは三寸に足りない。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第57話・第59話",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-kappa-2",
+      "text": "姥子淵の川童は馬を引き込もうとして厩まで引きずられ、馬に悪戯をしないと約束して放された。注は、この話の類型が全国に多いと述べる。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第58話と注",
+      "verificationStatus": "verified"
+    }
+  ]
+}

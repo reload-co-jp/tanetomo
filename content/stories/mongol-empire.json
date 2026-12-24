@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tolui-drinks-the-water",
+    "title": "兄の身代わりになったトルイ",
+    "mythologyIds": ["mongol-empire"],
+    "figureIds": ["tolui"],
+    "summary": "金への遠征中、皇帝オゴタイが重い病にかかり、口もきけなくなる。巫者は金国の山川の神の祟りだとし、財宝を捧げても鎮まらず、親族が身代わりになるほかないと告げた。トルイは「兄に代わろう」と申し出て、巫者がまじないを唱えた水を飲みほす。残される妻子のことを兄に託すと、外へ出てまもなく死んだ。",
+    "sourceIds": ["secret-history-mongols"],
+    "sourceLocation": "『元朝秘史』十五巻本 巻14（卯年の金国遠征の段）"
+  },
+  {
+    "id": "regency-of-toregene",
+    "title": "ドレゲネの五年",
+    "mythologyIds": ["mongol-empire"],
+    "figureIds": ["toregene", "fatima-khatun"],
+    "summary": "1241年にオゴタイが没すると、皇子たちの母であるドレゲネが、次の皇帝が決まるまで国政を執ることになった。ドレゲネは贈り物と才覚で一族の心をつかんで実権を握り、恨みのあった重臣チンカイやヤラワチを捕らえようとする。二人は皇子コデンのもとへ逃れ、コデンは引き渡しを拒んだ。1246年、ドレゲネは諸王百官を集め、息子グユクを皇帝に立てた。",
+    "sourceIds": ["juvayni-world-conqueror", "yuanshi"],
+    "sourceLocation": "世界征服者の歴史: Boyle 英訳第1巻 第34章 pp.240–242／元史: 巻114 后妃伝「昭慈皇后」"
+  },
+  {
+    "id": "trial-of-fatima",
+    "title": "魔術の罪に問われたファーティマ",
+    "mythologyIds": ["mongol-empire"],
+    "figureIds": ["fatima-khatun", "toregene"],
+    "summary": "グユクが即位したころ、病んでいた弟コデンは、自分の病はファーティマの魔術のせいだと兄に訴えた。グユクは母ドレゲネに引き渡しを求めるが、ドレゲネは口実を設けて何度も拒む。ついに連行されたファーティマは、飢えと渇きの中で厳しく責められて罪を認め、フェルトに巻かれて川に投げ込まれた。",
+    "sourceIds": ["juvayni-world-conqueror"],
+    "sourceLocation": "Boyle 英訳第1巻 第35章「ファーティマ・ハトゥンについて」 pp.245–246"
+  },
+  {
+    "id": "maragha-observatory",
+    "title": "マラーゲの天文台",
+    "mythologyIds": ["mongol-empire"],
+    "figureIds": ["nasir-al-din-al-tusi"],
+    "summary": "アラムートの城にいたトゥースィーは、城を攻め落としたフレグに学識を認められ、助言者として迎えられた。トゥースィーが天文台の建設を願い出ると、フレグはこれを認め、1259年にマラーゲで工事が始まる。ここでの観測をもとに、惑星の位置を計算するための『イルハン天文表』が作られた。",
+    "sourceIds": ["mactutor-al-tusi"],
+    "sourceLocation": "伝記本文「Biography」中盤（アラムート、マラーゲの天文台）"
+  }
+]

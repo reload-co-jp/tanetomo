@@ -6,10 +6,50 @@
   "alternativeNames": ["おしら様"],
   "type": "god",
   "roles": ["家の神"],
-  "mythologyIds": ["japanese-legends"],
+  "mythologyIds": ["tono-monogatari"],
   "description": "東北地方の家々で祀られてきた神。桑の木を削って顔を描いた像に、布の衣裳を着せて祀る。『遠野物語』は、馬と夫婦になった娘が、父に切り落とされた馬の首に乗って天に昇り、オシラサマになったという由来を伝えている。",
-  "relatedFigureIds": ["tenaga-ashinaga"],
-  "relatedStoryIds": [],
+  "relatedFigureIds": ["zashiki-warashi", "kappa"],
+  "relatedStoryIds": ["oshirasama-girl-and-horse"],
   "articleIds": [],
-  "sourceIds": ["yanagita-tono-monogatari"]
+  "sourceIds": ["yanagita-tono-monogatari"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "馬と娘の由来譚"
+    },
+    {
+      "type": "paragraph",
+      "text": "『遠野物語』は、貧しい百姓の娘が飼い馬と夫婦になった話を伝えます。怒った父は馬を桑の木につり下げて殺し、すがって泣く娘の前で馬の首を斧で切り落としました。娘はその首に乗って天に昇り、オシラサマになったといいます。馬をつり下げた桑の枝で、三つの神像が作られたとも語られます。",
+      "claimIds": ["fg-oshirasama-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "桑の木の神像"
+    },
+    {
+      "type": "paragraph",
+      "text": "像は桑の木を削って顔を描き、四角い布の真ん中に穴をあけて上からかぶせ、衣裳とします。正月十五日には里の人々が集まって祭り、神像の顔に白粉を塗ることもありました。本文の注には「オシラサマは双神なり」とあり、二体で一組の神とされています。",
+      "claimIds": ["fg-oshirasama-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-oshirasama-1",
+      "text": "娘は飼い馬と夫婦になり、父が馬を桑の木につり下げて殺し首を切り落とすと、その首に乗って天に昇り、オシラサマになった。その桑の枝で三つの神像が作られた。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第69話",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-oshirasama-2",
+      "text": "像は桑の木を削って顔を描き、穴をあけた布を着せる。正月十五日に里人が集まって祭り、顔に白粉を塗ることがある。注に「オシラサマは双神なり」とある。",
+      "classification": "fact",
+      "sourceIds": ["yanagita-tono-monogatari"],
+      "sourceLocation": "『遠野物語』第14話と注",
+      "verificationStatus": "verified"
+    }
+  ]
 }
