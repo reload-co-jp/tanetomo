@@ -1445,5 +1445,40 @@
     "url": "https://www.aozora.gr.jp/cards/001566/files/52504_49667.html",
     "urlLabel": "青空文庫",
     "notes": "岩手県遠野の佐々木鏡石（喜善）が語った土地の伝承を、柳田国男が書きとめた説話集。箇所は話の番号で示す。"
+  },
+  {
+    "id": "pseudo-paracelsus-de-natura-rerum",
+    "title": "事物の本性について",
+    "originalTitle": "De natura rerum",
+    "author": "パラケルスス（伝）",
+    "translator": "A. E. ウェイト（英訳）",
+    "type": "translation",
+    "publishedPeriod": "1572年刊（第1〜7巻の初版。英訳は1894年）",
+    "url": "https://archive.org/details/ArthurEWaiteHermeticAndAlchemicalWritingsOfParacelsusVolI",
+    "urlLabel": "Internet Archive",
+    "notes": "パラケルススの名で伝わる論考。ウェイト編『The Hermetic and Alchemical Writings of Paracelsus』第1巻所収の英訳を参照した。第1巻にホムンクルスの製法を記す。真作かどうかには強い疑いがある。"
+  },
+  {
+    "id": "goethe-faust-2",
+    "title": "ファウスト 第二部",
+    "originalTitle": "Faust. Der Tragödie zweiter Teil",
+    "author": "ヨハン・ヴォルフガング・フォン・ゲーテ",
+    "type": "primary",
+    "publishedPeriod": "1832年",
+    "url": "https://www.gutenberg.org/ebooks/2230",
+    "urlLabel": "Project Gutenberg",
+    "notes": "ドイツ語原文を参照。第2幕に、ファウストの弟子ヴァーグナーがガラス器の中に作り出すホムンクルスが登場する。"
+  },
+  {
+    "id": "flamel-hieroglyphical-figures",
+    "title": "象形寓意図の書",
+    "originalTitle": "Nicholas Flammel, his Exposition of the Hieroglyphicall Figures",
+    "author": "ニコラ・フラメル（伝）",
+    "translator": "エイレナエウス・オランドゥス（英訳）",
+    "type": "translation",
+    "publishedPeriod": "17世紀（英訳は1624年）",
+    "url": "https://alchemywebsite.com/flam_h0.html",
+    "urlLabel": "The Alchemy Website",
+    "notes": "フラメルの名で17世紀に刊行された錬金術書。『アブラハムの書』の入手と、金属を銀や金に変えた次第を一人称で語る。実際にフラメルが書いたものとは考えられていない。英訳の電子テキストを参照した。"
   }
 ]

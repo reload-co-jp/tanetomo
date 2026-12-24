@@ -1,0 +1,244 @@
+{
+  "id": "fma-hohenheim",
+  "slug": "fma-hohenheim",
+  "kind": "character",
+  "name": "ヴァン・ホーエンハイム",
+  "reading": "ゔぁん・ほーえんはいむ",
+  "alternativeNames": ["ホーエンハイム", "奴隷二十三号", "西の賢者"],
+  "workId": "fullmetal-alchemist",
+  "seoTitle": "ホーエンハイム（鋼の錬金術師）の元ネタは？パラケルススの本名",
+  "seoDescription": "『鋼の錬金術師』のヴァン・ホーエンハイムの元ネタは、実在の医師で錬金術師のパラケルスス。本名の一致、放浪の生涯、医療に向かう錬金術という共通点と、不老不死など作品独自の設定を比べます。",
+  "hook": {
+    "text": "エルリック兄弟の父、ヴァン・ホーエンハイム。その姓は、16世紀に実在した錬金術師の「本名」だった。その人物とは、別の名で知られる放浪の医師パラケルススである。",
+    "claimIds": [
+      "fma-hohenheim-work",
+      "fma-hohenheim-name",
+      "fma-hohenheim-life"
+    ]
+  },
+  "description": {
+    "text": "エルリック兄弟の父で、並外れた腕をもつ錬金術師。かつては古代の王国クセルクセスの名もない奴隷だったが、フラスコの中の小人から名前と知識を与えられ、のちに望まぬ不老不死の体となった。",
+    "claimIds": ["fma-hohenheim-work"]
+  },
+  "nameOrigin": {
+    "text": "パラケルススの本名、テオフラストゥス・フォン・ホーエンハイムから。作中では、小人が付けようとした長い名前を本人が断り、「ヴァン・ホーエンハイム」だけが残ったとされる。",
+    "claimIds": [
+      "fma-hohenheim-name",
+      "fma-hohenheim-work-name",
+      "fma-hohenheim-cmp"
+    ]
+  },
+  "relation": {
+    "type": "model",
+    "text": "実在の医師・錬金術師パラケルススをモデルにした人物と考えられる。本名の「ホーエンハイム」を受け継ぎ、一つの場所にとどまらず旅を続ける点も重なる。東の国シンに伝えた錬金術が医療のための術に育つという設定は、錬金術を薬づくりの技ととらえたパラケルススの考えを思わせる。奴隷の出自や不老不死の体は作品独自の設定である。",
+    "claimIds": [
+      "fma-hohenheim-work",
+      "fma-hohenheim-work-sage",
+      "fma-hohenheim-name",
+      "fma-hohenheim-life",
+      "fma-hohenheim-medicine",
+      "fma-hohenheim-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "paracelsus",
+      "label": "パラケルススの本名",
+      "inWork": {
+        "text": "長い名前を断り、「ヴァン・ホーエンハイム」と名乗る。",
+        "claimIds": ["fma-hohenheim-work-name"]
+      },
+      "inMyth": {
+        "text": "本名はテオフラストゥス・フォン・ホーエンハイム。",
+        "claimIds": ["fma-hohenheim-name"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "paracelsus",
+      "label": "医療に向かう錬金術",
+      "inWork": {
+        "text": "「西の賢者」としてシン国に錬金術を伝え、医療に特化した錬丹術の基礎を作った。",
+        "claimIds": ["fma-hohenheim-work-sage"]
+      },
+      "inMyth": {
+        "text": "錬金術を、新しい薬を生み出す技ととらえた。",
+        "claimIds": ["fma-hohenheim-medicine"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "paracelsus",
+      "label": "放浪の生涯",
+      "inWork": {
+        "text": "小人の野望を止めるため、長い旅を続けた。",
+        "claimIds": ["fma-hohenheim-work"]
+      },
+      "inMyth": {
+        "text": "バーゼルを去ったあと、定職に就かず各地を転々とした。",
+        "claimIds": ["fma-hohenheim-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "パラケルススの死後、彼の名には「小さな人間を作る方法を知っていた」という伝説が結びついた。作品はその関係をひっくり返し、フラスコの中の小人のほうがホーエンハイムに名前と知識を与える。作り手と作られた者が入れかわった物語として読むことができる。",
+      "claimIds": [
+        "fma-hohenheim-work",
+        "fma-hohenheim-homunculus",
+        "fma-hohenheim-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヴァン・ホーエンハイム",
+        "claimIds": ["fma-hohenheim-work-name"]
+      },
+      "inMyth": {
+        "text": "テオフラストゥス・フォン・ホーエンハイム",
+        "claimIds": ["fma-hohenheim-name"]
+      }
+    },
+    {
+      "label": "錬金術と医療",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "伝えた術が、医療に特化した錬丹術になる",
+        "claimIds": ["fma-hohenheim-work-sage"]
+      },
+      "inMyth": {
+        "text": "錬金術で薬を作ろうとした",
+        "claimIds": ["fma-hohenheim-medicine"]
+      }
+    },
+    {
+      "label": "旅",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "小人の計画を止めるための旅",
+        "claimIds": ["fma-hohenheim-work"]
+      },
+      "inMyth": {
+        "text": "定職に就けないままの放浪",
+        "claimIds": ["fma-hohenheim-life"]
+      }
+    },
+    {
+      "label": "小人との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "小人から名前と知識を授かる",
+        "claimIds": ["fma-hohenheim-work"]
+      },
+      "inMyth": {
+        "text": "小人の製法を記した書の著者とされる",
+        "claimIds": ["fma-hohenheim-homunculus"]
+      }
+    },
+    {
+      "label": "不老不死",
+      "verdict": "original",
+      "inWork": {
+        "text": "賢者の石の力で年を取らない",
+        "claimIds": ["fma-hohenheim-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fma-hohenheim-work",
+      "text": "ヴァン・ホーエンハイムはエルリック兄弟の父で錬金術師。古代のクセルクセス王国の名もない奴隷「二十三号」だったが、血を提供して生まれたフラスコの中の小人から名前と知識を与えられた。王国の民を材料にした賢者の石の力を半分得て、不老不死となった。クセルクセスの滅亡後は、小人の野望を止めるために旅を続けた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：ヴァン・ホーエンハイム",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-hohenheim-work-name",
+      "text": "作中で小人は初め、もっと長い名前を付けようとしたが、本人が長いと断ったため、最後の「ヴァン・ホーエンハイム」だけになった。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師の主要な登場人物」：ヴァン・ホーエンハイム",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-hohenheim-work-sage",
+      "text": "シン国に錬金術を伝えた「西の賢者」はホーエンハイムのことである。その技術は現地の古い錬丹術と結びつき、医療に特化した錬丹術の基礎となった。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fullmetal-alchemist",
+        "wikipedia-ja-fullmetal-alchemist"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「鋼の錬金術師」：用語「錬丹術」「東の賢者・西の賢者」",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "fma-hohenheim-name",
+      "text": "パラケルススの本名はテオフラストゥス・フォン・ホーエンハイム。「パラケルスス」は1529年頃からの呼び名で、「ケルススをしのぐ者」の意とも、「ホーエンハイム」のラテン語化ともいわれる。",
+      "classification": "scholarship",
+      "sourceIds": ["dsb-paracelsus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Paracelsus」の項：名前",
+      "note": "呼び名の由来には複数の説がある。"
+    },
+    {
+      "id": "fma-hohenheim-life",
+      "text": "パラケルススは1528年にバーゼルを去ってから定職に就かず各地を転々とし、1541年にザルツブルクで没した。",
+      "classification": "fact",
+      "sourceIds": ["dsb-paracelsus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Paracelsus」の項：生涯"
+    },
+    {
+      "id": "fma-hohenheim-medicine",
+      "text": "パラケルススは、賢者の石や金づくりにはあまり関心がなく、錬金術を新しい薬を生み出す技ととらえていた。",
+      "classification": "scholarship",
+      "sourceIds": ["dsb-paracelsus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Paracelsus」の項：錬金術についての記述"
+    },
+    {
+      "id": "fma-hohenheim-homunculus",
+      "text": "ホムンクルスの製法は、パラケルススの名で伝わる『事物の本性について』第1巻に記されている。この書の真偽には議論があり、第1巻を偽作とする研究がある。",
+      "classification": "fact",
+      "sourceIds": [
+        "pseudo-paracelsus-de-natura-rerum",
+        "theatrum-paracelsicum-de-natura-rerum"
+      ],
+      "verificationStatus": "disputed",
+      "sourceLocation": "pseudo-paracelsus-de-natura-rerum: 第1巻（ウェイト英訳第1巻124頁）／theatrum-paracelsicum-de-natura-rerum: 真偽の項",
+      "note": "全体を偽作とみる説（ズートホフ）と、一部の巻は真作に近いとみる説（ガンテンバイン）がある。"
+    },
+    {
+      "id": "fma-hohenheim-cmp",
+      "text": "名前の一致に加え、錬金術師であること、旅を続けること、錬金術を医療と結びつけることから、ホーエンハイムはパラケルススを下敷きにしていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者本人の発言は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-fullmetal-alchemist",
+    "wikipedia-ja-fullmetal-alchemist-characters",
+    "wikipedia-ja-fullmetal-alchemist",
+    "dsb-paracelsus",
+    "pseudo-paracelsus-de-natura-rerum",
+    "theatrum-paracelsicum-de-natura-rerum"
+  ],
+  "articleIds": []
+}
