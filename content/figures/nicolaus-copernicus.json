@@ -1,0 +1,95 @@
+{
+  "id": "nicolaus-copernicus",
+  "slug": "nicolaus-copernicus",
+  "name": "ニコラウス・コペルニクス",
+  "reading": "にこらうす・こぺるにくす",
+  "romanized": "Nicolaus Copernicus",
+  "alternativeNames": ["コペルニクス", "ミコワイ・コペルニク"],
+  "type": "historical",
+  "roles": ["天文学者", "聖堂参事会員"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "トルン生まれの天文学者（1473〜1543年）。教会の聖堂参事会員として働きながら天体を観測し、地球が太陽のまわりを回るという太陽中心説（地動説）を『天球の回転について』にまとめた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "教会に勤めた天文学者"
+    },
+    {
+      "type": "paragraph",
+      "text": "コペルニクスは1473年にトルンで生まれ、父の死後は聖職者のおじに引き取られました。1491年にクラクフ大学へ入り、数学や天文学に関心を深めます。のちにイタリアのボローニャへ留学し、フロムボルクの聖堂参事会員という教会の職に就きながら研究を続けました。",
+      "claimIds": ["fg-copernicus-bio"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "手書きの小論から大著へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "太陽を中心とする宇宙の考えは、まず『コメンタリオルス』と呼ばれる小論にまとめられ、写本の形で知人の学者たちに渡りました。主著『天球の回転について』が刊行されたのは1543年、亡くなった年のことです。",
+      "claimIds": [
+        "fg-copernicus-draft",
+        "fg-copernicus-copbook",
+        "fg-copernicus-bio"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "地動説はすぐに禁じられたのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "刊行後の数十年、この本は天文学者たちに読まれ、注釈も付けられました。1600年の時点で、カトリック教会はコペルニクスの体系に公式の立場を示しておらず、異端ともされていません。閲覧停止となったのは、刊行から70年以上たった1616年でした。",
+      "claimIds": ["fg-copernicus-react", "fg-copernicus-galileo"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-copernicus-bio",
+      "text": "コペルニクスは1473年2月19日にトルンで生まれ、1483年に父を亡くして母方のおじルーカス・ヴァッツェンローデの保護を受けた。1491年にクラクフ大学に入学し、1495年にフロムボルクの聖堂参事会員に選ばれ、1496年からボローニャ大学で教会法を学んだ。1543年5月24日、完成した『天球の回転について』を死の床で手にしたと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1節「Life and Works」"
+    },
+    {
+      "id": "fg-copernicus-draft",
+      "text": "コペルニクスは1510〜1514年頃に『コメンタリオルス』を書き、太陽中心の宇宙論を示して、写本を天文学者たちに送った。同書は生前には刊行されなかった。",
+      "classification": "fact",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1節・第2.2節・第2.3節"
+    },
+    {
+      "id": "fg-copernicus-copbook",
+      "text": "コペルニクスの『天球の回転について』は1543年にニュルンベルクで刊行され、教皇パウルス3世に献じられた。出版を見届けたオジアンダーは、太陽中心説を仮説として扱う無署名の序文を付け加えた。",
+      "classification": "fact",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2.5節（刊行とオジアンダーの序文）・第2.6節（16世紀の反応）"
+    },
+    {
+      "id": "fg-copernicus-react",
+      "text": "1600年の時点で、コペルニクスの体系についてカトリック教会の公式な立場はなく、異端とはされていなかった。同年に火刑となったジョルダーノ・ブルーノの処刑も、コペルニクス説を支持した著作とは関係がなかったとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2.6節（16世紀の反応）"
+    },
+    {
+      "id": "fg-copernicus-galileo",
+      "text": "1616年3月、『天球の回転について』は禁書目録聖省によって訂正されるまで閲覧停止となった。1633年、ガリレオは「異端の強い疑い」で有罪とされ、禁固刑はただちに終身の自宅軟禁に減じられた。",
+      "classification": "fact",
+      "sourceIds": ["sep-galileo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "伝記の節（1616年の閲覧停止、1633年の裁判）"
+    }
+  ],
+  "relatedFigureIds": ["albert-brudzewski"],
+  "relatedStoryIds": ["de-revolutionibus-publication"],
+  "articleIds": [],
+  "sourceIds": ["sep-copernicus", "sep-galileo"],
+  "imageId": "figure-nicolaus-copernicus"
+}

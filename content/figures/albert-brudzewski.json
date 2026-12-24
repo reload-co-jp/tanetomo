@@ -1,0 +1,82 @@
+{
+  "id": "albert-brudzewski",
+  "slug": "albert-brudzewski",
+  "name": "アルベルト・ブルゼフスキ",
+  "reading": "あるべると・ぶるぜふすき",
+  "originalName": "Wojciech z Brudzewa",
+  "romanized": "Albertus de Brudzewo",
+  "alternativeNames": ["ヴォイチェフ・ブルゼフスキ", "ブルゼヴォのアルベルト"],
+  "type": "historical",
+  "roles": ["天文学者", "数学者", "大学教授"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "15世紀ポーランドの天文学者（1446年頃〜1497年）。クラクフ大学で学び、教授として天文学を講じた。当時の新しい教科書だったポイルバッハ『惑星の新理論』に注釈書を著し、若き日のコペルニクスを教えたとも伝えられる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "クラクフ大学の名教師"
+    },
+    {
+      "type": "paragraph",
+      "text": "ブルゼフスキはクラクフ大学で学び、1470年に学士、1474年に修士となりました。まもなく母校の教壇に立ち、自然学や天文学を講じます。のちに神学へ進み、リトアニア大公アレクサンデルの秘書としてヴィリニュスへ赴き、その地で没しました。",
+      "claimIds": ["fg-brudzewski-life"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『惑星の新理論』への注釈"
+    },
+    {
+      "type": "paragraph",
+      "text": "代表作は、ウィーンの天文学者ポイルバッハが書いた『惑星の新理論』への注釈書です。1482年に書かれ、1495年にミラノで刊行されました。",
+      "claimIds": ["fg-brudzewski-comm"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "コペルニクスは教え子だったのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "[コペルニクス](/figures/nicolaus-copernicus/)がクラクフ大学に入ったのは1491年。ブルゼフスキが在籍していた時期と重なるため、コペルニクスの師としてよく名前が挙がります。ただし、彼のもとで学んだ「可能性がある」とするにとどめる事典もあり、直接どこまで教わったのかははっきりしません。",
+      "claimIds": ["fg-brudzewski-student"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-brudzewski-life",
+      "text": "アルベルト・ブルゼフスキは1446年にブルゼヴォで生まれ、クラクフ大学で1470年に学士、1474年に修士の学位を得た。まもなく同大学の教授職に就き、自然学や天文学を講じた。のちに神学へ移って1490年に学位を得、リトアニア大公アレクサンデルの秘書としてヴィリニュスへ赴き、1497年に同地で没した。",
+      "classification": "fact",
+      "sourceIds": ["bea-brudzewski"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Brudzewski, Albertus de の項：冒頭",
+      "note": "生年は1445年頃とする資料もある。"
+    },
+    {
+      "id": "fg-brudzewski-comm",
+      "text": "ブルゼフスキは、ポイルバッハの『惑星の新理論』への注釈書を1482年に書き、同書は1495年にミラノで刊行された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-brudzewski", "bea-brudzewski"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-brudzewski: 「Life」／bea-brudzewski: 参考文献欄（1495年ミラノ刊）",
+      "note": "執筆年は Wikipedia 英語版の記述による。刊行年と刊行地は天文学者伝記事典の文献欄でも確認した。"
+    },
+    {
+      "id": "fg-brudzewski-student",
+      "text": "ブルゼフスキがクラクフ大学で教えていた時期に、コペルニクスは1491年に同大学へ入学した。コペルニクスは彼のもとで学んだ可能性があるとされる。Wikipedia 英語版は、1490年以降の講義はアリストテレスの哲学に限られ、コペルニクスはそれに出席したとする。",
+      "classification": "scholarship",
+      "sourceIds": [
+        "bea-brudzewski",
+        "sep-copernicus",
+        "wikipedia-en-brudzewski"
+      ],
+      "verificationStatus": "disputed",
+      "sourceLocation": "bea-brudzewski: 冒頭／sep-copernicus: 第1節／wikipedia-en-brudzewski: 「Teaching」",
+      "note": "直接の師弟関係を断定する資料と、可能性にとどめる資料がある。"
+    }
+  ],
+  "relatedFigureIds": ["nicolaus-copernicus"],
+  "relatedStoryIds": ["brudzewski-commentary"],
+  "articleIds": [],
+  "sourceIds": ["bea-brudzewski", "wikipedia-en-brudzewski", "sep-copernicus"]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "chi-persecution",
+  "slug": "chi-persecution",
+  "kind": "setting",
+  "name": "C教による地動説の弾圧",
+  "reading": "しーきょうによるちどうせつのだんあつ",
+  "alternativeNames": ["C教", "P王国", "地動説の迫害"],
+  "workId": "chi-movements-of-the-earth",
+  "originNoun": "史実",
+  "seoTitle": "『チ。』の地動説の迫害は史実？C教・P王国の元ネタとコペルニクス",
+  "seoDescription": "『チ。―地球の運動について―』では地動説の研究者が拷問や火あぶりにされる。史実でも同じことが起きたのか。C教・P王国の設定を、コペルニクスの出版、1616年の閲覧停止、ガリレオ裁判と比べて確かめます。",
+  "hook": {
+    "text": "地動説を研究しただけで拷問され、火あぶりにされる。『チ。』が描くこの世界は、史実なのだろうか。実は作者自身が、作中の迫害はフィクションだと語っている。",
+    "claimIds": ["chi-persecution-work", "chi-persecution-author"]
+  },
+  "description": {
+    "text": "第1章から第3章の舞台「P王国」を支配する掟。中心となる宗教「C教」の教えに背くとして、地動説は研究するだけで拷問や火刑の対象になる。異端審問官ノヴァクらが研究者たちを追う。",
+    "claimIds": ["chi-persecution-work"]
+  },
+  "nameOrigin": {
+    "text": "「C教」はキリスト教（カトリック）、「P王国」はポーランド王国を思わせる頭文字の表記。最終章では、舞台がはっきり「ポーランド王国」と示される。",
+    "claimIds": ["chi-persecution-work", "chi-persecution-cmp"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "15世紀のヨーロッパと、地動説が教会と衝突した歴史をモチーフにした架空の設定。ただし、コペルニクスの『天球の回転について』が刊行されたのは1543年で、作品の舞台より後になる。教会が同書を閲覧停止としたのは1616年、ガリレオの有罪判決は1633年である。後の時代の対立を15世紀に移し、はるかに激しい弾圧として描いている。",
+    "claimIds": [
+      "chi-persecution-work",
+      "chi-persecution-author",
+      "chi-persecution-copbook",
+      "chi-persecution-galileo",
+      "chi-persecution-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "nicolaus-copernicus",
+      "label": "地動説をめぐる歴史",
+      "inWork": {
+        "text": "15世紀に、名もない人々が地動説の研究を命がけで受け継ぐ。",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "コペルニクスの主著は1543年に刊行され、教皇に献じられた。",
+        "claimIds": ["chi-persecution-copbook"]
+      }
+    },
+    {
+      "aspect": "organization",
+      "label": "カトリック教会と異端審問",
+      "inWork": {
+        "text": "C教の異端審問官が、地動説の研究者を拷問し、火刑に処す。",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "1600年の時点で地動説は異端とされていなかった。1633年にガリレオは「異端の強い疑い」で有罪となり、自宅軟禁とされた。",
+        "claimIds": ["chi-persecution-react", "chi-persecution-galileo"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作者の魚豊は、地動説を唱えた人々が激しく迫害されたという思い込み、その「勘違い」も面白く感じてテーマにしたと語っている。史実とのずれは見落としではなく、作品の出発点の一つである。",
+      "claimIds": ["chi-persecution-author"]
+    },
+    {
+      "text": "史実にも対立はあった。『天球の回転について』は刊行から70年以上たって閲覧停止となり、ガリレオは裁判で有罪とされている。「迫害は一切なかった」と言い切るのも正確ではない。",
+      "claimIds": ["chi-persecution-copbook", "chi-persecution-galileo"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "時代",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "15世紀に地動説が弾圧される",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "教会との衝突が表面化するのは17世紀",
+        "claimIds": ["chi-persecution-galileo"]
+      }
+    },
+    {
+      "label": "地動説の扱い",
+      "verdict": "different",
+      "inWork": {
+        "text": "研究するだけで異端とされる",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "1600年の時点では異端とされていない",
+        "claimIds": ["chi-persecution-react"]
+      }
+    },
+    {
+      "label": "刑罰",
+      "verdict": "different",
+      "inWork": {
+        "text": "拷問や火あぶり",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "ガリレオは終身の自宅軟禁",
+        "claimIds": ["chi-persecution-galileo"]
+      }
+    },
+    {
+      "label": "書物",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "研究の記録を隠し、ひそかに本を印刷しようとする",
+        "claimIds": ["chi-persecution-work"]
+      },
+      "inMyth": {
+        "text": "1543年に公刊され、1616年に訂正まで閲覧停止",
+        "claimIds": ["chi-persecution-copbook", "chi-persecution-galileo"]
+      }
+    },
+    {
+      "label": "国と宗教の名",
+      "verdict": "original",
+      "inWork": {
+        "text": "「P王国」「C教」と頭文字で呼ばれる",
+        "claimIds": ["chi-persecution-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "chi-persecution-work",
+      "text": "15世紀前半の「P王国」では「C教」が中心となっており、地動説はその教義に反するとされ、研究するだけでも拷問や火あぶりに処された。異端審問官ノヴァクらが研究者を追う。第3章では、地動説の本を活版印刷でひそかに作ろうとする。最終章では舞台がポーランド王国と明示される。",
+      "classification": "creative",
+      "sourceIds": ["work-chi", "chi-official", "wikipedia-ja-chi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "chi-official: INTRODUCTION・CHARACTER「ノヴァク」・STORY 第24話／wikipedia-ja-chi: 「あらすじ」「登場人物」",
+      "note": "基本設定は公式サイトで確認。詳細は Wikipedia 日本語版によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "chi-persecution-author",
+      "text": "魚豊はインタビューで、史実では地動説はそこまで迫害を受けていなかったらしいと述べ、その「勘違い」も面白く感じてテーマにしたいと思った、『チ。』で描かれる迫害はフィクションだと語っている。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-chi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「制作背景」（コミスペ！の2021年のインタビューからの引用）",
+      "note": "Wikipedia 日本語版の引用で確認。インタビュー原文は未確認。"
+    },
+    {
+      "id": "chi-persecution-copbook",
+      "text": "コペルニクスの『天球の回転について』は1543年にニュルンベルクで刊行され、教皇パウルス3世に献じられた。出版を見届けたオジアンダーは、太陽中心説を仮説として扱う無署名の序文を付け加えた。",
+      "classification": "fact",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2.5節（刊行とオジアンダーの序文）・第2.6節（16世紀の反応）"
+    },
+    {
+      "id": "chi-persecution-react",
+      "text": "1600年の時点で、コペルニクスの体系についてカトリック教会の公式な立場はなく、異端とはされていなかった。同年に火刑となったジョルダーノ・ブルーノの処刑も、コペルニクス説を支持した著作とは関係がなかったとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2.6節（16世紀の反応）"
+    },
+    {
+      "id": "chi-persecution-galileo",
+      "text": "1616年3月、『天球の回転について』は禁書目録聖省によって訂正されるまで閲覧停止となった。1633年、ガリレオは「異端の強い疑い」で有罪とされ、禁固刑はただちに終身の自宅軟禁に減じられた。",
+      "classification": "fact",
+      "sourceIds": ["sep-galileo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "伝記の節（1616年の閲覧停止、1633年の裁判）"
+    },
+    {
+      "id": "chi-persecution-cmp",
+      "text": "「C教」「P王国」は、舞台となる時代と地域、最終章でのポーランド王国の明示から、キリスト教（カトリック）とポーランド王国をもとにしていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "頭文字の由来について、作者本人の発言は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-chi",
+    "chi-official",
+    "wikipedia-ja-chi",
+    "sep-copernicus",
+    "sep-galileo"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,100 @@
+{
+  "id": "chi-movements-of-the-earth",
+  "slug": "chi-movements-of-the-earth",
+  "title": "チ。―地球の運動について―",
+  "reading": "ち ちきゅうのうんどうについて",
+  "type": "manga",
+  "mediaTypes": ["manga", "anime"],
+  "author": "魚豊",
+  "period": "2020年9月〜2022年4月（『ビッグコミックスピリッツ』連載、全8巻）、2024年10月〜2025年3月（テレビアニメ）",
+  "seoTitle": "『チ。―地球の運動について―』の元ネタとモデル｜地動説の史実とアルベルト",
+  "seoDescription": "漫画・アニメ『チ。―地球の運動について―』は実話なのか。地動説の迫害と史実の違い、最終章に登場する実在の天文学者アルベルト・ブルゼフスキ、コペルニクスとのつながりを出典つきで解説します。",
+  "description": "15世紀のヨーロッパを舞台に、禁じられた地動説を命がけで研究し、受け継いでいく人々を描く漫画。物語は架空だが、地動説をめぐる歴史を下敷きにし、最終章には実在の天文学者が登場する。",
+  "world": "舞台は15世紀のヨーロッパにある「P王国」。人々の暮らしの中心には「C教」という宗教があり、地球が動くという考えは教えに背く異端とされています。研究が見つかれば、拷問や火あぶりが待っています。\n\n物語は章ごとに主人公が替わり、前の章の人物が残した研究や思いが、次の時代の人々へ手渡されていきます。",
+  "synopsis": "12歳で大学への飛び級を認められた神童ラファウは、周囲の期待どおり、当時最も重要とされた神学を専攻すると宣言します。しかし、打ち込んできた天文への情熱は捨てきれずにいました。\n\nある日、ラファウは謎めいた学者フベルトと出会います。禁忌に触れたとして投獄されていた彼が研究していたのは、宇宙についての衝撃的な仮説、地動説でした。",
+  "highlights": [
+    {
+      "title": "迫害は「勘違い」から生まれた",
+      "text": "作者は、作中の迫害はフィクションだと語っています。史実の地動説がたどった道と比べると、作品が何を描こうとしたのかが見えてきます。"
+    },
+    {
+      "title": "最終章に現れる実在の天文学者",
+      "text": "最終章のアルベルト・ブルゼフスキは、クラクフ大学で教えた実在の人物です。若き日のコペルニクスを教えたとも伝えられています。"
+    },
+    {
+      "title": "題名に重なる三つの「チ」",
+      "text": "題名の「チ」には、大地の「チ」、血の「チ」、知識の「チ」の三つが重ねられています。"
+    }
+  ],
+  "mythologyIds": ["early-modern-europe"],
+  "articleIds": [],
+  "imageIds": [],
+  "sourceIds": [
+    "work-chi",
+    "chi-official",
+    "wikipedia-ja-chi",
+    "abema-chi-protagonists",
+    "bea-brudzewski",
+    "wikipedia-en-brudzewski",
+    "sep-copernicus",
+    "sep-galileo"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『チ。』は実話なのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "『チ。』は実話ではありません。[地動説への激しい弾圧](/characters/chi-persecution/)は作品のための設定で、作者自身がフィクションだと語っています。史実の[コペルニクス](/figures/nicolaus-copernicus/)は1543年に『天球の回転について』を世に出し、同書が閲覧停止となったのは1616年のことでした。",
+      "claimIds": ["chi-work-author", "chi-work-copbook", "chi-work-galileo"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場人物にモデルはいるのか"
+    },
+    {
+      "type": "paragraph",
+      "text": "第1章の主人公ラファウに特定のモデルはいないと、作者は答えています。異端審問官ノヴァクについては、ナチス・ドイツのアドルフ・アイヒマンを人物造形のヒントにしたと話しています。はっきり実在の人物と重なるのは、最終章の[アルベルト・ブルゼフスキ](/characters/chi-albert/)です。",
+      "claimIds": ["chi-work-models"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "chi-work-author",
+      "text": "魚豊はインタビューで、『チ。』で描かれる迫害はフィクションだと語っている。題名には、大地のチ、血のチ、知識のチの三つの意味がある。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-chi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「制作背景」「題名」（コミスペ！の2021年のインタビューからの引用）",
+      "note": "Wikipedia 日本語版の引用で確認。インタビュー原文は未確認。"
+    },
+    {
+      "id": "chi-work-models",
+      "text": "魚豊は、ラファウに特定のモデルはいないと答え、ノヴァクはアドルフ・アイヒマンを人物造形のヒントにしたと話している。最終章のアルベルト・ブルゼフスキは、1400年代に実在した人物と同じ名前で経歴も重なる。",
+      "classification": "creative",
+      "sourceIds": ["abema-chi-protagonists"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「アニメ『チ。』の主人公は実在する？モデルになった人物は？」「アルベルトは実在した？」",
+      "note": "記事が伝える作者の発言で確認。発言の原典は未確認。"
+    },
+    {
+      "id": "chi-work-copbook",
+      "text": "コペルニクスの『天球の回転について』は1543年にニュルンベルクで刊行され、教皇パウルス3世に献じられた。出版を見届けたオジアンダーは、太陽中心説を仮説として扱う無署名の序文を付け加えた。",
+      "classification": "fact",
+      "sourceIds": ["sep-copernicus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第2.5節（刊行とオジアンダーの序文）・第2.6節（16世紀の反応）"
+    },
+    {
+      "id": "chi-work-galileo",
+      "text": "1616年3月、『天球の回転について』は禁書目録聖省によって訂正されるまで閲覧停止となった。1633年、ガリレオは「異端の強い疑い」で有罪とされ、禁固刑はただちに終身の自宅軟禁に減じられた。",
+      "classification": "fact",
+      "sourceIds": ["sep-galileo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "伝記の節（1616年の閲覧停止、1633年の裁判）"
+    }
+  ]
+}

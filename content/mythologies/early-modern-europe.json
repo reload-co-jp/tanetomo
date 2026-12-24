@@ -3,9 +3,9 @@
   "slug": "early-modern-europe",
   "name": "近世ヨーロッパの偉人",
   "reading": "きんせいよーろっぱのいじん",
-  "region": "イタリア・イギリス・フランス・カリブ海",
+  "region": "イタリア・イギリス・フランス・ポーランド・カリブ海",
   "period": "15〜18世紀（ルネサンス〜フランス革命）の人物。伝記や航海記、同時代の記録が残る",
-  "description": "モナ・リザを描いた万能の人レオナルド・ダ・ヴィンチ。世界をひと回りした私掠船長フランシス・ドレイク。帽子の下に火のついた導火線を差した海賊・黒髭。ギロチンに散った王妃マリー・アントワネット。ルネサンスから革命の時代まで、伝説に彩られた近世ヨーロッパの人物たち。",
+  "description": "モナ・リザを描いた万能の人レオナルド・ダ・ヴィンチ。世界をひと回りした私掠船長フランシス・ドレイク。帽子の下に火のついた導火線を差した海賊・黒髭。地球を宇宙の中心から動かした天文学者コペルニクス。ギロチンに散った王妃マリー・アントワネット。ルネサンスから革命の時代まで、伝説に彩られた近世ヨーロッパの人物たち。",
   "body": [
     {
       "type": "paragraph",
@@ -20,20 +20,26 @@
     "blackbeard",
     "francis-drake",
     "leonardo-da-vinci",
-    "marie-antoinette"
+    "marie-antoinette",
+    "albert-brudzewski",
+    "nicolaus-copernicus"
   ],
   "storyIds": [
     "blackbeard-last-fight",
     "drakes-circumnavigation",
     "mona-lisa-smile",
     "death-of-leonardo",
-    "let-them-eat-brioche"
+    "let-them-eat-brioche",
+    "brudzewski-commentary",
+    "de-revolutionibus-publication"
   ],
   "sourceIds": [
     "johnson-general-history-pyrates",
     "hakluyt-famous-voyage",
     "vasari-lives",
-    "rousseau-confessions"
+    "rousseau-confessions",
+    "bea-brudzewski",
+    "sep-copernicus"
   ],
   "kind": "history",
   "order": 34

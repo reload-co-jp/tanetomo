@@ -1,0 +1,234 @@
+{
+  "id": "chi-albert",
+  "slug": "chi-albert",
+  "kind": "character",
+  "name": "アルベルト・ブルゼフスキ",
+  "reading": "あるべると・ぶるぜふすき",
+  "alternativeNames": ["アルベルト"],
+  "workId": "chi-movements-of-the-earth",
+  "seoTitle": "アルベルト（チ。）の元ネタは？実在したコペルニクスの師ブルゼフスキ",
+  "seoDescription": "『チ。―地球の運動について―』最終章のアルベルト・ブルゼフスキは、15世紀に実在したクラクフ大学の天文学者。注釈書やコペルニクスとの関係を史実で確かめ、パン屋の青年という作品の設定と比べます。",
+  "hook": {
+    "text": "架空の「P王国」で進んできた物語は、最終章で突然「1468年 ポーランド王国」と名乗る。そこに現れるパン屋の青年アルベルトは、歴史に名を残す実在の天文学者だった。",
+    "claimIds": ["chi-albert-work", "chi-albert-model", "chi-albert-life"]
+  },
+  "description": {
+    "text": "最終章の中心人物。ポーランド王国の都市部にあるパン屋で働く青年で、相場を読んで店の経営を助けるほど頭が切れる。少年時代は学ぶことが大好きだったが、ある出来事をきっかけに学問から離れていた。",
+    "claimIds": ["chi-albert-work"]
+  },
+  "nameOrigin": {
+    "text": "15世紀に実在した天文学者の名前そのもの。「ブルゼフスキ」は、生地とされるブルゼヴォにちなむ。ラテン語では「ブルゼヴォのアルベルト（Albertus de Brudzewo）」と呼ばれた。",
+    "claimIds": ["chi-albert-model", "chi-albert-name"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在したクラクフ大学の天文学者アルベルト・ブルゼフスキが、そのままの名前で登場する。大学に進んで教壇に立ち、『惑星の新理論』の注釈書を書くという歩みも史実をなぞる。一方、パン屋で働く日々や、家庭教師ラファウとの過去、告解室での対話は作品の創作と考えられる。",
+    "claimIds": [
+      "chi-albert-work",
+      "chi-albert-model",
+      "chi-albert-book",
+      "chi-albert-life",
+      "chi-albert-comm",
+      "chi-albert-cmp"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "albert-brudzewski",
+      "label": "実在の天文学者アルベルト・ブルゼフスキ",
+      "inWork": {
+        "text": "名前は「アルベルト・ブルゼフスキ」。",
+        "claimIds": ["chi-albert-model"]
+      },
+      "inMyth": {
+        "text": "クラクフ大学で天文学を講じた実在の学者。",
+        "claimIds": ["chi-albert-life"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "albert-brudzewski",
+      "label": "大学での学問と注釈書",
+      "inWork": {
+        "text": "大学に進み、のちに教員となって『惑星の新理論』の注釈書を書く。",
+        "claimIds": ["chi-albert-book"]
+      },
+      "inMyth": {
+        "text": "クラクフ大学を出て教授となり、ポイルバッハ『惑星の新理論』の注釈書を著した。",
+        "claimIds": ["chi-albert-life", "chi-albert-comm"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "nicolaus-copernicus",
+      "label": "コペルニクスへのつながり",
+      "inWork": {
+        "text": "教え子に、のちに地動説を唱えるコペルニクスがいたことが紹介される人物。",
+        "claimIds": ["chi-albert-model"]
+      },
+      "inMyth": {
+        "text": "コペルニクスは1491年にクラクフ大学へ入学した。彼のもとで学んだ可能性があるとされる。",
+        "claimIds": ["chi-albert-student"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の記録が伝えるのは、大学で学位を得てからのブルゼフスキの姿が中心である。作品は、記録に残りにくい若い日の空白に「なぜ彼は学ぶことを選んだのか」という物語を置いた。架空の人々が命がけでつないだ問いが、実在の人物を通って史実のコペルニクスへ向かう構図として読むことができる。",
+      "claimIds": [
+        "chi-albert-work",
+        "chi-albert-life",
+        "chi-albert-student",
+        "chi-albert-cmp"
+      ]
+    },
+    {
+      "text": "二人の師弟関係は、史料の上では見た目ほど確かではない。ブルゼフスキを「コペルニクスの師」と紹介する資料は多いが、天文学者の伝記事典は「学んだかもしれない」と慎重に書いている。",
+      "claimIds": ["chi-albert-student"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "アルベルト・ブルゼフスキ",
+        "claimIds": ["chi-albert-model"]
+      },
+      "inMyth": {
+        "text": "アルベルト・ブルゼフスキ",
+        "claimIds": ["chi-albert-life"]
+      }
+    },
+    {
+      "label": "時代と場所",
+      "verdict": "common",
+      "inWork": {
+        "text": "1468年のポーランド王国",
+        "claimIds": ["chi-albert-work"]
+      },
+      "inMyth": {
+        "text": "1470年にクラクフ大学で学士となる",
+        "claimIds": ["chi-albert-life"]
+      }
+    },
+    {
+      "label": "大学での仕事",
+      "verdict": "common",
+      "inWork": {
+        "text": "教員となり『惑星の新理論』の注釈書を書く",
+        "claimIds": ["chi-albert-book"]
+      },
+      "inMyth": {
+        "text": "教授となり同書の注釈書を著す",
+        "claimIds": ["chi-albert-life", "chi-albert-comm"]
+      }
+    },
+    {
+      "label": "大学に入る前",
+      "verdict": "original",
+      "inWork": {
+        "text": "パン屋で働き、親方に進学を勧められる",
+        "claimIds": ["chi-albert-work"]
+      }
+    },
+    {
+      "label": "学問から離れた過去",
+      "verdict": "original",
+      "inWork": {
+        "text": "少年時代に家庭教師のラファウに学ぶが、ある出来事で学ぶことをやめる",
+        "claimIds": ["chi-albert-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "chi-albert-work",
+      "text": "最終章は1468年のポーランド王国都市部が舞台。青年アルベルトはパン屋で働き、情報収集と相場の予測で経営に貢献して、店主から学費を出すと大学進学を勧められる。教会で司祭に促され、少年時代のことを語り出す。少年時代には青年ラファウが家庭教師を務めていた。",
+      "classification": "creative",
+      "sourceIds": [
+        "chi-official",
+        "abema-chi-protagonists",
+        "wikipedia-ja-chi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "chi-official: STORY 第24話・第25話／abema-chi-protagonists: 「4章（最終章）の主人公」／wikipedia-ja-chi: 「あらすじ」最終章",
+      "note": "舞台の年代と告解の場面は公式サイトで確認。詳細は記事と Wikipedia 日本語版によるもので、原作での照合は未実施。"
+    },
+    {
+      "id": "chi-albert-model",
+      "text": "最終章のアルベルト・ブルゼフスキは、1400年代に実在した人物と同じ名前をもつ。実在のアルベルトはクラクフ大学で教鞭をとり、コペルニクスはその生徒だったと紹介されている。",
+      "classification": "creative",
+      "sourceIds": ["abema-chi-protagonists", "wikipedia-ja-chi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "abema-chi-protagonists: 「4章（最終章）の主人公」「アルベルトは実在した？」／wikipedia-ja-chi: 「あらすじ」最終章、「登場人物」アルベルト・ブルゼフスキ",
+      "note": "作者本人の発言は確認していない。"
+    },
+    {
+      "id": "chi-albert-book",
+      "text": "最終話では、その後のアルベルトの年表が示される。大学に入学して教員となり、『惑星の新理論』の注釈書を書いた。",
+      "classification": "creative",
+      "sourceIds": ["abema-chi-protagonists", "wikipedia-ja-chi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "abema-chi-protagonists: 「4章（最終章）の主人公」「アルベルトは実在した？」／wikipedia-ja-chi: 「あらすじ」最終章、「登場人物」アルベルト・ブルゼフスキ",
+      "note": "記事と Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "chi-albert-name",
+      "text": "ブルゼフスキは「ブルゼヴォの」を意味する de Brudzewo を名乗り、ラテン語で Albertus de Brudzewo と呼ばれた。生地はブルゼヴォ（またはブルゼフ）とされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-brudzewski", "bea-brudzewski"],
+      "verificationStatus": "verified",
+      "sourceLocation": "wikipedia-en-brudzewski: 冒頭・「Life」／bea-brudzewski: 冒頭・参考文献欄"
+    },
+    {
+      "id": "chi-albert-life",
+      "text": "アルベルト・ブルゼフスキは1446年にブルゼヴォで生まれ、クラクフ大学で1470年に学士、1474年に修士の学位を得た。まもなく同大学の教授職に就き、自然学や天文学を講じた。のちに神学へ移って1490年に学位を得、リトアニア大公アレクサンデルの秘書としてヴィリニュスへ赴き、1497年に同地で没した。",
+      "classification": "fact",
+      "sourceIds": ["bea-brudzewski"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Brudzewski, Albertus de の項：冒頭",
+      "note": "生年は1445年頃とする資料もある。"
+    },
+    {
+      "id": "chi-albert-comm",
+      "text": "ブルゼフスキは、ポイルバッハの『惑星の新理論』への注釈書を1482年に書き、同書は1495年にミラノで刊行された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-brudzewski", "bea-brudzewski"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-brudzewski: 「Life」／bea-brudzewski: 参考文献欄（1495年ミラノ刊）",
+      "note": "執筆年は Wikipedia 英語版の記述による。刊行年と刊行地は天文学者伝記事典の文献欄でも確認した。"
+    },
+    {
+      "id": "chi-albert-student",
+      "text": "ブルゼフスキがクラクフ大学で教えていた時期に、コペルニクスは1491年に同大学へ入学した。コペルニクスは彼のもとで学んだ可能性があるとされる。Wikipedia 英語版は、1490年以降の講義はアリストテレスの哲学に限られ、コペルニクスはそれに出席したとする。",
+      "classification": "scholarship",
+      "sourceIds": [
+        "bea-brudzewski",
+        "sep-copernicus",
+        "wikipedia-en-brudzewski"
+      ],
+      "verificationStatus": "disputed",
+      "sourceLocation": "bea-brudzewski: 冒頭／sep-copernicus: 第1節／wikipedia-en-brudzewski: 「Teaching」",
+      "note": "直接の師弟関係を断定する資料と、可能性にとどめる資料がある。"
+    },
+    {
+      "id": "chi-albert-cmp",
+      "text": "名前、時代、大学での経歴、注釈書の一致から、アルベルトは実在のブルゼフスキ本人として描かれていると考えられる。パン屋での生活やラファウとの過去は、確認した伝記資料に対応する記述がなく、作品の創作とみられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-chi",
+    "chi-official",
+    "abema-chi-protagonists",
+    "wikipedia-ja-chi",
+    "bea-brudzewski",
+    "wikipedia-en-brudzewski",
+    "sep-copernicus"
+  ],
+  "articleIds": []
+}

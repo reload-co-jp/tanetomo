@@ -578,5 +578,71 @@
     "url": "https://fma.fandom.com/wiki/Flamel",
     "urlLabel": "Fullmetal Alchemist Wiki",
     "notes": "エドワードのコートとアルフォンスの鎧にある紋章の確認に使用。ファンが編集する資料で、原作での照合は未実施。"
+  },
+  {
+    "id": "wikipedia-ja-chi",
+    "title": "チ。-地球の運動について-（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%80%82",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "作品の概要、あらすじ、登場人物、作者の発言（コミスペ！のインタビューからの引用）の確認に使用。原作とインタビュー原文での照合は未実施。"
+  },
+  {
+    "id": "abema-chi-protagonists",
+    "title": "アニメ『チ。』主人公一覧｜モデルになった人物はいる？声優は誰？",
+    "author": "ABEMA TIMES",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://times.abema.tv/articles/-/10167509",
+    "urlLabel": "ABEMA TIMES",
+    "notes": "各章の主人公と、作者が語ったモデルの有無、最終章の年代表示、アルベルトの経歴の確認に使用。"
+  },
+  {
+    "id": "bea-brudzewski",
+    "title": "Brudzewski, Albertus de（天文学者伝記事典）",
+    "author": "ユルゲン・ハーメル",
+    "type": "reference",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://link.springer.com/referenceworkentry/10.1007/978-0-387-30400-7_212",
+    "urlLabel": "Springer Nature Link",
+    "notes": "『The Biographical Encyclopedia of Astronomers』（2007年）の項目。無料公開されている冒頭部分と参考文献欄を確認した。"
+  },
+  {
+    "id": "wikipedia-en-brudzewski",
+    "title": "Albert Brudzewski（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Albert_Brudzewski",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "ブルゼフスキの著作と講義、コペルニクスとの関係の確認に使用。"
+  },
+  {
+    "id": "sep-copernicus",
+    "title": "Nicolaus Copernicus（スタンフォード哲学百科事典）",
+    "author": "シーラ・ラビン",
+    "type": "reference",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://plato.stanford.edu/entries/copernicus/",
+    "urlLabel": "Stanford Encyclopedia of Philosophy",
+    "notes": "コペルニクスの生涯、『天球の回転について』の刊行の経緯、16世紀の反応の確認に使用。"
+  },
+  {
+    "id": "sep-galileo",
+    "title": "Galileo Galilei（スタンフォード哲学百科事典）",
+    "author": "Stanford Encyclopedia of Philosophy",
+    "type": "reference",
+    "reliability": "secondary",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://plato.stanford.edu/entries/galileo/",
+    "urlLabel": "Stanford Encyclopedia of Philosophy",
+    "notes": "1616年の閲覧停止と、1633年のガリレオ裁判の確認に使用。"
   }
 ]
