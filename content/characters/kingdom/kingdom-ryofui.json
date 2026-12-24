@@ -1,0 +1,214 @@
+{
+  "id": "kingdom-ryofui",
+  "slug": "kingdom-ryofui",
+  "kind": "character",
+  "name": "呂不韋",
+  "reading": "りょふい",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "呂不韋（キングダム）の元ネタは？「奇貨居くべし」の大商人の史実",
+  "seoDescription": "『キングダム』で嬴政と実権を争う相国・呂不韋は、実在した大商人にして政治家。「奇貨居くべし」「一字千金」の故事と失脚までを『史記』から紹介し、作品と比べます。",
+  "hook": {
+    "text": "商人から秦の相国にまで上りつめ、王の座まで狙う呂不韋。できすぎた出世物語に見えるが、その骨組みは『史記』のとおり。人質の王子を「掘り出し物」と見抜いたところから始まる物語である。",
+    "claimIds": ["kd-ryofui-p", "kd-ryofui-f1", "kd-ryofui-f2"]
+  },
+  "description": {
+    "text": "秦の相国。元は商人で、天才的な商才によって巨万の富を築き、臣下の最高位に上りつめた。国の実権を握り、秦王・嬴政と対立する。",
+    "claimIds": ["kd-ryofui-w", "kd-ryofui-p"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "商人から秦の相国になった呂不韋その人として登場する。人質だった子楚への投資や『呂氏春秋』の編纂は、『史記』に記された逸話に基づく。自ら秦王の座を狙う野心家という点は、作品が強めた部分である。",
+    "claimIds": [
+      "kd-ryofui-p",
+      "kd-ryofui-f1",
+      "kd-ryofui-f2",
+      "kd-ryofui-f3",
+      "kd-ryofui-f5",
+      "kd-ryofui-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "lu-buwei",
+      "label": "秦の相国・呂不韋",
+      "inWork": {
+        "text": "名前は「呂不韋」。秦の相国。",
+        "claimIds": ["kd-ryofui-w"]
+      },
+      "inMyth": {
+        "text": "秦王政のもとで相国となり、「仲父」と呼ばれた。",
+        "claimIds": ["kd-ryofui-f2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "lu-buwei",
+      "label": "奇貨居くべし",
+      "inWork": {
+        "text": "子楚を「奇貨」と見込んで巨額の投資をする。",
+        "claimIds": ["kd-ryofui-p"]
+      },
+      "inMyth": {
+        "text": "人質の子楚を見て「此れ奇貨なり、居くべし」と言い、千金を投じた。",
+        "claimIds": ["kd-ryofui-f1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "lu-buwei",
+      "label": "『呂氏春秋』",
+      "inWork": {
+        "text": "食客に編ませた大著を公開する。",
+        "claimIds": ["kd-ryofui-p"]
+      },
+      "inMyth": {
+        "text": "都の市門に並べ、一字でも増減できた者に千金を与えるとした。",
+        "claimIds": ["kd-ryofui-f3"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の呂不韋は、嫪毐の事件に連座して相国を免じられる。王と権臣の対立という大枠は同じだが、『史記』は呂不韋が王位を狙ったとは書いていない。作品は、権力の頂点に立った商人を、嬴政が越えるべき大きな壁として描き直したと考えられる。",
+      "claimIds": [
+        "kd-ryofui-w",
+        "kd-ryofui-p",
+        "kd-ryofui-f4",
+        "kd-ryofui-f5",
+        "kd-ryofui-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "出自",
+      "verdict": "common",
+      "inWork": {
+        "text": "商人",
+        "claimIds": ["kd-ryofui-p"]
+      },
+      "inMyth": {
+        "text": "陽翟の大商人",
+        "claimIds": ["kd-ryofui-f1"]
+      }
+    },
+    {
+      "label": "地位",
+      "verdict": "common",
+      "inWork": {
+        "text": "秦の相国",
+        "claimIds": ["kd-ryofui-w"]
+      },
+      "inMyth": {
+        "text": "秦の相国",
+        "claimIds": ["kd-ryofui-f2"]
+      }
+    },
+    {
+      "label": "子楚への投資",
+      "verdict": "common",
+      "inWork": {
+        "text": "「奇貨」として巨額を投じる",
+        "claimIds": ["kd-ryofui-p"]
+      },
+      "inMyth": {
+        "text": "「奇貨居くべし」と千金を投じる",
+        "claimIds": ["kd-ryofui-f1"]
+      }
+    },
+    {
+      "label": "王位への野心",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自ら秦王の座を狙う",
+        "claimIds": ["kd-ryofui-p"]
+      },
+      "inMyth": {
+        "text": "王位を狙ったとは記されない",
+        "claimIds": ["kd-ryofui-f5"]
+      }
+    },
+    {
+      "label": "失脚",
+      "verdict": "common",
+      "inWork": {
+        "text": "嬴政に実権を取り戻される",
+        "claimIds": ["kd-ryofui-w"]
+      },
+      "inMyth": {
+        "text": "相国を免じられる",
+        "claimIds": ["kd-ryofui-f4"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-ryofui-w",
+      "text": "嬴政は、相国・呂不韋から国の実権を取り戻した。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：嬴政"
+    },
+    {
+      "id": "kd-ryofui-p",
+      "text": "呂不韋は商人から相国にまで上りつめ、秦王の座を狙う人物。子楚を「奇貨」として巨額の投資をし、食客に『呂氏春秋』を編纂させて公開した。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "呂不韋の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-ryofui-f1",
+      "text": "陽翟の大商人呂不韋は、趙で人質だった秦の公子子楚を見て「此れ奇貨なり、居くべし」と言い、千金を投じて跡継ぎにした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ryofui-f2",
+      "text": "子楚が王になると呂不韋は丞相となり、その子の政が王になると相国となって仲父と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ryofui-f3",
+      "text": "呂不韋は食客に『呂氏春秋』を編ませ、咸陽の市門に置き、一字でも増減できた者に千金を与えるとした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ryofui-f4",
+      "text": "嫪毐の事件に連座して呂不韋は相国を免じられ、蜀へ移るよう命じられて毒酒を飲んで死んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ryofui-f5",
+      "text": "呂不韋列伝は、呂不韋が自ら秦王の位を狙ったとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kd-ryofui-e",
+      "text": "作品は、『史記』の逸話を土台に、呂不韋を嬴政の前に立つ最大の政敵として描いていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "wikipedia-ja-kingdom-characters", "shiji"],
+  "articleIds": []
+}

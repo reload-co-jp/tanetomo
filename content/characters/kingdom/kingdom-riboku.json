@@ -1,0 +1,209 @@
+{
+  "id": "kingdom-riboku",
+  "slug": "kingdom-riboku",
+  "kind": "character",
+  "name": "李牧",
+  "reading": "りぼく",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "李牧（キングダム）の元ネタは？秦を退けた趙の名将の史実と最期",
+  "seoDescription": "『キングダム』の李牧は、秦軍を何度も退けた趙の名将が元ネタ。匈奴を破った策、桓齮との戦い、味方に殺された最期を『史記』から紹介し、作品の描写と比べます。",
+  "hook": {
+    "text": "秦の前に立ちはだかる最大の壁、趙の天才軍師・李牧。『史記』の李牧の伝でも、秦軍は李牧に敗れ続ける。そこで秦が使ったのは、剣ではなく金だった。",
+    "claimIds": ["kd-riboku-w", "kd-riboku-f2", "kd-riboku-f3"]
+  },
+  "description": {
+    "text": "趙国の宰相にして、中華全土に名を轟かせる天才軍師。知略と武勇を兼ね備え、「三大天」に名を連ねる。嬴政の中華統一に真っ向から対立し、王騎らを策略で討ち取った。",
+    "claimIds": ["kd-riboku-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "趙の末期を支えた名将・李牧その人として登場する。敵を誘い込んで破る知略と、秦の統一を阻む存在という立場は『史記』と重なる。一方、王騎や麃公を討ち取る活躍や、「三大天」の称号は作品の設定である。",
+    "claimIds": [
+      "kd-riboku-w",
+      "kd-riboku-f1",
+      "kd-riboku-f2",
+      "kd-riboku-f4",
+      "kd-riboku-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "li-mu",
+      "label": "趙の将軍・李牧",
+      "inWork": {
+        "text": "名前は「李牧」。",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "趙の北の国境を守った良将。",
+        "claimIds": ["kd-riboku-f1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "li-mu",
+      "label": "敵を誘い込む知略",
+      "inWork": {
+        "text": "常に先の戦局を見据え、策略で敵将を討つ。",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "戦わずに力を蓄え、負けたふりで匈奴を誘い込んで十余万騎を破った。",
+        "claimIds": ["kd-riboku-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "li-mu",
+      "label": "秦の統一を阻む壁",
+      "inWork": {
+        "text": "嬴政の中華統一の前に立ちはだかる最大の障壁。",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "宜安と番吾で秦軍を破り、武安君に封じられた。",
+        "claimIds": ["kd-riboku-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の李牧は、味方からも臆病者と思われながら、勝てる時まで待ち続けた将軍である。先を読んで動く作中の軍師像は、この逸話をよく生かしていると読める。",
+      "claimIds": ["kd-riboku-w", "kd-riboku-f1", "kd-riboku-e"]
+    },
+    {
+      "text": "秦は趙王の寵臣に金を贈り、李牧が謀反を企てていると言わせた。王は李牧を殺し、三か月後に趙は滅びる。戦場で敗れたのではなく、守っていた国に殺されたという最期が、李牧を悲劇の名将として印象づけている。",
+      "claimIds": ["kd-riboku-f3", "kd-riboku-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "趙の宰相で天才軍師",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "趙の大将軍。「相」とも記される",
+        "claimIds": ["kd-riboku-f2", "kd-riboku-f5"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "common",
+      "inWork": {
+        "text": "先を読み、策で敵を破る",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "敵を誘い込んで破る",
+        "claimIds": ["kd-riboku-f1"]
+      }
+    },
+    {
+      "label": "秦との関係",
+      "verdict": "common",
+      "inWork": {
+        "text": "統一を阻む最大の障壁",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "秦軍を二度退けた",
+        "claimIds": ["kd-riboku-f2"]
+      }
+    },
+    {
+      "label": "秦の将軍との因縁",
+      "verdict": "different",
+      "inWork": {
+        "text": "王騎・麃公を討ち取る",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "敗走させた相手として記されるのは桓齮",
+        "claimIds": ["kd-riboku-f2", "kd-riboku-f4"]
+      }
+    },
+    {
+      "label": "称号",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "三大天",
+        "claimIds": ["kd-riboku-w"]
+      },
+      "inMyth": {
+        "text": "武安君",
+        "claimIds": ["kd-riboku-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-riboku-w",
+      "text": "李牧は趙国の宰相で、当代随一の天才軍師。「趙三大天」に名を連ね、嬴政の中華統一に対立する最大の障壁である。過去に策略で秦の大将軍・王騎と麃公を討ち取った。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：李牧"
+    },
+    {
+      "id": "kd-riboku-f1",
+      "text": "李牧は匈奴に対し、砦にこもって戦わないよう命じて臆病と思われたが、のちに敗走を装って誘い込み、十余万騎を破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "kd-riboku-f2",
+      "text": "李牧は趙の大将軍となって宜安で秦軍を破り、秦将の桓齮を敗走させて武安君に封じられた。のちに番吾でも秦軍を破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "kd-riboku-f3",
+      "text": "秦は趙王の寵臣郭開に金を与え、李牧が謀反を企てていると言わせた。趙王は李牧を捕らえて斬り、三か月後に趙は滅んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "kd-riboku-f5",
+      "text": "秦王政が天下統一後に語った言葉の中に、趙王がその相の李牧を遣わして盟約を結んだとある。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇26年条）"
+    },
+    {
+      "id": "kd-riboku-f4",
+      "text": "李牧の伝と秦始皇本紀は、李牧が王齮や麃公を討ったとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）／『史記』巻6 秦始皇本紀（始皇元年〜19年条）"
+    },
+    {
+      "id": "kd-riboku-e",
+      "text": "作品は、『史記』の知略に優れた名将像を踏まえ、秦の主人公たちの最大の敵として活躍の場を広げていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_15.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_15.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-riboku"
+}

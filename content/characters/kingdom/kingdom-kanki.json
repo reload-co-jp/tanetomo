@@ -1,0 +1,209 @@
+{
+  "id": "kingdom-kanki",
+  "slug": "kingdom-kanki",
+  "kind": "character",
+  "name": "桓騎",
+  "reading": "かんき",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "桓騎（キングダム）の元ネタは？『史記』の将軍・桓齮と李牧との戦い",
+  "seoDescription": "『キングダム』の桓騎の元ネタは、秦の将軍・桓齮。十万を斬首した平陽の戦いや李牧との戦いを『史記』から紹介し、元野盗という作品の設定と比べます。",
+  "hook": {
+    "text": "野盗の頭領から将軍になった「戦の天才」桓騎。残忍な戦いぶりは漫画ならではの誇張かと思いきや、元になった将軍・桓齮の記録には「斬首十万」の文字が残っている。",
+    "claimIds": ["kd-kanki-w", "kd-kanki-f2"]
+  },
+  "description": {
+    "text": "秦の将軍。元は野盗の頭領で、ならず者揃いの軍を率いる。自由で大胆不敵な戦いぶりから「戦の天才」と呼ばれ、目的のためなら狡猾で残忍な行いもいとわない。",
+    "claimIds": ["kd-kanki-w"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "趙との戦いで活躍した秦の将軍・桓齮をモデルにした人物と考えられる。鄴の攻略に加わり、趙と激しく戦った点を受け継ぐ。名前の字は「齮」から「騎」に変わり、元野盗という出自や軍の顔ぶれは作品独自の設定である。",
+    "claimIds": [
+      "kd-kanki-w",
+      "kd-kanki-p",
+      "kd-kanki-f1",
+      "kd-kanki-f2",
+      "kd-kanki-f4",
+      "kd-kanki-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "huan-yi",
+      "label": "秦の将軍・桓齮",
+      "inWork": {
+        "text": "名前は「桓騎」。",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "「桓齮」。日本語の音読みはどちらも「かんき」になる。",
+        "claimIds": ["kd-kanki-f1", "kd-kanki-e"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "huan-yi",
+      "label": "趙を攻めた将軍",
+      "inWork": {
+        "text": "趙国攻略のための戦いで大役を任される。",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "王翦・楊端和とともに鄴を攻め、九城を取った。",
+        "claimIds": ["kd-kanki-f1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "huan-yi",
+      "label": "斬首十万",
+      "inWork": {
+        "text": "目的のためには残忍な行為もいとわない。",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "平陽で趙の将軍・扈輒を殺し、十万を斬首した。",
+        "claimIds": ["kd-kanki-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の桓齮は、始皇10年に将軍となった記事から始まり、それ以前の経歴は分からない。作品はそこに「元野盗の頭領」という過去を置き、「斬首十万」という記録の苛烈さを人物の性格へと広げていると読める。",
+      "claimIds": [
+        "kd-kanki-w",
+        "kd-kanki-f1",
+        "kd-kanki-f2",
+        "kd-kanki-f4",
+        "kd-kanki-e"
+      ]
+    },
+    {
+      "text": "李牧の伝では、桓齮は李牧に敗れて退いている。一方、秦始皇本紀は同じころに桓齮が勝って城を平定したと書く。巻によって勝敗の見え方が違う点も、桓齮という将軍の興味深いところである。",
+      "claimIds": ["kd-kanki-f3", "kd-kanki-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "桓騎",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "桓齮",
+        "claimIds": ["kd-kanki-f1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "王翦と並ぶ秦の将軍",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "王翦とともに鄴を攻めた秦の将軍",
+        "claimIds": ["kd-kanki-f1"]
+      }
+    },
+    {
+      "label": "戦いぶり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "狡猾で残忍な「戦の天才」",
+        "claimIds": ["kd-kanki-w"]
+      },
+      "inMyth": {
+        "text": "趙軍を破り、十万を斬首",
+        "claimIds": ["kd-kanki-f2"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "original",
+      "inWork": {
+        "text": "元は野盗の頭領",
+        "claimIds": ["kd-kanki-w"]
+      }
+    },
+    {
+      "label": "率いる軍",
+      "verdict": "original",
+      "inWork": {
+        "text": "野盗集団を集めた、ならず者の軍",
+        "claimIds": ["kd-kanki-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-kanki-w",
+      "text": "桓騎は秦の将軍で、元は野盗の頭領。いくつもの野盗集団から成る軍を率い、「戦の天才」と言われる。目的のためには狡猾で残忍な行為もいとわない。蒙驁の下で王翦とともに活躍し、趙国攻略の戦いでも大役を任される。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：桓騎"
+    },
+    {
+      "id": "kd-kanki-p",
+      "text": "桓騎は秦南方の野盗団の首領だった。独自の兵法を駆使し、奇策を得意とする。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "桓騎の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-kanki-f1",
+      "text": "桓齮は始皇10年に将軍となり、11年に王翦・楊端和とともに鄴を攻めて九城を取った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇10年・11年条）"
+    },
+    {
+      "id": "kd-kanki-f2",
+      "text": "始皇13年、桓齮は趙の平陽を攻め、趙将の扈輒を殺し、十万を斬首した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇13年条）"
+    },
+    {
+      "id": "kd-kanki-f3",
+      "text": "李牧の伝は、李牧が宜安で秦軍を破り桓齮を敗走させたと記す。秦始皇本紀は、始皇14年に桓齮が宜安を取り、平陽・武城を平定したと記す。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）／『史記』巻6 秦始皇本紀（始皇14年条）"
+    },
+    {
+      "id": "kd-kanki-f4",
+      "text": "秦始皇本紀の桓齮の記事は、将軍となる前の経歴に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇10年〜14年条）"
+    },
+    {
+      "id": "kd-kanki-e",
+      "text": "桓騎は桓齮をモデルにし、記録にない経歴と性格を創作で補った人物と考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "wikipedia-ja-kingdom-characters", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_5.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_5.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-kanki"
+}

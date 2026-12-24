@@ -1,0 +1,52 @@
+{
+  "id": "yang-duanhe",
+  "slug": "yang-duanhe",
+  "name": "楊端和",
+  "reading": "ようたんわ",
+  "originalName": "楊端和",
+  "romanized": "Yang Duanhe",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。始皇9年（紀元前238年）に魏の衍氏を、11年に王翦・桓齮とともに鄴を攻めた。18年には趙の都・邯鄲を囲んでいる。出身や人柄は『史記』に記されていない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "四つの記事だけの将軍"
+    },
+    {
+      "type": "paragraph",
+      "text": "楊端和の名は、秦始皇本紀の短い記事にだけ見えます。始皇9年に魏の衍氏を攻め、11年に[王翦](/figures/wang-jian/)・[桓齮](/figures/huan-yi/)と鄴を攻略し、18年には河内の兵を率いて趙の都・邯鄲を囲みました。",
+      "claimIds": ["fg-yang-duanhe-1"]
+    },
+    {
+      "type": "paragraph",
+      "text": "どこの生まれで、どんな人物だったのかは書かれていません。専用の伝もなく、戦歴だけが残る将軍です。",
+      "claimIds": ["fg-yang-duanhe-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-yang-duanhe-1",
+      "text": "楊端和は始皇9年に衍氏を攻め、11年に王翦・桓齮とともに鄴を攻めて九城を取った。18年には河内の兵を率い、邯鄲城を囲んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    },
+    {
+      "id": "fg-yang-duanhe-2",
+      "text": "秦始皇本紀の楊端和の記事は、出身・家柄・性別・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    }
+  ],
+  "relatedFigureIds": ["wang-jian", "huan-yi", "qiang-lei", "qin-shi-huang"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "kingdom-shin",
+  "slug": "kingdom-shin",
+  "kind": "character",
+  "name": "信",
+  "reading": "しん",
+  "alternativeNames": ["李信"],
+  "workId": "kingdom",
+  "seoTitle": "信（キングダム）の元ネタは？実在した秦の将軍・李信と『史記』を比較",
+  "seoDescription": "『キングダム』の主人公・信の元ネタは、秦の将軍・李信。『史記』が伝える燕の太子丹の追撃や楚での大敗を紹介し、下僕から大将軍を目指す作品の設定と比べます。",
+  "hook": {
+    "text": "下僕の少年から「天下の大将軍」を目指す信。実在した将軍・李信がその元ネタである。ところが『史記』で李信が最もくわしく語られるのは、華々しい勝利ではなく、二十万の兵を率いて喫した大敗の場面だ。",
+    "claimIds": ["kd-shin-w", "kd-shin-p", "kd-shin-f2", "kd-shin-e"]
+  },
+  "description": {
+    "text": "主人公。秦軍「飛信隊」の隊長。元は下僕の身で、「天下の大将軍」になることを目標に戦う。戦いの流れを直感で見極める「本能型の将」で、秦王・嬴政とは王都のクーデターで共闘して以来の仲。",
+    "claimIds": ["kd-shin-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "秦王政に仕えた実在の将軍・李信その人として描かれ、作中でものちに「李信」を名乗る。若く勇ましい将軍という人物像は『史記』の記述と重なる。一方、『史記』は李信の生まれや若いころに触れていない。下僕の出自や飛信隊、嬴政との友情は、その空白を埋める作品の創作と考えられる。",
+    "claimIds": [
+      "kd-shin-w",
+      "kd-shin-p",
+      "kd-shin-f1",
+      "kd-shin-f3",
+      "kd-shin-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "li-xin",
+      "label": "秦の将軍・李信",
+      "inWork": {
+        "text": "はじめは「信」とだけ名乗り、のちに「李信」となる。",
+        "claimIds": ["kd-shin-p"]
+      },
+      "inMyth": {
+        "text": "秦王政に仕えた将軍。姓は李、名は信。",
+        "claimIds": ["kd-shin-f1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "li-xin",
+      "label": "若く勇ましい将軍",
+      "inWork": {
+        "text": "不屈の精神と高い戦闘力をもち、自ら隊の中心に立って戦う。",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "「年少く壮勇」と記され、王からも「賢勇」と評価された。",
+        "claimIds": ["kd-shin-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "li-xin",
+      "label": "秦王政に認められた将",
+      "inWork": {
+        "text": "嬴政と互いに信頼し合い、中華統一のために戦う。",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "楚を攻める際、秦王政は老将の王翦ではなく李信の意見を採った。",
+        "claimIds": ["kd-shin-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の李信は、すでに将軍となった姿で突然登場する。どこで生まれ、どうやって将軍になったのかは書かれていない。作品はこの空白に「下僕の少年」という出発点を置き、王に「賢勇」と認められた若い将軍へと至る道のりを描いていると読める。",
+      "claimIds": ["kd-shin-w", "kd-shin-f1", "kd-shin-f3", "kd-shin-e"]
+    },
+    {
+      "text": "楚での大敗のあとも、李信は王賁とともに燕・斉の平定に加わっている。一度の敗北で終わらなかった点は、何度も立ち上がる主人公の姿とも重なる。",
+      "claimIds": ["kd-shin-f2", "kd-shin-f4", "kd-shin-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "秦軍の将",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "秦の将軍",
+        "claimIds": ["kd-shin-f1"]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "common",
+      "inWork": {
+        "text": "不屈で真っすぐな、本能型の将",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "年が若く、勇ましい",
+        "claimIds": ["kd-shin-f1"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "original",
+      "inWork": {
+        "text": "元は下僕",
+        "claimIds": ["kd-shin-w"]
+      }
+    },
+    {
+      "label": "王との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "少年時代に共闘した盟友",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "武功によって賢勇と認められた臣下",
+        "claimIds": ["kd-shin-f1"]
+      }
+    },
+    {
+      "label": "同世代の将",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王賁・蒙恬とは競い合うライバル",
+        "claimIds": ["kd-shin-w"]
+      },
+      "inMyth": {
+        "text": "蒙恬とは楚で、王賁とは燕・斉でともに戦った",
+        "claimIds": ["kd-shin-f2", "kd-shin-f4"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-shin-w",
+      "text": "信は秦軍所属の飛信隊隊長で、元は下僕。「天下の大将軍」を目標とし、直感的に戦いの流れを見極める「本能型の将」とされる。嬴政とは王都のクーデターで共闘し、互いに信頼し合う仲となった。蒙恬・王賁とはライバル同士である。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：信"
+    },
+    {
+      "id": "kd-shin-p",
+      "text": "信は戦災孤児で下僕の出身。のちに「李信」となる。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「主人公」信→李信の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-shin-f1",
+      "text": "秦の将軍李信は年が若く勇ましく、数千の兵で燕の太子丹を追って破り、秦王政に賢勇と評価された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-shin-f2",
+      "text": "楚を攻めるのに李信は二十万で足りると答え、王は王翦ではなく李信の言を採った。李信は蒙恬とともに出征したが、楚軍に大敗した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-shin-f3",
+      "text": "王翦の伝は李信を将軍として登場させ、その出自や将軍になるまでの経歴には触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-shin-f4",
+      "text": "王翦の子の王賁は、李信とともに燕・斉の地を平定した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-shin-e",
+      "text": "作品は、『史記』に書かれていない李信の若い日を創作で補い、主人公の成長物語にしていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "wikipedia-ja-kingdom-characters", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_1.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_1.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-shin"
+}

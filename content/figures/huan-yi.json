@@ -1,0 +1,70 @@
+{
+  "id": "huan-yi",
+  "slug": "huan-yi",
+  "name": "桓齮",
+  "reading": "かんき",
+  "originalName": "桓齮",
+  "romanized": "Huan Yi",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。始皇10年（紀元前237年）に将軍となり、鄴の攻略に加わった。始皇13年には平陽で趙の将軍・扈輒を討ち、十万を斬首したと『史記』は記す。のちに趙の李牧に敗れて退いた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鄴、そして平陽"
+    },
+    {
+      "type": "paragraph",
+      "text": "桓齮が『史記』に現れるのは始皇10年（紀元前237年）、将軍となった記事からです。翌年には[王翦](/figures/wang-jian/)・[楊端和](/figures/yang-duanhe/)とともに鄴を攻め、始皇13年には平陽で趙の将軍・扈輒を討って十万を斬首しました。",
+      "claimIds": ["fg-huan-yi-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "李牧との戦い"
+    },
+    {
+      "type": "paragraph",
+      "text": "しかし趙が[李牧](/figures/li-mu/)を大将軍に起用すると、宜安の戦いで大敗し、敗走させられます。",
+      "claimIds": ["fg-huan-yi-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ところが秦始皇本紀は、翌14年に桓齮が宜安を取り、平陽・武城を平定したと書き、敗北には触れていません。同じ『史記』の中でも、巻によって見え方が違います。",
+      "claimIds": ["fg-huan-yi-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-huan-yi-1",
+      "text": "桓齮は始皇10年に将軍となった。始皇11年、王翦・桓齮・楊端和が鄴を攻めて九城を取った。始皇13年には趙の平陽を攻め、趙将の扈輒を殺し、十万を斬首した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇10年・11年・13年条）"
+    },
+    {
+      "id": "fg-huan-yi-2",
+      "text": "趙は李牧を大将軍とし、宜安で秦軍を攻めて大いに破り、秦の将軍桓齮を敗走させた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "fg-huan-yi-3",
+      "text": "秦始皇本紀は、始皇14年に桓齮が平陽の趙軍を攻めて宜安を取り、その将軍を殺し、平陽・武城を平定したと記し、李牧への敗北には触れない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇14年条）"
+    }
+  ],
+  "relatedFigureIds": ["li-mu", "wang-jian", "yang-duanhe", "qin-shi-huang"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

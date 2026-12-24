@@ -1,0 +1,69 @@
+{
+  "id": "wang-yi",
+  "slug": "wang-yi",
+  "name": "王齮",
+  "reading": "おうき",
+  "originalName": "王齮",
+  "romanized": "Wang Yi",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["秦の将軍"],
+  "mythologyIds": ["ancient-china"],
+  "description": "戦国時代末期、秦の将軍。秦王政が即位したとき、蒙驁・麃公らとともに将軍だったと『史記』に記される。始皇3年（紀元前244年）に死去した。長平の戦いに加わった王齕と同じ人物とみる読み方がある。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "秦王政の即位を迎えた将軍"
+    },
+    {
+      "type": "paragraph",
+      "text": "秦王政が十三歳で即位したとき、将軍として名が挙がるのが蒙驁・王齮・麃公らです。王齮についての次の記事は、始皇3年（紀元前244年）の「王齮死す」。死因も場所も書かれていません。",
+      "claimIds": ["fg-wang-yi-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "王齕と同じ人物か"
+    },
+    {
+      "type": "paragraph",
+      "text": "『史記』には、王齮とよく似た働きをする「王齕（おうこつ）」という将軍も登場します。邯鄲を囲んだ将軍は、呂不韋列伝では王齮、白起の伝では王齕です。",
+      "claimIds": ["fg-wang-yi-2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ出来事に別々の名が出てくるため、二人を同一人物とみる読み方ができます。その場合、王齮は長平の戦いで趙軍と戦った将軍でもあったことになります。",
+      "claimIds": ["fg-wang-yi-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-wang-yi-1",
+      "text": "秦王政が即位したとき、蒙驁・王齮・麃公らが将軍だった。王齮は始皇3年に死んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（冒頭・始皇3年条）"
+    },
+    {
+      "id": "fg-wang-yi-2",
+      "text": "呂不韋列伝は、秦の昭王50年に王齮が邯鄲を囲んだと記す。一方、白起王翦列伝は、王陵に代わって邯鄲を囲んだ将軍を王齕（王龁）と記す。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝／『史記』巻73 白起王翦列伝（白起の伝）"
+    },
+    {
+      "id": "fg-wang-yi-3",
+      "text": "邯鄲包囲の記事を重ねると、王齮と王齕は同じ人物とも読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "relatedFigureIds": ["qin-shi-huang", "lu-buwei", "wang-jian"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["shiji"]
+}

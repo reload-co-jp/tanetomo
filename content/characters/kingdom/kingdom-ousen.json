@@ -1,0 +1,198 @@
+{
+  "id": "kingdom-ousen",
+  "slug": "kingdom-ousen",
+  "kind": "character",
+  "name": "王翦",
+  "reading": "おうせん",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "王翦（キングダム）の元ネタは？史実の名将と「野心」を疑われないための知恵",
+  "seoDescription": "『キングダム』の王翦は、趙と楚を滅ぼした実在の名将。六十万の兵を預かった王翦が田畑をねだり続けた『史記』の逸話から、「危険な野心を抱く者」という作品の設定を読み解きます。",
+  "hook": {
+    "text": "「危険な野心を抱く者」として警戒される将軍・王翦。実は『史記』の王翦も、王に疑われることを何より恐れていた。大軍を率いて出陣する彼がとった対策は、なんと褒美の田畑を何度もねだることだった。",
+    "claimIds": ["kd-ousen-w", "kd-ousen-f2"]
+  },
+  "description": {
+    "text": "秦の大将軍。王賁の父で、名門・王一族の当主。数々の功績を残しながら、危険な野心を抱く者として警戒もされている。負ける戦は決してしないと豪語する智将。",
+    "claimIds": ["kd-ousen-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "秦の統一を支えた名将・王翦その人として登場する。勝てる形を整えてから戦う慎重さは、『史記』が伝える楚との戦いぶりと重なる。王に疑われかねない立場という要素も共通するが、作品では、王翦自身が野心家と見られている点に独自の味付けがある。",
+    "claimIds": [
+      "kd-ousen-w",
+      "kd-ousen-f1",
+      "kd-ousen-f2",
+      "kd-ousen-f3",
+      "kd-ousen-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "wang-jian",
+      "label": "秦の将軍・王翦",
+      "inWork": {
+        "text": "名前は「王翦」。王賁の父。",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "頻陽の東郷の人。子は王賁。",
+        "claimIds": ["kd-ousen-f1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "wang-jian",
+      "label": "負けない戦い方",
+      "inWork": {
+        "text": "負ける戦は決してしないと豪語する。",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "陣を固めて兵を休ませ、楚軍が退くところを追撃して大勝した。",
+        "claimIds": ["kd-ousen-f3"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "wang-jian",
+      "label": "王の疑いを避ける",
+      "inWork": {
+        "text": "危険な野心を抱く者として警戒されている。",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "六十万の兵を預かると、疑われないよう何度も田畑や屋敷をねだった。",
+        "claimIds": ["kd-ousen-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の王翦は、国中の兵を握った将軍が王からどう見られるかをよく分かっていた。田畑をねだるのは、自分の望みが国ではなく財産にあると示すためだった。作品の「野心を警戒される王翦」は、この逸話の緊張感を人物像に移したものと読める。",
+      "claimIds": ["kd-ousen-w", "kd-ousen-f2", "kd-ousen-e"]
+    },
+    {
+      "text": "李信が二十万で足りると答えた楚攻めで、王翦は六十万が必要だと言って譲らなかった。勇ましい若手と慎重な老将という対比は、作中の信と王翦の戦い方の違いにも通じる。",
+      "claimIds": ["kd-ousen-w", "kd-ousen-f2", "kd-ousen-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "秦の大将軍",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "秦の将軍",
+        "claimIds": ["kd-ousen-f1"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "common",
+      "inWork": {
+        "text": "王賁の父",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "王賁の父",
+        "claimIds": ["kd-ousen-f1"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "common",
+      "inWork": {
+        "text": "負ける戦はしない智将",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "勝機が来るまで陣を固めて待つ",
+        "claimIds": ["kd-ousen-f3"]
+      }
+    },
+    {
+      "label": "野心",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "危険な野心を抱く者と警戒される",
+        "claimIds": ["kd-ousen-w"]
+      },
+      "inMyth": {
+        "text": "疑われないよう、欲深いふりをした",
+        "claimIds": ["kd-ousen-f2"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "目元を隠す仮面をつける",
+        "claimIds": ["kd-ousen-p"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-ousen-w",
+      "text": "王翦は秦国の大将軍で、王賁の父、名門・王一族の現当主。危険な野心を抱く者として警戒されている。築城の戦術をもち、負ける戦は決してしないと豪語する。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：王翦"
+    },
+    {
+      "id": "kd-ousen-p",
+      "text": "王翦は恐ろしい形相を模した鎧に身を包み、目元を隠す仮面をつけている。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "王翦の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "kd-ousen-f1",
+      "text": "王翦は頻陽の東郷の人で、秦の将軍として趙を降し、燕の薊を平定した。子の王賁も将軍である。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-ousen-f2",
+      "text": "王翦は楚を攻めるには六十万の兵が必要だと主張した。李信の敗戦後に六十万を率いて出征する際、王に疑われないよう、良い田や屋敷を何度も求めた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-ousen-f3",
+      "text": "王翦は楚軍に対して陣を固めて戦わず、兵を休ませ、楚軍が退くところを追撃して大いに破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "kd-ousen-e",
+      "text": "作品は、『史記』の慎重で疑いを避けた王翦の逸話を踏まえつつ、底の見えない野心家として描き直していると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "wikipedia-ja-kingdom-characters", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_6.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_6.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-ousen"
+}

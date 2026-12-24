@@ -1,0 +1,167 @@
+{
+  "id": "kingdom-youtanwa",
+  "slug": "kingdom-youtanwa",
+  "kind": "character",
+  "name": "楊端和",
+  "reading": "ようたんわ",
+  "alternativeNames": ["山界の死王"],
+  "workId": "kingdom",
+  "seoTitle": "楊端和（キングダム）の元ネタは？山の王のモデルは史実の秦の将軍",
+  "seoDescription": "『キングダム』の「山界の死王」楊端和の元ネタは、秦の将軍・楊端和。『史記』に残る鄴や邯鄲の戦いの記録を紹介し、山の民の女王という作品の大胆な設定と比べます。",
+  "hook": {
+    "text": "山の民を束ねる美しき女王「山界の死王」楊端和。まったくの創作に見えるが、『史記』には同じ名の将軍がいる。王翦らと鄴を攻め、趙の都を囲んだ、れっきとした秦の将軍だ。",
+    "claimIds": ["kd-youtanwa-w", "kd-youtanwa-f1"]
+  },
+  "description": {
+    "text": "「山界の死王」と呼ばれる山の民の女王。強さとカリスマ性で多くの山の民を統べる。王都のクーデターで嬴政に味方し、のちに秦の将軍の地位を与えられた。",
+    "claimIds": ["kd-youtanwa-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "始皇9年から18年にかけて『史記』に名が見える秦の将軍・楊端和が元ネタ。秦の将軍として戦う点は史実を受け継ぐ。山の民の女王という出自は、『史記』が人物像を何も記していないことを生かした、作品独自の設定と考えられる。",
+    "claimIds": [
+      "kd-youtanwa-w",
+      "kd-youtanwa-f1",
+      "kd-youtanwa-f2",
+      "kd-youtanwa-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "yang-duanhe",
+      "label": "秦の将軍・楊端和",
+      "inWork": {
+        "text": "名前は「楊端和」。",
+        "claimIds": ["kd-youtanwa-w"]
+      },
+      "inMyth": {
+        "text": "秦始皇本紀の三つの年の記事に名が見える。",
+        "claimIds": ["kd-youtanwa-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "yang-duanhe",
+      "label": "秦の将軍",
+      "inWork": {
+        "text": "合従軍との戦いの功績で、秦軍の将軍の地位を与えられる。",
+        "claimIds": ["kd-youtanwa-w"]
+      },
+      "inMyth": {
+        "text": "王翦・桓齮とともに鄴を攻め、のちに邯鄲を囲んだ。",
+        "claimIds": ["kd-youtanwa-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の楊端和には伝がなく、生まれも人柄も分からない。作者は、記録にないことは「そうだったかもしれない」と自由に描くと語っており、山の王という大胆な設定も、記録と食い違わない範囲で作られたものと読める。",
+      "claimIds": ["kd-youtanwa-i", "kd-youtanwa-f2", "kd-youtanwa-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "楊端和",
+        "claimIds": ["kd-youtanwa-w"]
+      },
+      "inMyth": {
+        "text": "楊端和",
+        "claimIds": ["kd-youtanwa-f1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "山の民の王で、秦の将軍",
+        "claimIds": ["kd-youtanwa-w"]
+      },
+      "inMyth": {
+        "text": "秦の将軍",
+        "claimIds": ["kd-youtanwa-f1"]
+      }
+    },
+    {
+      "label": "性別",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "女性",
+        "claimIds": ["kd-youtanwa-w"]
+      },
+      "inMyth": {
+        "text": "記されていない",
+        "claimIds": ["kd-youtanwa-f2"]
+      }
+    },
+    {
+      "label": "異名",
+      "verdict": "original",
+      "inWork": {
+        "text": "山界の死王",
+        "claimIds": ["kd-youtanwa-w"]
+      }
+    },
+    {
+      "label": "嬴政との関係",
+      "verdict": "original",
+      "inWork": {
+        "text": "クーデターで援軍に応じ、和平を結ぶ",
+        "claimIds": ["kd-youtanwa-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-youtanwa-w",
+      "text": "楊端和は「山界の死王」と呼ばれる山民族の女王。秦王都のクーデターで嬴政に味方して和平の約束を交わし、合従軍戦の功績により秦軍の将軍の地位を与えられた。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：楊端和"
+    },
+    {
+      "id": "kd-youtanwa-i",
+      "text": "作者の原泰久は、記載があるものはねじ曲げず、史実に記載がないものは「そうだったかもしれない」と自由に描くと語った。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kingdom-interview"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「史実をねじ曲げたことはない」の節"
+    },
+    {
+      "id": "kd-youtanwa-f1",
+      "text": "楊端和は始皇9年に衍氏を、11年に王翦・桓齮とともに鄴を攻め、18年に邯鄲城を囲んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    },
+    {
+      "id": "kd-youtanwa-f2",
+      "text": "秦始皇本紀の楊端和の記事は、出身・性別・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    },
+    {
+      "id": "kd-youtanwa-e",
+      "text": "作品は、戦歴だけが残る将軍に、山の民の女王という独自の人物像を与えたと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "natalie-kingdom-interview", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_9.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_9.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-youtanwa"
+}

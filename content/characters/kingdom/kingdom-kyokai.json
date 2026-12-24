@@ -1,0 +1,189 @@
+{
+  "id": "kingdom-kyokai",
+  "slug": "kingdom-kyokai",
+  "kind": "character",
+  "name": "羌瘣",
+  "reading": "きょうかい",
+  "alternativeNames": [],
+  "workId": "kingdom",
+  "seoTitle": "羌瘣（キングダム）の元ネタは？『史記』に残る秦の将軍と女性設定の理由",
+  "seoDescription": "『キングダム』の羌瘣は、趙を滅ぼした戦いで『史記』に名が残る秦の将軍が元ネタ。史実の記述と、女性の剣士として描いた理由を語る作者のインタビューを紹介します。",
+  "hook": {
+    "text": "飛信隊の副長で、無双の強さを誇る女性剣士・羌瘣。実は『史記』にも、同じ名前の秦の将軍がいる。男性だったのでは？と思うところだが、作者の答えは「『史記』に男とは書いてないよね」だった。",
+    "claimIds": ["kd-kyokai-w", "kd-kyokai-i", "kd-kyokai-f1", "kd-kyokai-f2"]
+  },
+  "description": {
+    "text": "秦軍「飛信隊」の副長のひとり。伝説の暗殺集団「蚩尤」の末裔で、特殊な呼吸法を操る「巫舞」によって、すさまじい戦闘力を発揮する。信の人柄に惹かれて行動をともにする。",
+    "claimIds": ["kd-kyokai-w"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "王翦とともに趙を平定した実在の将軍・羌瘣の名と立場を受け継ぐ。『史記』が性別も人柄も記していないことを踏まえ、作者は羌瘣を女性として描いたと語っている。暗殺集団の末裔という出自や巫舞は、作品独自の設定と考えられる。",
+    "claimIds": [
+      "kd-kyokai-w",
+      "kd-kyokai-i",
+      "kd-kyokai-f1",
+      "kd-kyokai-f2",
+      "kd-kyokai-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "qiang-lei",
+      "label": "秦の将軍・羌瘣",
+      "inWork": {
+        "text": "名前は「羌瘣」。",
+        "claimIds": ["kd-kyokai-w"]
+      },
+      "inMyth": {
+        "text": "秦始皇本紀の始皇18年・19年の記事に名が見える。",
+        "claimIds": ["kd-kyokai-f1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "qiang-lei",
+      "label": "秦の将",
+      "inWork": {
+        "text": "飛信隊の副長で、一部隊を与えられた「将」でもある。大将軍を目指している。",
+        "claimIds": ["kd-kyokai-w"]
+      },
+      "inMyth": {
+        "text": "王翦とともに趙の地を平定し、趙王を捕らえた。",
+        "claimIds": ["kd-kyokai-f1"]
+      }
+    },
+    {
+      "aspect": "organization",
+      "figureId": "chiyou",
+      "label": "蚩尤",
+      "inWork": {
+        "text": "千年の歴史をもつ伝説の暗殺集団の名が「蚩尤」。",
+        "claimIds": ["kd-kyokai-w"]
+      },
+      "inMyth": {
+        "text": "蚩尤は、古代の帝王・黄帝に従わず、涿鹿の野で戦って敗れた。",
+        "claimIds": ["kd-kyokai-f3"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "作者の原泰久は、記録にあることはねじ曲げず、記録にないことは「そうだったかもしれない」と自由に描くと語っている。羌瘣は、この方針が最もよく表れた人物の一人といえる。",
+      "claimIds": ["kd-kyokai-i", "kd-kyokai-e"]
+    },
+    {
+      "text": "「蚩尤」は、黄帝と戦った神話上の存在と同じ名前である。作品は、戦いと結びついた古い名を、人知れず受け継がれてきた暗殺集団の名に使ったと考えられる。",
+      "claimIds": ["kd-kyokai-w", "kd-kyokai-f3", "kd-kyokai-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "秦軍の将",
+        "claimIds": ["kd-kyokai-w"]
+      },
+      "inMyth": {
+        "text": "秦の将軍",
+        "claimIds": ["kd-kyokai-f1"]
+      }
+    },
+    {
+      "label": "性別",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "女性",
+        "claimIds": ["kd-kyokai-i"]
+      },
+      "inMyth": {
+        "text": "記されていない",
+        "claimIds": ["kd-kyokai-f2"]
+      }
+    },
+    {
+      "label": "所属",
+      "verdict": "original",
+      "inWork": {
+        "text": "飛信隊の副長",
+        "claimIds": ["kd-kyokai-w"]
+      }
+    },
+    {
+      "label": "出自",
+      "verdict": "original",
+      "inWork": {
+        "text": "暗殺集団「蚩尤」の末裔",
+        "claimIds": ["kd-kyokai-w"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "original",
+      "inWork": {
+        "text": "巫舞で「神」をおとす剣士",
+        "claimIds": ["kd-kyokai-w"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kd-kyokai-w",
+      "text": "羌瘣は飛信隊の副長のひとりで、「将」として一部隊も与えられ、大将軍を目指している。千年の歴史をもつ伝説の暗殺集団「蚩尤」の末裔で、特殊な呼吸法を操る「巫舞」によって身に「神」をおとし、すさまじい戦闘力を得る。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：羌瘣"
+    },
+    {
+      "id": "kd-kyokai-i",
+      "text": "作者の原泰久は、記載があるものはねじ曲げず、記載がないものは「そうだったかもしれない」と自由に描くと述べ、羌瘣が女性なのも「『史記』に男とは書いてないよね」というスタンスだと語った。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kingdom-interview"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「史実をねじ曲げたことはない」の節"
+    },
+    {
+      "id": "kd-kyokai-f1",
+      "text": "始皇18年、羌瘣は趙を討ち、19年に王翦とともに趙の地を平定して趙王を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    },
+    {
+      "id": "kd-kyokai-f2",
+      "text": "秦始皇本紀の羌瘣の記事は、性別・出身・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    },
+    {
+      "id": "kd-kyokai-f3",
+      "text": "蚩尤は黄帝の命に従わず、涿鹿の野で黄帝と戦い、捕らえられて殺された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻1 五帝本紀"
+    },
+    {
+      "id": "kd-kyokai-e",
+      "text": "作品は、『史記』に名前と戦歴しか残らない将軍に、独自の出自と能力を与えていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["kingdom-official", "natalie-kingdom-interview", "shiji"],
+  "articleIds": [],
+  "officialImage": {
+    "pageUrl": "https://kingdom-anime.com/character/1_2.php",
+    "imageUrl": "https://kingdom-anime.com/images/character/c_main1_2.png",
+    "label": "TVアニメ「キングダム」公式サイト キャラクター",
+    "copyright": "©原泰久／集英社・キングダム製作委員会"
+  },
+  "imageId": "official-character-kingdom-kyokai"
+}
