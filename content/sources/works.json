@@ -1361,5 +1361,25 @@
     "url": "https://magazine.jp.square-enix.com/gangan/introduction/hagaren/",
     "urlLabel": "月刊少年ガンガン",
     "notes": "出版社の作品紹介ページ。あらすじを確認した。"
+  },
+  {
+    "id": "work-chi",
+    "title": "チ。―地球の運動について―",
+    "author": "魚豊",
+    "type": "work",
+    "publishedPeriod": "2020〜2022年（漫画）、2024〜2025年（テレビアニメ）",
+    "publisher": "小学館",
+    "notes": "作品内の設定について述べる際の出典。設定の記述はアニメ公式サイト、ABEMA TIMES、Wikipedia 日本語版の記述で確認している。"
+  },
+  {
+    "id": "chi-official",
+    "title": "TVアニメ「チ。 ―地球の運動について―」公式サイト",
+    "author": "チ。 ー地球の運動についてー製作委員会",
+    "type": "web",
+    "reliability": "official",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://anime-chi.jp/",
+    "urlLabel": "TVアニメ「チ。 ―地球の運動について―」公式サイト",
+    "notes": "INTRODUCTION・CHARACTER と、STORY の第23〜25話のあらすじを確認した。"
   }
 ]

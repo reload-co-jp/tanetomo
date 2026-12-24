@@ -43,5 +43,27 @@
     "summary": "ルソーは自伝『告白』の中で、盗んだワインに添えるパンを買いに行こうとして、身なりがよすぎてパン屋に入りづらかったときのことを書いている。そのとき彼は、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の言葉を思い出したという。のちにこの言葉はマリー・アントワネットのものとして広まったが、彼女が言ったという証拠はない。",
     "sourceIds": ["rousseau-confessions"],
     "sourceLocation": "『告白』第6巻"
+  },
+  {
+    "id": "brudzewski-commentary",
+    "title": "『惑星の新理論』への注釈",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["albert-brudzewski"],
+    "summary": "クラクフ大学で天文学を講じていたブルゼフスキは、ポイルバッハの『惑星の新理論』に注釈を付けた。1482年に書かれたこの注釈書は、1495年にミラノで刊行された。その4年前、クラクフ大学にはコペルニクスが入学していた。",
+    "sourceIds": [
+      "wikipedia-en-brudzewski",
+      "bea-brudzewski",
+      "sep-copernicus"
+    ],
+    "sourceLocation": "wikipedia-en-brudzewski: 「Life」／bea-brudzewski: 参考文献欄／sep-copernicus: 第1節"
+  },
+  {
+    "id": "de-revolutionibus-publication",
+    "title": "『天球の回転について』の刊行",
+    "mythologyIds": ["early-modern-europe"],
+    "figureIds": ["nicolaus-copernicus"],
+    "summary": "若い数学者レティクスは、コペルニクスの原稿をニュルンベルクの印刷業者ペトレイウスのもとへ運んだ。途中で仕事を引き継いだオジアンダーは、太陽中心説は計算のための仮説だとする無署名の序文を加えた。レティクスはこれに抗議し、手元の本の序文を線で消したという。",
+    "sourceIds": ["sep-copernicus"],
+    "sourceLocation": "第2.5節（刊行とオジアンダーの序文）"
   }
 ]
