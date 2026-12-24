@@ -65,6 +65,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "mjolnir",
+      "relation": "wields",
+      "claimIds": ["ror-thor-work-weapon"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典でも鉄の手袋は「槌を扱うときに欠かせないもの」とされている。作品は、手袋が槌を握るための道具であるという原典の設定を、強すぎる握力から槌を守るためという形に読みかえている。",

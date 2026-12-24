@@ -51,6 +51,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "gae-bolg",
+      "relation": "wields",
+      "claimIds": ["fgo-sca-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典のスカアハは、英雄に武芸を教えた女戦士として語られる。作品はそこに「死ねない女王」という設定を加え、ゲイ・ボルグの使い手として前面に押し出している。",

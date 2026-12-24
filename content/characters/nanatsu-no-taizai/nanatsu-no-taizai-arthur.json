@@ -47,6 +47,18 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "sword-in-the-stone",
+      "relation": "motif",
+      "claimIds": ["nnt-ar-work"]
+    },
+    {
+      "weaponId": "excalibur",
+      "relation": "name",
+      "claimIds": ["nnt-ar-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "伝説では、石から抜いた剣と、湖の乙女から授かったエクスカリバーは別の剣として語られる。本作では、岩に刺さった剣そのものがエクスカリバーとされている。",

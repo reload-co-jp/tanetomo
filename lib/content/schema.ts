@@ -88,6 +88,13 @@ export const blockSchema = z.discriminatedUnion("type", [
     rows: z.array(z.array(z.string())).min(1),
     ...claimRefs,
   }),
+  z.object({
+    /**
+     * 武器と、その武器に紐づくキャラクターの表。content/weapons と
+     * キャラクターの weapons から自動で作る（根拠は各キャラクターのページに示す）
+     */
+    type: z.literal("weaponCharacters"),
+  }),
 ])
 export type Block = z.infer<typeof blockSchema>
 
@@ -403,6 +410,19 @@ export const comparisonVerdicts = {
 } as const
 export type ComparisonVerdict = keyof typeof comparisonVerdicts
 
+/**
+ * キャラクターと神話の武器の関係
+ * - wields: その武器を（原典と同じ名で）使う
+ * - motif: 持ち物や技が、その武器をモチーフにしている
+ * - name: キャラクターや持ち物の名前がその武器に由来する
+ */
+export const weaponRelations = {
+  wields: "使う武器",
+  motif: "モチーフ",
+  name: "名前の由来",
+} as const
+export type WeaponRelation = keyof typeof weaponRelations
+
 /** 本文と根拠（claimIds）の組 */
 const evidenceText = z.object({
   text: z.string().min(1),
@@ -479,6 +499,18 @@ export const characterSchema = z.object({
       })
     )
     .min(1, "モチーフ（元ネタ）を1つ以上指定してください"),
+  /** 紐づく神話の武器（content/weapons の id）。作品側の根拠を claimIds で示す */
+  weapons: z
+    .array(
+      z.object({
+        weaponId: id,
+        relation: z.enum(
+          Object.keys(weaponRelations) as [WeaponRelation, ...WeaponRelation[]]
+        ),
+        claimIds: ids,
+      })
+    )
+    .default([]),
   /** 作品と原典の違い・共通点（EDITORIAL が中心） */
   comparison: z.array(evidenceText).default([]),
   /**
@@ -517,6 +549,23 @@ export const characterSchema = z.object({
   body: z.array(blockSchema).default([]),
 })
 export type Character = z.infer<typeof characterSchema>
+
+// ---------------------------------------------------------------------------
+// 武器（神話・物語に登場する武器）
+//   キャラクターの weapons から参照し、解説記事・人物・キャラクターの各ページをつなぐ。
+// ---------------------------------------------------------------------------
+
+export const weaponSchema = z.object({
+  id,
+  name: z.string().min(1),
+  alternativeNames: z.array(z.string()).default([]),
+  /** 原典でゆかりの人物（持ち主・作り手など） */
+  figureIds: ids,
+  /** 武器を解説する記事と、記事内の見出しのアンカー */
+  articleId: id,
+  anchor: id,
+})
+export type Weapon = z.infer<typeof weaponSchema>
 
 // ---------------------------------------------------------------------------
 // テーマ

@@ -93,6 +93,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "fangtian-huaji",
+      "relation": "wields",
+      "claimIds": ["ror-lb-work-weapon"]
+    }
+  ],
   "comparison": [
     {
       "text": "演義の呂布は、最期に縄をゆるめてくれと頼み、曹操の配下になることで生き延びようとする。作品はこれを、最強ゆえに退屈した呂布が自ら敗北を受け入れたという、孤高の武人の物語に読みかえている。",

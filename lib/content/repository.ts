@@ -11,10 +11,13 @@ import type {
   Source,
   Story,
   Topic,
+  Weapon,
+  WeaponRelation,
   Work,
 } from "./schema"
 import { ContentData, validateContent } from "./validate"
 import { hasWorkList } from "./workList"
+import { paths } from "../site"
 
 /**
  * ビルド時にコンテンツを読み込み、ページから使うアクセサを提供する。
@@ -532,3 +535,33 @@ export const getMythologiesWithWorkList = (): Mythology[] =>
   (withWorkList ??= getMythologies().filter((m) =>
     hasWorkList(m, content().figures, content().characters)
   ))
+
+// --- 武器 -------------------------------------------------------------------
+
+export const getWeapons = (): Weapon[] => content().weapons
+export const getWeapon = (id: string) => byId(content().weapons, id)
+
+/** 原典でその人物にゆかりのある武器 */
+export const getWeaponsForFigure = (figure: Figure): Weapon[] =>
+  getWeapons().filter((w) => w.figureIds.includes(figure.id))
+
+export type WeaponUser = { character: Character; relation: WeaponRelation }
+
+/** 武器に紐づくキャラクター（使い手 → モチーフ → 名前の由来の順） */
+export const getCharactersForWeapon = (weapon: Weapon): WeaponUser[] => {
+  const order: WeaponRelation[] = ["wields", "motif", "name"]
+  return getCharacters()
+    .flatMap((character) =>
+      character.weapons
+        .filter((w) => w.weaponId === weapon.id)
+        .map(({ relation }) => ({ character, relation }))
+    )
+    .sort((a, b) => order.indexOf(a.relation) - order.indexOf(b.relation))
+}
+
+/** 武器の表の行に付けるアンカー */
+export const weaponRowId = (weapon: Weapon) => `weapon-${weapon.id}`
+
+/** 武器を解説する記事の見出しへのリンク先 */
+export const weaponHref = (weapon: Weapon) =>
+  `${paths.article(byId(getArticles(), weapon.articleId)!.slug)}#${weapon.anchor}`

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "kusanagi",
+    "name": "草薙剣",
+    "alternativeNames": ["天叢雲剣", "草那芸之大刀", "草薙の剣"],
+    "figureIds": ["susanoo", "amaterasu", "yamato-takeru"],
+    "articleId": "legendary-weapons",
+    "anchor": "kusanagi"
+  },
+  {
+    "id": "totsuka-no-tsurugi",
+    "name": "十拳剣",
+    "alternativeNames": ["十束剣", "十掬剣"],
+    "figureIds": ["izanagi", "susanoo"],
+    "articleId": "legendary-weapons",
+    "anchor": "totsuka"
+  },
+  {
+    "id": "ame-no-nuboko",
+    "name": "天沼矛",
+    "alternativeNames": ["天之瓊矛"],
+    "figureIds": ["izanagi", "izanami"],
+    "articleId": "legendary-weapons",
+    "anchor": "nuboko"
+  },
+  {
+    "id": "gungnir",
+    "name": "グングニル",
+    "alternativeNames": [],
+    "figureIds": ["odin"],
+    "articleId": "legendary-weapons",
+    "anchor": "gungnir-mjolnir"
+  },
+  {
+    "id": "mjolnir",
+    "name": "ミョルニル",
+    "alternativeNames": ["ムジョルニア"],
+    "figureIds": ["thor"],
+    "articleId": "legendary-weapons",
+    "anchor": "gungnir-mjolnir"
+  },
+  {
+    "id": "laevateinn",
+    "name": "レーヴァテイン",
+    "alternativeNames": ["レーヴァティン"],
+    "figureIds": ["loki"],
+    "articleId": "legendary-weapons",
+    "anchor": "laevateinn"
+  },
+  {
+    "id": "keraunos",
+    "name": "雷霆（ケラウノス）",
+    "alternativeNames": ["ケラウノス"],
+    "figureIds": ["zeus"],
+    "articleId": "legendary-weapons",
+    "anchor": "three-brothers"
+  },
+  {
+    "id": "trident",
+    "name": "三叉の矛（トライデント）",
+    "alternativeNames": ["トライデント"],
+    "figureIds": ["poseidon"],
+    "articleId": "legendary-weapons",
+    "anchor": "three-brothers"
+  },
+  {
+    "id": "helm-of-hades",
+    "name": "ハデスの兜",
+    "alternativeNames": ["隠れ兜", "ハデスの帽子"],
+    "figureIds": ["hades", "perseus"],
+    "articleId": "legendary-weapons",
+    "anchor": "three-brothers"
+  },
+  {
+    "id": "aegis",
+    "name": "アイギス",
+    "alternativeNames": ["イージス"],
+    "figureIds": ["athena"],
+    "articleId": "legendary-weapons",
+    "anchor": "aegis"
+  },
+  {
+    "id": "adamantine-sickle",
+    "name": "金剛の鎌",
+    "alternativeNames": ["ハルペー"],
+    "figureIds": ["perseus"],
+    "articleId": "legendary-weapons",
+    "anchor": "aegis"
+  },
+  {
+    "id": "heracles-club",
+    "name": "ヘラクレスの棍棒",
+    "alternativeNames": [],
+    "figureIds": ["heracles"],
+    "articleId": "legendary-weapons",
+    "anchor": "greek-bows"
+  },
+  {
+    "id": "silver-bow-of-apollo",
+    "name": "アポロンの銀の弓",
+    "alternativeNames": ["銀の弓"],
+    "figureIds": ["apollo"],
+    "articleId": "legendary-weapons",
+    "anchor": "greek-bows"
+  },
+  {
+    "id": "wand-of-hermes",
+    "name": "ヘルメスの杖",
+    "alternativeNames": ["カドゥケウス", "ケーリュケイオン"],
+    "figureIds": ["hermes"],
+    "articleId": "legendary-weapons",
+    "anchor": "greek-bows"
+  },
+  {
+    "id": "gae-bolg",
+    "name": "ゲイ・ボルグ",
+    "alternativeNames": ["ゲイ・ボルク"],
+    "figureIds": ["cu-chulainn"],
+    "articleId": "legendary-weapons",
+    "anchor": "celtic"
+  },
+  {
+    "id": "spear-of-lugh",
+    "name": "ルーの槍",
+    "alternativeNames": [],
+    "figureIds": ["lugh"],
+    "articleId": "legendary-weapons",
+    "anchor": "celtic"
+  },
+  {
+    "id": "sword-of-nuada",
+    "name": "ヌアザの剣",
+    "alternativeNames": [],
+    "figureIds": ["nuada"],
+    "articleId": "legendary-weapons",
+    "anchor": "celtic"
+  },
+  {
+    "id": "excalibur",
+    "name": "エクスカリバー",
+    "alternativeNames": [],
+    "figureIds": ["arthur"],
+    "articleId": "legendary-weapons",
+    "anchor": "celtic"
+  },
+  {
+    "id": "sword-in-the-stone",
+    "name": "石に刺さった剣（選定の剣）",
+    "alternativeNames": ["選定の剣"],
+    "figureIds": ["arthur"],
+    "articleId": "legendary-weapons",
+    "anchor": "celtic"
+  },
+  {
+    "id": "vajra",
+    "name": "ヴァジュラ",
+    "alternativeNames": ["金剛杵"],
+    "figureIds": ["indra"],
+    "articleId": "legendary-weapons",
+    "anchor": "indian"
+  },
+  {
+    "id": "gandiva",
+    "name": "ガーンディーヴァ",
+    "alternativeNames": ["ガーンデーヴァ"],
+    "figureIds": ["arjuna"],
+    "articleId": "legendary-weapons",
+    "anchor": "indian"
+  },
+  {
+    "id": "spear-of-indra",
+    "name": "インドラの槍",
+    "alternativeNames": ["ヴァサヴィ・シャクティ"],
+    "figureIds": ["indra", "karna"],
+    "articleId": "legendary-weapons",
+    "anchor": "indian"
+  },
+  {
+    "id": "brahmastra",
+    "name": "ブラフマーストラ",
+    "alternativeNames": [],
+    "figureIds": ["karna"],
+    "articleId": "legendary-weapons",
+    "anchor": "indian"
+  },
+  {
+    "id": "krishna-discus",
+    "name": "クリシュナの円盤",
+    "alternativeNames": ["チャクラ"],
+    "figureIds": ["krishna"],
+    "articleId": "legendary-weapons",
+    "anchor": "indian"
+  },
+  {
+    "id": "ruyi-jingu-bang",
+    "name": "如意金箍棒",
+    "alternativeNames": ["如意棒"],
+    "figureIds": ["sun-wukong"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  },
+  {
+    "id": "qiankun-ring",
+    "name": "乾坤圏",
+    "alternativeNames": [],
+    "figureIds": ["nezha"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  },
+  {
+    "id": "fire-tipped-spear",
+    "name": "火尖鎗",
+    "alternativeNames": ["火尖槍"],
+    "figureIds": ["nezha"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  },
+  {
+    "id": "green-dragon-blade",
+    "name": "青龍偃月刀",
+    "alternativeNames": ["冷艶鋸"],
+    "figureIds": ["guan-yu"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  },
+  {
+    "id": "serpent-spear",
+    "name": "張飛の矛（蛇矛）",
+    "alternativeNames": ["蛇矛", "丈八蛇矛"],
+    "figureIds": ["zhang-fei"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  },
+  {
+    "id": "fangtian-huaji",
+    "name": "方天画戟",
+    "alternativeNames": ["方天戟"],
+    "figureIds": ["lu-bu"],
+    "articleId": "legendary-weapons",
+    "anchor": "others-region"
+  }
+]

@@ -12,6 +12,7 @@ import {
   sourceSchema,
   storySchema,
   topicSchema,
+  weaponSchema,
   workSchema,
 } from "./schema"
 import type { ContentData, ValidationIssue } from "./validate"
@@ -27,6 +28,7 @@ export const collections = {
   works: workSchema,
   characters: characterSchema,
   topics: topicSchema,
+  weapons: weaponSchema,
   categories: categorySchema,
   sources: sourceSchema,
   images: imageSchema,
@@ -136,6 +138,7 @@ export const readContent = (
     works: read("works"),
     characters: read("characters"),
     topics: read("topics"),
+    weapons: read("weapons"),
     categories: read("categories"),
     sources: read("sources"),
     images: read("images"),

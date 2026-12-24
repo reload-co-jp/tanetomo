@@ -33,6 +33,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "laevateinn",
+      "relation": "name",
+      "claimIds": ["kami-loki-work"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典のロキはいたずらの域を超えてバルドルの死を招くが、作品ではバルドルを大切にする親友として描かれる。",

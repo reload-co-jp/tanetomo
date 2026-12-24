@@ -37,6 +37,8 @@ export const linksInBlocks = (
         return block.items.flatMap((item) => linksInText(item, at))
       case "image":
         return linksInText(block.caption ?? "", at)
+      case "weaponCharacters":
+        return []
       case "table":
         return [
           block.caption ?? "",

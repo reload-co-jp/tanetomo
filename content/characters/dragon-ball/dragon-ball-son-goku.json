@@ -79,6 +79,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "ruyi-jingu-bang",
+      "relation": "wields",
+      "claimIds": ["db-goku-work-staff"]
+    }
+  ],
   "comparison": [
     {
       "text": "『西遊記』の觔斗雲は術として身につけるもので、乗る者の心の清らかさは問われない。作品の「清らかな心の持ち主しか乗れない」という性質は、天界で大暴れした原典の悟空とは対照的な、作品独自の設定である。",

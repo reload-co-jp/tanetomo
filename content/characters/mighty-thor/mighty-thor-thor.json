@@ -93,6 +93,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "mjolnir",
+      "relation": "wields",
+      "claimIds": ["mt-th-work-hammer", "mt-th-work-ragnarok"]
+    }
+  ],
   "comparison": [
     {
       "text": "原典のトールの母は大地（ヨルズ）だが、MCU のソーはオーディンとフリッガの実子とされる。フリッガは原典ではオーディンの妻だが、トールの母ではない。",

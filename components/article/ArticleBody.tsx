@@ -17,6 +17,7 @@ import {
   layout,
 } from "@/lib/styles/theme"
 import { ClaimMarks } from "./ClaimMarks"
+import { WeaponTable } from "@/components/article/WeaponTable"
 import { Inline } from "./Inline"
 
 const styles = css`
@@ -287,6 +288,8 @@ export const ArticleBody = ({
         if (!image) return null
         return <ImageFigure key={i} image={image} caption={block.caption} />
       }
+      case "weaponCharacters":
+        return <WeaponTable key={i} />
       case "table":
         return (
           <figure key={i} className="t-table">

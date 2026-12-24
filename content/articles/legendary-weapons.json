@@ -92,14 +92,7 @@
     "enuma-elish",
     "xiyouji",
     "fengshen-yanyi",
-    "sanguo-yanyi",
-    "work-record-of-ragnarok",
-    "record-of-ragnarok-official",
-    "work-fate-stay-night",
-    "work-fate-apocrypha",
-    "work-naruto",
-    "work-dragon-ball",
-    "work-hoshin-engi"
+    "sanguo-yanyi"
   ],
   "relatedArticleIds": [
     "serpent-slayers",
@@ -671,73 +664,11 @@
     },
     {
       "type": "paragraph",
-      "text": "神話の武器は、名前や能力を変えながら多くの作品に登場します。原典との違いは、各キャラクターのページで詳しく比べています。",
+      "text": "神話の武器は、名前や能力を変えながら多くの作品に登場します。武器ごとに、原典でゆかりの人物と、その武器を使うキャラクターや名前の由来になったキャラクターをまとめました。作品での設定の根拠と原典との違いは、各キャラクターのページで紹介しています。",
       "claimIds": []
     },
     {
-      "type": "table",
-      "caption": "神話の武器が登場する作品の例",
-      "head": ["武器", "作品", "使い手", "作品での姿"],
-      "rows": [
-        [
-          "ミョルニル",
-          "『終末のワルキューレ』",
-          "[トール](/characters/record-of-ragnarok-thor/)",
-          "身の丈を上回る巨大な戦槌"
-        ],
-        [
-          "ゲイ・ボルグ",
-          "『Fate/stay night』",
-          "[ランサー](/characters/fate-stay-night-lancer/)",
-          "心臓に命中した結果を先に作る、因果を逆転させる槍"
-        ],
-        [
-          "エクスカリバー",
-          "『Fate/stay night』",
-          "[セイバー](/characters/fate-stay-night-saber/)",
-          "魔力を光に変え、斬撃として放つ"
-        ],
-        [
-          "インドラの槍",
-          "『Fate/Apocrypha』",
-          "[赤のランサー](/characters/fate-apocrypha-red-lancer/)",
-          "対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」"
-        ],
-        [
-          "草薙剣",
-          "『NARUTO -ナルト-』",
-          "[うちはサスケ](/characters/naruto-uchiha-sasuke/)",
-          "「草薙の剣」の名をもつ直刀"
-        ],
-        [
-          "十拳剣",
-          "『NARUTO -ナルト-』",
-          "[うちはイタチ](/characters/naruto-uchiha-itachi/)",
-          "須佐能乎が備え、長門を封印した剣"
-        ],
-        [
-          "如意金箍棒",
-          "『ドラゴンボール』",
-          "[孫悟空](/characters/dragon-ball-son-goku/)",
-          "自在に伸び縮みする如意棒"
-        ],
-        [
-          "乾坤圏・火尖鎗",
-          "『封神演義（藤崎竜）』",
-          "[哪吒](/characters/hoshin-engi-nataku/)",
-          "武器として使う宝貝"
-        ]
-      ],
-      "claimIds": [
-        "lw-w-ror-thor-work-weapon",
-        "lw-w-fsn-lancer-work-gaebolg",
-        "lw-w-fsn-sa-work-excalibur",
-        "lw-w-fapo-karna-work-shakti",
-        "lw-w-n-sasuke-work-kusanagi",
-        "lw-w-n-itachi-work-totsuka",
-        "lw-w-db-goku-work-staff",
-        "lw-w-hs-nz-work-weapons"
-      ]
+      "type": "weaponCharacters"
     },
     {
       "type": "paragraph",
@@ -1134,71 +1065,6 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
-    },
-    {
-      "id": "lw-w-ror-thor-work-weapon",
-      "text": "トールの神器は巨大な戦槌ミョルニル。鉄の手袋ヤールングレイプルは、覚醒前のミョルニルをトールが握り壊さないためのものとされる。",
-      "classification": "creative",
-      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
-      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第1期キャラクター（/1st/character/）「トール」",
-      "verificationStatus": "partially_verified",
-      "note": "トールが自身の体を上回る超巨大神器「ミョルニル」を扱うことは公式サイトで確認。鉄の手袋ヤールングレイプルの設定は作品の設定は Wikipedia 日本語版「終末のワルキューレ」の記述で確認。"
-    },
-    {
-      "id": "lw-w-fsn-lancer-work-gaebolg",
-      "text": "宝具「刺し穿つ死棘の槍（ゲイ・ボルク）」は、呪いの槍で因果を逆転し、「敵の心臓に命中している」という結果を作ったのちに攻撃を放つ。",
-      "classification": "creative",
-      "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
-    },
-    {
-      "id": "lw-w-fsn-sa-work-excalibur",
-      "text": "宝具「約束された勝利の剣（エクスカリバー）」は、使い手の魔力を光に変換し斬撃として放つ。セイバーがこれを使ったことで真名が明らかになる。",
-      "classification": "creative",
-      "sourceIds": ["work-fate-stay-night"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「Fate/stay night」の記述で確認。 作品本編・公式資料での照合は未了。"
-    },
-    {
-      "id": "lw-w-fapo-karna-work-shakti",
-      "text": "赤のランサーは対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
-      "classification": "creative",
-      "sourceIds": ["work-fate-apocrypha"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
-    },
-    {
-      "id": "lw-w-n-sasuke-work-kusanagi",
-      "text": "第二部からサスケは大蛇丸と同じ「草薙の剣」を有する。サスケの剣は鞘や拵えが異なり、刀身は直刀である。",
-      "classification": "creative",
-      "sourceIds": ["work-naruto"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。「NARUTO -ナルト-」も参照。"
-    },
-    {
-      "id": "lw-w-n-itachi-work-totsuka",
-      "text": "イタチは草薙の剣の一種で実体をもたない霊剣を所有し、サスケに取りついていた大蛇丸を封印した。また須佐能乎の十拳剣で長門を封印した。",
-      "classification": "creative",
-      "sourceIds": ["work-naruto"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。「暁 (NARUTO)」も参照。"
-    },
-    {
-      "id": "lw-w-db-goku-work-staff",
-      "text": "如意棒は育ての親の孫悟飯から譲り受けたもので、自由自在に伸縮させたり防御に使ったりできる。主に少年期に使用。",
-      "classification": "creative",
-      "sourceIds": ["work-dragon-ball"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「孫悟空 (ドラゴンボール)」の記述で確認。"
-    },
-    {
-      "id": "lw-w-hs-nz-work-weapons",
-      "text": "哪吒の宝貝は霊珠、乾坤圏、風火輪、混天綾、金磚、火尖鎗など。",
-      "classification": "creative",
-      "sourceIds": ["work-hoshin-engi"],
-      "verificationStatus": "partially_verified",
-      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
     }
   ]
 }

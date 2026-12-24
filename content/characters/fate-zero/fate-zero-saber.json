@@ -57,6 +57,13 @@
       }
     }
   ],
+  "weapons": [
+    {
+      "weaponId": "excalibur",
+      "relation": "wields",
+      "claimIds": ["fate-zero-saber-work-2"]
+    }
+  ],
   "comparison": [
     {
       "text": "剣よりも鞘に価値があるという原典の一節を、作品は鞘を召喚の触媒にすることで物語の仕掛けに変えている。勝利の象徴である剣と、失われた守りの鞘の対比が、王の悲劇を際立たせている。",

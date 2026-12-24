@@ -52,6 +52,7 @@ const data = (overrides: Partial<ContentData> = {}): ContentData => ({
   works: [],
   characters: [],
   topics: [],
+  weapons: [],
   categories: [
     {
       id: "monsters",
@@ -234,6 +235,50 @@ describe("validateContent: characters", () => {
         m.includes("原典の説明")
       )
     ).toBe(true)
+  })
+
+  describe("weapons", () => {
+    const weapon = {
+      id: "harpe",
+      name: "ハルペー",
+      alternativeNames: [],
+      figureIds: [],
+      articleId: "medusa-origin",
+      anchor: "harpe",
+    }
+    const article = baseArticle({
+      body: [
+        { type: "heading", level: 2, text: "鎌", anchor: "harpe" },
+        { type: "paragraph", text: "本文", claimIds: ["claim-1"] },
+      ],
+    })
+    const weaponErrors = (link: object, w = weapon) =>
+      errors(
+        data({
+          articles: [article],
+          works: [work],
+          weapons: [w],
+          characters: [character({ weapons: [link] })],
+        })
+      )
+    const link = {
+      weaponId: "harpe",
+      relation: "wields",
+      claimIds: ["c-work"],
+    }
+
+    it("武器・見出し・根拠がそろっていれば通る", () => {
+      expect(weaponErrors(link)).toEqual([])
+    })
+
+    it("存在しない武器と、根拠のない紐づけを検出する", () => {
+      expect(weaponErrors({ ...link, weaponId: "nothing" })).toHaveLength(1)
+      expect(weaponErrors({ ...link, claimIds: [] })).toHaveLength(1)
+    })
+
+    it("記事にない見出しへの参照を検出する", () => {
+      expect(weaponErrors(link, { ...weapon, anchor: "gone" })).toHaveLength(1)
+    })
   })
 
   describe("comparisonPoints", () => {
