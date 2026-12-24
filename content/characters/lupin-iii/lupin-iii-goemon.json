@@ -1,0 +1,188 @@
+{
+  "id": "lupin-iii-goemon",
+  "slug": "lupin-iii-goemon",
+  "name": "石川五ェ門",
+  "reading": "いしかわごえもん",
+  "alternativeNames": ["十三代目石川五ェ門", "五右ェ門"],
+  "workId": "lupin-iii",
+  "seoTitle": "石川五ェ門（ルパン三世）の元ネタは？大泥棒・石川五右衛門の子孫",
+  "seoDescription": "『ルパン三世』の石川五ェ門の元ネタは、安土桃山時代の盗賊・石川五右衛門。史料に残る三条河原の処刑や歌舞伎の人気と、十三代目の剣士という設定を比べて解説します。",
+  "hook": {
+    "text": "斬鉄剣の侍、石川五ェ門。その先祖は武士ではなく、京都の河原で釜に入れられ処刑された、天下の大泥棒である。",
+    "claimIds": [
+      "lupin-iii-goemon-work",
+      "lupin-iii-goemon-sword",
+      "lupin-iii-goemon-exec"
+    ]
+  },
+  "description": {
+    "text": "ルパン三世の仲間で、居合の達人。大泥棒・石川五右衛門の十三代目とされ、何でも斬る名刀「斬鉄剣」を手に、武士のような生き方を貫く。初めはルパンの命を狙う敵として現れた。",
+    "claimIds": [
+      "lupin-iii-goemon-work",
+      "lupin-iii-goemon-sword",
+      "lupin-iii-goemon-enemy"
+    ]
+  },
+  "nameOrigin": {
+    "text": "安土桃山時代の盗賊・石川五右衛門の名を、子孫として受け継いでいる。",
+    "claimIds": ["lupin-iii-goemon-work", "lupin-iii-goemon-exec"]
+  },
+  "relation": {
+    "type": "reincarnation",
+    "text": "安土桃山時代に実在した盗賊・石川五右衛門の十三代目の子孫という設定。名前と「泥棒の家系」は受け継ぐが、人物像は剣の道を究めようとする侍に近い。先祖が大泥棒として名を残したことが、怪盗の孫ルパン三世と並び立つ理由にもなっている。",
+    "claimIds": [
+      "lupin-iii-goemon-work",
+      "lupin-iii-goemon-sword",
+      "lupin-iii-goemon-proud",
+      "lupin-iii-goemon-exec",
+      "lupin-iii-goemon-kabuki",
+      "lupin-iii-goemon-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "ishikawa-goemon",
+      "label": "大泥棒・石川五右衛門",
+      "inWork": {
+        "text": "十三代目・石川五ェ門を名乗る。",
+        "claimIds": ["lupin-iii-goemon-work"]
+      },
+      "inMyth": {
+        "text": "安土桃山時代に京都で処刑された盗賊。",
+        "claimIds": ["lupin-iii-goemon-exec"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "ishikawa-goemon",
+      "label": "名高い盗賊",
+      "inWork": {
+        "text": "怪盗ルパン三世の一味に加わる。",
+        "claimIds": ["lupin-iii-goemon-work"]
+      },
+      "inMyth": {
+        "text": "歌舞伎などで、天下の大盗賊として人気を集めた。",
+        "claimIds": ["lupin-iii-goemon-kabuki"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "祖父が怪盗のルパン、先祖が大泥棒の五ェ門、先祖が名岡っ引きの銭形警部。『ルパン三世』は、フランスと日本の物語や歴史の有名人の「子孫」たちが競い合う作品でもある。",
+      "claimIds": ["lupin-iii-goemon-work", "lupin-iii-goemon-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "石川五右衛門との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "十三代目の子孫",
+        "claimIds": ["lupin-iii-goemon-work"]
+      },
+      "inMyth": {
+        "text": "初代の盗賊本人",
+        "claimIds": ["lupin-iii-goemon-exec"]
+      }
+    },
+    {
+      "label": "生業",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "泥棒の一味の剣士",
+        "claimIds": ["lupin-iii-goemon-work", "lupin-iii-goemon-sword"]
+      },
+      "inMyth": {
+        "text": "盗賊",
+        "claimIds": ["lupin-iii-goemon-exec"]
+      }
+    },
+    {
+      "label": "斬鉄剣",
+      "verdict": "original",
+      "inWork": {
+        "text": "居合で斬る愛刀",
+        "claimIds": ["lupin-iii-goemon-sword"]
+      }
+    },
+    {
+      "label": "最期の伝承",
+      "verdict": "different",
+      "inWork": {
+        "text": "先祖を誇りに生きる",
+        "claimIds": ["lupin-iii-goemon-proud"]
+      },
+      "inMyth": {
+        "text": "三条河原で釜に煎られた",
+        "claimIds": ["lupin-iii-goemon-exec"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "lupin-iii-goemon-work",
+      "text": "安土桃山時代の盗賊・石川五右衛門から数えて十三代目の子孫。居合の達人で、ルパン三世の仲間。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-goemon-lupin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-sword",
+      "text": "白鞘の日本刀「斬鉄剣」を愛用し、居合で戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-goemon-lupin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-enemy",
+      "text": "初めはルパンの命を狙う敵として登場し、のちに仲間になる。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-goemon-lupin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-proud",
+      "text": "初代の石川五右衛門を、尊敬すべき先祖として大切に思っている。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-goemon-lupin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-exec",
+      "text": "『言経卿記』文禄3年8月24日条に、盗人の一人が釜で煎られたとある。宣教師の注は、1594年に油で煮られた者の名を石川五右衛門と伝える。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-ishikawa-goemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "史料についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-kabuki",
+      "text": "江戸時代には歌舞伎『楼門五三桐』などで、大盗賊として人気を集めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-ishikawa-goemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "後世の創作についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-goemon-cmp",
+      "text": "先祖は盗賊、子孫は求道的な剣士という組み合わせで、泥棒の一味に侍を置く意外さを生んでいると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-lupin-iii",
+    "wikipedia-ja-goemon-lupin",
+    "wikipedia-ja-ishikawa-goemon"
+  ],
+  "articleIds": []
+}

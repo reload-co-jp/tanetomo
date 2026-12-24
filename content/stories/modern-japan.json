@@ -1,0 +1,20 @@
+[
+  {
+    "id": "death-of-hijikata",
+    "title": "土方歳三の最期",
+    "mythologyIds": ["modern-japan"],
+    "figureIds": ["hijikata-toshizo"],
+    "summary": "明治2年（1869年）5月11日、新政府軍が箱館への総攻撃を始め、弁天台場の味方が孤立した。土方歳三はわずかな兵を率いて救援に向かい、その戦いのなかで命を落とした。",
+    "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+    "sourceLocation": "箱館戦争についての節"
+  },
+  {
+    "id": "abashiri-prison-break",
+    "title": "味噌汁の脱獄",
+    "mythologyIds": ["modern-japan"],
+    "figureIds": ["shiratori-yoshie"],
+    "summary": "網走の独房で重い手錠と足錠をかけられた白鳥由栄は、視察口の鉄格子に毎日味噌汁を垂らし、付け根を腐らせた。鉄格子を外し、天井のガラス窓を破って脱獄に成功したという。",
+    "sourceIds": ["gendai-shiratori-golden-kamuy"],
+    "sourceLocation": "網走監獄の第4舎24房についての記述"
+  }
+]

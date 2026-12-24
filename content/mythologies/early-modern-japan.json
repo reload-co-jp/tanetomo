@@ -20,14 +20,16 @@
     "oda-nobunaga",
     "miyamoto-musashi",
     "sasaki-kojiro",
-    "amakusa-shiro"
+    "amakusa-shiro",
+    "ishikawa-goemon"
   ],
   "storyIds": [
     "battle-of-okehazama",
     "honnoji-incident",
     "musashi-sixty-duels",
     "duel-at-ganryujima",
-    "shimabara-rebellion"
+    "shimabara-rebellion",
+    "execution-of-goemon"
   ],
   "sourceIds": [
     "shincho-koki",
@@ -35,7 +37,8 @@
     "kokura-hibun",
     "nitenki",
     "shiro-hattosho",
-    "hosokawa-tadatoshi-letter-1638"
+    "hosokawa-tadatoshi-letter-1638",
+    "wikipedia-ja-ishikawa-goemon"
   ],
   "kind": "history",
   "order": 33

@@ -1,0 +1,57 @@
+{
+  "id": "adam",
+  "slug": "adam",
+  "name": "アダム",
+  "reading": "あだむ",
+  "originalName": "אָדָם",
+  "romanized": "Adam",
+  "alternativeNames": [],
+  "type": "human",
+  "roles": ["最初の人間"],
+  "mythologyIds": ["biblical-tradition"],
+  "description": "『創世記』で神が土から造り、命の息を吹き入れた最初の人間。エデンの園に住み、あばら骨から造られた女とともに、禁じられた木の実を食べて園を追われた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "土から造られた人"
+    },
+    {
+      "type": "paragraph",
+      "text": "『創世記』によれば、神は土の塵で人を形づくり、その鼻に命の息を吹き入れて生きるものとしました。さらに深く眠らせ、あばら骨の一本から女を造ります。",
+      "claimIds": ["fg-adam-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "楽園からの追放"
+    },
+    {
+      "type": "paragraph",
+      "text": "園の中央の、善悪を知る木の実は食べることを禁じられていました。しかし蛇に誘われた女が食べ、アダムも食べます。神は、人が命の木からも取って永遠に生きることのないよう、二人を園から追い出しました。",
+      "claimIds": ["fg-adam-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-adam-1",
+      "text": "神は土の塵で人を造り、鼻に命の息を吹き入れた。眠らせてあばら骨の一本を取り、女を造った。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "2:7、2:21–22"
+    },
+    {
+      "id": "fg-adam-2",
+      "text": "人と女は善悪を知る木の実を食べた。神は、人が命の木からも取って食べ、永遠に生きることのないよう、エデンの園から追い出した。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "2:17、3:1–24"
+    }
+  ],
+  "relatedFigureIds": ["lilith"],
+  "relatedStoryIds": ["creation-of-adam"],
+  "articleIds": [],
+  "sourceIds": ["genesis"]
+}

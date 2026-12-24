@@ -1,0 +1,37 @@
+{
+  "id": "zenigata-heiji",
+  "slug": "zenigata-heiji",
+  "name": "銭形平次",
+  "reading": "ぜにがたへいじ",
+  "alternativeNames": [],
+  "type": "fictional",
+  "roles": ["岡っ引き"],
+  "mythologyIds": ["zenigata-heiji"],
+  "description": "野村胡堂の小説『銭形平次捕物控』の主人公。江戸の岡っ引きで、難しい捕物では腹巻から銭を取り出して相手の顔に投げつけ、ひるんだところを捕らえる。悪党たちから鬼神のように恐れられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "投げ銭の名人"
+    },
+    {
+      "type": "paragraph",
+      "text": "第1話「金色の処女」で、平次は「最初の手柄」を立てます。薄くて小さく、少し重い銭は、不意に投げられると避けにくい武器になりました。この技が「銭形平次」という綽名の由来の一つです。",
+      "claimIds": ["fg-zenigata-heiji-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-zenigata-heiji-1",
+      "text": "平次は難しい捕物になると、腹巻から鍋銭を取り出して曲者の顔に投げつけ、ひるむところを捕らえた。これが「銭形平次」という綽名の由来の一つで、悪党仲間から鬼神のように恐れられた。",
+      "classification": "fact",
+      "sourceIds": ["nomura-zenigata-heiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「金色の処女」"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["heiji-throws-coins"],
+  "articleIds": [],
+  "sourceIds": ["nomura-zenigata-heiji"]
+}

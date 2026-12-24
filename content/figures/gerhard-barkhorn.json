@@ -1,0 +1,40 @@
+{
+  "id": "gerhard-barkhorn",
+  "slug": "gerhard-barkhorn",
+  "name": "ゲルハルト・バルクホルン",
+  "reading": "げるはると・ばるくほるん",
+  "originalName": "Gerhard Barkhorn",
+  "romanized": "Gerhard Barkhorn",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["戦闘機パイロット"],
+  "mythologyIds": ["world-war-ii-aviators"],
+  "description": "第二次世界大戦のドイツ空軍の戦闘機パイロット（1919〜1983年）。認定された撃墜数は301で、エーリヒ・ハルトマンに次ぐ。二人は第52戦闘航空団で同じ時期に戦った。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "300機を超えた二人"
+    },
+    {
+      "type": "paragraph",
+      "text": "バルクホルンはケーニヒスベルクに生まれ、第52戦闘航空団で東部戦線を戦いました。認定撃墜数が300を超えたパイロットは、ハルトマンと彼の二人だけです。最初の戦果を挙げるまでには長くかかり、イギリスとの戦いでは一機も撃墜していません。",
+      "claimIds": ["fg-gerhard-barkhorn-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-gerhard-barkhorn-1",
+      "text": "ゲルハルト・バルクホルンは1919年にケーニヒスベルクで生まれ、第52戦闘航空団などで戦った。認定撃墜数301はハルトマンに次ぐ史上2位で、300を超えたのはこの二人だけである。イギリスとの戦いでは戦果がなく、最初の撃墜は1941年7月だった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-gerhard-barkhorn"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": ["erich-hartmann"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-gerhard-barkhorn"]
+}

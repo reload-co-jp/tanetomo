@@ -1,0 +1,183 @@
+{
+  "id": "golden-kamuy-golden-kamuy",
+  "slug": "golden-kamuy-golden-kamuy",
+  "kind": "setting",
+  "name": "ゴールデンカムイ",
+  "reading": "ごーるでんかむい",
+  "workId": "golden-kamuy",
+  "spoiler": "物語終盤の、鶴見中尉とアシㇼパの対話",
+  "seoTitle": "「ゴールデンカムイ」の意味と元ネタは？アイヌのカムイとの違い",
+  "seoDescription": "題名「ゴールデンカムイ」は英語とアイヌ語を合わせた造語。恵みをもたらすアイヌのカムイの考え方と、鶴見中尉が語る黄金のカムイの違いを解説します。",
+  "hook": {
+    "text": "「ゴールデンカムイ」という名のカムイは、アイヌの伝承にいるのだろうか。作中の答えは「いない」。それは、恵みをもたらすカムイの考え方を裏返した、恐ろしい造語だった。",
+    "claimIds": [
+      "golden-kamuy-golden-kamuy-title",
+      "golden-kamuy-golden-kamuy-work",
+      "golden-kamuy-golden-kamuy-none",
+      "golden-kamuy-golden-kamuy-kamuy"
+    ]
+  },
+  "description": {
+    "text": "鶴見中尉が口にする造語。黄金に宿るカムイがいるなら、人々を殺し合わせる、恐ろしくも美しいカムイだという。作品の題名にもなっている。",
+    "claimIds": [
+      "golden-kamuy-golden-kamuy-title",
+      "golden-kamuy-golden-kamuy-work"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "自然や道具に宿り、人間の世界を訪れるというアイヌの「カムイ」の考え方をもとにした、作品独自の言葉。伝承のカムイは恵みをもたらし、人間は敬意をもって返礼する。作品はこの関係を裏返し、黄金のカムイを、争いと死をもたらす存在として語らせている。",
+    "claimIds": [
+      "golden-kamuy-golden-kamuy-title",
+      "golden-kamuy-golden-kamuy-work",
+      "golden-kamuy-golden-kamuy-none",
+      "golden-kamuy-golden-kamuy-kamuy",
+      "golden-kamuy-golden-kamuy-send",
+      "golden-kamuy-golden-kamuy-cmp"
+    ]
+  },
+  "originNoun": "アイヌの伝承",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "kimun-kamuy",
+      "label": "カムイ",
+      "inWork": {
+        "text": "英語とアイヌ語を合わせた造語。",
+        "claimIds": ["golden-kamuy-golden-kamuy-title"]
+      },
+      "inMyth": {
+        "text": "「カムイ」は、動物や自然などの姿で人間界を訪れる存在。",
+        "claimIds": ["golden-kamuy-golden-kamuy-kamuy"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "kimun-kamuy",
+      "label": "恵みと返礼",
+      "inWork": {
+        "text": "黄金のカムイは、人々に殺し合いをもたらすという。",
+        "claimIds": ["golden-kamuy-golden-kamuy-work"]
+      },
+      "inMyth": {
+        "text": "ヒグマなどのカムイは肉や毛皮をもたらし、敬意をもって送り返される。",
+        "claimIds": [
+          "golden-kamuy-golden-kamuy-kamuy",
+          "golden-kamuy-golden-kamuy-bear",
+          "golden-kamuy-golden-kamuy-send"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アイヌの伝承そのものに「黄金のカムイ」がいるわけではなく、作中でもそのカムイを示す言葉はないと説明される。伝承と鶴見の造語を分けて読むと、この題名の不穏さがよくわかる。",
+      "claimIds": [
+        "golden-kamuy-golden-kamuy-work",
+        "golden-kamuy-golden-kamuy-none",
+        "golden-kamuy-golden-kamuy-kamuy",
+        "golden-kamuy-golden-kamuy-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "もたらすもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "災いと殺し合い",
+        "claimIds": ["golden-kamuy-golden-kamuy-work"]
+      },
+      "inMyth": {
+        "text": "肉や毛皮などの恵み",
+        "claimIds": ["golden-kamuy-golden-kamuy-kamuy"]
+      }
+    },
+    {
+      "label": "人間との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "人々が奪い合う",
+        "claimIds": ["golden-kamuy-golden-kamuy-work"]
+      },
+      "inMyth": {
+        "text": "敬意をもってもてなし、送り返す",
+        "claimIds": ["golden-kamuy-golden-kamuy-send"]
+      }
+    },
+    {
+      "label": "黄金のカムイ",
+      "verdict": "original",
+      "inWork": {
+        "text": "鶴見中尉の造語",
+        "claimIds": [
+          "golden-kamuy-golden-kamuy-work",
+          "golden-kamuy-golden-kamuy-none"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "golden-kamuy-golden-kamuy-title",
+      "text": "「ゴールデンカムイ」は、英語の Golden とアイヌ語の kamuy を合わせた造語である。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-work",
+      "text": "作中では鶴見中尉の造語で、黄金に宿るカムイがいるなら、アイヌに災いをもたらす凶暴で美しいカムイだと語る。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-none",
+      "text": "作中の説明では、黄金は暮らしの役に立たないため、そのカムイを示すアイヌの言葉はないとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-golden-kamuy", "wikipedia-ja-golden-kamuy"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-kamuy",
+      "text": "アイヌの人々は、カムイが動物・植物・道具などの姿で人間界を訪れ、肉や毛皮などの贈り物をもたらすと考えている。",
+      "classification": "fact",
+      "sourceIds": ["mlit-kamuy-ainu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解説文の第1段落"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-bear",
+      "text": "山のカムイ（キムンカムイ）であるヒグマは、とくに重要なカムイの一つである。",
+      "classification": "fact",
+      "sourceIds": ["mlit-kamuy-ainu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解説文の第2段落"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-send",
+      "text": "イオマンテではカムイを敬意をもって送り返し、新たな贈り物を携えて戻ることを期待する。",
+      "classification": "fact",
+      "sourceIds": ["mlit-kamuy-ainu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解説文の第3段落"
+    },
+    {
+      "id": "golden-kamuy-golden-kamuy-cmp",
+      "text": "恵みと返礼で結ばれるカムイの考え方を反転させ、奪い合いと災いを生む存在にした造語と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-golden-kamuy",
+    "wikipedia-ja-golden-kamuy",
+    "mlit-kamuy-ainu"
+  ],
+  "articleIds": []
+}

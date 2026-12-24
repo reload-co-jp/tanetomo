@@ -1,0 +1,29 @@
+[
+  {
+    "id": "leif-finds-vinland",
+    "title": "レイフ、未知の土地に着く",
+    "mythologyIds": ["viking-age"],
+    "figureIds": ["leif-erikson"],
+    "summary": "グリーンランドへ向かうレイフの船は長く海を流され、思いもよらない土地にたどり着いた。野生の小麦が茂り、ぶどうの木が育つ豊かな土地だった。レイフはその証しの品を集め、帰りに難破した人々を救った。",
+    "sourceIds": ["eiriks-saga-rauda"],
+    "sourceLocation": "第5章"
+  },
+  {
+    "id": "karlsefni-in-vinland",
+    "title": "カルルセヴニのヴィンランド入植",
+    "mythologyIds": ["viking-age"],
+    "figureIds": ["thorfinn-karlsefni"],
+    "summary": "カルルセヴニは仲間とヴィンランドへ渡り、先住の人々と赤い布と毛皮を交換した。だが牡牛が人々を驚かせたのをきっかけに戦いが起こる。土地はよくても争いが絶えないと悟った一行は、三度目の冬を越して引き揚げた。",
+    "sourceIds": ["eiriks-saga-rauda"],
+    "sourceLocation": "第8〜14章"
+  },
+  {
+    "id": "cnut-wins-england",
+    "title": "クヌート、イングランド王となる",
+    "mythologyIds": ["viking-age"],
+    "figureIds": ["cnut-the-great", "thorkell-the-tall"],
+    "summary": "父スヴェンの死後、艦隊に王として選ばれたクヌートは、エドマンド王と激しく戦い、国を分け合う約束を結んだ。その年のうちにエドマンドが没し、翌年クヌートは全土を治めて四つに分け、イースト・アングリアをトルケルに任せた。",
+    "sourceIds": ["anglo-saxon-chronicle"],
+    "sourceLocation": "1014〜1017年の条"
+  }
+]

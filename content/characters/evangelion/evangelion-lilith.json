@@ -1,0 +1,173 @@
+{
+  "id": "evangelion-lilith",
+  "slug": "evangelion-lilith",
+  "name": "リリス（第2使徒）",
+  "reading": "りりす",
+  "workId": "evangelion",
+  "spoiler": "ネルフ本部地下の巨人の正体と、人類の起源",
+  "seoTitle": "リリス（エヴァンゲリオン）の元ネタは？アダムの最初の妻の伝承",
+  "seoDescription": "『新世紀エヴァンゲリオン』の第2使徒リリスの元ネタは、アダムの最初の妻とも語られるユダヤの伝承の悪霊。人類を「リリン」と呼ぶ設定とのつながりを解説します。",
+  "hook": {
+    "text": "ネルフの地下深く、十字架に磔にされた白い巨人。その名は、伝承でアダムのもとを去った「最初の妻」リリスである。",
+    "claimIds": ["evangelion-lilith-work", "evangelion-lilith-wife"]
+  },
+  "description": {
+    "text": "ネルフ本部の地下深くで十字架に磔にされた、白い巨人の第2使徒。表向きはアダムとされているが、その正体は人類を生み出したもう一人の始祖である。",
+    "claimIds": ["evangelion-lilith-work", "evangelion-lilith-source"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "アダムの最初の妻と語られるリリスの名を、アダムと対になる始祖に用いている。伝承のリリスはアダムと同じ土から造られ、対等を求めた。作品でもアダムと並ぶ生命の源である。人類を「リリン」と呼ぶのも、ユダヤの伝承で悪霊の一種を指す名と重なる。ただし人類の母という役割は、作品独自のものである。",
+    "claimIds": [
+      "evangelion-lilith-source",
+      "evangelion-lilith-lilin",
+      "evangelion-lilith-wife",
+      "evangelion-lilith-demon",
+      "evangelion-lilith-cmp"
+    ]
+  },
+  "originNoun": "ユダヤの伝承",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "lilith",
+      "label": "アダムの最初の妻リリス",
+      "inWork": {
+        "text": "アダムと並ぶ第2使徒リリス。",
+        "claimIds": ["evangelion-lilith-work", "evangelion-lilith-source"]
+      },
+      "inMyth": {
+        "text": "アダムと同じ土から造られた最初の妻と語られる。",
+        "claimIds": ["evangelion-lilith-wife"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "lilith",
+      "label": "リリンの母",
+      "inWork": {
+        "text": "「リリン」と呼ばれる人類を生み出した。",
+        "claimIds": ["evangelion-lilith-source", "evangelion-lilith-lilin"]
+      },
+      "inMyth": {
+        "text": "リリスは夜の悪霊で、悪霊の種類に「リリン」がある。",
+        "claimIds": ["evangelion-lilith-demon"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝承では楽園を去り、悪霊とされたリリス。作品はその彼女を人類の始祖に据えた。人類が「リリン」であるという設定は、人間こそが追われた者の子孫だという皮肉な読み方もできる。",
+      "claimIds": [
+        "evangelion-lilith-source",
+        "evangelion-lilith-lilin",
+        "evangelion-lilith-wife",
+        "evangelion-lilith-demon",
+        "evangelion-lilith-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "アダムとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "対になる、もう一人の始祖",
+        "claimIds": ["evangelion-lilith-source"]
+      },
+      "inMyth": {
+        "text": "同じ土から造られた最初の妻",
+        "claimIds": ["evangelion-lilith-wife"]
+      }
+    },
+    {
+      "label": "生み出したもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "人類",
+        "claimIds": ["evangelion-lilith-source"]
+      },
+      "inMyth": {
+        "text": "悪霊の一種とされる",
+        "claimIds": ["evangelion-lilith-demon"]
+      }
+    },
+    {
+      "label": "「リリン」の意味",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "人類を指す呼び名",
+        "claimIds": ["evangelion-lilith-lilin"]
+      },
+      "inMyth": {
+        "text": "悪霊の種類の一つ",
+        "claimIds": ["evangelion-lilith-demon"]
+      }
+    },
+    {
+      "label": "磔の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "地下で十字架に磔にされる",
+        "claimIds": ["evangelion-lilith-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "evangelion-lilith-work",
+      "text": "第2使徒。ネルフ本部の最深部で十字架に磔にされ、七つの目が描かれた面をつけた白い巨人。表向きはアダムと偽られている。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lilith-source",
+      "text": "使徒を除く地球の生物の始祖で、人類を生み出した。「知恵の源」とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lilith-lilin",
+      "text": "人類は「リリン」とも呼ばれ、第18使徒とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lilith-wife",
+      "text": "『ベン・シラのアルファベット』では、リリスはアダムと同じ土から造られた最初の妻で、対等を求めて争い、去った。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-lilith"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『ベン・シラのアルファベット』についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lilith-demon",
+      "text": "聖書以後のユダヤの文献では、リリスは夜の悪霊である。悪霊の種類として「リリン」も挙げられる。",
+      "classification": "fact",
+      "sourceIds": ["jewish-encyclopedia-lilith"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「LILITH」の項：聖書以後の文献についての記述"
+    },
+    {
+      "id": "evangelion-lilith-cmp",
+      "text": "アダムと並び立つ者という伝承の性格が、アダムとは別の生命の源という設定に生かされていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-evangelion",
+    "wikipedia-ja-evangelion-angels",
+    "wikipedia-ja-lilith",
+    "jewish-encyclopedia-lilith"
+  ],
+  "articleIds": []
+}

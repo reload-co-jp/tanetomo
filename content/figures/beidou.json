@@ -1,0 +1,57 @@
+{
+  "id": "beidou",
+  "slug": "beidou",
+  "name": "北斗",
+  "reading": "ほくと",
+  "originalName": "北斗",
+  "romanized": "Běidǒu",
+  "alternativeNames": ["北斗星君", "北斗七星"],
+  "type": "personification",
+  "roles": ["死を司る星", "寿命の管理者"],
+  "mythologyIds": ["chinese"],
+  "description": "北斗七星を神格化した存在。『捜神記』では、囲碁を打つ人の姿で現れ、人の寿命を記した文書をもつ。「南斗は生を記し、北斗は死をつかさどる」と語られ、北斗星君とも呼ばれる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "寿命の帳簿をもつ神"
+    },
+    {
+      "type": "paragraph",
+      "text": "占いの名人・管輅は、若くして死ぬ相のある青年に、桑の木の下で囲碁を打つ二人に酒と干し肉を勧めるよう教えます。北側に座っていたのが北斗で、「文書はもう決まっている」と延命を渋りました。",
+      "claimIds": ["fg-beidou-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "死をつかさどる星"
+    },
+    {
+      "type": "paragraph",
+      "text": "南側の南斗のとりなしで青年の寿命は延びます。管輅は、南斗が生を、北斗が死を受け持ち、願いごとはすべて北斗に向けてするものだと語りました。",
+      "claimIds": ["fg-beidou-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-beidou-1",
+      "text": "管輅の教えに従った顔超は、桑の木の下で囲碁を打つ二人に酒と干し肉を勧めた。北側の人は、文書はすでに定まっていると言った。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    },
+    {
+      "id": "fg-beidou-2",
+      "text": "管輅は、北側の人は北斗、南側の人は南斗で、南斗は生を注し北斗は死をつかさどる、祈願は皆北斗に向かってすると語った。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    }
+  ],
+  "relatedFigureIds": ["nandou"],
+  "relatedStoryIds": ["guan-lu-and-the-two-stars"],
+  "articleIds": [],
+  "sourceIds": ["soushenji"]
+}

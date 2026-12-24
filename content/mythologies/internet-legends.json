@@ -1,0 +1,20 @@
+{
+  "id": "internet-legends",
+  "slug": "internet-legends",
+  "name": "インターネットの都市伝説",
+  "reading": "いんたーねっとのとしでんせつ",
+  "region": "アメリカなど",
+  "period": "1990年代末以降",
+  "description": "2036年から来たと名乗り、掲示板に書き込みを残して消えた自称タイムトラベラー、ジョン・タイター。ネット上の会話から生まれ、世界中で語られるようになった現代の伝説。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "掲示板やメールで広がる話は、誰が語り始めたのかがわかりにくく、語られるうちに形を変えていきます。タネトモでは、実際に書き込まれた内容と、のちに加わった解釈や作品の設定を分けて紹介します。"
+    }
+  ],
+  "figureIds": ["john-titor"],
+  "storyIds": ["john-titor-appears"],
+  "sourceIds": ["wikipedia-ja-john-titor", "wikipedia-en-john-titor"],
+  "kind": "legend",
+  "order": 58
+}

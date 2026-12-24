@@ -1,0 +1,68 @@
+{
+  "id": "erich-hartmann",
+  "slug": "erich-hartmann",
+  "name": "エーリヒ・ハルトマン",
+  "reading": "えーりひ・はるとまん",
+  "originalName": "Erich Hartmann",
+  "romanized": "Erich Hartmann",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["戦闘機パイロット"],
+  "mythologyIds": ["world-war-ii-aviators"],
+  "description": "第二次世界大戦のドイツ空軍の戦闘機パイロット（1922〜1993年）。認定された撃墜数は352で、空戦の歴史で最も多い。若々しい顔立ちから「ブービ（坊や）」と呼ばれた。戦後はソ連で約10年間抑留された。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「坊や」と「黒い悪魔」"
+    },
+    {
+      "type": "paragraph",
+      "text": "ハルトマンは第52戦闘航空団に所属し、おもに東部戦線で戦いました。幼く見える顔立ちから仲間に「ブービ（坊や）」と呼ばれる一方、機体の塗装と腕前から「黒い悪魔」の異名もとりました。",
+      "claimIds": ["fg-erich-hartmann-1", "fg-erich-hartmann-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "戦後の抑留"
+    },
+    {
+      "type": "paragraph",
+      "text": "敗戦後はソ連に引き渡され、およそ10年を収容所で過ごしました。",
+      "claimIds": ["fg-erich-hartmann-3"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-erich-hartmann-1",
+      "text": "エーリヒ・ハルトマンは1922年生まれで、第52戦闘航空団に所属し、352機の撃墜を認定された。これは空戦史上最多である。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-erich-hartmann-2",
+      "text": "若い外見から「ブービ（坊や）」、腕前と機体の塗装から「黒い悪魔」と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "東部戦線での戦歴の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-erich-hartmann-3",
+      "text": "降伏後に赤軍へ引き渡され、約10年間ソ連の収容所で過ごした。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": ["gerhard-barkhorn"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-erich-hartmann"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "longinus",
+  "slug": "longinus",
+  "name": "ロンギヌス",
+  "reading": "ろんぎぬす",
+  "originalName": "Λογγίνος",
+  "romanized": "Longinus",
+  "alternativeNames": [],
+  "type": "human",
+  "roles": ["ローマの兵士", "聖人"],
+  "mythologyIds": ["biblical-tradition"],
+  "description": "十字架上のイエスの脇腹を槍で突いた兵士に、後世の伝承が与えた名。『ヨハネによる福音書』に名前はなく、外典の『ニコデモ福音書』に初めて現れる。のちに回心して聖人になったと語られ、その槍は「聖槍」と呼ばれた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名もない兵士"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ヨハネによる福音書』では、イエスがすでに死んでいるのを見た兵士たちが足を折るのをやめ、そのうちの一人が槍で脇腹を突きます。すると血と水が流れ出ました。兵士の名は書かれていません。",
+      "claimIds": ["fg-longinus-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "回心の伝説"
+    },
+    {
+      "type": "paragraph",
+      "text": "「ロンギヌス」の名は外典に由来し、ギリシャ語で槍を意味する言葉から生まれたとも考えられています。中世には、イエスの血が触れて目が癒え、信仰に目覚めたという伝説が広まりました。",
+      "claimIds": ["fg-longinus-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-longinus-1",
+      "text": "兵士たちはイエスがすでに死んでいるのを見て足を折らず、一人が槍で脇腹を突くと、すぐに血と水が出た。",
+      "classification": "fact",
+      "sourceIds": ["gospel-of-john"],
+      "verificationStatus": "verified",
+      "sourceLocation": "19:33–34"
+    },
+    {
+      "id": "fg-longinus-2",
+      "text": "ロンギヌスの名は外典『ニコデモ福音書』に初めて現れ、ギリシャ語の「槍（ロンケー）」に由来するとも考えられる。中世の伝説では、イエスの血で目が癒えて回心した。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-en-longinus"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Origins」と伝説についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["lance-at-the-cross"],
+  "articleIds": [],
+  "sourceIds": ["gospel-of-john", "wikipedia-en-longinus"]
+}

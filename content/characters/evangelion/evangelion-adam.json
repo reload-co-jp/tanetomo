@@ -1,0 +1,183 @@
+{
+  "id": "evangelion-adam",
+  "slug": "evangelion-adam",
+  "name": "アダム（第1使徒）",
+  "reading": "あだむ",
+  "workId": "evangelion",
+  "spoiler": "使徒と人類の起源",
+  "seoTitle": "アダム（エヴァンゲリオン）の元ネタは？『創世記』の最初の人間",
+  "seoDescription": "『新世紀エヴァンゲリオン』の第1使徒アダムの元ネタは、『創世記』の最初の人間。使徒の始祖という設定や「生命の実」を、エデンの園の二本の木の物語と比べて解説します。",
+  "hook": {
+    "text": "聖書の「最初の人間」と同じ名をもちながら、エヴァのアダムが生んだのは人類ではない。人類と敵対する、使徒たちである。",
+    "claimIds": [
+      "evangelion-adam-work",
+      "evangelion-adam-source",
+      "evangelion-adam-name",
+      "evangelion-adam-myth"
+    ]
+  },
+  "description": {
+    "text": "南極で発見された光の巨人で、第1使徒。人類の敵となる人類の敵となる使徒たちを生み出した始祖でもある。",
+    "claimIds": ["evangelion-adam-work", "evangelion-adam-source"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『創世記』の最初の人間の名と、命の木の要素を借りた存在。原典のアダムは人類の祖だが、作品のアダムは人類ではなく使徒たちの祖である。また、原典では人が口にできなかった命の木の実にあたる力を、作品ではアダムから生まれた使徒たちがもつ。",
+    "claimIds": [
+      "evangelion-adam-source",
+      "evangelion-adam-name",
+      "evangelion-adam-myth",
+      "evangelion-adam-trees",
+      "evangelion-adam-cmp"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "adam",
+      "label": "最初の人間アダム",
+      "inWork": {
+        "text": "第1使徒アダム。",
+        "claimIds": ["evangelion-adam-work", "evangelion-adam-name"]
+      },
+      "inMyth": {
+        "text": "神が土の塵から造った最初の人間。",
+        "claimIds": ["evangelion-adam-myth"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "adam",
+      "label": "始祖",
+      "inWork": {
+        "text": "使徒たちを生み出した始祖。",
+        "claimIds": ["evangelion-adam-source"]
+      },
+      "inMyth": {
+        "text": "最初の人間として造られた。",
+        "claimIds": ["evangelion-adam-myth"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "adam",
+      "label": "命の木の実",
+      "inWork": {
+        "text": "生み出された使徒は「生命の実」をもつ。",
+        "claimIds": ["evangelion-adam-source"]
+      },
+      "inMyth": {
+        "text": "命の木の実を食べて永遠に生きることは、人には許されなかった。",
+        "claimIds": ["evangelion-adam-trees"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アダムが使徒の祖であるなら、人類の祖は誰なのか。その答えが、もう一人の始祖リリスである。原典では夫婦とも語られる二人が、作品では別々の生命の源に置きかえられている。",
+      "claimIds": [
+        "evangelion-adam-source",
+        "evangelion-adam-name",
+        "evangelion-adam-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "何の祖か",
+      "verdict": "different",
+      "inWork": {
+        "text": "使徒たちの祖",
+        "claimIds": ["evangelion-adam-source"]
+      },
+      "inMyth": {
+        "text": "最初の人間",
+        "claimIds": ["evangelion-adam-myth"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "光の巨人",
+        "claimIds": ["evangelion-adam-work"]
+      },
+      "inMyth": {
+        "text": "土の塵から造られた人",
+        "claimIds": ["evangelion-adam-myth"]
+      }
+    },
+    {
+      "label": "命の実",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "生まれた使徒が生命の実をもつ",
+        "claimIds": ["evangelion-adam-source"]
+      },
+      "inMyth": {
+        "text": "命の木に近づけなくなった",
+        "claimIds": ["evangelion-adam-trees"]
+      }
+    },
+    {
+      "label": "セカンドインパクト",
+      "verdict": "original",
+      "inWork": {
+        "text": "大災害を引き起こしたとされる",
+        "claimIds": ["evangelion-adam-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "evangelion-adam-work",
+      "text": "南極で発見され、セカンドインパクトを引き起こしたとされる光の巨人。第1使徒と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-adam-source",
+      "text": "人類とリリスを除く使徒を生み出した始祖。アダムから生まれた使徒は「生命の実」をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-adam-name",
+      "text": "名前は、最初の人間とされるアダムに由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-adam-myth",
+      "text": "神は土の塵で人（アダム）を造り、命の息を吹き入れた。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "2:7"
+    },
+    {
+      "id": "evangelion-adam-trees",
+      "text": "園には命の木と善悪を知る木があり、人は善悪を知る木の実を食べた。神は、人が命の木からも食べて永遠に生きることがないように追放した。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "2:9、3:6、3:22–24"
+    },
+    {
+      "id": "evangelion-adam-cmp",
+      "text": "人類の祖の名を、人類ではなく使徒の祖に与えた点に、原典を反転させる面白さがある。二つの「実」は、エデンの園の二本の木に対応すると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels", "genesis"],
+  "articleIds": []
+}

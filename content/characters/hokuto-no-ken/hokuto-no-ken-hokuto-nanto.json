@@ -1,0 +1,189 @@
+{
+  "id": "hokuto-no-ken-hokuto-nanto",
+  "slug": "hokuto-no-ken-hokuto-nanto",
+  "kind": "setting",
+  "name": "北斗神拳と南斗聖拳",
+  "reading": "ほくとしんけんとなんとせいけん",
+  "workId": "hokuto-no-ken",
+  "seoTitle": "北斗神拳・南斗聖拳の元ネタは？死の星と生の星の伝承",
+  "seoDescription": "『北斗の拳』の北斗と南斗には、中国の『捜神記』が語る「北斗は死、南斗は生をつかさどる」という星の伝承が重なります。寿命を延ばした二人の星の神の話と作品を比べます。",
+  "hook": {
+    "text": "なぜ、暗殺拳の名は「北斗」なのか。中国の古い物語集には、こんな言葉が記されている。「南斗は生を記し、北斗は死をつかさどる」。",
+    "claimIds": [
+      "hokuto-no-ken-hokuto-nanto-work",
+      "hokuto-no-ken-hokuto-nanto-stars"
+    ]
+  },
+  "description": {
+    "text": "一子相伝の暗殺拳「北斗神拳」と、それと対をなす「南斗聖拳」。北斗の伝承者ケンシロウは、南斗六聖拳の拳士たちと戦い、ときに心を通わせる。",
+    "claimIds": [
+      "hokuto-no-ken-hokuto-nanto-work",
+      "hokuto-no-ken-hokuto-nanto-nanto"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "北斗と南斗という二つの星の組み合わせが、拳法の名と対立の構図に使われている。中国の『捜神記』では、北斗が死を、南斗が生を受け持つ。暗殺拳が北斗を名乗ることは、この伝承とよく合う。ただし作品の南斗聖拳も人を倒す拳であり、「生の星」という性格はそのままではない。",
+    "claimIds": [
+      "hokuto-no-ken-hokuto-nanto-work",
+      "hokuto-no-ken-hokuto-nanto-nanto",
+      "hokuto-no-ken-hokuto-nanto-stars",
+      "hokuto-no-ken-hokuto-nanto-cmp"
+    ]
+  },
+  "originNoun": "中国の伝承",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "beidou",
+      "label": "死をつかさどる北斗",
+      "inWork": {
+        "text": "一子相伝の暗殺拳・北斗神拳。",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-work"]
+      },
+      "inMyth": {
+        "text": "北斗は人の死をつかさどる。",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-stars"]
+      }
+    },
+    {
+      "aspect": "organization",
+      "figureId": "nandou",
+      "label": "生を受け持つ南斗",
+      "inWork": {
+        "text": "北斗神拳と対をなす南斗聖拳。",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-nanto"]
+      },
+      "inMyth": {
+        "text": "南斗は人の生を受け持ち、青年の寿命を延ばした。",
+        "claimIds": [
+          "hokuto-no-ken-hokuto-nanto-stars",
+          "hokuto-no-ken-hokuto-nanto-life"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝承の北斗と南斗は、向かい合って碁を打ち、一人の青年の命をめぐって言葉を交わす。作品の北斗と南斗は、その対の関係を拳と拳の戦いに置きかえたかのように読める。",
+      "claimIds": [
+        "hokuto-no-ken-hokuto-nanto-work",
+        "hokuto-no-ken-hokuto-nanto-nanto",
+        "hokuto-no-ken-hokuto-nanto-go",
+        "hokuto-no-ken-hokuto-nanto-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "北斗",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "一撃必殺の暗殺拳",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-work"]
+      },
+      "inMyth": {
+        "text": "人の死をつかさどる星",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-stars"]
+      }
+    },
+    {
+      "label": "南斗",
+      "verdict": "different",
+      "inWork": {
+        "text": "敵を倒す拳法",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-nanto"]
+      },
+      "inMyth": {
+        "text": "人の生を受け持つ星",
+        "claimIds": [
+          "hokuto-no-ken-hokuto-nanto-stars",
+          "hokuto-no-ken-hokuto-nanto-life"
+        ]
+      }
+    },
+    {
+      "label": "両者の関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "対をなす拳法として戦う",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-nanto"]
+      },
+      "inMyth": {
+        "text": "向かい合って囲碁を打つ",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-go"]
+      }
+    },
+    {
+      "label": "七つの傷",
+      "verdict": "original",
+      "inWork": {
+        "text": "ケンシロウの胸に刻まれる",
+        "claimIds": ["hokuto-no-ken-hokuto-nanto-scar"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-work",
+      "text": "北斗神拳は一子相伝の暗殺拳で、ケンシロウがその伝承者である。",
+      "classification": "creative",
+      "sourceIds": ["work-hokuto-no-ken", "wikipedia-ja-hokuto-no-ken"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-nanto",
+      "text": "南斗聖拳は北斗神拳と対をなす拳法で、南斗六聖拳の伝承者たちはそれぞれ宿星をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-hokuto-no-ken", "wikipedia-ja-hokuto-no-ken"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-scar",
+      "text": "ケンシロウは、南斗聖拳のシンに七つの傷を胸に刻まれた。",
+      "classification": "creative",
+      "sourceIds": ["work-hokuto-no-ken", "wikipedia-ja-hokuto-no-ken"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-stars",
+      "text": "管輅は、南斗は生を注し、北斗は死をつかさどると語った。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-go",
+      "text": "北斗と南斗は、北と南に向かい合って囲碁を打つ人の姿で現れる。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-life",
+      "text": "南斗は、十九歳と記された青年の寿命を九十歳に延ばした。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    },
+    {
+      "id": "hokuto-no-ken-hokuto-nanto-cmp",
+      "text": "死の星・北斗を名乗る暗殺拳と、それと対になる南斗という構図は、生死を分け持つ二つの星の伝承と重なる。作者がこの話を直接参照したことは確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-hokuto-no-ken",
+    "wikipedia-ja-hokuto-no-ken",
+    "soushenji"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ishikawa-goemon",
+  "slug": "ishikawa-goemon",
+  "name": "石川五右衛門",
+  "reading": "いしかわごえもん",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["盗賊"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "安土桃山時代の盗賊。文禄3年（1594年）に捕らえられ、京都の三条河原で処刑された。公家の日記や外国人の記録に、盗人が釜で煎られた、油で煮られたとある。江戸時代には歌舞伎などで天下の大泥棒として人気を集めた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "三条河原の処刑"
+    },
+    {
+      "type": "paragraph",
+      "text": "公家・山科言経の日記には、文禄3年8月24日、盗人の一人が釜で煎られ、仲間が磔にされたとあります。名前は書かれていませんが、宣教師モレホンの注釈は、1594年に油で煮られた人物を「Ixicava goyemon」と記しています。",
+      "claimIds": ["fg-ishikawa-goemon-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "芝居の大泥棒"
+    },
+    {
+      "type": "paragraph",
+      "text": "江戸時代には、読み物や歌舞伎の主人公として人気者になりました。『楼門五三桐』では、南禅寺の山門の上で煙管を片手に「絶景かな」と語る場面が有名です。",
+      "claimIds": ["fg-ishikawa-goemon-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-ishikawa-goemon-1",
+      "text": "『言経卿記』文禄3年8月24日条に、盗人の一人が釜で煎られ、同類が磔にされたとある。アビラ・ヒロン『日本王国記』へのモレホンの注は、1594年に油で煮られた者を「Ixicava goyemon」とする。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-ishikawa-goemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "史料についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-ishikawa-goemon-2",
+      "text": "江戸時代の実録本『賊禁秘誠談』や歌舞伎『楼門五三桐』で大盗賊として描かれ、南禅寺山門の「絶景かな」の場面が有名になった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-ishikawa-goemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "後世の創作についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["execution-of-goemon"],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-ishikawa-goemon"]
+}

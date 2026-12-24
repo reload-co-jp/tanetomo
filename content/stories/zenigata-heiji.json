@@ -1,0 +1,11 @@
+[
+  {
+    "id": "heiji-throws-coins",
+    "title": "銭形平次の投げ銭",
+    "mythologyIds": ["zenigata-heiji"],
+    "figureIds": ["zenigata-heiji"],
+    "summary": "難しい捕物になると、平次は少し飛びのいて間合いを取り、腹巻から銭を取り出して相手の顔めがけて投げる。ひるんだところへ踏み込んで捕らえるその技は、悪党たちに鬼神のように恐れられた。",
+    "sourceIds": ["nomura-zenigata-heiji"],
+    "sourceLocation": "「金色の処女」"
+  }
+]

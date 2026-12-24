@@ -1,0 +1,40 @@
+{
+  "id": "leif-erikson",
+  "slug": "leif-erikson",
+  "name": "レイフ・エリクソン",
+  "reading": "れいふ・えりくそん",
+  "originalName": "Leifr Eiríksson",
+  "romanized": "Leif Erikson",
+  "alternativeNames": ["レイフ・エイリクソン"],
+  "type": "historical",
+  "roles": ["航海者"],
+  "mythologyIds": ["viking-age"],
+  "description": "グリーンランドに移り住んだ赤毛のエイリークの息子。『赤毛のエイリークのサガ』では、ノルウェーからグリーンランドへ向かう途中で流され、野生の小麦とぶどうの木が茂る未知の土地にたどり着いたと語られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "偶然の発見"
+    },
+    {
+      "type": "paragraph",
+      "text": "レイフは長く海で流された末に、それまで存在を知らなかった土地にたどり着きます。そこには野生の小麦が茂り、ぶどうの木が育っていました。帰りには難破した人々を救っています。",
+      "claimIds": ["fg-leif-erikson-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-leif-erikson-1",
+      "text": "レイフは航海中に長く流され、存在を予想していなかった土地に着いた。野生の小麦の畑とぶどうの木があり、難破した人々を救って連れ帰った。",
+      "classification": "fact",
+      "sourceIds": ["eiriks-saga-rauda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第5章",
+      "note": "『グリーンランド人のサガ』では、別の人物が先に見た土地をレイフが訪ねたとされ、経緯が異なる。この異伝は原典未確認。"
+    }
+  ],
+  "relatedFigureIds": ["thorfinn-karlsefni"],
+  "relatedStoryIds": ["leif-finds-vinland"],
+  "articleIds": [],
+  "sourceIds": ["eiriks-saga-rauda"]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "blue-archive-abydos",
+  "slug": "blue-archive-abydos",
+  "kind": "setting",
+  "name": "アビドス高等学校",
+  "reading": "あびどすこうとうがっこう",
+  "workId": "blue-archive",
+  "spoiler": "ホルスやアヌビスの名をもつ存在の登場",
+  "seoTitle": "アビドス高等学校（ブルーアーカイブ）の元ネタは？エジプトの聖地アビドス",
+  "seoDescription": "『ブルーアーカイブ』のアビドス高等学校の元ネタは、エジプトの古代都市アビドス。王墓とオシリス信仰の聖地の歴史を、砂に埋もれゆく学園の設定と比べて解説します。",
+  "hook": {
+    "text": "砂に埋もれ、五人だけが残る学園アビドス。同じ名をもつエジプトの町は、かつて王たちが眠り、人々が巡礼に訪れた聖地だった。",
+    "claimIds": [
+      "blue-archive-abydos-work",
+      "blue-archive-abydos-five",
+      "blue-archive-abydos-city",
+      "blue-archive-abydos-pilgrim"
+    ]
+  },
+  "description": {
+    "text": "砂漠化が進む地区にある学園。かつてはキヴォトスで最大の規模を誇ったが、今は借金に苦しみ、五人の生徒だけが残っている。",
+    "claimIds": ["blue-archive-abydos-work", "blue-archive-abydos-five"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "エジプトの古代都市アビドスの名を借りた学園。王たちが葬られ、巡礼者でにぎわった聖地が、今は砂漠の遺跡となっていることは、栄光を失い砂に埋もれていく学園の姿と重なる。その地に祀られたホルスの名をもつ生徒がいることも、神話とのつながりを深めている。",
+    "claimIds": [
+      "blue-archive-abydos-work",
+      "blue-archive-abydos-gods",
+      "blue-archive-abydos-city",
+      "blue-archive-abydos-pilgrim",
+      "blue-archive-abydos-horus",
+      "blue-archive-abydos-cmp"
+    ]
+  },
+  "originNoun": "古代エジプト",
+  "motifs": [
+    {
+      "aspect": "place",
+      "figureId": "osiris",
+      "label": "オシリスの聖地アビドス",
+      "inWork": {
+        "text": "砂嵐に苦しむアビドス高等学校。",
+        "claimIds": ["blue-archive-abydos-work"]
+      },
+      "inMyth": {
+        "text": "王たちの墓があり、オシリス信仰の中心となった都市。",
+        "claimIds": ["blue-archive-abydos-city"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "horus",
+      "label": "アビドスの神々",
+      "inWork": {
+        "text": "ホルスやアヌビスの名をもつ存在が現れる。",
+        "claimIds": ["blue-archive-abydos-gods"]
+      },
+      "inMyth": {
+        "text": "オシリス、イシス、ホルスの三神が祀られた。",
+        "claimIds": ["blue-archive-abydos-horus"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "古代のアビドスは死者の聖地だったが、オシリスは死からよみがえった神でもある。廃校寸前の学園を立て直そうとする五人の物語に、復活の聖地の名はふさわしい。",
+      "claimIds": [
+        "blue-archive-abydos-work",
+        "blue-archive-abydos-five",
+        "blue-archive-abydos-city",
+        "blue-archive-abydos-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "かつての栄光",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "キヴォトス一の規模",
+        "claimIds": ["blue-archive-abydos-work"]
+      },
+      "inMyth": {
+        "text": "巡礼者を集めた聖地",
+        "claimIds": ["blue-archive-abydos-city", "blue-archive-abydos-pilgrim"]
+      }
+    },
+    {
+      "label": "砂漠",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "砂嵐で衰退する",
+        "claimIds": ["blue-archive-abydos-work"]
+      },
+      "inMyth": {
+        "text": "ナイル川流域の古代都市",
+        "claimIds": ["blue-archive-abydos-city"]
+      }
+    },
+    {
+      "label": "ホルスとの関わり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ホルスの名をもつ存在が現れる",
+        "claimIds": ["blue-archive-abydos-gods"]
+      },
+      "inMyth": {
+        "text": "三神の一柱として祀られた",
+        "claimIds": ["blue-archive-abydos-horus"]
+      }
+    },
+    {
+      "label": "廃校の危機",
+      "verdict": "original",
+      "inWork": {
+        "text": "借金を抱え、五人で学校を守る",
+        "claimIds": ["blue-archive-abydos-work", "blue-archive-abydos-five"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "blue-archive-abydos-work",
+      "text": "かつてキヴォトス一の規模と力を誇った学園。砂嵐の被害で人口が減り、多額の借金を抱えて廃校寸前となる。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-ja-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-five",
+      "text": "残った五人の生徒が「廃校対策委員会」として学校を守っている。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-ja-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-gods",
+      "text": "アビドスの物語には、ホルス、アヌビス、セトの名をもつ存在が現れる。",
+      "classification": "creative",
+      "sourceIds": ["work-blue-archive", "wikipedia-en-blue-archive"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-city",
+      "text": "アビドスはエジプトの都市で、初期の王たちの墓地があり、のちに冥界の王オシリス信仰の中心となった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-abydos"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史と信仰についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-pilgrim",
+      "text": "各地の墓の装飾には、裕福な家族がアビドスへ巡礼する様子が描かれている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-abydos"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "信仰の中心地についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-horus",
+      "text": "アビドスでは、オシリス、イシス、ホルスの三神が祀られた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-abydos"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "セティ1世神殿についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "blue-archive-abydos-cmp",
+      "text": "かつて栄え、今は砂に埋もれた学園という設定は、砂漠の遺跡となった古代都市の姿と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-blue-archive",
+    "wikipedia-ja-blue-archive",
+    "wikipedia-en-blue-archive",
+    "wikipedia-en-abydos"
+  ],
+  "articleIds": []
+}

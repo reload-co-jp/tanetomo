@@ -1,0 +1,208 @@
+{
+  "id": "strike-witches-erica-hartmann",
+  "slug": "strike-witches-erica-hartmann",
+  "name": "エーリカ・ハルトマン",
+  "reading": "えーりか・はるとまん",
+  "workId": "strike-witches",
+  "seoTitle": "エーリカ・ハルトマンの元ネタは？撃墜王エーリヒ・ハルトマン",
+  "seoDescription": "『ストライクウィッチーズ』のエーリカ・ハルトマンの元ネタは、認定撃墜数が史上最多のエーリヒ・ハルトマン。所属部隊や戦績の共通点と、作品独自の性格や魔法を比べます。",
+  "hook": {
+    "text": "寝坊と散らかった部屋がトレードマークの天才エース。その名のもとになったのは、空戦の歴史で最も多くの撃墜を認定された、実在のパイロットである。",
+    "claimIds": [
+      "strike-witches-erica-hartmann-lazy",
+      "strike-witches-erica-hartmann-work",
+      "strike-witches-erica-hartmann-life"
+    ]
+  },
+  "description": {
+    "text": "第501統合戦闘航空団のウィッチで、カールスラントが誇るエース。部屋は散らかり放題で朝にも弱いが、空に上がれば誰よりも頼りになる。",
+    "claimIds": [
+      "strike-witches-erica-hartmann-work",
+      "strike-witches-erica-hartmann-lazy"
+    ]
+  },
+  "relation": {
+    "type": "model",
+    "text": "ドイツの戦闘機パイロット、エーリヒ・ハルトマンがモデル。名前のほか、第52戦闘航空団の出身であること、抜きん出た撃墜数をもつことが重なる。だらしのないふだんの姿や、風の魔法は作品が加えた個性である。戦う相手も、人間ではなく異形のネウロイに変えられている。",
+    "claimIds": [
+      "strike-witches-erica-hartmann-work",
+      "strike-witches-erica-hartmann-lazy",
+      "strike-witches-erica-hartmann-sturm",
+      "strike-witches-erica-hartmann-named",
+      "strike-witches-erica-hartmann-life",
+      "strike-witches-erica-hartmann-enemy",
+      "strike-witches-erica-hartmann-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "erich-hartmann",
+      "label": "エーリヒ・ハルトマン",
+      "inWork": {
+        "text": "エーリカ・ハルトマン。登場人物の名は実在のパイロットにちなむ。",
+        "claimIds": ["strike-witches-erica-hartmann-named"]
+      },
+      "inMyth": {
+        "text": "ドイツの戦闘機パイロット、エーリヒ・ハルトマン。",
+        "claimIds": ["strike-witches-erica-hartmann-life"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "erich-hartmann",
+      "label": "第52戦闘航空団のエース",
+      "inWork": {
+        "text": "第52戦闘航空団出身で、200機以上を撃墜。",
+        "claimIds": ["strike-witches-erica-hartmann-work"]
+      },
+      "inMyth": {
+        "text": "第52戦闘航空団に所属し、352機の撃墜を認定された。",
+        "claimIds": ["strike-witches-erica-hartmann-life"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「坊や」と呼ばれた史実のハルトマンと、子どもっぽく気ままなエーリカ。二人の印象は重なるが、制作者が意識したかどうかは確認できていない。",
+      "claimIds": [
+        "strike-witches-erica-hartmann-lazy",
+        "strike-witches-erica-hartmann-bubi",
+        "strike-witches-erica-hartmann-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "所属部隊",
+      "verdict": "common",
+      "inWork": {
+        "text": "第52戦闘航空団の出身",
+        "claimIds": ["strike-witches-erica-hartmann-work"]
+      },
+      "inMyth": {
+        "text": "第52戦闘航空団",
+        "claimIds": ["strike-witches-erica-hartmann-life"]
+      }
+    },
+    {
+      "label": "戦績",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "200機以上を撃墜",
+        "claimIds": ["strike-witches-erica-hartmann-work"]
+      },
+      "inMyth": {
+        "text": "認定352機で史上最多",
+        "claimIds": ["strike-witches-erica-hartmann-life"]
+      }
+    },
+    {
+      "label": "戦った相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "異形の敵ネウロイ",
+        "claimIds": ["strike-witches-erica-hartmann-work"]
+      },
+      "inMyth": {
+        "text": "おもにソ連軍",
+        "claimIds": ["strike-witches-erica-hartmann-enemy"]
+      }
+    },
+    {
+      "label": "固有魔法",
+      "verdict": "original",
+      "inWork": {
+        "text": "風をあやつるシュトゥルム",
+        "claimIds": ["strike-witches-erica-hartmann-sturm"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "strike-witches-erica-hartmann-work",
+      "text": "カールスラント空軍の第52戦闘航空団出身のウィッチで、200機以上の撃墜記録をもつエース。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-lazy",
+      "text": "ふだんは部屋を散らかし、規律にもこだわらないが、必要なときには真剣になる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-sturm",
+      "text": "風をあやつる固有魔法「シュトゥルム」を使う。ストライカーユニットは Bf 109 がもとになっている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-named",
+      "text": "登場人物の名は実在のパイロットにちなみ、ストライカーユニットは実在の航空機をもとにしている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-strike-witches",
+        "wikipedia-en-strike-witches-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-life",
+      "text": "エーリヒ・ハルトマンは第52戦闘航空団に所属し、空戦史上最多の352機の撃墜を認定された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-bubi",
+      "text": "若い外見から「ブービ（坊や）」と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "東部戦線での戦歴の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-enemy",
+      "text": "ハルトマンはドイツ空軍の一員として、おもにソ連軍と戦った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-erich-hartmann"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "strike-witches-erica-hartmann-cmp",
+      "text": "女性名への変更と、部隊や突出した戦績の一致から、史実のハルトマンを下敷きにした人物とわかる。のんびりした性格は作品の色づけと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-strike-witches",
+    "wikipedia-en-strike-witches-characters",
+    "wikipedia-en-erich-hartmann"
+  ],
+  "articleIds": []
+}

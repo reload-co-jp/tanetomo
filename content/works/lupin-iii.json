@@ -2,8 +2,8 @@
   "id": "lupin-iii",
   "slug": "lupin-iii",
   "title": "ルパン三世",
-  "seoTitle": "『ルパン三世』キャラクターの元ネタ一覧｜神話・伝承のモチーフ",
-  "seoDescription": "『ルパン三世』に登場するルパン三世などのキャラクターの元ネタ・モチーフを、原典の神話とあわせて解説します。",
+  "seoTitle": "『ルパン三世』キャラクターの元ネタ一覧｜ルパン・五ェ門・銭形警部の先祖",
+  "seoDescription": "『ルパン三世』のルパン三世、石川五ェ門、銭形警部の元ネタを解説。怪盗アルセーヌ・ルパン、大泥棒・石川五右衛門、名岡っ引き・銭形平次という「先祖」たちの原典と比べます。",
   "reading": "るぱんさんせい",
   "type": "manga",
   "mediaTypes": ["manga", "anime", "film"],
@@ -12,9 +12,16 @@
   "description": "フランスの怪盗アルセーヌ・ルパンの孫を名乗る大泥棒ルパン三世が、相棒の次元大介・石川五ェ門、峰不二子とともに世界中のお宝を狙い、銭形警部に追われる。漫画・テレビアニメ・映画で長く続くシリーズ。",
   "world": "主人公は、フランスの怪盗アルセーヌ・ルパンの孫を名乗る大泥棒ルパン三世。狙った獲物は必ず手に入れる神出鬼没の怪盗で、変装の名人でもあります。\n\nルパンのまわりには、早撃ちのガンマン次元大介、天下の大泥棒・石川五右衛門の子孫で斬鉄剣の使い手・石川五ェ門、ルパンを手玉に取る謎の美女・峰不二子がいます。そしてルパンを生涯かけて追い続けるのが、ICPO（インターポール）の銭形警部です。",
   "synopsis": "ルパン三世の物語は、一話ごとに完結するエピソードの積み重ねで描かれます。世界各地の美術館や大富豪の金庫、伝説の秘宝など、ルパンが狙うお宝はさまざま。不二子の裏切りや、次元・五ェ門との友情、そして必ず現れる銭形警部との追いかけっこが、毎回の物語を彩ります。\n\n漫画は1967年に連載が始まり、1971年のテレビアニメ化をきっかけに国民的な人気作品となりました。『ルパン三世 カリオストロの城』をはじめとする劇場版も数多く作られています。",
-  "mythologyIds": ["arsene-lupin"],
+  "mythologyIds": ["arsene-lupin", "early-modern-japan", "zenigata-heiji"],
   "articleIds": ["lupin-iii-arsene-lupin"],
-  "sourceIds": ["work-lupin-iii"],
+  "sourceIds": [
+    "work-lupin-iii",
+    "wikipedia-ja-lupin-iii",
+    "wikipedia-ja-goemon-lupin",
+    "wikipedia-ja-zenigata-koichi",
+    "wikipedia-ja-ishikawa-goemon",
+    "nomura-zenigata-heiji"
+  ],
   "highlights": [
     {
       "title": "祖父アルセーヌ・ルパン",

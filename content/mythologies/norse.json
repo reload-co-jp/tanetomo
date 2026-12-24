@@ -16,8 +16,17 @@
       "text": "どちらもキリスト教が広まったあとに書き留められたもので、スノッリ自身も古い詩を引用しながら、ときに独自の整理や解釈を加えています。タネトモでは、どの資料のどの章・どの詩に拠るかを明示し、資料による違いは区別して紹介します。"
     }
   ],
-  "figureIds": ["odin", "thor", "loki", "freyja", "brynhildr", "ymir", "ottar"],
-  "storyIds": ["ragnarok"],
+  "figureIds": [
+    "odin",
+    "thor",
+    "loki",
+    "freyja",
+    "brynhildr",
+    "ymir",
+    "ottar",
+    "norns"
+  ],
+  "storyIds": ["ragnarok", "norns-at-the-well"],
   "sourceIds": ["snorri-edda", "poetic-edda"],
   "order": 2
 }

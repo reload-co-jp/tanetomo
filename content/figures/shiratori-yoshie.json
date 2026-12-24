@@ -1,0 +1,59 @@
+{
+  "id": "shiratori-yoshie",
+  "slug": "shiratori-yoshie",
+  "name": "白鳥由栄",
+  "reading": "しらとりよしえ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["脱獄囚"],
+  "mythologyIds": ["modern-japan"],
+  "description": "「昭和の脱獄王」と呼ばれた青森県出身の受刑者（1907〜1979年）。青森、秋田、網走、札幌で四度の脱獄をした。網走では、味噌汁の塩分で視察口の鉄格子を腐食させたと伝えられる。最後に収監された府中刑務所では模範囚となり、1961年に仮釈放された。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "四度の脱獄"
+    },
+    {
+      "type": "paragraph",
+      "text": "白鳥は1936年に青森、1942年に秋田、1944年に網走、1947年に札幌の刑務所から脱獄しました。関節を自由に外せたといわれています。",
+      "claimIds": ["fg-shiratori-yoshie-1", "fg-shiratori-yoshie-2"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "味噌汁と鉄格子"
+    },
+    {
+      "type": "paragraph",
+      "text": "網走では重い手錠と足錠をかけられていましたが、鉄格子に味噌汁を垂らし続けて付け根を腐らせ、天井の窓を破って逃れたと伝えられます。博物館網走監獄では、その房と脱獄の様子が再現されています。",
+      "claimIds": ["fg-shiratori-yoshie-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-shiratori-yoshie-1",
+      "text": "白鳥由栄は1936年に青森、1942年に秋田、1944年に網走、1947年に札幌の刑務所から脱獄し、のち府中刑務所で模範囚となって1961年に仮釈放された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shiratori-yoshie"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-shiratori-yoshie-2",
+      "text": "網走では視察口の鉄格子に毎日味噌汁を垂らして付け根を腐らせ、天井のガラス窓を破って脱獄した。関節を自由に脱臼できたという。",
+      "classification": "fact",
+      "sourceIds": ["gendai-shiratori-golden-kamuy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "網走監獄の第4舎24房についての記述"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["abashiri-prison-break"],
+  "articleIds": [],
+  "sourceIds": [
+    "wikipedia-ja-shiratori-yoshie",
+    "gendai-shiratori-golden-kamuy"
+  ]
+}

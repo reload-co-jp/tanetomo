@@ -1,0 +1,160 @@
+{
+  "id": "hokuto-no-ken-shichosei",
+  "slug": "hokuto-no-ken-shichosei",
+  "kind": "setting",
+  "name": "死兆星",
+  "reading": "しちょうせい",
+  "workId": "hokuto-no-ken",
+  "seoTitle": "死兆星（北斗の拳）は実在する？元ネタの星アルコルと死の言い伝え",
+  "seoDescription": "『北斗の拳』の死兆星の元ネタは、北斗七星のそばに実在する星アルコル。視力検査に使われた歴史や、見え方で死を占う言い伝えと、作品の設定の違いを解説します。",
+  "hook": {
+    "text": "見えた者は死ぬという「死兆星」。その星は実在し、今夜も北斗七星のそばで光っている。ただし、見えるかどうかを分けるのは運命ではなく視力である。",
+    "claimIds": [
+      "hokuto-no-ken-shichosei-work",
+      "hokuto-no-ken-shichosei-alcor"
+    ]
+  },
+  "description": {
+    "text": "北斗七星のそばに輝く小さな星。死の運命を背負った者の目に見えるとされ、戦いに臨む拳士たちの行く末を告げる。",
+    "claimIds": ["hokuto-no-ken-shichosei-work"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "実在する星アルコルをもとにした設定。北斗七星のミザールに寄り添う小さな星で、見えるかどうかと人の死を結びつける言い伝えがある。言い伝えには「見えると死ぬ」と「見えないと死ぬ」の両方があり、作品は「見えると死ぬ」ほうの形をとる。",
+    "claimIds": [
+      "hokuto-no-ken-shichosei-work",
+      "hokuto-no-ken-shichosei-alcor",
+      "hokuto-no-ken-shichosei-legend",
+      "hokuto-no-ken-shichosei-cmp"
+    ]
+  },
+  "originNoun": "星の言い伝え",
+  "motifs": [
+    {
+      "aspect": "setting",
+      "label": "アルコル（輔星）",
+      "inWork": {
+        "text": "北斗七星の脇に輝く小さな星。",
+        "claimIds": ["hokuto-no-ken-shichosei-work"]
+      },
+      "inMyth": {
+        "text": "北斗七星のミザールに寄り添って見える実在の星。",
+        "claimIds": ["hokuto-no-ken-shichosei-alcor"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "beidou",
+      "label": "死を告げる星",
+      "inWork": {
+        "text": "見えた者には死の運命がある。",
+        "claimIds": ["hokuto-no-ken-shichosei-work"]
+      },
+      "inMyth": {
+        "text": "見え方で死を占う言い伝えがあり、北斗は死をつかさどるとされた。",
+        "claimIds": [
+          "hokuto-no-ken-shichosei-legend",
+          "hokuto-no-ken-shichosei-beidou"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アルコルは、目がよければ誰にでも見える星である。見えたからといって不吉なことはなく、死を告げるという意味は言い伝えと創作のなかのものだ。",
+      "claimIds": [
+        "hokuto-no-ken-shichosei-work",
+        "hokuto-no-ken-shichosei-alcor",
+        "hokuto-no-ken-shichosei-legend",
+        "hokuto-no-ken-shichosei-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星の位置",
+      "verdict": "common",
+      "inWork": {
+        "text": "北斗七星の脇",
+        "claimIds": ["hokuto-no-ken-shichosei-work"]
+      },
+      "inMyth": {
+        "text": "ミザールのすぐそば",
+        "claimIds": ["hokuto-no-ken-shichosei-alcor"]
+      }
+    },
+    {
+      "label": "見える条件",
+      "verdict": "different",
+      "inWork": {
+        "text": "死の運命を背負っている",
+        "claimIds": ["hokuto-no-ken-shichosei-work"]
+      },
+      "inMyth": {
+        "text": "視力がよい",
+        "claimIds": ["hokuto-no-ken-shichosei-alcor"]
+      }
+    },
+    {
+      "label": "死との関係",
+      "verdict": "common",
+      "inWork": {
+        "text": "見えると死が近い",
+        "claimIds": ["hokuto-no-ken-shichosei-work"]
+      },
+      "inMyth": {
+        "text": "見え方で死を占う言い伝え",
+        "claimIds": ["hokuto-no-ken-shichosei-legend"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hokuto-no-ken-shichosei-work",
+      "text": "北斗七星の脇に輝く小さな星で、死の運命を背負った者に見えるとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-hokuto-no-ken", "wikipedia-ja-hokuto-no-ken"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hokuto-no-ken-shichosei-alcor",
+      "text": "北斗七星の柄の端から二番目の星ミザールには、アルコルという星が寄り添って見える。古くから視力検査の代わりに使われ、中国の古い星図では「輔星」と記される。",
+      "classification": "fact",
+      "sourceIds": ["bepal-shichosei"],
+      "verificationStatus": "verified",
+      "sourceLocation": "死兆星についての節と図の説明"
+    },
+    {
+      "id": "hokuto-no-ken-shichosei-legend",
+      "text": "アルコルは視力によって見えたり見えなかったりするため、「見えると死ぬ」「見えないと死ぬ」という言い伝えが各地にある。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-hokuto-no-ken"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「死兆星」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hokuto-no-ken-shichosei-beidou",
+      "text": "『捜神記』では、北斗は人の死をつかさどるとされる。",
+      "classification": "fact",
+      "sourceIds": ["soushenji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巻三「管輅」（顔超の話）"
+    },
+    {
+      "id": "hokuto-no-ken-shichosei-cmp",
+      "text": "見えるかどうかで死を占う言い伝えと、死をつかさどる北斗の伝承が、一つの星の設定に重なっていると読める。作者の参照元は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-hokuto-no-ken",
+    "wikipedia-ja-hokuto-no-ken",
+    "bepal-shichosei",
+    "soushenji"
+  ],
+  "articleIds": []
+}

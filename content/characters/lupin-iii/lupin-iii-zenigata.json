@@ -1,0 +1,201 @@
+{
+  "id": "lupin-iii-zenigata",
+  "slug": "lupin-iii-zenigata",
+  "name": "銭形警部",
+  "reading": "ぜにがたけいぶ",
+  "alternativeNames": ["銭形幸一", "とっつぁん"],
+  "workId": "lupin-iii",
+  "seoTitle": "銭形警部（ルパン三世）の元ネタは？銭形平次の子孫と投げ手錠",
+  "seoDescription": "『ルパン三世』の銭形警部の元ネタは、野村胡堂の小説の主人公・銭形平次。六代目の子孫という設定と、投げ銭から投げ手錠へ受け継がれた技を、原作小説の記述と比べます。",
+  "hook": {
+    "text": "ルパンめがけて飛んでくる、銭形警部の投げ手錠。その原形は、江戸の岡っ引きだった先祖が悪党の顔に投げつけた「銭」である。",
+    "claimIds": [
+      "lupin-iii-zenigata-cuff",
+      "lupin-iii-zenigata-desc",
+      "lupin-iii-zenigata-coin"
+    ]
+  },
+  "description": {
+    "text": "ルパン三世の逮捕に人生をかける警部。銭形平次の子孫で、投げ手錠を武器に、世界のどこまでもルパンを追いかける。",
+    "claimIds": [
+      "lupin-iii-zenigata-work",
+      "lupin-iii-zenigata-desc",
+      "lupin-iii-zenigata-cuff"
+    ]
+  },
+  "nameOrigin": {
+    "text": "時代小説の主人公・銭形平次の姓を、子孫として受け継いでいる。",
+    "claimIds": ["lupin-iii-zenigata-desc", "lupin-iii-zenigata-name"]
+  },
+  "relation": {
+    "type": "reincarnation",
+    "text": "野村胡堂の小説『銭形平次捕物控』の主人公・銭形平次の、六代目の子孫という設定。悪人を追う役目と、物を投げて捕らえる得意技を受け継いでいる。平次が投げたのは銭、銭形警部が投げるのは手錠である。",
+    "claimIds": [
+      "lupin-iii-zenigata-desc",
+      "lupin-iii-zenigata-cuff",
+      "lupin-iii-zenigata-coin",
+      "lupin-iii-zenigata-cmp"
+    ]
+  },
+  "originNoun": "小説",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "zenigata-heiji",
+      "label": "銭形平次",
+      "inWork": {
+        "text": "銭形平次の六代目の子孫、銭形幸一。",
+        "claimIds": ["lupin-iii-zenigata-work", "lupin-iii-zenigata-desc"]
+      },
+      "inMyth": {
+        "text": "投げ銭の技で知られ、「銭形平次」と綽名された。",
+        "claimIds": ["lupin-iii-zenigata-name"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "zenigata-heiji",
+      "label": "投げ銭",
+      "inWork": {
+        "text": "手錠を投げて相手を捕らえる。",
+        "claimIds": ["lupin-iii-zenigata-cuff"]
+      },
+      "inMyth": {
+        "text": "銭を顔に投げつけ、ひるんだところを捕らえる。",
+        "claimIds": ["lupin-iii-zenigata-coin"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "zenigata-heiji",
+      "label": "悪人を捕らえる役目",
+      "inWork": {
+        "text": "ルパンを追う警部。",
+        "claimIds": ["lupin-iii-zenigata-work"]
+      },
+      "inMyth": {
+        "text": "悪党に恐れられた江戸の岡っ引き。",
+        "claimIds": ["lupin-iii-zenigata-coin", "lupin-iii-zenigata-name"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "先祖の平次は、小説の中の人物である。実在の盗賊の子孫である五ェ門に対し、銭形警部は物語の主人公の子孫ということになる。ルパン三世と同じく、小説の登場人物を先祖にもつキャラクターなのだ。",
+      "claimIds": [
+        "lupin-iii-zenigata-desc",
+        "lupin-iii-zenigata-name",
+        "lupin-iii-zenigata-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役目",
+      "verdict": "common",
+      "inWork": {
+        "text": "悪党を追う警部",
+        "claimIds": ["lupin-iii-zenigata-work", "lupin-iii-zenigata-just"]
+      },
+      "inMyth": {
+        "text": "悪党を捕らえる岡っ引き",
+        "claimIds": ["lupin-iii-zenigata-coin"]
+      }
+    },
+    {
+      "label": "投げるもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "手錠",
+        "claimIds": ["lupin-iii-zenigata-cuff"]
+      },
+      "inMyth": {
+        "text": "銭",
+        "claimIds": ["lupin-iii-zenigata-coin"]
+      }
+    },
+    {
+      "label": "銭形の名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "代々の姓",
+        "claimIds": ["lupin-iii-zenigata-desc"]
+      },
+      "inMyth": {
+        "text": "投げ銭などに由来する綽名",
+        "claimIds": ["lupin-iii-zenigata-name"]
+      }
+    },
+    {
+      "label": "宿敵ルパン",
+      "verdict": "original",
+      "inWork": {
+        "text": "逮捕に執念を燃やす",
+        "claimIds": ["lupin-iii-zenigata-work"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "lupin-iii-zenigata-work",
+      "text": "本名は銭形幸一。ルパン三世の逮捕に執念を燃やす警部で、ルパンからは「とっつぁん」と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-zenigata-koichi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-zenigata-desc",
+      "text": "江戸の岡っ引き・銭形平次の六代目の子孫である。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-zenigata-koichi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-zenigata-cuff",
+      "text": "手錠を投げて相手を捕らえる「投げ手錠」を得意とする。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-zenigata-koichi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-zenigata-just",
+      "text": "悪党には誰であろうと手錠をかけるという、正義感の強い刑事である。",
+      "classification": "creative",
+      "sourceIds": ["work-lupin-iii", "wikipedia-ja-zenigata-koichi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "lupin-iii-zenigata-coin",
+      "text": "平次は難しい捕物になると、腹巻から銭を取り出して相手の顔に投げつけ、ひるんだところを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["nomura-zenigata-heiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「金色の処女」"
+    },
+    {
+      "id": "lupin-iii-zenigata-name",
+      "text": "「銭形平次」は綽名で、投げ銭の技がその由来の一つである。",
+      "classification": "fact",
+      "sourceIds": ["nomura-zenigata-heiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「金色の処女」"
+    },
+    {
+      "id": "lupin-iii-zenigata-cmp",
+      "text": "投げ手錠は、先祖の投げ銭を現代の警官に合わせて置きかえた技と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-lupin-iii",
+    "wikipedia-ja-zenigata-koichi",
+    "nomura-zenigata-heiji"
+  ],
+  "articleIds": []
+}

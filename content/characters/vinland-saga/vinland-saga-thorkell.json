@@ -1,0 +1,181 @@
+{
+  "id": "vinland-saga-thorkell",
+  "slug": "vinland-saga-thorkell",
+  "name": "トルケル",
+  "reading": "とるける",
+  "workId": "vinland-saga",
+  "seoTitle": "トルケル（ヴィンランド・サガ）は実在した？のっぽのトルケルの史実",
+  "seoDescription": "『ヴィンランド・サガ』のトルケルの元ネタは、実在の首領「のっぽのトルケル」。ロンドンの守りやクヌートとの関係など、年代記の記述と作品の人物像を比べます。",
+  "hook": {
+    "text": "強い敵と戦いたいから、わざと味方を裏切る。そんな豪快すぎる男トルケルは実在した。年代記の彼も、侵略軍の首領から一転、ロンドンを守る側に立っている。",
+    "claimIds": ["vinland-saga-thorkell-work", "vinland-saga-thorkell-switch"]
+  },
+  "description": {
+    "text": "並外れた巨体と怪力をもつデーン人の武将。強敵と戦いたいあまり敵側に寝返るほどの戦好きで、ロンドンを守ってトルフィンと激突する。",
+    "claimIds": ["vinland-saga-thorkell-work", "vinland-saga-thorkell-london"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "11世紀初めの実在の首領「のっぽのトルケル」その人として登場する。背が高いこと、もとは侵略する側にいながらロンドンの守りに回ったこと、のちにクヌートに仕えたことは史料と重なる。怪物じみた怪力や、戦を求めて寝返るという動機は作品が強調した人物像である。",
+    "claimIds": [
+      "vinland-saga-thorkell-work",
+      "vinland-saga-thorkell-london",
+      "vinland-saga-thorkell-jom",
+      "vinland-saga-thorkell-switch",
+      "vinland-saga-thorkell-earl",
+      "vinland-saga-thorkell-tall",
+      "vinland-saga-thorkell-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "thorkell-the-tall",
+      "label": "のっぽのトルケル",
+      "inWork": {
+        "text": "非常に大柄な体躯をもつ。",
+        "claimIds": ["vinland-saga-thorkell-work"]
+      },
+      "inMyth": {
+        "text": "「のっぽの」という異名で呼ばれる。",
+        "claimIds": ["vinland-saga-thorkell-tall"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "thorkell-the-tall",
+      "label": "ロンドンの守り",
+      "inWork": {
+        "text": "ロンドンを守り、デンマーク軍と戦う。",
+        "claimIds": ["vinland-saga-thorkell-london"]
+      },
+      "inMyth": {
+        "text": "エゼルレッド王とともにロンドンにいて、スヴェンの軍に抵抗した。",
+        "claimIds": ["vinland-saga-thorkell-switch"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "年代記は、トルケルがなぜ敵味方を変えたのかを語らない。作品は「強い敵と戦いたい」という単純で痛快な理由を与え、忘れがたい人物に仕上げている。",
+      "claimIds": [
+        "vinland-saga-thorkell-work",
+        "vinland-saga-thorkell-switch",
+        "vinland-saga-thorkell-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "体格",
+      "verdict": "common",
+      "inWork": {
+        "text": "非常に大柄",
+        "claimIds": ["vinland-saga-thorkell-work"]
+      },
+      "inMyth": {
+        "text": "異名は「のっぽ」",
+        "claimIds": ["vinland-saga-thorkell-tall"]
+      }
+    },
+    {
+      "label": "ロンドン",
+      "verdict": "common",
+      "inWork": {
+        "text": "町を守ってデンマーク軍と戦う",
+        "claimIds": ["vinland-saga-thorkell-london"]
+      },
+      "inMyth": {
+        "text": "町でスヴェンの軍に抵抗した",
+        "claimIds": ["vinland-saga-thorkell-switch"]
+      }
+    },
+    {
+      "label": "寝返りの理由",
+      "verdict": "original",
+      "inWork": {
+        "text": "強い相手と戦いたいから",
+        "claimIds": ["vinland-saga-thorkell-work"]
+      }
+    },
+    {
+      "label": "クヌートとの関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "王者の風格を認めて従う",
+        "claimIds": ["vinland-saga-thorkell-london"]
+      },
+      "inMyth": {
+        "text": "領地を得るが、一時追放される",
+        "claimIds": ["vinland-saga-thorkell-earl"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vinland-saga-thorkell-work",
+      "text": "非常に大柄な体と人間離れした腕力をもつ武将。強い相手と戦うことを望み、わざと不利な敵側に寝返るほど戦を好む。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "vinland-saga-official"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "vinland-saga-thorkell-london",
+      "text": "デーン人でありながらロンドンを守り、デンマーク軍と戦う。のちにクヌートに従う。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorkell-jom",
+      "text": "ヨーム戦士団の首領シグヴァルディの弟で、トルフィンの大叔父にあたる。",
+      "classification": "creative",
+      "sourceIds": ["work-vinland-saga", "wikipedia-ja-vinland-saga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorkell-switch",
+      "text": "1009年にはイングランドを襲う軍を率いたが、1013年にはエゼルレッド王とともにロンドンにいて、スヴェンの軍に抵抗した。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1009年・1013年の条"
+    },
+    {
+      "id": "vinland-saga-thorkell-earl",
+      "text": "クヌートはトルケルにイースト・アングリアを与えた。1021年に追放し、1023年に和解した。",
+      "classification": "fact",
+      "sourceIds": ["anglo-saxon-chronicle"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1017年・1021年・1023年の条"
+    },
+    {
+      "id": "vinland-saga-thorkell-tall",
+      "text": "「のっぽのトルケル」と呼ばれ、伝承ではヨーム戦士団の首領シグヴァルディの兄弟とされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-cnut", "wikipedia-en-thorkell-the-tall"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "wikipedia-en-cnut: 出生の節、wikipedia-en-thorkell-the-tall: 冒頭",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "vinland-saga-thorkell-cmp",
+      "text": "敵味方を変えた史実の経歴を、作品は「より強い敵と戦いたいから」という豪快な動機で説明したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vinland-saga",
+    "vinland-saga-official",
+    "wikipedia-ja-vinland-saga",
+    "anglo-saxon-chronicle",
+    "wikipedia-en-cnut",
+    "wikipedia-en-thorkell-the-tall"
+  ],
+  "articleIds": []
+}

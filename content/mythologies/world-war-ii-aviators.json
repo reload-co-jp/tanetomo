@@ -1,0 +1,24 @@
+{
+  "id": "world-war-ii-aviators",
+  "slug": "world-war-ii-aviators",
+  "name": "第二次世界大戦の飛行士",
+  "reading": "だいにじせかいたいせんのひこうし",
+  "region": "ドイツなど",
+  "period": "1939〜1945年に活動した人物",
+  "description": "第二次世界大戦の空で戦った、実在の戦闘機パイロットたち。撃墜数の記録とともに名が伝わり、のちのゲームやアニメでも名前や逸話が使われている。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、実在した軍人です。撃墜数は当時の軍が認定した数で、実際の損害と一致するとは限りません。"
+    },
+    {
+      "type": "paragraph",
+      "text": "二人が所属したドイツ空軍は、ナチス・ドイツの侵略戦争の一翼を担いました。タネトモでは戦果を称えるのではなく、作品の元ネタとしての経歴を紹介します。"
+    }
+  ],
+  "figureIds": ["erich-hartmann", "gerhard-barkhorn"],
+  "storyIds": [],
+  "sourceIds": ["wikipedia-en-erich-hartmann", "wikipedia-en-gerhard-barkhorn"],
+  "kind": "history",
+  "order": 57
+}

@@ -1,0 +1,56 @@
+{
+  "id": "kimun-kamuy",
+  "slug": "kimun-kamuy",
+  "name": "キムンカムイ",
+  "reading": "きむんかむい",
+  "originalName": "kimun kamuy",
+  "alternativeNames": [],
+  "type": "god",
+  "roles": ["山のカムイ", "ヒグマ"],
+  "mythologyIds": ["ainu"],
+  "description": "アイヌの伝承で「山のカムイ」と呼ばれるヒグマ。カムイのなかでもとくに敬われる。カムイは動物などの姿で人間の世界を訪れ、肉や毛皮の恵みをもたらすとされ、その霊は儀式で丁重にもとの世界へ送り返される。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "恵みをもたらす訪問者"
+    },
+    {
+      "type": "paragraph",
+      "text": "アイヌの人々は、カムイが動物や植物、道具などの姿をとって人間の世界を訪れ、肉や毛皮のような暮らしに欠かせない恵みをもたらすと考えてきました。山のカムイであるヒグマは、村を守るカムイであるシマフクロウとともに、とくに敬われています。",
+      "claimIds": ["fg-kimun-kamuy-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "霊を送り返すイオマンテ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「イオマンテ」はカムイの霊をその世界へ送り返す儀式です。祈りや歌、踊りでもてなし、敬意をもって送られたカムイは、ふたたび恵みを携えて訪れると期待されました。",
+      "claimIds": ["fg-kimun-kamuy-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-kimun-kamuy-1",
+      "text": "カムイは動物・植物・道具などの一時的な姿で人間界を訪れ、肉や毛皮などの贈り物をもたらすと考えられている。ヒグマは山の神（キムンカムイ）、シマフクロウは村を守護する神としてとくに重要である。",
+      "classification": "fact",
+      "sourceIds": ["mlit-kamuy-ainu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解説文の第1・第2段落"
+    },
+    {
+      "id": "fg-kimun-kamuy-2",
+      "text": "イオマンテはカムイの霊をその世界へ送り返す儀式で、祈り・歌・踊り・供物を伴う。送られたカムイは新たな贈り物をもって戻ることが期待される。",
+      "classification": "fact",
+      "sourceIds": ["mlit-kamuy-ainu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "解説文の第3段落"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": ["sending-back-the-kamuy"],
+  "articleIds": [],
+  "sourceIds": ["mlit-kamuy-ainu"]
+}

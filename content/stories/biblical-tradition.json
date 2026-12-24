@@ -1,0 +1,29 @@
+[
+  {
+    "id": "creation-of-adam",
+    "title": "アダムの創造と追放",
+    "mythologyIds": ["biblical-tradition"],
+    "figureIds": ["adam"],
+    "summary": "神は土の塵から人を造り、命の息を吹き入れてエデンの園に住まわせた。あばら骨から造られた女が蛇に誘われ、二人は禁じられた木の実を食べる。神は二人を園から追い出し、命の木へ至る道を守らせた。",
+    "sourceIds": ["genesis"],
+    "sourceLocation": "2:7–3:24"
+  },
+  {
+    "id": "lilith-leaves-adam",
+    "title": "アダムのもとを去るリリス",
+    "mythologyIds": ["biblical-tradition"],
+    "figureIds": ["lilith", "adam"],
+    "summary": "アダムと同じ土から造られたリリスは、対等に扱われることを求めてアダムと争い、彼のもとを去った。三人の天使が海辺で見つけて戻るよう迫るが、リリスは帰らなかったという。",
+    "sourceIds": ["wikipedia-ja-lilith"],
+    "sourceLocation": "『ベン・シラのアルファベット』についての節"
+  },
+  {
+    "id": "lance-at-the-cross",
+    "title": "十字架の槍",
+    "mythologyIds": ["biblical-tradition"],
+    "figureIds": ["longinus"],
+    "summary": "十字架にかけられたイエスがすでに息絶えているのを見て、兵士たちは足を折るのをやめた。一人の兵士が槍で脇腹を突くと、血と水が流れ出た。",
+    "sourceIds": ["gospel-of-john"],
+    "sourceLocation": "19:31–37"
+  }
+]

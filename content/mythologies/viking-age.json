@@ -1,0 +1,38 @@
+{
+  "id": "viking-age",
+  "slug": "viking-age",
+  "name": "ヴァイキング時代の人物",
+  "reading": "ゔぁいきんぐじだいのじんぶつ",
+  "region": "アイスランド・グリーンランド・デンマーク・イングランド",
+  "period": "10〜11世紀の人物。年代記と、のちに書かれたサガが伝える",
+  "description": "海の向こうの豊かな土地ヴィンランドをめざしたレイフとカルルセヴニ。イングランド、デンマーク、ノルウェーの王となったクヌート。敵味方を変えながら戦った首領トルケル。年代記とサガに名を残す、ヴァイキング時代の人々。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "クヌート王とトルケルの動きは、当時のイングランドの出来事を年ごとに記した『アングロ・サクソン年代記』に見えます。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、レイフやカルルセヴニのヴィンランドへの航海を伝えるのは、およそ二百年後にアイスランドで書かれたサガです。二つある「ヴィンランドのサガ」は内容が食い違うところもあり、すべてを史実として読むことはできません。タネトモでは、どの資料に拠るかを示して紹介します。"
+    }
+  ],
+  "figureIds": [
+    "thorfinn-karlsefni",
+    "leif-erikson",
+    "cnut-the-great",
+    "thorkell-the-tall"
+  ],
+  "storyIds": [
+    "leif-finds-vinland",
+    "karlsefni-in-vinland",
+    "cnut-wins-england"
+  ],
+  "sourceIds": [
+    "eiriks-saga-rauda",
+    "anglo-saxon-chronicle",
+    "wikipedia-en-cnut",
+    "wikipedia-en-thorkell-the-tall"
+  ],
+  "kind": "history",
+  "order": 54
+}

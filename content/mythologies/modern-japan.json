@@ -1,0 +1,28 @@
+{
+  "id": "modern-japan",
+  "slug": "modern-japan",
+  "name": "近代日本の人物",
+  "reading": "きんだいにほんのじんぶつ",
+  "region": "日本",
+  "period": "19〜20世紀（幕末〜昭和）の人物",
+  "description": "箱館に散った新選組副長・土方歳三。厳重な獄舎を四度破った「昭和の脱獄王」白鳥由栄。幕末から昭和にかけて実在し、漫画や小説の人物像のもとになった人々。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、実在した歴史上の人物です。記録に残る生涯のほかに、土方歳三の生存説のように、没後に語られるようになった話も伝わっています。"
+    },
+    {
+      "type": "paragraph",
+      "text": "タネトモでは、記録から確認できることと、後世の逸話や作品での姿を分けて紹介します。"
+    }
+  ],
+  "figureIds": ["hijikata-toshizo", "shiratori-yoshie"],
+  "storyIds": ["death-of-hijikata", "abashiri-prison-break"],
+  "sourceIds": [
+    "wikipedia-ja-hijikata-toshizo",
+    "wikipedia-ja-shiratori-yoshie",
+    "gendai-shiratori-golden-kamuy"
+  ],
+  "kind": "history",
+  "order": 52
+}

@@ -43,5 +43,14 @@
     "summary": "寛永14年（1637年）、島原と天草の農民やキリシタンが重い年貢と弾圧に耐えかねて蜂起し、少年・天草四郎を総大将に担いで、廃城となっていた原城に籠城した。城内には「益田四郎　ふらんしすこ」の名で掟書が出された。3か月におよぶ籠城ののち、寛永15年2月の幕府軍の総攻撃で原城は落ち、細川勢が四郎の家を火矢で焼き、出てきた四郎を討ち取った。",
     "sourceIds": ["shiro-hattosho", "hosokawa-tadatoshi-letter-1638"],
     "sourceLocation": "四郎法度書（寛永15年2月1日付）、細川忠利書状（1638年3月1日付）"
+  },
+  {
+    "id": "execution-of-goemon",
+    "title": "三条河原の釜",
+    "mythologyIds": ["early-modern-japan"],
+    "figureIds": ["ishikawa-goemon"],
+    "summary": "文禄3年（1594年）8月、京都の三条河原で盗賊の一味が処刑された。頭目の一人は釜で煎られ、仲間は磔にされたという。宣教師の注釈は、油で煮られた者の名を石川五右衛門と伝える。",
+    "sourceIds": ["wikipedia-ja-ishikawa-goemon"],
+    "sourceLocation": "史料についての節"
   }
 ]

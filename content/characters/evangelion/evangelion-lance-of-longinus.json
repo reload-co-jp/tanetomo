@@ -1,0 +1,181 @@
+{
+  "id": "evangelion-lance-of-longinus",
+  "slug": "evangelion-lance-of-longinus",
+  "kind": "setting",
+  "name": "ロンギヌスの槍",
+  "reading": "ろんぎぬすのやり",
+  "workId": "evangelion",
+  "spoiler": "ネルフ本部地下の描写",
+  "seoTitle": "ロンギヌスの槍（エヴァンゲリオン）の元ネタは？イエスを突いた聖槍",
+  "seoDescription": "『新世紀エヴァンゲリオン』のロンギヌスの槍の元ネタは、十字架のイエスを突いた聖槍。『ヨハネによる福音書』の記述と、兵士の名が生まれた経緯、作品の設定を比べます。",
+  "hook": {
+    "text": "使徒を貫く最強の槍の名は、十字架のイエスを突いた一人の兵士に由来する。だが福音書を開いても、「ロンギヌス」という名はどこにもない。",
+    "claimIds": [
+      "evangelion-lance-of-longinus-work",
+      "evangelion-lance-of-longinus-throw",
+      "evangelion-lance-of-longinus-john",
+      "evangelion-lance-of-longinus-name"
+    ]
+  },
+  "description": {
+    "text": "使徒の始祖アダムとともに見つかった巨大な槍。使徒やエヴァを守るA.T.フィールドを無効にする力をもち、地下のリリスの胸にも突き立てられる。",
+    "claimIds": [
+      "evangelion-lance-of-longinus-work",
+      "evangelion-lance-of-longinus-lilith"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "十字架上のイエスを突いた槍の名を借りた武器。磔にされたリリスの胸に槍が刺さる光景は、福音書の場面と重なる。一方、A.T.フィールドを破る力や、宇宙から来た存在とともにあったという来歴は作品独自の設定である。",
+    "claimIds": [
+      "evangelion-lance-of-longinus-work",
+      "evangelion-lance-of-longinus-lilith",
+      "evangelion-lance-of-longinus-john",
+      "evangelion-lance-of-longinus-name",
+      "evangelion-lance-of-longinus-cmp"
+    ]
+  },
+  "originNoun": "聖書と伝承",
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "longinus",
+      "label": "聖槍",
+      "inWork": {
+        "text": "A.T.フィールドを無効化する槍。",
+        "claimIds": ["evangelion-lance-of-longinus-work"]
+      },
+      "inMyth": {
+        "text": "兵士がイエスの脇腹を突いた槍で、のちに聖槍と呼ばれた。",
+        "claimIds": [
+          "evangelion-lance-of-longinus-john",
+          "evangelion-lance-of-longinus-name"
+        ]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "longinus",
+      "label": "十字架と槍",
+      "inWork": {
+        "text": "磔にされたリリスの胸に刺さっている。",
+        "claimIds": ["evangelion-lance-of-longinus-lilith"]
+      },
+      "inMyth": {
+        "text": "十字架上のイエスの脇腹が槍で突かれた。",
+        "claimIds": ["evangelion-lance-of-longinus-john"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "福音書の槍そのものには、不思議な力は語られない。兵士に名前がつき、槍が聖遺物として敬われるようになったのは後の時代である。作品の槍は、その伝説化した「聖槍」のイメージの先にある。",
+      "claimIds": [
+        "evangelion-lance-of-longinus-john",
+        "evangelion-lance-of-longinus-name",
+        "evangelion-lance-of-longinus-work",
+        "evangelion-lance-of-longinus-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "突かれた相手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "十字架に磔にされたリリス",
+        "claimIds": ["evangelion-lance-of-longinus-lilith"]
+      },
+      "inMyth": {
+        "text": "十字架上のイエス",
+        "claimIds": ["evangelion-lance-of-longinus-john"]
+      }
+    },
+    {
+      "label": "槍の名",
+      "verdict": "common",
+      "inWork": {
+        "text": "ロンギヌスの槍",
+        "claimIds": ["evangelion-lance-of-longinus-work"]
+      },
+      "inMyth": {
+        "text": "兵士ロンギヌスの名で伝わる",
+        "claimIds": ["evangelion-lance-of-longinus-name"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "original",
+      "inWork": {
+        "text": "A.T.フィールドを無効化する",
+        "claimIds": ["evangelion-lance-of-longinus-work"]
+      }
+    },
+    {
+      "label": "投げる場面",
+      "verdict": "original",
+      "inWork": {
+        "text": "衛星軌道上の使徒を貫く",
+        "claimIds": ["evangelion-lance-of-longinus-throw"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "evangelion-lance-of-longinus-work",
+      "text": "アダム、裏死海文書とともに「白き月」の中にあった槍。A.T.フィールドを無効化する力をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lance-of-longinus-lilith",
+      "text": "物語の後半では、磔にされたリリスの胸に刺さり、その活動を抑えている。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lance-of-longinus-throw",
+      "text": "零号機が投げ、衛星軌道上の第15使徒を倒した。",
+      "classification": "creative",
+      "sourceIds": ["work-evangelion", "wikipedia-ja-evangelion-angels"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の使徒の記事（衛星軌道上から精神攻撃をしかけた使徒の項）で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lance-of-longinus-john",
+      "text": "一人の兵士が槍でイエスの脇腹を突くと、血と水が出た。兵士の名は記されていない。",
+      "classification": "fact",
+      "sourceIds": ["gospel-of-john"],
+      "verificationStatus": "verified",
+      "sourceLocation": "19:34"
+    },
+    {
+      "id": "evangelion-lance-of-longinus-name",
+      "text": "兵士の名ロンギヌスは外典『ニコデモ福音書』に初めて現れる。その槍は「聖槍」と呼ばれる。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-en-longinus"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭と「Origins」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "evangelion-lance-of-longinus-cmp",
+      "text": "十字架の巨人の胸を槍が貫く図は、磔のイエスと槍の場面を思い起こさせる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-evangelion",
+    "wikipedia-ja-evangelion",
+    "wikipedia-ja-evangelion-angels",
+    "gospel-of-john",
+    "wikipedia-en-longinus"
+  ],
+  "articleIds": []
+}
