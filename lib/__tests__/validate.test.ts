@@ -652,3 +652,62 @@ describe("repository content", () => {
     expect(all.filter((i) => i.level === "error")).toEqual([])
   })
 })
+
+describe("セリフ（kind: line）", () => {
+  const evidence = { text: "本文", claimIds: ["c"] }
+  const entry = (overrides: Record<string, unknown> = {}) =>
+    characterSchema.parse({
+      id: "speaker",
+      slug: "speaker",
+      name: "話し手",
+      workId: "w",
+      description: evidence,
+      motifs: [{ aspect: "line", label: "元ネタ", inWork: evidence }],
+      comparisonPoints: [
+        { label: "観点", verdict: "original", inWork: evidence },
+      ],
+      claims: [
+        {
+          id: "c",
+          text: "作品の設定",
+          classification: "creative",
+          sourceIds: ["theogony"],
+          verificationStatus: "partially_verified",
+          note: "未照合",
+        },
+      ],
+      sourceIds: ["theogony"],
+      ...overrides,
+    })
+  const line = (overrides: Record<string, unknown> = {}) =>
+    entry({
+      id: "line",
+      slug: "line",
+      kind: "line",
+      speakerId: "speaker",
+      workLocation: "第1話",
+      ...overrides,
+    })
+  const lineErrors = (...characters: ReturnType<typeof entry>[]) =>
+    errors(data({ characters })).filter((m) =>
+      /^(speakerId|workLocation|verbatim)/.test(m)
+    )
+
+  it("話し手と該当箇所があれば通る", () => {
+    expect(lineErrors(entry(), line())).toEqual([])
+  })
+
+  it("話し手・該当箇所の欠落を検出する", () => {
+    expect(
+      lineErrors(line({ speakerId: undefined, workLocation: undefined }))
+    ).toHaveLength(2)
+  })
+
+  it("別の作品の話し手を検出する", () => {
+    expect(lineErrors(entry({ workId: "other" }), line())).toHaveLength(1)
+  })
+
+  it("未確認のセリフを原文どおりの引用にできない", () => {
+    expect(lineErrors(entry(), line({ verbatim: true }))).toHaveLength(1)
+  })
+})

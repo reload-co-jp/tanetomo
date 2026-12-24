@@ -333,11 +333,11 @@ export const workSchema = z.object({
 export type Work = z.infer<typeof workSchema>
 
 // ---------------------------------------------------------------------------
-// キャラクター・設定・事件（作品の要素）
+// キャラクター・設定・事件・セリフ（作品の要素）
 //   サイトの基本単位。「名前 → 名前の由来 → モチーフ（元ネタ）
 //   → 原典での姿 → 作品との違い」の順で説明する。
 //   登場人物だけでなく、作品の設定（場所・組織・道具など）や
-//   作中の事件・出来事も kind で区別して同じ形式で扱う。
+//   作中の事件・出来事、セリフも kind で区別して同じ形式で扱う。
 // ---------------------------------------------------------------------------
 
 /** 元ネタ解説の対象の種類 */
@@ -345,6 +345,7 @@ export const entryKinds = {
   character: { label: "キャラクター", en: "Character" },
   setting: { label: "設定", en: "Setting" },
   event: { label: "事件", en: "Event" },
+  line: { label: "セリフ", en: "Line" },
 } as const
 export type EntryKind = keyof typeof entryKinds
 
@@ -362,6 +363,7 @@ export const motifAspects = {
   place: "場所・地名",
   organization: "組織・集団",
   plot: "筋立て・展開",
+  line: "セリフ",
 } as const
 
 /**
@@ -405,7 +407,7 @@ const evidenceText = z.object({
 export const characterSchema = z.object({
   id,
   slug: id,
-  /** 対象の種類（キャラクター・設定・事件）。省略時はキャラクター */
+  /** 対象の種類（キャラクター・設定・事件・セリフ）。省略時はキャラクター */
   kind: z
     .enum(Object.keys(entryKinds) as [EntryKind, ...EntryKind[]])
     .default("character"),
@@ -413,6 +415,18 @@ export const characterSchema = z.object({
   reading: z.string().optional(),
   alternativeNames: z.array(z.string()).default([]),
   workId: id,
+  /** セリフの話し手（kind が line のとき）。同じ作品のキャラクターの id */
+  speakerId: id.optional(),
+  /**
+   * セリフを原作のとおりに引用しているか（kind が line のとき）。
+   * true にできるのは、作品本編で一字一句を確認し、workLocation を示せる場合だけ。
+   * false のときは name に要旨を書き、引用符を付けずに表示する
+   */
+  verbatim: z.boolean().default(false),
+  /** 作品での該当箇所（例: 「原作第25〜34巻」「マイルームのボイス」） */
+  workLocation: z.string().min(1).optional(),
+  /** ネタバレの範囲（例: 「合従軍編の結末」）。指定するとページ冒頭に注意書きを出す */
+  spoiler: z.string().min(1).optional(),
   /**
    * 導入（任意）。検索などで初めてページに来た読者向けの「つかみ」。
    * 作品と原典のギャップや意外な共通点を、問いかけや対比で示す。

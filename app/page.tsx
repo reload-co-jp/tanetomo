@@ -194,7 +194,7 @@ const Page = () => {
         id="characters"
         more={{
           href: paths.characters(),
-          label: "すべてのキャラクター・設定・事件",
+          label: "すべてのキャラクター・設定・事件・セリフ",
         }}
       >
         {characters.length > 0 ? (

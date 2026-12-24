@@ -6,9 +6,21 @@ import {
   type EntryKind,
 } from "./content/schema"
 
-/** 種類の表示名（キャラクター・設定・事件） */
+/** 種類の表示名（キャラクター・設定・事件・セリフ） */
 export const kindLabel = (entry: Pick<Character, "kind">) =>
   entryKinds[entry.kind].label
+
+/**
+ * 文中での呼び方。キャラクターは名前のまま、設定・事件と原文どおりのセリフは
+ * 「設定「ラピュタ」」の形にする。要旨で示すセリフは、原文の引用と
+ * 誤解されないよう引用符を付けない。
+ */
+export const entrySubject = (
+  entry: Pick<Character, "kind" | "name" | "verbatim">
+) =>
+  entry.kind === "character" || (entry.kind === "line" && !entry.verbatim)
+    ? entry.name
+    : `${kindLabel(entry)}「${entry.name}」`
 
 /**
  * 一覧に含まれる種類を「キャラクター・設定」のようにまとめた表示名。
@@ -24,7 +36,7 @@ export const kindsLabel = (entries: Pick<Character, "kind">[]) => {
     .join("・")
 }
 
-/** 種類ごとにまとめる（キャラクター → 設定 → 事件 の順。空の種類は除く） */
+/** 種類ごとにまとめる（キャラクター → 設定 → 事件 → セリフ の順。空の種類は除く） */
 export const groupByKind = <T extends Pick<Character, "kind">>(entries: T[]) =>
   (Object.keys(entryKinds) as EntryKind[])
     .map((kind) => ({

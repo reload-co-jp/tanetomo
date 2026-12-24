@@ -655,5 +655,27 @@
     "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0%E3%81%AE%E7%99%BB%E5%A0%B4%E4%BA%BA%E7%89%A9%E4%B8%80%E8%A6%A7",
     "urlLabel": "Wikipedia 日本語版",
     "notes": "登場人物の設定の確認に使用。原作での照合は未実施。"
+  },
+  {
+    "id": "wikipedia-ja-kingdom",
+    "title": "キングダム（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%80%E3%83%A0_(%E6%BC%AB%E7%94%BB)",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "各編のあらすじと収録巻の確認に使用。原作での照合は未実施。"
+  },
+  {
+    "id": "appmedia-fgo-marie-voice",
+    "title": "【FGO】マリーのセリフ・ボイスと再臨画像・プロフィール",
+    "author": "AppMedia",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月24日閲覧",
+    "url": "https://appmedia.jp/fategrandorder/75727702",
+    "urlLabel": "AppMedia",
+    "notes": "ゲーム内ボイスの内容の確認に使用。攻略サイトによる書き起こしで、表記は公式のものではない。ゲーム本編での照合は未実施。"
   }
 ]

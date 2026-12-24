@@ -78,7 +78,7 @@ export const buildSearchIndex = (): SearchEntry[] => [
     ].filter(Boolean),
     body: "",
   })),
-  // キャラクター・設定・事件の名前、作品名、元ネタ名のどれからでも見つけられるようにする
+  // キャラクター・設定・事件・セリフの名前、作品名、元ネタ名のどれからでも見つけられるようにする
   ...getCharacters().map((c) => {
     const work = getWorksByIds([c.workId])[0]
     return {

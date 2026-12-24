@@ -240,9 +240,9 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
 
 警告と改善候補（info）はビルドを止めませんが、エラーがあると `pnpm validate`（CI の Check ワークフローと `pnpm build` の prebuild）が失敗します。
 
-## キャラクター・設定・事件の追加方法
+## キャラクター・設定・事件・セリフの追加方法
 
-`content/characters/<作品>/<slug>.json` を作成します。登場人物だけでなく、作品の設定（場所・組織・道具・世界観など）や作中の事件・出来事も同じ形式で扱えます。種類は `kind` で指定します（`character`＝キャラクター〔既定〕／`setting`＝設定／`event`＝事件）。種類に応じて一覧・作品ページでの分類、見出し、パンくず、検索結果のラベル、構造化データ（Person / Thing / Event）が切り替わります。作品の設定は `creative`（出典は作品）、原典の内容は `fact` など出典付きの主張で根拠を示します。`motifs[].inMyth` には出典付きの主張が必須です。
+`content/characters/<作品>/<slug>.json` を作成します。登場人物だけでなく、作品の設定（場所・組織・道具・世界観など）や作中の事件・出来事、セリフも同じ形式で扱えます。種類は `kind` で指定します（`character`＝キャラクター〔既定〕／`setting`＝設定／`event`＝事件／`line`＝セリフ）。種類に応じて一覧・作品ページでの分類、見出し、パンくず、検索結果のラベル、構造化データ（Person / Thing / Event / Quotation）が切り替わります。作品の設定は `creative`（出典は作品）、原典の内容は `fact` など出典付きの主張で根拠を示します。`motifs[].inMyth` には出典付きの主張が必須です。
 
 ```json
 {
@@ -285,7 +285,7 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
 }
 ```
 
-`aspect` は `name`（名前）・`title`（称号）・`appearance`（外見）・`ability`（能力）・`weapon`（武器・道具）・`role`（立場）・`personality`（性格）・`episode`（エピソード）・`setting`（設定）・`place`（場所・地名）・`organization`（組織・集団）・`plot`（筋立て・展開）。最初のモチーフが「主な元ネタ」になります。記事側で `characterIds` を指定すると、記事冒頭にそのキャラクター（設定・事件も可）の元ネタ早見が表示されます。
+`aspect` は `name`（名前）・`title`（称号）・`appearance`（外見）・`ability`（能力）・`weapon`（武器・道具）・`role`（立場）・`personality`（性格）・`episode`（エピソード）・`setting`（設定）・`place`（場所・地名）・`organization`（組織・集団）・`plot`（筋立て・展開）・`line`（セリフ）。最初のモチーフが「主な元ネタ」になります。記事側で `characterIds` を指定すると、記事冒頭にそのキャラクター（設定・事件も可）の元ネタ早見が表示されます。
 
 `comparisonPoints` は元ネタとの比較表です。生まれ・武器・人物関係・最期など、読者が比べたい観点を `label` に書き、3〜5件を目安に登録します。`inWork`・`inMyth` は 40 字程度までの短い文にし、`claimIds` で参照する主張に書かれている範囲だけを書きます。`verdict` は次の4種類です。
 
@@ -298,7 +298,15 @@ Claim の ID は全記事で一意にします（`<記事slug>-<名前>` を推�
 
 `inMyth` には `motifs[].inMyth` と同じく、出典付きの主張（`fact` / `scholarship` / `variant`）が必要です。
 
-設定の例は `content/characters/laputa/laputa-laputa.json`（ラピュタ）、事件の例は `content/characters/record-of-ragnarok/record-of-ragnarok-ragnarok.json`（ラグナロク）を参照してください。URL はキャラクターと共通の `/characters/<slug>/` です。
+セリフ（`kind: "line"`）は次の項目を使います。元ネタが1つで短く済むセリフは、単独ページにせず、話し手のキャラクターの `motifs` に `aspect: "line"` で書きます。
+
+- `speakerId`（必須）：話し手。同じ作品のキャラクターの id。話し手のページにもセリフへのリンクが自動で表示されます
+- `workLocation`（必須）：作品での該当箇所（巻・話、場面など）。事件にも書けます
+- `verbatim`：`true` にすると `name` を原文どおりの引用として「」付きで扱います。作品本編で一字一句を確認した場合だけ指定できます（`description` に `verified` の `creative` の主張が必要）。省略時は `name` に要旨を書き、引用符は付けません
+
+`spoiler` にネタバレの範囲（例：「合従軍編の結末」）を書くと、ページ冒頭に注意書きが表示されます。種類を問わず使えます。
+
+設定の例は `content/characters/laputa/laputa-laputa.json`（ラピュタ）、事件の例は `content/characters/record-of-ragnarok/record-of-ragnarok-ragnarok.json`（ラグナロク）、セリフの例は `content/characters/fate-grand-order/fgo-marie-brioche.json` を参照してください。URL はキャラクターと共通の `/characters/<slug>/` です。
 
 ### 画像
 

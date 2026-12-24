@@ -1,0 +1,119 @@
+{
+  "id": "fgo-marie-brioche",
+  "slug": "fgo-marie-brioche",
+  "kind": "line",
+  "name": "ブリオッシュ好きを語るセリフ",
+  "reading": "ぶりおっしゅずきをかたるせりふ",
+  "alternativeNames": ["パンがなければお菓子を食べればいい"],
+  "workId": "fate-grand-order",
+  "speakerId": "fgo-marie-antoinette",
+  "workLocation": "マリー・アントワネット〔ライダー〕のマイルームのボイス",
+  "seoTitle": "FGOマリーのブリオッシュのセリフの元ネタは？ルソー『告白』の逸話",
+  "seoDescription": "『Fate/Grand Order』のマリー・アントワネットがブリオッシュ好きを語るセリフの元ネタを解説。「パンがなければお菓子を食べればいい」のもとになった、ルソー『告白』の「さる大公妃」の話と比べます。",
+  "hook": {
+    "text": "王妃マリーは、ブリオッシュが好きだと屈託なく話す。思い出すのは、あの「パンがなければお菓子を食べればいい」だ。ところが、この話を自伝に書いたルソーは、王妃の名前などひとことも出していない。",
+    "claimIds": ["fgo-brioche-work", "fgo-brioche-myth"]
+  },
+  "description": {
+    "text": "ライダーのサーヴァント、マリー・アントワネットがマイルームで聞かせる一言。ブリオッシュはおいしくて好きだと話し、それがどうかしたのかと、不思議そうに聞き返す。",
+    "claimIds": ["fgo-brioche-work"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "「パンがなければお菓子（ブリオッシュ）を食べればいい」という有名な言葉を思わせるセリフである。逸話の冷たい一言をそのまま言わせるのではなく、ただの好物の話に変えている。",
+    "claimIds": ["fgo-brioche-work", "fgo-brioche-myth", "fgo-brioche-cmp"]
+  },
+  "originNoun": "逸話",
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "marie-antoinette",
+      "label": "ブリオッシュの逸話",
+      "inWork": {
+        "text": "ブリオッシュはおいしくて好きだと話し、不思議そうに聞き返す。",
+        "claimIds": ["fgo-brioche-work"]
+      },
+      "inMyth": {
+        "text": "ルソーは『告白』第6巻で、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の言葉を思い出している。大公妃の名前は書いていない。",
+        "claimIds": ["fgo-brioche-myth"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ルソーの話のブリオッシュは、民の暮らしを知らない貴人の象徴である。作品のセリフでは、同じブリオッシュが王妃の素直な好物になる。聞き返す言い方は、逸話の悪い印象を本人が知らないかのようにも聞こえる。",
+      "claimIds": ["fgo-brioche-work", "fgo-brioche-myth", "fgo-brioche-cmp"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "ブリオッシュ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "おいしくて好きな食べ物",
+        "claimIds": ["fgo-brioche-work"]
+      },
+      "inMyth": {
+        "text": "パンのない農民が代わりに食べればよいもの",
+        "claimIds": ["fgo-brioche-myth"]
+      }
+    },
+    {
+      "label": "話し手",
+      "verdict": "different",
+      "inWork": {
+        "text": "マリー・アントワネット",
+        "claimIds": ["fgo-brioche-work"]
+      },
+      "inMyth": {
+        "text": "名を伏せた「さる大公妃」",
+        "claimIds": ["fgo-brioche-myth"]
+      }
+    },
+    {
+      "label": "パンのない民への言葉",
+      "verdict": "different",
+      "inWork": {
+        "text": "自分の好物の話で、民には触れない",
+        "claimIds": ["fgo-brioche-work"]
+      },
+      "inMyth": {
+        "text": "農民にパンがないと聞いての返事",
+        "claimIds": ["fgo-brioche-myth"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgo-brioche-work",
+      "text": "マリー・アントワネット〔ライダー〕のマイルームのボイスに、ブリオッシュはおいしくて好きだと話し、聞き返すセリフがある。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order", "appmedia-fgo-marie-voice"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "AppMedia：マイルームのボイス【共通】",
+      "note": "攻略サイトの書き起こしで内容を確認。書き起こしの表記はサイトによって異なり、ゲーム本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "fgo-brioche-myth",
+      "text": "ルソーは、パンを買いに店へ入れなかったときのことを書く中で、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の言葉を、名前を明かさずに記している。",
+      "classification": "fact",
+      "sourceIds": ["rousseau-confessions"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『告白』第6巻"
+    },
+    {
+      "id": "fgo-brioche-cmp",
+      "text": "セリフはこの逸話を踏まえ、非情な一言を素直な好物の話へ置きかえていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの逸話を元ネタと明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-fate-grand-order",
+    "appmedia-fgo-marie-voice",
+    "rousseau-confessions"
+  ],
+  "articleIds": []
+}
