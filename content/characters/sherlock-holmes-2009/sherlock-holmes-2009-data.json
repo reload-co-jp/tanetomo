@@ -1,0 +1,155 @@
+{
+  "id": "sherlock-holmes-2009-data",
+  "slug": "sherlock-holmes-2009-data",
+  "kind": "line",
+  "name": "資料がないうちの推理を戒めるセリフ",
+  "alternativeNames": ["データもないのに理論を立てるのは重大な誤り"],
+  "workId": "sherlock-holmes-2009",
+  "speakerId": "sherlock-holmes-2009-holmes",
+  "workLocation": "推理の心得を語る場面",
+  "seoTitle": "映画『シャーロック・ホームズ』の名言の元ネタは？『ボヘミアの醜聞』との違い",
+  "seoDescription": "2009年の映画でホームズが語る、資料がないうちに理論を立てるなという教えは、原作『ボヘミアの醜聞』の言葉がもと。原作の場面と、映画での使われ方を比べます。",
+  "hook": {
+    "text": "殴り合いも爆発も辞さない、型破りな映画のホームズ。だが、推理の心得を語る言葉は、意外なほど原作に忠実だ。もとになったのは、アイリーン・アドラーが登場するあの短編である。",
+    "claimIds": [
+      "sherlock-holmes-2009-data-w",
+      "sherlock-holmes-2009-data-f1",
+      "sherlock-holmes-2009-data-f2"
+    ]
+  },
+  "description": {
+    "text": "ホームズが、資料がそろわないうちに理論を立てるのは大きな誤りで、事実のほうを理論に合わせてねじ曲げるようになると説くセリフ。",
+    "claimIds": ["sherlock-holmes-2009-data-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『ボヘミアの醜聞』でホームズがワトソンに言う言葉を、ほぼそのまま使ったセリフである。",
+    "claimIds": [
+      "sherlock-holmes-2009-data-w",
+      "sherlock-holmes-2009-data-f1",
+      "sherlock-holmes-2009-data-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "sherlock-holmes",
+      "label": "『ボヘミアの醜聞』の言葉",
+      "inWork": {
+        "text": "資料がないうちに理論を立てれば、事実をねじ曲げるようになると説く。",
+        "claimIds": ["sherlock-holmes-2009-data-w"]
+      },
+      "inMyth": {
+        "text": "『ボヘミアの醜聞』では、差出人不明の手紙の意味を尋ねるワトソンに、ホームズが、まだ資料がない、資料なしに理論を立てるのは大きな誤りだと答える。",
+        "claimIds": ["sherlock-holmes-2009-data-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "映画の事件は、死者がよみがえったかに見える「魔術」である。先に結論を決めるなという教えは、超自然の力だという思いこみを退け、仕掛けを一つずつ暴いていく映画の筋によく合っている。",
+      "claimIds": [
+        "sherlock-holmes-2009-data-w",
+        "sherlock-holmes-2009-data-w2",
+        "sherlock-holmes-2009-data-e"
+      ]
+    },
+    {
+      "text": "原作の短編には、ホームズを出し抜くアイリーン・アドラーが登場する。映画にも彼女が登場しており、言葉と人物の両方を同じ短編から受け継いだ形になる。",
+      "claimIds": [
+        "sherlock-holmes-2009-data-f2",
+        "sherlock-holmes-2009-data-w2",
+        "sherlock-holmes-2009-data-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "教えの内容",
+      "verdict": "common",
+      "inWork": {
+        "text": "資料なしに理論を立てるのは誤り",
+        "claimIds": ["sherlock-holmes-2009-data-w"]
+      },
+      "inMyth": {
+        "text": "資料なしに理論を立てるのは誤り",
+        "claimIds": ["sherlock-holmes-2009-data-f1"]
+      }
+    },
+    {
+      "label": "事件",
+      "verdict": "different",
+      "inWork": {
+        "text": "魔術に見せかけた連続殺人",
+        "claimIds": ["sherlock-holmes-2009-data-w2"]
+      },
+      "inMyth": {
+        "text": "王の写真をめぐる依頼",
+        "claimIds": ["sherlock-holmes-2009-data-f2"]
+      }
+    },
+    {
+      "label": "アイリーン・アドラー",
+      "verdict": "common",
+      "inWork": {
+        "text": "登場する",
+        "claimIds": ["sherlock-holmes-2009-data-w2"]
+      },
+      "inMyth": {
+        "text": "登場し、ホームズを出し抜く",
+        "claimIds": ["sherlock-holmes-2009-data-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-holmes-2009-data-w",
+      "text": "ホームズは、資料を得る前に理論を立てるのは大きな誤りで、理論を事実に合わせる代わりに、事実を理論に合わせてねじ曲げるようになると語る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sherlock-holmes-2009",
+        "wikiquote-en-sherlock-holmes-2009"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Sherlock Holmes (2009 film)」：Holmes",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "sherlock-holmes-2009-data-w2",
+      "text": "ホームズは、超自然的な力をもつと称するブラックウッド卿の儀式殺人を追い、その所業が科学と仕掛けによるものだと明らかにする。アイリーン・アドラーも登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-holmes-2009"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sherlock-holmes-2009-data-f1",
+      "text": "ホームズは、届いた手紙の意味を尋ねるワトソンに、まだ資料がないと答え、資料を得る前に理論を立てるのは大きな誤りで、知らぬ間に事実を理論に合わせてねじ曲げ始めると語る。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ボヘミアの醜聞』第1章"
+    },
+    {
+      "id": "sherlock-holmes-2009-data-f2",
+      "text": "ボヘミア王は、アイリーン・アドラーと写った写真を取り戻すようホームズに依頼する。アイリーンはホームズの策を見破り、写真を持って去った。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ボヘミアの醜聞』第1〜3章"
+    },
+    {
+      "id": "sherlock-holmes-2009-data-e",
+      "text": "映画は原作の推理の心得を引き継ぎ、魔術の謎を理性で解く物語の支えにしていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-holmes-2009",
+    "wikiquote-en-sherlock-holmes-2009",
+    "doyle-scandal-in-bohemia"
+  ],
+  "articleIds": []
+}

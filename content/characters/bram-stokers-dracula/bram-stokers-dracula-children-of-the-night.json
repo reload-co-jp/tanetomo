@@ -1,0 +1,153 @@
+{
+  "id": "bram-stokers-dracula-children-of-the-night",
+  "slug": "bram-stokers-dracula-children-of-the-night",
+  "kind": "line",
+  "name": "狼の声を夜の子らの音楽とたたえるセリフ",
+  "alternativeNames": ["夜の子供たち", "The children of the night"],
+  "workId": "bram-stokers-dracula",
+  "speakerId": "bram-stokers-dracula-dracula",
+  "workLocation": "狼の遠吠えを聞く場面",
+  "seoTitle": "ドラキュラ「夜の子供たち」のセリフの元ネタは？狼の遠吠えと原作第2章",
+  "seoDescription": "1992年の映画『ドラキュラ』で伯爵が狼の遠吠えをたたえるセリフは、ブラム・ストーカーの原作第2章の言葉がもと。城に着いた最初の夜の場面と、映画での使われ方を比べます。",
+  "hook": {
+    "text": "谷の底から響く狼の遠吠え。客が身をすくめる横で、城の主はうっとりと耳を傾ける。130年近く前に書かれたこの一言は、映画でもほとんどそのまま語られる。",
+    "claimIds": [
+      "bram-stokers-dracula-children-of-the-night-w",
+      "bram-stokers-dracula-children-of-the-night-f1"
+    ]
+  },
+  "description": {
+    "text": "狼の遠吠えを聞いたドラキュラ伯爵が、あれは夜の子らだ、なんと美しい音楽を奏でることかとたたえるセリフ。",
+    "claimIds": ["bram-stokers-dracula-children-of-the-night-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作の第2章で、城を訪れたジョナサン・ハーカーに伯爵が語る言葉を、ほぼそのまま使ったセリフである。",
+    "claimIds": [
+      "bram-stokers-dracula-children-of-the-night-w",
+      "bram-stokers-dracula-children-of-the-night-f1",
+      "bram-stokers-dracula-children-of-the-night-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "dracula",
+      "label": "城の最初の夜の言葉",
+      "inWork": {
+        "text": "遠吠えに耳を澄まし、夜の子らの音楽とたたえて笑う。",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-w"]
+      },
+      "inMyth": {
+        "text": "原作では、谷から多くの狼の声が聞こえると伯爵の目が光り、夜の子らの奏でる音楽だと言う。ハーカーの顔に浮かんだ表情を見て、町に住む人には狩人の気持ちは分からないと言い添える。",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の伯爵は、この時点ではまだ正体を明かしていない。恐ろしい声を音楽と呼ぶ一言が、客をもてなす礼儀正しい老人の中にいる、人ならぬ者をのぞかせる。",
+      "claimIds": [
+        "bram-stokers-dracula-children-of-the-night-f1",
+        "bram-stokers-dracula-children-of-the-night-e"
+      ]
+    },
+    {
+      "text": "映画の伯爵は、妻を失った悲しみから吸血鬼になった人物として描かれる。同じ言葉でも、夜の世界に生きるしかない者の孤独がにじんで聞こえる。",
+      "claimIds": [
+        "bram-stokers-dracula-children-of-the-night-w",
+        "bram-stokers-dracula-children-of-the-night-w2",
+        "bram-stokers-dracula-children-of-the-night-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "たとえ",
+      "verdict": "common",
+      "inWork": {
+        "text": "狼は夜の子ら、声は音楽",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-w"]
+      },
+      "inMyth": {
+        "text": "狼は夜の子ら、声は音楽",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-f1"]
+      }
+    },
+    {
+      "label": "言い回し",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "甘い（sweet）音楽と言い添える",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-w"]
+      },
+      "inMyth": {
+        "text": "ただ音楽と言う",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-f1"]
+      }
+    },
+    {
+      "label": "伯爵の過去",
+      "verdict": "different",
+      "inWork": {
+        "text": "妻を失い、神に背いた武将",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-w2"]
+      },
+      "inMyth": {
+        "text": "トルコと戦った武将とだけ語られる",
+        "claimIds": ["bram-stokers-dracula-children-of-the-night-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bram-stokers-dracula-children-of-the-night-w",
+      "text": "狼の遠吠えを聞いた伯爵は、笑いながら、夜の子ら（The children of the night）がなんと甘い音楽を奏でることかと語る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-bram-stokers-dracula",
+        "wikiquote-en-bram-stokers-dracula"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Bram Stoker's Dracula」：Dracula",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "bram-stokers-dracula-children-of-the-night-w2",
+      "text": "1462年、ヴラド・ドラキュラは、戦死したと偽って伝えられた妻エリザベータが自殺したことを知り、神に背いて吸血鬼となる。",
+      "classification": "creative",
+      "sourceIds": ["work-bram-stokers-dracula"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "bram-stokers-dracula-children-of-the-night-f1",
+      "text": "城に着いた夜、谷から多くの狼の遠吠えが聞こえると、伯爵は目を光らせ、「夜の子らだ。なんという音楽を奏でることか」と語る。ハーカーの表情を見て、町に住む者には狩人の気持ちは分からないと言い添える。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第2章"
+    },
+    {
+      "id": "bram-stokers-dracula-children-of-the-night-f2",
+      "text": "ヴァン・ヘルシングは、ドラキュラをかつて大河を越えて何度もトルコの地に軍を進めた武将だと語る。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第25章"
+    },
+    {
+      "id": "bram-stokers-dracula-children-of-the-night-e",
+      "text": "映画は原作の言葉をほぼそのまま用いながら、伯爵の過去を書き加えたことで、言葉の響きを変えていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-bram-stokers-dracula",
+    "wikiquote-en-bram-stokers-dracula",
+    "stoker-dracula"
+  ],
+  "articleIds": []
+}

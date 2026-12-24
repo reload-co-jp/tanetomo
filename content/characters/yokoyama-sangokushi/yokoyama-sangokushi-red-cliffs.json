@@ -1,0 +1,188 @@
+{
+  "id": "yokoyama-sangokushi-red-cliffs",
+  "slug": "yokoyama-sangokushi-red-cliffs",
+  "kind": "event",
+  "name": "赤壁の戦い",
+  "reading": "せきへきのたたかい",
+  "alternativeNames": ["赤壁", "連環の計", "苦肉の計"],
+  "workId": "yokoyama-sangokushi",
+  "workLocation": "原作第25巻前後",
+  "spoiler": "赤壁の戦いの結末",
+  "seoTitle": "赤壁の戦い（横山光輝『三国志』）の元ネタは？連環の計・苦肉の計と史実",
+  "seoDescription": "横山光輝『三国志』の赤壁の戦いで使われる連環の計や苦肉の計は、どこまで史実か。『三国志演義』と正史の記述を並べ、龐統や孔明の役割がどう加わったのかを比べます。",
+  "hook": {
+    "text": "味方を杖で打って敵を欺く苦肉の計。船を鎖でつながせる連環の計。赤壁の戦いを彩る計略のうち、歴史書にはっきり書かれているのは、偽りの降伏と火攻めだけである。",
+    "claimIds": [
+      "yokoyama-sangokushi-red-cliffs-w",
+      "yokoyama-sangokushi-red-cliffs-f1",
+      "yokoyama-sangokushi-red-cliffs-f2",
+      "yokoyama-sangokushi-red-cliffs-f3"
+    ]
+  },
+  "description": {
+    "text": "南へ攻め下る曹操の大軍を、孫権と劉備の連合軍が迎え撃つ大決戦。呉の周瑜が指揮をとり、黄蓋の苦肉の計、龐統の連環の計などが重なって、曹操は大敗を喫する。",
+    "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "『三国志演義』の赤壁の戦いをもとにした出来事である。偽りの降伏と火攻めは正史にもあるが、苦肉の計や龐統の連環の計は演義の筋立てで、作品もそれを受け継いでいる。",
+    "claimIds": [
+      "yokoyama-sangokushi-red-cliffs-w",
+      "yokoyama-sangokushi-red-cliffs-f1",
+      "yokoyama-sangokushi-red-cliffs-f2",
+      "yokoyama-sangokushi-red-cliffs-f3",
+      "yokoyama-sangokushi-red-cliffs-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "zhuge-liang",
+      "label": "『三国志演義』の計略戦",
+      "inWork": {
+        "text": "黄蓋が苦肉の計を引き受け、龐統が曹操に連環の計を勧める。",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+      },
+      "inMyth": {
+        "text": "演義では、黄蓋がわざと杖で打たれて曹操に降伏を信じさせ、龐統が船酔い対策と偽って船を鉄の環でつながせる。孔明は祭壇を築き、東南の風を祈る。",
+        "claimIds": [
+          "yokoyama-sangokushi-red-cliffs-f2",
+          "yokoyama-sangokushi-red-cliffs-f3"
+        ]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "cao-cao",
+      "label": "正史の赤壁の戦い",
+      "inWork": {
+        "text": "孫権・劉備の連合軍に敗れ、曹操軍は弱体化する。",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+      },
+      "inMyth": {
+        "text": "正史の周瑜伝では、曹操の船団が互いに接しているのを見た黄蓋が火攻めを勧め、偽って降伏を申し入れ、船に火を放って曹操軍を破った。",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "正史では、曹操の船ははじめから互いに接して並んでおり、龐統が進言してつながせたとは書かれていない。演義は、偶然の弱点を、軍師たちの仕掛けた罠に変えたといえる。",
+      "claimIds": [
+        "yokoyama-sangokushi-red-cliffs-f1",
+        "yokoyama-sangokushi-red-cliffs-f3",
+        "yokoyama-sangokushi-red-cliffs-e"
+      ]
+    },
+    {
+      "text": "東南の風も、正史の注が引く『江表伝』に、戦いの日に強く吹いたと記されている。演義はこれを孔明の祈りの力とし、物語の主役を周瑜から孔明へ引き寄せた。",
+      "claimIds": [
+        "yokoyama-sangokushi-red-cliffs-f2",
+        "yokoyama-sangokushi-red-cliffs-f4",
+        "yokoyama-sangokushi-red-cliffs-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "火攻めと偽りの降伏",
+      "verdict": "common",
+      "inWork": {
+        "text": "黄蓋が決死の計略を成功させる",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+      },
+      "inMyth": {
+        "text": "黄蓋が降伏を偽り、火を放つ",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-f1"]
+      }
+    },
+    {
+      "label": "苦肉の計",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "周瑜の案を黄蓋が引き受ける",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+      },
+      "inMyth": {
+        "text": "演義では黄蓋が自ら願い出る。正史の本文にはない",
+        "claimIds": [
+          "yokoyama-sangokushi-red-cliffs-f2",
+          "yokoyama-sangokushi-red-cliffs-f1"
+        ]
+      }
+    },
+    {
+      "label": "連環の計",
+      "verdict": "common",
+      "inWork": {
+        "text": "龐統が曹操に勧める",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-w"]
+      },
+      "inMyth": {
+        "text": "演義で龐統が曹操に勧める",
+        "claimIds": ["yokoyama-sangokushi-red-cliffs-f3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-w",
+      "text": "赤壁の戦いで、周瑜は呉の水軍を指揮する。黄蓋は周瑜の提案した苦肉の計を引き受け、決死の計略を成功させる。龐統は蔣幹を欺いて曹操のもとへ赴き、連環の計を進言する。この戦いで曹操軍は弱体化する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：劉備、龐統、周瑜、黄蓋、蔣幹の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-f1",
+      "text": "周瑜の部将の黄蓋は、曹操軍の船が前後に接しているのを見て、焼き討ちを勧めた。薪草を積んだ船を用意し、偽って降伏を申し入れて近づき、火を放った。強い風で火は岸の陣営まで燃え広がり、曹操軍は敗走した。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻54 呉書 周瑜伝"
+    },
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-f2",
+      "text": "黄蓋は自ら苦肉の計を願い出て、諸将の前で周瑜に打たれる。孔明は七星壇で三日三晩の東南の風を祈ると周瑜に約束する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第46回・第49回"
+    },
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-f3",
+      "text": "龐統は曹操に、北の兵は船に慣れず病になるから、船を三十隻、五十隻ごとに鉄の環でつなぎ板を渡せばよいと勧め、曹操は喜んで従った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第47回"
+    },
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-f4",
+      "text": "裴松之の注が引く『江表伝』は、戦いの日に東南の風が激しく吹いたと記す。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻54 呉書 周瑜伝の注（『江表伝』）"
+    },
+    {
+      "id": "yokoyama-sangokushi-red-cliffs-e",
+      "text": "演義は、正史にある船の配置や風を、軍師たちの計略と孔明の力に読みかえたと考えられる。作品はその筋立てを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "原典どうしの比較にもとづく編集部の解釈。"
+    }
+  ],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "sanguozhi",
+    "sanguo-yanyi"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,147 @@
+{
+  "id": "hook-1991-to-live",
+  "slug": "hook-1991-to-live",
+  "kind": "line",
+  "name": "生きることこそ大冒険だと語るセリフ",
+  "alternativeNames": ["To live will be an awfully big adventure"],
+  "workId": "hook-1991",
+  "speakerId": "hook-1991-peter-banning",
+  "workLocation": "結末の場面",
+  "spoiler": "結末",
+  "seoTitle": "映画『フック』最後のセリフの元ネタは？「死ぬことは大冒険」を裏返す",
+  "seoDescription": "映画『フック』の結びで、生きることは大冒険だと語るピーターのセリフは、原作『ピーター・パンとウェンディ』の「死ぬことは大冒険」を裏返したもの。二つの場面を比べます。",
+  "hook": {
+    "text": "溺れ死ぬ寸前の岩の上で、原作のピーター・パンは、死ぬことはすごい大冒険だと微笑む。80年後の映画は、大人になった彼に、たった一語を入れかえた言葉を言わせて幕を閉じる。",
+    "claimIds": ["hook-1991-to-live-w", "hook-1991-to-live-f1"]
+  },
+  "description": {
+    "text": "冒険は終わったのだねと声をかけるウェンディに、ピーターが、生きることこそすごい大冒険だと答える。映画を締めくくるセリフである。",
+    "claimIds": ["hook-1991-to-live-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作の第8章で、死を前にしたピーター・パンの心に響く言葉（To die will be an awfully big adventure）の、「死ぬ」を「生きる」に入れかえたセリフである。",
+    "claimIds": [
+      "hook-1991-to-live-w",
+      "hook-1991-to-live-f1",
+      "hook-1991-to-live-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "peter-pan",
+      "label": "人魚の礁湖での言葉",
+      "inWork": {
+        "text": "生きることこそ、すごい大冒険だと答える。",
+        "claimIds": ["hook-1991-to-live-w"]
+      },
+      "inMyth": {
+        "text": "原作のピーターは、潮が満ちてくる岩の上に取り残され、一度は身を震わせるが、次の瞬間には微笑んで立つ。胸の内の太鼓は、死ぬことはすごい大冒険だろうと鳴っていた。",
+        "claimIds": ["hook-1991-to-live-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の言葉は、死さえ遊びのように迎える、大人にならない少年の勇ましさと危うさを示す。映画のピーターは、親になり、失いかけた家族を取り戻したあとで、その言葉を裏返す。大人として生きることを選んだ彼の答えになっている。",
+      "claimIds": [
+        "hook-1991-to-live-w",
+        "hook-1991-to-live-w2",
+        "hook-1991-to-live-f1",
+        "hook-1991-to-live-e"
+      ]
+    },
+    {
+      "text": "映画では、フック船長との決闘でも、死を冒険にたとえる言葉が交わされる。結びの一言は、その決闘への返事としても聞こえる。",
+      "claimIds": ["hook-1991-to-live-w3", "hook-1991-to-live-e"]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "大冒険とされるもの",
+      "verdict": "different",
+      "inWork": {
+        "text": "生きること",
+        "claimIds": ["hook-1991-to-live-w"]
+      },
+      "inMyth": {
+        "text": "死ぬこと",
+        "claimIds": ["hook-1991-to-live-f1"]
+      }
+    },
+    {
+      "label": "言う場面",
+      "verdict": "different",
+      "inWork": {
+        "text": "家族のもとへ帰ったあと",
+        "claimIds": ["hook-1991-to-live-w"]
+      },
+      "inMyth": {
+        "text": "潮が満ちる岩の上",
+        "claimIds": ["hook-1991-to-live-f1"]
+      }
+    },
+    {
+      "label": "言い回し",
+      "verdict": "common",
+      "inWork": {
+        "text": "すごい大冒険",
+        "claimIds": ["hook-1991-to-live-w"]
+      },
+      "inMyth": {
+        "text": "すごい大冒険",
+        "claimIds": ["hook-1991-to-live-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hook-1991-to-live-w",
+      "text": "結びの場面で、冒険は終わったのだねと言うウェンディに、ピーターは、生きることこそすごい大冒険（an awfully big adventure）だと答える。",
+      "classification": "creative",
+      "sourceIds": ["work-hook-1991", "wikiquote-en-hook-1991"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Hook (film)」：最後のセリフ",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "hook-1991-to-live-w2",
+      "text": "大人になり、仕事中毒の弁護士となっていたピーターは、フック船長にさらわれた子どもたちを救うためネバーランドへ向かう。",
+      "classification": "creative",
+      "sourceIds": ["work-hook-1991"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hook-1991-to-live-w3",
+      "text": "決闘の場面で、死は大きな冒険だろうと言うピーターに、フックは、おまえに残された冒険は死だけだと返す。",
+      "classification": "creative",
+      "sourceIds": ["work-hook-1991", "wikiquote-en-hook-1991"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Hook (film)」：ピーターとフックの決闘",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "hook-1991-to-live-f1",
+      "text": "潮が満ちる岩に残されたピーターは、一度震えたあと、微笑みを浮かべて立つ。胸の中の太鼓は「死ぬことはすごい大冒険だろう」と言っていた。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第8章の結び"
+    },
+    {
+      "id": "hook-1991-to-live-e",
+      "text": "映画は原作の「死ぬ」を「生きる」に置きかえ、大人になることを選んだピーターの物語を締めくくっていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-hook-1991",
+    "wikiquote-en-hook-1991",
+    "barrie-peter-and-wendy"
+  ],
+  "articleIds": []
+}

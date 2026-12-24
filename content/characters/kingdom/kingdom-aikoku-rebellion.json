@@ -1,0 +1,211 @@
+{
+  "id": "kingdom-aikoku-rebellion",
+  "slug": "kingdom-aikoku-rebellion",
+  "kind": "event",
+  "name": "毐国の反乱（嬴政の加冠の儀）",
+  "reading": "あいこくのはんらん",
+  "alternativeNames": ["嫪毐の乱", "毐国反乱編", "加冠の儀"],
+  "workId": "kingdom",
+  "workLocation": "原作第37〜40巻（毐国反乱編）",
+  "spoiler": "毐国反乱編の結末",
+  "seoTitle": "毐国の反乱（キングダム）の元ネタは？嫪毐の乱と加冠の儀の史実",
+  "seoDescription": "『キングダム』の毐国反乱編の元ネタは、紀元前238年の嫪毐の乱。『史記』が記す加冠の儀と反乱の経過、嫪毐と太后の二人の子、呂不韋の失脚を紹介し、作品と比べます。",
+  "hook": {
+    "text": "王の成人の儀式の日に、偽の印章で集められた軍が動き出す。黒幕の一人は、王の実の母の愛人だった。できすぎた筋書きに見えるが、これは『史記』に書かれた事件である。",
+    "claimIds": [
+      "kingdom-aikoku-rebellion-w",
+      "kingdom-aikoku-rebellion-f2",
+      "kingdom-aikoku-rebellion-f3"
+    ]
+  },
+  "description": {
+    "text": "嫪毐と太后が太原の地に「毐国」を建て、成人した嬴政が旧都・雍で加冠の儀を行う時をねらって、咸陽へ軍を進める事件。呂不韋との長い争いに決着がつく戦いでもある。",
+    "claimIds": ["kingdom-aikoku-rebellion-w", "kingdom-aikoku-rebellion-w2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "紀元前238年（始皇九年）の嫪毐の乱をもとにした事件である。嫪毐が太原に国を与えられたこと、王の加冠の年に反乱が起きたこと、咸陽で戦いになったことは『史記』と重なる。戦いの詳しい経過や、信たちの活躍は作品の創作である。",
+    "claimIds": [
+      "kingdom-aikoku-rebellion-w",
+      "kingdom-aikoku-rebellion-w2",
+      "kingdom-aikoku-rebellion-f1",
+      "kingdom-aikoku-rebellion-f2",
+      "kingdom-aikoku-rebellion-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "qin-shi-huang",
+      "label": "嫪毐の乱",
+      "inWork": {
+        "text": "加冠の儀の時に毐国軍が咸陽へ攻め込み、嬴政の側が退ける。",
+        "claimIds": ["kingdom-aikoku-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "始皇九年四月、王は雍で冠礼を行った。嫪毐は王と太后の印章を偽って兵を集め、乱を起こそうとしたが、王の差し向けた軍と咸陽で戦い、敗れた。",
+        "claimIds": ["kingdom-aikoku-rebellion-f2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "lu-buwei",
+      "label": "呂不韋の失脚",
+      "inWork": {
+        "text": "反乱を利用して権力をねらった呂不韋が、嬴政に敗れる。",
+        "claimIds": ["kingdom-aikoku-rebellion-w2"]
+      },
+      "inMyth": {
+        "text": "嫪毐の取り調べで呂不韋の関わりが明らかになり、翌年、相国を免じられた。",
+        "claimIds": [
+          "kingdom-aikoku-rebellion-f3",
+          "kingdom-aikoku-rebellion-f4"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『史記』の嫪毐は、にせの宦官として太后に仕え、二人の子をもうけた男である。王が死んだら子を跡継ぎにしようと太后と話し合っていたとも伝えられる。私欲の事件として書かれた記事を、作品は、一つの国が建ち、咸陽が戦場になる大きな反乱に広げたと読める。",
+      "claimIds": [
+        "kingdom-aikoku-rebellion-w",
+        "kingdom-aikoku-rebellion-w2",
+        "kingdom-aikoku-rebellion-f3",
+        "kingdom-aikoku-rebellion-e"
+      ]
+    },
+    {
+      "text": "『史記』の呂不韋は、事件に巻きこまれて職を失う側にいる。作品は、反乱を利用して王位をねらう大きな敵とし、嬴政が中華統一の理由を語る場面を、この日に重ねている。",
+      "claimIds": [
+        "kingdom-aikoku-rebellion-w2",
+        "kingdom-aikoku-rebellion-f3",
+        "kingdom-aikoku-rebellion-f4",
+        "kingdom-aikoku-rebellion-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "毐国",
+      "verdict": "common",
+      "inWork": {
+        "text": "太原で建国を宣言する",
+        "claimIds": ["kingdom-aikoku-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "太原郡などが毐国とされた",
+        "claimIds": ["kingdom-aikoku-rebellion-f1"]
+      }
+    },
+    {
+      "label": "反乱の時",
+      "verdict": "common",
+      "inWork": {
+        "text": "嬴政の加冠の儀のとき",
+        "claimIds": ["kingdom-aikoku-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "王の冠礼と同じ月",
+        "claimIds": ["kingdom-aikoku-rebellion-f2"]
+      }
+    },
+    {
+      "label": "ねらわれた場所",
+      "verdict": "different",
+      "inWork": {
+        "text": "咸陽",
+        "claimIds": ["kingdom-aikoku-rebellion-w"]
+      },
+      "inMyth": {
+        "text": "蘄年宮。王は雍に泊まっていた",
+        "claimIds": ["kingdom-aikoku-rebellion-f2"]
+      }
+    },
+    {
+      "label": "呂不韋の立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "反乱を利用して王位をねらう",
+        "claimIds": ["kingdom-aikoku-rebellion-w2"]
+      },
+      "inMyth": {
+        "text": "関わりを問われ、相国を免じられる",
+        "claimIds": [
+          "kingdom-aikoku-rebellion-f3",
+          "kingdom-aikoku-rebellion-f4"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kingdom-aikoku-rebellion-w",
+      "text": "嫪毐と太后は太原で毐国の建国を宣言する。始皇九年、政が雍で加冠の儀を行うとき、毐国軍三万が函谷関を抜けて咸陽へ侵攻する。飛信隊や昌平君の軍が戦い、反乱軍は敗れ、嫪毐は処刑される。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダム」：毐国反乱編",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-w2",
+      "text": "呂不韋は毐国の乱を利用して秦王になろうと企むが、昌平君に離反される。政は戦争をなくすために中華を統一すると宣言し、呂不韋との争いに勝って実権を握る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kingdom",
+        "wikipedia-ja-kingdom",
+        "wikipedia-ja-kingdom-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダム」：毐国反乱編／「キングダムの登場人物一覧」：呂不韋、昌平君の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-f1",
+      "text": "嫪毐は長信侯に封じられ、大小の事がすべて彼によって決められた。河西の太原郡も毐国とされた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇8年条）"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-f2",
+      "text": "始皇九年四月、王は雍で冠礼を行った。嫪毐は王の印璽と太后の印璽を偽って兵を集め、蘄年宮を攻めようとした。王は昌平君・昌文君らに攻めさせ、咸陽で戦って数百の首を斬った。嫪毐は捕らえられ、一族は滅ぼされた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年条）"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-f3",
+      "text": "嫪毐は宦官と偽って太后に仕え、二人の子をもうけて隠し、王が死ねばその子を跡継ぎにしようと太后と謀っていたと告発された。取り調べで相国呂不韋との関わりも分かった。二人の子は殺され、太后は雍に移された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-f4",
+      "text": "秦王は十年に、相国の呂不韋を免じた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kingdom-aikoku-rebellion-e",
+      "text": "作品は、『史記』では太后をめぐる醜聞として記された事件を、嬴政と呂不韋の最後の対決に組み立て直したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者がこの構成の意図を語った資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-kingdom",
+    "wikipedia-ja-kingdom",
+    "wikipedia-ja-kingdom-characters",
+    "shiji"
+  ],
+  "articleIds": []
+}

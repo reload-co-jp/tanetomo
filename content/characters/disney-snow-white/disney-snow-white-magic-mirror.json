@@ -1,0 +1,143 @@
+{
+  "id": "disney-snow-white-magic-mirror",
+  "slug": "disney-snow-white-magic-mirror",
+  "kind": "line",
+  "name": "魔法の鏡に問いかけるセリフ",
+  "alternativeNames": ["鏡よ鏡", "Magic Mirror on the wall"],
+  "workId": "disney-snow-white",
+  "speakerId": "disney-snow-white-queen",
+  "workLocation": "冒頭、女王が鏡を呼び出す場面",
+  "seoTitle": "「鏡よ鏡」の元ネタは？ディズニー『白雪姫』の女王のセリフとグリム童話",
+  "seoDescription": "ディズニー『白雪姫』の女王が鏡に「いちばん美しいのは誰か」と問うセリフの元ネタを解説。グリム童話の妃の問いかけと鏡の答えを確かめ、映画との違いを比べます。",
+  "hook": {
+    "text": "世界でいちばん有名な、鏡への質問。グリム童話の妃も、たしかに鏡に問いかける。ただし、鏡に向かって「魔法の」とは呼びかけていないし、「世界一」を聞いているわけでもない。",
+    "claimIds": [
+      "disney-snow-white-magic-mirror-w",
+      "disney-snow-white-magic-mirror-f1"
+    ]
+  },
+  "description": {
+    "text": "女王が壁の魔法の鏡に、いちばん美しいのは誰かと尋ねるセリフ。鏡の中に住む者が現れて答え、白雪姫の名を告げる。",
+    "claimIds": ["disney-snow-white-magic-mirror-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "グリム童話『白雪姫』の妃が、壁の鏡に向かって唱える問いかけをもとにしている。美しさを競う問いはそのままで、鏡への呼びかけ方と、答える鏡の姿が変わった。",
+    "claimIds": [
+      "disney-snow-white-magic-mirror-w",
+      "disney-snow-white-magic-mirror-f1",
+      "disney-snow-white-magic-mirror-f2",
+      "disney-snow-white-magic-mirror-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "snow-white-queen",
+      "label": "妃が鏡に唱える言葉",
+      "inWork": {
+        "text": "魔法の鏡に、いちばん美しいのは誰かと問う。",
+        "claimIds": ["disney-snow-white-magic-mirror-w"]
+      },
+      "inMyth": {
+        "text": "グリム童話の妃は、壁の鏡に二度呼びかけ、この国でいちばん美しいのは誰かと問う。鏡は、はじめは妃だと答える。",
+        "claimIds": ["disney-snow-white-magic-mirror-f1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "グリム童話では、同じ問いが何度も繰り返される。鏡が、山の向こうで小人たちと暮らす白雪姫のほうが美しいと答えるたびに、妃は殺しの失敗を知る。問いかけが物語を進める仕掛けになっている。",
+      "claimIds": [
+        "disney-snow-white-magic-mirror-f2",
+        "disney-snow-white-magic-mirror-e"
+      ]
+    },
+    {
+      "text": "映画の女王は、鏡の中の者を遠い闇から呼び出す。鏡は、ただものを言う道具ではなく、女王に仕える不気味な存在になっている。",
+      "claimIds": [
+        "disney-snow-white-magic-mirror-w",
+        "disney-snow-white-magic-mirror-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "問いの内容",
+      "verdict": "common",
+      "inWork": {
+        "text": "いちばん美しいのは誰か",
+        "claimIds": ["disney-snow-white-magic-mirror-w"]
+      },
+      "inMyth": {
+        "text": "この国でいちばん美しいのは誰か",
+        "claimIds": ["disney-snow-white-magic-mirror-f1"]
+      }
+    },
+    {
+      "label": "呼びかけ方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "魔法の鏡と呼ぶ",
+        "claimIds": ["disney-snow-white-magic-mirror-w"]
+      },
+      "inMyth": {
+        "text": "「鏡よ、壁の鏡よ」と二度呼ぶ",
+        "claimIds": ["disney-snow-white-magic-mirror-f1"]
+      }
+    },
+    {
+      "label": "答える者",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "呼び出された鏡の中の者",
+        "claimIds": ["disney-snow-white-magic-mirror-w"]
+      },
+      "inMyth": {
+        "text": "鏡そのもの",
+        "claimIds": ["disney-snow-white-magic-mirror-f1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-snow-white-magic-mirror-w",
+      "text": "女王は遠い闇から鏡の中の者を呼び出し、壁の魔法の鏡（Magic Mirror on the wall）に、いちばん美しいのは誰かと問う。鏡は、女王をしのぐ美しい娘がいると答える。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-snow-white", "wikiquote-en-disney-snow-white"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Snow White and the Seven Dwarfs (1937 film)」：冒頭の会話",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "disney-snow-white-magic-mirror-f1",
+      "text": "妃は不思議な鏡の前に立ち、「鏡よ、壁の鏡よ、この国でいちばん美しいのは誰か」と唱える。鏡は、妃がいちばん美しいと答え、妃は満足する。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『グリム童話集』第53話「白雪姫」"
+    },
+    {
+      "id": "disney-snow-white-magic-mirror-f2",
+      "text": "白雪姫が7歳になると、鏡は白雪姫のほうが美しいと答える。その後も妃が問うたびに、鏡は、七人の小人のもとで生きている白雪姫のほうが美しいと告げる。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『グリム童話集』第53話「白雪姫」"
+    },
+    {
+      "id": "disney-snow-white-magic-mirror-e",
+      "text": "映画は童話の問いかけを受け継ぎつつ、鏡に人格を与え、女王の魔術の力を印象づけていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-snow-white",
+    "wikiquote-en-disney-snow-white",
+    "grimm-household-tales"
+  ],
+  "articleIds": []
+}

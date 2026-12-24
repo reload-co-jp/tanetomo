@@ -1525,5 +1525,60 @@
     "url": "https://www.gutenberg.org/ebooks/1002",
     "urlLabel": "Project Gutenberg",
     "notes": "七つの罪を清める煉獄の山を描く。ロングフェロー訳を参照した。箇所は歌と行で示す。"
+  },
+  {
+    "id": "genesis",
+    "title": "創世記（旧約聖書）",
+    "originalTitle": "Bereshit（Genesis）",
+    "author": "作者不詳（伝統的にモーセの作とされた）",
+    "type": "primary",
+    "publishedPeriod": "紀元前1千年紀（成立年代には諸説あり）",
+    "url": "https://www.gutenberg.org/ebooks/10",
+    "urlLabel": "Project Gutenberg（欽定訳聖書）",
+    "notes": "旧約聖書の最初の書。天地創造からヨセフの物語までを記す。欽定訳を参照した。箇所は「章:節」で示す。"
+  },
+  {
+    "id": "ramayana",
+    "title": "ラーマーヤナ",
+    "originalTitle": "Rāmāyaṇa",
+    "author": "ヴァールミーキ（伝）",
+    "type": "primary",
+    "publishedPeriod": "紀元前数世紀〜紀元後数世紀（諸説あり）",
+    "url": "https://www.gutenberg.org/ebooks/24869",
+    "urlLabel": "Project Gutenberg（グリフィス英訳）",
+    "notes": "ラーマ王子の物語を語るインドの叙事詩。グリフィスの英訳を参照した。箇所は巻と章で示し、章の番号は同訳による。"
+  },
+  {
+    "id": "doyle-abbey-grange",
+    "title": "アビ農園",
+    "originalTitle": "The Adventure of the Abbey Grange",
+    "author": "アーサー・コナン・ドイル",
+    "type": "primary",
+    "publishedPeriod": "1904年（短編集『シャーロック・ホームズの帰還』所収）",
+    "url": "https://www.gutenberg.org/ebooks/108",
+    "urlLabel": "Project Gutenberg（『シャーロック・ホームズの帰還』）",
+    "notes": "冬の朝、ホームズがワトソンを起こして事件へ連れ出す場面から始まる短編。"
+  },
+  {
+    "id": "shakespeare-henry-v",
+    "title": "ヘンリー五世",
+    "originalTitle": "The Life of King Henry the Fifth",
+    "author": "ウィリアム・シェイクスピア",
+    "type": "primary",
+    "publishedPeriod": "1599年頃",
+    "url": "https://www.gutenberg.org/ebooks/1521",
+    "urlLabel": "Project Gutenberg",
+    "notes": "イングランド王ヘンリー5世のフランス遠征を描く史劇。箇所は幕と場で示す。"
+  },
+  {
+    "id": "diodorus-library",
+    "title": "歴史叢書",
+    "originalTitle": "Bibliotheca historica",
+    "author": "シケリアのディオドロス",
+    "type": "primary",
+    "publishedPeriod": "紀元前1世紀",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+    "urlLabel": "LacusCurtius（C. H. Oldfather 英訳）",
+    "notes": "神話の時代から紀元前1世紀までを扱う世界史。箇所は「巻.章.節」で示す。"
   }
 ]

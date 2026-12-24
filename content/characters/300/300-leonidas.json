@@ -83,6 +83,18 @@
         "text": "ヘロドトスによれば、槍の大半が折れると兵たちは剣で戦い、レオニダスは奮戦して倒れた。クセルクセスは戦死者の中にレオニダスの遺体を見つけると、首を切って胴を磔にさせた。",
         "claimIds": ["s3-le-myth-death"]
       }
+    },
+    {
+      "aspect": "line",
+      "label": "日陰で戦うという返答",
+      "inWork": {
+        "text": "矢が太陽を覆うと脅すペルシアの使者に、スパルタ兵ステリオスが、それなら日陰で戦おうと答える。",
+        "claimIds": ["s3-le-work-shade"]
+      },
+      "inMyth": {
+        "text": "ヘロドトスは、同じ内容の返答を、スパルタ人ディエネケスの言葉として伝えている。",
+        "claimIds": ["s3-le-myth-shade"]
+      }
     }
   ],
   "comparison": [
@@ -258,8 +270,25 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "s3-le-work-shade",
+      "text": "矢が太陽を覆い隠すと脅すペルシアの使者に、スパルタ兵のステリオスは、それなら日陰で戦おうと笑って答える。",
+      "classification": "creative",
+      "sourceIds": ["work-300", "wikiquote-en-300"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「300 (film)」：ステリオスとペルシアの使者の会話",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "s3-le-myth-shade",
+      "text": "ペルシア軍の矢で太陽が隠れると聞いたスパルタ人ディエネケスは、それなら日向ではなく日陰で戦えると答えた。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』7.226"
     }
   ],
-  "sourceIds": ["work-300", "herodotus-histories"],
+  "sourceIds": ["work-300", "herodotus-histories", "wikiquote-en-300"],
   "articleIds": []
 }

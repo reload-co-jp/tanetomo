@@ -1,0 +1,153 @@
+{
+  "id": "sherlock-bbc-game-is-on",
+  "slug": "sherlock-bbc-game-is-on",
+  "kind": "line",
+  "name": "ゲームの始まりを告げるセリフ",
+  "alternativeNames": ["The game is on", "獲物が飛び出した"],
+  "workId": "sherlock-bbc",
+  "speakerId": "sherlock-bbc-sherlock",
+  "workLocation": "第1話「ピンク色の研究」ほか",
+  "seoTitle": "SHERLOCK「ゲームが始まった」の元ネタは？ホームズ原作とシェイクスピア",
+  "seoDescription": "BBC『SHERLOCK』でシャーロックがゲームの始まりを告げるセリフの元ネタを解説。原作『アビ農園』のホームズの言葉と、さらに古いシェイクスピア『ヘンリー五世』の一節までたどります。",
+  "hook": {
+    "text": "事件だと知って、シャーロックは楽しげにゲームの始まりを告げる。原作のホームズの言葉のもじりだが、その「ゲーム」は、もともと遊びのことではなかった。さらにさかのぼると、戦場で兵を励ますイングランド王に行き着く。",
+    "claimIds": [
+      "sherlock-bbc-game-is-on-w",
+      "sherlock-bbc-game-is-on-f1",
+      "sherlock-bbc-game-is-on-f2",
+      "sherlock-bbc-game-is-on-e"
+    ]
+  },
+  "description": {
+    "text": "第1話「ピンク色の研究」で、ジョンを連れて事件現場へ向かうシャーロックが、大家のハドソン夫人に高らかに告げる一言。その後のシリーズでも繰り返される。",
+    "claimIds": ["sherlock-bbc-game-is-on-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作のホームズがワトソンを叩き起こして言う言葉（The game is afoot）を、現代の言い方（The game is on）に変えたセリフと読める。原作の言葉も、シェイクスピアの史劇に同じ言い回しがある。",
+    "claimIds": [
+      "sherlock-bbc-game-is-on-w",
+      "sherlock-bbc-game-is-on-f1",
+      "sherlock-bbc-game-is-on-f2",
+      "sherlock-bbc-game-is-on-e"
+    ]
+  },
+  "originNoun": "戯曲",
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "sherlock-holmes",
+      "label": "『アビ農園』のホームズの言葉",
+      "inWork": {
+        "text": "事件に向かうとき、ゲームが始まったと告げる。",
+        "claimIds": ["sherlock-bbc-game-is-on-w"]
+      },
+      "inMyth": {
+        "text": "『アビ農園』では、寒い冬の朝、ホームズがワトソンの肩を揺すって起こし、獲物が動き出した、何も言わずに服を着て来いと告げる。",
+        "claimIds": ["sherlock-bbc-game-is-on-f1"]
+      }
+    },
+    {
+      "aspect": "line",
+      "label": "『ヘンリー五世』の王の演説",
+      "inWork": {
+        "text": "相棒とともに、勇んで出かけていく。",
+        "claimIds": ["sherlock-bbc-game-is-on-w"]
+      },
+      "inMyth": {
+        "text": "シェイクスピアの『ヘンリー五世』では、王が兵士たちを、綱につながれ走り出そうとする猟犬にたとえ、獲物は動き出したと叫んで突撃させる。",
+        "claimIds": ["sherlock-bbc-game-is-on-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "英語の game には「狩りの獲物」の意味もある。『ヘンリー五世』では、直前に猟犬のたとえがあるので、狩りの言葉だと分かる。ドラマの言い方では、試合や遊びの始まりのように聞こえ、退屈を嫌って事件を楽しむ現代のシャーロックらしい一言になっている。",
+      "claimIds": [
+        "sherlock-bbc-game-is-on-w",
+        "sherlock-bbc-game-is-on-f2",
+        "sherlock-bbc-game-is-on-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "告げる相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "大家のハドソン夫人",
+        "claimIds": ["sherlock-bbc-game-is-on-w"]
+      },
+      "inMyth": {
+        "text": "眠っていたワトソン",
+        "claimIds": ["sherlock-bbc-game-is-on-f1"]
+      }
+    },
+    {
+      "label": "言い回し",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "The game is on",
+        "claimIds": ["sherlock-bbc-game-is-on-w"]
+      },
+      "inMyth": {
+        "text": "The game is afoot",
+        "claimIds": ["sherlock-bbc-game-is-on-f1"]
+      }
+    },
+    {
+      "label": "ゲームの意味",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "始まった勝負や遊びに聞こえる",
+        "claimIds": ["sherlock-bbc-game-is-on-w", "sherlock-bbc-game-is-on-e"]
+      },
+      "inMyth": {
+        "text": "猟犬が追う獲物のたとえ",
+        "claimIds": ["sherlock-bbc-game-is-on-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-bbc-game-is-on-w",
+      "text": "第1話で、シャーロックはジョンを誘って事件現場へ向かうとき、ハドソン夫人にゲームが始まった（The game is on）と告げる。同じ言い回しは後の回にも出てくる。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-bbc", "wikiquote-en-sherlock-bbc"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「Sherlock (TV series)」：A Study in Pink ほか",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "sherlock-bbc-game-is-on-f1",
+      "text": "1897年の冬の寒い朝、ホームズはワトソンを揺り起こし、「The game is afoot」と言って、何も聞かずに服を着て来るよう促す。二人は10分後には馬車に乗っていた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-abbey-grange"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アビ農園』冒頭"
+    },
+    {
+      "id": "sherlock-bbc-game-is-on-f2",
+      "text": "王は兵士たちを、綱につながれて飛び出そうとする猟犬にたとえ、「The game's afoot」と叫んで突撃を命じる。",
+      "classification": "fact",
+      "sourceIds": ["shakespeare-henry-v"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘンリー五世』第3幕 第1場"
+    },
+    {
+      "id": "sherlock-bbc-game-is-on-e",
+      "text": "ドラマのセリフは原作のホームズの言葉を現代風に言いかえたもので、狩りの獲物を指した game が、遊びや勝負の意味に聞こえるようになっていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-bbc",
+    "wikiquote-en-sherlock-bbc",
+    "doyle-abbey-grange",
+    "shakespeare-henry-v"
+  ],
+  "articleIds": []
+}

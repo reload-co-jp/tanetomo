@@ -1,0 +1,234 @@
+{
+  "id": "kaguya-hime-no-monogatari-suitors",
+  "slug": "kaguya-hime-no-monogatari-suitors",
+  "kind": "event",
+  "name": "五人の公達への難題",
+  "reading": "ごにんのきんだちへのなんだい",
+  "alternativeNames": [
+    "五人の貴公子",
+    "五つの難題",
+    "蓬莱の玉の枝",
+    "火鼠の皮衣",
+    "仏の御石の鉢",
+    "燕の子安貝"
+  ],
+  "workId": "kaguya-hime-no-monogatari",
+  "workLocation": "中盤から終盤",
+  "spoiler": "終盤の展開",
+  "seoTitle": "『かぐや姫の物語』五人の求婚者の元ネタは？竹取物語の難題と結末の違い",
+  "seoDescription": "『かぐや姫の物語』で五人の公達に出される難題を、原作『竹取物語』と一人ずつ比較。蓬莱の玉の枝や火鼠の皮衣はほぼ原作どおり。大きく変わった石作皇子の場面も解説します。",
+  "hook": {
+    "text": "にせの枝、燃える皮衣、腫れあがった目。五人の求婚者の失敗談は、千年以上前の物語から、ほとんどそのまま映画になった。ただ一人、石作皇子を除いて。彼が差し出したのは、宝ではなく野の花だった。",
+    "claimIds": [
+      "kaguya-hime-no-monogatari-suitors-w",
+      "kaguya-hime-no-monogatari-suitors-w2",
+      "kaguya-hime-no-monogatari-suitors-f1",
+      "kaguya-hime-no-monogatari-suitors-f3",
+      "kaguya-hime-no-monogatari-suitors-f4"
+    ]
+  },
+  "description": {
+    "text": "かぐや姫に求婚する五人の公達が、姫を世にも珍しい宝物にたとえ、姫はそれぞれに、その宝物を持ってくるよう求める。三年後、宝物を手に入れたと言う公達が現れるが、次々と嘘が暴かれ、一人は命を落とす。",
+    "claimIds": [
+      "kaguya-hime-no-monogatari-suitors-w",
+      "kaguya-hime-no-monogatari-suitors-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『竹取物語』の五人の貴公子の求婚を、そのまま描いた出来事である。求められる宝物は原作と同じで、車持皇子、阿部右大臣の失敗談もほぼ原作どおり。石作皇子の話と、姫が悲しみに沈むところに、映画の解釈が表れている。",
+    "claimIds": [
+      "kaguya-hime-no-monogatari-suitors-w",
+      "kaguya-hime-no-monogatari-suitors-w2",
+      "kaguya-hime-no-monogatari-suitors-f",
+      "kaguya-hime-no-monogatari-suitors-f1",
+      "kaguya-hime-no-monogatari-suitors-f2",
+      "kaguya-hime-no-monogatari-suitors-f5",
+      "kaguya-hime-no-monogatari-suitors-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "plot",
+      "figureId": "kaguya-hime",
+      "label": "五人の貴公子の難題",
+      "inWork": {
+        "text": "五人の公達に、それぞれがたとえに出した宝物を求める。",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w"]
+      },
+      "inMyth": {
+        "text": "五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求める。",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の石作皇子は、山寺の煤けた鉢を天竺のものと偽る。だが鉢には蛍ほどの光もなく、すぐに見破られる。映画の石作皇子は、宝の代わりにレンゲソウを差し出し、真心と自然の中での暮らしを語る。姫の心を動かしたのはこの偽りの言葉であり、失敗談の一つが、姫の願いを映す場面に変わった。",
+      "claimIds": [
+        "kaguya-hime-no-monogatari-suitors-w2",
+        "kaguya-hime-no-monogatari-suitors-f1",
+        "kaguya-hime-no-monogatari-suitors-e"
+      ]
+    },
+    {
+      "text": "原作は、それぞれの失敗から「あへなし」「かひなし」といった言葉が生まれたという、しゃれで話を結ぶ。石上中納言の死にも、姫は少し気の毒に思うだけである。映画の姫は、自分のせいで人が死んだと嘆く。滑稽な話が、姫を追いつめる出来事として描き直されている。",
+      "claimIds": [
+        "kaguya-hime-no-monogatari-suitors-w",
+        "kaguya-hime-no-monogatari-suitors-f3",
+        "kaguya-hime-no-monogatari-suitors-f5",
+        "kaguya-hime-no-monogatari-suitors-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "石作皇子（仏の御石の鉢）",
+      "verdict": "different",
+      "inWork": {
+        "text": "レンゲソウを贈り、甘い言葉を語る",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w2"]
+      },
+      "inMyth": {
+        "text": "山寺の煤けた鉢を偽って持ってくる",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f1"]
+      }
+    },
+    {
+      "label": "車持皇子（蓬莱の玉の枝）",
+      "verdict": "common",
+      "inWork": {
+        "text": "職人に作らせたにせ物と露見する",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w2"]
+      },
+      "inMyth": {
+        "text": "工匠に作らせたにせ物と露見する",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f2"]
+      }
+    },
+    {
+      "label": "阿部右大臣（火鼠の皮衣）",
+      "verdict": "common",
+      "inWork": {
+        "text": "火にかけると、にせ物と分かる",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w2"]
+      },
+      "inMyth": {
+        "text": "火に入れると、めらめらと燃える",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f3"]
+      }
+    },
+    {
+      "label": "大伴大納言（龍の首の玉）",
+      "verdict": "common",
+      "inWork": {
+        "text": "海で嵐に遭い、手に入れられない",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w2"]
+      },
+      "inMyth": {
+        "text": "嵐に遭い、目が李のように腫れて帰る",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f4"]
+      }
+    },
+    {
+      "label": "石上中納言の死と姫",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自らを責めて悲嘆する",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-w"]
+      },
+      "inMyth": {
+        "text": "少し気の毒に思う",
+        "claimIds": ["kaguya-hime-no-monogatari-suitors-f5"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-w",
+      "text": "姫は五人の公達に、自分をたとえるのに使われた宝物を持参するよう求める。三年後、公達の宝物のにせ物や巧言が暴かれる。石上中納言が事故で死に、姫は自らを責めて悲嘆する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kaguya-hime-no-monogatari",
+        "wikipedia-ja-kaguya-hime-no-monogatari"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「かぐや姫の物語」：あらすじ",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-w2",
+      "text": "車持皇子の玉の枝は、職人が代金を求めて訪れたことでにせ物と露見する。石作皇子はレンゲソウを持参し、真心と自然とともに生きる望みを語るが、女性を甘言で誘う人物だと正妻に暴かれる。阿部右大臣の皮衣は火にかけられ、にせ物と分かる。大伴大納言は海に出て嵐に遭い、龍を見ておびえる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kaguya-hime-no-monogatari",
+        "wikipedia-ja-kaguya-hime-no-monogatari"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「かぐや姫の物語」：登場人物",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f",
+      "text": "かぐや姫は五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めた。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』五人の貴公子の求婚"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f1",
+      "text": "石作皇子は三年ほどたって、大和国の山寺にあった煤けた鉢を錦の袋に入れて持ってきた。かぐや姫が光はあるかと見ると、蛍ほどの光もなく、鉢を返した。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』仏の御石の鉢"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f2",
+      "text": "車持皇子は工匠たちをひそかに集めて玉の枝を作らせた。にせ物と露見し、皇子は恥じて深い山へ姿を消した。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』蓬莱の玉の枝"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f3",
+      "text": "阿倍大臣が持ってきた皮衣は、火に入れるとめらめらと燃えた。人々はここから、張り合いのないことを「あへなし」と言うようになった。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』火鼠の皮衣"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f4",
+      "text": "大伴大納言は海で嵐に遭い、龍の首の玉を得られないまま、両目に李を二つ付けたような顔になって戻った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』龍の首の玉"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-f5",
+      "text": "石上中納言が子安貝だと思って握ったのは燕の古い糞で、腰を折り、弱って死んだ。かぐや姫はこれを聞いて少し気の毒に思った。期待外れを「かひなし」と言うのはここからだという。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』燕の子安貝"
+    },
+    {
+      "id": "kaguya-hime-no-monogatari-suitors-e",
+      "text": "映画は原作の滑稽な失敗談を受け継ぎながら、石作皇子の話を改め、姫の悲しみを強めて、姫が追いつめられていく過程として描き直したと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "監督がこの変更の意図を語った資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-kaguya-hime-no-monogatari",
+    "wikipedia-ja-kaguya-hime-no-monogatari",
+    "taketori-monogatari"
+  ],
+  "articleIds": []
+}

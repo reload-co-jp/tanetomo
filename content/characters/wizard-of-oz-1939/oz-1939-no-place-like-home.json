@@ -1,0 +1,151 @@
+{
+  "id": "oz-1939-no-place-like-home",
+  "slug": "oz-1939-no-place-like-home",
+  "kind": "line",
+  "name": "わが家にまさる所はないと唱えるセリフ",
+  "alternativeNames": ["おうちがいちばん", "There's no place like home"],
+  "workId": "wizard-of-oz-1939",
+  "speakerId": "wizard-of-oz-1939-dorothy",
+  "workLocation": "カンザスへ帰る結末の場面",
+  "spoiler": "結末",
+  "seoTitle": "『オズの魔法使』ドロシーの「おうちがいちばん」の元ネタは？原作との違い",
+  "seoDescription": "1939年の映画『オズの魔法使』でドロシーが唱える「おうちがいちばん」は、原作小説の一言がもと。かかしとの会話で出てくる原作の場面と、帰郷の呪文になった映画を比べます。",
+  "hook": {
+    "text": "かかとを3回鳴らして唱える、映画でいちばん有名なあの言葉。原作の小説にもちゃんと出てくる。ただし呪文ではない。藁の頭のかかしに言い返されてしまう、ただのおしゃべりである。",
+    "claimIds": [
+      "oz-1939-no-place-like-home-w",
+      "oz-1939-no-place-like-home-f1"
+    ]
+  },
+  "description": {
+    "text": "ドロシーがルビーの靴のかかとを打ち鳴らし、わが家にまさる所はないと繰り返し唱える。すると、カンザスの自分のベッドで目を覚ます。",
+    "claimIds": ["oz-1939-no-place-like-home-w"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作でドロシーがかかしに語る言葉を、物語の結びの呪文に移しかえている。家がいちばんだという内容は同じで、言う場面と働きが変わった。",
+    "claimIds": [
+      "oz-1939-no-place-like-home-w",
+      "oz-1939-no-place-like-home-f1",
+      "oz-1939-no-place-like-home-f2",
+      "oz-1939-no-place-like-home-e"
+    ]
+  },
+  "motifs": [
+    {
+      "aspect": "line",
+      "figureId": "dorothy-gale",
+      "label": "かかしとの会話",
+      "inWork": {
+        "text": "帰郷の呪文として、同じ言葉を繰り返し唱える。",
+        "claimIds": ["oz-1939-no-place-like-home-w"]
+      },
+      "inMyth": {
+        "text": "原作では、なぜ灰色のカンザスへ帰りたいのかと聞くかかしに、ドロシーが、どんなに美しい国より家がよい、わが家にまさる所はないと答える。",
+        "claimIds": ["oz-1939-no-place-like-home-f1"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "dorothy-gale",
+      "label": "魔法の靴の使い方",
+      "inWork": {
+        "text": "ルビーの靴のかかとを鳴らしながら唱える。",
+        "claimIds": ["oz-1939-no-place-like-home-w"]
+      },
+      "inMyth": {
+        "text": "原作のグリンダは、銀の靴のかかとを3回打ち合わせ、行きたい場所を靴に命じればよいと教える。",
+        "claimIds": ["oz-1939-no-place-like-home-f2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のかかしは、頭に藁が詰まっているから自分には分からない、と返す。人間の理屈を外から眺める、とぼけた笑いの場面である。映画はその笑いを外し、旅を終えたドロシーがたどり着いた答えとして、同じ言葉を最後に置いた。",
+      "claimIds": [
+        "oz-1939-no-place-like-home-w",
+        "oz-1939-no-place-like-home-f1",
+        "oz-1939-no-place-like-home-e"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "言葉の内容",
+      "verdict": "common",
+      "inWork": {
+        "text": "わが家にまさる所はない",
+        "claimIds": ["oz-1939-no-place-like-home-w"]
+      },
+      "inMyth": {
+        "text": "わが家にまさる所はない",
+        "claimIds": ["oz-1939-no-place-like-home-f1"]
+      }
+    },
+    {
+      "label": "言う場面",
+      "verdict": "different",
+      "inWork": {
+        "text": "旅の終わり、帰郷のとき",
+        "claimIds": ["oz-1939-no-place-like-home-w"]
+      },
+      "inMyth": {
+        "text": "旅のはじめ、かかしとの会話",
+        "claimIds": ["oz-1939-no-place-like-home-f1"]
+      }
+    },
+    {
+      "label": "帰るための方法",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "かかとを鳴らして言葉を唱える",
+        "claimIds": ["oz-1939-no-place-like-home-w"]
+      },
+      "inMyth": {
+        "text": "かかとを3回鳴らし、行き先を命じる",
+        "claimIds": ["oz-1939-no-place-like-home-f2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "oz-1939-no-place-like-home-w",
+      "text": "ドロシーはルビーの靴のかかとを打ち鳴らし、わが家にまさる所はないという言葉（There's no place like home）を繰り返し唱え、カンザスの自分のベッドで目を覚ます。",
+      "classification": "creative",
+      "sourceIds": ["work-wizard-of-oz-1939", "wikiquote-en-wizard-of-oz-1939"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikiquote「The Wizard of Oz (1939 film)」：Dorothy",
+      "note": "Wikiquote 英語版の書き起こしで内容を確認。作品本編での一字一句の照合は未実施のため、要旨で示す。"
+    },
+    {
+      "id": "oz-1939-no-place-like-home-f1",
+      "text": "ドロシーはかかしに、故郷がどれほど灰色で寂しくても、生身の人間はほかのどんな美しい国よりそこに住みたい、わが家にまさる所はないと語る。かかしは、自分には理解できないと答える。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第4章"
+    },
+    {
+      "id": "oz-1939-no-place-like-home-f2",
+      "text": "グリンダは、銀の靴のかかとを3回打ち合わせて命じれば、望む場所へ運んでくれると教えた。",
+      "classification": "fact",
+      "sourceIds": ["baum-wonderful-wizard-of-oz"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オズの魔法使い』第23章"
+    },
+    {
+      "id": "oz-1939-no-place-like-home-e",
+      "text": "映画は、原作の会話の一言を、物語の主題を示す結びの言葉に置きかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    }
+  ],
+  "sourceIds": [
+    "work-wizard-of-oz-1939",
+    "wikiquote-en-wizard-of-oz-1939",
+    "baum-wonderful-wizard-of-oz"
+  ],
+  "articleIds": []
+}
