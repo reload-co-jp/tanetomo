@@ -44,7 +44,7 @@
     {
       "aspect": "name",
       "figureId": "paracelsus",
-      "label": "パラケルススの本名",
+      "label": "パラケルスス（本名ホーエンハイム）",
       "inWork": {
         "text": "長い名前を断り、「ヴァン・ホーエンハイム」と名乗る。",
         "claimIds": ["fma-hohenheim-work-name"]

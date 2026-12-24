@@ -37,7 +37,7 @@
     {
       "aspect": "appearance",
       "figureId": "nicolas-flamel",
-      "label": "蛇と十字の紋章",
+      "label": "ニコラ・フラメルの蛇と十字架",
       "inWork": {
         "text": "赤いコートの背中に、蛇のからむ十字と翼、冠の紋章がある。",
         "claimIds": ["fma-edward-work-coat"]

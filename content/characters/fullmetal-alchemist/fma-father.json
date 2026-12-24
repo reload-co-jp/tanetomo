@@ -41,7 +41,7 @@
     {
       "aspect": "setting",
       "figureId": "homunculus",
-      "label": "血から生まれる小人",
+      "label": "ホムンクルス（人造の小人）",
       "inWork": {
         "text": "ホーエンハイムの血から偶然作り出された。",
         "claimIds": ["fma-father-work"]
@@ -54,7 +54,7 @@
     {
       "aspect": "ability",
       "figureId": "homunculus",
-      "label": "生まれながらの知識",
+      "label": "ホムンクルスの全知",
       "inWork": {
         "text": "生まれたときから人智を超えた知識をもつ。",
         "claimIds": ["fma-father-work"]
@@ -67,7 +67,7 @@
     {
       "aspect": "episode",
       "figureId": "homunculus",
-      "label": "ガラスの外への憧れ",
+      "label": "『ファウスト』のホムンクルス",
       "inWork": {
         "text": "フラスコの中でしか生きられず、外へ出るために王をだます。",
         "claimIds": ["fma-father-work", "fma-father-work-out"]
