@@ -158,6 +158,11 @@ export const SiteFooter = () => (
               <Link href={paths.works()}>作品から探す</Link>
             </li>
             <li>
+              <Link href={paths.originsByMedia("anime")}>
+                神話が元ネタのアニメ
+              </Link>
+            </li>
+            <li>
               <Link href={paths.search()}>サイト内検索</Link>
             </li>
           </ul>

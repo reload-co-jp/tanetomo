@@ -1501,5 +1501,73 @@
     "url": "https://en.wikipedia.org/wiki/Norns",
     "urlLabel": "Wikipedia 英語版",
     "notes": "ウルズなどの名の語源の確認に使用。"
+  },
+  {
+    "id": "theoi-olympian-gods",
+    "title": "Olympian Gods & Goddesses（Theoi Project）",
+    "author": "A. J. アツマ",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2000–2017年",
+    "url": "https://www.theoi.com/greek-mythology/olympian-gods.html",
+    "urlLabel": "Theoi Project",
+    "notes": "古典文献の引用を集めたギリシャ神話の事典サイト。十二神の顔ぶれ、各神の役割・持ち物・ローマ名の確認に使用（各神のページを含む）。"
+  },
+  {
+    "id": "harrison-prolegomena",
+    "title": "ギリシャ宗教研究序説",
+    "originalTitle": "Prolegomena to the Study of Greek Religion",
+    "author": "ジェーン・エレン・ハリソン",
+    "type": "secondary",
+    "publishedPeriod": "1903年",
+    "publisher": "Cambridge University Press",
+    "url": "https://archive.org/details/prolegomenatostu00harruoft",
+    "urlLabel": "Internet Archive",
+    "notes": "パンドラを大地の女神とみる説（283–285ページ）の確認に使用。20世紀初めの研究であり、学説の一つとして扱う。"
+  },
+  {
+    "id": "wikipedia-en-pandoras-box",
+    "title": "Pandora's box（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月25日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Pandora%27s_box",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "「甕」が「箱」になった経緯をエラスムスに求める通説の確認に使用。"
+  },
+  {
+    "id": "livius-troy",
+    "title": "Troy（Livius.org）",
+    "author": "ヨナ・レンダリング",
+    "type": "web",
+    "reliability": "secondary",
+    "publishedPeriod": "2016年（2020年更新）",
+    "url": "https://www.livius.org/articles/place/troy/",
+    "urlLabel": "Livius.org",
+    "notes": "古代史家による解説サイト。トロイア遺跡の発掘史と層の年代、神話との関係の確認に使用。"
+  },
+  {
+    "id": "britannica-1911-troy",
+    "title": "Troy and Troad（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Troy and Troad, Encyclopædia Britannica, 11th ed.",
+    "author": "R. C. ジェブ、D. G. ホガース",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Troy_and_Troad",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "ヒサルルクの丘と遺跡の発掘の確認に使用。20世紀初めの事典であり、その後の発掘の成果は含まない。"
+  },
+  {
+    "id": "nasa-planet-facts",
+    "title": "惑星の基礎情報（NASA Science）",
+    "originalTitle": "Planet Facts",
+    "author": "NASA",
+    "type": "web",
+    "reliability": "primary",
+    "publishedPeriod": "2026年12月25日閲覧",
+    "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
+    "urlLabel": "NASA Science（木星。ほかの惑星は各ページ）",
+    "notes": "水星・金星・火星・木星・海王星の英語名がローマの神に由来することの確認に使用。"
   }
 ]

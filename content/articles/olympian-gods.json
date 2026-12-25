@@ -1,0 +1,462 @@
+{
+  "id": "olympian-gods",
+  "slug": "olympian-gods",
+  "title": "オリュンポス十二神の一覧｜ギリシャ神話の神々の役割・持ち物・ローマ名をわかりやすく解説",
+  "shortTitle": "オリュンポス十二神の一覧",
+  "eyecatchText": "オリュンポス十二神",
+  "description": "ゼウス、ヘラ、ポセイドン、アテナなどオリュンポス十二神を一覧表で紹介。何の神か、武器や持ち物、ローマ神話での名前、惑星との対応、家系図を整理し、ハデスが入らない理由やヘスティアとディオニュソスの違いも解説します。",
+  "lead": "オリュンポス十二神は、ギリシャ神話を代表する神々です。ただし、十二の顔ぶれは一つに決まっていません。それぞれが何の神なのかを一覧で確かめながら、「ハデスはなぜ入らないのか」「ヘスティアとディオニュソスはどちらが正しいのか」を古代の資料から読み解きます。",
+  "category": "gods-heroes",
+  "tags": [
+    "オリュンポス十二神",
+    "ギリシャ神話",
+    "ローマ神話",
+    "ゼウス",
+    "アテナ",
+    "ポセイドン"
+  ],
+  "figureIds": [
+    "zeus",
+    "poseidon",
+    "athena",
+    "apollo",
+    "hermes",
+    "hephaestus",
+    "demeter",
+    "hestia",
+    "hades"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["greek"],
+  "storyIds": ["division-of-the-world"],
+  "workIds": ["record-of-ragnarok", "hades-2", "danmachi", "kamigami-no-asobi"],
+  "characterIds": [],
+  "topicIds": [],
+  "relatedArticleIds": [
+    "zeus",
+    "greek-mythology-sources",
+    "athena",
+    "poseidon"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オリュンポス十二神の一覧表",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "オリュンポス十二神とは、ギリシャの最高峰オリュンポス山に住むとされた、主だった神々のことです。一般に挙げられる顔ぶれと、代わりに入ることのあるヘスティアをまとめました。",
+      "claimIds": ["olympian-list"]
+    },
+    {
+      "type": "table",
+      "caption": "オリュンポス十二神の役割・持ち物・ローマ名",
+      "head": ["神", "何の神か", "持ち物・武器", "ローマ名（英語名）"],
+      "rows": [
+        [
+          "[ゼウス](/articles/zeus/)",
+          "神々の王。天空・雷・法と秩序",
+          "雷霆、王笏",
+          "ユピテル（ジュピター）"
+        ],
+        ["ヘラ", "神々の女王。結婚と女性", "王冠、王笏", "ユノ（ジュノー）"],
+        [
+          "[ポセイドン](/articles/poseidon/)",
+          "海・地震・馬",
+          "三叉の矛",
+          "ネプトゥヌス（ネプチューン）"
+        ],
+        [
+          "[デメテル](/figures/demeter/)",
+          "農耕と穀物",
+          "麦の束、松明",
+          "ケレス（セレス）"
+        ],
+        [
+          "[アテナ](/articles/athena/)",
+          "知恵・戦い・工芸",
+          "アイギス、盾と槍",
+          "ミネルウァ（ミネルヴァ）"
+        ],
+        [
+          "[アポロン](/figures/apollo/)",
+          "予言・音楽・弓・医術",
+          "弓、竪琴、月桂樹",
+          "アポロ"
+        ],
+        [
+          "アルテミス",
+          "狩りと野生の動物。出産",
+          "弓矢",
+          "ディアナ（ダイアナ）"
+        ],
+        ["アレス", "戦争", "兜、槍", "マルス（マーズ）"],
+        ["アフロディテ", "愛と美", "鳩、りんご、鏡", "ウェヌス（ヴィーナス）"],
+        [
+          "[ヘパイストス](/figures/hephaestus/)",
+          "火と鍛冶",
+          "槌と火ばさみ",
+          "ウルカヌス（ヴァルカン）"
+        ],
+        [
+          "[ヘルメス](/figures/hermes/)",
+          "神々の伝令。旅・商業・盗み",
+          "伝令の杖",
+          "メルクリウス（マーキュリー）"
+        ],
+        [
+          "ディオニュソス",
+          "酒と陶酔",
+          "テュルソス（松かさのついた杖）、杯",
+          "リベル（別名バッカス）"
+        ],
+        [
+          "[ヘスティア](/articles/hestia/)（入る場合）",
+          "炉と家庭",
+          "（炉そのもの）",
+          "ウェスタ（ヴェスタ）"
+        ]
+      ],
+      "claimIds": ["olympian-table"]
+    },
+    {
+      "type": "paragraph",
+      "text": "このうち女神は、ヘラ、デメテル、アテナ、アルテミス、アフロディテの五柱です。ヘスティアをディオニュソスの代わりに数えると、男神と女神が六柱ずつになります。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "十二神の顔ぶれは決まっていない",
+      "anchor": "members"
+    },
+    {
+      "type": "paragraph",
+      "text": "古代から「十二神」という呼び方はありました。アポロドロスによれば、アテナとポセイドンがアッティカの地を争ったとき、裁定者に任じられたのも十二神です。紀元2世紀のパウサニアスも、アテナイの柱廊に「十二神と呼ばれる神々」の絵があると記しています。",
+      "claimIds": ["olympian-twelve", "olympian-painting"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ところが、全員の名前を挙げた資料を見ると、顔ぶれは現在の一般的な一覧と一致しません。ローマの歴史家リウィウスは、紀元前217年に神々をもてなす儀式で、六つの寝椅子に二柱ずつ、十二の神が並べられたと記します。その中にはウェスタ（ヘスティア）がいて、ディオニュソスにあたる神はいません。",
+      "claimIds": ["olympian-livy"]
+    },
+    {
+      "type": "table",
+      "caption": "リウィウスが伝える六組の十二神",
+      "head": ["組", "ローマの神", "対応するギリシャの神"],
+      "rows": [
+        ["1", "ユピテルとユノ", "ゼウスとヘラ"],
+        ["2", "ネプトゥヌスとミネルウァ", "ポセイドンとアテナ"],
+        ["3", "マルスとウェヌス", "アレスとアフロディテ"],
+        ["4", "アポロとディアナ", "アポロンとアルテミス"],
+        ["5", "ウルカヌスとウェスタ", "ヘパイストスとヘスティア"],
+        ["6", "メルクリウスとケレス", "ヘルメスとデメテル"]
+      ],
+      "claimIds": ["olympian-livy"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘスティアとディオニュソス、どちらが十二神？",
+      "anchor": "hestia-dionysus"
+    },
+    {
+      "type": "paragraph",
+      "text": "現在の一覧ではディオニュソスを入れ、ヘスティアを「加わることもある神」とするのが一般的です。一方、プラトンの『パイドロス』では、ゼウスを先頭に神々の行列が進むとき、ヘスティアだけが神々の家に残ると語られています。家の中心にある炉の女神らしい場面です。",
+      "claimIds": ["olympian-list", "olympian-phaedrus"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「ヘスティアが席を譲った」という話",
+      "text": "ヘスティアが争いを避けてディオニュソスに席を譲った、という話がよく紹介されます。この記事で確認したヘシオドス、ホメロス、アポロドロス、プラトンの該当箇所には、そのような場面はありません。古代の資料ごとに顔ぶれが違うことを、後から説明した話として受けとめるのがよさそうです。",
+      "claimIds": ["olympian-seat"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ハデスはなぜ十二神に入らないのか",
+      "anchor": "hades"
+    },
+    {
+      "type": "paragraph",
+      "text": "[ハデス](/articles/hades/)はゼウスとポセイドンの兄で、力では引けを取りません。しかし『イリアス』によれば、三兄弟がくじで領分を分けたとき、ハデスが得たのは死者のいる闇の世界でした。オリュンポスではなく冥界に住む神のため、十二神には通常数えられません。リウィウスの十二神にも、ハデスにあたる神は入っていません。",
+      "claimIds": ["olympian-hades", "olympian-livy"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "十二神の家系図",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドス『神統記』にもとづくと、十二神はクロノスの子の世代と、ゼウスの子の世代に大きく分かれます。",
+      "claimIds": ["olympian-family"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**クロノスとレアの子**：ヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウス",
+        "**ゼウスとメティスの子**：アテナ（ゼウスの頭から誕生）",
+        "**ゼウスとレトの子**：アポロン、アルテミス",
+        "**ゼウスとヘラの子**：アレス",
+        "**ゼウスとマイアの子**：ヘルメス",
+        "**ゼウスとセメレの子**：ディオニュソス",
+        "**ヘラが一人で産んだ子**：ヘパイストス",
+        "**海の泡から生まれた女神**：アフロディテ"
+      ],
+      "claimIds": ["olympian-family", "olympian-foam"]
+    },
+    {
+      "type": "paragraph",
+      "text": "資料によって系譜が違う神もいます。『イリアス』のアフロディテはゼウスとディオネの娘です。ヘパイストスについても、アポロドロスは、ホメロスではゼウスとヘラの子とされていると記しています。",
+      "claimIds": ["olympian-dione", "olympian-hephaestus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "十二神で一番強いのは誰？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典にもとづくなら、ゼウスです。『イリアス』第8歌でゼウスは、天から黄金の鎖を垂らして神々全員で引いても自分を引き下ろすことはできず、逆に自分が引けば大地や海ごと引き上げてみせると宣言します。二位以下の順位を示す原典はなく、「強さランキング」は後世の遊びです。",
+      "claimIds": ["olympian-chain"]
+    },
+    {
+      "type": "paragraph",
+      "text": "神々の武器については[神話の武器一覧](/articles/legendary-weapons/)で、雷霆・三叉の矛・アイギスなどをまとめています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "惑星の名前になった神々",
+      "anchor": "planets"
+    },
+    {
+      "type": "paragraph",
+      "text": "水星・金星・火星・木星・海王星の英語名は、ローマの神々に由来します。ギリシャの十二神に置きかえると、次のようになります。",
+      "claimIds": ["olympian-planets"]
+    },
+    {
+      "type": "table",
+      "caption": "惑星とオリュンポスの神",
+      "head": ["惑星", "英語名", "ローマの神", "ギリシャの神"],
+      "rows": [
+        ["水星", "Mercury", "メルクリウス", "ヘルメス"],
+        ["金星", "Venus", "ウェヌス", "アフロディテ"],
+        ["火星", "Mars", "マルス", "アレス"],
+        ["木星", "Jupiter", "ユピテル", "ゼウス"],
+        ["海王星", "Neptune", "ネプトゥヌス", "ポセイドン"]
+      ],
+      "claimIds": ["olympian-planets"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "十二神が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "paragraph",
+      "text": "タネトモで元ネタを解説しているキャラクターから、神ごとに代表的なものを選びました。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "オリュンポスの神々と作品のキャラクター",
+      "head": ["神", "キャラクター"],
+      "rows": [
+        [
+          "ゼウス",
+          "[『終末のワルキューレ』ゼウス](/characters/record-of-ragnarok-zeus/)、[『Hades II』ゼウス](/characters/hades-2-zeus/)"
+        ],
+        [
+          "ポセイドン",
+          "[『聖闘士星矢』ポセイドン](/characters/saint-seiya-poseidon/)、[『終末のワルキューレ』ポセイドン](/characters/record-of-ragnarok-poseidon/)"
+        ],
+        [
+          "アテナ",
+          "[『聖闘士星矢』城戸沙織](/characters/saint-seiya-saori/)、[『ペルソナ3』アイギス](/characters/persona-3-aigis/)"
+        ],
+        [
+          "アポロン",
+          "[『終末のワルキューレ』アポロン](/characters/record-of-ragnarok-apollo/)、[『神々の悪戯』アポロン](/characters/kamigami-apollon/)"
+        ],
+        [
+          "ヘルメス",
+          "[『終末のワルキューレ』ヘルメス](/characters/record-of-ragnarok-hermes/)、[『ダンまち』ヘルメス](/characters/danmachi-hermes/)"
+        ],
+        [
+          "ヘパイストス",
+          "[『ダンまち』ヘファイストス](/characters/danmachi-hephaistos/)、[『Hades II』ヘパイストス](/characters/hades-2-hephaestus/)"
+        ],
+        [
+          "デメテル",
+          "[『ダンまち』デメテル](/characters/danmachi-demeter/)、[『Hades II』デメテル](/characters/hades-2-demeter/)"
+        ],
+        [
+          "ヘスティア",
+          "[『ダンまち』ヘスティア](/characters/danmachi-hestia/)、[『Hades II』ヘスティア](/characters/hades-2-hestia/)"
+        ]
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "作品から探す場合は[ギリシャ神話が元ネタの作品一覧](/sources/greek/works/)をご覧ください。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "十二神は、オリュンポス山に住むとされた主だった神々",
+        "一般的な一覧ではディオニュソスが入り、資料によってはヘスティアが入る",
+        "ハデスは冥界に住む神なので、通常は数えない",
+        "ローマ神話の神と対応し、惑星の英語名にもなっている"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "olympian-list",
+      "text": "オリュンポスの十二神として、アフロディテ、アポロン、アレス、アルテミス、アテナ、デメテル、ディオニュソス、ヘパイストス、ヘラ、ヘルメス、ポセイドン、ゼウスが挙げられ、ヘスティアが加えられることもある。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "sourceLocation": "I. The Twelve Olympians",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-table",
+      "text": "各神の役割・持ち物・ローマ名。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods", "livy-history-of-rome"],
+      "sourceLocation": "theoi-olympian-gods: 各神のページの概要欄 / livy-history-of-rome: 22.10（ウェスタ）",
+      "verificationStatus": "verified",
+      "note": "役割と持ち物は主なものだけを挙げた。カッコ内は日本でよく使われる英語由来の呼び名。"
+    },
+    {
+      "id": "olympian-twelve",
+      "text": "アテナとポセイドンがアッティカの地を争ったとき、ゼウスは十二神を裁定者に任じた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』3.14.1",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-painting",
+      "text": "アテナイの柱廊には、十二神と呼ばれる神々の絵があった。",
+      "classification": "fact",
+      "sourceIds": ["pausanias-description"],
+      "sourceLocation": "『ギリシア案内記』1.3.3",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-livy",
+      "text": "紀元前217年、ローマで神々をもてなす儀式が三日間行われ、六つの寝椅子に、ユピテルとユノ、ネプトゥヌスとミネルウァ、マルスとウェヌス、アポロとディアナ、ウルカヌスとウェスタ、メルクリウスとケレスが並べられた。",
+      "classification": "fact",
+      "sourceIds": ["livy-history-of-rome"],
+      "sourceLocation": "22.10",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-phaedrus",
+      "text": "ゼウスを先頭に神々の行列が進むとき、ヘスティアだけが神々の家に残り、ほかの十二神に数えられる神々は定められた順に進む。",
+      "classification": "fact",
+      "sourceIds": ["plato-phaedrus"],
+      "sourceLocation": "『パイドロス』247a",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-seat",
+      "text": "ヘスティアがディオニュソスに十二神の席を譲ったという話は、この記事で確認した原典の該当箇所には見当たらない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "確認した範囲は、この記事の出典に挙げた箇所に限る。古代の文献すべてを調べたものではない。"
+    },
+    {
+      "id": "olympian-hades",
+      "text": "ゼウス、ポセイドン、ハデスの三兄弟がくじで領分を分け、ポセイドンは海、ハデスは闇の世界、ゼウスは天空を得た。大地とオリュンポスは三者の共有とされた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』15.187–193",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-family",
+      "text": "ヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスはクロノスとレアの子。ゼウスは、メティスを呑み込んだのち頭からアテナを産み、レトとの間にアポロンとアルテミス、ヘラとの間にアレス、マイアとの間にヘルメス、セメレとの間にディオニュソスをもうけた。ヘラは一人でヘパイストスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』453–458行、886–942行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-foam",
+      "text": "アフロディテは海の泡の中から育ち、キュプロスに上がった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』188–200行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-dione",
+      "text": "アフロディテは母ディオネの膝にすがり、慰められた。アポロドロスは、アフロディテをゼウスとディオネの子とする。",
+      "classification": "variant",
+      "sourceIds": ["homer-iliad", "apollodorus-library"],
+      "sourceLocation": "homer-iliad: 『イリアス』5.370–384 / apollodorus-library: 1.3.1",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-hephaestus",
+      "text": "ヘラは一人でヘパイストスを産んだが、ホメロスによればゼウスとの子の一人だと、アポロドロスは記す。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.3.5",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-chain",
+      "text": "ゼウスは、天から黄金の鎖を垂らして神々全員が引いても自分を引き下ろせず、自分が引けば大地や海ごと引き上げられると宣言した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』8.5–27",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "olympian-planets",
+      "text": "水星・金星・火星・木星・海王星の英語名は、ローマの神々にちなむ。金星のウェヌスはギリシャのアフロディテ、木星のユピテルはゼウス、火星のマルスはアレスにあたる。",
+      "classification": "fact",
+      "sourceIds": ["nasa-planet-facts", "theoi-olympian-gods"],
+      "sourceLocation": "nasa-planet-facts: Mercury・Venus・Mars・Jupiter・Neptune の各ページ / theoi-olympian-gods: ヘルメス、ポセイドンのページのローマ名",
+      "verificationStatus": "verified"
+    }
+  ],
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "status": "published",
+  "featured": false,
+  "sourceIds": [
+    "theoi-olympian-gods",
+    "livy-history-of-rome",
+    "apollodorus-library",
+    "pausanias-description",
+    "plato-phaedrus",
+    "homer-iliad",
+    "hesiod-theogony",
+    "nasa-planet-facts"
+  ]
+}

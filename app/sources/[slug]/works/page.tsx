@@ -1,14 +1,13 @@
 import { notFound } from "next/navigation"
 import { Breadcrumbs } from "@/components/common/Breadcrumbs"
-import { Link } from "@/components/common/Link"
 import { ChipList, PageHeader, Section } from "@/components/common/PageParts"
 import { JsonLd } from "@/components/seo/JsonLd"
+import { WorkOriginList } from "@/components/work/WorkOriginList"
 import {
   getFiguresForMythology,
   getListedWorksForMythology,
   getMythologiesWithWorkList,
 } from "@/lib/content/repository"
-import { originRelations, workTypes } from "@/lib/content/schema"
 import type { Character, Figure, Mythology, Work } from "@/lib/content/schema"
 import {
   buildMetadata,
@@ -19,9 +18,7 @@ import {
   mythologyWorksTitle,
 } from "@/lib/seo"
 import { paths } from "@/lib/site"
-import { css, Style } from "@/lib/styles/css"
-import { color, font } from "@/lib/styles/theme"
-import { groupByWorkType, mediaLabels, mediaOf } from "@/lib/workGenre"
+import { groupByWorkType, mediaLabels } from "@/lib/workGenre"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -75,51 +72,14 @@ export const generateMetadata = async ({ params }: Props) => {
   })
 }
 
-const styles = css`
-  .t-mw {
-    list-style: none;
-    border-top: 1px solid ${color.border};
-  }
-  .t-mw__item {
-    padding: 18px 0;
-    border-bottom: 1px solid ${color.border};
-  }
-  .t-mw__title {
-    font-family: ${font.display};
-    font-size: 1.15rem;
-    font-weight: 600;
-  }
-  .t-mw__meta {
-    margin-top: 2px;
-    font-size: 0.8rem;
-    color: ${color.muted};
-  }
-  .t-mw__chars {
-    list-style: none;
-    display: grid;
-    gap: 6px;
-    margin-top: 10px;
-    font-size: 0.92rem;
-  }
-  .t-mw__chars a {
-    font-weight: 600;
-  }
-  .t-mw__origin {
-    color: ${color.muted};
-    font-size: 0.85rem;
-  }
-`
-
 const Page = async ({ params }: Props) => {
   const myth = findMythology((await params).slug)
   if (!myth) notFound()
   const { entries, figures, ranking, media } = pageData(myth)
-  const figureById = new Map(figures.map((f) => [f.id, f]))
   const heading = mythologyWorksHeading(myth.name, media)
   const groups = groupByWorkType(entries, (e) => e.work)
   return (
     <>
-      <Style id="mythology-works">{styles}</Style>
       <JsonLd
         data={itemListJsonLd(
           groups.flatMap((g) =>
@@ -164,47 +124,7 @@ const Page = async ({ params }: Props) => {
           en={g.en}
           id={`media-${g.type}`}
         >
-          <ul className="t-mw">
-            {g.items.map(({ work, characters }) => (
-              <li key={work.id} className="t-mw__item">
-                <h3 className="t-mw__title">
-                  <Link href={paths.work(work.slug)}>『{work.title}』</Link>
-                </h3>
-                <p className="t-mw__meta">
-                  {[
-                    work.author,
-                    work.period,
-                    mediaOf(work)
-                      .map((t) => workTypes[t])
-                      .join("・"),
-                  ]
-                    .filter(Boolean)
-                    .join(" ／ ")}
-                </p>
-                <ul className="t-mw__chars">
-                  {characters.map((c) => {
-                    const origins = [
-                      ...new Set(
-                        c.motifs.flatMap(
-                          (m) => figureById.get(m.figureId ?? "")?.name ?? []
-                        )
-                      ),
-                    ]
-                    return (
-                      <li key={c.id}>
-                        <Link href={paths.character(c.slug)}>{c.name}</Link>{" "}
-                        <span className="t-mw__origin">
-                          元ネタ：{origins.join("・")}
-                          {c.relation &&
-                            `（${originRelations[c.relation.type]}）`}
-                        </span>
-                      </li>
-                    )
-                  })}
-                </ul>
-              </li>
-            ))}
-          </ul>
+          <WorkOriginList entries={g.items} figures={figures} />
         </Section>
       ))}
       <Section

@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["ポセイドン", "聖闘士星矢", "アテナ", "海", "オデュッセウス"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-25",
   "status": "published",
   "featured": false,
   "figureIds": ["poseidon", "athena", "zeus", "hades", "medusa", "pegasus"],
@@ -25,7 +25,13 @@
     "apollodorus-library",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["athena", "hades", "saint-seiya-greek-gods"],
+  "relatedArticleIds": [
+    "athena",
+    "hades",
+    "saint-seiya-greek-gods",
+    "olympian-gods",
+    "trojan-war"
+  ],
   "body": [
     {
       "type": "heading",
@@ -99,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "しかしあとから来たアテナがオリーブの木を植え、十二神の裁定で土地はアテナのものとされます。怒ったポセイドンは、トリアシオンの平野を水浸しにし、アッティカを海の下に沈めたといいます。",
+      "text": "しかしあとから来たアテナがオリーブの木を植え、[十二神](/articles/olympian-gods/)の裁定で土地はアテナのものとされます。怒ったポセイドンは、トリアシオンの平野を水浸しにし、アッティカを海の下に沈めたといいます。",
       "claimIds": ["poseidon-attica-2"]
     },
     {

@@ -9,6 +9,7 @@ import {
   getArticlesByCategory,
   getFigures,
   getImage,
+  getMediaWithWorkList,
   getMythologies,
   getMythologiesWithWorkList,
   getTopics,
@@ -93,6 +94,9 @@ const sitemap = (): MetadataRoute.Sitemap => {
       ),
     entry(paths.characters(), undefined, 0.8),
     entry(paths.origins(), undefined, 0.7),
+    ...getMediaWithWorkList().map((media) =>
+      entry(paths.originsByMedia(media), undefined, 0.7)
+    ),
     ...getCharacters().map((c) =>
       entry(paths.character(c.slug), undefined, 0.8, imageUrls([c.imageId]))
     ),

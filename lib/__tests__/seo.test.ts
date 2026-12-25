@@ -5,6 +5,8 @@ import {
   characterPageTitle,
   figurePageTitle,
   licenseUrl,
+  mediaWorksDescription,
+  mediaWorksTitle,
   metaDescription,
   mythologyPageTitle,
   mythologyWorksDescription,
@@ -453,6 +455,30 @@ describe("神話別の作品一覧ページ", () => {
     )
     expect(d).toContain("『A』『B』『C』など4作品")
     expect(d).toContain("ロキ・オーディン・トールなど")
+    expect(d.length).toBeLessThanOrEqual(140)
+  })
+})
+
+describe("媒体別の作品一覧ページ", () => {
+  it("title に媒体・神話名（3つまで）・作品数を入れる", () => {
+    expect(
+      mediaWorksTitle(
+        "アニメ",
+        ["日本神話", "ギリシャ神話", "北欧神話", "中国神話"],
+        50
+      )
+    ).toBe(
+      "神話・伝説が元ネタのアニメ一覧｜日本神話・ギリシャ神話・北欧神話など50作品"
+    )
+  })
+  it("description に作品名と神話名を入れ、140字に収める", () => {
+    const d = mediaWorksDescription(
+      "漫画",
+      ["A", "B", "C", "D"],
+      ["日本神話", "ギリシャ神話"]
+    )
+    expect(d).toContain("『A』『B』『C』など4作品")
+    expect(d).toContain("日本神話・ギリシャ神話の元ネタ別")
     expect(d.length).toBeLessThanOrEqual(140)
   })
 })

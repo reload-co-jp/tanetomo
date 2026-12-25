@@ -176,6 +176,15 @@ const styles = css`
     font-weight: 600;
     min-width: 6em;
   }
+  /* 列の多い表は、スマートフォンでセルが縦長につぶれないよう横スクロールさせる */
+  .t-table--wide tbody td {
+    min-width: 8.5em;
+  }
+  @media ${bp.md} {
+    .t-table--wide tbody td {
+      min-width: 0;
+    }
+  }
   ${Object.entries(classificationColor)
     .map(([k, c]) => `.t-note--${k}{border-left:8px solid ${c.fg};}`)
     .join("")}
@@ -292,7 +301,10 @@ export const ArticleBody = ({
         return <WeaponTable key={i} />
       case "table":
         return (
-          <figure key={i} className="t-table">
+          <figure
+            key={i}
+            className={`t-table${block.head.length >= 4 ? " t-table--wide" : ""}`}
+          >
             {block.caption && (
               <figcaption className="t-table__caption">
                 <Inline text={block.caption} />

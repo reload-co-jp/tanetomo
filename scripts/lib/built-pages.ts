@@ -27,6 +27,7 @@ export const pageType = (url: string): string => {
   if (/^\/sources\/[^/]+\/works\/$/.test(url)) return "mythology-works"
   if (url.startsWith("/sources/")) return "mythology"
   if (url.startsWith("/mythologies/")) return "legacy-redirect"
+  if (/^\/origins\/[^/]+\/$/.test(url)) return "media-works"
   if (url === "/topics/") return "topic-list"
   if (url.startsWith("/topics/")) return "topic"
   return "other"

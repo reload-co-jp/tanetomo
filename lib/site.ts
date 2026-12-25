@@ -62,6 +62,8 @@ export const paths = {
   tag: (tag: string) => `/articles/tag/${encodeURIComponent(tag)}/`,
   characters: () => "/characters/",
   origins: () => "/origins/",
+  /** 神話・伝説が元ネタの作品を媒体（アニメ・漫画など）別にまとめた一覧 */
+  originsByMedia: (media: string) => `/origins/${media}/`,
   character: (slug: string) => `/characters/${slug}/`,
   works: () => "/works/",
   work: (slug: string) => `/works/${slug}/`,

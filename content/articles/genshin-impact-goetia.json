@@ -18,7 +18,7 @@
     "悪魔"
   ],
   "publishedAt": "2026-11-25",
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-12-25",
   "status": "published",
   "featured": false,
   "figureIds": ["morax", "barbatos", "paimon"],
@@ -32,7 +32,11 @@
   ],
   "topicIds": [],
   "sourceIds": ["work-genshin-impact", "goetia"],
-  "relatedArticleIds": ["seven-deadly-sins", "persona-3-greek-mythology"],
+  "relatedArticleIds": [
+    "seven-deadly-sins",
+    "persona-3-greek-mythology",
+    "solomon-72-demons"
+  ],
   "body": [
     {
       "type": "heading",
@@ -65,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "『ゴエティア』は、17世紀の写本で伝わる魔術書『ソロモンの小さな鍵』の第1部です。古代イスラエルの[ソロモン王が使役した72の霊](/sources/goetia/)について、一体ずつ名前・位階（王・公爵・伯爵など）・呼び出されたときに現れる姿・授ける知識を列挙しています。日本では「ソロモン72柱」と呼ばれることもあります。",
+      "text": "『ゴエティア』は、17世紀の写本で伝わる魔術書『ソロモンの小さな鍵』の第1部です。古代イスラエルの[ソロモン王が使役した72の霊](/sources/goetia/)について、一体ずつ名前・位階（王・公爵・伯爵など）・呼び出されたときに現れる姿・授ける知識を列挙しています。日本では「[ソロモン72柱](/articles/solomon-72-demons/)」と呼ばれることもあります。",
       "claimIds": ["ag-goetia"]
     },
     {

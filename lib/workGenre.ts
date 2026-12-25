@@ -27,7 +27,7 @@ export const groupByWorkType = <T>(items: T[], workOf: (item: T) => Work) =>
 export const genreAnchor = (type: WorkType) => `#genre-${type}-title`
 
 /** 作品一覧の見出しに並べる媒体の順（検索でよく使われる語を先にする） */
-const mediaOrder: WorkType[] = [
+export const mediaOrder: WorkType[] = [
   "anime",
   "manga",
   "game",

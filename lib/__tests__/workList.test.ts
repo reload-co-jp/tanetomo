@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest"
-import type { Character, Figure, Mythology } from "../content/schema"
-import { hasWorkList, MIN_WORKS_FOR_LIST } from "../content/workList"
+import type { Character, Figure, Mythology, Work } from "../content/schema"
+import {
+  hasWorkList,
+  mediaWithWorkList,
+  MIN_WORKS_FOR_LIST,
+  MIN_WORKS_FOR_MEDIA_LIST,
+} from "../content/workList"
 
 const myth = (overrides: Partial<Mythology> = {}) =>
   ({
@@ -37,5 +42,33 @@ describe("hasWorkList", () => {
     const many = characters(MIN_WORKS_FOR_LIST)
     expect(hasWorkList(myth({ comingSoon: true }), figures, many)).toBe(false)
     expect(hasWorkList(myth({ kind: "history" }), figures, many)).toBe(false)
+  })
+})
+
+describe("mediaWithWorkList", () => {
+  const n = MIN_WORKS_FOR_MEDIA_LIST
+  const works = (type: Work["type"], mediaTypes: Work["type"][] = []) =>
+    Array.from({ length: n }, (_, i) => ({
+      id: `work-${i}`,
+      type,
+      mediaTypes,
+    })) as Work[]
+
+  it("展開先の媒体も数え、下限以上の媒体だけを返す", () => {
+    expect(
+      mediaWithWorkList(works("manga", ["anime"]), characters(n), figures, [
+        myth(),
+      ])
+    ).toEqual(["anime", "manga"])
+    expect(
+      mediaWithWorkList(works("manga"), characters(n - 1), figures, [myth()])
+    ).toEqual([])
+  })
+  it("歴史・名作文学だけを元ネタにした作品は数えない", () => {
+    expect(
+      mediaWithWorkList(works("anime"), characters(n), figures, [
+        myth({ kind: "history" }),
+      ])
+    ).toEqual([])
   })
 })

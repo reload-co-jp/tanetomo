@@ -9,7 +9,7 @@
   "category": "basics",
   "tags": ["原典", "ホメロス", "ヘシオドス", "アポロドロス", "オウィディウス"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-25",
   "status": "published",
   "featured": false,
   "figureIds": [],
@@ -29,7 +29,13 @@
     "frazer-apollodorus",
     "pausanias-description"
   ],
-  "relatedArticleIds": ["medusa", "hades"],
+  "relatedArticleIds": [
+    "medusa",
+    "hades",
+    "trojan-war",
+    "pandoras-box",
+    "olympian-gods"
+  ],
   "body": [
     {
       "type": "heading",
@@ -39,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ギリシャ神話には、キリスト教の聖書のような、一つにまとまった正典は存在しません。神々の系譜、英雄の冒険、トロイア戦争の物語などは、叙事詩・讃歌・抒情詩・悲劇・後代の神話集など、さまざまな作品のなかに語られています。",
+      "text": "ギリシャ神話には、キリスト教の聖書のような、一つにまとまった正典は存在しません。神々の系譜、英雄の冒険、[トロイア戦争](/articles/trojan-war/)の物語などは、叙事詩・讃歌・抒情詩・悲劇・後代の神話集など、さまざまな作品のなかに語られています。",
       "claimIds": ["greek-mythology-sources-editorial-no-canon"]
     },
     {

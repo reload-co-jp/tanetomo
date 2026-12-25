@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["城戸沙織", "アテナ", "聖闘士星矢", "ゼウス", "ポセイドン"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-25",
   "status": "published",
   "featured": true,
   "figureIds": ["athena", "zeus", "poseidon", "perseus", "bellerophon"],
@@ -25,7 +25,12 @@
     "apollodorus-library",
     "pindar-odes"
   ],
-  "relatedArticleIds": ["poseidon", "saint-seiya-greek-gods"],
+  "relatedArticleIds": [
+    "poseidon",
+    "saint-seiya-greek-gods",
+    "olympian-gods",
+    "zeus"
+  ],
   "body": [
     {
       "type": "heading",
@@ -132,7 +137,7 @@
     },
     {
       "type": "paragraph",
-      "text": "続いてアテナが来て、ケクロプス王を証人としてオリーブの木を植えます。二柱が土地をめぐって争ったため、ゼウスは十二神を裁定者に任じました。ケクロプスがアテナが先にオリーブを植えたと証言したことから、土地はアテナのものとされ、アテナは町を自分の名にちなんでアテナイと名づけました。怒ったポセイドンは、トリアシオンの平野を水浸しにしたといいます。",
+      "text": "続いてアテナが来て、ケクロプス王を証人としてオリーブの木を植えます。二柱が土地をめぐって争ったため、ゼウスは[十二神](/articles/olympian-gods/)を裁定者に任じました。ケクロプスがアテナが先にオリーブを植えたと証言したことから、土地はアテナのものとされ、アテナは町を自分の名にちなんでアテナイと名づけました。怒ったポセイドンは、トリアシオンの平野を水浸しにしたといいます。",
       "claimIds": ["athena-attica-athena"]
     },
     {

@@ -49,6 +49,7 @@ const CONTENT_TYPES = [
   "figure",
   "mythology",
   "mythology-works",
+  "media-works",
 ]
 const issues = {
   duplicateTitles: groupDup((p) => p.title),
