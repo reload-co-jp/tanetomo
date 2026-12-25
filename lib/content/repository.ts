@@ -16,8 +16,9 @@ import type {
   Work,
 } from "./schema"
 import { ContentData, validateContent } from "./validate"
-import { hasWorkList } from "./workList"
+import { hasWorkList, isMythOrLegend, mediaWithWorkList } from "./workList"
 import { paths } from "../site"
+import { mediaOf } from "../workGenre"
 
 /**
  * ビルド時にコンテンツを読み込み、ページから使うアクセサを提供する。
@@ -535,6 +536,33 @@ export const getMythologiesWithWorkList = (): Mythology[] =>
   (withWorkList ??= getMythologies().filter((m) =>
     hasWorkList(m, content().figures, content().characters)
   ))
+
+let mediaLists: Work["type"][] | undefined
+/** 「神話が元ネタの〇〇一覧」ページ（/origins/[media]/）を持つ媒体 */
+export const getMediaWithWorkList = (): Work["type"][] =>
+  (mediaLists ??= mediaWithWorkList(
+    content().works,
+    content().characters,
+    content().figures,
+    content().mythologies
+  ))
+
+/**
+ * その媒体で、神話・伝説の人物を元ネタにしたキャラクターを持つ作品を、
+ * 神話・伝説ごとにまとめる（作品数の多い順）。
+ * 複数の神話を元ネタにする作品は、それぞれの神話に入る。
+ */
+export const getListedWorksByMythologyForMedia = (type: Work["type"]) =>
+  getMythologies()
+    .filter(isMythOrLegend)
+    .map((mythology) => ({
+      mythology,
+      entries: getListedWorksForMythology(mythology).filter((e) =>
+        mediaOf(e.work).includes(type)
+      ),
+    }))
+    .filter((g) => g.entries.length > 0)
+    .sort((a, b) => b.entries.length - a.entries.length)
 
 // --- 武器 -------------------------------------------------------------------
 

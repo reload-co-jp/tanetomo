@@ -1,21 +1,427 @@
 {
   "id": "zeus",
   "slug": "zeus",
-  "title": "ゼウスとは？ギリシャ神話の最高神",
-  "description": "ギリシャ神話の最高神ゼウスの出自、ティタン神族との戦い、神々の王としての役割を原典から解説します。",
+  "title": "ゼウスとは？何の神か、雷霆の力、妻と子どもたち、変身の神話をわかりやすく解説",
+  "shortTitle": "ゼウスとは？ギリシャ神話の最高神",
+  "eyecatchText": "ゼウス",
+  "description": "ゼウスはギリシャ神話の最高神で、天空と雷を支配する神々の王です。父クロノスを倒した誕生の神話、武器の雷霆、怪物テュポンとの戦い、ヘラなどの妻と子どもたちの一覧、牛や白鳥への変身、ローマ名ユピテルを原典から解説します。",
+  "lead": "雷を操る神々の王として、数えきれないほどの作品に登場するゼウス。しかし原典のゼウスは、生まれてすぐ洞窟に隠された末っ子であり、一度は怪物に敗れて手足の腱を奪われた神でもあります。王になるまでの戦いと家族関係を、古代の文献からたどります。",
   "category": "gods-heroes",
-  "tags": ["ゼウス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
-  "featured": false,
-  "figureIds": ["zeus"],
+  "tags": [
+    "ゼウス",
+    "ギリシャ神話",
+    "オリュンポス十二神",
+    "雷霆",
+    "ユピテル",
+    "終末のワルキューレ"
+  ],
+  "figureIds": ["zeus", "cronus", "typhon", "prometheus"],
   "mythologyIds": ["greek"],
-  "storyIds": [],
-  "workIds": [],
+  "storyIds": ["children-of-cronos", "division-of-the-world"],
+  "workIds": ["record-of-ragnarok", "hades-2", "kaos", "kamigami-no-asobi"],
+  "characterIds": [
+    "record-of-ragnarok-zeus",
+    "hades-2-zeus",
+    "kaos-zeus",
+    "kamigami-zeus"
+  ],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "relatedArticleIds": ["olympian-gods", "hades", "poseidon", "pandoras-box"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスは何の神？",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスは、ギリシャ神話の最高神です。天空と雷・天候を支配し、法と秩序、王権をつかさどる神々の王とされます。武器は雷霆（らいてい）、聖なる鳥は鷲で、ローマ神話のユピテル（英語名ジュピター）にあたります。",
+      "claimIds": ["zeus-about"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**役割**：神々の王。天空・雷・法と秩序",
+        "**両親**：クロノスとレア",
+        "**兄弟姉妹**：ヘスティア、デメテル、ヘラ、ハデス、ポセイドン",
+        "**妻**：ヘラ（『神統記』では七番目の妻）",
+        "**武器・象徴**：雷霆、王笏、鷲",
+        "**ローマ名**：ユピテル"
+      ],
+      "claimIds": ["zeus-about", "zeus-siblings", "zeus-hera"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの神々との関係は[オリュンポス十二神の一覧](/articles/olympian-gods/)で確認できます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "誕生：父に呑まれなかった末っ子",
+      "anchor": "birth"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドス『神統記』によれば、父クロノスは、自分の子に倒される定めを恐れて、生まれた子を次々と呑み込んでいました。母レアは末子のゼウスを産むとき、クレタ島に逃れて赤子を隠し、クロノスには産着でくるんだ大きな石を渡します。クロノスはそれを我が子と思って呑み込みました。",
+      "claimIds": ["zeus-birth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスは、隠されたゼウスの育ち方も伝えています。ゼウスは洞窟でニンフたちに預けられ、アマルテイアの乳で育ちました。クレスたちは槍で盾を打ち鳴らし、赤子の泣き声がクロノスに届かないようにしたといいます。",
+      "claimIds": ["zeus-cave"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "王になるまで：ティタンとの十年戦争と雷霆",
+      "anchor": "titans"
+    },
+    {
+      "type": "paragraph",
+      "text": "成長したゼウスは、メティスの助けでクロノスに薬を飲ませ、呑み込まれた兄姉を吐き出させました。兄姉とともにティタン神族に挑んだ戦いは十年に及びます。勝敗を分けたのは、地下に閉じ込められていた者たちを味方にしたことでした。解放されたキュクロプスたちは、ゼウスに雷鳴と稲妻と雷霆を贈ります。",
+      "claimIds": ["zeus-war"]
+    },
+    {
+      "type": "paragraph",
+      "text": "勝利ののち、三兄弟はくじで領分を決めました。ゼウスが天空、[ポセイドン](/articles/poseidon/)が海、[ハデス](/articles/hades/)が冥界です。ゼウスは初めからすべてを支配していたのではなく、戦いとくじによって王の座を得ました。",
+      "claimIds": ["zeus-lots"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "最大の敵テュポンとの戦い",
+      "anchor": "typhon"
+    },
+    {
+      "type": "paragraph",
+      "text": "ティタンの次に現れたのが、大地の末子テュポンです。『神統記』では肩から百の蛇の頭が生えた怪物とされ、ゼウスはオリュンポスから飛び出して雷霆を浴びせ、すべての頭を焼いてタルタロスへ投げ込みました。",
+      "claimIds": ["zeus-typhon"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの話では、ゼウスは一度敗れています。組み合ったところを巻きつかれ、鎌を奪われて手足の腱を切り取られ、洞窟に運ばれてしまうのです。ヘルメスとアイギパンが腱を盗み返してゼウスは力を取り戻し、最後にはエトナ山をテュポンに投げつけました。この山が火を噴くのは、そのとき投げた雷霆のためだといいます。",
+      "claimIds": ["zeus-sinews"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスの妻と子どもたち",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』は、ゼウスが妻や恋人とした女神・女性と、その子どもたちを順に挙げています。オリュンポスの神々の多くは、ゼウスの子です。",
+      "claimIds": ["zeus-children"]
+    },
+    {
+      "type": "table",
+      "caption": "『神統記』に見るゼウスの子どもたち",
+      "head": ["相手", "子ども"],
+      "rows": [
+        ["メティス（知恵の女神）", "[アテナ](/articles/athena/)"],
+        ["テミス（掟の女神）", "季節の女神ホーライ、運命の女神モイライ"],
+        ["エウリュノメ", "優美の女神カリテス"],
+        ["デメテル", "[ペルセポネ](/articles/persephone/)"],
+        ["ムネモシュネ（記憶の女神）", "九人のムーサ（ミューズ）"],
+        ["レト", "アポロン、アルテミス"],
+        ["ヘラ", "ヘベ、アレス、エイレイテュイア"],
+        ["マイア", "ヘルメス"],
+        ["セメレ（人間）", "ディオニュソス"],
+        ["アルクメネ（人間）", "[ヘラクレス](/articles/heracles/)"]
+      ],
+      "claimIds": ["zeus-children"]
+    },
+    {
+      "type": "paragraph",
+      "text": "最初の妻メティスは、アテナに続いて、神々と人間の王になる息子を産む定めでした。それを知ったゼウスは、メティスを呑み込んでしまいます。祖父ウラノス、父クロノスと続いた「子が父を倒す」流れを、ゼウスはこうして断ち切りました。",
+      "claimIds": ["zeus-metis"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "牛・白鳥・黄金の雨：ゼウスの変身",
+      "anchor": "transformations"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスは、人間の女性に近づくために姿を変えることでも知られます。アポロドロス『ビブリオテーケー』から、代表的なものをまとめました。",
+      "claimIds": ["zeus-shapes"]
+    },
+    {
+      "type": "table",
+      "caption": "ゼウスの変身",
+      "head": ["変身した姿", "相手", "生まれた子"],
+      "rows": [
+        ["おとなしい雄牛", "エウロペ", "ミノス、サルペドン、ラダマンテュス"],
+        ["黄金の雨", "ダナエ", "ペルセウス"],
+        ["白鳥", "レダ", "ヘレネ、ポリュデウケス"],
+        ["夫アンピトリュオンの姿", "アルクメネ", "ヘラクレス"]
+      ],
+      "claimIds": ["zeus-shapes"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "神話のゼウスはなぜ子が多いのか",
+      "text": "ゼウスを父とする英雄は、クレタの王ミノス、ペルセウス、ヘラクレスなど各地にいます。土地の王家や英雄が最高神の血筋を名のった結果、ゼウスの恋の物語が増えていったと読むこともできます。",
+      "claimIds": ["zeus-many"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスは最強の神？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』のゼウスは、ほかの神々が全員で黄金の鎖を引いても自分は動かせないと言い切ります。うなずくだけで、オリュンポスの山が揺れるほどの力です。",
+      "claimIds": ["zeus-strong"]
+    },
+    {
+      "type": "paragraph",
+      "text": "それでも万能ではありません。同じ『イリアス』で、ゼウスは黄金の秤に両軍の運命を載せ、傾いたほうを見て戦いの行方を決めます。プロメテウスには火を盗まれ、その仕返しとして人間に贈ったのが、[パンドラの箱](/articles/pandoras-box/)で知られるパンドラでした。",
+      "claimIds": ["zeus-scales", "zeus-pandora"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ローマ名ユピテルと木星",
+      "anchor": "jupiter"
+    },
+    {
+      "type": "paragraph",
+      "text": "ローマ神話でゼウスにあたる神がユピテルです。英語ではジュピター（Jupiter）と呼ばれ、太陽系で最も大きい惑星、木星の名前になりました。",
+      "claimIds": ["zeus-jupiter"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品に登場するゼウス",
+      "anchor": "works"
+    },
+    {
+      "type": "table",
+      "caption": "作品ごとのゼウス",
+      "head": ["作品", "描かれ方"],
+      "rows": [
+        [
+          "[『終末のワルキューレ』](/characters/record-of-ragnarok-zeus/)",
+          "「全宇宙の父」と呼ばれる闘士。雷霆を使わず、肉体で戦う"
+        ],
+        [
+          "[『Hades II』](/characters/hades-2-zeus/)",
+          "主人公に雷の力を授ける神々の王"
+        ],
+        [
+          "[『KAOS／カオス』](/characters/kaos-zeus/)",
+          "王座を失う予言におびえる、気まぐれな支配者"
+        ],
+        [
+          "[『神々の悪戯』](/characters/kamigami-zeus/)",
+          "神々を集めて人間を学ばせる学園の設立者"
+        ]
+      ],
+      "claimIds": ["zeus-works"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『KAOS／カオス』の「予言におびえる王」という姿は、わが子に倒されることを恐れたクロノスや、メティスを呑み込んだゼウスの神話と重なります。",
+      "claimIds": ["zeus-kaos"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ゼウスは天空と雷を支配する、ギリシャ神話の神々の王",
+        "クロノスとレアの末子で、クレタ島に隠されて育った",
+        "雷霆は、解放したキュクロプスたちから贈られた武器",
+        "アテナ、アポロン、ヘルメス、ヘラクレスなど多くの神や英雄の父",
+        "ローマ神話ではユピテルと呼ばれ、木星の英語名になった"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "zeus-about",
+      "text": "ゼウスは神々の王で、天空・天候・法と秩序・運命・王権の神。雷霆・王笏・鷲を象徴とし、ローマ名はユピテル。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "sourceLocation": "ゼウスのページの概要",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-siblings",
+      "text": "レアはクロノスとの間に、ヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』453–458行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-hera",
+      "text": "ゼウスはメティス、テミス、エウリュノメ、デメテル、ムネモシュネ、レトに続き、最後にヘラを妻とした。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』886–923行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-birth",
+      "text": "クロノスは自分の子に倒される定めを聞き、生まれた子を呑み込んだ。レアはクレタ島でゼウスを産み、クロノスには産着でくるんだ石を渡した。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』459–491行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-cave",
+      "text": "ゼウスは洞窟でニンフたちに預けられ、アマルテイアの乳で育った。クレスたちは槍で盾を打ち鳴らし、赤子の声がクロノスに聞こえないようにした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.1.6–7",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-war",
+      "text": "メティスがクロノスに薬を飲ませて子どもたちを吐き出させ、ゼウスはティタンと十年戦った。ゼウスがタルタロスに落とされていた者たちを解放すると、キュクロプスたちは雷鳴と稲妻と雷霆を贈った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.2.1",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-lots",
+      "text": "神々はくじを引き、ゼウスは天空、ポセイドンは海、プルトン（ハデス）は冥界の支配を得た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library", "homer-iliad"],
+      "sourceLocation": "apollodorus-library: 1.2.1 / homer-iliad: 15.187–193",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-typhon",
+      "text": "大地の末子テュポエウス（テュポン）の肩からは百の蛇の頭が生えていた。ゼウスはオリュンポスから飛び出して打ち、すべての頭を焼き、タルタロスに投げ込んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』820–868行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-sinews",
+      "text": "テュポンはゼウスに巻きついて鎌を奪い、手足の腱を切り取って洞窟に運んだ。ヘルメスとアイギパンが腱を盗み返し、力を取り戻したゼウスは最後にエトナ山を投げつけた。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』1.6.3",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-children",
+      "text": "ゼウスの相手と子。メティス（アテナ）、テミス（ホーライとモイライ）、エウリュノメ（カリテス）、デメテル（ペルセポネ）、ムネモシュネ（ムーサたち）、レト（アポロンとアルテミス）、ヘラ（ヘベ、アレス、エイレイテュイア）、マイア（ヘルメス）、セメレ（ディオニュソス）、アルクメネ（ヘラクレス）。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』886–944行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-metis",
+      "text": "メティスは、アテナに続いて神々と人間の王となる息子を産む定めだった。ゼウスは、ほかの者が王にならないよう、メティスを呑み込んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』886–900行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-shapes",
+      "text": "ゼウスは雄牛に姿を変えてエウロペを背に乗せ、黄金の雨となってダナエのもとに流れ込み、白鳥の姿でレダに近づき、アンピトリュオンの姿でアルクメネのもとを訪れた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "『ビブリオテーケー』3.1.1、2.4.1、3.10.7、2.4.8",
+      "verificationStatus": "verified",
+      "note": "ヘレネの母をネメシスとする説、ペルセウスの父をプロイトスとする説など、異伝も同じ箇所に記されている。"
+    },
+    {
+      "id": "zeus-many",
+      "text": "ゼウスの子とされる英雄が多いのは、各地の王家や英雄が最高神の血筋を名のった結果と読むことができる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-strong",
+      "text": "ゼウスは、神々全員が黄金の鎖を引いても自分を引き下ろせないと宣言した。また、テティスの願いにうなずくと、オリュンポスが大きく揺れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』8.18–27、1.528–530",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-scales",
+      "text": "ゼウスは黄金の秤にトロイア人とアカイア人の死の運命を載せ、アカイア人の側が沈むと、雷鳴をとどろかせた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』8.68–77",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-pandora",
+      "text": "プロメテウスに火を盗まれて怒ったゼウスは、火の代償として、ヘパイストスたちにパンドラを作らせて人間に贈った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』47–89行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-jupiter",
+      "text": "木星は、ローマ神話の神々の王ユピテルにちなんで名づけられた。ユピテルにあたるギリシャの神がゼウスである。",
+      "classification": "fact",
+      "sourceIds": ["nasa-planet-facts"],
+      "sourceLocation": "Jupiter: Facts",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "zeus-works",
+      "text": "『終末のワルキューレ』のゼウスは「全宇宙の父」と呼ばれ肉体で戦う。『Hades II』では雷の力を授ける。『KAOS／カオス』では王座を失う予言におびえる。『神々の悪戯』では学園をつくり神々を集める。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "work-hades-2",
+        "work-kaos",
+        "work-kamigami-no-asobi"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述と公式サイトで確認。作品本編との照合は未実施。根拠は各キャラクターのページに示している。"
+    },
+    {
+      "id": "zeus-kaos",
+      "text": "『KAOS／カオス』で予言におびえるゼウスの姿は、子に倒されることを恐れたクロノスや、メティスを呑み込んだゼウスの神話と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "status": "published",
+  "featured": false,
+  "sourceIds": [
+    "theoi-olympian-gods",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "homer-iliad",
+    "hesiod-works-days",
+    "nasa-planet-facts",
+    "work-record-of-ragnarok",
+    "work-hades-2",
+    "work-kaos",
+    "work-kamigami-no-asobi"
+  ]
 }

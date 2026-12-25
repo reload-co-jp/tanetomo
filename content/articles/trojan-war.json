@@ -1,21 +1,452 @@
 {
   "id": "trojan-war",
   "slug": "trojan-war",
-  "title": "トロイア戦争とは？神々が関わった戦争",
-  "description": "神々も二手に分かれて関わったトロイア戦争の発端から結末までを、資料ごとに整理して解説します。",
+  "title": "トロイア戦争とは？原因・あらすじ・トロイの木馬・実在したかをわかりやすく解説",
+  "shortTitle": "トロイア戦争とは？原因と結末",
+  "eyecatchText": "トロイア戦争",
+  "description": "トロイア戦争は、王妃ヘレネを奪われたギリシャ軍がトロイアを攻めた、ギリシャ神話の十年戦争です。黄金のリンゴに始まる原因、神々の陣営、アキレウスの死、トロイの木馬までのあらすじと、実在したのかを解説します。",
+  "lead": "一つのリンゴをめぐる女神たちの争いが、十年に及ぶ大戦争になる。トロイア戦争は、アキレウスの足首、トロイの木馬、オデュッセウスの漂流など、有名な物語の源になった神話です。始まりから結末までを順にたどり、史実かどうかも確かめます。",
   "category": "myths",
-  "tags": ["トロイア戦争"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
-  "featured": false,
-  "figureIds": [],
+  "tags": [
+    "トロイア戦争",
+    "トロイの木馬",
+    "ギリシャ神話",
+    "アキレウス",
+    "オデュッセウス",
+    "ヘレネ",
+    "イリアス"
+  ],
+  "figureIds": ["zeus", "athena", "poseidon", "apollo", "hephaestus", "hermes"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["alexander-2004"],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "relatedArticleIds": [
+    "olympian-gods",
+    "greek-mythology-sources",
+    "alexander-the-great",
+    "poseidon"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "トロイア戦争とは（3行でわかる要約）",
+      "anchor": "about"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**原因**：トロイアの王子パリスが、スパルタ王メネラオスの妃ヘレネを連れ去った",
+        "**経過**：アガメムノン率いるギリシャ軍がトロイアを攻め、戦いは十年に及んだ",
+        "**結末**：木馬に隠れたギリシャの兵が城門を開き、トロイアは一夜で陥落した"
+      ],
+      "claimIds": ["trojan-helen", "trojan-ten", "trojan-night"]
+    },
+    {
+      "type": "paragraph",
+      "text": "全体の流れは、アポロドロス『ビブリオテーケー』の摘要（エピトメー）がまとめて伝えています。この記事のあらすじは、おもにこれによります。なお、同書はパリスを別名の「アレクサンドロス」で呼びます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "原因：黄金のリンゴとパリスの審判",
+      "anchor": "cause"
+    },
+    {
+      "type": "paragraph",
+      "text": "争いの女神エリスが、最も美しい女神への賞としてリンゴを投げ入れます。名のり出たのは、ヘラ、アテナ、アフロディテでした。[ゼウス](/articles/zeus/)は判定を、トロイアの王子パリスに任せます。",
+      "claimIds": ["trojan-apple"]
+    },
+    {
+      "type": "table",
+      "caption": "パリスの審判：女神たちの約束",
+      "head": ["女神", "選んでくれたら与えるもの"],
+      "rows": [
+        ["ヘラ", "すべての人間を治める王権"],
+        ["アテナ", "戦いでの勝利"],
+        ["アフロディテ", "ヘレネとの結婚"]
+      ],
+      "claimIds": ["trojan-apple"]
+    },
+    {
+      "type": "paragraph",
+      "text": "パリスはアフロディテを選び、スパルタへ向かいます。王メネラオスが祖父の葬儀でクレタへ出かけた留守に、パリスはヘレネを説き伏せ、夜のうちに船で連れ出しました。メネラオスは兄アガメムノンに訴え、ギリシャ中の王たちが集まります。",
+      "claimIds": ["trojan-helen"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "ヘレネは本当にトロイアにいたのか",
+      "text": "アポロドロスは別の話も書きとめています。ヘルメスが本物のヘレネをエジプトへ運び、パリスがトロイアへ連れ帰ったのは雲で作った幻だった、というものです。これに従えば、両軍は幻のために十年も戦ったことになります。",
+      "claimIds": ["trojan-phantom"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々はどちらに味方したのか",
+      "anchor": "gods"
+    },
+    {
+      "type": "paragraph",
+      "text": "トロイア戦争は、神々の戦いでもありました。『イリアス』第20歌では、ゼウスの許しを得た神々が二手に分かれて戦場に降ります。パリスに選ばれなかったヘラとアテナはギリシャ側、選ばれたアフロディテはトロイア側です。",
+      "claimIds": ["trojan-gods"]
+    },
+    {
+      "type": "table",
+      "caption": "『イリアス』第20歌の神々の陣営",
+      "head": ["ギリシャ側", "トロイア側"],
+      "rows": [
+        ["ヘラ", "アレス"],
+        ["[アテナ](/articles/athena/)", "アポロン"],
+        ["[ポセイドン](/articles/poseidon/)", "アルテミス"],
+        ["ヘルメス", "レト"],
+        ["ヘパイストス", "クサントス（河の神）"],
+        ["—", "アフロディテ"]
+      ],
+      "claimIds": ["trojan-gods"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "あらすじ：出航からトロイア陥落まで",
+      "anchor": "story"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "出航と、9年の包囲",
+      "anchor": "voyage"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ軍はアウリスの港に集まりました。アポロドロスが挙げる船の数は1013隻です。しかし女神アルテミスの怒りで風が止まり、アガメムノンは娘イピゲネイアを生贄に差し出すよう求められます。イピゲネイアは祭壇でアルテミスに連れ去られ、身代わりに鹿が置かれました。",
+      "claimIds": ["trojan-aulis"]
+    },
+    {
+      "type": "paragraph",
+      "text": "トロイアに着いた軍は、まずヘレネの返還を求めますが、拒まれます。包囲は九年続き、アキレウスは周辺の町を次々に攻め落としました。",
+      "claimIds": ["trojan-siege"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アキレウスの怒りとヘクトルの死",
+      "anchor": "achilles-hector"
+    },
+    {
+      "type": "paragraph",
+      "text": "十年目、アキレウスは捕虜の女性ブリセイスをめぐる争いに怒り、戦いから退きます。ギリシャ軍は押し込まれ、親友パトロクロスがアキレウスの武具を着て出陣し、トロイアの王子ヘクトルに討たれました。アキレウスは怒りを捨てて戦場に戻り、ヘクトルを一騎打ちで倒します。老王プリアモスはアキレウスのもとを訪れ、息子の遺体を引き取りました。",
+      "claimIds": ["trojan-hector"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アキレウスの死",
+      "anchor": "achilles"
+    },
+    {
+      "type": "paragraph",
+      "text": "その後アキレウスは、スカイア門の前で、パリスとアポロンの矢に足首を射られて命を落とします。「アキレス腱」という言葉でおなじみの場面です。残された武具はオデュッセウスのものとなり、敗れたアイアスは正気を失って自ら命を絶ちました。",
+      "claimIds": ["trojan-achilles"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "トロイの木馬と陥落",
+      "anchor": "horse"
+    },
+    {
+      "type": "paragraph",
+      "text": "決着をつけたのは、オデュッセウスの計略でした。エペイオスが中の空洞な巨大な木馬を作り、そこに精鋭が隠れます。残りの兵は陣営を焼いて船で去ったように見せかけ、テネドス島の沖で待ちました。木馬には「帰国のため、ギリシャ人がアテナにこの感謝の品を捧げる」と刻まれていました。",
+      "claimIds": ["trojan-horse"]
+    },
+    {
+      "type": "paragraph",
+      "text": "敵が去ったと信じたトロイアの人々は、喜んで木馬を引き入れ、プリアモス王の宮殿のそばに置きます。カッサンドラと予言者ラオコオンは中に兵がいると警告しましたが、多くの人は女神への捧げ物として残すことに賛成し、宴を開きました。夜、兵たちは木馬から出て城門を開き、戻ってきた味方を招き入れます。プリアモスは殺され、町は焼かれました。",
+      "claimIds": ["trojan-warning", "trojan-night"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "戦争のあと：オデュッセウスの帰国",
+      "anchor": "after"
+    },
+    {
+      "type": "paragraph",
+      "text": "勝ったギリシャ軍にも苦難が待っていました。とくに有名なのが、ホメロス『オデュッセイア』に描かれたオデュッセウスの漂流です。オデュッセウスは一つ目の巨人ポリュペモスの目をつぶし、その父ポセイドンの怒りを買って、帰国を阻まれ続けました。",
+      "claimIds": ["trojan-odysseus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、トロイア側のアイネイアスは、父アンキセスを背負って町を逃れます。ギリシャ軍は、その孝心をみて見逃したといいます。",
+      "claimIds": ["trojan-aeneas"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『イリアス』に木馬は出てこない",
+      "anchor": "iliad"
+    },
+    {
+      "type": "paragraph",
+      "text": "トロイア戦争といえばホメロスの『イリアス』ですが、この叙事詩が描くのは十年目の一時期だけです。アキレウスの怒りに始まり、ヘクトルの葬儀で終わります。アキレウスの死も、トロイの木馬も、陥落も描かれていません。",
+      "claimIds": ["trojan-iliad"]
+    },
+    {
+      "type": "paragraph",
+      "text": "木馬の話は、『オデュッセイア』第8歌で、吟遊詩人がオデュッセウスの前で歌う場面に出てきます。原典ごとの違いは[ギリシャ神話の原典には何がある？](/articles/greek-mythology-sources/)もあわせてご覧ください。",
+      "claimIds": ["trojan-demodocus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "トロイア戦争は実在したのか",
+      "anchor": "historicity"
+    },
+    {
+      "type": "paragraph",
+      "text": "トロイアとされる遺跡は、実際にあります。トルコ北西部のヒサルルクの丘です。19世紀後半にハインリヒ・シュリーマンが発掘し、九つの時代の町が積み重なっていることがわかりました。",
+      "claimIds": ["trojan-site"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、町があったことと、神話のとおりの戦争があったことは別の問題です。戦争の舞台の候補とされてきたのは、次の二つの層です。",
+      "claimIds": ["trojan-layers"]
+    },
+    {
+      "type": "table",
+      "caption": "トロイア戦争の候補とされた層",
+      "head": ["層", "時代", "滅び方", "神話と合わない点"],
+      "rows": [
+        [
+          "トロイア VI",
+          "紀元前1700〜1300年頃",
+          "地震",
+          "立派な町だが、戦争で滅びたのではない"
+        ],
+        [
+          "トロイア VIIa",
+          "紀元前1300〜1200年頃",
+          "略奪・破壊",
+          "ギリシャ側のミケーネ文明が、遠征できる状態ではなかった"
+        ]
+      ],
+      "claimIds": ["trojan-layers"]
+    },
+    {
+      "type": "paragraph",
+      "text": "古代史家ヨナ・レンダリングはこの食い違いから、ホメロスは歴史上の出来事をそのまま描いたのではない、と結論づけています。町は実在し、戦いもあったものの、木馬やアキレウスの物語を史実として裏づける証拠はない、というのが現在いえる範囲です。",
+      "claimIds": ["trojan-layers", "trojan-verdict"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アレクサンドロス大王が憧れた物語",
+      "anchor": "influence"
+    },
+    {
+      "type": "paragraph",
+      "text": "トロイア戦争の物語は、古代の人々にとっても特別でした。東方遠征に出たアレクサンドロス大王は、トロイアを訪れてアキレウスの墓石に香油を注いだと、プルタルコスは伝えています。詳しくは[アレクサンドロス大王とは？](/articles/alexander-the-great/)で、映画での描かれ方は[『アレキサンダー』の元ネタ](/characters/alexander-2004-alexander/)で紹介しています。",
+      "claimIds": ["trojan-alexander"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "発端は「最も美しい女神」を決めるパリスの審判",
+        "王妃ヘレネを取り戻すため、ギリシャ軍がトロイアを攻めた",
+        "神々も二手に分かれ、ヘラとアテナはギリシャ側についた",
+        "十年目に木馬の計略でトロイアが陥落した",
+        "『イリアス』は戦争の一部だけを描き、木馬は登場しない",
+        "遺跡は実在するが、神話どおりの戦争があった証拠はない"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "trojan-apple",
+      "text": "争いの女神がリンゴを美の賞として投げ、ヘラ、アテナ、アフロディテが争った。ヘラは全人間の王権、アテナは戦いの勝利、アフロディテはヘレネを約束し、アレクサンドロス（パリス）はアフロディテを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.2",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-helen",
+      "text": "メネラオスが祖父カトレウスの葬儀でクレタへ出かけた留守に、アレクサンドロスはヘレネを説き伏せ、夜に船で去った。メネラオスは兄アガメムノンに、トロイアへの軍を集めるよう求めた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.3–3.6",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-phantom",
+      "text": "ヘルメスがヘレネをエジプトへ運び、アレクサンドロスは雲で作られたヘレネの幻を連れてトロイアへ行ったとする話もある。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.5",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-gods",
+      "text": "ゼウスが戦いを起こさせると、ヘラ、アテナ、ポセイドン、ヘルメス、ヘパイストスはギリシャ側へ、アレス、アポロン、アルテミス、レト、クサントス、アフロディテはトロイア側へ向かった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』20.31–40",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-aulis",
+      "text": "アウリスに集まった船は1013隻。風が止まり、アガメムノンは娘イピゲネイアをアルテミスに捧げようとしたが、女神は娘を連れ去り、祭壇に鹿を置いた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.11–3.14、3.21–3.22",
+      "verificationStatus": "verified",
+      "note": "アポロドロスの伝えでは、最初の出航はミュシアに着いて失敗し、アウリスからの出航は二度目にあたる。"
+    },
+    {
+      "id": "trojan-siege",
+      "text": "ギリシャ軍はオデュッセウスとメネラオスを送ってヘレネの返還を求めたが、拒まれた。アキレウスは周辺の多くの町を攻め落とし、九年が過ぎた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.28–3.34",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-ten",
+      "text": "カルカスは、トロイアは十年で落ちると予言した。戦いが十年続いたころ、カルカスは、ヘラクレスの弓矢がなければトロイアは落ちないと告げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 3.15、5.8",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-hector",
+      "text": "アキレウスはブリセイスのことで怒り、戦いに出なかった。パトロクロスがアキレウスの武具で出陣してヘクトルに討たれると、アキレウスは戦場に戻り、一騎打ちでヘクトルを倒した。プリアモスは遺体を引き取って葬った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 4.1–4.7",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-achilles",
+      "text": "アキレウスはスカイア門で、アレクサンドロスとアポロンに足首を射られた。武具はオデュッセウスに与えられ、アイアスは正気を失い、のちに自ら命を絶った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 5.3–5.7",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-horse",
+      "text": "オデュッセウスが木馬を考案し、エペイオスが作った。50人（『小イリアス』では3000人）の精鋭が入り、残りは陣営を焼いてテネドス沖で待った。木馬には、帰国のためアテナに感謝の品を捧げると刻まれていた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 5.14–5.15",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-warning",
+      "text": "トロイア人は喜んで木馬を引き入れ、プリアモスの宮殿のそばに置いた。カッサンドラとラオコオンは兵がいると告げたが、多くは神への捧げ物として残すことに賛成し、犠牲を捧げて宴を開いた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 5.16–5.17",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-night",
+      "text": "夜、木馬から出た兵が門を開き、テネドスから戻った仲間を入れた。ネオプトレモスがプリアモスを殺し、ギリシャ軍は町に火を放った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 5.19–5.23",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-odysseus",
+      "text": "ポセイドンは、オデュッセウスが息子ポリュペモスの目をつぶしたことに怒り、帰国するまで怒りを燃やし続けた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "sourceLocation": "『オデュッセイア』1.19–21、1.68–73",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-aeneas",
+      "text": "アイネイアスは父アンキセスを背負って逃げ、ギリシャ軍はその孝心のために見逃した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "sourceLocation": "摘要 5.21",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-iliad",
+      "text": "『イリアス』はアキレウスの怒りをうたうことに始まり、ヘクトルの葬儀で終わる。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "sourceLocation": "『イリアス』1.1–7、24.785–804",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-demodocus",
+      "text": "吟遊詩人が、エペイオスがアテナの助けで作り、オデュッセウスが城内に入れた木馬の話を歌う。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "sourceLocation": "『オデュッセイア』8.492–520",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-site",
+      "text": "トロイアの遺跡はヒサルルクの丘にあり、1870年以降の発掘で九つの層が確認された。シュリーマンは1890年頃までに発掘を行い、その後デルプフェルトが層を整理した。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-troy", "livius-troy"],
+      "sourceLocation": "britannica-1911-troy: II. The Site of Troy / livius-troy: Excavation",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-layers",
+      "text": "トロイア VI はミケーネと同じ時代の立派な町だったが、地震で滅びた。トロイア VIIa は戦いで滅びたが、ミケーネ側が遠征を組織できない時代のものだった。レンダリングは、ホメロスは歴史上の出来事を描いたのではないとする。",
+      "classification": "scholarship",
+      "sourceIds": ["livius-troy"],
+      "sourceLocation": "Excavation、年代表",
+      "verificationStatus": "disputed",
+      "note": "トロイア VIIa の年代や、神話の背景に何らかの史実があったかについては、研究者の間で見解が分かれる。"
+    },
+    {
+      "id": "trojan-verdict",
+      "text": "遺跡と破壊の跡は確認されているが、木馬やアキレウスの物語を史実として裏づける証拠は、この記事で参照した資料には示されていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "trojan-alexander",
+      "text": "アレクサンドロスはトロイアを訪れ、アキレウスの墓石に香油を注いだ。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "sourceLocation": "「アレクサンドロス伝」15章",
+      "verificationStatus": "verified"
+    }
+  ],
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "status": "published",
+  "featured": false,
+  "sourceIds": [
+    "apollodorus-library",
+    "homer-iliad",
+    "homer-odyssey",
+    "britannica-1911-troy",
+    "livius-troy",
+    "plutarch-lives"
+  ]
 }

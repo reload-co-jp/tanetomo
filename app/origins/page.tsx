@@ -2,15 +2,16 @@ import { Breadcrumbs } from "@/components/common/Breadcrumbs"
 import { Link } from "@/components/common/Link"
 import { ChipList, PageHeader, Section } from "@/components/common/PageParts"
 import { JsonLd } from "@/components/seo/JsonLd"
-import { figureTypes, motifAspects } from "@/lib/content/schema"
+import { figureTypes, motifAspects, workTypes } from "@/lib/content/schema"
 import {
   getArticlesForFigure,
   getCharactersForFigure,
   getFiguresForMythology,
+  getMediaWithWorkList,
   getMythologies,
   getWorksByIds,
 } from "@/lib/content/repository"
-import { buildMetadata, itemListJsonLd } from "@/lib/seo"
+import { buildMetadata, itemListJsonLd, mediaWorksHeading } from "@/lib/seo"
 import { kindLabel, kindsLabel } from "@/lib/entryKind"
 import { paths } from "@/lib/site"
 import { css, Style } from "@/lib/styles/css"
@@ -122,7 +123,15 @@ const Page = () => {
         eyebrow="Reverse Lookup"
         title="神話から逆引き"
         description="神話の神々・英雄・怪物から、それを元ネタ（モチーフ）にしたキャラクターや作品の設定・事件・セリフを探せます。名前をクリックすると、作品の設定と原典の神話を比べた解説ページに移動します。"
-      />
+      >
+        <ChipList
+          label="媒体別の一覧"
+          items={getMediaWithWorkList().map((m) => ({
+            href: paths.originsByMedia(m),
+            label: mediaWorksHeading(workTypes[m]),
+          }))}
+        />
+      </PageHeader>
       {groups.map(({ mythology, withCharacters, withoutCharacters }) => (
         <Section
           key={mythology.id}

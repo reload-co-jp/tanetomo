@@ -18,8 +18,8 @@
     },
     {
       "type": "paragraph",
-      "text": "ヘシオドス『神統記』によれば、プロメテウスは知恵でゼウスと張り合いました。メコネで神々と人間が争ったとき、彼は牛を切り分け、ゼウスには白い骨を輝く脂で包んで差し出し、だまそうとします。怒ったゼウスが人間に火を与えずにいると、プロメテウスは中空の茴香（ういきょう）の茎に火を隠して盗み出しました。",
-      "claimIds": ["fg-prometheus-1"]
+      "text": "ヘシオドス『神統記』によれば、プロメテウスは知恵でゼウスと張り合いました。メコネで神々と人間が争ったとき、彼は牛を切り分け、ゼウスには白い骨を輝く脂で包んで差し出し、だまそうとします。怒ったゼウスが人間に火を与えずにいると、プロメテウスは中空の茴香（ういきょう）の茎に火を隠して盗み出しました。この火の代償として人間に贈られたのが、[パンドラの箱](/articles/pandoras-box/)で知られるパンドラです。",
+      "claimIds": ["fg-prometheus-1", "fg-prometheus-3"]
     },
     {
       "type": "heading",
@@ -48,11 +48,19 @@
       "sourceIds": ["hesiod-theogony"],
       "verificationStatus": "verified",
       "sourceLocation": "ヘシオドス『神統記』521–534行"
+    },
+    {
+      "id": "fg-prometheus-3",
+      "text": "ゼウスは、プロメテウスに盗まれた火の代償として、神々に作らせたパンドラを人間に贈った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』54–89行",
+      "verificationStatus": "verified"
     }
   ],
-  "relatedFigureIds": ["zeus", "heracles"],
+  "relatedFigureIds": ["zeus", "heracles", "pandora"],
   "relatedStoryIds": [],
   "articleIds": [],
-  "sourceIds": ["hesiod-theogony"],
+  "sourceIds": ["hesiod-theogony", "hesiod-works-days"],
   "imageId": "figure-prometheus"
 }

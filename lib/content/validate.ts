@@ -24,7 +24,7 @@ import type {
   Weapon,
   Work,
 } from "./schema"
-import { hasWorkList } from "./workList"
+import { hasWorkList, mediaWithWorkList } from "./workList"
 
 export type WithFile<T> = T & { __file?: string }
 
@@ -187,6 +187,14 @@ export const validateContent = (
     if (hasWorkList(m, data.figures, data.characters))
       routes.paths.add(`/sources/${m.slug}/works/`)
   }
+
+  for (const media of mediaWithWorkList(
+    data.works,
+    data.characters,
+    data.figures,
+    data.mythologies
+  ))
+    routes.paths.add(`/origins/${media}/`)
 
   // --- 主張（記事・キャラクター共通） ---------------------------------------
   /** Wikipedia 経由で確認したと注記された verified の creative/editorial（ファイル別件数） */

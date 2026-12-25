@@ -8,11 +8,13 @@ import {
 import {
   getCharactersForWork,
   getListedWorksForMythology,
+  getMediaWithWorkList,
   getMythologiesWithWorkList,
   getWorkImage,
   getWorks,
 } from "@/lib/content/repository"
-import { buildMetadata } from "@/lib/seo"
+import { workTypes } from "@/lib/content/schema"
+import { buildMetadata, mediaWorksHeading } from "@/lib/seo"
 import { paths } from "@/lib/site"
 import { genreAnchor, groupByWorkType } from "@/lib/workGenre"
 
@@ -49,6 +51,19 @@ const Page = () => {
             href: paths.mythologyWorks(m.slug),
             label: `${m.name}が元ネタの作品`,
             sub: `${getListedWorksForMythology(m).length}`,
+          }))}
+        />
+      </Section>
+      <Section
+        title="神話が元ネタの作品を媒体から探す"
+        en="Media"
+        id="by-media"
+      >
+        <ChipList
+          label="媒体"
+          items={getMediaWithWorkList().map((m) => ({
+            href: paths.originsByMedia(m),
+            label: mediaWorksHeading(workTypes[m]),
           }))}
         />
       </Section>

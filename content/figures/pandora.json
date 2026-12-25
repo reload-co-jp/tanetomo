@@ -1,0 +1,59 @@
+{
+  "id": "pandora",
+  "slug": "pandora",
+  "name": "パンドラ",
+  "reading": "ぱんどら",
+  "originalName": "Πανδώρα",
+  "romanized": "Pandora",
+  "alternativeNames": ["パンドーラー"],
+  "type": "human",
+  "roles": ["神々が作った女性", "エピメテウスの妻"],
+  "mythologyIds": ["greek"],
+  "description": "プロメテウスが火を盗んだ代償として、ゼウスの命令で神々が作った女性。ヘパイストスが土から形づくり、神々から贈り物を与えられた。大きな甕（かめ）のふたを開けて災いを世に放ち、希望だけが中に残ったと、ヘシオドス『仕事と日』は語る。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "神々の贈り物を受けた女性",
+      "anchor": "gifts"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドス『仕事と日』によれば、ゼウスは火を盗まれた代償として、人間に災いを贈ることにしました。ヘパイストスが土と水から乙女の姿を作り、アテナが衣を着せ、ヘルメスが偽りと巧みな言葉を授けます。オリュンポスの神々がみな贈り物をしたことから、パンドラと名づけられました。",
+      "claimIds": ["fg-pandora-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "災いの甕",
+      "anchor": "jar"
+    },
+    {
+      "type": "paragraph",
+      "text": "パンドラはプロメテウスの弟エピメテウスに贈られます。パンドラが大甕のふたを取ると、中のものが飛び散って人間に苦しみをもたらし、希望だけが縁の下に残りました。物語の全体と「箱」になった経緯は[パンドラの箱とは？](/articles/pandoras-box/)で解説しています。",
+      "claimIds": ["fg-pandora-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-pandora-1",
+      "text": "ヘパイストスが土と水から乙女の姿を作り、アテナが衣を着せ、ヘルメスが偽りと巧みな言葉を授けた。オリュンポスの神々がみな贈り物をしたことから、パンドラと名づけられた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』54–82行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "fg-pandora-2",
+      "text": "パンドラはエピメテウスに贈られた。パンドラが大甕のふたを取ると中のものが飛び散り、希望だけが縁の下に残った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』83–105行",
+      "verificationStatus": "verified"
+    }
+  ],
+  "relatedFigureIds": ["prometheus", "zeus", "hephaestus"],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hesiod-works-days"]
+}

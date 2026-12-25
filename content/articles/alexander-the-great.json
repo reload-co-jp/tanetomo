@@ -15,7 +15,7 @@
     "プルタルコス"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-25",
   "status": "published",
   "featured": false,
   "figureIds": ["alexander"],
@@ -29,7 +29,11 @@
   "characterIds": ["fate-zero-rider"],
   "topicIds": ["heroic-quest"],
   "sourceIds": ["work-fate-zero", "plutarch-lives"],
-  "relatedArticleIds": ["classical-antiquity-overview", "king-arthur"],
+  "relatedArticleIds": [
+    "classical-antiquity-overview",
+    "king-arthur",
+    "trojan-war"
+  ],
   "body": [
     {
       "type": "heading",
@@ -118,7 +122,7 @@
     },
     {
       "type": "paragraph",
-      "text": "トロイアの地を訪れたアレクサンドロスは、アキレウスの墓石に香油を注いでたたえました。生前には忠実な友を、死後には自分の名声を伝える偉大な詩人ホメロスを得たアキレウスは幸いだ、と言ったといいます。",
+      "text": "[トロイア](/articles/trojan-war/)の地を訪れたアレクサンドロスは、アキレウスの墓石に香油を注いでたたえました。生前には忠実な友を、死後には自分の名声を伝える偉大な詩人ホメロスを得たアキレウスは幸いだ、と言ったといいます。",
       "claimIds": ["alx-achilles"]
     },
     {

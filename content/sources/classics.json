@@ -1666,5 +1666,62 @@
     "url": "https://www.aozora.gr.jp/cards/001670/card56372.html",
     "urlLabel": "青空文庫",
     "notes": "シリーズの第1話。銭形平次の「最初の手柄話」とされ、投げ銭の技と、綽名の由来が語られる。"
+  },
+  {
+    "id": "plato-phaedrus",
+    "title": "パイドロス",
+    "originalTitle": "Phaidros",
+    "author": "プラトン",
+    "translator": "B. ジョウェット英訳",
+    "type": "primary",
+    "publishedPeriod": "紀元前4世紀",
+    "url": "https://www.gutenberg.org/ebooks/1636",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "魂を翼のある馬車にたとえる場面で、ゼウスを先頭に進む十二神の行列を語る。箇所はステファヌス版のページで示す。"
+  },
+  {
+    "id": "theognis-elegies",
+    "title": "エレゲイア詩集",
+    "author": "テオグニス",
+    "translator": "D. ガーバー英訳（ローブ古典叢書）",
+    "type": "primary",
+    "publishedPeriod": "紀元前6世紀",
+    "url": "https://www.theoi.com/Heroine/Pandora.html",
+    "urlLabel": "Theoi Project（該当箇所の英訳引用）",
+    "notes": "希望（エルピス）だけが人間のもとに残ったとうたう1135行以下を、Theoi Project が引用する英訳で確認した。"
+  },
+  {
+    "id": "babrius-fables",
+    "title": "イソップ風寓話集",
+    "author": "バブリオス",
+    "translator": "L. ギブズ英訳",
+    "type": "primary",
+    "publishedPeriod": "ローマ帝政期",
+    "url": "https://www.theoi.com/Heroine/Pandora.html",
+    "urlLabel": "Theoi Project（該当箇所の英訳引用）",
+    "notes": "よいものの詰まった甕を人間が開けてしまう寓話（58番）を、Theoi Project が引用する英訳で確認した。"
+  },
+  {
+    "id": "erasmus-adagia",
+    "title": "格言集",
+    "originalTitle": "Adagiorum chiliades",
+    "author": "デシデリウス・エラスムス",
+    "type": "primary",
+    "publishedPeriod": "16世紀",
+    "url": "https://archive.org/details/bub_gb_q9o5RQWC6M8C",
+    "urlLabel": "Internet Archive（ラテン語）",
+    "notes": "ギリシャ・ラテンの格言を集めて解説した書物。「Malo accepto stultus sapit（愚か者は痛い目をみて賢くなる）」の項でパンドラの物語を紹介している。"
+  },
+  {
+    "id": "hesiod-works-days",
+    "title": "仕事と日",
+    "originalTitle": "Erga kai Hēmerai",
+    "author": "ヘシオドス",
+    "translator": "H. G. エヴリン＝ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前8〜7世紀頃",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "兄弟への教訓の形をとる叙事詩。冒頭近くでプロメテウスとパンドラの物語、五つの時代の神話を語る。"
   }
 ]

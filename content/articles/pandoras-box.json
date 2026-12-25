@@ -1,21 +1,338 @@
 {
   "id": "pandoras-box",
   "slug": "pandoras-box",
-  "title": "パンドラの箱とは？本当は何が入っていたのか",
-  "description": "「パンドラの箱」は本来「壺」だった？ヘシオドスの記述から、パンドラの物語を読み解きます。",
+  "title": "パンドラの箱とは？意味と神話のあらすじ、最後に「希望」が残った理由を原典から解説",
+  "shortTitle": "パンドラの箱とは？意味と中身、残った希望",
+  "eyecatchText": "パンドラの箱",
+  "description": "パンドラの箱とは、開けると災いが広がるもののたとえで、ギリシャ神話に由来します。原典では箱ではなく「甕」でした。神話のあらすじ、中身、最後に残った希望の解釈、箱に変わった経緯をヘシオドスの原典から解説します。",
+  "lead": "「好奇心に負けたパンドラが箱を開け、災いが飛び出し、最後に希望が残った」。よく知られたこの話は、最も古い原典とは少し違います。箱も、好奇心も、そこには書かれていません。では、もとの物語は何を語っていたのでしょうか。",
   "category": "myths",
-  "tags": ["パンドラ"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
-  "featured": false,
-  "figureIds": [],
+  "tags": [
+    "パンドラの箱",
+    "パンドラ",
+    "ギリシャ神話",
+    "プロメテウス",
+    "エピメテウス",
+    "希望"
+  ],
+  "figureIds": [
+    "pandora",
+    "prometheus",
+    "zeus",
+    "hephaestus",
+    "hermes",
+    "athena"
+  ],
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "relatedArticleIds": ["zeus", "olympian-gods", "greek-mythology-sources"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "パンドラの箱の意味",
+      "anchor": "meaning"
+    },
+    {
+      "type": "paragraph",
+      "text": "「パンドラの箱」は、触れると多くの災いや厄介ごとを引き起こすもののたとえです。「パンドラの箱を開ける」という形で、取り返しのつかない問題を招く行いを指して使います。英語では Pandora's box といいます。",
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "もとになったのは、ギリシャ神話で最初の女性とされるパンドラの物語です。最も詳しい原典は、紀元前8〜7世紀頃の詩人ヘシオドスの『仕事と日』です。",
+      "claimIds": ["pandora-first"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "プロメテウスが、ゼウスの隠した火を盗んで人間に与える",
+        "怒ったゼウスは、火の代償として人間に災いを贈ると決める",
+        "ヘパイストスが土と水から美しい乙女を作り、神々が贈り物を授ける",
+        "ゼウスはこの乙女パンドラを、プロメテウスの弟エピメテウスのもとへ送る",
+        "エピメテウスは「ゼウスの贈り物を受け取るな」という兄の忠告を忘れ、パンドラを受け入れる",
+        "パンドラが大甕のふたを取ると、災いが飛び散り、希望だけが中に残る"
+      ],
+      "claimIds": [
+        "pandora-fire",
+        "pandora-made",
+        "pandora-epimetheus",
+        "pandora-jar"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "パンドラという名前について、ヘシオドスは、オリュンポスに住む神々がみな贈り物をしたからだと説明しています。アテナは衣と織物の技を、アフロディテは魅力を、ヘルメスは偽りと巧みな言葉を与えました。",
+      "claimIds": ["pandora-made"]
+    },
+    {
+      "type": "paragraph",
+      "text": "つまりパンドラは、災いを広めた張本人である前に、[ゼウス](/articles/zeus/)が人間への罰として送り込んだ「贈り物」でした。",
+      "claimIds": ["pandora-fire"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "箱の中身は何だったのか",
+      "anchor": "contents"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスは中身を細かく数え上げていません。甕が開く前の人間は、苦しみも、つらい労働も、死をもたらす重い病も知らずに暮らしていました。開いたあとは「数えきれない災い」がさまよい、病が昼も夜も、声もなく人間を訪れるようになります。",
+      "claimIds": ["pandora-contents"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "書かれていないこと",
+      "text": "『仕事と日』のこの箇所には、パンドラが甕を開けた理由も、甕がどこから来たのかも書かれていません。「決して開けるなと言われた」「好奇心に負けた」という筋は、ヘシオドスの本文にはない要素です。",
+      "claimIds": ["pandora-curiosity"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ最後に「希望」が残ったのか",
+      "anchor": "hope"
+    },
+    {
+      "type": "paragraph",
+      "text": "パンドラがふたを閉じたため、希望（エルピス）だけは甕の縁の下に残りました。ヘシオドスは、それがゼウスの意志だったと述べますが、理由は説明していません。そこで、読み方が分かれてきました。",
+      "claimIds": ["pandora-jar"]
+    },
+    {
+      "type": "table",
+      "caption": "「希望が残った」の主な読み方",
+      "head": ["読み方", "考え方", "引っかかる点"],
+      "rows": [
+        [
+          "希望は人間のためにとっておかれた",
+          "災いに囲まれても、希望だけは手元にある",
+          "災いを入れた甕に、なぜよいものが入っていたのか"
+        ],
+        [
+          "希望は人間から遠ざけられた",
+          "甕に閉じ込められたので、人間には届かない",
+          "人間はそれでも希望をもっている"
+        ],
+        [
+          "希望も災いの一つだった",
+          "むなしい期待が人間を惑わせる",
+          "一つだけ外に出なかったのはなぜか"
+        ]
+      ],
+      "claimIds": ["pandora-readings"]
+    },
+    {
+      "type": "paragraph",
+      "text": "古代にも、別の形の話がありました。バブリオスの寓話では、甕に入っていたのは災いではなく「よいもの」です。人間がふたを開けると、よいものは神々のもとへ飛び去り、希望だけが残りました。紀元前6世紀のテオグニスも、よい神々はみなオリュンポスへ去り、人間のもとには希望だけが残ったとうたっています。",
+      "claimIds": ["pandora-babrius", "pandora-theognis"]
+    },
+    {
+      "type": "paragraph",
+      "text": "中身が「よいもの」なら、希望が一緒に入っていたことにも筋が通ります。ヘシオドスの話にある謎は、二つの型の物語が関わり合うなかで生まれたのかもしれません。",
+      "claimIds": ["pandora-two"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "もとは「箱」ではなく「甕」だった",
+      "anchor": "jar"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの原文にある言葉はピトス（pithos）です。英訳では「大きな甕」と訳されています。人が手に持つ小箱ではなく、ふたのついた大きな貯蔵用の甕でした。",
+      "claimIds": ["pandora-pithos"]
+    },
+    {
+      "type": "paragraph",
+      "text": "それを「箱」にしたのは、16世紀の人文学者エラスムスだとされます。エラスムスは『格言集』でこの物語をラテン語で紹介したとき、ピュクシス（pyxis＝小箱）という言葉を使いました。しかも、この本で箱を開けるのはパンドラではなくエピメテウスです。「愚か者は痛い目をみて賢くなる」という格言の説明だったためです。",
+      "claimIds": ["pandora-erasmus", "pandora-erasmus-credit"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "パンドラはどんな女性だったのか",
+      "anchor": "who"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスは、もう一つの作品『神統記』でも同じ物語を語っています。ただし、そこでは名前が出てこず、甕の話もありません。女性そのものが、火の代償としてゼウスが作った「美しい災い」とされています。女性を災いとみるこの語り方には、当時の詩人の価値観が強く表れています。",
+      "claimIds": ["pandora-theogony"]
+    },
+    {
+      "type": "paragraph",
+      "text": "20世紀初めの研究者ジェーン・ハリソンは、パンドラはもともと「すべてを贈る」大地の女神だったと論じました。古代の注釈に、パンドラを「生きるのに必要なすべてを与える大地」とする説明があることなどが根拠です。名前の意味が「すべてを贈る者」から「すべての神から贈られた者」に変わったとみる説です。",
+      "claimIds": ["pandora-harrison"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "パンドラの箱は、開けると災いを招くもののたとえ",
+        "原典はヘシオドス『仕事と日』。中身は災いで、希望だけが残った",
+        "もとは箱ではなく大きな甕。16世紀のエラスムスの紹介で箱になったとされる",
+        "好奇心から開けたという動機は、ヘシオドスの本文にはない",
+        "希望が残った意味には、古代から複数の読み方がある"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "pandora-first",
+      "text": "『神統記』は、火の代償としてゼウスが作らせた乙女から、女性という種族が生まれたとする。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』570–591行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-fire",
+      "text": "プロメテウスは、ゼウスが隠した火を中空の茴香の茎に入れて盗んだ。ゼウスは、火の代償として、人間が喜んで抱きしめる災いを贈ると告げた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』47–59行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-made",
+      "text": "ヘパイストスが土と水から乙女の姿を作り、アテナは衣と織物の技を、アフロディテは魅力を、ヘルメスは偽りと巧みな言葉を与えた。オリュンポスの神々がみな贈り物をしたため、パンドラと名づけられた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』60–82行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-epimetheus",
+      "text": "ゼウスの贈り物を受け取らず送り返せという兄プロメテウスの忠告を忘れ、エピメテウスはパンドラを受け入れた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』83–89行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-jar",
+      "text": "パンドラが大甕のふたを取ると、中のものが飛び散って人間に苦しみをもたらした。ゼウスの意志によりふたが閉じ、希望だけが甕の縁の下に残った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』94–99行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-contents",
+      "text": "それ以前の人間は、苦しみもつらい労働も重い病も知らずに暮らしていた。以後は数えきれない災いが人間の間をさまよい、病が昼も夜も、声もなく訪れるようになった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』90–104行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-curiosity",
+      "text": "『仕事と日』の該当箇所には、パンドラが甕を開けた動機や、甕の来歴は書かれていない。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "sourceLocation": "『仕事と日』83–105行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-readings",
+      "text": "希望が甕に残ったことの意味は、人間のために保たれた、人間から遠ざけられた、希望自体が災いである、など複数の読み方ができる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-babrius",
+      "text": "ゼウスはよいものをすべて甕に集めてふたをし、人間のもとに置いた。人間がふたを開けると、よいものは神々のもとへ飛び去り、希望だけが残った。",
+      "classification": "variant",
+      "sourceIds": ["babrius-fables"],
+      "sourceLocation": "寓話58",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-theognis",
+      "text": "希望は人間のもとに残る唯一のよい神であり、ほかの神々はオリュンポスへ去った。",
+      "classification": "variant",
+      "sourceIds": ["theognis-elegies"],
+      "sourceLocation": "1135行以下",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-two",
+      "text": "ヘシオドスの話の謎は、災いの甕とよいものの甕という二つの型の物語が関わり合って生まれたと読むこともできる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-pithos",
+      "text": "原文で甕を指す言葉はピトス（pithos）で、大きな甕を意味する。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days", "babrius-fables"],
+      "sourceLocation": "hesiod-works-days: 『仕事と日』94・97行 / babrius-fables: 掲載ページの『仕事と日』英訳に添えられた原語",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-erasmus",
+      "text": "エラスムスは『格言集』の「愚か者は痛い目をみて賢くなる」の項で、ゼウスがパンドラに小箱（pyxis）を持たせて送り、エピメテウスがそれを開けると病が飛び出したと紹介した。",
+      "classification": "fact",
+      "sourceIds": ["erasmus-adagia"],
+      "sourceLocation": "「Malo accepto stultus sapit」（1.1.31）",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-erasmus-credit",
+      "text": "甕が箱と呼ばれるようになったのは、一般にエラスムスの紹介がもとだとされる。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-en-pandoras-box"],
+      "sourceLocation": "Etymology of the \"box\"",
+      "verificationStatus": "partially_verified",
+      "note": "エラスムスが pyxis の語を使ったことは『格言集』の原文で確認した。後世の「箱」がすべてここに由来するという点は、Wikipedia 英語版の記述で確認したもので、研究書とは照合していない。"
+    },
+    {
+      "id": "pandora-theogony",
+      "text": "『神統記』では、ヘパイストスが土から乙女を作り、アテナが着飾らせる。名前も甕の話も出てこず、乙女は「美しい災い」と呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "sourceLocation": "『神統記』570–612行",
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pandora-harrison",
+      "text": "ハリソンは、パンドラを本来は大地の女神とみた。アリストパネスの喜劇への古代の注釈が、パンドラを「生きるのに必要なすべてを与える大地」と説明することなどを根拠とする。",
+      "classification": "scholarship",
+      "sourceIds": ["harrison-prolegomena"],
+      "sourceLocation": "283–285ページ",
+      "verificationStatus": "verified"
+    }
+  ],
+  "publishedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "status": "published",
+  "featured": false,
+  "sourceIds": [
+    "hesiod-theogony",
+    "hesiod-works-days",
+    "babrius-fables",
+    "theognis-elegies",
+    "erasmus-adagia",
+    "wikipedia-en-pandoras-box",
+    "harrison-prolegomena"
+  ]
 }
