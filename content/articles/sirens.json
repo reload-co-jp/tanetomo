@@ -28,7 +28,13 @@
     "hyginus-fabulae",
     "britannica-1911-siren"
   ],
-  "relatedArticleIds": ["trojan-war", "persephone", "medusa", "olympian-gods"],
+  "relatedArticleIds": [
+    "trojan-war",
+    "persephone",
+    "medusa",
+    "olympian-gods",
+    "greek-monsters"
+  ],
   "body": [
     {
       "type": "heading",

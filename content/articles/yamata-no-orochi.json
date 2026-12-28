@@ -16,7 +16,7 @@
     "NARUTO"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -35,7 +35,9 @@
   "relatedArticleIds": [
     "naruto-japanese-mythology",
     "japanese-mythology-overview",
-    "serpent-slayers"
+    "serpent-slayers",
+    "three-sacred-treasures",
+    "japanese-gods"
   ],
   "body": [
     {
@@ -97,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "中ほどの尾を斬ったとき、剣の刃が欠けました。不思議に思って剣の先で尾を裂いてみると、中から都牟羽の大刀が出てきました。スサノオはこれを特別なものと考え、天照大御神に献上しました。これが草那芸之大刀（草薙剣）です。",
+      "text": "中ほどの尾を斬ったとき、剣の刃が欠けました。不思議に思って剣の先で尾を裂いてみると、中から都牟羽の大刀が出てきました。スサノオはこれを特別なものと考え、天照大御神に献上しました。これが草那芸之大刀（草薙剣）で、のちに[三種の神器](/articles/three-sacred-treasures/)の一つに数えられます。",
       "claimIds": ["or-sword"]
     },
     {

@@ -26,7 +26,13 @@
     "kamigami-zeus"
   ],
   "topicIds": [],
-  "relatedArticleIds": ["olympian-gods", "hades", "poseidon", "pandoras-box"],
+  "relatedArticleIds": [
+    "olympian-gods",
+    "hades",
+    "poseidon",
+    "pandoras-box",
+    "greek-and-roman-mythology"
+  ],
   "body": [
     {
       "type": "heading",
@@ -409,7 +415,7 @@
     }
   ],
   "publishedAt": "2026-12-25",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "sourceIds": [

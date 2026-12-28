@@ -8,7 +8,7 @@
   "category": "monsters",
   "tags": ["メデューサ", "ゴルゴン", "ペルセウス", "アテナ", "石化"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": true,
   "figureIds": ["medusa", "perseus", "athena", "poseidon", "pegasus"],
@@ -24,7 +24,7 @@
     "homer-iliad",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["pegasus"],
+  "relatedArticleIds": ["pegasus", "greek-monsters"],
   "body": [
     {
       "type": "heading",

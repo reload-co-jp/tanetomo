@@ -1,0 +1,345 @@
+{
+  "id": "tamamo-no-mae",
+  "slug": "tamamo-no-mae",
+  "title": "玉藻前とは？九尾の狐との違いと伝説のあらすじ、殺生石、妲己との関係をわかりやすく解説",
+  "shortTitle": "玉藻前とは？",
+  "eyecatchText": "玉藻前",
+  "description": "玉藻前（たまものまえ）は、鳥羽上皇に仕えたとされる伝説の美女。正体を見破った陰陽師、那須での退治、殺生石の伝説、妲己や九尾の狐と結びついた経緯、中世には「二尾」とされたことまで解説します。",
+  "lead": "絶世の美女に化けて上皇に近づき、正体を見破られて石になった妖狐、玉藻前。日本でもっとも有名な狐の一人ですが、はじめから「九尾の狐」だったわけではありません。伝説のあらすじと、九本の尾が生えるまでの道のりをたどります。",
+  "category": "monsters",
+  "tags": ["玉藻前", "九尾の狐", "殺生石", "妲己", "妖怪", "安倍泰成"],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["nine-tailed-fox", "daji", "abe-no-seimei"],
+  "noSubject": true,
+  "mythologyIds": ["japanese-legends", "chinese"],
+  "storyIds": ["daji-and-the-fox"],
+  "workIds": [
+    "jigoku-sensei-nube",
+    "hozuki-no-reitetsu",
+    "naruto",
+    "nurarihyon-no-mago"
+  ],
+  "characterIds": [],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "wikipedia-ja-tamamo-no-mae",
+    "shanhaijing",
+    "wikipedia-ja-sesshoseki"
+  ],
+  "relatedArticleIds": [
+    "hoshin-engi",
+    "chinese-mythology-overview",
+    "naruto-japanese-mythology",
+    "japanese-legends-overview"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "玉藻前とは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "玉藻前は、平安時代末期の鳥羽上皇に仕えたとされる、伝説上の女性です。正体は狐の妖怪で、美しさと博識で上皇に愛されましたが、陰陽師に見破られ、下野国の那須野で退治されました。物語が文献に現れるのは、14世紀後半からです。",
+      "claimIds": ["tm-about", "tm-texts"]
+    },
+    {
+      "type": "table",
+      "caption": "玉藻前の基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["読み方", "たまものまえ"],
+        ["正体", "狐の妖怪。後世には九尾の狐とされる"],
+        ["仕えた相手", "鳥羽上皇（鳥羽院）"],
+        ["見破った人物", "陰陽師の安倍泰成"],
+        ["討った人物", "三浦介と上総介"],
+        ["最期の地", "下野国那須野（現在の栃木県那須町周辺）"]
+      ],
+      "claimIds": ["tm-about", "tm-story"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "玉藻前の伝説のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "博識な美女が宮中に仕え、「玉藻前」と呼ばれて鳥羽上皇の寵愛を受ける",
+        "上皇が病に倒れ、医師にも原因がわからない",
+        "陰陽師の安倍泰成が、玉藻前の正体を見抜く",
+        "狐は宮中から逃げ、那須野に隠れる",
+        "三浦介と上総介が軍を率い、犬を使った騎射の訓練をして狐を討つ",
+        "狐は毒を放つ石、殺生石になる"
+      ],
+      "claimIds": ["tm-story"]
+    },
+    {
+      "type": "paragraph",
+      "text": "結末は資料によって異なります。古い系統の『玉藻の草子』には殺生石の話がなく、狐は宝蔵に納められたり、舟で流されたりします。",
+      "claimIds": ["tm-old"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "玉藻前と九尾の狐の違い",
+      "anchor": "kyubi"
+    },
+    {
+      "type": "paragraph",
+      "text": "九尾の狐は、古代中国の地理書『山海経』に記された獣です。青丘の山に住み、声は赤ん坊のようで、人を食べると書かれています。玉藻前は日本の伝説に登場する一人の妖狐の名前なので、「種類の名」と「個人の名」ほどの違いがあります。",
+      "claimIds": ["tm-shanhai", "tm-about"]
+    },
+    {
+      "type": "paragraph",
+      "text": "しかも、玉藻前は初めから九尾だったわけではありません。中世の『玉藻の草子』には「二尾の狐」とするものがあり、1444年の辞書『下学集』は白狐としています。九尾の姿が広く定着したのは、江戸時代後期の読本や歌舞伎、錦絵を通じてだと指摘されています。",
+      "claimIds": ["tm-two", "tm-nine"]
+    },
+    {
+      "type": "table",
+      "caption": "九尾の狐と玉藻前の比較",
+      "head": ["項目", "九尾の狐", "玉藻前"],
+      "rows": [
+        ["生まれた場所", "中国", "日本"],
+        ["古い資料", "『山海経』", "『神明鏡』『玉藻の草子』"],
+        ["尾の数", "九本", "中世には二尾とする本もある"],
+        [
+          "性質",
+          "人を食う獣。めでたいしるしとされることもある",
+          "上皇に近づき、病にする妖狐"
+        ]
+      ],
+      "claimIds": ["tm-shanhai", "tm-texts", "tm-two", "tm-auspicious"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "妲己との関係——三つの国を渡った狐",
+      "anchor": "daji"
+    },
+    {
+      "type": "paragraph",
+      "text": "「[妲己](/figures/daji/)と玉藻前は同じ狐だった」という設定は、江戸時代に広まりました。中世の能『殺生石』では、狐の前世は天竺の斑足太子の塚の神と、周の幽王の后の褒姒です。妲己は、まだ登場していません。",
+      "claimIds": ["tm-noh", "tm-daji"]
+    },
+    {
+      "type": "paragraph",
+      "text": "のちに、妲己の物語を描いた中国の小説が日本に伝わると、その妖狐の話が玉藻前の前歴に加わりました。1803年から刊行された『絵本三国妖婦伝』では、九尾の狐がインド、中国、日本の三国をめぐって王を惑わします。妲己の物語は[『封神演義』の解説](/articles/hoshin-engi/)で紹介しています。",
+      "claimIds": ["tm-daji", "tm-sangoku"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "殺生石は今もある？",
+      "anchor": "sesshoseki"
+    },
+    {
+      "type": "paragraph",
+      "text": "殺生石は、栃木県那須町の那須湯本温泉の近くに実在する岩です。一帯では有毒な火山ガスが噴き出し、近づいた鳥や獣が命を落とすことが、伝説のもとになったと考えられます。",
+      "claimIds": ["tm-stone", "tm-gas"]
+    },
+    {
+      "type": "paragraph",
+      "text": "伝説では、玄翁和尚が供養して石を砕き、破片が各地へ飛び散りました。2022年3月には、残っていた石が二つに割れているのが見つかり、話題になっています。以前からひびが確認されており、那須町は自然に割れた可能性が高いとの見解を示しました。",
+      "claimIds": ["tm-genno", "tm-split"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "安倍晴明が倒したのではない",
+      "anchor": "seimei"
+    },
+    {
+      "type": "paragraph",
+      "text": "玉藻前の正体を見破る陰陽師は、[安倍晴明](/figures/abe-no-seimei/)ではなく安倍泰成です。晴明は10世紀から11世紀初めの人で、12世紀の鳥羽上皇とは時代が合いません。",
+      "claimIds": ["tm-story", "tm-seimei"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "玉藻前と九尾の狐が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『地獄先生ぬ〜べ〜』玉藻京介](/characters/nube-tamamo-kyosuke/)：名前の由来が玉藻前の、400歳の妖狐",
+        "[『鬼灯の冷徹』妲己](/characters/hozuki-no-reitetsu-daji/)：日本で「玉藻の前」と名を変えた九尾の狐",
+        "[『NARUTO』九喇嘛](/characters/naruto-kurama/)：尾獣の一体「九尾の妖狐」",
+        "[『ぬらりひょんの孫』羽衣狐](/characters/nurarihyon-no-mago-hagoromo-gitsune/)：京妖怪を統べる狐の大妖怪",
+        "[『神の庭付き楠木邸』天狐](/characters/kusunokitei-tenko/)：神社に祀られる九尾の狐"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "玉藻前は、鳥羽上皇に仕えたとされる伝説の妖狐",
+        "九尾の狐は中国の獣で、玉藻前と結びついたのは後の時代",
+        "中世の物語では、二尾や白狐ともされた",
+        "妲己が前世に加わったのは、近世になってから"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "tm-about",
+      "text": "玉藻前は平安時代末期の鳥羽上皇に仕えたとされる伝説上の女性・妖狐で、陰陽師に正体を見破られ、下野国那須野で討伐されたと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-texts",
+      "text": "古い文献に、14世紀後半の『神明鏡』、室町時代の『玉藻の草子』、能『殺生石』、1444年の『下学集』がある。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（伝説の成立）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-story",
+      "text": "上皇の病の原因を陰陽師の安倍泰成が見抜き、狐は那須野へ逃れた。三浦介と上総介が犬追物で訓練して狐を討ち、狐は毒石になった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "伝説の概要",
+      "note": "江戸時代の『絵本三国妖婦伝』を含む、後世の筋による。"
+    },
+    {
+      "id": "tm-old",
+      "text": "古い系統とみられる『玉藻の草子』には殺生石の話がなく、狐を宝蔵に納める本や、空舟で流す本がある。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（殺生石伝説との結合）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-shanhai",
+      "text": "青丘の山に、狐に似て九つの尾をもつ獣がいる。声は赤子のようで、人を食う。食べた者は邪気に冒されない。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『山海経』南山経"
+    },
+    {
+      "id": "tm-two",
+      "text": "中世の『玉藻の草子』には八万歳を経た二尾の狐とするものがあり、『下学集』では白狐とされる。",
+      "classification": "variant",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（九尾の狐としての定着）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-nine",
+      "text": "近世後期に物語が増補され、読本、合巻、歌舞伎、玩具絵などを通じて「九尾」の特徴が定着したと指摘されている。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（九尾の狐としての定着）",
+      "note": "伊藤慎吾の論文（2020年）を引く記述による。論文での照合は未実施。"
+    },
+    {
+      "id": "tm-auspicious",
+      "text": "唐代の『芸文類聚』は九尾の狐を祥瑞とし、日本の『延喜式』も神獣とする。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（九尾の狐としての定着）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-noh",
+      "text": "能『殺生石』では、玉藻前は天竺で斑足太子の塚の神、唐土で周の幽王の后の褒姒となったのち、日本に渡ったとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（三国伝来説の形成）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-daji",
+      "text": "中世の玉藻前説話に妲己は前身として登場せず、近世に中国の小説が伝わってから取り入れられた。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（三国伝来説の形成）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-sangoku",
+      "text": "1803年から1805年に刊行された『絵本三国妖婦伝』は、天竺・中国・日本をめぐる九尾の妖狐の物語を本格的に描いた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "歴史（九尾の狐としての定着）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-stone",
+      "text": "殺生石は栃木県那須町の那須湯本温泉付近にある溶岩で、付近では有毒な火山ガスが噴出している。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-sesshoseki"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "概要",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-gas",
+      "text": "火山ガスで鳥獣が命を落とすことが、毒を放つ石の伝説の背景になったとみることができる。",
+      "classification": "editorial",
+      "sourceIds": ["wikipedia-ja-sesshoseki"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "概要",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-genno",
+      "text": "玄翁和尚が殺生石を打ち砕き、破片が各地に飛散したと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-sesshoseki"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "伝説",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-split",
+      "text": "2022年3月5日に殺生石が二つに割れていることが確認された。以前からひびがあり、那須町は自然に割れた可能性が高いとの見解を示した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-sesshoseki"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "概要",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "tm-seimei",
+      "text": "確認した伝説の説明で、玉藻前の正体を見破るのは安倍泰成であり、安倍晴明ではない。",
+      "classification": "editorial",
+      "sourceIds": ["wikipedia-ja-tamamo-no-mae"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "伝説の概要",
+      "note": "晴明と鳥羽上皇の活動時期の違いは、一般的な年代による。"
+    }
+  ],
+  "thumbnail": "kuniyoshi-sangoku-yoko-zue"
+}

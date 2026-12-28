@@ -17,7 +17,7 @@
     "日本神話"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -51,7 +51,9 @@
   "relatedArticleIds": [
     "yamata-no-orochi",
     "amaterasu",
-    "japanese-mythology-overview"
+    "japanese-mythology-overview",
+    "tsukuyomi",
+    "tamamo-no-mae"
   ],
   "body": [
     {
@@ -108,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ところが原典の月読命は、三貴子のなかで最も物語の少ない神です。『古事記』は誕生と「夜の食国を治めよ」という命令を記すだけで、その後まったく登場しません。",
+      "text": "ところが原典の[月読命](/articles/tsukuyomi/)は、三貴子のなかで最も物語の少ない神です。『古事記』は誕生と「夜の食国を治めよ」という命令を記すだけで、その後まったく登場しません。",
       "claimIds": ["nj-rule"]
     },
     {

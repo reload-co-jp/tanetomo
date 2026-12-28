@@ -42,7 +42,7 @@
   "characterIds": [],
   "topicIds": [],
   "sourceIds": ["snorri-edda"],
-  "relatedArticleIds": ["odin", "thor", "loki", "freyja"],
+  "relatedArticleIds": ["odin", "thor", "loki", "freyja", "japanese-gods"],
   "body": [
     {
       "type": "heading",

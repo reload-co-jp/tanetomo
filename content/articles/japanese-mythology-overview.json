@@ -9,7 +9,7 @@
   "category": "basics",
   "tags": ["日本神話", "古事記", "日本書紀", "基礎知識"],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -31,7 +31,14 @@
   "characterIds": [],
   "topicIds": [],
   "sourceIds": ["kojiki", "nihon-shoki"],
-  "relatedArticleIds": ["yamata-no-orochi", "amaterasu", "izanagi-and-orpheus"],
+  "relatedArticleIds": [
+    "yamata-no-orochi",
+    "amaterasu",
+    "izanagi-and-orpheus",
+    "japanese-gods",
+    "tsukuyomi",
+    "three-sacred-treasures"
+  ],
   "body": [
     {
       "type": "heading",
@@ -99,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "詳しくは[イザナギの黄泉国訪問とオルフェウス](/articles/izanagi-and-orpheus/)、[天照大御神と天の岩屋戸](/articles/amaterasu/)、[ヤマタノオロチ退治](/articles/yamata-no-orochi/)の各記事で解説しています。",
+      "text": "詳しくは[イザナギの黄泉国訪問とオルフェウス](/articles/izanagi-and-orpheus/)、[天照大御神と天の岩屋戸](/articles/amaterasu/)、[ヤマタノオロチ退治](/articles/yamata-no-orochi/)の各記事で解説しています。主な神様の名前と役割は[日本神話の神様一覧](/articles/japanese-gods/)にまとめました。",
       "claimIds": []
     },
     {

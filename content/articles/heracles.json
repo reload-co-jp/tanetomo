@@ -15,7 +15,7 @@
     "十二の難業"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["heracles", "zeus", "hades", "cerberus"],
@@ -35,7 +35,13 @@
     "apollodorus-library",
     "frazer-apollodorus"
   ],
-  "relatedArticleIds": ["disney-hercules", "cerberus", "hades", "zeus"],
+  "relatedArticleIds": [
+    "disney-hercules",
+    "cerberus",
+    "hades",
+    "zeus",
+    "greek-monsters"
+  ],
   "body": [
     {
       "type": "heading",
