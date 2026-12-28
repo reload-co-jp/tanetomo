@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["封神演義", "藤崎竜", "太公望", "妲己", "哪吒", "中国神話"],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -36,7 +36,12 @@
     "yijing-xici",
     "shanhaijing"
   ],
-  "relatedArticleIds": ["nuwa", "chinese-mythology-overview", "sun-wukong"],
+  "relatedArticleIds": [
+    "nuwa",
+    "chinese-mythology-overview",
+    "sun-wukong",
+    "tamamo-no-mae"
+  ],
   "body": [
     {
       "type": "heading",
@@ -115,7 +120,7 @@
       "type": "note",
       "classification": "fact",
       "title": "九尾の狐",
-      "text": "小説では「千年狐狸精」と呼ばれる妲己の正体は、日本では九尾の狐として語られることが多くあります。九尾の狐そのものは、古代の地理書『山海経』に、青丘の山に住む人食いの獣として登場します。",
+      "text": "小説では「千年狐狸精」と呼ばれる妲己の正体は、日本では九尾の狐として語られることが多くあります（[玉藻前](/articles/tamamo-no-mae/)との関係）。九尾の狐そのものは、古代の地理書『山海経』に、青丘の山に住む人食いの獣として登場します。",
       "claimIds": ["hs-a-fox9"]
     },
     {

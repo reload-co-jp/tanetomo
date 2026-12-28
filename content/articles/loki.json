@@ -15,7 +15,7 @@
     "トリックスター"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["loki", "thor", "odin", "freyja"],
@@ -31,7 +31,7 @@
     "snorri-edda",
     "poetic-edda"
   ],
-  "relatedArticleIds": ["thor", "ragnarok", "odin"],
+  "relatedArticleIds": ["thor", "ragnarok", "odin", "norse-gods"],
   "body": [
     {
       "type": "heading",

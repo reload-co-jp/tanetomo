@@ -16,7 +16,7 @@
     "ロキ"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["odin", "thor", "loki"],
@@ -29,7 +29,13 @@
   ],
   "topicIds": [],
   "sourceIds": ["work-record-of-ragnarok", "snorri-edda", "poetic-edda"],
-  "relatedArticleIds": ["odin", "thor", "loki"],
+  "relatedArticleIds": [
+    "odin",
+    "thor",
+    "loki",
+    "norse-gods",
+    "norse-nine-worlds"
+  ],
   "body": [
     {
       "type": "heading",

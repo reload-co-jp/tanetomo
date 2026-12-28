@@ -16,7 +16,7 @@
     "北欧神話"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["loki", "freyja", "frigg", "baldr", "mimir", "odin", "kratos"],
@@ -36,7 +36,13 @@
     "poetic-edda",
     "hesiod-theogony"
   ],
-  "relatedArticleIds": ["loki", "freyja", "ragnarok"],
+  "relatedArticleIds": [
+    "loki",
+    "freyja",
+    "ragnarok",
+    "norse-nine-worlds",
+    "norse-gods"
+  ],
   "body": [
     {
       "type": "heading",

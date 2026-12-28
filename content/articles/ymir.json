@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["ユミル", "進撃の巨人", "北欧神話", "巨人", "オーディン"],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["ymir", "odin"],
@@ -19,7 +19,7 @@
   "characterIds": ["attack-on-titan-ymir-fritz"],
   "topicIds": [],
   "sourceIds": ["work-attack-on-titan", "snorri-edda"],
-  "relatedArticleIds": ["odin", "ragnarok"],
+  "relatedArticleIds": ["odin", "ragnarok", "norse-nine-worlds"],
   "body": [
     {
       "type": "heading",

@@ -1,0 +1,440 @@
+{
+  "id": "three-sacred-treasures",
+  "slug": "three-sacred-treasures",
+  "title": "三種の神器とは？八咫鏡・草薙剣・八尺瓊勾玉の意味と由来、どこにあるのかを神話から解説",
+  "shortTitle": "三種の神器とは？",
+  "eyecatchText": "三種の神器",
+  "description": "三種の神器とは、八咫鏡・草薙剣・八尺瓊勾玉のこと。読み方と意味、日本神話での由来、伊勢神宮や熱田神宮など伝えられる場所、壇ノ浦で沈んだ剣、見てはいけないとされる理由を原典から解説します。",
+  "lead": "鏡、剣、勾玉。ゲームの最強装備としてもおなじみの三種の神器は、日本神話の二つの事件から生まれました。それぞれの由来をたどり、「どこにあるのか」「本当にあるのか」という疑問にも、資料で確認できる範囲で答えます。",
+  "category": "myths",
+  "tags": [
+    "三種の神器",
+    "八咫鏡",
+    "草薙剣",
+    "八尺瓊勾玉",
+    "日本神話",
+    "天孫降臨"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["amaterasu", "susanoo", "yamato-takeru", "yamata-no-orochi"],
+  "noSubject": true,
+  "mythologyIds": ["japanese"],
+  "storyIds": [
+    "amano-iwato",
+    "yamata-no-orochi-slaying",
+    "yamato-takeru-kusanagi"
+  ],
+  "workIds": ["okami", "naruto"],
+  "characterIds": [],
+  "topicIds": ["divine-items"],
+  "sourceIds": [
+    "kojiki",
+    "wikipedia-ja-jingi",
+    "nihon-shoki",
+    "ise-jingu-shogu",
+    "atsuta-jingu",
+    "heike-monogatari"
+  ],
+  "relatedArticleIds": [
+    "amaterasu",
+    "yamata-no-orochi",
+    "japanese-gods",
+    "legendary-weapons"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "三種の神器の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "三種の神器（さんしゅのじんぎ）は、天照大御神が孫に授けたとされる三つの宝物です。皇位のしるしとして受け継がれてきました。「さんしゅのしんき」とも読みます。",
+      "claimIds": ["jn-kojiki", "jn-yomi"]
+    },
+    {
+      "type": "table",
+      "caption": "三種の神器の由来と伝えられる場所",
+      "head": ["神器", "伝えられる場所", "読み方", "神話での由来"],
+      "rows": [
+        [
+          "八咫鏡",
+          "伊勢神宮の内宮（三重県）",
+          "やたのかがみ",
+          "天の岩屋戸の前で、天照大御神を誘い出すために作られた"
+        ],
+        [
+          "草薙剣（天叢雲剣）",
+          "熱田神宮（愛知県）",
+          "くさなぎのつるぎ（あまのむらくものつるぎ）",
+          "ヤマタノオロチの尾から出てきた"
+        ],
+        [
+          "八尺瓊勾玉",
+          "皇居",
+          "やさかにのまがたま",
+          "鏡とともに作られ、榊に掛けられた"
+        ]
+      ],
+      "claimIds": ["jn-iwato", "jn-sword", "jn-ise", "jn-atsuta", "jn-place"]
+    },
+    {
+      "type": "paragraph",
+      "text": "宮中には、鏡と剣の「形代（かたしろ）」も伝えられています。形代は、神器に準じるものとして扱われる分身のような存在です。",
+      "claimIds": ["jn-place"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話での由来",
+      "anchor": "origin"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鏡と勾玉：天の岩屋戸",
+      "anchor": "mirror"
+    },
+    {
+      "type": "paragraph",
+      "text": "[天照大御神](/articles/amaterasu/)が石屋にこもり、世界が闇に包まれたとき、神々は鏡と勾玉の飾りを作り、榊の枝に掛けました。外の騒ぎを不思議に思った天照大御神は、差し出された鏡を見てさらにいぶかり、身を乗り出したところを引き出されます。鏡は、太陽を取り戻すための道具でした。",
+      "claimIds": ["jn-iwato"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "剣：ヤマタノオロチの尾",
+      "anchor": "sword"
+    },
+    {
+      "type": "paragraph",
+      "text": "草薙剣は、須佐之男命が[ヤマタノオロチ](/articles/yamata-no-orochi/)を斬ったときに、尾の中から見つかりました。須佐之男命はこれを天照大御神に献上します。『日本書紀』の注は、もとの名を天叢雲剣とし、のちに草薙剣と改めたという伝えを引いています。",
+      "claimIds": ["jn-sword", "jn-murakumo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "天孫降臨で三つがそろう",
+      "anchor": "tenson"
+    },
+    {
+      "type": "paragraph",
+      "text": "別々の事件で生まれた三つの宝は、天照大御神の孫、邇邇芸命が地上へ降る場面でそろいます。『古事記』の天照大御神は勾玉、鏡、剣を授け、「この鏡を私の魂として、私を拝むように祀りなさい」と命じました。",
+      "claimIds": ["jn-kojiki"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方『日本書紀』では、この場面の本文に三つの宝は出てきません。「三種の宝物」と記すのは、異伝を引く一書第一です。",
+      "claimIds": ["jn-shoki"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "三種の神器はどこにある？",
+      "anchor": "where"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鏡：伊勢神宮",
+      "anchor": "ise"
+    },
+    {
+      "type": "paragraph",
+      "text": "伊勢神宮の内宮は、八咫鏡をご神体としています。『日本書紀』の垂仁天皇二十五年の記事では、倭姫命が天照大神の鎮まる場所を求めて各地をめぐり、神の教えに従って伊勢国に祠を立てました。",
+      "claimIds": ["jn-ise", "jn-yamatohime"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "剣：熱田神宮",
+      "anchor": "atsuta"
+    },
+    {
+      "type": "paragraph",
+      "text": "剣は、伊勢で倭比売命から[倭建命（ヤマトタケル）](/figures/yamato-takeru/)に授けられました。倭建命は剣を尾張の美夜受比売のもとに置いたまま伊服岐の山の神に挑み、その後、命を落とします。熱田神宮は、残された剣を祀ったことが神社の始まりだと伝えています。",
+      "claimIds": ["jn-takeru", "jn-atsuta"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "勾玉：皇居",
+      "anchor": "kokyo"
+    },
+    {
+      "type": "paragraph",
+      "text": "勾玉は、剣の形代とともに皇居の「剣璽の間」に安置されているとされます。",
+      "claimIds": ["jn-place"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "壇ノ浦で沈んだ剣",
+      "anchor": "dannoura"
+    },
+    {
+      "type": "paragraph",
+      "text": "1185年の壇ノ浦の戦いで、平家は幼い安徳天皇とともに神器を携えていました。『平家物語』では、二位尼が神璽（勾玉）を脇にはさみ、宝剣を腰に差し、天皇を抱いて海に入ります。鏡と勾玉は都に戻りましたが、剣は見つかりませんでした。",
+      "claimIds": ["jn-dannoura", "jn-lost"]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ『平家物語』には、オロチが剣を取り返すために安徳天皇に生まれ変わり、海の底へ持ち去ったのだ、という言い伝えも出てきます。なお、このとき沈んだのは宮中にあった形代で、熱田の剣ではないとも説明されています。",
+      "claimIds": ["jn-lost", "jn-katashiro"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "見てはいけない理由と、本当にあるのか",
+      "anchor": "see"
+    },
+    {
+      "type": "paragraph",
+      "text": "三種の神器は公開されておらず、天皇も実物を見ないとされています。そのため、材質や現在の状態を外から確かめることはできません。",
+      "claimIds": ["jn-secret"]
+    },
+    {
+      "type": "paragraph",
+      "text": "見ることへの恐れは、古い物語にも描かれています。『平家物語』では、壇ノ浦で源氏の武士が鏡の箱をこじ開けようとしたとたん、目がくらみ、鼻血を流しました。生け捕られていた平時忠は、凡人が見てよいものではないと止めています。",
+      "claimIds": ["jn-box"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「本当にあるのか」という問いには、神社や皇室に伝えられているが、実物を検証した公開の記録は確認できない、と答えるのが誠実でしょう。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "もとは二つだった？",
+      "anchor": "two"
+    },
+    {
+      "type": "paragraph",
+      "text": "『日本書紀』の持統天皇の即位の記事では、忌部氏が「神璽の剣と鏡」を奉っています。勾玉は名が挙がりません。このため、皇位のしるしは古くは鏡と剣の二種だったとみる説があります。",
+      "claimIds": ["jn-jito", "jn-two"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "三種の神器の意味",
+      "anchor": "meaning"
+    },
+    {
+      "type": "paragraph",
+      "text": "後世には、鏡を「知」、勾玉を「仁」、剣を「勇」にあてる、儒教的な解釈も生まれました。神話そのものには、この三つの徳の説明は出てきません。",
+      "claimIds": ["jn-virtue"]
+    },
+    {
+      "type": "paragraph",
+      "text": "いまでは「欠かせない三つの道具」という意味でも使われます。よく知られるのが戦後の家電で、白黒テレビ、洗濯機、冷蔵庫が「三種の神器」と呼ばれました。1960年代にはカラーテレビ、クーラー、自動車が「新・三種の神器」とされています。",
+      "claimIds": ["jn-kaden"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "三種の神器が元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『大神』アマテラス](/characters/okami-amaterasu/)：鏡・勾玉・剣を武器にして戦う",
+        "[『NARUTO』の草薙の剣と十拳剣](/articles/naruto-japanese-mythology/)",
+        "[伝説の武器の元ネタ](/articles/legendary-weapons/)：草薙剣と世界の名剣"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "三種の神器は、八咫鏡、草薙剣、八尺瓊勾玉",
+        "鏡と勾玉は岩屋戸の神話、剣はオロチ退治の神話から生まれた",
+        "伊勢神宮、熱田神宮、皇居に伝えられている",
+        "実物は公開されず、外から確かめることはできない"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "jn-kojiki",
+      "text": "天照大御神は八尺の勾玉、鏡、草那芸剣を授け、「この鏡は、もっぱら私の御魂として、私の前を拝むように祀れ」と命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天孫降臨）"
+    },
+    {
+      "id": "jn-yomi",
+      "text": "「三種の神器」には「さんしゅのじんぎ」「さんしゅのしんき」の読みがある。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "jn-iwato",
+      "text": "神々は鏡と勾玉の玉飾りを作って榊に掛け、石屋から外をのぞいた天照大御神に鏡を示し、身を乗り出したところを引き出した。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天の石屋戸）"
+    },
+    {
+      "id": "jn-sword",
+      "text": "須佐之男命は大蛇の尾から大刀を見つけ、天照大御神に献上した。これが草那芸之大刀である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）"
+    },
+    {
+      "id": "jn-murakumo",
+      "text": "一書によれば、草薙剣のもとの名は天叢雲剣で、日本武皇子の時に草薙剣と改めた。",
+      "classification": "variant",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第八段 本文の注"
+    },
+    {
+      "id": "jn-shoki",
+      "text": "天照大神は瓊瓊杵尊に、八坂瓊曲玉、八咫鏡、草薙剣の三種の宝物を授けた。この記述は一書第一にあり、本文にはない。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代下 第九段 本文・一書第一"
+    },
+    {
+      "id": "jn-ise",
+      "text": "伊勢神宮の内宮は八咫鏡をご神体としている。",
+      "classification": "fact",
+      "sourceIds": ["ise-jingu-shogu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「正宮 皇大神宮」"
+    },
+    {
+      "id": "jn-yamatohime",
+      "text": "倭姫命は天照大神の鎮まる地を求めて各地をめぐり、大神の教えに従って伊勢国に祠を立てた。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第六 垂仁天皇二十五年三月条"
+    },
+    {
+      "id": "jn-takeru",
+      "text": "倭比売命が倭建命に草那芸剣を授けた。倭建命は剣を美夜受比売のもとに置いて、伊服岐能山の神を討ちに行った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（倭建命の東征）"
+    },
+    {
+      "id": "jn-atsuta",
+      "text": "熱田神宮の創祀は草薙神剣の鎮座に始まり、宮簀媛命が日本武尊の遺志を重んじて神剣を熱田の地に祀ったとされる。",
+      "classification": "fact",
+      "sourceIds": ["atsuta-jingu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「熱田神宮について」"
+    },
+    {
+      "id": "jn-place",
+      "text": "八咫鏡の形代は宮中三殿の賢所に、八尺瓊勾玉は草薙剣の形代とともに皇居の「剣璽の間」に安置されているとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "概要",
+      "note": "宮内庁の資料での照合は未実施。"
+    },
+    {
+      "id": "jn-dannoura",
+      "text": "二位殿は神璽を脇にはさみ、宝剣を腰に差し、天皇を抱いて船端へ歩み出た。",
+      "classification": "fact",
+      "sourceIds": ["heike-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『平家物語』巻第十一「先帝身投」"
+    },
+    {
+      "id": "jn-lost",
+      "text": "内侍所（鏡）と璽の箱は都に戻ったが、宝剣は失われた。八岐大蛇が霊剣を取り返すため、八歳の帝となって海底に沈んだのだと語る者もいた。",
+      "classification": "fact",
+      "sourceIds": ["heike-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『平家物語』巻第十一「内侍所都入」「剣」"
+    },
+    {
+      "id": "jn-katashiro",
+      "text": "壇ノ浦で水没した草薙剣は形代とされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "記録（中世から近世）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "jn-secret",
+      "text": "神器の実物は天皇も見ることを許されず、現存を確認できないとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "現存・消失論議",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "jn-box",
+      "text": "源氏の武士が内侍所の箱を開けようとすると、目がくらみ鼻血が垂れた。平時忠は、凡夫が見てよいものではないと制した。",
+      "classification": "fact",
+      "sourceIds": ["heike-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『平家物語』巻第十一「能登殿最期」"
+    },
+    {
+      "id": "jn-jito",
+      "text": "持統天皇の即位にあたり、忌部宿禰色夫知が神璽の剣と鏡を皇后に奉った。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第三十 持統天皇四年正月条"
+    },
+    {
+      "id": "jn-two",
+      "text": "『日本書紀』の即位記事で種類が明らかなものは鏡と剣であることから、神器はもと二種だったとする説がある。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "記録（記紀）",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "jn-virtue",
+      "text": "鏡を知、勾玉を仁、剣を勇にあてる解釈が、儒学の伝来以後に現れた。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "概要",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    },
+    {
+      "id": "jn-kaden",
+      "text": "戦後、電気冷蔵庫、電気洗濯機、白黒テレビが三種の神器になぞらえられ、1960年代にはカラーテレビ、クーラー、自家用車が「新・三種の神器」と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-jingi"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "転義",
+      "note": "Wikipedia 日本語版の記述による。原資料での照合は未実施。"
+    }
+  ]
+}

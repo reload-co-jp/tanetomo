@@ -8,7 +8,7 @@
   "category": "gods-heroes",
   "tags": ["ペルセポネ", "ハデス", "デメテル", "冥界", "ザクロ"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["persephone", "hades", "demeter", "zeus", "hermes"],
@@ -17,7 +17,7 @@
   "workIds": [],
   "topicIds": ["underworld"],
   "sourceIds": ["hesiod-theogony", "homeric-hymn-demeter", "homer-odyssey"],
-  "relatedArticleIds": ["hades", "zeus"],
+  "relatedArticleIds": ["hades", "zeus", "sirens"],
   "body": [
     {
       "type": "heading",
@@ -51,6 +51,11 @@
       "type": "paragraph",
       "text": "『デメテル讃歌』によれば、ペルセポネはオケアノスの娘たちと遊びながら、柔らかな草地でバラやクロッカス、スミレ、アヤメ、ヒヤシンスを摘んでいました。そこには、ゼウスの意向により「多くの者を迎える者」（ハデス）を喜ばせるため、少女を誘う罠として大地が咲かせた、見事な水仙がありました。",
       "claimIds": ["persephone-hymn-narcissus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "なお、歌声で船乗りを惑わす[セイレーン](/articles/sirens/)は、このときのペルセポネの仲間だったと語る資料もあります。",
+      "claimIds": []
     },
     {
       "type": "paragraph",

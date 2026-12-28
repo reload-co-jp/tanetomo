@@ -877,7 +877,7 @@
     "publishedPeriod": "13世紀前半〜中頃に成立（諸本あり）",
     "url": "https://ja.wikisource.org/wiki/%E5%B9%B3%E5%AE%B6%E7%89%A9%E8%AA%9E",
     "urlLabel": "ウィキソース",
-    "notes": "平家一門の興亡を描く軍記物語。巻第四「鵼」で、源頼政が近衛天皇の御所に現れた怪物（鵺）を射落とした話を語る。箇所は巻と章段名で示す。"
+    "notes": "平家一門の興亡を描く軍記物語。巻第四「鵼」で、源頼政が近衛天皇の御所に現れた怪物（鵺）を射落とした話を語る。箇所は巻と章段名で示す。巻第十一「先帝身投」「能登殿最期」「剣」では、壇ノ浦の戦いと神器の行方を語る。"
   },
   {
     "id": "iwaya-nihon-mukashibanashi",
@@ -1512,7 +1512,7 @@
     "publishedPeriod": "13世紀後半",
     "url": "https://www.newadvent.org/summa/2084.htm",
     "urlLabel": "New Advent",
-    "notes": "第2部の1・第84問で、七つの罪源がなぜ「源」と呼ばれるのかを論じる。英訳の電子テキストを参照した。"
+    "notes": "第2部の1・第84問で、七つの罪源がなぜ「源」と呼ばれるのかを論じる。英訳の電子テキストを参照した。第1部・第63問と第108問では、堕天使と天使の階級を論じる。"
   },
   {
     "id": "dante-purgatorio",
@@ -1723,5 +1723,86 @@
     "url": "https://www.gutenberg.org/ebooks/348",
     "urlLabel": "Project Gutenberg（英訳）",
     "notes": "兄弟への教訓の形をとる叙事詩。冒頭近くでプロメテウスとパンドラの物語、五つの時代の神話を語る。"
+  },
+  {
+    "id": "apollonius-argonautica",
+    "title": "アルゴナウティカ",
+    "originalTitle": "Argonautica",
+    "author": "アポロニオス・ロディオス",
+    "translator": "R. C. シートン 英訳（1912年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前3世紀",
+    "url": "https://www.theoi.com/Text/ApolloniusRhodius4.html",
+    "urlLabel": "Theoi Project（シートン英訳・第4巻）",
+    "notes": "イアソンとアルゴ号の英雄たちの航海を描く叙事詩。第4巻に、オルフェウスがセイレーンの歌声を圧倒する場面がある。「巻.行」で箇所を示す。"
+  },
+  {
+    "id": "hyginus-fabulae",
+    "title": "神話集",
+    "originalTitle": "Fabulae",
+    "author": "ヒュギヌス（伝）",
+    "translator": "M. グラント 英訳（1960年）",
+    "type": "primary",
+    "publishedPeriod": "紀元後2世紀頃（諸説あり）",
+    "url": "https://topostext.org/work/206",
+    "urlLabel": "ToposText（グラント英訳）",
+    "notes": "ギリシャ・ローマの神話を短くまとめたラテン語の神話集。箇所は話の番号で示す。"
+  },
+  {
+    "id": "statius-achilleid",
+    "title": "アキレイス",
+    "originalTitle": "Achilleis",
+    "author": "スタティウス",
+    "translator": "J. H. モズリー 英訳（1928年）",
+    "type": "primary",
+    "publishedPeriod": "紀元後1世紀末（未完）",
+    "url": "https://www.theoi.com/Text/StatiusAchilleid1A.html",
+    "urlLabel": "Theoi Project（モズリー英訳・第1巻）",
+    "notes": "アキレウスの生涯を描こうとしたラテン語の叙事詩。作者の死で未完に終わった。母テティスがステュクスの水で子を守った話に触れる。"
+  },
+  {
+    "id": "shoku-nihongi",
+    "title": "続日本紀",
+    "author": "菅野真道ら（編）",
+    "type": "primary",
+    "publishedPeriod": "797年（延暦16年）",
+    "url": "https://zh.wikisource.org/wiki/%E7%BA%8C%E6%97%A5%E6%9C%AC%E7%B4%80/%E5%8D%B7%E7%AC%AC%E4%BA%8C",
+    "urlLabel": "ウィキソース（原文・巻第二）",
+    "notes": "文武天皇から桓武天皇までを記す、六国史の第二。箇所は巻と年月日で示す。"
+  },
+  {
+    "id": "virgil-aeneid",
+    "title": "アエネイス",
+    "originalTitle": "Aeneis",
+    "author": "ウェルギリウス",
+    "translator": "H. R. フェアクラフ 英訳",
+    "type": "primary",
+    "publishedPeriod": "紀元前1世紀（紀元前19年の作者の死で未完）",
+    "url": "https://www.theoi.com/Text/VirgilAeneid1.html",
+    "urlLabel": "Theoi Project（フェアクラフ英訳・第1巻）",
+    "notes": "トロイアの英雄アイネイアスがイタリアにたどり着き、ローマの礎を築くまでを描くラテン語の叙事詩。箇所は「巻.行」で示す。"
+  },
+  {
+    "id": "pseudo-dionysius-celestial-hierarchy",
+    "title": "天上位階論",
+    "originalTitle": "De Coelesti Hierarchia",
+    "author": "ディオニュシオス・アレオパギテス（偽名）",
+    "translator": "J. パーカー 英訳",
+    "type": "primary",
+    "publishedPeriod": "5〜6世紀ごろ",
+    "url": "https://www.tertullian.org/fathers/areopagite_13_heavenly_hierarchy.htm",
+    "urlLabel": "tertullian.org（パーカー英訳）",
+    "notes": "天使を三組九階級に分けて論じる神学書。使徒パウロの弟子の名で書かれたが、後世の著作とされる。箇所は章で示す。"
+  },
+  {
+    "id": "kjv-bible",
+    "title": "聖書（欽定訳）",
+    "originalTitle": "The King James Version of the Bible",
+    "author": "複数の著者",
+    "type": "primary",
+    "publishedPeriod": "1611年（英訳の刊行）",
+    "url": "https://www.gutenberg.org/ebooks/10",
+    "urlLabel": "Project Gutenberg",
+    "notes": "『イザヤ書』『エゼキエル書』『ダニエル書』や新約聖書の各書の確認に使用。箇所は書名と「章:節」で示す。"
   }
 ]

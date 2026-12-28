@@ -20,7 +20,7 @@
     "比較神話"
   ],
   "publishedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -99,7 +99,8 @@
     "jujutsu-kaisen-ten-shadows",
     "king-arthur",
     "thor",
-    "solomon-72-demons"
+    "solomon-72-demons",
+    "three-sacred-treasures"
   ],
   "body": [
     {
@@ -491,7 +492,7 @@
     },
     {
       "type": "paragraph",
-      "text": "**草薙剣**は、スサノオが斬った[ヤマタノオロチ](/articles/yamata-no-orochi/)の尾から現れた剣です。スサノオはこれを天照大御神に献上しました。『日本書紀』の注に引かれた一書は、もとの名を**天叢雲剣**とし、ヤマトタケルのときに草薙剣と改めたと伝えます。",
+      "text": "[三種の神器](/articles/three-sacred-treasures/)の一つ**草薙剣**は、スサノオが斬った[ヤマタノオロチ](/articles/yamata-no-orochi/)の尾から現れた剣です。スサノオはこれを天照大御神に献上しました。『日本書紀』の注に引かれた一書は、もとの名を**天叢雲剣**とし、ヤマトタケルのときに草薙剣と改めたと伝えます。",
       "claimIds": ["lw-kusanagi", "lw-murakumo"]
     },
     {

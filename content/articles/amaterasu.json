@@ -16,7 +16,7 @@
     "ペルソナ4"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["amaterasu", "izanagi", "susanoo", "tsukuyomi"],
@@ -29,7 +29,10 @@
   "relatedArticleIds": [
     "naruto-japanese-mythology",
     "persona-4-japanese-mythology",
-    "japanese-mythology-overview"
+    "japanese-mythology-overview",
+    "tsukuyomi",
+    "japanese-gods",
+    "three-sacred-treasures"
   ],
   "body": [
     {
@@ -45,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "イザナギは「子を生み続けて、最後に三柱の貴い子を得た」と大いに喜び、首にかけていた玉の緒を天照大御神に授けて高天原を治めるよう命じました。月読命には夜の食国を、須佐之男命には海原を治めるよう命じています。",
+      "text": "イザナギは「子を生み続けて、最後に三柱の貴い子を得た」と大いに喜び、首にかけていた玉の緒を天照大御神に授けて高天原を治めるよう命じました。[月読命](/articles/tsukuyomi/)には夜の食国を、須佐之男命には海原を治めるよう命じています。",
       "claimIds": ["am-rule"]
     },
     {
@@ -112,7 +115,7 @@
       "type": "note",
       "classification": "fact",
       "title": "鏡のその後",
-      "text": "このとき作られた八尺鏡は、のちに天孫降臨の際、八尺の勾玉・草那芸剣とともに天照大御神の孫に授けられます。天照大御神は「この鏡を私の御魂として、私を拝むように祀りなさい」と命じました。",
+      "text": "このとき作られた八尺鏡は、のちに天孫降臨の際、八尺の勾玉・草那芸剣とともに（[三種の神器](/articles/three-sacred-treasures/)）天照大御神の孫に授けられます。天照大御神は「この鏡を私の御魂として、私を拝むように祀りなさい」と命じました。",
       "claimIds": ["am-mirror"]
     },
     {

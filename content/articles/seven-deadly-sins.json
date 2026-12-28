@@ -6,7 +6,7 @@
   "category": "character-origins",
   "tags": ["七つの大罪", "鋼の錬金術師", "ホムンクルス", "神曲", "キリスト教"],
   "publishedAt": "2026-12-24",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["homunculus"],
@@ -23,7 +23,11 @@
     "wikipedia-ja-fullmetal-alchemist-characters",
     "work-nanatsu-no-taizai"
   ],
-  "relatedArticleIds": ["genshin-impact-goetia", "solomon-72-demons"],
+  "relatedArticleIds": [
+    "genshin-impact-goetia",
+    "solomon-72-demons",
+    "angel-hierarchy"
+  ],
   "body": [
     {
       "type": "heading",

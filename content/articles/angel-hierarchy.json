@@ -1,0 +1,383 @@
+{
+  "id": "angel-hierarchy",
+  "slug": "angel-hierarchy",
+  "title": "天使の階級とは？熾天使・智天使など九階級の一覧と役割・姿、ミカエルとルシファーの位置を解説",
+  "shortTitle": "天使の階級一覧",
+  "eyecatchText": "天使の階級",
+  "description": "天使の階級を一覧表で紹介。セラフィム（熾天使）、ケルビム（智天使）から大天使、天使まで九階級の順番と役割、聖書に描かれた姿、ミカエルが大天使である理由、ルシファーやメタトロンの位置を原典から解説します。",
+  "lead": "最上位は熾天使、大天使は下から二番目。漫画やゲームで人気の「天使の九階級」は、聖書にそのまま載っている表ではありません。後世の神学者が、聖書に散らばる名前を並べて組み立てたものです。原典をもとに、順番と役割、姿を確かめます。",
+  "category": "basics",
+  "tags": ["天使", "天使の階級", "熾天使", "ミカエル", "ルシファー", "聖書"],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["jeanne-d-arc", "lilith", "adam"],
+  "noSubject": true,
+  "mythologyIds": ["biblical-tradition"],
+  "storyIds": [],
+  "workIds": ["fate-apocrypha"],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "pseudo-dionysius-celestial-hierarchy",
+    "aquinas-summa",
+    "kjv-bible",
+    "genesis"
+  ],
+  "relatedArticleIds": [
+    "solomon-72-demons",
+    "seven-deadly-sins",
+    "legendary-weapons"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "天使の九階級の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "広く知られる九階級は、5〜6世紀ごろに「ディオニュシオス・アレオパギテス」の名で書かれた『天上位階論』にもとづきます。九つの階級は、三つずつ、三つの組に分かれます。",
+      "claimIds": ["an-nine", "an-order"]
+    },
+    {
+      "type": "table",
+      "caption": "天使の九階級（上から順）",
+      "head": ["順位", "日本語", "英語", "名前の意味・役割"],
+      "rows": [
+        [
+          "1",
+          "熾天使（してんし）／セラフィム",
+          "Seraphim",
+          "「燃えるもの」。神のすぐそばにいる"
+        ],
+        [
+          "2",
+          "智天使（ちてんし）／ケルビム",
+          "Cherubim",
+          "「あふれる知識」。神を見つめ、知恵を注ぐ"
+        ],
+        [
+          "3",
+          "座天使（ざてんし）／スローンズ",
+          "Thrones",
+          "「玉座」。高みにあって神を受けとめる"
+        ],
+        [
+          "4",
+          "主天使（しゅてんし）／ドミニオンズ",
+          "Dominations",
+          "「支配」。何にも隷属しない自由"
+        ],
+        [
+          "5",
+          "力天使（りきてんし）／ヴァーチューズ",
+          "Virtues",
+          "「力」。ひるまない強さ"
+        ],
+        [
+          "6",
+          "能天使（のうてんし）／パワーズ",
+          "Powers",
+          "「権能」。秩序ある力"
+        ],
+        [
+          "7",
+          "権天使（けんてんし）／プリンシパリティーズ",
+          "Principalities",
+          "「君主」。下の者を導く"
+        ],
+        [
+          "8",
+          "大天使（だいてんし）／アークエンジェルズ",
+          "Archangels",
+          "権天使と天使のあいだをつなぐ"
+        ],
+        [
+          "9",
+          "天使（てんし）／エンジェルズ",
+          "Angels",
+          "人間に最も近い。神の言葉を伝える"
+        ]
+      ],
+      "claimIds": ["an-order", "an-first", "an-second", "an-third"]
+    },
+    {
+      "type": "paragraph",
+      "text": "上の組ほど神に近く、下の組ほど人間に近いしくみです。神からの光は、上の階級から下の階級へと順に伝えられます。",
+      "claimIds": ["an-first", "an-third"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖書に階級表はない",
+      "anchor": "bible"
+    },
+    {
+      "type": "paragraph",
+      "text": "九つの名前は聖書に出てきますが、一か所にまとまってはいません。13世紀の神学者トマス・アクィナスは、それぞれの出どころを整理しています。",
+      "claimIds": ["an-source"]
+    },
+    {
+      "type": "table",
+      "caption": "九つの名前が出てくる聖書の箇所",
+      "head": ["名前", "箇所"],
+      "rows": [
+        ["セラフィム", "『イザヤ書』6章"],
+        ["ケルビム", "『エゼキエル書』1章・10章"],
+        ["座天使", "『コロサイ人への手紙』1章16節"],
+        ["主・力・能・権天使", "『エフェソ人への手紙』1章21節"],
+        ["大天使", "『ユダの手紙』9節"],
+        ["天使", "聖書の各所"]
+      ],
+      "claimIds": ["an-source"]
+    },
+    {
+      "type": "paragraph",
+      "text": "並べ方にも、異なる説がありました。教皇グレゴリウス1世は、権天使を主天使と能天使のあいだに、力天使を能天使と大天使のあいだに置いています。現在よく見る順番は、ディオニュシオスの並べ方です。",
+      "claimIds": ["an-gregory"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "聖書に描かれた天使の姿",
+      "anchor": "appearance"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "セラフィム：六つの翼",
+      "anchor": "seraphim"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イザヤ書』の幻では、神の玉座の上にセラフィムが立ちます。翼は六つ。二つで顔を、二つで足を覆い、二つで飛びました。",
+      "claimIds": ["an-seraph"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ケルビム：四つの顔と車輪",
+      "anchor": "cherubim"
+    },
+    {
+      "type": "paragraph",
+      "text": "『エゼキエル書』のケルビムは、四つの顔と四つの翼をもちます。最初の幻では、人、獅子、牛、鷲の顔です。そばには車輪があり、その縁は目で満ちていました。ふっくらした子どもの姿の「ケルビム」とは、大きく違います。",
+      "claimIds": ["an-cherub"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『創世記』では、エデンの園の東に、炎の剣とともにケルビムが置かれ、命の木への道を守りました。",
+      "claimIds": ["an-eden"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ミカエルはなぜ「大天使」なのか",
+      "anchor": "michael"
+    },
+    {
+      "type": "paragraph",
+      "text": "悪魔と戦う最強の天使として描かれるミカエルですが、九階級の表では、大天使は下から二番目です。『ユダの手紙』がミカエルを「大天使」と呼んでいるためで、『ダニエル書』では「主要な君の一人」、『ヨハネの黙示録』では天使たちを率いて竜と戦う指揮官として登場します。",
+      "claimIds": ["an-michael"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "役職と階級のずれ",
+      "text": "聖書の「大天使」は、天使たちの長という意味に読めます。九階級の表ができる前からの呼び名なので、表の順位とそのまま比べると、ちぐはぐに見えるのです。",
+      "claimIds": ["an-michael", "an-order"]
+    },
+    {
+      "type": "paragraph",
+      "text": "マリアに受胎を告げたガブリエルは、聖書では「天使」と呼ばれ、自分を「神の前に立つ者」と名のっています。",
+      "claimIds": ["an-gabriel"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ルシファーの階級は？",
+      "anchor": "lucifer"
+    },
+    {
+      "type": "paragraph",
+      "text": "「ルシファー」の名は、欽定訳聖書の『イザヤ書』14章に出てきます。「天から落ちた、暁の子ルシファーよ」という呼びかけですが、この箇所はバビロンの王に向けた歌とされ、天使の階級は書かれていません。",
+      "claimIds": ["an-lucifer"]
+    },
+    {
+      "type": "paragraph",
+      "text": "堕天使の長がもとはどの階級だったのかは、神学者のあいだでも意見が分かれました。グレゴリウスは「すべての天使にまさる者」とし、ダマスコのヨハネは地上を任された階級の長とみています。トマス・アクィナスは、前者のほうがもっともらしいと述べました。",
+      "claimIds": ["an-fallen"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "メタトロンはどの階級？",
+      "anchor": "metatron"
+    },
+    {
+      "type": "paragraph",
+      "text": "『天上位階論』の九階級の説明に、メタトロンの名は出てきません。九階級とは別の、ユダヤ教の伝承で知られる天使だからです。作品で「最高位の天使」とされる場合は、二つの伝承を組み合わせた設定とみることができます。",
+      "claimIds": ["an-metatron"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "天使や聖書が元ネタのページ",
+      "anchor": "related"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[ソロモン72柱の悪魔一覧](/articles/solomon-72-demons/)：天使と対になる、悪魔たちの序列",
+        "[七つの大罪とは？](/articles/seven-deadly-sins/)：罪と悪魔の対応",
+        "[『Fate/Apocrypha』ルーラー](/characters/fate-apocrypha-ruler/)：天使の声を聞いたジャンヌ・ダルク",
+        "[聖書とユダヤ・キリスト教の伝承](/sources/biblical-tradition/)：アダムやリリスの元ネタ"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "九階級は上から、熾・智・座、主・力・能、権・大・天使",
+        "聖書に一覧はなく、『天上位階論』がまとめた順番が広まった",
+        "ミカエルは「大天使」と呼ばれるため、表では下から二番目になる",
+        "ルシファーの階級は聖書に書かれていない"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "an-nine",
+      "text": "天上の存在は、三つずつ三つの組に分けられる。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-dionysius-celestial-hierarchy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『天上位階論』6章"
+    },
+    {
+      "id": "an-order",
+      "text": "ディオニュシオスは、最上の組にセラフィム、ケルビム、座天使、中の組に主天使、力天使、能天使、下の組に権天使、大天使、天使を置く。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第1部 第108問 第6項"
+    },
+    {
+      "id": "an-first",
+      "text": "セラフィムの名は「燃えるもの」、ケルビムの名は「あふれる知識」や「知恵の流れ」を表す。座天使の名は、地上の低さを離れて神を受けとめることを示す。最上の組は神のまわりに直接置かれる。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-dionysius-celestial-hierarchy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『天上位階論』7章"
+    },
+    {
+      "id": "an-second",
+      "text": "主天使の名は隷属を離れた自由な高みを、力天使の名はひるまない強さを、能天使の名は秩序ある権能を示す。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-dionysius-celestial-hierarchy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『天上位階論』8章"
+    },
+    {
+      "id": "an-third",
+      "text": "権天使は君主として導く働きを示し、大天使は権天使と天使をつなぎ、天使は最も下にあって世界のことに深くかかわる。上の階級が下の階級を導く。",
+      "classification": "fact",
+      "sourceIds": ["pseudo-dionysius-celestial-hierarchy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『天上位階論』9章"
+    },
+    {
+      "id": "an-source",
+      "text": "セラフィムはイザヤ書6章2節、ケルビムはエゼキエル書1章、座天使はコロサイ書1章16節、主・力・能・権天使はエフェソ書1章21節、大天使はユダの手紙9節に見える。",
+      "classification": "fact",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第1部 第108問 第5項"
+    },
+    {
+      "id": "an-gregory",
+      "text": "グレゴリウスは権天使を主天使と能天使のあいだに、力天使を能天使と大天使のあいだに置いた。",
+      "classification": "variant",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第1部 第108問 第6項"
+    },
+    {
+      "id": "an-seraph",
+      "text": "セラフィムは六つの翼をもち、二つで顔を、二つで足を覆い、二つで飛んだ。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イザヤ書』6:2"
+    },
+    {
+      "id": "an-cherub",
+      "text": "四つの生き物は四つの顔（人、獅子、牛、鷲）と四つの翼をもち、車輪の縁は目で満ちていた。のちにこの生き物はケルビムだと知らされる。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『エゼキエル書』1:6〜18、10:20〜21"
+    },
+    {
+      "id": "an-eden",
+      "text": "エデンの園の東に、ケルビムと回る炎の剣が置かれ、命の木への道を守った。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『創世記』3:24"
+    },
+    {
+      "id": "an-michael",
+      "text": "ミカエルは「大天使」、また「主要な君の一人」と呼ばれ、天使たちとともに竜と戦った。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ユダの手紙』9 / 『ダニエル書』10:13 / 『ヨハネの黙示録』12:7"
+    },
+    {
+      "id": "an-gabriel",
+      "text": "ガブリエルは「神の前に立つ者」と名のり、マリアのもとに遣わされた。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ルカによる福音書』1:19、1:26"
+    },
+    {
+      "id": "an-lucifer",
+      "text": "「暁の子ルシファーよ、いかにして天から落ちたのか」という句は、バビロンの王に対する歌のなかにある。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イザヤ書』14:4、14:12"
+    },
+    {
+      "id": "an-fallen",
+      "text": "グレゴリウスは罪を犯した最初の天使を全天使にまさる者とし、ダマスコのヨハネは地上の階級の長とした。トマスは前者をより蓋然的とみる。",
+      "classification": "scholarship",
+      "sourceIds": ["aquinas-summa"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神学大全』第1部 第63問 第7項"
+    },
+    {
+      "id": "an-metatron",
+      "text": "参照した『天上位階論』の英訳の本文に、メタトロンの名は見当たらない。",
+      "classification": "editorial",
+      "sourceIds": ["pseudo-dionysius-celestial-hierarchy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『天上位階論』全体",
+      "note": "メタトロンがユダヤ教の伝承の天使であることは一般的な理解による。原資料での照合は未実施。"
+    }
+  ]
+}

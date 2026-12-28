@@ -1,0 +1,460 @@
+{
+  "id": "japanese-gods",
+  "slug": "japanese-gods",
+  "title": "日本神話の神様一覧｜天照大御神・スサノオなど主な神の名前と役割、系図を『古事記』で解説",
+  "shortTitle": "日本神話の神様一覧",
+  "eyecatchText": "日本の神々",
+  "description": "日本神話の神様を一覧表で紹介。天照大御神、月読命、スサノオ、大国主神、タケミカヅチ、コノハナサクヤビメなど、読み方と役割、登場する場面、神々の系図、天津神と国津神の違いを『古事記』から解説します。",
+  "lead": "アマテラス、スサノオ、ツクヨミ、イザナミ。ゲームや漫画でよく見かける日本の神々は、『古事記』ではどう語られているのでしょうか。登場する順に主な神様を一覧にまとめ、名前の読み方と役割、親子関係をたどります。",
+  "category": "gods-heroes",
+  "tags": [
+    "日本神話",
+    "古事記",
+    "天照大御神",
+    "スサノオ",
+    "月読命",
+    "大国主神"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": [
+    "amaterasu",
+    "susanoo",
+    "tsukuyomi",
+    "izanagi",
+    "izanami",
+    "kagutsuchi"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["japanese"],
+  "storyIds": ["birth-of-three-noble-children", "amano-iwato"],
+  "workIds": ["okami", "persona-4", "kamigami-no-asobi"],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": ["kojiki"],
+  "relatedArticleIds": [
+    "japanese-mythology-overview",
+    "amaterasu",
+    "tsukuyomi",
+    "three-sacred-treasures",
+    "yamata-no-orochi"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本神話の主な神様の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』の上巻から、よく知られた神様を選びました。漢字の表記は『古事記』にもとづき、読みは一般的なものを添えています。同じ神でも、『日本書紀』では別の漢字で書かれることがあります。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天地の始まりと、国を生んだ神",
+      "anchor": "creation"
+    },
+    {
+      "type": "table",
+      "caption": "天地の始まりから三貴子まで",
+      "head": ["神", "読み", "役割・場面"],
+      "rows": [
+        ["天之御中主神", "あめのみなかぬし", "天地の始めに、最初に現れた神"],
+        [
+          "高御産巣日神",
+          "たかみむすひ",
+          "二番目に現れた神。のちに天照大御神とともに神々へ命令を下す"
+        ],
+        ["神産巣日神", "かみむすひ", "三番目に現れた神。少名毘古那神の親"],
+        [
+          "[伊耶那岐命](/figures/izanagi/)",
+          "いざなき",
+          "妻とともに国土と神々を生んだ男神"
+        ],
+        [
+          "[伊耶那美命](/figures/izanami/)",
+          "いざなみ",
+          "国土と神々を生んだ女神。火の神を生んで亡くなり、黄泉国へ行く"
+        ],
+        [
+          "[火之迦具土神](/figures/kagutsuchi/)",
+          "ひのかぐつち",
+          "火の神。母の死の原因となり、父に斬られる"
+        ],
+        [
+          "[天照大御神](/articles/amaterasu/)",
+          "あまてらすおおみかみ",
+          "高天原を治める。石屋に隠れると世界が闇になる"
+        ],
+        [
+          "[月読命](/articles/tsukuyomi/)",
+          "つくよみ",
+          "夜の世界「夜の食国」を治めるよう命じられる"
+        ],
+        [
+          "[建速須佐之男命](/figures/susanoo/)",
+          "たけはやすさのお",
+          "海原を任されるが追放され、[ヤマタノオロチ](/articles/yamata-no-orochi/)を退治する"
+        ]
+      ],
+      "claimIds": ["jg-first", "jg-izanagi", "jg-sankishi"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天の岩屋戸で活躍した神",
+      "anchor": "iwato"
+    },
+    {
+      "type": "table",
+      "caption": "天の岩屋戸に集まった神々",
+      "head": ["神", "読み", "役割・場面"],
+      "rows": [
+        ["思金神", "おもいかね", "知恵の神。天照大御神を連れ出す策を考える"],
+        [
+          "天宇受売命",
+          "あめのうずめ",
+          "伏せた桶の上で踊り、八百万の神を笑わせる"
+        ],
+        [
+          "天手力男神",
+          "あめのたぢからお",
+          "天照大御神の手を取って、石屋から引き出す"
+        ],
+        ["天児屋命", "あめのこやね", "祝詞を唱える"],
+        [
+          "布刀玉命",
+          "ふとだま",
+          "玉と鏡を掛けた榊を捧げ持ち、石屋の入り口に縄を張る"
+        ],
+        ["伊斯許理度売命", "いしこりどめ", "鏡を作る"],
+        ["玉祖命", "たまのおや", "勾玉の飾りを作る"]
+      ],
+      "claimIds": ["jg-iwato"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "国づくりと国譲りの神",
+      "anchor": "kuniyuzuri"
+    },
+    {
+      "type": "table",
+      "caption": "国づくりから国譲りまで",
+      "head": ["神", "読み", "役割・場面"],
+      "rows": [
+        [
+          "大国主神",
+          "おおくにぬし",
+          "兄たちの迫害を乗り越えて国をつくる。五つの名をもつ"
+        ],
+        [
+          "少名毘古那神",
+          "すくなびこな",
+          "大国主神と兄弟になって国を固め、常世国へ渡る"
+        ],
+        [
+          "建御雷神",
+          "たけみかづち",
+          "国譲りの交渉に遣わされた神。カグツチを斬った血から生まれる"
+        ],
+        ["事代主神", "ことしろぬし", "大国主神の子。国を譲ることに同意する"],
+        [
+          "建御名方神",
+          "たけみなかた",
+          "大国主神の子。建御雷神に力比べを挑んで敗れる"
+        ]
+      ],
+      "claimIds": ["jg-okuninushi", "jg-sukuna", "jg-kuniyuzuri"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天孫降臨と、海と山の神",
+      "anchor": "tenson"
+    },
+    {
+      "type": "table",
+      "caption": "天孫降臨とその子孫",
+      "head": ["神", "読み", "役割・場面"],
+      "rows": [
+        ["邇邇芸命", "ににぎ", "天照大御神の孫。地上を治めるために降る"],
+        ["猿田毘古神", "さるたびこ", "天孫の道案内を申し出た、国つ神"],
+        [
+          "木花之佐久夜毘売",
+          "このはなのさくやびめ",
+          "山の神の娘で、邇邇芸命の妻。燃える産屋で子を産む"
+        ],
+        [
+          "石長比売",
+          "いわながひめ",
+          "コノハナサクヤビメの姉。邇邇芸命に送り返される"
+        ],
+        ["火照命", "ほでり", "海で漁をする兄。「海幸彦」"],
+        ["火遠理命", "ほおり", "山で狩りをする弟。「山幸彦」"],
+        ["豊玉毘売", "とよたまびめ", "海の神の娘。火遠理命と結ばれる"],
+        ["綿津見神", "わたつみ", "海の神"],
+        ["大山津見神", "おおやまつみ", "山の神。コノハナサクヤビメの父"]
+      ],
+      "claimIds": ["jg-tenson", "jg-sakuya", "jg-umisachi"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々の系図をたどる",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "親子関係をたどると、主な神々のつながりが見えてきます。",
+      "claimIds": []
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "伊耶那岐命の禊から、天照大御神、月読命、須佐之男命が生まれる",
+        "天照大御神の孫が、地上に降る邇邇芸命",
+        "邇邇芸命と木花之佐久夜毘売の子が、火照命（海幸彦）と火遠理命（山幸彦）",
+        "火遠理命と豊玉毘売の孫が、初代の神武天皇",
+        "須佐之男命の子孫が、国をつくった大国主神"
+      ],
+      "claimIds": ["jg-sankishi", "jg-tenson", "jg-umisachi", "jg-line"]
+    },
+    {
+      "type": "paragraph",
+      "text": "天上の天照大御神の系統と、地上の須佐之男命の系統。二つの流れが出会うのが「国譲り」の場面です。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "天津神と国津神の違い",
+      "anchor": "amatsu-kunitsu"
+    },
+    {
+      "type": "paragraph",
+      "text": "日本の神々は、大きく「天津神（あまつかみ）」と「国津神（くにつかみ）」に分けて語られます。高天原にいる神、または高天原から降った神が天津神、地上に現れた神が国津神です。『古事記』でも、天孫を出迎えた猿田毘古神は「私は国つ神です」と名のっています。",
+      "claimIds": ["jg-kunitsu"]
+    },
+    {
+      "type": "paragraph",
+      "text": "須佐之男命は高天原の姉のもとを追われて地上に降り、その子孫の大国主神は地上の国の主となりました。どちらか一方に収まりきらないところが、この神の面白さです。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神様は全部で何人？",
+      "anchor": "number"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』には「八百万（やおよろず）の神」という言葉が出てきます。天照大御神が石屋に隠れたとき、天の安の河原に集まったのが八百万の神々でした。八百万は実際に数えた数ではなく、数がきわめて多いことを表す言い方です。",
+      "claimIds": ["jg-yaoyorozu"]
+    },
+    {
+      "type": "paragraph",
+      "text": "なお、神様を数えるときは「人」ではなく「柱（はしら）」を使います。『古事記』の原文にも「三柱」「五柱」という数え方が見られます。",
+      "claimIds": ["jg-hashira"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本神話で最強の神は？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』に、神々の強さの順位は書かれていません。ただし、力をはっきり比べる場面ならあります。国譲りで建御名方神は、建御雷神に力比べを挑みました。ところが、つかんだ手が氷柱に、さらに剣の刃に変わったため恐れて退きます。逆に手をつかまれると、若い葦のように投げられ、科野国の州羽の海（諏訪湖）まで逃げて降参しました。",
+      "claimIds": ["jg-kuniyuzuri"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "強さの物差しは一つではない",
+      "text": "怪物退治なら須佐之男命、力比べなら建御雷神、世界を明るくも暗くもする影響力なら天照大御神。何を「強い」と考えるかで答えは変わります。",
+      "claimIds": ["jg-strongest"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本の神々が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "table",
+      "caption": "日本の神々と作品のキャラクター",
+      "head": ["神", "キャラクター"],
+      "rows": [
+        [
+          "天照大御神",
+          "[『大神』アマテラス](/characters/okami-amaterasu/)、[『ペルソナ4』天城雪子](/characters/persona-4-yukiko-amagi/)"
+        ],
+        [
+          "月読命",
+          "[『神々の悪戯』戸塚月人](/characters/kamigami-tsukito/)、[『NARUTO』うちはイタチ](/characters/naruto-uchiha-itachi/)"
+        ],
+        [
+          "須佐之男命",
+          "[『終末のワルキューレ』須佐之男命](/characters/record-of-ragnarok-susanoo/)、[『大神』スサノオ](/characters/okami-susano/)"
+        ],
+        [
+          "伊耶那美命",
+          "[『ペルソナ4』イザナミ](/characters/persona-4-izanami/)"
+        ]
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "作品から探す場合は[日本神話が元ネタの作品一覧](/sources/japanese/works/)を、物語の流れは[日本神話とは？](/articles/japanese-mythology-overview/)をご覧ください。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "最初に現れた神は天之御中主神",
+        "天照大御神、月読命、須佐之男命は「三貴子」と呼ばれる",
+        "地上の国をつくったのは、須佐之男命の子孫の大国主神",
+        "「八百万」は、数がきわめて多いことを表す言葉"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "jg-first",
+      "text": "天地の始めに高天原に現れたのは、天之御中主神、高御産巣日神、神産巣日神の三柱である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天地初発）"
+    },
+    {
+      "id": "jg-izanagi",
+      "text": "伊耶那岐命と伊耶那美命は国土と神々を生んだ。伊耶那美命は火之迦具土神を生んで亡くなり、伊耶那岐命はその火の神を斬った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（国生み・神生み）"
+    },
+    {
+      "id": "jg-sankishi",
+      "text": "伊耶那岐命が左の目を洗うと天照大御神、右の目を洗うと月読命、鼻を洗うと建速須佐之男命が生まれ、それぞれ高天原、夜の食国、海原を治めるよう命じられた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊・三貴子の分治）"
+    },
+    {
+      "id": "jg-iwato",
+      "text": "思金神が策を考え、伊斯許理度売命が鏡を、玉祖命が玉を作り、布刀玉命が捧げ、天児屋命が祝詞を唱え、天宇受売命が踊り、天手力男神が天照大御神を引き出した。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天の石屋戸）"
+    },
+    {
+      "id": "jg-okuninushi",
+      "text": "大国主神は大穴牟遅神、葦原色許男神、八千矛神、宇都志国玉神とあわせて五つの名をもち、迫害した兄弟の八十神を追い払って国をつくり始めた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（大国主神）"
+    },
+    {
+      "id": "jg-sukuna",
+      "text": "少名毘古那神は神産巣日神の子で、大国主神と兄弟になって国をつくり固め、のちに常世国へ渡った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（大国主神の国作り）"
+    },
+    {
+      "id": "jg-kuniyuzuri",
+      "text": "建御雷神が遣わされると、事代主神は国譲りに同意し、建御名方神は力比べに敗れて科野国の州羽の海まで逃げ、降伏した。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（国譲り）"
+    },
+    {
+      "id": "jg-tenson",
+      "text": "天照大御神の孫の邇邇芸命が天降るとき、国つ神の猿田毘古神が道案内のために出迎えた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天孫降臨）"
+    },
+    {
+      "id": "jg-sakuya",
+      "text": "邇邇芸命は大山津見神の娘の木花之佐久夜毘売をめとり、姉の石長比売を送り返した。木花之佐久夜毘売は火をつけた産屋で子を産んだ。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（木花之佐久夜毘売）"
+    },
+    {
+      "id": "jg-umisachi",
+      "text": "火照命は海佐知毘古、火遠理命は山佐知毘古と呼ばれた。火遠理命は海神の宮で豊玉毘売と結ばれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（海佐知と山佐知）"
+    },
+    {
+      "id": "jg-line",
+      "text": "火遠理命と豊玉毘売の子の鵜葺草葺不合命から、のちの神武天皇が生まれた。大国主神は須佐之男命の子孫の系譜に連なる。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（鵜葺草葺不合命・須佐之男命の系譜）"
+    },
+    {
+      "id": "jg-kunitsu",
+      "text": "猿田毘古神は「僕は国つ神、名は猿田毘古神なり」と名のった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天孫降臨）"
+    },
+    {
+      "id": "jg-yaoyorozu",
+      "text": "天照大御神が石屋に隠れると、八百万の神が天の安の河原に集まった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天の石屋戸）"
+    },
+    {
+      "id": "jg-hashira",
+      "text": "天地の始まりの段で、神々は「三柱」「五柱」と数えられている。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（天地初発）"
+    },
+    {
+      "id": "jg-strongest",
+      "text": "確認した『古事記』上巻の範囲に、神々全体の強さの順位を述べた記述はない。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻"
+    }
+  ],
+  "thumbnail": "kunisada-iwato-kagura"
+}

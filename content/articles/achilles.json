@@ -1,21 +1,391 @@
 {
   "id": "achilles",
   "slug": "achilles",
-  "title": "アキレウスとは？不死身の英雄の伝承",
-  "description": "トロイア戦争の英雄アキレウス。「不死身」の伝承がどの資料に由来するのかを原典から検証します。",
+  "title": "アキレウスとは？弱点のかかとと不死身の伝説、アキレス腱の由来を原典から解説",
+  "shortTitle": "アキレウスとは？",
+  "eyecatchText": "アキレウス",
+  "description": "トロイア戦争の英雄アキレウス（アキレス）とは。怒りとヘクトルとの決闘、パトロクロスの死、かかとを射られた最期、アキレス腱の由来を解説。「不死身」の設定が『イリアス』にないことも原典から検証します。",
+  "lead": "「アキレス腱」の名で知られるギリシャ最強の英雄アキレウス。かかと以外は不死身だった、という話は有名です。ところが、彼を主人公とする『イリアス』を読むと、アキレウスは腕を傷つけられ、血を流しています。弱点の伝説はいつ現れたのか、原典の順にたどります。",
   "category": "gods-heroes",
-  "tags": ["アキレウス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "アキレウス",
+    "アキレス腱",
+    "ギリシャ神話",
+    "トロイア戦争",
+    "イリアス"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["hephaestus", "apollo", "alexander"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "workIds": ["alexander-2004"],
+  "characterIds": [],
+  "topicIds": ["heroic-quest"],
+  "sourceIds": [
+    "apollodorus-library",
+    "homer-iliad",
+    "statius-achilleid",
+    "ovid-metamorphoses",
+    "homer-odyssey",
+    "plutarch-lives"
+  ],
+  "relatedArticleIds": [
+    "trojan-war",
+    "olympian-gods",
+    "alexander-the-great",
+    "zeus"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アキレウスとは",
+      "anchor": "what"
+    },
+    {
+      "type": "paragraph",
+      "text": "アキレウス（ラテン語や英語ではアキレス）は、ギリシャ神話の英雄です。人間の王ペレウスと海の女神テティスのあいだに生まれ、[トロイア戦争](/articles/trojan-war/)でギリシャ軍最強の戦士として戦いました。ホメロスの叙事詩『イリアス』は、彼の怒りを歌うところから始まります。",
+      "claimIds": ["ach-birth", "ach-wrath"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "弱点はかかと？「不死身」伝説の検証",
+      "anchor": "invulnerable"
+    },
+    {
+      "type": "paragraph",
+      "text": "「赤ん坊のとき、母が冥界の川ステュクスに浸して不死身にした。つかんでいたかかとだけが弱点になった」。よく知られたこの話を、資料の古い順に確かめます。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "アキレウスの「不死身」と弱点の記述",
+      "head": ["資料", "時期", "内容"],
+      "rows": [
+        [
+          "ホメロス『イリアス』",
+          "紀元前8世紀後半頃",
+          "不死身の設定はない。槍が右腕をかすめ、血が流れる"
+        ],
+        [
+          "スタティウス『アキレイス』",
+          "紀元1世紀末",
+          "母がステュクスの水に浸し、刃を通さない体にした"
+        ],
+        [
+          "アポロドロス『ビブリオテーケー』",
+          "紀元1〜2世紀頃",
+          "火と神々の食べ物で不死にしようとして失敗。最期は足首を射られる"
+        ]
+      ],
+      "claimIds": ["ach-wound", "ach-styx", "ach-fire", "ach-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』第21歌で、敵のアステロパイオスは二本の槍を同時に投げます。一本がアキレウスの右の前腕をかすめ、黒い血がほとばしりました。鍛冶の神[ヘパイストス](/figures/hephaestus/)が盾や兜や鎧を新しく作る場面もあり、武具に守られて戦う生身の戦士として描かれています。",
+      "claimIds": ["ach-wound", "ach-armor"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ステュクスの水で不死身になる話は、ローマの詩人スタティウスの『アキレイス』に現れます。そこで母テティスは、「すっかり浸していればよかったのに」と悔やみます。弱点が残ったことをほのめかす言葉ですが、かかとをつかんでいたとまでは、この箇所に書かれていません。",
+      "claimIds": ["ach-styx"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの伝える話はまた別で、母は夜ごとに赤子を火に入れ、昼は神々の食べ物アンブロシアを塗って、死すべき部分を取り除こうとしました。夫ペレウスが見つけて叫んだため、試みは途中で終わります。",
+      "claimIds": ["ach-fire"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "二つの話が一つになった",
+      "text": "「足を射られて死んだ」話と「水に浸されて不死身になった」話は、それぞれ別の箇所で語られています。両者を結ぶと「浸されなかったかかとが弱点」というわかりやすい説明になります。有名な筋書きは、こうして組み合わさった形とみることができます。",
+      "claimIds": ["ach-view"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アキレウスの生涯",
+      "anchor": "life"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "女装して隠された少年時代",
+      "anchor": "skyros"
+    },
+    {
+      "type": "paragraph",
+      "text": "アキレウスはケンタウロスの賢者ケイロンに育てられました。九歳のとき、「彼なしにトロイアは落ちない」と予言されます。戦死の運命を知る母は、息子に女の服を着せてリュコメデス王のもとに隠しました。しかしオデュッセウスがラッパの音で正体を見破り、アキレウスは戦場へ向かいます。",
+      "claimIds": ["ach-chiron", "ach-skyros"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "長い命か、不滅の名誉か",
+      "anchor": "choice"
+    },
+    {
+      "type": "paragraph",
+      "text": "アキレウスは、自分に二つの運命があることを母から聞いていました。トロイアに残って戦えば帰国はかなわないが、名誉は不滅となる。故郷へ帰れば名誉は失われるが、長く生きられる。彼は一度は帰国を口にします。",
+      "claimIds": ["ach-fates"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "親友パトロクロスの死とヘクトルとの決闘",
+      "anchor": "hector"
+    },
+    {
+      "type": "paragraph",
+      "text": "総大将アガメムノンに捕虜の女性ブリセイスを奪われ、アキレウスは戦いを放棄します。その間に、彼の武具を着て出陣した親友パトロクロスが、トロイアの王子ヘクトルに討たれました。",
+      "claimIds": ["ach-patroclus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「ヘクトルの死のあと、すぐにお前の死が待っている」。母にそう告げられても、アキレウスは友を救えなかった以上すぐにでも死にたいと答え、復讐を選びます。ヘクトルを討ち、遺体を戦車で引きずりました。",
+      "claimIds": ["ach-choice", "ach-drag"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』の終盤、ヘクトルの老父プリアモスが一人で陣を訪れ、息子を殺した手に口づけします。アキレウスは遺体を返しました。怒りで始まった物語は、敵とともに流す涙のあとで静かに終わります。",
+      "claimIds": ["ach-priam"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アキレウスの最期",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』は彼の死を描きませんが、ヘクトルが死に際に「パリスとアポロンが、スカイア門でお前を殺す」と予告します。アポロドロスは、そのとおり門の前でパリスとアポロンに足首を射られたと記します。",
+      "claimIds": ["ach-prophecy", "ach-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスの『変身物語』では、姿を隠したアポロンがパリスの弓をアキレウスに向けさせ、矢を導きます。詩人は、強者たちを倒してきた戦士が臆病者に敗れたと嘆いてみせます。",
+      "claimIds": ["ach-ovid"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "死後のアキレウス：冥界での言葉",
+      "anchor": "underworld"
+    },
+    {
+      "type": "paragraph",
+      "text": "『オデュッセイア』で冥界を訪れたオデュッセウスは、アキレウスに「生前も死後も、あなたほど幸せな者はいない」と語りかけます。彼の答えは意外なものでした。すべての死者の王となるより、地上で貧しい男に雇われて働くほうがよい、と。名誉のために短い命を選んだ英雄の言葉として、強い印象を残します。",
+      "claimIds": ["ach-hades"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「アキレス腱」の意味と由来",
+      "anchor": "tendon"
+    },
+    {
+      "type": "paragraph",
+      "text": "アキレス腱は、ふくらはぎの筋肉とかかとの骨をつなぐ腱の名です。足を射られて倒れた英雄にちなみ、「強い者の唯一の弱点」という比喩にも使われます。",
+      "claimIds": ["ach-tendon"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アキレウスに憧れた人物と作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "東方遠征を行った[アレクサンドロス大王](/articles/alexander-the-great/)は、トロイアを訪れてアキレウスの墓石に香油を注いだと伝えられます。その逸話は、映画[『アレキサンダー』の主人公](/characters/alexander-2004-alexander/)や[ヘファイスティオン](/characters/alexander-2004-hephaestion/)の元ネタ解説でも紹介しています。",
+      "claimIds": ["ach-alexander"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "アキレウスは、女神テティスと人間ペレウスの子で、トロイア戦争の最強の戦士",
+        "『イリアス』に不死身の設定はなく、傷を負って血を流す",
+        "ステュクスの水で不死身になる話は、紀元1世紀のローマの詩に見える",
+        "最期は、パリスとアポロンに足首を射られた"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "ach-birth",
+      "text": "アキレウスはペレウスと女神テティスの子である。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.13.5–6"
+    },
+    {
+      "id": "ach-wrath",
+      "text": "『イリアス』は、ペレウスの子アキレウスの怒りを歌うところから始まる。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.1–7"
+    },
+    {
+      "id": "ach-wound",
+      "text": "アステロパイオスは二本の槍を投げ、一本がアキレウスの右の前腕をかすめて黒い血が流れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』21.161–168"
+    },
+    {
+      "id": "ach-armor",
+      "text": "テティスはヘパイストスに、息子のための盾、兜、すね当て、胸当てを頼んだ。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』18.457–467"
+    },
+    {
+      "id": "ach-styx",
+      "text": "テティスはアキレウスをステュクスの水で守り、すっかり浸していればよかったと語る。ギリシャ人たちは、女神が彼をステュクスの水に通し、鋼を通さない体にしたと噂する。",
+      "classification": "fact",
+      "sourceIds": ["statius-achilleid"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アキレイス』1.133–134、1.268–270、1.480–481",
+      "note": "J. H. モズリー英訳で確認。行番号は英訳の区切りにもとづくおおよその位置。"
+    },
+    {
+      "id": "ach-fire",
+      "text": "テティスは夜に子を火に入れて死すべき部分を滅ぼし、昼はアンブロシアを塗って不死にしようとしたが、ペレウスに見られて果たせなかった。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.13.6"
+    },
+    {
+      "id": "ach-death",
+      "text": "アキレウスはスカイア門で、アレクサンドロス（パリス）とアポロンに足首を射られた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 5.3"
+    },
+    {
+      "id": "ach-view",
+      "text": "かかとだけが弱点という筋書きは、足を射られる最期と、水に浸される話を結びつけたものとみることができる。",
+      "classification": "editorial",
+      "sourceIds": ["apollodorus-library", "statius-achilleid"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 5.3 / 『アキレイス』1.268–270",
+      "note": "両者を結びつけた最初の資料は確認していない。"
+    },
+    {
+      "id": "ach-chiron",
+      "text": "ペレウスは子をケイロンに預け、ケイロンは獅子や猪の内臓、熊の髄で育て、アキレウスと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.13.6"
+    },
+    {
+      "id": "ach-skyros",
+      "text": "九歳のとき、彼なしではトロイアは落ちないと予言された。テティスは女の服を着せてリュコメデスに預けたが、オデュッセウスがラッパの音で見つけ出した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.13.8"
+    },
+    {
+      "id": "ach-fates",
+      "text": "アキレウスは、戦えば帰国を失って不滅の名誉を得、帰れば名誉を失って長く生きるという二つの運命を語る。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』9.410–416"
+    },
+    {
+      "id": "ach-patroclus",
+      "text": "アガメムノンがブリセイスを奪い、アキレウスは戦いから退いた。アキレウスの武具を着たパトロクロスはヘクトルに討たれた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.318–350、1.488–492、16.130–144、16.818–863"
+    },
+    {
+      "id": "ach-choice",
+      "text": "テティスはヘクトルの死のすぐあとに死が待つと告げ、アキレウスは友を助けられなかった以上すぐにでも死にたいと答えた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』18.94–100"
+    },
+    {
+      "id": "ach-drag",
+      "text": "アキレウスはヘクトルを一騎打ちで倒し、足首を戦車に結んで引きずった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』22.306–404 / 『ビブリオテーケー』摘要 4.7"
+    },
+    {
+      "id": "ach-priam",
+      "text": "プリアモスはアキレウスの膝を抱き、多くの息子を殺したその手に口づけした。アキレウスは遺体を返した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』24.477–595"
+    },
+    {
+      "id": "ach-prophecy",
+      "text": "ヘクトルは死に際に、パリスとアポロンがスカイア門でアキレウスを殺すと告げた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』22.356–360"
+    },
+    {
+      "id": "ach-ovid",
+      "text": "アポロンは雲に身を隠してパリスの前に現れ、弓をアキレウスに向けさせ、その矢を手で導いた。詩人は、アキレウスが臆病者に敗れたと述べる。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』12.597–611"
+    },
+    {
+      "id": "ach-hades",
+      "text": "冥界のアキレウスは、すべての死者を治めるより、地上で貧しい男に雇われて働くほうがよいと語った。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』11.482–491"
+    },
+    {
+      "id": "ach-tendon",
+      "text": "アキレス腱の名は英雄アキレウスにちなみ、弱点の比喩にも使われる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "一般的な語義の説明。命名の経緯を示す資料は確認していない。"
+    },
+    {
+      "id": "ach-alexander",
+      "text": "アレクサンドロスはトロイアを訪れ、アキレウスの墓石に香油を注いだ。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『英雄伝』「アレクサンドロス」15章"
+    }
+  ],
+  "thumbnail": "regnault-education-of-achilles"
 }

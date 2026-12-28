@@ -17,7 +17,7 @@
     "基礎知識"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -45,7 +45,8 @@
   "relatedArticleIds": [
     "king-arthur",
     "what-is-mythology",
-    "holy-grail-legend"
+    "holy-grail-legend",
+    "knights-of-the-round-table"
   ],
   "body": [
     {
@@ -156,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "円卓の騎士たちが最も尊い冒険としたのが、聖なる器を求める聖杯探索です。聖杯の正体の移り変わりと、ガラハッドやパーシヴァルの探索の結末は「[聖杯伝説とは](/articles/holy-grail-legend/)」で詳しく紹介しています。",
+      "text": "円卓の騎士たちが最も尊い冒険としたのが、聖なる器を求める聖杯探索です。聖杯の正体の移り変わりと、ガラハッドやパーシヴァルの探索の結末は「[聖杯伝説とは](/articles/holy-grail-legend/)」で詳しく紹介しています。主な騎士の特徴や人数は「[円卓の騎士の一覧](/articles/knights-of-the-round-table/)」にまとめました。",
       "claimIds": []
     },
     {

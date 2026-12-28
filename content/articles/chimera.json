@@ -8,7 +8,7 @@
   "category": "monsters",
   "tags": ["キマイラ", "ベレロポン", "ペガサス", "エキドナ", "怪物"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["chimera", "bellerophon", "pegasus", "echidna", "typhon"],
@@ -17,7 +17,7 @@
   "workIds": [],
   "topicIds": ["monsters", "heroic-quest"],
   "sourceIds": ["homer-iliad", "hesiod-theogony", "apollodorus-library"],
-  "relatedArticleIds": ["pegasus"],
+  "relatedArticleIds": ["pegasus", "greek-monsters"],
   "body": [
     {
       "type": "heading",

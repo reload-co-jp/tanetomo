@@ -1,0 +1,497 @@
+{
+  "id": "greek-monsters",
+  "slug": "greek-monsters",
+  "title": "ギリシャ神話の怪物一覧｜メデューサ・ケルベロス・ヒュドラなど特徴と倒した英雄、最強の怪物を解説",
+  "shortTitle": "ギリシャ神話の怪物一覧",
+  "eyecatchText": "ギリシャの怪物",
+  "description": "ギリシャ神話の怪物を一覧表で紹介。メデューサ、ケルベロス、ヒュドラ、キマイラ、スピンクス、ミノタウロス、海の怪物スキュラなど、姿と特徴、倒した英雄、親子関係、最強の怪物テュポンまで原典から解説します。",
+  "lead": "三つの頭をもつ番犬、髪が蛇の女、首を切るほど増える水蛇。ゲームの敵としておなじみの怪物の多くは、ギリシャ神話から来ています。姿と弱点、倒した英雄を一覧にまとめ、意外と濃い「怪物の家系」をたどります。",
+  "category": "monsters",
+  "tags": [
+    "ギリシャ神話",
+    "怪物",
+    "メデューサ",
+    "ケルベロス",
+    "テュポン",
+    "ヒュドラ"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": [
+    "typhon",
+    "echidna",
+    "cerberus",
+    "chimera",
+    "medusa",
+    "heracles"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["greek"],
+  "storyIds": ["perseus-medusa", "heracles-cerberus", "bellerophon-chimera"],
+  "workIds": ["fate-stay-night", "hades-2", "persona-3"],
+  "characterIds": [],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "hesiod-theogony",
+    "apollodorus-library",
+    "apollonius-argonautica",
+    "homer-odyssey"
+  ],
+  "relatedArticleIds": ["medusa", "cerberus", "chimera", "sirens", "heracles"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギリシャ神話の怪物一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』、アポロドロスの『ビブリオテーケー』、ホメロスの『オデュッセイア』から、有名な怪物を選びました。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "陸と冥界の怪物",
+      "anchor": "land"
+    },
+    {
+      "type": "table",
+      "caption": "陸と冥界の怪物",
+      "head": ["怪物", "姿・特徴", "結末"],
+      "rows": [
+        [
+          "[テュポン](/figures/typhon/)",
+          "肩から百の蛇の頭が生え、目から火を放つ巨大な怪物",
+          "ゼウスの雷に敗れる"
+        ],
+        [
+          "[エキドナ](/figures/echidna/)",
+          "半身は美しいニンフ、半身は大蛇。怪物たちの母",
+          "地下の洞窟に住む不死の存在"
+        ],
+        [
+          "[ケルベロス](/articles/cerberus/)",
+          "冥界の番犬。頭は五十とも三つともいう",
+          "ヘラクレスに地上へ連れ出される"
+        ],
+        [
+          "オルトロス（オルトス）",
+          "双頭の犬。ゲリュオンの牛の番犬",
+          "ヘラクレスに倒される"
+        ],
+        [
+          "ヒュドラ",
+          "九つの頭をもつ水蛇。頭をつぶすと二つ生える",
+          "ヘラクレスに倒される"
+        ],
+        [
+          "[キマイラ](/articles/chimera/)",
+          "獅子、山羊、蛇の頭をもち、火を吐く",
+          "ベレロポンに倒される"
+        ],
+        [
+          "スピンクス",
+          "女の顔、獅子の体、鳥の翼。謎を出して人を食う",
+          "謎を解かれて身を投げる"
+        ],
+        ["ネメアの獅子", "ネメアの谷を荒らした獅子", "ヘラクレスに倒される"],
+        [
+          "ミノタウロス",
+          "牛の頭と人の体。迷宮に閉じ込められる",
+          "テセウスに倒される"
+        ],
+        [
+          "ゲリュオン",
+          "三人分の体が腰でつながる。赤い牛の持ち主",
+          "ヘラクレスに倒される"
+        ],
+        [
+          "キュクロプス",
+          "額に一つ目をもつ巨人。ゼウスの雷を作った三兄弟が有名",
+          "—"
+        ],
+        [
+          "タロス",
+          "クレタ島を守る青銅の巨人。弱点はくるぶし",
+          "アルゴ号の一行に倒される"
+        ]
+      ],
+      "claimIds": [
+        "gm-typhon",
+        "gm-echidna",
+        "gm-cerberus",
+        "gm-orthus",
+        "gm-hydra",
+        "gm-chimera",
+        "gm-sphinx",
+        "gm-minotaur",
+        "gm-geryon",
+        "gm-cyclops",
+        "gm-talos"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "女の怪物と空の怪物",
+      "anchor": "air"
+    },
+    {
+      "type": "table",
+      "caption": "女の怪物と空の怪物",
+      "head": ["怪物", "姿・特徴", "結末"],
+      "rows": [
+        [
+          "[メデューサ](/articles/medusa/)",
+          "ゴルゴン三姉妹の一人。見た者を石に変える",
+          "ペルセウスに首をはねられる"
+        ],
+        [
+          "ステンノとエウリュアレ",
+          "メデューサの姉たち。不老不死",
+          "ペルセウスを追うが、見失う"
+        ],
+        [
+          "グライアイ",
+          "生まれたときから白髪の姉妹。一つの目と歯を共有する",
+          "ペルセウスに目と歯を奪われ、道を教える"
+        ],
+        [
+          "ハルピュイア",
+          "翼をもつ女。食べ物を奪い、悪臭を残す",
+          "北風の神の子らに追われる"
+        ],
+        [
+          "[セイレーン](/articles/sirens/)",
+          "歌声で船乗りを誘う、鳥の体の乙女",
+          "オデュッセウスらに切り抜けられる"
+        ],
+        [
+          "ステュムパロスの鳥",
+          "湖の森に群れる無数の鳥",
+          "ヘラクレスに射落とされる"
+        ]
+      ],
+      "claimIds": ["gm-gorgon", "gm-graiae", "gm-harpy", "gm-siren", "gm-bird"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "海の怪物",
+      "anchor": "sea"
+    },
+    {
+      "type": "table",
+      "caption": "海の怪物",
+      "head": ["怪物", "姿・特徴", "結末"],
+      "rows": [
+        [
+          "スキュラ",
+          "十二本の足と六つの首。船から六人をさらう",
+          "オデュッセウスも倒せない"
+        ],
+        [
+          "カリュブディス",
+          "一日に三度、海水を飲み込んでは吐き出す",
+          "近づかずに避けるしかない"
+        ]
+      ],
+      "claimIds": ["gm-scylla", "gm-charybdis"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "怪物の家系図：親はテュポンとエキドナ",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "有名な怪物には、血のつながりがあります。『神統記』では、テュポンとエキドナのあいだに、双頭の犬オルトス、番犬ケルベロス、水蛇ヒュドラが生まれました。キマイラもこの一族です。さらに、オルトスを父として、スピンクスとネメアの獅子が生まれます。",
+      "claimIds": ["gm-family"]
+    },
+    {
+      "type": "paragraph",
+      "text": "怪物の多くを倒したのは[ヘラクレス](/articles/heracles/)でした。オルトス、ヒュドラ、ネメアの獅子を倒し、ケルベロスを連れ出しています。一人の英雄が、怪物の一家をほぼ相手にしたことになります。",
+      "claimIds": ["gm-family", "gm-heracles"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "キマイラの母は誰？",
+      "text": "『神統記』の該当箇所は「彼女」が産んだと語るため、キマイラとスピンクスの母をエキドナとみるか、別の怪物とみるかで読み方が分かれます。ここで参照した英訳は、スピンクスと獅子の母をエキドナとしています。",
+      "claimIds": ["gm-family"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "最強の怪物はテュポン",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典が別格に扱うのは、大地の女神ガイアが最後に産んだテュポンです。『神統記』は、ゼウスがすぐに気づかなければ、テュポンが神々と人間の王になっていただろうと語ります。",
+      "claimIds": ["gm-strong"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスによれば、その体はどの山よりも大きく、頭は星に届きました。天に攻めのぼるテュポンを見た神々は、動物に姿を変えてエジプトへ逃げたといいます。",
+      "claimIds": ["gm-typhon-size"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「朝は四本足」の怪物は？",
+      "anchor": "riddle"
+    },
+    {
+      "type": "paragraph",
+      "text": "謎かけで有名なのはスピンクスです。アポロドロスが伝える謎は「一つの声をもちながら、四つ足、二つ足、三つ足になるものは何か」。答えは人間で、赤ん坊は手足で這い、大人は二本足で歩き、老人は杖をつくからです。解いたのはオイディプスでした。",
+      "claimIds": ["gm-riddle"]
+    },
+    {
+      "type": "paragraph",
+      "text": "よく知られた「朝は四本、昼は二本、夜は三本」という時刻の言い回しは、この箇所には出てきません。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "怪物が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "table",
+      "caption": "ギリシャ神話の怪物と作品のキャラクター",
+      "head": ["怪物", "キャラクター"],
+      "rows": [
+        [
+          "メデューサ",
+          "[『Fate/stay night』ライダー](/characters/fate-stay-night-rider/)、[『ONE PIECE』ボア・ハンコック](/characters/one-piece-boa-hancock/)"
+        ],
+        [
+          "ケルベロス",
+          "[『ペルソナ3』コロマル](/characters/persona-3-koromaru/)"
+        ],
+        [
+          "テュポン",
+          "[『Hades II』テュポン](/characters/hades-2-typhon/)、[『イモータルズ フィニクス ライジング』テュポン](/characters/immortals-fenyx-rising-typhon/)"
+        ]
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "作品から探す場合は[ギリシャ神話が元ネタの作品一覧](/sources/greek/works/)を、神々については[オリュンポス十二神の一覧](/articles/olympian-gods/)をご覧ください。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "有名な怪物の多くは、テュポンとエキドナの子孫",
+        "原典で別格とされる最強の怪物はテュポン",
+        "倒した数で目立つ英雄はヘラクレス",
+        "スキュラとカリュブディスは、倒されずに避けられた海の怪物"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "gm-typhon",
+      "text": "テュポエウスは肩から百の蛇の頭が生え、目から火を放った。ゼウスは雷でこれを打ち倒した。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』820行以下"
+    },
+    {
+      "id": "gm-echidna",
+      "text": "エキドナは半身が美しいニンフ、半身が巨大な蛇で、死ぬことも老いることもなく、地下の洞窟に住む。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』295〜305行"
+    },
+    {
+      "id": "gm-cerberus",
+      "text": "ケルベロスは『神統記』では五十の頭、『ビブリオテーケー』では三つの犬の頭と竜の尾をもつ。ヘラクレスが冥界から連れ出した。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』310〜312行 / 『ビブリオテーケー』2.5.12"
+    },
+    {
+      "id": "gm-orthus",
+      "text": "オルトスはテュポンとエキドナの子で、ゲリュオンの牛を守る双頭の犬。ヘラクレスに殺された。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』293行、309行 / 『ビブリオテーケー』2.5.10"
+    },
+    {
+      "id": "gm-hydra",
+      "text": "ヒュドラは九つの頭をもち、一つは不死だった。一つをつぶすと二つ生えたが、ヘラクレスはイオラオスに切り口を焼かせて倒した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.2"
+    },
+    {
+      "id": "gm-chimera",
+      "text": "キマイラは火を吐く怪物で、獅子、山羊、蛇（竜）の三つの頭をもち、ペガソスとベレロポンに倒された。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』319〜325行"
+    },
+    {
+      "id": "gm-sphinx",
+      "text": "スピンクスは女の顔、獅子の胸と足と尾、鳥の翼をもち、謎が解けないテバイ人をさらって食べた。オイディプスに解かれると城砦から身を投げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    },
+    {
+      "id": "gm-minotaur",
+      "text": "ミノタウロスは牛の顔をもち、ほかは人間で、ラビュリントスに閉じ込められた。テセウスに殺された。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.1.4、摘要1.7〜1.9"
+    },
+    {
+      "id": "gm-geryon",
+      "text": "ゲリュオンは三人の体が腰で一つにつながった姿で、赤い牛を飼っていた。ヘラクレスに倒された。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.10"
+    },
+    {
+      "id": "gm-cyclops",
+      "text": "ブロンテス、ステロペス、アルゲスのキュクロプスは額に一つの目をもち、ゼウスに雷を与えた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』139〜146行"
+    },
+    {
+      "id": "gm-talos",
+      "text": "タロスは青銅の体でクレタ島を一日に三度めぐって守り、くるぶしの血管だけが弱点だった。メデイアの術にかかって倒れた。",
+      "classification": "fact",
+      "sourceIds": ["apollonius-argonautica"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルゴナウティカ』4.1638〜1688"
+    },
+    {
+      "id": "gm-gorgon",
+      "text": "ゴルゴンはステンノ、エウリュアレ、メデューサの三姉妹で、見た者を石に変えた。メデューサだけが死ぬ身で、ペルセウスに首をはねられた。姉たちは追ったが、隠れ帽のために見失った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』274〜281行 / 『ビブリオテーケー』2.4.2〜2.4.3"
+    },
+    {
+      "id": "gm-graiae",
+      "text": "グライアイは生まれながらに白髪で、一つの目と一つの歯を共有していた。ペルセウスはそれを奪って、ニンフたちへの道を教えさせた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』270〜273行 / 『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "gm-harpy",
+      "text": "ハルピュイアは翼をもつ女で、ピネウスの食べ物を奪い、残りに悪臭をつけた。ボレアスの子ゼテスとカライスに追われた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.9.21"
+    },
+    {
+      "id": "gm-siren",
+      "text": "セイレーンは歌声で船乗りを誘い、オデュッセウスは帆柱に縛られて切り抜けた。腿から下は鳥の姿だった。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.39〜54、12.158〜200 / 『ビブリオテーケー』摘要7.18〜7.19"
+    },
+    {
+      "id": "gm-bird",
+      "text": "ステュムパロスの湖の森に無数の鳥が集まっていた。ヘラクレスは青銅の鳴り物で驚かせて射落とした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.6"
+    },
+    {
+      "id": "gm-scylla",
+      "text": "スキュラは十二本の足、六つの長い首、三列の歯をもち、それぞれの頭で船から一人ずつさらう。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.85〜100"
+    },
+    {
+      "id": "gm-charybdis",
+      "text": "カリュブディスは一日に三度、黒い水を吐き出し、三度飲み込む。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.101〜107"
+    },
+    {
+      "id": "gm-family",
+      "text": "テュポンとエキドナからオルトス、ケルベロス、ヒュドラが生まれ、続いてキマイラが、さらにオルトスを父としてスピンクスとネメアの獅子が生まれたと語られる。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』304〜332行",
+      "note": "319行と326行の「彼女」が誰を指すかは解釈が分かれる。H. G. エヴリン＝ホワイト英訳による。"
+    },
+    {
+      "id": "gm-heracles",
+      "text": "ヘラクレスはネメアの獅子、ヒュドラ、オルトスを倒し、ケルベロスを連れ出した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.1、2.5.2、2.5.10、2.5.12"
+    },
+    {
+      "id": "gm-strong",
+      "text": "ゼウスがすぐに気づかなければ、テュポエウスは死すべき者と不死なる者の支配者になっていただろう。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』836〜838行"
+    },
+    {
+      "id": "gm-typhon-size",
+      "text": "テュポンはすべての山より大きく、頭はしばしば星に触れた。神々はエジプトに逃れ、動物に姿を変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.3"
+    },
+    {
+      "id": "gm-riddle",
+      "text": "スピンクスの謎は「一つの声をもち、四つ足、二つ足、三つ足になるものは何か」。オイディプスは人間と答えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    }
+  ],
+  "thumbnail": "moreau-hercules-hydra"
+}

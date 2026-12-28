@@ -1,21 +1,319 @@
 {
   "id": "greek-and-roman-mythology",
   "slug": "greek-and-roman-mythology",
-  "title": "ギリシャ神話とローマ神話の違い",
-  "description": "ゼウスとユピテル、アテナとミネルウァ。ギリシャ神話とローマ神話の関係と違いを解説します。",
+  "title": "ギリシャ神話とローマ神話の違いは？神々の名前の対応表と、どちらが先かをわかりやすく解説",
+  "shortTitle": "ギリシャ神話とローマ神話の違い",
+  "eyecatchText": "ギリシャとローマ",
+  "description": "ゼウスとユピテル、アテナとミネルウァ。ギリシャ神話とローマ神話の神々の名前を対応表で紹介し、どちらが先に生まれたのか、同じ神とされた理由、ヤヌスなどローマ独自の神、アレスとマルスの違いを解説します。",
+  "lead": "ヴィーナスとアフロディテ、キューピッドとエロス。同じ神に二つの名前があるのは、ローマ人が自分たちの神をギリシャの神に重ねたからです。名前の対応を表で確かめながら、二つの神話の関係と、見落とされがちな違いを整理します。",
   "category": "basics",
-  "tags": ["ローマ神話"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "ギリシャ神話",
+    "ローマ神話",
+    "ユピテル",
+    "オリュンポス十二神",
+    "ヤヌス"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
   "featured": false,
-  "figureIds": ["athena", "poseidon", "zeus"],
+  "figureIds": ["zeus", "athena", "poseidon", "hermes", "cronus", "hades"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "theoi-olympian-gods",
+    "theoi-roman-names",
+    "homer-iliad",
+    "hesiod-theogony",
+    "virgil-aeneid",
+    "ovid-metamorphoses",
+    "britannica-1911-roman-religion",
+    "ovid-fasti"
+  ],
+  "relatedArticleIds": [
+    "olympian-gods",
+    "zeus",
+    "greek-monsters",
+    "greek-mythology-sources"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギリシャ神話とローマ神話の対応表",
+      "anchor": "table"
+    },
+    {
+      "type": "paragraph",
+      "text": "主な神々の、ギリシャ名とローマ名の対応です。日本語では、英語読みのローマ名もよく使われます。",
+      "claimIds": ["gr-twelve", "gr-others"]
+    },
+    {
+      "type": "table",
+      "caption": "オリュンポスの神々の対応",
+      "head": ["ギリシャ名", "ローマ名（英語読み）", "何の神か"],
+      "rows": [
+        [
+          "[ゼウス](/articles/zeus/)",
+          "ユピテル（ジュピター）",
+          "天空と雷、神々の王"
+        ],
+        ["ヘラ", "ユノ（ジュノー）", "結婚、神々の女王"],
+        [
+          "[ポセイドン](/articles/poseidon/)",
+          "ネプトゥヌス（ネプチューン）",
+          "海"
+        ],
+        ["[デメテル](/figures/demeter/)", "ケレス（セレス）", "穀物"],
+        [
+          "[アテナ](/articles/athena/)",
+          "ミネルウァ（ミネルヴァ）",
+          "知恵、工芸、戦い"
+        ],
+        ["[アポロン](/figures/apollo/)", "アポロ", "予言、音楽"],
+        ["アルテミス", "ディアナ（ダイアナ）", "狩り"],
+        ["アレス", "マルス（マーズ）", "戦争"],
+        ["アフロディテ", "ウェヌス（ヴィーナス）", "愛と美"],
+        [
+          "[ヘパイストス](/figures/hephaestus/)",
+          "ウルカヌス（ヴァルカン）",
+          "火と鍛冶"
+        ],
+        [
+          "[ヘルメス](/figures/hermes/)",
+          "メルクリウス（マーキュリー）",
+          "伝令、商業"
+        ],
+        ["ディオニュソス", "リベル、バックス（バッカス）", "酒"],
+        ["[ヘスティア](/articles/hestia/)", "ウェスタ（ヴェスタ）", "炉"]
+      ],
+      "claimIds": ["gr-twelve"]
+    },
+    {
+      "type": "table",
+      "caption": "そのほかの神々の対応",
+      "head": ["ギリシャ名", "ローマ名（英語読み）", "何の神か"],
+      "rows": [
+        [
+          "[クロノス](/figures/cronus/)",
+          "サトゥルヌス（サターン）",
+          "ゼウスの父"
+        ],
+        [
+          "[ハデス](/articles/hades/)",
+          "プルト、ディス（プルートー）",
+          "冥界の王"
+        ],
+        ["[ペルセポネ](/articles/persephone/)", "プロセルピナ", "冥界の女王"],
+        ["エロス", "クピド、アモル（キューピッド）", "恋"],
+        ["ニケ", "ウィクトリア（ヴィクトリア）", "勝利"],
+        ["テュケ", "フォルトゥナ", "運"],
+        ["ヘリオス", "ソル", "太陽"],
+        ["セレネ", "ルナ", "月"],
+        ["エオス", "アウロラ（オーロラ）", "暁"],
+        ["ガイア", "テラ、テルス", "大地"],
+        ["パン", "ファウヌス", "牧畜と野山"],
+        ["アスクレピオス", "アエスクラピウス", "医術"]
+      ],
+      "claimIds": ["gr-others"]
+    },
+    {
+      "type": "paragraph",
+      "text": "十二神それぞれの持ち物や役割は、[オリュンポス十二神の一覧](/articles/olympian-gods/)で詳しく紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "どちらが先？二つの神話の関係",
+      "anchor": "which-first"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語として先にまとまったのは、ギリシャ神話です。ホメロスやヘシオドスの叙事詩は、紀元前8〜7世紀ごろの作品とされます。ローマの代表的な神話文学であるウェルギリウスの『アエネイス』やオウィディウスの『変身物語』が書かれたのは、紀元前1世紀から紀元1世紀初めでした。",
+      "claimIds": ["gr-dates"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし、ローマの神々がすべてギリシャから来たわけではありません。ユピテルやマルス、ウェスタは、もともとイタリアで祀られていた神です。",
+      "claimIds": ["gr-native"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ同じ神とされたのか",
+      "anchor": "why"
+    },
+    {
+      "type": "paragraph",
+      "text": "ローマ人は、国が苦境に立つたびに外国の神を迎えました。飢饉のときには、神託の書の勧めに従い、デメテル、ディオニュソス、ペルセポネを祀る神殿を建てています。この三柱は、もとからいたケレス、リベル、リベラと同じ神とみなされました。",
+      "claimIds": ["gr-ceres"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その後、ギリシャの文学と美術が広まると、ディアナとアルテミス、マルスとアレスのように、名前を対応させる動きが進みます。詩人たちはギリシャの物語を取り入れて、ローマの神話をつくり上げました。",
+      "claimIds": ["gr-identify"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ローマ神話だけの特徴",
+      "anchor": "unique"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ヤヌス：ギリシャにいない神",
+      "anchor": "janus"
+    },
+    {
+      "type": "paragraph",
+      "text": "前と後ろに二つの顔をもつヤヌスは、門と物事の始まりをつかさどる神です。詩人オウィディウスは『祭暦』で「ギリシャには、あなたに等しい神がいない」とヤヌスに呼びかけています。",
+      "claimIds": ["gr-janus"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "建国の物語とつながる",
+      "anchor": "rome"
+    },
+    {
+      "type": "paragraph",
+      "text": "ローマの神話は、国の始まりと強く結びついています。『アエネイス』の主人公は、[トロイア戦争](/articles/trojan-war/)で敗れた英雄アイネイアス。その子孫の王女と軍神マルスから双子が生まれ、雌狼に育てられたロムルスがローマを築く、とユピテルが予言します。",
+      "claimIds": ["gr-aeneid"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "同じ神でも性格が違う：アレスとマルス",
+      "anchor": "ares-mars"
+    },
+    {
+      "type": "paragraph",
+      "text": "名前が対応していても、中身まで同じとは限りません。『イリアス』のアレスは、父ゼウスから「オリュンポスの神々のなかで最も憎い」と言われる乱暴者です。一方のマルスは、建国者ロムルスの父として敬われました。",
+      "claimIds": ["gr-ares", "gr-aeneid"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「同じ神」は後からの対応づけ",
+      "text": "ゼウスとユピテルは、一柱の神が改名したのではありません。別々に祀られていた神を、似ているものとして重ねた結果です。作品で名前を見かけたら、どちらの神話の性格に近いのかを考えると、元ネタがはっきり見えてきます。",
+      "claimIds": ["gr-native", "gr-identify"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品ではどちらの名前が使われる？",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "日本の漫画やゲームには、「ゼウス」や「ハデス」のようなギリシャ名の神が多く登場します。惑星や曜日の英語名、キューピッドのように、日常の言葉にはローマ名が残っています。作品から探す場合は[ギリシャ神話が元ネタの作品一覧](/sources/greek/works/)をご覧ください。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "物語として先にまとまったのはギリシャ神話",
+        "ローマ人は、自分たちの神をギリシャの神に対応させた",
+        "ヤヌスのように、ギリシャに相当する神がいないローマの神もいる",
+        "アレスとマルスのように、対応する神でも扱いが異なる"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "gr-twelve",
+      "text": "オリュンポスの神々のギリシャ名とローマ名の対応。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "各神の項"
+    },
+    {
+      "id": "gr-others",
+      "text": "クロノスとサトゥルヌス、ハデスとプルト、ペルセポネとプロセルピナ、エロスとクピド、ニケとウィクトリア、テュケとフォルトゥナなどの対応。",
+      "classification": "fact",
+      "sourceIds": ["theoi-roman-names"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "各神の項の「Roman Name」",
+      "note": "Theoi Project の各神のページで確認した。ラテン語の原資料での照合は未実施。"
+    },
+    {
+      "id": "gr-dates",
+      "text": "『イリアス』『神統記』は紀元前8〜7世紀ごろ、『アエネイス』は紀元前1世紀、『変身物語』は紀元1世紀初めの作品とされる。",
+      "classification": "scholarship",
+      "sourceIds": [
+        "homer-iliad",
+        "hesiod-theogony",
+        "virgil-aeneid",
+        "ovid-metamorphoses"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "作品全体（成立年代）",
+      "note": "成立年代は一般的な見解による。諸説がある。"
+    },
+    {
+      "id": "gr-native",
+      "text": "初期のローマの宗教では、炉のウェスタや天空の神ユピテルが祀られていた。のちにギリシャの神々が、古くからの神と同一視された。",
+      "classification": "scholarship",
+      "sourceIds": ["britannica-1911-roman-religion"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Roman Religion"
+    },
+    {
+      "id": "gr-ceres",
+      "text": "飢饉の際、神託の書がデメテル、ディオニュソス、ペルセポネを祀る神殿の建立を勧め、三神は古いローマの神ケレス、リベル、リベラと同一視された。",
+      "classification": "scholarship",
+      "sourceIds": ["britannica-1911-roman-religion"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Roman Religion"
+    },
+    {
+      "id": "gr-identify",
+      "text": "共和政期にディアナとアルテミス、マルスとアレスなどが同一視された。ギリシャ文学が広まると、詩人たちは同一視と模倣によってローマの神話をつくった。",
+      "classification": "scholarship",
+      "sourceIds": ["britannica-1911-roman-religion"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Roman Religion"
+    },
+    {
+      "id": "gr-janus",
+      "text": "二つの姿をもつヤヌスは天の門番で、すべてのものは彼の手で開き、閉じられる。「ギリシャには、あなたに等しい神がいない」と詩人は呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["ovid-fasti"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『祭暦』1.89〜140"
+    },
+    {
+      "id": "gr-aeneid",
+      "text": "王女イリアがマルスとのあいだに双子を産み、雌狼に養われたロムルスが城壁を築いて、民をローマ人と名づけるとユピテルが予言する。",
+      "classification": "fact",
+      "sourceIds": ["virgil-aeneid"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アエネイス』1.267〜296"
+    },
+    {
+      "id": "gr-ares",
+      "text": "ゼウスはアレスに、オリュンポスの神々のなかでお前が最も憎いと言う。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889〜891"
+    }
+  ],
+  "thumbnail": "velazquez-forge-of-vulcan"
 }

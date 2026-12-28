@@ -1,0 +1,337 @@
+{
+  "id": "norse-nine-worlds",
+  "slug": "norse-nine-worlds",
+  "title": "北欧神話の九つの世界とは？一覧とユグドラシルの構造、九番目が決まらない理由を解説",
+  "shortTitle": "北欧神話の九つの世界",
+  "eyecatchText": "九つの世界",
+  "description": "北欧神話の九つの世界を一覧で紹介。アースガルズ、ミズガルズ、ヨトゥンヘイム、ニヴルヘイムなどに誰が住むのか、世界樹ユグドラシルの三本の根、九つの顔ぶれに諸説ある理由を『エッダ』の原典から解説します。",
+  "lead": "世界樹ユグドラシルが支える九つの世界。『マイティ・ソー』や『ゴッド・オブ・ウォー』でも知られる北欧神話の世界観です。ところが、原典の『エッダ』を読むと、九つの名前をまとめて挙げた箇所は見つかりません。よく知られた一覧はどこまで原典にさかのぼれるのか、一つずつ確かめます。",
+  "category": "myths",
+  "tags": [
+    "北欧神話",
+    "九つの世界",
+    "ユグドラシル",
+    "ミズガルズ",
+    "アースガルズ",
+    "ヘルヘイム"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["ymir", "odin", "hel", "mimir", "norns"],
+  "noSubject": true,
+  "mythologyIds": ["norse"],
+  "storyIds": ["norns-at-the-well"],
+  "workIds": [
+    "mighty-thor",
+    "god-of-war-2018",
+    "god-of-war-ragnarok",
+    "yasei-no-lastboss"
+  ],
+  "characterIds": [],
+  "topicIds": ["creation"],
+  "sourceIds": [
+    "snorri-edda",
+    "poetic-edda",
+    "work-mighty-thor",
+    "work-god-of-war-2018",
+    "work-yasei-no-lastboss"
+  ],
+  "relatedArticleIds": [
+    "norse-gods",
+    "ragnarok",
+    "ymir",
+    "god-of-war-norse-mythology"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "九つの世界の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "現在よく紹介される九つの世界と、その住人をまとめました。「原典での扱い」は、『古エッダ』と『散文エッダ』での登場のしかたを示しています。",
+      "claimIds": ["nine-table"]
+    },
+    {
+      "type": "table",
+      "caption": "北欧神話の九つの世界",
+      "head": ["世界", "住人・特徴", "原典での扱い"],
+      "rows": [
+        ["アースガルズ", "アース神族", "世界の中央に神々が築いた都"],
+        ["ヴァナヘイム", "ヴァン神族", "ニョルズが育った「ヴァンの国」"],
+        [
+          "アルフヘイム",
+          "光の妖精",
+          "天にある美しい場所。フレイに贈られたとも語られる"
+        ],
+        ["ミズガルズ", "人間", "巨人に備え、ユミルの眉で築いた囲い"],
+        ["ヨトゥンヘイム", "巨人", "ロキと女巨人の子らが育った地"],
+        [
+          "ムスペルヘイム（ムスペル）",
+          "炎の巨人スルト",
+          "南にある、明るく熱い世界"
+        ],
+        [
+          "ニヴルヘイム",
+          "霧と氷",
+          "大地より先にできた世界。ヘルが投げ込まれた場所"
+        ],
+        [
+          "スヴァルトアールヴヘイム",
+          "黒い妖精・小人",
+          "足かせグレイプニルを作った小人の住む地"
+        ],
+        ["ヘルヘイム（ヘル）", "死者", "ヘルが治める死者の国"]
+      ],
+      "claimIds": ["nine-table"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "原典に「九つの一覧」はない",
+      "anchor": "no-list"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古エッダ』の「巫女の予言」で、巫女は「九つの世界を私は知っていた」と語ります。「ヴァフスルーズニルの言葉」でも、巨人が「九つの世界を訪れ、死者の住むニヴルヘルまで行った」と誇ります。九という数は、確かに原典にあります。",
+      "claimIds": ["nine-voluspa", "nine-vaf"]
+    },
+    {
+      "type": "paragraph",
+      "text": "しかし、この二つの詩は九つの名前を並べていません。『散文エッダ』の世界の説明にも、九つをまとめた一覧は見当たりません。各地に散らばる地名を、後世の研究者が組み合わせたものが、現在の一覧です。",
+      "claimIds": ["nine-nolist"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『古エッダ』を英訳したH. A. ベロウズは、1923年の注で八つの世界を挙げたうえで、小人の世界を候補としながら「九番目の世界は確かではない」と書いています。",
+      "claimIds": ["nine-bellows"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "入れ替わる世界：ニヴルヘイムとヘルヘイム",
+      "anchor": "variants"
+    },
+    {
+      "type": "paragraph",
+      "text": "一覧によって顔ぶれが変わるのは、主に次の二か所です。",
+      "claimIds": []
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**ニヴルヘイムとヘルヘイム**：ベロウズは死者の世界をニヴルヘイムとし、ヘルヘイムを別に数えていません。『散文エッダ』でも、ヘルの国はニヴルヘイムにあります",
+        "**スヴァルトアールヴヘイムとニザヴェッリル**：黒い妖精と小人を同じ存在とみるか、別の世界の住人とみるかで変わります。ニザヴェッリルは「巫女の予言」に黄金の館がある地として登場します"
+      ],
+      "claimIds": ["nine-bellows", "nine-hel", "nine-nida"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "なぜ食い違うのか",
+      "text": "『エッダ』は地図帳ではなく、時代の異なる詩とその解説を集めた書物です。住人の名と土地の名が一対一で整理されていないため、きっちり九つに収めようとすると、重なりや余りが出ます。「正解の一覧」があると考えるより、有力な並べ方の一つと受けとめるのがよさそうです。",
+      "claimIds": ["nine-view"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界樹ユグドラシルの三本の根",
+      "anchor": "yggdrasil"
+    },
+    {
+      "type": "paragraph",
+      "text": "九つの世界をつなぐのが、トネリコの大樹ユグドラシルです。『散文エッダ』は「すべての木のなかで最も大きく優れ、枝は全世界の上に広がり、天の上まで伸びる」と説明します。木を支える三本の根の行き先は、二つの『エッダ』で食い違います。",
+      "claimIds": ["nine-ygg"]
+    },
+    {
+      "type": "table",
+      "caption": "ユグドラシルの三本の根の行き先",
+      "head": ["資料", "一本目", "二本目", "三本目"],
+      "rows": [
+        [
+          "『散文エッダ』15章",
+          "アース神族のもと（ウルズの泉）",
+          "霜の巨人のもと（ミーミルの泉）",
+          "ニヴルヘイム（フヴェルゲルミルの泉）"
+        ],
+        ["『古エッダ』「グリームニルの言葉」31節", "ヘル", "霜の巨人", "人間"]
+      ],
+      "claimIds": ["nine-ygg", "nine-grim"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ニヴルヘイムの根は、竜ニーズヘッグが下からかじっています。ミーミルの泉は、[オーディン](/articles/odin/)が片目を差し出して一口の水を得た場所です。ウルズの泉には神々が毎日、虹の橋ビフレストを渡って集まり、裁きを行います。",
+      "claimIds": ["nine-ygg"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界はどうやって生まれたのか",
+      "anchor": "creation"
+    },
+    {
+      "type": "paragraph",
+      "text": "『散文エッダ』によれば、大地ができるはるか前に霧の世界ニヴルヘイムがあり、南には炎の世界ムスペルがありました。その間に広がるのが、ギンヌンガガプと呼ばれる底知れない空隙です。やがて神々は巨人[ユミル](/articles/ymir/)の体から大地や海や空を造り、眉でミズガルズを囲みました。",
+      "claimIds": ["nine-creation"]
+    },
+    {
+      "type": "paragraph",
+      "text": "巨人には海辺の土地が与えられ、ミズガルズはその攻撃を防ぐ砦でした。人間の世界は、巨人の土地に取り囲まれているのです。",
+      "claimIds": ["nine-midgard"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "九つの世界が登場する作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『マイティ・ソー』](/works/mighty-thor/)：ユグドラシルでつながる九つの世界が舞台。[ヘラ](/characters/mighty-thor-hela/)の元ネタは、死者の国を治めるヘル",
+        "[『ゴッド・オブ・ウォー』](/works/god-of-war-2018/)：主人公が九つの世界を旅する。[ヘルヘイム](/characters/god-of-war-helheim/)は凍てついた死者の国として登場",
+        "[『野生のラスボスが現れた！』のミズガルズ](/characters/yasei-no-lastboss-midgard/)：人間の世界を囲む砦の名を、世界全体の名に使う"
+      ],
+      "claimIds": ["nine-works"]
+    },
+    {
+      "type": "paragraph",
+      "text": "神々については[北欧神話の神々一覧](/articles/norse-gods/)、世界の終わりについては[ラグナロクとは？](/articles/ragnarok/)で解説しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "九つの世界という数は『古エッダ』にあるが、確認した範囲で九つの名をまとめた一覧はない",
+        "現在の一覧は、原典に散らばる地名を後から整理したもの",
+        "九番目の世界には諸説がある",
+        "ユグドラシルの根の行き先も、資料によって異なる"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "nine-table",
+      "text": "九つの世界の住人と、原典での登場箇所。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda", "poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」4・5・8・9・17・23・34章 / 『古エッダ』「グリームニルの言葉」5節、「巫女の予言」2節の注",
+      "note": "日本語の世界名は一般的な表記による。参照した英訳では、ヘルの国は「ヘルヘイム」ではなく「ヘル」と呼ばれる。"
+    },
+    {
+      "id": "nine-voluspa",
+      "text": "巫女は、九つの世界、木の中の九つを知っていたと語る。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」2節"
+    },
+    {
+      "id": "nine-vaf",
+      "text": "巨人ヴァフスルーズニルは、九つの世界を訪れ、死者の住む下界ニヴルヘルまで行ったと語る。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ヴァフスルーズニルの言葉」43節"
+    },
+    {
+      "id": "nine-nolist",
+      "text": "「巫女の予言」と「ヴァフスルーズニルの言葉」の該当箇所は九つの世界の名を列挙せず、「ギュルヴィたぶらかし」にもまとめた一覧は見当たらない。",
+      "classification": "editorial",
+      "sourceIds": ["poetic-edda", "snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」2節、「ヴァフスルーズニルの言葉」43節 / 『散文エッダ』「ギュルヴィたぶらかし」",
+      "note": "ベロウズ英訳とブロデュール英訳を「nine worlds」などの語で確認した、編集部の調査にもとづく。"
+    },
+    {
+      "id": "nine-bellows",
+      "text": "ベロウズは九つの世界として、神々、ヴァン、妖精、人間、巨人、炎、黒い妖精、死者（ニヴルヘイム）の世界を挙げ、残る一つは小人の世界（ニザヴェッリルか）と推定しつつ、九番目は確かではないとする。",
+      "classification": "scholarship",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」2節への訳注（ベロウズ、1923年）"
+    },
+    {
+      "id": "nine-hel",
+      "text": "オーディンはヘルをニヴルヘイムに投げ込み、九つの世界を支配する力を与えた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」34章"
+    },
+    {
+      "id": "nine-nida",
+      "text": "北の方のニザヴェッリルに、シンドリの一族の黄金の館が立つ。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「巫女の予言」37節"
+    },
+    {
+      "id": "nine-view",
+      "text": "『エッダ』の記述は体系的な地図ではなく、九つの一覧は有力な整理の一つとみることができる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nine-ygg",
+      "text": "ユグドラシルは最も大きく優れた木で、三本の根はアース神族、霜の巨人、ニヴルヘイムへ伸びる。根元にはウルズの泉、ミーミルの泉、フヴェルゲルミルがあり、ニーズヘッグが根をかじる。オーディンは片目を担保にミーミルの泉の水を飲んだ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」15章"
+    },
+    {
+      "id": "nine-grim",
+      "text": "三本の根の下には、それぞれヘル、霜の巨人、人間が住む。",
+      "classification": "variant",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「グリームニルの言葉」31節"
+    },
+    {
+      "id": "nine-creation",
+      "text": "大地より先に霧の世界があり、南には明るく熱いムスペルがあった。神々はユミルの体から大地・海・空を造り、眉でミズガルズを造った。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」4・5・8章"
+    },
+    {
+      "id": "nine-midgard",
+      "text": "巨人には海辺の土地が与えられ、大地の内側には巨人の敵意に備えて砦が築かれ、ミズガルズと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」8章"
+    },
+    {
+      "id": "nine-works",
+      "text": "『マイティ・ソー』と『ゴッド・オブ・ウォー』は九つの世界を舞台にし、『野生のラスボスが現れた！』はミズガルズを世界の名に用いる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-mighty-thor",
+        "work-god-of-war-2018",
+        "work-yasei-no-lastboss"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの各作品ページの記述による。作品本編との照合はしていない。"
+    }
+  ]
+}

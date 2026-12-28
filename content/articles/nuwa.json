@@ -9,7 +9,7 @@
   "category": "gods-heroes",
   "tags": ["女媧", "伏羲", "中国神話", "淮南子", "封神演義"],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["nuwa", "fuxi", "daji"],
@@ -24,7 +24,11 @@
     "fengshen-yanyi",
     "work-hoshin-engi"
   ],
-  "relatedArticleIds": ["chinese-mythology-overview", "hoshin-engi"],
+  "relatedArticleIds": [
+    "chinese-mythology-overview",
+    "hoshin-engi",
+    "four-symbols"
+  ],
   "body": [
     {
       "type": "heading",

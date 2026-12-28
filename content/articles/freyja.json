@@ -9,7 +9,7 @@
   "category": "character-origins",
   "tags": ["フレイヤ", "ダンまち", "北欧神話", "女神", "オーディン"],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["freyja", "odin", "thor", "loki"],
@@ -19,7 +19,7 @@
   "characterIds": ["danmachi-freya"],
   "topicIds": [],
   "sourceIds": ["work-danmachi", "snorri-edda", "poetic-edda"],
-  "relatedArticleIds": ["odin", "loki", "thor"],
+  "relatedArticleIds": ["odin", "loki", "thor", "norse-gods"],
   "body": [
     {
       "type": "heading",

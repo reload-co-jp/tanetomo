@@ -1569,5 +1569,137 @@
     "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
     "urlLabel": "NASA Science（木星。ほかの惑星は各ページ）",
     "notes": "水星・金星・火星・木星・海王星の英語名がローマの神に由来することの確認に使用。"
+  },
+  {
+    "id": "nabunken-kitora",
+    "title": "キトラ古墳壁画体験館 四神の館（公式サイト）",
+    "author": "文化庁・奈良文化財研究所",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.nabunken.go.jp/shijin/about/",
+    "urlLabel": "キトラ古墳とは",
+    "notes": "キトラ古墳の年代、壁画の配置、四神それぞれの方位・季節・色の確認に使用。各図像の解説は同サイトの「Kitora-Atlas」による。"
+  },
+  {
+    "id": "britannica-1911-round-table",
+    "title": "Round Table, The（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Round Table, The, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典 第11版 執筆者",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Round_Table,_The",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "円卓の最初の記録と、作品ごとの席数の違いの確認に使用。20世紀初めの事典であり、その後の研究は含まない。"
+  },
+  {
+    "id": "britannica-1911-siren",
+    "title": "Siren（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Siren, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典 第11版 執筆者",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siren",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "音響装置のサイレンの名が、ギリシャ神話のセイレーンに由来することの確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-siren",
+    "title": "Siren (mythology)（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "中世にセイレーンが人魚の姿で描かれるようになった経緯の確認に使用。原資料での照合は未実施。"
+  },
+  {
+    "id": "ise-jingu-tsukiyomi",
+    "title": "別宮（伊勢神宮 公式サイト）",
+    "author": "神宮司庁",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.isejingu.or.jp/about/outerbetsugu/",
+    "urlLabel": "域外の別宮",
+    "notes": "月読宮と月夜見宮の祭神、鎮座地の確認に使用。"
+  },
+  {
+    "id": "ise-jingu-shogu",
+    "title": "正宮 皇大神宮（伊勢神宮 公式サイト）",
+    "author": "神宮司庁",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.isejingu.or.jp/about/naiku/shogu.html",
+    "urlLabel": "正宮 皇大神宮",
+    "notes": "内宮のご神体である八咫鏡と、その由緒の確認に使用。"
+  },
+  {
+    "id": "atsuta-jingu",
+    "title": "熱田神宮について（公式サイト）",
+    "author": "熱田神宮",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.atsutajingu.or.jp/jingu/about/",
+    "urlLabel": "熱田神宮について",
+    "notes": "草薙神剣の鎮座と神社の始まりについての社伝の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-jingi",
+    "title": "三種の神器（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%A8%AE%E3%81%AE%E7%A5%9E%E5%99%A8",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "読み方、形代の所在、後世の解釈、転義の確認に使用。原資料での照合は未実施。"
+  },
+  {
+    "id": "wikipedia-ja-tamamo-no-mae",
+    "title": "玉藻前（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E8%97%BB%E5%89%8D",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "伝説の成立と変化、諸本の違いの確認に使用。原資料での照合は未実施。"
+  },
+  {
+    "id": "wikipedia-ja-sesshoseki",
+    "title": "殺生石（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AE%BA%E7%94%9F%E7%9F%B3",
+    "urlLabel": "Wikipedia 日本語版",
+    "notes": "殺生石の所在地、伝説、2022年に割れた経緯の確認に使用。"
+  },
+  {
+    "id": "britannica-1911-roman-religion",
+    "title": "Roman Religion（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Roman Religion, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典 第11版 執筆者",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Roman_Religion",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "ローマの神々とギリシャの神々が同一視された経緯の確認に使用。20世紀初めの事典であり、その後の研究は含まない。"
+  },
+  {
+    "id": "theoi-roman-names",
+    "title": "Theoi Project 各神のページ",
+    "author": "Theoi Project",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.theoi.com/",
+    "urlLabel": "Theoi Project",
+    "notes": "クロノス、ハデス、ペルセポネ、エロス、ニケ、テュケ、ヘリオス、セレネ、エオス、ガイア、パン、アスクレピオスのローマ名の確認に使用。"
   }
 ]

@@ -1,0 +1,289 @@
+{
+  "id": "tsukuyomi",
+  "slug": "tsukuyomi",
+  "title": "月読命（ツクヨミ）とは？何の神か、性別や性格、保食神の神話、祀る神社を原典で解説",
+  "shortTitle": "月読命とは？",
+  "eyecatchText": "月読命",
+  "description": "月読命（ツクヨミノミコト）は、天照大御神とスサノオのきょうだいにあたる月の神。誕生と役割、保食神を斬って太陽と別れた神話、性別がはっきりしない理由、能力、伊勢の月読宮までを記紀の原文から解説します。",
+  "lead": "天照大御神、スサノオと並ぶ「三貴子」の一柱でありながら、ほとんど語られない月の神、月読命。『NARUTO』の瞳術や『神々の悪戯』の戸塚月人の名前でも知られています。わずかに残る記述を集めると、資料ごとに違う顔が見えてきます。",
+  "category": "gods-heroes",
+  "tags": ["月読命", "ツクヨミ", "日本神話", "古事記", "日本書紀", "三貴子"],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["tsukuyomi", "amaterasu", "susanoo"],
+  "noSubject": true,
+  "mythologyIds": ["japanese"],
+  "storyIds": ["birth-of-three-noble-children"],
+  "workIds": [
+    "kamigami-no-asobi",
+    "naruto",
+    "yamato-takeru-1994",
+    "cho-kaguya-hime"
+  ],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": ["kojiki", "nihon-shoki", "ise-jingu-tsukiyomi"],
+  "relatedArticleIds": [
+    "amaterasu",
+    "japanese-gods",
+    "naruto-japanese-mythology",
+    "japanese-mythology-overview"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "月読命とは何の神？",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "月読命は、日本神話の月の神です。『古事記』では、黄泉国から帰った伊耶那岐命が禊で右の目を洗ったときに生まれました。左の目から生まれた[天照大御神](/articles/amaterasu/)、鼻から生まれた[須佐之男命](/figures/susanoo/)とあわせて「三貴子」と呼ばれます。",
+      "claimIds": ["tk-birth"]
+    },
+    {
+      "type": "table",
+      "caption": "月読命の基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["読み方", "つくよみのみこと、つきよみのみこと"],
+        ["ほかの表記", "月読尊、月夜見尊、月弓尊（『日本書紀』）"],
+        ["役割", "月の神。夜の世界を治める"],
+        ["きょうだい", "天照大御神、須佐之男命"],
+        ["主な神社", "月読宮、月夜見宮（どちらも伊勢神宮の別宮）"]
+      ],
+      "claimIds": ["tk-birth", "tk-names", "tk-ise"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "資料で変わる、月読命の役割",
+      "anchor": "roles"
+    },
+    {
+      "type": "paragraph",
+      "text": "月読命が何を任されたのかは、資料によって違います。「夜の神」という説明は『古事記』のもので、『日本書紀』には海を任される話まであります。",
+      "claimIds": ["tk-birth", "tk-sea"]
+    },
+    {
+      "type": "table",
+      "caption": "月読命が任された場所",
+      "head": ["資料", "任された場所・役割"],
+      "rows": [
+        ["『古事記』", "夜の食国（夜の世界）"],
+        ["『日本書紀』本文", "日に並んで天を治める。輝きは日に次ぐ"],
+        ["『日本書紀』一書第一", "日の神とともに天地を照らす"],
+        ["『日本書紀』一書第六", "滄海原の潮の八百重（海）"],
+        ["『日本書紀』一書第十一", "日に並んで天のことを治める"]
+      ],
+      "claimIds": ["tk-birth", "tk-main", "tk-mirror", "tk-sea", "tk-ukemochi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "生まれ方も一つではありません。一書第一では、伊弉諾尊が右手に白銅の鏡を持ったときに月弓尊が現れます。",
+      "claimIds": ["tk-mirror"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "保食神を斬った神話——日と月が別れた理由",
+      "anchor": "ukemochi"
+    },
+    {
+      "type": "paragraph",
+      "text": "月読命がはっきり行動する物語は、『日本書紀』の一書第十一にあります。天照大神の命を受けた月夜見尊は、地上の保食神（うけもちのかみ）を訪ねました。保食神は口から飯や魚、獣を出し、たくさんの机に並べてもてなします。",
+      "claimIds": ["tk-ukemochi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "月夜見尊は「けがらわしい。口から吐いたものを私に食べさせるのか」と怒り、剣を抜いて保食神を斬り殺しました。報告を聞いた天照大神は激怒し、「あなたは悪い神だ。もう会うことはない」と告げます。こうして二柱は、一日一夜を隔てて離れて住むようになりました。",
+      "claimIds": ["tk-ukemochi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "太陽と月が同じ空に並ばない理由を語る物語です。このあと、死んだ保食神の体からは牛馬や粟、稲、麦、豆などが生じ、人々の食べ物になりました。",
+      "claimIds": ["tk-crops"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "『古事記』ではスサノオの話",
+      "text": "『古事記』にもよく似た話がありますが、食べ物の神オオゲツヒメを殺すのは須佐之男命です。同じ型の物語が、資料によって別の神に結びつけられています。",
+      "claimIds": ["tk-ogetsu"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "月読命の性別は？",
+      "anchor": "gender"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』と『日本書紀』の誕生の場面には、月読命が男神か女神かを直接述べた言葉がありません。一方、伊勢神宮は月読尊を「天照大御神の弟神」と説明しています。男神とみるのが一般的ですが、記紀の本文だけでは断定できない、というのが正確なところです。",
+      "claimIds": ["tk-gender", "tk-ise"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "月読命の性格と能力",
+      "anchor": "ability"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』には、月読命のせりふも性格の描写もありません。手がかりになるのは保食神の話で、そこでは潔癖で、怒ると剣を抜く激しい神として描かれます。",
+      "claimIds": ["tk-ukemochi", "tk-silent"]
+    },
+    {
+      "type": "paragraph",
+      "text": "能力として語られるのは、日に次ぐほどの光で照らすことです。また伊勢神宮は、「月を読む」という名のとおり、月の満ち欠けを教え、暦をつかさどる神だと説明しています。幻術のような力は、作品の創作です。",
+      "claimIds": ["tk-main", "tk-ise"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "月読命を祀る神社",
+      "anchor": "shrine"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**月読宮**（三重県伊勢市）：伊勢神宮の内宮の別宮。月読尊、月読尊荒御魂、伊弉諾尊、伊弉冉尊の四つの宮が並ぶ",
+        "**月夜見宮**（三重県伊勢市）：伊勢神宮の外宮の別宮。月夜見尊と、その荒御魂を一つの社殿に祀る"
+      ],
+      "claimIds": ["tk-ise"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "月読命が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『神々の悪戯』戸塚月人](/characters/kamigami-tsukito/)：表情をめったに変えない、物静かなツクヨミ",
+        "[『NARUTO』うちはイタチ](/characters/naruto-uchiha-itachi/)：幻術「月読」の使い手。ほかの術は[うちは一族の元ネタ](/articles/naruto-japanese-mythology/)で解説",
+        "[映画『ヤマトタケル』ツクヨミ](/characters/yamato-takeru-1994-tsukuyomi/)：月に宮殿を築き、世界の覇権をねらう邪神",
+        "[『超かぐや姫！』かぐや](/characters/cho-kaguya-hime-kaguya/)：仮想空間の名前が「ツクヨミ」"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "語られない部分が多いからこそ、静かな神にも邪神にもなれる。作品ごとの違いは、そうした余白の大きさを映しているようです。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "月読命は、伊耶那岐命の右の目から生まれた月の神",
+        "任された場所は「夜」「天」「海」と、資料によって異なる",
+        "保食神を斬って天照大神と別れ、日と月は離れて住むようになった",
+        "性別は、記紀の誕生の場面に明記されていない"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "tk-birth",
+      "text": "伊耶那岐命が右の目を洗うと月読命が生まれ、夜の食国を治めるよう命じられた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊・三貴子の分治）"
+    },
+    {
+      "id": "tk-names",
+      "text": "月の神は、一書に月弓尊、月夜見尊、月読尊とも書かれる。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 本文の注"
+    },
+    {
+      "id": "tk-main",
+      "text": "月の神の輝きは日に次ぎ、日と並んで治めるべきものとして天に送られた。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 本文"
+    },
+    {
+      "id": "tk-mirror",
+      "text": "伊弉諾尊が左手に白銅鏡を持つと大日孁尊が、右手に持つと月弓尊が現れ、ともに天地を照らした。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 一書第一"
+    },
+    {
+      "id": "tk-sea",
+      "text": "月読尊は「滄海原の潮の八百重」を治めるよう命じられた。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 一書第六"
+    },
+    {
+      "id": "tk-ukemochi",
+      "text": "日に並んで天のことを治めるよう命じられた月夜見尊は、口から食べ物を出した保食神を斬り殺し、怒った天照大神と一日一夜を隔てて離れて住むようになった。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 一書第十一"
+    },
+    {
+      "id": "tk-crops",
+      "text": "死んだ保食神の体から牛馬、粟、蚕、稗、稲、麦、大豆、小豆が生じ、天照大神は人々の食べ物とした。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』神代上 第五段 一書第十一"
+    },
+    {
+      "id": "tk-ogetsu",
+      "text": "鼻や口、尻から食べ物を出した大気都比売神を須佐之男命が殺し、その体から蚕、稲、粟、小豆、麦、大豆が生じた。",
+      "classification": "variant",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（須佐之男命の追放）"
+    },
+    {
+      "id": "tk-gender",
+      "text": "確認した『古事記』『日本書紀』の誕生の段に、月読命の性別を直接述べた記述はない。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki", "nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻 / 『日本書紀』神代上 第五段"
+    },
+    {
+      "id": "tk-silent",
+      "text": "『古事記』上巻で月読命が登場するのは、誕生と、夜の食国を任される場面に限られる。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻"
+    },
+    {
+      "id": "tk-ise",
+      "text": "月読宮は皇大神宮（内宮）、月夜見宮は豊受大神宮（外宮）の別宮。月読尊は天照大御神の弟神で、月の満ち欠けを教え、暦を司る神とされる。",
+      "classification": "fact",
+      "sourceIds": ["ise-jingu-tsukiyomi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「月読宮」「月夜見宮」"
+    }
+  ],
+  "thumbnail": "figure-tsukuyomi"
+}

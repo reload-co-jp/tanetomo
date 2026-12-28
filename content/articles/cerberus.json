@@ -8,7 +8,7 @@
   "category": "monsters",
   "tags": ["ケルベロス", "冥界", "ハデス", "ヘラクレス", "エキドナ"],
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["cerberus", "hades", "heracles", "echidna", "typhon"],
@@ -23,7 +23,7 @@
     "homer-iliad",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["hades", "solomon-72-demons"],
+  "relatedArticleIds": ["hades", "solomon-72-demons", "greek-monsters"],
   "body": [
     {
       "type": "heading",

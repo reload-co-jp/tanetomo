@@ -1,0 +1,430 @@
+{
+  "id": "knights-of-the-round-table",
+  "slug": "knights-of-the-round-table",
+  "title": "円卓の騎士の一覧｜主な騎士の特徴・武器・最期と、何人いたのかを原典で解説",
+  "shortTitle": "円卓の騎士の一覧",
+  "eyecatchText": "円卓の騎士",
+  "description": "アーサー王に仕えた円卓の騎士を一覧で紹介。ランスロット、ガウェイン、ガラハッド、パーシヴァル、トリスタンなどの特徴と武器、最期をまとめ、「12人」「150人」と人数に諸説ある理由も『アーサー王の死』から解説します。",
+  "lead": "ランスロット、ガウェイン、ガラハッド。Fateシリーズなどで人気の円卓の騎士は、いったい何人いたのでしょうか。「12人」と思われがちですが、15世紀の『アーサー王の死』では、なんと150人。主な騎士の横顔を一覧にし、円卓のしくみと崩壊までを原典の巻・章つきでたどります。",
+  "category": "gods-heroes",
+  "tags": [
+    "円卓の騎士",
+    "アーサー王伝説",
+    "ランスロット",
+    "ガウェイン",
+    "ガラハッド",
+    "モードレッド"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": [
+    "arthur",
+    "lancelot",
+    "gawain",
+    "mordred",
+    "guinevere",
+    "merlin"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["arthurian"],
+  "storyIds": ["round-table", "death-of-arthur"],
+  "workIds": [
+    "fate-stay-night",
+    "fate-zero",
+    "fate-apocrypha",
+    "nanatsu-no-taizai"
+  ],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": ["britannica-1911-round-table", "malory-morte-darthur"],
+  "relatedArticleIds": [
+    "arthurian-legend-overview",
+    "holy-grail-legend",
+    "king-arthur",
+    "fate-servants-origins"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "円卓の騎士とは",
+      "anchor": "what"
+    },
+    {
+      "type": "paragraph",
+      "text": "円卓の騎士は、アーサー王の円卓に席を与えられた騎士たちです。百科事典の説明によれば、円卓が最初に記録されるのは12世紀の詩人ワースの作品で、席次をめぐる争いを避けるための食卓とされました。のちの物語では、最も優れた騎士だけが座れる栄誉の席になります。",
+      "claimIds": ["krt-origin"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "主な円卓の騎士の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "トマス・マロリーの『アーサー王の死』（1485年刊）から、代表的な騎士を選びました。",
+      "claimIds": ["krt-table"]
+    },
+    {
+      "type": "table",
+      "caption": "主な円卓の騎士",
+      "head": ["騎士", "特徴", "結末"],
+      "rows": [
+        [
+          "[ランスロット](/figures/lancelot/)",
+          "最も優れた騎士。王妃グィネヴィアと愛し合う",
+          "修道の生活に入り、王と王妃の墓を離れず衰弱して死ぬ"
+        ],
+        [
+          "[ガウェイン](/figures/gawain/)",
+          "王の甥。朝から正午にかけて力が三倍になる",
+          "ドーヴァーの上陸戦のあとに命を落とす"
+        ],
+        [
+          "ガラハッド",
+          "ランスロットの子。「危険な座」に座り、聖杯の探索を成し遂げる",
+          "祈りのうちに天に召される"
+        ],
+        [
+          "パーシヴァル",
+          "ペリノア王の子。ガラハッドとともに聖杯に至る",
+          "隠者となり、一年二か月後に死ぬ"
+        ],
+        [
+          "ボールス",
+          "ランスロットの親族。聖杯に至った三人のうち、ただ一人帰還する",
+          "聖地で戦う"
+        ],
+        [
+          "トリスタン",
+          "コーンウォールの騎士。イゾルデを愛する",
+          "マルク王に背後から討たれる"
+        ],
+        ["ケイ", "王の乳兄弟で、国の執事役。口が悪い", "—"],
+        [
+          "ベディヴィア",
+          "最後の戦いを生き延び、エクスカリバーを水に投げ返す",
+          "隠者として暮らす"
+        ],
+        [
+          "ガレス",
+          "ガウェインの弟。「ボーマン（美しい手）」とあだ名され、厨房で一年を過ごす",
+          "丸腰のところを、ランスロットに気づかれず討たれる"
+        ],
+        [
+          "パロミデス",
+          "異教徒の騎士。トリスタンの好敵手",
+          "のちに洗礼を受ける"
+        ],
+        [
+          "[モードレッド](/figures/mordred/)",
+          "王と異父姉の子",
+          "父アーサーと相討ちになる"
+        ]
+      ],
+      "claimIds": [
+        "krt-table",
+        "krt-lancelot",
+        "krt-gawain",
+        "krt-grail",
+        "krt-tristan",
+        "krt-bedivere",
+        "krt-gareth",
+        "krt-palomides",
+        "krt-mordred"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "円卓の騎士は何人いたのか",
+      "anchor": "number"
+    },
+    {
+      "type": "paragraph",
+      "text": "マロリーの円卓は、150の席をもちます。円卓はもともとユーサー王がレオデグランス王に与えたもので、アーサーとグィネヴィアの結婚の贈り物として、百人の騎士とともに届けられました。マーリンが残りの騎士を探しますが、見つかったのは28人だけだったといいます。",
+      "claimIds": ["krt-150"]
+    },
+    {
+      "type": "paragraph",
+      "text": "席が埋まることは、それ自体が特別なことでした。聖杯探索には、円卓の騎士150人が旅立っています。のちに騎士アーリーの傷を癒やす場面では、居合わせた110人の多くが名を挙げられ、残る40人は不在だったと説明されます。",
+      "claimIds": ["krt-quest", "krt-110"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、作品によっては12席や50席の円卓も登場します。ワースは人数を書かず、それを英語に翻案したラヤモンは1600人以上が座れる円卓を描きました。「円卓の騎士は12人」は数ある設定の一つで、決まった人数はないのです。",
+      "claimIds": ["krt-variant"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "騎士たちの武器",
+      "anchor": "weapons"
+    },
+    {
+      "type": "table",
+      "caption": "『アーサー王の死』に登場する主な剣と盾",
+      "head": ["騎士", "武器"],
+      "rows": [
+        [
+          "[アーサー王](/articles/king-arthur/)",
+          "エクスカリバー。湖の乙女から授かる"
+        ],
+        ["ガウェイン", "剣ガラティン"],
+        ["ガラハッド", "水に浮かぶ石から抜いた剣と、赤い十字のある白い盾"]
+      ],
+      "claimIds": ["krt-galatine", "krt-galahad-arms", "krt-excalibur"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲームなどでは、ランスロットの剣を「アロンダイト」、モードレッドの剣を「クラレント」と呼びます。どちらの名も、確認したマロリーの英語本文には出てきません。武器の名前は、マロリーとは別の資料や後世の作品も合わせて広まったものです。剣や槍は[神話の武器一覧](/articles/legendary-weapons/)でも紹介しています。",
+      "claimIds": ["krt-arondight"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「危険な座」と、席に浮かぶ名前",
+      "anchor": "siege"
+    },
+    {
+      "type": "paragraph",
+      "text": "円卓の席には、座るべき騎士の名が金文字で現れます。前の主を失った席に、新しい名が現れることもありました。トリスタンが得たのは、かつて自分が倒した騎士マーハウスの席です。",
+      "claimIds": ["krt-150", "krt-seat"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただ一つ、ふさわしくない者が座れば滅びるとされたのが「危険な座」です。長く空いていたこの席に座ったのが、若きガラハッドでした。その後の旅は[聖杯伝説とは？](/articles/holy-grail-legend/)で詳しく紹介しています。",
+      "claimIds": ["krt-siege"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "円卓はなぜ崩壊したのか",
+      "anchor": "fall"
+    },
+    {
+      "type": "paragraph",
+      "text": "きっかけは、ランスロットと王妃の関係が暴かれたことでした。火刑に処されようとする王妃を救う混戦で、ランスロットは丸腰のガレスとガヘリスを、それと気づかずに殺してしまいます。ガレスは、ランスロットを誰よりも慕っていた騎士でした。",
+      "claimIds": ["krt-gareth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "弟を失ったガウェインは和解を拒み、王とともにランスロットを攻めます。その留守にモードレッドが王位を奪い、最後の戦いで王と相討ちになりました。敵の侵略ではなく、騎士どうしの愛と忠義の衝突が円卓を壊したのです。",
+      "claimIds": ["krt-fall", "krt-mordred"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "円卓の騎士が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ランスロット：[『Fate/Zero』バーサーカー](/characters/fate-zero-berserker/)",
+        "モードレッド：[『Fate/Apocrypha』赤のセイバー](/characters/fate-apocrypha-red-saber/)",
+        "ガウェイン：[『七つの大罪』エスカノール](/characters/nanatsu-no-taizai-escanor/)（正午に力が頂点に達する点が共通）",
+        "アーサー王：[『Fate/stay night』セイバー](/characters/fate-stay-night-saber/)、[『七つの大罪』アーサー](/characters/nanatsu-no-taizai-arthur/)"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "伝説の全体像は[アーサー王伝説とは？](/articles/arthurian-legend-overview/)、作品別の一覧は[アーサー王伝説が元ネタの作品](/sources/arthurian/)から確認できます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "円卓の騎士の人数は作品によって違い、マロリーでは150人",
+        "聖杯に至ったのはガラハッド、パーシヴァル、ボールスの三人",
+        "席には騎士の名が現れ、「危険な座」はガラハッドのものだった",
+        "円卓は、ランスロットと王妃の関係をきっかけに内側から崩れた"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "krt-origin",
+      "text": "円卓の最初の記録はワースにあり、席次の争いを避けるための食卓とされる。のちの物語では、最も優れた騎士だけが座れる席となった。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-round-table"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Round Table, The」の項"
+    },
+    {
+      "id": "krt-table",
+      "text": "主な円卓の騎士の特徴と結末。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第1巻第5〜7章（ケイ）、第17巻第22〜23章、第19巻第11章、第20〜21巻",
+      "note": "Project Gutenberg 版で確認。個々の内容は、ほかの主張に該当箇所を示した。"
+    },
+    {
+      "id": "krt-lancelot",
+      "text": "ランスロットは王と王妃の墓に伏して祈り続け、食事をとらずに衰弱して死んだ。その後ボールスら四人の騎士は聖地へ赴いて戦った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第21巻第12〜13章"
+    },
+    {
+      "id": "krt-gawain",
+      "text": "ガウェインは朝から正午までの三時間、力が三倍に増した。ドーヴァーでの上陸戦のあと、瀕死の姿で見つかった。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第20巻第21章、第21巻第2章"
+    },
+    {
+      "id": "krt-grail",
+      "text": "ガラハッドは祈りのうちに天に召され、パーシヴァルは隠者となって一年二か月後に世を去り、ボールスは帰国した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第17巻第22〜23章"
+    },
+    {
+      "id": "krt-tristan",
+      "text": "トリスタンはイゾルデの前で竪琴を弾いているところをマルク王に討たれた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第19巻第11章"
+    },
+    {
+      "id": "krt-bedivere",
+      "text": "ベディヴィアは王の命でエクスカリバーを水に投げ、水中から現れた手がそれを受けとめた。その後は隠者のもとで暮らした。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第21巻第5章・第7章"
+    },
+    {
+      "id": "krt-gareth",
+      "text": "ケイは名乗らない若者にボーマンとあだ名をつけ、厨房に入れた。この若者がガレスである。のちにランスロットは、武装していなかったガレスとガヘリスを混戦のなかで殺した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第7巻第1章、第20巻第8〜9章"
+    },
+    {
+      "id": "krt-palomides",
+      "text": "パロミデスはトリスタンとの決闘のあと、カーライルで洗礼を受けた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第12巻第14章"
+    },
+    {
+      "id": "krt-mordred",
+      "text": "アーサーはモードレッドを槍で貫き、モードレッドは死に際に父に致命傷を与えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第21巻第4章"
+    },
+    {
+      "id": "krt-150",
+      "text": "円卓は150人で満席となる。レオデグランス王は円卓と百人の騎士を贈り、マーリンはさらに28人を見つけた。席には騎士の名が金文字で現れた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第3巻第1〜2章"
+    },
+    {
+      "id": "krt-quest",
+      "text": "聖杯の探索に出た者を数えると150人で、全員が円卓の騎士だった。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第13巻第8章"
+    },
+    {
+      "id": "krt-110",
+      "text": "アーリーの傷を診た場には円卓の騎士110人がおり、40人は不在だった。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第19巻第10〜11章"
+    },
+    {
+      "id": "krt-variant",
+      "text": "円卓の席は12、50、150などと作品によって異なる。ワースは人数を記さず、ラヤモンの円卓は1600人以上が座れる。",
+      "classification": "variant",
+      "sourceIds": ["britannica-1911-round-table"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Round Table, The」の項"
+    },
+    {
+      "id": "krt-galatine",
+      "text": "ガウェインは「ガラティン」という良い剣を抜いて戦った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第5巻第6章・第10章"
+    },
+    {
+      "id": "krt-galahad-arms",
+      "text": "ガラハッドは水に浮かぶ石に刺さった剣を抜き、のちに赤い十字のある白い盾を手に入れた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第13巻第2〜5章、第9〜11章"
+    },
+    {
+      "id": "krt-excalibur",
+      "text": "アーサーは湖の乙女の計らいで、湖に浮かぶ手から剣エクスカリバーを得た。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第1巻第25章"
+    },
+    {
+      "id": "krt-arondight",
+      "text": "「アロンダイト」「クラレント」にあたる名は、Project Gutenberg 版の『アーサー王の死』全2巻には見当たらない。",
+      "classification": "editorial",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "note": "Arondight／Aroundight、Clarent の綴りで本文を検索した結果による。別の綴りは確認していない。"
+    },
+    {
+      "id": "krt-seat",
+      "text": "円卓のマーハウスの席に「これは高貴なる騎士トリスタンの座である」という文字が現れ、アーサーはトリスタンを円卓の騎士とした。マーハウスはトリスタンに倒されていた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第10巻第6章"
+    },
+    {
+      "id": "krt-siege",
+      "text": "危険な座には一人のほか誰も座れず、あえて座る者は滅びるとされた。のちにガラハッドがこの席に着いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第3巻第4章、第13巻第4章"
+    },
+    {
+      "id": "krt-fall",
+      "text": "弟たちの死を知ったガウェインはランスロットとの戦いを望み、王の留守にモードレッドが王位を奪った。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アーサー王の死』第20巻第10章、第21巻第1章"
+    }
+  ],
+  "thumbnail": "figure-lancelot"
+}
