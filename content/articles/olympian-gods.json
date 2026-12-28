@@ -36,7 +36,8 @@
     "zeus",
     "greek-mythology-sources",
     "athena",
-    "poseidon"
+    "poseidon",
+    "norse-gods"
   ],
   "body": [
     {
@@ -446,7 +447,7 @@
     }
   ],
   "publishedAt": "2026-12-25",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "sourceIds": [

@@ -1,21 +1,316 @@
 {
   "id": "sirens",
   "slug": "sirens",
-  "title": "セイレーンとは？人を惑わす歌声の伝承",
-  "description": "歌声で船乗りを惑わすセイレーン。『オデュッセイア』での描写と姿の変遷を解説します。",
+  "title": "セイレーンとは？歌声で船乗りを惑わす怪物の正体、鳥の姿から人魚への変化を原典で解説",
+  "shortTitle": "セイレーンとは？",
+  "eyecatchText": "セイレーン",
+  "description": "ギリシャ神話の怪物セイレーンとは何者か。オデュッセウスとオルフェウスが歌声を切り抜けた物語、鳥の体をもつ理由、人魚との違い、名前と最期、サイレンの語源までを『オデュッセイア』などの原典から解説します。",
+  "lead": "美しい歌声で船乗りを誘い、死に至らせるセイレーン。人魚の姿で描かれることも多い怪物ですが、古代ギリシャのセイレーンは鳥の体をもつ乙女でした。そして歌で誘ったのは、恋の甘い言葉ではなく「知識」だったのです。原典をもとに、その正体をたどります。",
   "category": "monsters",
-  "tags": ["セイレーン"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": ["セイレーン", "ギリシャ神話", "オデュッセイア", "人魚", "怪物"],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["persephone"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
-  "storyIds": [],
+  "storyIds": ["abduction-of-persephone"],
   "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "characterIds": [],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "homer-odyssey",
+    "apollonius-argonautica",
+    "apollodorus-library",
+    "ovid-metamorphoses",
+    "wikipedia-en-siren",
+    "hyginus-fabulae",
+    "britannica-1911-siren"
+  ],
+  "relatedArticleIds": ["trojan-war", "persephone", "medusa", "olympian-gods"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "セイレーンとは",
+      "anchor": "what"
+    },
+    {
+      "type": "paragraph",
+      "text": "セイレーン（シレーン、サイレンとも）は、ギリシャ神話に登場する、海辺の島に住む女性の怪物です。通りかかる船乗りを歌声で惑わし、聞いた者は二度と家に帰れません。ホメロス『オデュッセイア』では、草原に座るセイレーンのまわりに、朽ちた人間の骨が山のように積もっていると語られます。",
+      "claimIds": ["siren-homer"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "歌声を切り抜けた二人の英雄",
+      "anchor": "heroes"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "オデュッセウス：帆柱に縛られて聴く",
+      "anchor": "odysseus"
+    },
+    {
+      "type": "paragraph",
+      "text": "[トロイア戦争](/articles/trojan-war/)からの帰り道、オデュッセウスは魔女キルケから助言を受けます。仲間の耳を蜜蝋でふさぎ、自分だけは帆柱に縛られて歌を聴く、という方法です。歌が聞こえるとオデュッセウスは縄をほどくよう合図しましたが、仲間はさらにきつく縛り、船は無事に通り過ぎました。",
+      "claimIds": ["siren-odysseus"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "オルフェウス：竪琴でかき消す",
+      "anchor": "orpheus"
+    },
+    {
+      "type": "paragraph",
+      "text": "それより前の世代の英雄たち、アルゴ号の一行もセイレーンに出会っています。紀元前3世紀の『アルゴナウティカ』では、オルフェウスが竪琴をかき鳴らし、歌声を圧倒しました。それでもブテスだけは海へ飛び込み、女神アフロディテに救われます。",
+      "claimIds": ["siren-orpheus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "セイレーンは何を歌ったのか",
+      "anchor": "song"
+    },
+    {
+      "type": "paragraph",
+      "text": "『オデュッセイア』のセイレーンは、オデュッセウスを名指しで呼び、こう誘います。ここを通った者は歌を楽しみ、より賢くなって帰っていく。私たちはトロイアで起きた苦しみのすべてを知り、地上で起こるすべてのことを知っている、と。",
+      "claimIds": ["siren-song"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "誘惑の中身は「知識」",
+      "text": "ホメロスの歌の内容に、恋や美貌の話は出てきません。セイレーンは、戦いを終えた英雄に、その戦いの物語と世界の知識を差し出しています。色香で男を惑わすという印象は、少なくともこの場面の歌詞からは読みとれません。",
+      "claimIds": ["siren-view"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "姿の変化：鳥の乙女から人魚へ",
+      "anchor": "form"
+    },
+    {
+      "type": "paragraph",
+      "text": "ホメロスは、セイレーンの姿を説明していません。のちの古代の資料では、鳥と乙女が合わさった姿で語られます。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "資料ごとのセイレーンの姿",
+      "head": ["資料", "姿"],
+      "rows": [
+        ["ホメロス『オデュッセイア』", "説明なし。二人"],
+        ["アポロニオス『アルゴナウティカ』", "一部は鳥、一部は乙女"],
+        ["オウィディウス『変身物語』", "鳥の羽と足、乙女の顔と声"],
+        ["アポロドロス『ビブリオテーケー』", "腿から下が鳥。三人"],
+        ["中世の『怪物の書』や動物寓意譚", "魚の尾をもつ乙女（鳥の姿も残る）"]
+      ],
+      "claimIds": ["siren-homer", "siren-forms", "siren-mermaid"]
+    },
+    {
+      "type": "paragraph",
+      "text": "魚の尾をもつ姿は、中世のヨーロッパで広まりました。8世紀初めごろの『怪物の書』が、文章で人魚の姿を伝える早い例とされます。",
+      "claimIds": ["siren-mermaid"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "セイレーンと人魚の違い",
+      "anchor": "mermaid"
+    },
+    {
+      "type": "paragraph",
+      "text": "古代の物語に限れば、違いははっきりしています。セイレーンは鳥の要素をもち、島から歌で船を引き寄せる存在です。ただし中世以後は二つの姿が混ざり、「セイレーン＝人魚」の絵も数多く生まれました。どちらかが間違いというより、時代による違いです。",
+      "claimIds": ["siren-forms", "siren-mermaid"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ鳥の姿になったのか",
+      "anchor": "bird"
+    },
+    {
+      "type": "paragraph",
+      "text": "理由は、冥界の女王[ペルセポネ](/articles/persephone/)と結びつけて語られます。",
+      "claimIds": []
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**オウィディウス**：花を摘む仲間だったペルセポネを探すため、海を渡る翼を望み、神々がかなえた",
+        "**ヒュギヌス**：ペルセポネを助けなかったため、母の女神デメテル（ケレス）によって鳥の姿に変えられた"
+      ],
+      "claimIds": ["siren-ovid", "siren-hyginus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ出来事でも、一方では願いの成就、もう一方では罰になっています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "名前・親・最期",
+      "anchor": "names"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスは、ペイシノエ、アグラオペ、テルクシエペイアという三人の名を伝えます。河の神アケロオスと、ムーサ（芸術の女神）の一人メルポメネの娘で、一人が竪琴を弾き、一人が歌い、一人が笛を吹きました。母をテルプシコラとする資料もあります。",
+      "claimIds": ["siren-names", "siren-terpsichore"]
+    },
+    {
+      "type": "paragraph",
+      "text": "セイレーンには、船が無事に通り過ぎたとき死ぬという予言がありました。オデュッセウスに通り過ぎられた彼女たちは、海に身を投げたといいます。",
+      "claimIds": ["siren-death"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「サイレン」の語源",
+      "anchor": "etymology"
+    },
+    {
+      "type": "paragraph",
+      "text": "警報などに使う「サイレン（siren）」は、音を出す装置の名で、ギリシャ神話のセイレーンに由来します。人を引き寄せる歌の名が、いまは人に危険を知らせる音の名になっています。",
+      "claimIds": ["siren-word"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "セイレーンは、歌声で船乗りを死に誘うギリシャ神話の怪物",
+        "オデュッセウスは帆柱に縛られ、オルフェウスは竪琴で切り抜けた",
+        "古代の姿は鳥と乙女の合成で、人魚の姿は中世に広まった",
+        "ホメロスの歌が誘うのは、恋ではなく知識"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの怪物は[メデューサとは？](/articles/medusa/)、[キマイラとは？](/articles/chimera/)で解説しています。",
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "siren-homer",
+      "text": "セイレーンは近づく者をすべて惑わし、声を聞いた者は家に帰れない。草原に座り、そのまわりには朽ちた人間の骨が積もる。二人として語られる。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.39–54"
+    },
+    {
+      "id": "siren-odysseus",
+      "text": "オデュッセウスは仲間の耳を蜜蝋でふさぎ、自分は帆柱に縛られた。歌を聴いて縄をほどくよう合図したが、ペリメデスとエウリュロコスがさらに縛り、船は通り過ぎた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.39–54、12.165–200"
+    },
+    {
+      "id": "siren-song",
+      "text": "セイレーンはオデュッセウスを呼び、歌を聴いた者は喜び、より賢くなって帰ると告げ、トロイアでの苦難と、地上で起こるすべてを知っていると歌った。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.184–191"
+    },
+    {
+      "id": "siren-orpheus",
+      "text": "オルフェウスは竪琴を鳴らしてセイレーンの声を圧倒した。ブテスだけが海に飛び込み、キュプリス（アフロディテ）に救われた。",
+      "classification": "fact",
+      "sourceIds": ["apollonius-argonautica", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルゴナウティカ』4.891–921 / 『ビブリオテーケー』1.9.25"
+    },
+    {
+      "id": "siren-forms",
+      "text": "アポロニオスは一部が鳥で一部が乙女、アポロドロスは腿から下が鳥、オウィディウスは羽と鳥の足をもち乙女の顔と声を保つ姿とする。",
+      "classification": "fact",
+      "sourceIds": [
+        "apollonius-argonautica",
+        "apollodorus-library",
+        "ovid-metamorphoses"
+      ],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルゴナウティカ』4.898–899 / 『ビブリオテーケー』摘要 7.18–19 / 『変身物語』5.551–563"
+    },
+    {
+      "id": "siren-mermaid",
+      "text": "8世紀初めごろの『怪物の書（Liber Monstrorum）』は、セイレーンを魚の尾をもつ海の乙女とする。中世の動物寓意譚では、鳥の姿と人魚の姿の両方が描かれた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-siren"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Early siren-mermaids」「As woman-fish or mermaid」の節",
+      "note": "Wikipedia 英語版の記述で確認。『怪物の書』と写本の原資料は確認できていない。"
+    },
+    {
+      "id": "siren-ovid",
+      "text": "セイレーンはプロセルピナ（ペルセポネ）が花を摘んだときの仲間で、海の上を探すために翼を望み、神々が願いをかなえた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』5.551–563"
+    },
+    {
+      "id": "siren-hyginus",
+      "text": "セイレーンはプロセルピナを助けなかったため、ケレスの意志で空を飛ぶ生き物に変えられた。",
+      "classification": "variant",
+      "sourceIds": ["hyginus-fabulae"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神話集』141"
+    },
+    {
+      "id": "siren-names",
+      "text": "セイレーンはペイシノエ、アグラオペ、テルクシエペイアで、アケロオスとムーサのメルポメネの娘。一人が竪琴、一人が歌、一人が笛を担当した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 7.18"
+    },
+    {
+      "id": "siren-terpsichore",
+      "text": "アポロニオスは、母をムーサのテルプシコラとする。",
+      "classification": "variant",
+      "sourceIds": ["apollonius-argonautica"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルゴナウティカ』4.895–896"
+    },
+    {
+      "id": "siren-death",
+      "text": "船が通り過ぎればセイレーンは死ぬと予言されており、そのとおりになった。ヒュギヌスは、海に身を投げたと伝える。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library", "hyginus-fabulae"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 7.19 / 『神話集』141"
+    },
+    {
+      "id": "siren-view",
+      "text": "『オデュッセイア』の歌の内容は知識への誘いであり、恋や美貌には触れていない。",
+      "classification": "editorial",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』12.184–191"
+    },
+    {
+      "id": "siren-word",
+      "text": "音響装置のサイレン（siren）の名は、ギリシャのセイレーンに由来する。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-siren"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Siren」の項"
+    }
+  ]
 }

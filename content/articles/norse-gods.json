@@ -1,0 +1,402 @@
+{
+  "id": "norse-gods",
+  "slug": "norse-gods",
+  "title": "北欧神話の神々一覧｜オーディン・トール・ロキなど主な神様の役割と特徴を原典で解説",
+  "shortTitle": "北欧神話の神々一覧",
+  "eyecatchText": "北欧の神々",
+  "description": "北欧神話の神様を一覧表で紹介。オーディン、トール、フレイヤ、テュール、ヘイムダルなど、何の神か、持ち物や特徴、アース神族とヴァン神族の違い、ラグナロクでの最期、最強の神までを『エッダ』から解説します。",
+  "lead": "オーディン、トール、ロキ、フレイヤ。ゲームやアニメでおなじみの名前ですが、北欧神話にはほかにも多くの神々がいます。13世紀のアイスランドで書かれた『散文エッダ』をもとに、それぞれが何の神なのかを一覧にまとめ、二つの神族の関係や終末での運命までたどります。",
+  "category": "gods-heroes",
+  "tags": [
+    "北欧神話",
+    "オーディン",
+    "トール",
+    "ロキ",
+    "フレイヤ",
+    "アース神族",
+    "ヴァン神族"
+  ],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": [
+    "odin",
+    "thor",
+    "loki",
+    "freyja",
+    "baldr",
+    "frigg",
+    "mimir",
+    "hel"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["norse"],
+  "storyIds": ["ragnarok"],
+  "workIds": [
+    "record-of-ragnarok",
+    "danmachi",
+    "god-of-war-2018",
+    "mighty-thor"
+  ],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": ["snorri-edda"],
+  "relatedArticleIds": ["odin", "thor", "loki", "freyja"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "北欧神話の主な神々の一覧表",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "主な資料である『散文エッダ』の「ギュルヴィたぶらかし」は、神々を一柱ずつ紹介しています。その説明を表にまとめました。カッコ内の数字は、紹介されている章です。",
+      "claimIds": ["ngod-table"]
+    },
+    {
+      "type": "table",
+      "caption": "北欧神話の主な男神",
+      "head": ["神", "何の神か・性格", "持ち物・特徴"],
+      "rows": [
+        [
+          "[オーディン](/articles/odin/)（20章）",
+          "神々の長。戦死者の父",
+          "槍グングニル、二羽のカラス、八本脚の馬スレイプニル"
+        ],
+        [
+          "[トール](/articles/thor/)（21章）",
+          "神々と人間のなかで最も強い神",
+          "槌ミョルニル、力の帯、鉄の手袋、二頭の山羊が引く車"
+        ],
+        [
+          "[バルドル](/figures/baldr/)（22章）",
+          "最も美しく賢明な、光り輝く神",
+          "館ブレイザブリク"
+        ],
+        [
+          "ニョルズ（23章）",
+          "風と海、航海の神",
+          "館ノーアトゥーン。ヴァン神族の出身"
+        ],
+        [
+          "フレイ（24章）",
+          "雨と日光、豊穣と平和の神",
+          "ひとりでに戦う剣（従者に与えて失う）"
+        ],
+        [
+          "テュール（25章）",
+          "勇気と戦の勝利の神",
+          "フェンリル狼に手を噛み切られた隻腕"
+        ],
+        ["ブラギ（26章）", "詩と弁舌の神", "妻はイズン"],
+        [
+          "ヘイムダル（27章）",
+          "神々の見張り番",
+          "角笛ギャラルホルン、黄金の歯"
+        ],
+        ["ヘズ（28章）", "盲目の神", "力が強い"],
+        ["ヴィーザル（29章）", "沈黙の神", "分厚い靴。トールに次ぐ強さ"],
+        [
+          "ヴァーリ（30章）",
+          "戦いに勇敢な、射撃の名手",
+          "オーディンとリンドの子"
+        ],
+        [
+          "ウル（31章）",
+          "弓とスキーの名手",
+          "トールの継子。一騎打ちで祈られる"
+        ],
+        [
+          "フォルセティ（32章）",
+          "争いを和解させる裁きの神",
+          "黄金の柱と銀の屋根の館グリトニル"
+        ],
+        [
+          "[ロキ](/articles/loki/)（33章）",
+          "神々を窮地に陥れ、策略で救いもする者",
+          "巨人ファールバウティの子"
+        ]
+      ],
+      "claimIds": ["ngod-table", "ngod-tyr"]
+    },
+    {
+      "type": "table",
+      "caption": "北欧神話の主な女神",
+      "head": ["女神", "何の神か・性格", "持ち物・特徴"],
+      "rows": [
+        [
+          "[フリッグ](/figures/frigg/)（20・35章）",
+          "オーディンの妻。最高位の女神",
+          "人の運命を知るが、口にしない"
+        ],
+        [
+          "[フレイヤ](/articles/freyja/)（24・35章）",
+          "最も名高い女神。恋の願いを聞く",
+          "猫が引く車、首飾りブリーシンガメン"
+        ],
+        [
+          "イズン（26章）",
+          "若さを保つりんごの番人",
+          "神々が老いると食べるりんご"
+        ],
+        [
+          "スカジ（23章）",
+          "山に住む狩りの女神",
+          "スキーと弓矢。巨人シャツィの娘"
+        ],
+        ["エイル（35章）", "最もすぐれた医者", "—"],
+        ["ゲフィオン（35章）", "処女の女神", "未婚で死んだ女性が仕える"],
+        [
+          "ヴァール（35章）",
+          "男女の誓いを聞く女神",
+          "誓いを破った者に報いを与える"
+        ]
+      ],
+      "claimIds": ["ngod-goddess"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アース神族とヴァン神族の違い",
+      "anchor": "aesir-vanir"
+    },
+    {
+      "type": "paragraph",
+      "text": "北欧の神々には、オーディンやトールの属する**アース神族**と、ニョルズの出身である**ヴァン神族**という二つの集団があります。『散文エッダ』によれば、両者は和解の際に人質を交換しました。ヴァン神族からはニョルズが、アース神族からはヘーニルが送られています。",
+      "claimIds": ["ngod-hostage"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ニョルズの子が、豊穣の神フレイと女神フレイヤの兄妹です。フレイは「アース神族のなかで最も名高い」と紹介される一方、フレイヤは「ヴァンの女神」とも呼ばれます。出身は違っても、二つの神族は同じ神々の世界でともに暮らしているのです。",
+      "claimIds": ["ngod-hostage", "ngod-frey"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "北欧神話にも「十二神」がいる？",
+      "anchor": "twelve"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話の[オリュンポス十二神](/articles/olympian-gods/)のように、北欧神話にも十二という数が出てきます。『散文エッダ』の「詩語法」の冒頭では、宴の高座に、裁き手に任じられた十二のアース神が着きます。",
+      "claimIds": ["ngod-twelve"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "トール",
+        "ニョルズ",
+        "フレイ",
+        "テュール",
+        "ヘイムダル",
+        "ブラギ",
+        "ヴィーザル",
+        "ヴァーリ",
+        "ウル",
+        "ヘーニル",
+        "フォルセティ",
+        "ロキ"
+      ],
+      "claimIds": ["ngod-twelve"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オーディンは、この十二の名のなかには入っていません。一方、ロキは裁き手として名を連ねています。",
+      "claimIds": ["ngod-twelve"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "北欧神話で一番強い神は？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典が「最も強い」と明言するのはトールです。「すべての神々と人間のなかで最も強い」と語られ、力の帯を締めるとその力はさらに増します。次いで名が挙がるのは、「トールとほとんど同じくらい強い」とされるヴィーザルです。",
+      "claimIds": ["ngod-strong"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、最も位が高いのはオーディンです。ほかの神々は力をもちながらも、子が父に従うように彼に仕えます。腕力の頂点と権威の頂点が別の神に分かれています。",
+      "claimIds": ["ngod-odin"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ラグナロクで神々はどうなるのか",
+      "anchor": "ragnarok"
+    },
+    {
+      "type": "paragraph",
+      "text": "北欧の神々は、不死ではありません。世界の終末[ラグナロク](/articles/ragnarok/)で、主な神々は宿敵と戦って命を落とすと予言されています。",
+      "claimIds": ["ngod-ragnarok"]
+    },
+    {
+      "type": "table",
+      "caption": "ラグナロクでの神々の対戦と結末",
+      "head": ["神", "相手", "結末"],
+      "rows": [
+        ["オーディン", "フェンリル狼", "狼に呑まれる"],
+        ["トール", "ミズガルズの大蛇", "大蛇を倒すが、毒を浴びて九歩で倒れる"],
+        ["フレイ", "炎の巨人スルト", "剣がないために倒れる"],
+        ["テュール", "番犬ガルム", "相討ち"],
+        ["ヘイムダル", "ロキ", "相討ち"],
+        ["ヴィーザル", "フェンリル狼", "狼を倒して父の仇を討つ"]
+      ],
+      "claimIds": ["ngod-ragnarok"]
+    },
+    {
+      "type": "paragraph",
+      "text": "世界が海から再び現れたあとには、ヴィーザルとヴァーリ、トールの子モージとマグニが生き残り、バルドルとヘズが死者の国から帰ってきます。",
+      "claimIds": ["ngod-survivors"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "北欧の神々が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "paragraph",
+      "text": "タネトモで元ネタを解説しているキャラクターから、神ごとに代表的なものを選びました。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "北欧の神々と作品のキャラクター",
+      "head": ["神", "キャラクター"],
+      "rows": [
+        [
+          "オーディン",
+          "[『終末のワルキューレ』オーディン](/characters/record-of-ragnarok-odin/)、[『ゴッド・オブ・ウォー ラグナロク』オーディン](/characters/god-of-war-ragnarok-odin/)"
+        ],
+        [
+          "トール",
+          "[『終末のワルキューレ』トール](/characters/record-of-ragnarok-thor/)、[『マイティ・ソー』ソー](/characters/mighty-thor-thor/)"
+        ],
+        [
+          "ロキ",
+          "[『ダンまち』ロキ](/characters/danmachi-loki/)、[『ONE PIECE』ロキ](/characters/one-piece-loki/)"
+        ],
+        [
+          "フレイヤ",
+          "[『ダンまち』フレイヤ](/characters/danmachi-freya/)、[『ゴッド・オブ・ウォー』フレイヤ](/characters/god-of-war-freya/)"
+        ],
+        [
+          "バルドル",
+          "[『ゴッド・オブ・ウォー』バルドル](/characters/god-of-war-baldur/)、[『神々の悪戯』バルドル](/characters/kamigami-balder/)"
+        ]
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "作品から探す場合は[北欧神話が元ネタの作品一覧](/sources/norse/works/)を、神々の住む世界については[北欧神話の九つの世界](/articles/norse-nine-worlds/)をご覧ください。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "神々の長はオーディン、最も強い神はトール",
+        "ニョルズ、フレイ、フレイヤは、ヴァン神族とのつながりをもつ",
+        "裁き手とされた「十二のアース神」にはロキも含まれる",
+        "神々の多くは、ラグナロクで命を落とす"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "ngod-table",
+      "text": "各神の役割・性格・持ち物。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」20〜33章、42章・51章（スレイプニルとグングニル）",
+      "note": "A. G. ブロデュール英訳の章番号による。主な特徴だけを挙げた。"
+    },
+    {
+      "id": "ngod-tyr",
+      "text": "テュールは狼の口に手を差し入れて担保とし、噛み切られて隻腕となった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」25章"
+    },
+    {
+      "id": "ngod-goddess",
+      "text": "各女神の役割と特徴。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」20章、23章、24章、26章、35章"
+    },
+    {
+      "id": "ngod-hostage",
+      "text": "ニョルズはヴァンの国で育ち、人質として神々に引き渡された。引き換えにヘーニルがヴァン神族へ送られ、両者は和解した。フレイヤは「ヴァンの女神」とも呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」23章、35章"
+    },
+    {
+      "id": "ngod-frey",
+      "text": "ニョルズの子がフレイとフレイヤで、フレイはアース神族のなかで最も名高いとされる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」24章"
+    },
+    {
+      "id": "ngod-twelve",
+      "text": "宴の高座に、裁き手に任じられた十二のアース神、トール、ニョルズ、フレイ、テュール、ヘイムダル、ブラギ、ヴィーザル、ヴァーリ、ウル、ヘーニル、フォルセティ、ロキが着いた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「詩語法」1章"
+    },
+    {
+      "id": "ngod-strong",
+      "text": "トールはすべての神々と人間のなかで最も強く、力の帯を締めるとその力が増す。ヴィーザルはトールとほとんど同じくらい強い。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」21章、29章"
+    },
+    {
+      "id": "ngod-odin",
+      "text": "オーディンはアース神族で最も高く最も古い神で、ほかの神々は子が父に従うように彼に仕える。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」20章"
+    },
+    {
+      "id": "ngod-ragnarok",
+      "text": "ラグナロクで、オーディンはフェンリル狼に呑まれ、ヴィーザルがその仇を討つ。トールは大蛇を倒して毒に倒れ、フレイは剣がないためスルトに敗れ、テュールとガルム、ヘイムダルとロキは相討ちになる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」51章"
+    },
+    {
+      "id": "ngod-survivors",
+      "text": "終末のあと、ヴィーザルとヴァーリ、モージとマグニが生き残り、バルドルとヘズがヘルから戻る。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』「ギュルヴィたぶらかし」53章"
+    }
+  ],
+  "thumbnail": "figure-odin"
+}

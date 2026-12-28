@@ -15,7 +15,7 @@
     "ラグナロク"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["thor", "loki", "odin", "freyja"],
@@ -25,7 +25,7 @@
   "characterIds": ["record-of-ragnarok-thor"],
   "topicIds": [],
   "sourceIds": ["work-record-of-ragnarok", "snorri-edda", "poetic-edda"],
-  "relatedArticleIds": ["loki", "ragnarok", "odin"],
+  "relatedArticleIds": ["loki", "ragnarok", "odin", "norse-gods"],
   "body": [
     {
       "type": "heading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "13世紀のアイスランドで詩人スノッリ・ストゥルルソンが著した『散文エッダ』は、トールをアース神族の筆頭に挙げ、「神々と人間のなかで最も強い」と語ります。二頭の山羊が引く車に乗ることから「車のトール」とも呼ばれました。",
+      "text": "13世紀のアイスランドで詩人スノッリ・ストゥルルソンが著した『散文エッダ』は、トールをアース神族（[北欧神話の神々一覧](/articles/norse-gods/)）の筆頭に挙げ、「神々と人間のなかで最も強い」と語ります。二頭の山羊が引く車に乗ることから「車のトール」とも呼ばれました。",
       "claimIds": ["thor-strong"]
     },
     {

@@ -1569,5 +1569,49 @@
     "url": "https://science.nasa.gov/jupiter/jupiter-facts/",
     "urlLabel": "NASA Science（木星。ほかの惑星は各ページ）",
     "notes": "水星・金星・火星・木星・海王星の英語名がローマの神に由来することの確認に使用。"
+  },
+  {
+    "id": "nabunken-kitora",
+    "title": "キトラ古墳壁画体験館 四神の館（公式サイト）",
+    "author": "文化庁・奈良文化財研究所",
+    "type": "web",
+    "reliability": "scholarly",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://www.nabunken.go.jp/shijin/about/",
+    "urlLabel": "キトラ古墳とは",
+    "notes": "キトラ古墳の年代、壁画の配置、四神それぞれの方位・季節・色の確認に使用。各図像の解説は同サイトの「Kitora-Atlas」による。"
+  },
+  {
+    "id": "britannica-1911-round-table",
+    "title": "Round Table, The（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Round Table, The, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典 第11版 執筆者",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Round_Table,_The",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "円卓の最初の記録と、作品ごとの席数の違いの確認に使用。20世紀初めの事典であり、その後の研究は含まない。"
+  },
+  {
+    "id": "britannica-1911-siren",
+    "title": "Siren（ブリタニカ百科事典 第11版）",
+    "originalTitle": "Siren, Encyclopædia Britannica, 11th ed.",
+    "author": "ブリタニカ百科事典 第11版 執筆者",
+    "type": "reference",
+    "publishedPeriod": "1911年",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siren",
+    "urlLabel": "Wikisource（英語原文）",
+    "notes": "音響装置のサイレンの名が、ギリシャ神話のセイレーンに由来することの確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-siren",
+    "title": "Siren (mythology)（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月28日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "中世にセイレーンが人魚の姿で描かれるようになった経緯の確認に使用。原資料での照合は未実施。"
   }
 ]

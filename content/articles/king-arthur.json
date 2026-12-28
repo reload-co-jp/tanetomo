@@ -16,7 +16,7 @@
     "アーサー王伝説"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["arthur", "merlin", "morgan-le-fay", "mordred"],
@@ -31,7 +31,11 @@
   "characterIds": ["fate-stay-night-saber"],
   "topicIds": ["divine-items"],
   "sourceIds": ["work-fate-stay-night", "malory-morte-darthur"],
-  "relatedArticleIds": ["arthurian-legend-overview", "legendary-weapons"],
+  "relatedArticleIds": [
+    "arthurian-legend-overview",
+    "legendary-weapons",
+    "knights-of-the-round-table"
+  ],
   "body": [
     {
       "type": "heading",

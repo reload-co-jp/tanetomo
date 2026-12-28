@@ -17,7 +17,7 @@
     "Fate"
   ],
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "thumbnail": "rossetti-sanct-grael",
   "body": [
@@ -29,7 +29,7 @@
     },
     {
       "type": "paragraph",
-      "text": "聖杯伝説は、中世ヨーロッパのアーサー王物語で、円卓の騎士たちが聖なる器「聖杯（Holy Grail）」を探し求める物語群です。現在では、聖杯は「最後の晩餐でキリストが用いた器で、アリマタヤのヨセフが十字架上のキリストの血を受けたもの」と説明されるのが一般的です。",
+      "text": "聖杯伝説は、中世ヨーロッパのアーサー王物語で、[円卓の騎士](/articles/knights-of-the-round-table/)たちが聖なる器「聖杯（Holy Grail）」を探し求める物語群です。現在では、聖杯は「最後の晩餐でキリストが用いた器で、アリマタヤのヨセフが十字架上のキリストの血を受けたもの」と説明されるのが一般的です。",
       "claimIds": ["hgl-common"]
     },
     {
@@ -435,6 +435,7 @@
   "relatedArticleIds": [
     "arthurian-legend-overview",
     "king-arthur",
-    "fate-servants-origins"
+    "fate-servants-origins",
+    "knights-of-the-round-table"
   ]
 }

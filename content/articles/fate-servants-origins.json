@@ -18,7 +18,7 @@
     "元ネタ一覧"
   ],
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "figureIds": [],
   "storyIds": [],
@@ -832,5 +832,6 @@
       "sourceLocation": "fate-strange-fake-official: キャラクター「セイバー」（真名）",
       "verificationStatus": "verified"
     }
-  ]
+  ],
+  "relatedArticleIds": ["knights-of-the-round-table"]
 }

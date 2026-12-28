@@ -1,0 +1,335 @@
+{
+  "id": "four-symbols",
+  "slug": "four-symbols",
+  "title": "四神とは？青龍・朱雀・白虎・玄武の方角・色・季節の一覧と、麒麟・黄龍との関係を解説",
+  "shortTitle": "四神とは？",
+  "eyecatchText": "四神",
+  "description": "四神（青龍・朱雀・白虎・玄武）とは何か。東西南北の方角、色、季節、五行の対応を一覧表で紹介し、中国の星座に始まる由来、中央の黄龍と麒麟の違い、キトラ古墳や平城京との関係を『淮南子』などから解説します。",
+  "lead": "青龍、朱雀、白虎、玄武。漫画やゲームで「四聖獣」としても親しまれる四神は、東西南北を守る中国生まれの神獣です。もとをたどると、その姿は夜空の星にありました。方角・色・季節の早見表とともに、日本の古墳や都にまで伝わった道のりを紹介します。",
+  "category": "monsters",
+  "tags": ["四神", "青龍", "朱雀", "白虎", "玄武", "黄龍", "中国神話"],
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["guan-yu", "beidou", "nandou"],
+  "noSubject": true,
+  "mythologyIds": ["chinese"],
+  "storyIds": [],
+  "workIds": [],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "nabunken-kitora",
+    "huainanzi",
+    "shiji",
+    "liji",
+    "shoku-nihongi"
+  ],
+  "relatedArticleIds": [
+    "chinese-mythology-overview",
+    "nuwa",
+    "serpent-slayers",
+    "japanese-mythology-overview"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "四神の方角・色・季節の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "paragraph",
+      "text": "四神は、天の四方をつかさどる神獣です。古代中国の五行説にもとづき、それぞれに方角、色、季節が割り当てられています。",
+      "claimIds": ["fs-what", "fs-huainan"]
+    },
+    {
+      "type": "table",
+      "caption": "四神の早見表",
+      "head": ["四神", "読み方", "方角", "季節", "色", "五行", "姿"],
+      "rows": [
+        ["青龍", "せいりゅう", "東", "春", "青", "木", "龍"],
+        ["朱雀", "すざく", "南", "夏", "赤（朱）", "火", "翼を広げた鳥"],
+        ["白虎", "びゃっこ", "西", "秋", "白", "金", "虎"],
+        ["玄武", "げんぶ", "北", "冬", "黒（玄）", "水", "蛇が絡みつく亀"],
+        ["（黄龍）", "こうりゅう", "中央", "—", "黄", "土", "龍"]
+      ],
+      "claimIds": ["fs-kitora-table", "fs-huainan"]
+    },
+    {
+      "type": "paragraph",
+      "text": "覚えるコツは「東から時計回りに、春夏秋冬」。東の青龍から、南の朱雀、西の白虎、北の玄武へと、季節の順に並んでいます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "四神それぞれの特徴",
+      "anchor": "each"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "青龍（東・春）",
+      "anchor": "seiryu"
+    },
+    {
+      "type": "paragraph",
+      "text": "東を守る龍です。前漢の『淮南子』では「蒼龍」と呼ばれ、同じ書物の暦を論じる箇所にも「天神のうち、青龍より貴いものはない」という一文があります。ただしこちらの青龍は、年回りを示す「太陰」の別名です。",
+      "claimIds": ["fs-huainan", "fs-seiryu"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "朱雀（南・夏）",
+      "anchor": "suzaku"
+    },
+    {
+      "type": "paragraph",
+      "text": "南を守る赤い鳥です。古い文献には「朱鳥」という名でも登場します。伝説の鳥である鳳凰とよく似た姿で描かれますが、後で見るように、鳳凰は「四霊」という別の組に数えられています。",
+      "claimIds": ["fs-shiji", "fs-shirei"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "白虎（西・秋）",
+      "anchor": "byakko"
+    },
+    {
+      "type": "paragraph",
+      "text": "西を守る白い虎です。司馬遷の『史記』は、冬の夜空に見えるオリオン座の三つ星付近にあたる「参」の星を、白虎と呼んでいます。",
+      "claimIds": ["fs-shiji"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "玄武（北・冬）",
+      "anchor": "genbu"
+    },
+    {
+      "type": "paragraph",
+      "text": "亀に蛇が絡みついた姿の神獣です。「玄」は北と冬を象徴する黒、「武」は甲羅で武装した動物、つまり亀を意味すると説明されます。四神のうち、これだけが二つの動物の組み合わせです。",
+      "claimIds": ["fs-genbu"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "四神の由来は夜空の星座",
+      "anchor": "origin"
+    },
+    {
+      "type": "paragraph",
+      "text": "『史記』の「天官書」は、空を区切って星々を説明します。東の宮は蒼龍、南の宮は朱鳥、北の宮は玄武。西の宮の説明には、白虎と呼ばれる星が出てきます。四神は、夜空の四方の星々に見いだされた動物の姿でもあるのです。",
+      "claimIds": ["fs-shiji"]
+    },
+    {
+      "type": "paragraph",
+      "text": "地上でも、四神は方位の目印でした。儒教の経典『礼記』は、軍の進み方を「前は朱鳥、後ろは玄武、左は青龍、右は白虎」と記しています。南を向いて立てば、左が東、右が西。早見表の方角とぴったり重なります。",
+      "claimIds": ["fs-liji"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "中央の黄龍と、麒麟・四霊との違い",
+      "anchor": "kirin"
+    },
+    {
+      "type": "paragraph",
+      "text": "『淮南子』は、四方に中央を加えた五つの方位に、それぞれ獣を置きます。中央の獣は**黄龍**です。五行の「土」と黄色に対応し、四神と合わせて五つがそろいます。",
+      "claimIds": ["fs-huainan"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲームなどでは、中央に**麒麟**が置かれることもあります。しかし『礼記』の麒麟は、鳳凰、亀、龍とともに「四霊」と呼ばれる、別の組の一員です。龍と亀が重なるため混同されやすいのですが、四霊に虎は入っていません。",
+      "claimIds": ["fs-shirei"]
+    },
+    {
+      "type": "table",
+      "caption": "四神と四霊の違い",
+      "head": ["呼び名", "顔ぶれ", "出典の例"],
+      "rows": [
+        ["四神", "青龍・朱雀・白虎・玄武", "『淮南子』『礼記』曲礼上"],
+        ["四霊", "麟・鳳・亀・龍", "『礼記』礼運"]
+      ],
+      "claimIds": ["fs-shirei", "fs-liji"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "日本に伝わった四神",
+      "anchor": "japan"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "キトラ古墳と高松塚古墳",
+      "anchor": "kitora"
+    },
+    {
+      "type": "paragraph",
+      "text": "奈良県明日香村のキトラ古墳は、7世紀末から8世紀初めごろに造られました。石室の東・南・西・北の壁に、青龍、朱雀、白虎、玄武が方位どおりに描かれています。高松塚古墳は盗掘で朱雀を失っており、国内で四神の図像がすべてそろう古墳壁画は、キトラ古墳だけです。",
+      "claimIds": ["fs-kitora"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "朝廷の儀式と平城京",
+      "anchor": "heijo"
+    },
+    {
+      "type": "paragraph",
+      "text": "『続日本紀』によれば、大宝元年（701年）の元日の儀式で、青龍と朱雀の旗が左に、玄武と白虎の旗が右に立てられました。和銅元年（708年）の遷都の詔は、平城の地を「四禽が図にかなう」土地とたたえています。四禽は四神のことで、よい土地の条件とされていたことがうかがえます。",
+      "claimIds": ["fs-shoku", "fs-heijo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "四神で一番強いのはどれ？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "今回確認した古典に、四神の強さを比べる記述はありません。四方に一つずつ配された、対等な役割分担として語られています。「最強」や「リーダー」の設定は、作品ごとの創作として楽しむのがよさそうです。",
+      "claimIds": ["fs-strongest"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "四神とつながる元ネタ",
+      "anchor": "related"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[関羽](/figures/guan-yu/)：武器の青龍偃月刀に「青龍」の名が入る",
+        "[北斗](/figures/beidou/)・[南斗](/figures/nandou/)：同じく星から生まれた中国の神",
+        "[女媧と伏羲](/articles/nuwa/)：『淮南子』に登場する、天を補った女神の神話"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "中国の神々の全体像は[中国神話とは？](/articles/chinese-mythology-overview/)で解説しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "四神は、東の青龍、南の朱雀、西の白虎、北の玄武",
+        "方角・季節・色は、五行説の対応にもとづく",
+        "由来は、夜空の四方の星々に見いだされた姿にさかのぼる",
+        "中央は『淮南子』では黄龍。麒麟は「四霊」という別の組の一員"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "fs-what",
+      "text": "四神は古代中国にはじまる、東西南北の方位をつかさどる四種類の神獣で、星宿や陰陽五行説による方位・季節・色が対応する。",
+      "classification": "fact",
+      "sourceIds": ["nabunken-kitora"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Kitora-Atlas「玄武」「青龍」などの註"
+    },
+    {
+      "id": "fs-kitora-table",
+      "text": "青龍は東・春・青、朱雀は南・夏・赤、白虎は西・秋・白、玄武は北・冬・黒にあたる。",
+      "classification": "fact",
+      "sourceIds": ["nabunken-kitora"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Kitora-Atlas「青龍」「朱雀」「白虎」「玄武」"
+    },
+    {
+      "id": "fs-huainan",
+      "text": "東は木で春を治め、獣は蒼龍。南は火で夏を治め、獣は朱鳥。中央は土で、獣は黄龍。西は金で秋を治め、獣は白虎。北は水で冬を治め、獣は玄武。",
+      "classification": "fact",
+      "sourceIds": ["huainanzi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『淮南子』天文訓（「何謂五星」の段）"
+    },
+    {
+      "id": "fs-seiryu",
+      "text": "天神のうち貴いものに、青龍より貴いものはない。天一、太陰ともいう。",
+      "classification": "fact",
+      "sourceIds": ["huainanzi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『淮南子』天文訓（「天神之貴者」の段）",
+      "note": "この青龍は年回りを示す「太陰」の別名として語られており、東の獣とは文脈が異なる。"
+    },
+    {
+      "id": "fs-shiji",
+      "text": "東宮は蒼龍、南宮は朱鳥、北宮は玄武とされ、西宮の説明のなかで参の星が白虎とされる。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻27 天官書",
+      "note": "参をオリオン座の三つ星付近とするのは、一般的な星座の対応による。"
+    },
+    {
+      "id": "fs-genbu",
+      "text": "玄武は一般に蛇が亀に絡みつく姿で描かれる。「玄」は北・冬を象徴する黒、「武」は鎧をつけて武装した動物、すなわち亀を意味する。",
+      "classification": "fact",
+      "sourceIds": ["nabunken-kitora"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Kitora-Atlas「玄武」"
+    },
+    {
+      "id": "fs-liji",
+      "text": "行軍では、朱鳥を前に、玄武を後ろに、青龍を左に、白虎を右にする。",
+      "classification": "fact",
+      "sourceIds": ["liji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『礼記』曲礼上"
+    },
+    {
+      "id": "fs-shirei",
+      "text": "麟・鳳・亀・龍を四霊という。",
+      "classification": "fact",
+      "sourceIds": ["liji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『礼記』礼運"
+    },
+    {
+      "id": "fs-kitora",
+      "text": "キトラ古墳は7世紀末〜8世紀初頭頃の円墳で、東壁に青龍、南壁に朱雀、西壁に白虎、北壁に玄武が描かれる。高松塚古墳の朱雀は盗掘で失われ、国内で四神の図像がすべてそろうのはキトラ古墳壁画のみである。",
+      "classification": "fact",
+      "sourceIds": ["nabunken-kitora"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「キトラ古墳とは」"
+    },
+    {
+      "id": "fs-shoku",
+      "text": "大宝元年正月一日、大極殿での儀式で、左に日像・青龍・朱雀の幡、右に月像・玄武・白虎の幡が立てられた。",
+      "classification": "fact",
+      "sourceIds": ["shoku-nihongi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『続日本紀』巻第二 大宝元年正月乙亥朔条"
+    },
+    {
+      "id": "fs-heijo",
+      "text": "遷都の詔は、平城の地を「四禽図に叶い、三山鎮を作す」とたたえた。",
+      "classification": "fact",
+      "sourceIds": ["shoku-nihongi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『続日本紀』巻第四 和銅元年二月戊寅条"
+    },
+    {
+      "id": "fs-strongest",
+      "text": "確認した『淮南子』天文訓、『史記』天官書、『礼記』の該当箇所に、四神の強さを比べる記述はない。",
+      "classification": "editorial",
+      "sourceIds": ["huainanzi", "shiji", "liji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『淮南子』天文訓 / 『史記』天官書 / 『礼記』曲礼上"
+    }
+  ]
+}

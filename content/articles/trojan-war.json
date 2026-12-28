@@ -27,7 +27,9 @@
     "olympian-gods",
     "greek-mythology-sources",
     "alexander-the-great",
-    "poseidon"
+    "poseidon",
+    "achilles",
+    "sirens"
   ],
   "body": [
     {
@@ -151,7 +153,7 @@
     },
     {
       "type": "paragraph",
-      "text": "その後アキレウスは、スカイア門の前で、パリスとアポロンの矢に足首を射られて命を落とします。「アキレス腱」という言葉でおなじみの場面です。残された武具はオデュッセウスのものとなり、敗れたアイアスは正気を失って自ら命を絶ちました。",
+      "text": "その後アキレウスは、スカイア門の前で、パリスとアポロンの矢に足首を射られて命を落とします。「アキレス腱」という言葉でおなじみの場面です（詳しくは[アキレウスとは？](/articles/achilles/)）。残された武具はオデュッセウスのものとなり、敗れたアイアスは正気を失って自ら命を絶ちました。",
       "claimIds": ["trojan-achilles"]
     },
     {
@@ -438,7 +440,7 @@
     }
   ],
   "publishedAt": "2026-12-25",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "sourceIds": [

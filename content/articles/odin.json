@@ -15,7 +15,7 @@
     "ルーン"
   ],
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-28",
   "status": "published",
   "featured": false,
   "figureIds": ["odin", "thor", "loki", "brynhildr"],
@@ -25,7 +25,13 @@
   "characterIds": ["record-of-ragnarok-odin"],
   "topicIds": [],
   "sourceIds": ["work-record-of-ragnarok", "snorri-edda", "poetic-edda"],
-  "relatedArticleIds": ["thor", "ragnarok", "brynhildr"],
+  "relatedArticleIds": [
+    "thor",
+    "ragnarok",
+    "brynhildr",
+    "norse-gods",
+    "norse-nine-worlds"
+  ],
   "body": [
     {
       "type": "heading",
@@ -46,7 +52,7 @@
     },
     {
       "type": "paragraph",
-      "text": "『散文エッダ』によれば、オーディンはアース神族で最も高く最も古い神で、すべてを治め、ほかの神々は子が父に従うように彼に仕えます。すべての神々の父であることから「万物の父（アルファズル）」と呼ばれ、戦で倒れた者はみな彼の養子となるため「戦死者の父」とも呼ばれました。",
+      "text": "『散文エッダ』によれば、オーディンは[北欧の神々](/articles/norse-gods/)のうちアース神族で最も高く最も古い神で、すべてを治め、ほかの神々は子が父に従うように彼に仕えます。すべての神々の父であることから「万物の父（アルファズル）」と呼ばれ、戦で倒れた者はみな彼の養子となるため「戦死者の父」とも呼ばれました。",
       "claimIds": ["odin-chief", "odin-names"]
     },
     {
