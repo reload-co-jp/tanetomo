@@ -12,7 +12,13 @@
   "synopsis": "後漢の末、黄巾の乱で世が乱れるなか、筵を織って母と暮らす青年・劉備は、自分が漢王室の血を引くことを知り、世を正して民を救うことを天命と悟ります。劉備は関羽・張飛と義兄弟の契りを結び、義勇軍を率いて立ち上がりました。\n\nしかし、世渡りの下手な劉備はなかなか出世できず、各地を転々とする苦労が続きます。やがて劉備は、荊州の草庵に隠れ住む「伏竜」こと諸葛亮のうわさを耳にします。",
   "mythologyIds": ["three-kingdoms"],
   "articleIds": [],
-  "sourceIds": ["work-yokoyama-sangokushi"],
+  "sourceIds": [
+    "work-yokoyama-sangokushi",
+    "sanguo-yanyi",
+    "sanguozhi",
+    "wikipedia-ja-yokoyama-sangokushi",
+    "work-soten-koro"
+  ],
   "highlights": [
     {
       "title": "日本の三国志像をつくった漫画",
@@ -23,5 +29,545 @@
       "text": "劉備の死後、物語の中心は諸葛亮に移ります。三顧の礼、赤壁の戦い、北伐、五丈原での死といった名場面が、『三国志演義』の筋にそって描かれます。"
     }
   ],
-  "imageIds": ["yoshitoshi-gentoku-visits-komei"]
+  "imageIds": ["yoshitoshi-gentoku-visits-komei"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "史実との違いは？名場面を正史・演義・漫画で比べる",
+      "anchor": "scenes"
+    },
+    {
+      "type": "paragraph",
+      "text": "横山光輝『三国志』は、吉川英治の小説を土台にした漫画です。その小説のもとには明代の小説『三国志演義』があり、さらに奥に歴史書の正史『三国志』があります。有名な場面が、どの段階で今の形になったのかを並べました。三国志全体の流れは[三国志とは？](/articles/three-kingdoms-overview/)で紹介しています。",
+      "claimIds": ["w-yks-zf-cmp", "ysw-layers"]
+    },
+    {
+      "type": "table",
+      "caption": "名場面の成り立ち：正史・演義・横山光輝版",
+      "head": [
+        "場面",
+        "正史『三国志』",
+        "『三国志演義』",
+        "横山光輝『三国志』"
+      ],
+      "rows": [
+        [
+          "[桃園の誓い](/characters/yokoyama-sangokushi-peach-garden/)",
+          "三人は同じ寝台で休み、兄弟のように親しかったとだけ記す",
+          "桃園で天地をまつり、同じ日に死ぬことを願う",
+          "演義どおり。関羽と張飛の前歴を描き変える"
+        ],
+        [
+          "[三顧の礼](/characters/yokoyama-sangokushi-three-visits/)",
+          "「凡そ三たび往きて、乃ち見る」の一文",
+          "昼寝をする孔明を、劉備が立って待つ",
+          "演義の筋を受け継ぐ"
+        ],
+        [
+          "[赤壁の戦い](/characters/yokoyama-sangokushi-red-cliffs/)",
+          "黄蓋が偽って降伏し、船に火を放つ。注に東南の風の記事",
+          "苦肉の計、連環の計、風を祈る孔明が加わる",
+          "苦肉の計と連環の計を描く"
+        ],
+        [
+          "[呂伯奢一家の殺害](/characters/yokoyama-sangokushi-lu-boshe/)",
+          "—（本サイトでは未確認）",
+          "誤解と知ったあと、呂伯奢まで殺す",
+          "演義と同じ筋立て"
+        ],
+        [
+          "[泣いて馬謖を斬る](/characters/yokoyama-sangokushi-ma-su/)",
+          "—（本サイトでは未確認）",
+          "孔明は、先帝の忠告を忘れた自分の不明を泣く",
+          "功を焦った馬謖が処刑される"
+        ]
+      ],
+      "claimIds": [
+        "w-yokoyama-sangokushi-peach-garden-f1",
+        "w-yokoyama-sangokushi-peach-garden-f2",
+        "w-yokoyama-sangokushi-peach-garden-f3",
+        "w-yokoyama-sangokushi-peach-garden-w2",
+        "w-yokoyama-sangokushi-three-visits-f1",
+        "w-yokoyama-sangokushi-three-visits-f2",
+        "w-yokoyama-sangokushi-three-visits-w",
+        "w-yokoyama-sangokushi-red-cliffs-f1",
+        "w-yokoyama-sangokushi-red-cliffs-f2",
+        "w-yokoyama-sangokushi-red-cliffs-f3",
+        "w-yokoyama-sangokushi-red-cliffs-f4",
+        "w-yokoyama-sangokushi-red-cliffs-w",
+        "w-yokoyama-sangokushi-lu-boshe-f1",
+        "w-yokoyama-sangokushi-lu-boshe-w",
+        "w-yokoyama-sangokushi-ma-su-f1",
+        "w-yokoyama-sangokushi-ma-su-w",
+        "ysw-unchecked"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "歴史書では短い一文だった出来事が、小説で会話や駆け引きを得て、漫画で顔と声をもつ。この積み重ねが、いま多くの人が思い浮かべる「三国志」の姿です。三顧の礼がよい例で、正史は会えるまでに三度通ったことしか伝えていません。",
+      "claimIds": [
+        "w-yokoyama-sangokushi-three-visits-f2",
+        "w-yokoyama-sangokushi-three-visits-f1",
+        "w-yokoyama-sangokushi-three-visits-e",
+        "ysw-layers"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "主な登場人物と元ネタ",
+      "anchor": "figures"
+    },
+    {
+      "type": "table",
+      "caption": "横山光輝『三国志』の登場人物",
+      "head": [
+        "キャラクター",
+        "元ネタの人物",
+        "原典の代表的な逸話",
+        "漫画での特徴"
+      ],
+      "rows": [
+        [
+          "[劉備](/characters/yokoyama-sangokushi-liu-bei/)",
+          "[劉備](/figures/liu-bei/)",
+          "桃園の誓い、三顧の礼",
+          "筵や草履を売る心優しい青年。前半の主人公"
+        ],
+        [
+          "[関羽](/characters/yokoyama-sangokushi-guan-yu/)",
+          "[関羽](/figures/guan-yu/)",
+          "五つの関所で六人の将を斬る",
+          "塾を開いていた理知的な豪傑"
+        ],
+        [
+          "[張飛](/characters/yokoyama-sangokushi-zhang-fei/)",
+          "[張飛](/figures/zhang-fei/)",
+          "長坂橋で一喝し、曹操軍を退かせる",
+          "阿斗を抱いた趙雲を通し、一人で敵を防ぐ"
+        ],
+        [
+          "[諸葛亮](/characters/yokoyama-sangokushi-zhuge-liang/)",
+          "[諸葛亮](/figures/zhuge-liang/)",
+          "「臥龍」と称され、仙人のような風格をもつ",
+          "羽扇と四輪車。後半の主人公"
+        ],
+        [
+          "[趙雲](/characters/yokoyama-sangokushi-zhao-yun/)",
+          "[趙雲](/figures/zhao-yun/)",
+          "阿斗を抱いて敵陣を突破する",
+          "細い目の清廉な武将"
+        ],
+        [
+          "[曹操](/characters/yokoyama-sangokushi-cao-cao/)",
+          "[曹操](/figures/cao-cao/)",
+          "「治世の能臣、乱世の奸雄」と評される",
+          "劉備の最大のライバル"
+        ],
+        [
+          "[呂布](/characters/yokoyama-sangokushi-lu-bu/)",
+          "[呂布](/figures/lu-bu/)",
+          "「人中の呂布、馬中の赤兎」",
+          "槍や弓を使う、群雄の一人"
+        ]
+      ],
+      "claimIds": [
+        "w-yks-lb-work",
+        "w-yks-lb-myth-oath",
+        "w-yks-lb-myth-visit",
+        "w-yks-gy-work",
+        "w-yks-gy-myth-pass",
+        "w-yks-zf-myth-bridge",
+        "w-yks-zf-work-bridge",
+        "w-yks-zl-work",
+        "w-yks-zl-work-fan",
+        "w-yks-zl-myth-name",
+        "w-yks-zl-myth-look",
+        "w-yokoyama-sangokushi-zhao-yun-myth-ride",
+        "w-yokoyama-sangokushi-zhao-yun-work-1",
+        "w-yokoyama-sangokushi-cao-cao-myth-kan",
+        "w-yokoyama-sangokushi-cao-cao-work-1",
+        "w-yokoyama-sangokushi-lu-bu-myth-tiger",
+        "w-yokoyama-sangokushi-lu-bu-work-1"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "義兄弟の前歴が、演義と違う",
+      "anchor": "before-oath"
+    },
+    {
+      "type": "paragraph",
+      "text": "筋は演義に忠実でも、出会うまでの過去は大きく変わっています。演義の関羽は、土地の豪族を殺して五、六年逃げていた人物。張飛は荘園をもち、酒と豚肉を商う土地の人です。漫画では、関羽は子どもに学問を教える塾の先生、張飛は主家の仇を討つために黄巾賊へ潜りこんでいた男になりました。",
+      "claimIds": [
+        "w-yokoyama-sangokushi-peach-garden-f4",
+        "w-yokoyama-sangokushi-peach-garden-w2"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "訳ありの逃亡者を先生に、裕福な商人を復讐者に。どちらも、読者が早くから肩入れできる過去への変更と読めます。三人が立ち上がる理由も、よりはっきりしました。",
+      "claimIds": ["w-yokoyama-sangokushi-peach-garden-e", "ysw-past"]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ人物をまったく違う角度から描いた漫画に、曹操を主人公にした[『蒼天航路』](/works/soten-koro/)があります。読み比べると、演義のどこを受け継ぎ、どこを疑ったのかがよくわかります。",
+      "claimIds": ["w-yokoyama-sangokushi-stk-cc-work", "ysw-compare"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-yks-zf-cmp",
+      "text": "『三国志演義』の名場面が、吉川英治の小説を経て本作に受け継がれていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ysw-layers",
+      "text": "正史から演義、吉川英治の小説、漫画へと場面がふくらんだという整理は編集部による。吉川英治の小説との細かな照合はしていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-f1",
+      "text": "三人は張飛の屋敷の裏の桃園で、黒牛と白馬を供えて天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-f2",
+      "text": "劉備は関羽・張飛と同じ寝台で休み、情愛は兄弟のようだった。張飛は、数歳年上の関羽に兄として仕えた。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻36 蜀書 関羽伝・張飛伝"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-f3",
+      "text": "正史の関羽伝・張飛伝は、桃園で義兄弟の誓いを立てたとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻36 蜀書 関羽伝・張飛伝"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-w2",
+      "text": "関羽ははじめ、子どもを相手に塾を開いて学問を教えていた。張飛は鴻家に仕えていたが、主家を黄巾賊に滅ぼされ、仇を討つため黄巾賊に入って機会をうかがっていたところで玄徳と出会った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：関羽、張飛の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-three-visits-f1",
+      "text": "三度目に訪ねた劉備は、昼寝をする孔明が目覚めるまで階下に立って待つ。怒った張飛は家の裏に火をつけようと言い、関羽がなだめる。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第38回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-three-visits-f2",
+      "text": "正史の諸葛亮伝は「凡三往，乃見」（合わせて三度行って、やっと会えた）と記す。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志』蜀書 諸葛亮伝"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-three-visits-w",
+      "text": "劉備は40代後半で諸葛亮孔明を三顧の礼によって迎える。孔明は水鏡先生から「伏竜（臥龍）」と称され、荊州の草蘆に隠棲していた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：劉備・諸葛亮の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-red-cliffs-f1",
+      "text": "周瑜の部将の黄蓋は、曹操軍の船が前後に接しているのを見て、焼き討ちを勧めた。薪草を積んだ船を用意し、偽って降伏を申し入れて近づき、火を放った。強い風で火は岸の陣営まで燃え広がり、曹操軍は敗走した。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻54 呉書 周瑜伝"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-red-cliffs-f2",
+      "text": "黄蓋は自ら苦肉の計を願い出て、諸将の前で周瑜に打たれる。孔明は七星壇で三日三晩の東南の風を祈ると周瑜に約束する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第46回・第49回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-red-cliffs-f3",
+      "text": "龐統は曹操に、北の兵は船に慣れず病になるから、船を三十隻、五十隻ごとに鉄の環でつなぎ板を渡せばよいと勧め、曹操は喜んで従った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第47回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-red-cliffs-f4",
+      "text": "裴松之の注が引く『江表伝』は、戦いの日に東南の風が激しく吹いたと記す。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』巻54 呉書 周瑜伝の注（『江表伝』）"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-red-cliffs-w",
+      "text": "赤壁の戦いで、周瑜は呉の水軍を指揮する。黄蓋は周瑜の提案した苦肉の計を引き受け、決死の計略を成功させる。龐統は蔣幹を欺いて曹操のもとへ赴き、連環の計を進言する。この戦いで曹操軍は弱体化する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：劉備、龐統、周瑜、黄蓋、蔣幹の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-lu-boshe-f1",
+      "text": "曹操は「縛って殺す」という声を聞いて呂伯奢の家族を斬るが、台所にいたのは殺されるために縛られた豚だった。帰ってきた呂伯奢も殺し、「寧教我負天下人，休教天下人負我」と言うと、陳宮は黙り込んだ。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第4回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-lu-boshe-w",
+      "text": "曹操は、自身を匿ってくれた恩人の呂伯奢を「自分を殺そうとしている」と勘違いしてその家族を殺し、誤解と分かっても自分の行為を正当化する。呂伯奢も、訴えられる心配を断つために殺害し、天下の人間が自分に背くことは許さないと言い放つ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：曹操の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-ma-su-f1",
+      "text": "孔明は王平の言葉を聞かなかった馬謖を責め、軍法を明らかにするため、涙を流して斬らせる。首を見て大泣きした理由を蔣琬に問われると、馬謖のためではなく、「馬謖は言葉が実を越えている、大きく用いるな」という先帝の言葉を思い、自分の不明を恨んで泣くのだと答える。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第96回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-ma-su-w",
+      "text": "孔明を師父と仰ぐ馬謖は、街亭の戦いの大将を務めたが、功を焦って失態を犯し、蜀軍は総撤退となった。副将の王平は山頂への布陣をいさめていた。馬謖は責任をとる形で処刑され、「泣いて馬謖を斬る」の語源となった。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yokoyama-sangokushi",
+        "wikipedia-ja-yokoyama-sangokushi"
+      ],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「三国志 (横山光輝の漫画)」：馬謖・王平の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "ysw-unchecked",
+      "text": "呂伯奢と馬謖の場面について、正史の該当箇所は本サイトでは未確認である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-three-visits-e",
+      "text": "広く知られる三顧の礼の場面は、正史の短い記録を演義がふくらませたものを受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    },
+    {
+      "id": "w-yks-lb-work",
+      "text": "劉備は物語前半の主人公で、蜀の初代皇帝。字は玄徳。幽州涿郡涿県の楼桑村で母と筵や草履を売って暮らす心優しい青年だったが、母から漢王朝の一族に繋がる出生の秘密を聞き、義兄弟の契りを結んだ関羽・張飛とともに漢王朝復興をめざして立ち上がる。世渡りが不得意で長く雌伏したのち、40代後半で諸葛亮を得た三顧の礼を機に、隆中策を軸に進む道を定める。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-yks-lb-myth-oath",
+      "text": "劉備・関羽・張飛は張飛の屋敷の裏の桃園で天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-yks-lb-myth-visit",
+      "text": "劉備は隆中の諸葛亮の草庵を二度訪ねて会えず、三度目に行くと諸葛亮は昼寝の最中で、劉備は目覚めるまで階段の下に立って待ち続けた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第37–38回"
+    },
+    {
+      "id": "w-yks-gy-work",
+      "text": "関羽は玄徳の義弟で、義兄弟の中では次兄にあたる。蜀の五虎大将軍の筆頭。字は雲長。大きな体躯と立派な顎鬚が特徴の豪傑で、徐州で王忠と戦う以前は刀剣を、それ以降は青龍偃月刀を武器とする。義弟の張飛とは異なり理知的な性格。当初は子供を相手に塾を開き学問を教えていたが、桃園の誓いにより玄徳の義兄弟となる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-yks-gy-myth-pass",
+      "text": "劉備の行方を知った関羽は、曹操から贈られた財宝を残して劉備の夫人たちを守って旅立ち、五つの関所で行く手をはばむ六人の将を斬った。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第27回"
+    },
+    {
+      "id": "w-yks-zf-myth-bridge",
+      "text": "殿の張飛は長坂橋の上でただ一騎、「我こそは燕人張翼徳なり、死を決して戦う者はおらぬか」と大喝し、曹操の軍を退かせた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41–42回"
+    },
+    {
+      "id": "w-yks-zf-work-bridge",
+      "text": "張飛は長坂橋で殿を務め、阿斗を保護した趙雲を通したあと、一人で曹操軍の前に立ちふさがる。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "本作の長坂橋の場面を紹介する記事の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-yks-zl-work",
+      "text": "諸葛亮は蜀の丞相で、劉備の死後は物語後半の主人公。劉備に三顧の礼で迎えられて「天下三分の計」を提案し、「水魚の交わり」と比喩される主従関係を結ぶ。劉備の遺志を継いで出師の表を劉禅に提出し、北伐を繰り返すが、病に倒れて五丈原で没する。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-yks-zl-work-fan",
+      "text": "孔明は発明家の一面も併せもち、木牛流馬や木獣、連弩などを発明した。重要な会話を盗み聞きされないよう羽扇を常に携え、四輪車で行動するのが特徴。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「三国志 (横山光輝の漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-yks-zl-myth-name",
+      "text": "正史『三国志』諸葛亮伝によれば、諸葛亮は字を孔明といい、徐庶は劉備に「諸葛孔明は臥龍です」と推薦した。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』蜀書 諸葛亮伝"
+    },
+    {
+      "id": "w-yks-zl-myth-look",
+      "text": "『三国志演義』第38回では、劉備が見た孔明は身の丈八尺、顔は冠の玉のようで、綸巾をかぶり鶴氅をまとい、仙人のような風格があった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第38回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-zhao-yun-myth-ride",
+      "text": "長坂の戦いで、趙雲は劉備の夫人と幼い阿斗を探して敵中を駆け回り、糜夫人から阿斗を託されると、阿斗を鎧の胸元に抱いて敵陣を突破した。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41〜42回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-zhao-yun-work-1",
+      "text": "趙雲は蜀の宿将で五虎大将軍の一人。細い目が特徴の偉丈夫で、清廉潔白な性格。袁紹、公孫瓚と仕えたのち、玄徳と主従の関係を結ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述および長坂橋の場面を紹介する記事で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-cao-cao-myth-kan",
+      "text": "『三国志演義』第1回では、汝南の許劭が若き曹操を「子は治世の能臣、乱世の奸雄なり」と評し、曹操はこれを聞いて大いに喜んだ。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-cao-cao-work-1",
+      "text": "曹操は字を孟徳といい、乱世の奸雄と評される。玄徳を最も敵視する最大のライバルで、若いころから出世と戦功を重ねたエリート。目的のためなら手段を選ばず、恩人の呂伯奢とその家族を手にかける。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-lu-bu-myth-tiger",
+      "text": "『三国志演義』第5回は、赤兎馬にまたがる呂布を「人中呂布、馬中赤兔」と称え、張飛・関羽・劉備の三人に囲まれても呂布を倒せなかったと語る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-lu-bu-work-1",
+      "text": "呂布は字を奉先といい、天下を狙う群雄の一人。赤兎馬にまたがり、槍や弓を得物とする。義父の丁原に従っていたが、董卓の配下の李粛にそそのかされ寝返った。",
+      "classification": "creative",
+      "sourceIds": ["work-yokoyama-sangokushi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「三国志 (横山光輝の漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-f4",
+      "text": "関羽は、力にものを言わせる土地の豪族を殺して逃げ、五、六年各地をさすらっていたと語る。張飛は、代々涿郡に住み、荘園をもち、酒を売り豚をさばいていると名乗る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-peach-garden-e",
+      "text": "演義の桃園の場面は正史の記事をふくらませたもので、作品はそれを受け継ぎながら、関羽と張飛の前歴を描き変えていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が前歴を変えた意図を語った資料は確認していない。"
+    },
+    {
+      "id": "ysw-past",
+      "text": "関羽と張飛の前歴の変更が読者の共感を早めるという読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-yokoyama-sangokushi-stk-cc-work",
+      "text": "曹操（字・孟徳、幼名・阿瞞）は本作の主人公。既存の概念にとらわれない破格の発想と才覚をもつ英傑で、虐殺も粛清もいとわぬ覇業から「乱世の奸雄」と評される。最高権力を握る立場に至ったのちも、自らが皇帝になることは拒み続けた。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "ysw-compare",
+      "text": "『蒼天航路』との読み比べは編集部の提案である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

@@ -45,5 +45,729 @@
     "tanizaki-sasameyuki",
     "rampo-d-zaka"
   ],
-  "imageIds": []
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "異能力の名前と元ネタ作品の一覧",
+      "anchor": "abilities"
+    },
+    {
+      "type": "paragraph",
+      "text": "『文豪ストレイドッグス』の登場人物は、実在した作家や思想家の名をもち、異能力の名にはその人の作品名や一節が使われています。タネトモで解説している15人について、異能力の内容と、元になった作品の場面を並べました。",
+      "claimIds": [
+        "bsdw-list",
+        "w-bungo-stray-dogs-dazai-w3",
+        "w-bungo-stray-dogs-fukuzawa-w3"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "『文豪ストレイドッグス』の異能力と元ネタの文学作品",
+      "head": [
+        "キャラクター",
+        "異能力",
+        "どんな能力か",
+        "元ネタの作品",
+        "作品の内容・場面"
+      ],
+      "rows": [
+        [
+          "[中島敦](/characters/bungo-stray-dogs-atsushi/)",
+          "月下獣",
+          "白虎に変身する",
+          "「山月記」（[中島敦](/figures/nakajima-atsushi/)）",
+          "詩人の李徴が虎に変わる"
+        ],
+        [
+          "[太宰治](/characters/bungo-stray-dogs-dazai/)",
+          "人間失格",
+          "触れた異能を無効にする",
+          "『人間失格』（[太宰治](/figures/dazai-osamu/)）",
+          "葉蔵が「もはや、自分は、完全に、人間で無くなりました」と記す"
+        ],
+        [
+          "[芥川龍之介](/characters/bungo-stray-dogs-akutagawa/)",
+          "羅生門",
+          "外套を黒獣に変えて操る",
+          "「羅生門」（[芥川龍之介](/figures/akutagawa-ryunosuke/)）",
+          "下人が生きるために老婆の着物を剥ぎ取る"
+        ],
+        [
+          "[中原中也](/characters/bungo-stray-dogs-chuya/)",
+          "汚れつちまつた悲しみに",
+          "触れたものの重力を操る",
+          "「汚れつちまつた悲しみに……」（[中原中也](/figures/nakahara-chuya/)）",
+          "悲しみに小雪が降りかかり、倦怠のうちに死を夢みる"
+        ],
+        [
+          "[与謝野晶子](/characters/bungo-stray-dogs-yosano/)",
+          "君死給勿",
+          "瀕死の者の外傷を治す",
+          "「君死にたまふことなかれ」（[与謝野晶子](/figures/yosano-akiko/)）",
+          "戦場の弟に「死なないで」と呼びかける"
+        ],
+        [
+          "[江戸川乱歩](/characters/bungo-stray-dogs-rampo/)",
+          "超推理",
+          "異能ではなく、並外れた推理力",
+          "「D坂の殺人事件」など（[江戸川乱歩](/figures/edogawa-rampo/)）",
+          "明智小五郎が、心の奥底を見抜くのが一番の探偵法だと語る"
+        ],
+        [
+          "[宮沢賢治](/characters/bungo-stray-dogs-kenji/)",
+          "雨ニモマケズ",
+          "怪力と頑丈さを得る",
+          "〔雨ニモマケズ〕（[宮沢賢治](/figures/miyazawa-kenji/)）",
+          "雨にも風にも負けない「丈夫ナカラダ」の人を描く"
+        ],
+        [
+          "[福沢諭吉](/characters/bungo-stray-dogs-fukuzawa/)",
+          "人上人不造",
+          "部下の異能を制御できるようにする",
+          "『学問のすゝめ』（[福沢諭吉](/figures/fukuzawa-yukichi/)）",
+          "「天は人の上に人を造らず」で始まる"
+        ],
+        [
+          "[谷崎潤一郎](/characters/bungo-stray-dogs-tanizaki/)",
+          "細雪",
+          "雪を降らせ、幻影を映す",
+          "『細雪』（[谷崎潤一郎](/figures/tanizaki-junichiro/)）",
+          "鶴子・幸子・雪子・妙子の姉妹を描く"
+        ],
+        [
+          "[泉鏡花](/characters/bungo-stray-dogs-kyoka/)",
+          "夜叉白雪",
+          "甲冑武者姿の女性を召喚する",
+          "『夜叉ヶ池』（[泉鏡花](/figures/izumi-kyoka/)）",
+          "竜神の白雪姫が、人間との約束に縛られている"
+        ],
+        [
+          "[尾崎紅葉](/characters/bungo-stray-dogs-koyo/)",
+          "金色夜叉",
+          "甲冑武者姿の女性を使役する",
+          "『金色夜叉』（[尾崎紅葉](/figures/ozaki-koyo/)）",
+          "恋に破れた貫一が高利貸しの手代になる"
+        ],
+        [
+          "[森鷗外](/characters/bungo-stray-dogs-ogai/)",
+          "ヰタ・セクスアリス",
+          "異能生命体エリスを作り出す",
+          "『ヰタ・セクスアリス』（[森鷗外](/figures/mori-ogai/)）",
+          "哲学者の金井が自分の性欲の歴史を書く"
+        ],
+        [
+          "[梶井基次郎](/characters/bungo-stray-dogs-kajii/)",
+          "檸檬爆弾",
+          "レモン形爆弾の爆発で傷つかない",
+          "「檸檬」（[梶井基次郎](/figures/kajii-motojiro/)）",
+          "丸善に置いた檸檬を爆弾に見立てる"
+        ],
+        [
+          "[夢野久作（Q）](/characters/bungo-stray-dogs-q/)",
+          "ドグラ・マグラ",
+          "自分を傷つけた相手を呪い、幻覚を見せる",
+          "『ドグラ・マグラ』（[夢野久作](/figures/yumeno-kyusaku/)）",
+          "記憶を失った「私」が目覚める"
+        ],
+        [
+          "[坂口安吾](/characters/bungo-stray-dogs-ango/)",
+          "堕落論",
+          "物に残った記憶を読み取る",
+          "「堕落論」（[坂口安吾](/figures/sakaguchi-ango/)）",
+          "「生きよ堕ちよ」と呼びかける"
+        ]
+      ],
+      "claimIds": [
+        "w-bungo-stray-dogs-atsushi-w2",
+        "w-bungo-stray-dogs-atsushi-w3",
+        "w-bungo-stray-dogs-dazai-w2",
+        "w-bungo-stray-dogs-dazai-w3",
+        "w-bungo-stray-dogs-akutagawa-w2",
+        "w-bungo-stray-dogs-akutagawa-w3",
+        "w-bungo-stray-dogs-chuya-w2",
+        "w-bungo-stray-dogs-chuya-w3",
+        "w-bungo-stray-dogs-yosano-w2",
+        "w-bungo-stray-dogs-yosano-w3",
+        "w-bungo-stray-dogs-rampo-w2",
+        "w-bungo-stray-dogs-rampo-w2",
+        "w-bungo-stray-dogs-kenji-w2",
+        "w-bungo-stray-dogs-kenji-w3",
+        "w-bungo-stray-dogs-fukuzawa-w2",
+        "w-bungo-stray-dogs-fukuzawa-w3",
+        "w-bungo-stray-dogs-tanizaki-w2",
+        "w-bungo-stray-dogs-tanizaki-w3",
+        "w-bungo-stray-dogs-kyoka-w2",
+        "w-bungo-stray-dogs-kyoka-w3",
+        "w-bungo-stray-dogs-koyo-w2",
+        "w-bungo-stray-dogs-koyo-w3",
+        "w-bungo-stray-dogs-ogai-w2",
+        "w-bungo-stray-dogs-ogai-w3",
+        "w-bungo-stray-dogs-kajii-w2",
+        "w-bungo-stray-dogs-kajii-w3",
+        "w-bungo-stray-dogs-q-w2",
+        "w-bungo-stray-dogs-q-w3",
+        "w-bungo-stray-dogs-ango-w2",
+        "w-bungo-stray-dogs-ango-w3",
+        "w-bungo-stray-dogs-atsushi-o1",
+        "w-bungo-stray-dogs-dazai-o2",
+        "w-bungo-stray-dogs-akutagawa-o1",
+        "w-bungo-stray-dogs-chuya-o1",
+        "w-bungo-stray-dogs-chuya-o2",
+        "w-bungo-stray-dogs-yosano-o1",
+        "w-bungo-stray-dogs-rampo-o1",
+        "w-bungo-stray-dogs-kenji-o1",
+        "w-bungo-stray-dogs-fukuzawa-o1",
+        "w-bungo-stray-dogs-tanizaki-o1",
+        "w-bungo-stray-dogs-kyoka-o1",
+        "w-bungo-stray-dogs-kyoka-o2",
+        "w-bungo-stray-dogs-koyo-o2",
+        "w-bungo-stray-dogs-ogai-o2",
+        "w-bungo-stray-dogs-kajii-o2",
+        "w-bungo-stray-dogs-q-o1",
+        "w-bungo-stray-dogs-ango-o2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "作品と異能力のつながり方は四通り",
+      "anchor": "patterns"
+    },
+    {
+      "type": "paragraph",
+      "text": "並べてみると、作品から異能力への変換には、いくつかの型があることがわかります。以下は編集部による整理です。",
+      "claimIds": ["bsdw-patterns"]
+    },
+    {
+      "type": "table",
+      "caption": "作品と異能力のつながり方（編集部の整理）",
+      "head": ["つながり方", "例", "説明"],
+      "rows": [
+        [
+          "作中の出来事をそのまま能力に",
+          "中島敦、梶井基次郎",
+          "虎への変身や檸檬の爆弾など、作品で起きる（空想される）ことが実際に起きる"
+        ],
+        [
+          "言葉の意味を能力に",
+          "宮沢賢治、与謝野晶子、福沢諭吉",
+          "「負けない丈夫な体」「死なないで」「人の上に人を造らず」という言葉が、頑丈さ、治癒、部下の異能を整える力になる"
+        ],
+        [
+          "題名の響きや像を能力に",
+          "谷崎潤一郎、太宰治、尾崎紅葉",
+          "『細雪』から雪、『人間失格』から「異能力者としての資格を失わせる」力、『金色夜叉』から夜叉の姿と、筋書きより題名が生きている"
+        ],
+        [
+          "作家の仕事を人物に",
+          "江戸川乱歩",
+          "探偵小説を書いた作家が、異能をもたない名探偵として登場する"
+        ]
+      ],
+      "claimIds": [
+        "w-bungo-stray-dogs-atsushi-o1",
+        "w-bungo-stray-dogs-kajii-o2",
+        "w-bungo-stray-dogs-kenji-o1",
+        "w-bungo-stray-dogs-yosano-o1",
+        "w-bungo-stray-dogs-fukuzawa-o1",
+        "w-bungo-stray-dogs-tanizaki-w2",
+        "w-bungo-stray-dogs-dazai-w2",
+        "w-bungo-stray-dogs-koyo-w2",
+        "w-bungo-stray-dogs-rampo-w2",
+        "bsdw-patterns"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原作を読むと重みが増す異能力：与謝野晶子と中島敦",
+      "anchor": "depth"
+    },
+    {
+      "type": "paragraph",
+      "text": "[与謝野晶子](/characters/bungo-stray-dogs-yosano/)の異能は、傷を完全に治す力です。ところが作中では、その力で回復させた負傷兵が何度も戦場へ送り返されました。元の詩は、旅順を囲む軍にいる弟を案じ、親は人を殺して死ねと育てたのか、と問いかけるものです。「死なないで」という願いが兵士を戦わせ続ける道具になる、という展開は、詩の言葉を裏返した残酷な設定といえます。",
+      "claimIds": [
+        "w-bungo-stray-dogs-yosano-w1",
+        "w-bungo-stray-dogs-yosano-w2",
+        "w-bungo-stray-dogs-yosano-o1",
+        "w-bungo-stray-dogs-yosano-o2",
+        "bsdw-depth"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "[中島敦](/characters/bungo-stray-dogs-atsushi/)は、虎の力を少しずつ使いこなせるようになります。いっぽう「山月記」の李徴は、人の心を失っていき、最後は月に向かって吠えて草むらへ消えます。原作では戻れなかった道を、作品の敦は引き返してくる。同じ虎でも、向かう方向は正反対です。",
+      "claimIds": [
+        "w-bungo-stray-dogs-atsushi-w2",
+        "w-bungo-stray-dogs-atsushi-o1",
+        "w-bungo-stray-dogs-atsushi-o2",
+        "bsdw-depth"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "実在の文豪と違うところ",
+      "anchor": "differences"
+    },
+    {
+      "type": "paragraph",
+      "text": "借りているのは名前と作品で、人物の設定は大きく変えられています。[尾崎紅葉](/characters/bungo-stray-dogs-koyo/)は実在の人物は男性ですが、作中では着物姿の女性です。[福沢諭吉](/characters/bungo-stray-dogs-fukuzawa/)は元暗殺剣士の探偵社社長、[森鷗外](/characters/bungo-stray-dogs-ogai/)はポートマフィアの首領。作家の伝記としてではなく、作品への入り口として読むのがよさそうです。",
+      "claimIds": [
+        "w-bungo-stray-dogs-koyo-w1",
+        "w-bungo-stray-dogs-koyo-w3",
+        "w-bungo-stray-dogs-fukuzawa-w1",
+        "w-bungo-stray-dogs-ogai-w1",
+        "bsdw-diff"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "bsdw-list",
+      "text": "異能力と元ネタの場面の対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-bungo-stray-dogs-dazai-w3",
+      "text": "名前は小説家・太宰治と同じで、異能の名は同名の小説『人間失格』に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-fukuzawa-w3",
+      "text": "名前は福沢諭吉と同じで、異能の名は『学問のすゝめ』の一節に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-atsushi-w2",
+      "text": "異能「月下獣」は大柄な白虎に変身する能力で、銃弾を通さず、体を失っても高速で再生する。はじめは虎でいる間の記憶がなかったが、入社後は体の一部だけを変化させるなど制御できるようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-atsushi-w3",
+      "text": "名前は実在の小説家・中島敦と同じで、異能の名は短編「山月記」に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-dazai-w2",
+      "text": "異能「人間失格」は、直接触れたあらゆる異能を無効にする。本人の意思とは関係なく働き、自分に利のある異能まで打ち消してしまう。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-akutagawa-w2",
+      "text": "異能「羅生門」は、外套を不定形で何でも喰らう「黒獣」に変えて操る能力。敵を切り裂く矛にも、攻撃を防ぐ盾にもなる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-akutagawa-w3",
+      "text": "名前は小説家・芥川龍之介と同じで、異能の名は同名の短編小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-chuya-w2",
+      "text": "異能「汚れつちまつた悲しみに」は、触れたものの重力の向きと強さを操る。「汚濁」形態では強大な力を得るが、理性を失い、死ぬまで暴走し続ける。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-chuya-w3",
+      "text": "名前は中原中也と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-yosano-w2",
+      "text": "異能「君死給勿」は、自他の外傷を完全に治す能力。ただし、瀕死の人間にしか使えない。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-yosano-w3",
+      "text": "名前は歌人・与謝野晶子と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-rampo-w2",
+      "text": "「超推理」は、福沢からもらった眼鏡をかけて事件の真相を解明する力。実際は人並み外れた推理力であり、異能ではない。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kenji-w2",
+      "text": "異能「雨ニモマケズ」は怪力と頑丈さを得る能力。自動車を片手で投げ、無数の銃弾を受けても平然としている。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kenji-w3",
+      "text": "名前は宮沢賢治と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-fukuzawa-w2",
+      "text": "異能「人上人不造」は、異能の出力を調整して制御できるようにする能力で、自分の部下にだけ働く。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-tanizaki-w2",
+      "text": "異能「細雪」は、周囲に雪を降らせ、その空間をスクリーンのようにして幻影を映す能力。直接の攻撃力はないが、潜入や暗殺に向いている。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-tanizaki-w3",
+      "text": "名前は谷崎潤一郎と同じで、異能の名はその小説に由来する。妹ナオミの名は『痴人の愛』の登場人物に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kyoka-w2",
+      "text": "異能「夜叉白雪」は、仕込み杖を持つ白い甲冑武者姿の女性を召喚する。母から死の間際に譲られたもので、探偵社に入る前は携帯電話から聞こえる指示にだけ従っていた。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kyoka-w3",
+      "text": "名前は泉鏡花と同じで、異能の名は『夜叉ヶ池』と、そこに登場する竜神・白雪姫に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-koyo-w2",
+      "text": "異能「金色夜叉」は、鏡花の「夜叉白雪」と同じく甲冑武者姿の女性を使役する能力で、自分の意思で操作できる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-koyo-w3",
+      "text": "名前は尾崎紅葉と同じで、異能の名はその未完の小説に由来する。実在の人物は男性だが、作品では女性として登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ogai-w2",
+      "text": "異能「ヰタ・セクスアリス」は、異能生命体エリスを作り出す能力。エリスの性格は鷗外が設定している。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ogai-w3",
+      "text": "名前は森鷗外と同じで、異能の名はその小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kajii-w2",
+      "text": "異能「檸檬爆弾」は、レモン形爆弾による爆発のダメージを受けない能力。その理由は、檸檬が美しき紡錘形だからとされる。爆弾はすべて本人の手作りである。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kajii-w3",
+      "text": "名前は梶井基次郎と同じで、異能の名は短編小説「檸檬」に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-q-w2",
+      "text": "異能「ドグラ・マグラ」は、自分を傷つけた相手を呪う能力。Qの持つ人形が壊されると呪いが発動し、相手は幻覚に冒されて周囲の人を襲う。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-q-w3",
+      "text": "名前は夢野久作と同じで、異能の名はその小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ango-w2",
+      "text": "異能「堕落論」は、物に残った「記憶」を読み取る記憶抽出能力である。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ango-w3",
+      "text": "名前は坂口安吾と同じで、異能の名はその随筆に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-atsushi-o1",
+      "text": "「山月記」の李徴は詩人として名を成すことを望んだが果たせず、虎に変わる。兎を見た途端に自分の中の人間が姿を消し、気づくと口が兎の血に塗れていたと語る。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "李徴の告白の場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-dazai-o2",
+      "text": "葉蔵は脳病院に入れられ、「人間、失格。もはや、自分は、完全に、人間で無くなりました」と記す。",
+      "classification": "fact",
+      "sourceIds": ["dazai-ningen-shikkaku"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第三の手記"
+    },
+    {
+      "id": "w-bungo-stray-dogs-akutagawa-o1",
+      "text": "「羅生門」の下人は、生きるために死人の髪を抜くという老婆の言葉を聞き、「己もそうしなければ、饑死をする体なのだ」と言って着物を剥ぎ取る。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-rashomon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末の場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-chuya-o1",
+      "text": "「汚れつちまつた悲しみに……」では、汚れてしまった悲しみに今日も小雪が降りかかり、風が吹きすぎる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第一連"
+    },
+    {
+      "id": "w-bungo-stray-dogs-chuya-o2",
+      "text": "詩の中の悲しみは、何も望まず願わず、倦怠のうちに死を夢みる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第三連"
+    },
+    {
+      "id": "w-bungo-stray-dogs-yosano-o1",
+      "text": "「君死にたまふことなかれ」は、旅順口包囲軍の中にいる弟を嘆いて書かれ、「君死にたまふことなかれ」とくり返し呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」詞書と第一連・第二連"
+    },
+    {
+      "id": "w-bungo-stray-dogs-rampo-o1",
+      "text": "「D坂の殺人事件」の明智小五郎は、一番いい探偵法は、心理的に人の心の奥底を見抜くことだと語る。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "（下）推理"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kenji-o1",
+      "text": "〔雨ニモマケズ〕は、雨や風、雪や夏の暑さにも負けない「丈夫ナカラダ」をもち、欲がなく、いつも静かに笑っている人を描く。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-ame-nimo-makezu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "w-bungo-stray-dogs-fukuzawa-o1",
+      "text": "『学問のすすめ』は「天は人の上に人を造らず人の下に人を造らず」という言葉で始まり、人は生まれながらに同じ位であるとする。",
+      "classification": "fact",
+      "sourceIds": ["fukuzawa-gakumon-no-susume"],
+      "verificationStatus": "verified",
+      "sourceLocation": "初編 冒頭"
+    },
+    {
+      "id": "w-bungo-stray-dogs-tanizaki-o1",
+      "text": "『細雪』には鶴子・幸子・雪子・妙子の姉妹が登場する。",
+      "classification": "fact",
+      "sourceIds": ["tanizaki-sasameyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "下巻 冒頭近くの手紙の場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kyoka-o1",
+      "text": "『夜叉ヶ池』の白雪姫は夜叉ヶ池の主である。竜神は人間と約束を交わしており、人間は約束を忘れさせないため一昼夜に三度、鐘を撞き続けている。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "登場人物表、萩原晃が伝説を語る場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kyoka-o2",
+      "text": "白雪姫は剣ヶ峰千蛇ヶ池の若君に焦がれているが、鐘が撞かれるかぎり、人間との約束のために思いどおりに動けない。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "池の眷属たちの場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-koyo-o2",
+      "text": "宮との別れのあと、間貫一は鰐淵直行のもとに身を寄せ、高利貸しの手代となる。",
+      "classification": "fact",
+      "sourceIds": ["ozaki-konjiki-yasha"],
+      "verificationStatus": "verified",
+      "sourceLocation": "中編"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ogai-o2",
+      "text": "金井は、自分の性欲がどう芽生えてどう発展したかを考えたことがないとして、その歴史を書いてみようと思い立つ。",
+      "classification": "fact",
+      "sourceIds": ["ogai-vita-sexualis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "執筆を思い立つ場面"
+    },
+    {
+      "id": "w-bungo-stray-dogs-kajii-o2",
+      "text": "「私」は檸檬を丸善に置いたまま外へ出て、黄金色に輝く恐ろしい爆弾を仕掛けた悪漢が自分で、丸善が大爆発するのだったらと空想する。",
+      "classification": "fact",
+      "sourceIds": ["kajii-lemon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末"
+    },
+    {
+      "id": "w-bungo-stray-dogs-q-o1",
+      "text": "『ドグラ・マグラ』の「私」は時計の音で目覚めるが、過去の記憶を失っており、自分のいる場所が監獄か精神病院かと疑う。",
+      "classification": "fact",
+      "sourceIds": ["yumeno-dogra-magra"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ango-o2",
+      "text": "「堕落論」は、堕落という母胎によって初めて人間が誕生したとし、「生きよ堕ちよ」と呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["ango-darakuron"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤"
+    },
+    {
+      "id": "bsdw-patterns",
+      "text": "作品と異能力のつながり方を四つに分けたのは編集部の整理で、作者の説明ではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-bungo-stray-dogs-yosano-w1",
+      "text": "与謝野晶子は武装探偵社で医務を担う25歳の女性で、死を軽く考える者を嫌う。14年前の大戦末期に軍に徴用され、異能で回復させた負傷兵が何度も戦場へ送り返された過去をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-yosano-o2",
+      "text": "詩は、親が刃を握らせて人を殺せと教えたか、人を殺して死ねと二十四歳まで育てたか、と問いかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」第一連"
+    },
+    {
+      "id": "bsdw-depth",
+      "text": "与謝野晶子の詩と治癒の異能、李徴と敦の対比は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-bungo-stray-dogs-atsushi-o2",
+      "text": "李徴は、人間は誰でも猛獣使いであり、自分の場合は「尊大な羞恥心」が猛獣、すなわち虎だったと語る。最後は白く光を失った月を仰いで咆哮し、叢に姿を消す。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤と結末"
+    },
+    {
+      "id": "w-bungo-stray-dogs-koyo-w1",
+      "text": "尾崎紅葉は着物姿の26歳の女性で、ポートマフィアの幹部。鏡花の姉貴分として彼女を溺愛する。自身も裏社会から逃げ出そうとした過去があり、希望と愛を嫌う。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-fukuzawa-w1",
+      "text": "福沢諭吉は武装探偵社の社長を務める45歳の男性。平等を好み、封建制度を嫌う。武道の達人で、かつては政府最強の暗殺剣士だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-bungo-stray-dogs-ogai-w1",
+      "text": "森鷗外は元医師で、ポートマフィアの首領を務める40歳の男性。常に冷静で、その時点での最適解を導き出す。大戦末期には軍医だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bsdw-diff",
+      "text": "作家の伝記ではなく作品への入り口として読むという見方は編集部の考えである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

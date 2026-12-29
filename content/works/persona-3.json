@@ -12,7 +12,15 @@
   "synopsis": "主人公は、月光館学園に転入してきた高校2年生。学生寮に着いた最初の夜、時計の針が深夜0時を指したとき、町は不気味な緑の光に包まれ、主人公は影時間を体験します。\n\n数日後、寮が巨大なシャドウに襲われます。追い詰められた主人公は、銃の形をした道具「召喚器」を自分のこめかみに当てて引き金を引き、竪琴を背負ったペルソナ「オルフェウス」を呼び出しました。こうして主人公は特別課外活動部に加わり、仲間たちとともにタルタロスの探索に挑むことになります。",
   "mythologyIds": ["greek", "egyptian"],
   "articleIds": [],
-  "sourceIds": ["work-persona-3"],
+  "sourceIds": [
+    "work-persona-3",
+    "ovid-metamorphoses",
+    "herodotus-histories",
+    "plutarch-isis-osiris",
+    "apollodorus-library",
+    "homer-iliad",
+    "hesiod-theogony"
+  ],
   "highlights": [
     {
       "title": "最初のペルソナは「オルフェウス」",
@@ -32,5 +40,410 @@
     "pageUrl": "https://p3re.jp/",
     "label": "『ペルソナ３ リロード』公式サイト",
     "copyright": "©ATLUS ©SEGA All rights reserved."
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "仲間のペルソナと元ネタ早見表",
+      "anchor": "personas"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ペルソナ3』の仲間がもつペルソナは、多くがギリシャ神話の神や英雄の名をもちます。物語の途中で別のペルソナに変わる仲間もいて、その変わり方にも神話の知識が生かされています。ここから先は、物語の結末に触れます。",
+      "claimIds": ["p3w-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『ペルソナ3』の登場人物・ペルソナと元ネタ",
+      "head": [
+        "キャラクター",
+        "ペルソナ（変化前→変化後）",
+        "元ネタ",
+        "重なるところ"
+      ],
+      "rows": [
+        [
+          "[主人公](/characters/persona-3-protagonist/)",
+          "オルフェウス→タナトス、メサイアほか",
+          "[オルフェウス](/figures/orpheus/)",
+          "死の世界へ踏みこむ"
+        ],
+        [
+          "[岳羽ゆかり](/characters/persona-3-yukari-takeba/)",
+          "イオ→イシス",
+          "[イシス](/figures/isis/)",
+          "古代に姿が同じとされた二者"
+        ],
+        [
+          "[伊織順平](/characters/persona-3-junpei/)",
+          "ヘルメス→トリスメギストス",
+          "[ヘルメス](/figures/hermes/)と[トト](/figures/thoth/)",
+          "ヘルメスとトトの同一視"
+        ],
+        [
+          "[真田明彦](/characters/persona-3-akihiko-sanada/)",
+          "ポリデュークス→カエサル",
+          "[ポリュデウケス](/figures/polydeuces/)",
+          "拳闘の名手"
+        ],
+        [
+          "[荒垣真次郎](/characters/persona-3-shinjiro-aragaki/)",
+          "カストール",
+          "[カストル](/figures/castor/)",
+          "先に命を落とす双子"
+        ],
+        [
+          "[アイギス](/characters/persona-3-aigis/)",
+          "パラディオン→アテナ",
+          "[アテナ](/figures/athena/)",
+          "名前は女神の防具から"
+        ],
+        [
+          "[コロマル](/characters/persona-3-koromaru/)",
+          "ケルベロス",
+          "[ケルベロス](/figures/cerberus/)",
+          "主人の場所を守る犬"
+        ]
+      ],
+      "claimIds": [
+        "w-p3-hero-work-orpheus",
+        "w-p3-hero-myth-descent",
+        "w-p3-yukari-work-persona",
+        "w-p3-yukari-myth",
+        "w-p3-junpei-work",
+        "w-p3-junpei-myth-thoth",
+        "w-p3-akihiko-work-persona",
+        "w-p3-akihiko-myth",
+        "w-p3-shinji-work-persona",
+        "w-p3-shinji-myth-death",
+        "w-p3-aigis-work-persona",
+        "w-p3-aigis-myth",
+        "w-p3-koro-work-persona",
+        "w-p3-koro-work",
+        "w-p3-koro-myth",
+        "p3w-list"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "変化のしくみ：ギリシャからエジプトへ",
+      "anchor": "evolution"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゆかりのイオがイシスに、順平のヘルメスがトリスメギストスに変わるのは、偶然ではなさそうです。古代の歴史家ヘロドトスは、牝牛の角をもつイシスの像は、ギリシャ人の描くイオとまったく同じだと書きました。プルタルコスは、エジプトの神トトをヘルメスの名で呼んでいます。どちらの変化も、ギリシャの神話がエジプトの神と重ねられてきた歴史をなぞっています。",
+      "claimIds": [
+        "w-p3-yukari-work-persona",
+        "w-p3-yukari-myth",
+        "w-p3-junpei-work",
+        "w-p3-junpei-myth-thoth",
+        "w-p3-junpei-cmp",
+        "w-p3-yukari-cmp",
+        "p3w-egypt"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "アイギスの変化は、持ち物から持ち主へ向かいます。アイギスは、アテナが戦場で身につけた防具の名です。道具として造られた彼女が、最後に女神アテナそのものを得る。自分の心を見つけていく物語と、よく響き合う変化です。",
+      "claimIds": [
+        "w-p3-aigis-work",
+        "w-p3-aigis-work-persona",
+        "w-p3-aigis-myth",
+        "w-p3-aigis-cmp",
+        "p3w-aigis"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "死の神話でできた世界",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "舞台の側にも、死にまつわる名が並びます。[ニュクス](/characters/persona-3-nyx/)は、死（タナトス）と眠り（ヒュプノス）を生んだ夜の女神です。[タルタロス](/characters/persona-3-tartarus/)は、天から大地までと同じだけ深い、地の底の奈落でした。作品はそれを、深夜にそびえる塔へとひっくり返しています。下りるはずの奈落を登っていく、という逆さまの構造です。",
+      "claimIds": [
+        "w-p3-nyx-work",
+        "w-p3-nyx-myth",
+        "w-p3-tar-work",
+        "w-p3-tar-myth",
+        "w-p3-tar-cmp"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "その頂で迎える結末は、オルフェウスの神話の書き直しとしても読めます。神話のオルフェウスは死の国から妻を連れ戻せず、一人で帰ってきました。主人公は逆に、自分の命を封印に変え、残る人々を生の側に送り返します。",
+      "claimIds": [
+        "w-p3-hero-myth-look",
+        "w-p3-hero-work-seal",
+        "w-p3-hero-cmp",
+        "p3w-orpheus"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "真田と荒垣に重ねられた双子の神話など、一人ひとりの詳しい比較は[ペルソナ3とギリシャ神話の記事](/articles/persona-3-greek-mythology/)にまとめています。",
+      "claimIds": ["w-p3-shinji-cmp", "w-p3-akihiko-cmp"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "p3w-list",
+      "text": "ペルソナと元ネタの対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-hero-work-orpheus",
+      "text": "主人公の最初のペルソナはオルフェウスで、のちにタナトス、メサイア、オルフェウス・改などに変化する。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。 作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-p3-hero-myth-descent",
+      "text": "エウリュディケが毒蛇に嚙まれて死ぬと、オルフェウスは冥界に下り、ペルセポネとプルートの前で竪琴を奏でて妻を返してほしいと歌った。亡霊たちも涙を流した。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.1–49"
+    },
+    {
+      "id": "w-p3-yukari-work-persona",
+      "text": "岳羽ゆかりのペルソナはイオ → イシスと変化する。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-yukari-myth",
+      "text": "イシスの像は牝牛の角をもつ女性の姿で、ギリシャ人がイオを描くのとまったく同じである。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』2.41"
+    },
+    {
+      "id": "w-p3-junpei-work",
+      "text": "伊織順平のペルソナは魔術師のアルカナのヘルメスで、のちにトリスメギストスを得る。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-junpei-myth-thoth",
+      "text": "プルタルコスは、エジプトの神トトをヘルメスの名で呼んでいる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』12–13章"
+    },
+    {
+      "id": "w-p3-akihiko-work-persona",
+      "text": "真田明彦のペルソナはポリデュークス → カエサルと変化する。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-akihiko-myth",
+      "text": "レダの息子のうち、カストルは戦いの術を、ポリュデウケスは拳闘の術を修め、二人はディオスクロイと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "w-p3-shinji-work-persona",
+      "text": "荒垣真次郎のペルソナはカストール。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-shinji-myth-death",
+      "text": "リュンケウスがカストルを見つけてイダスに知らせ、イダスはカストルを殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "w-p3-aigis-work-persona",
+      "text": "アイギスのペルソナはパラディオン → アテナと変化する。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-aigis-myth",
+      "text": "アテナは戦場に向かう際、ゴルゴンの首のあるアイギスを肩にかけた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.733–742"
+    },
+    {
+      "id": "w-p3-koro-work-persona",
+      "text": "コロマルのペルソナはケルベロス。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-koro-work",
+      "text": "コロマルは人語を理解するアルビノの柴犬。長鳴神社の神主に飼われていたが、神主を事故で亡くした後は野良犬として過ごし、神社に現れたシャドウとの戦闘でペルソナ能力が覚醒した。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-koro-myth",
+      "text": "ケルベロスはエキドナとテュポンの子で、青銅の声をもつ五十の頭の、ハデスの犬である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』310–312行"
+    },
+    {
+      "id": "w-p3-junpei-cmp",
+      "text": "トリスメギストスへの変化は、ヘルメスとトトの同一視を踏まえたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-yukari-cmp",
+      "text": "イオからイシスへの変化は、古代から両者が結びつけられてきたことと対応する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品の意図は確認できないため、一致の指摘にとどめる。"
+    },
+    {
+      "id": "p3w-egypt",
+      "text": "ペルソナの変化をギリシャとエジプトの神の同一視と結びつける見方は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-aigis-work",
+      "text": "アイギスは桐条グループがシャドウ制圧を目的として製作した少女型戦闘用ロボット。自我を与えられているためペルソナを召喚できる。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-aigis-cmp",
+      "text": "名前の元であるアテナが最終的なペルソナとなり、名前とペルソナが結びついている。パラディオンはトロイアのパラス・アテナ像の名である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "パラディオンについては一般的な解説による。"
+    },
+    {
+      "id": "p3w-aigis",
+      "text": "持ち物の名から持ち主の女神への変化を、心を得る物語と重ねる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-nyx-work",
+      "text": "太古この星に死なるものを授けたシャドウの母たる存在「ニュクス」が目覚めれば、地球の全ての生命は「影人間」となり死滅する。望月綾時は「宣告者」であり、タルタロスの頂上にニュクスが現れて世界が終わる日は1月31日だという。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-nyx-myth",
+      "text": "カオスからエレボスと黒い夜（ニュクス）が生まれた。夜は、忌まわしいモロス（定め）と黒いケール、タナトス（死）を生み、ヒュプノス（眠り）と夢の一族を生んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』123行、211–212行"
+    },
+    {
+      "id": "w-p3-tar-work",
+      "text": "本作のダンジョンは「タルタロス」と呼ばれる巨大な塔のみで、入る度に構造が変わり、日付の経過によって封鎖が解かれる。ダンジョンの名前（タルタロス）はギリシア神話をモチーフにしている。タルタロスの頂上に「ニュクス」が現れて世界が終わるとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。"
+    },
+    {
+      "id": "w-p3-tar-myth",
+      "text": "青銅の金床を天から落とせば9日9夜落ちて10日目に大地に着き、大地から落とせば9日9夜落ちて10日目にタルタロスに着く。ティタンたちは霧深い暗闇の中、タルタロスに閉じ込められた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』720–735行"
+    },
+    {
+      "id": "w-p3-tar-cmp",
+      "text": "地の底の奈落の名を、作品は天へ伸びる塔に与えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-hero-myth-look",
+      "text": "地上に出るまで振り返ってはならないという条件を破り、オルフェウスが振り返ると、エウリュディケは冥界に引き戻された。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.50–63"
+    },
+    {
+      "id": "w-p3-hero-work-seal",
+      "text": "主人公は宇宙のアルカナ「ユニバース」を用いた「大いなる封印」で、自らの命を封印としてニュクスを封じた。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「ペルソナ3」の記述で確認。 作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-p3-hero-cmp",
+      "text": "死の世界に下った英雄オルフェウスの姿は、死と向き合い命を懸けて世界を守る主人公の物語と重ねて読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品の意図は確認できないため、筆者の読みとして示す。"
+    },
+    {
+      "id": "p3w-orpheus",
+      "text": "結末をオルフェウスの神話の書き直しとみる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-p3-shinji-cmp",
+      "text": "先に命を落とすカストルを荒垣に、残されるポリュデウケスを真田に当てる配役は、双子の神話の結末と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品の意図は確認できないため、共通点の指摘にとどめる。"
+    },
+    {
+      "id": "w-p3-akihiko-cmp",
+      "text": "ボクシング部主将の真田に拳闘の名手のペルソナ、幼なじみの荒垣にその双子のカストルが当てられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

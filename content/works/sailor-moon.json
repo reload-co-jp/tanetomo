@@ -33,5 +33,509 @@
     "apollodorus-library",
     "homer-iliad"
   ],
-  "imageIds": []
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "セーラー戦士の元ネタ早見表：惑星とギリシャ・ローマの神々",
+      "anchor": "warriors"
+    },
+    {
+      "type": "paragraph",
+      "text": "セーラー戦士の名前は、守護星の英語名です。惑星の英語名の多くはローマ神話の神々に由来し、その神々はギリシャ神話の神々と同じ神とみなされてきました。戦士ごとに、守護星、神の名、原典での役割を並べました。",
+      "claimIds": ["smw-names"]
+    },
+    {
+      "type": "table",
+      "caption": "セーラー戦士の守護星と元ネタの神",
+      "head": [
+        "戦士",
+        "守護星",
+        "ローマの神",
+        "ギリシャの神",
+        "原典での役割",
+        "作中での肩書き"
+      ],
+      "rows": [
+        [
+          "[セーラームーン](/characters/sailor-moon-tsukino-usagi/)",
+          "月",
+          "—",
+          "[セレネ](/figures/selene/)",
+          "月の女神。エンデュミオンに恋をする",
+          "愛と正義の戦士"
+        ],
+        [
+          "[セーラーマーキュリー](/characters/sailor-moon-mercury/)",
+          "水星",
+          "メルクリウス",
+          "[ヘルメス](/figures/hermes/)",
+          "神々の伝令。竪琴を発明する",
+          "知の戦士"
+        ],
+        [
+          "[セーラーマーズ](/characters/sailor-moon-mars/)",
+          "火星",
+          "マルス",
+          "[アレス](/figures/ares/)",
+          "争いと戦いを好む軍神",
+          "戦いの戦士"
+        ],
+        [
+          "[セーラージュピター](/characters/sailor-moon-jupiter/)",
+          "木星",
+          "ユピテル",
+          "[ゼウス](/figures/zeus/)",
+          "雷を武器に天空を治める",
+          "保護の戦士"
+        ],
+        [
+          "[セーラーヴィーナス](/characters/sailor-moon-venus/)",
+          "金星",
+          "ウェヌス",
+          "[アフロディテ](/figures/aphrodite/)",
+          "海の泡から生まれた愛の女神",
+          "愛の戦士"
+        ],
+        [
+          "[セーラーウラヌス](/characters/sailor-moon-uranus/)",
+          "天王星",
+          "—",
+          "[ウラノス](/figures/ouranos/)",
+          "大地をおおう天",
+          "飛翔の戦士"
+        ],
+        [
+          "[セーラーネプチューン](/characters/sailor-moon-neptune/)",
+          "海王星",
+          "ネプトゥヌス",
+          "[ポセイドン](/figures/poseidon/)",
+          "くじで海を得た神",
+          "抱擁の戦士"
+        ],
+        [
+          "[セーラープルート](/characters/sailor-moon-pluto/)",
+          "冥王星",
+          "—（ギリシャ名プルトン）",
+          "[ハデス](/figures/hades/)",
+          "くじで冥界を得た神",
+          "変革の戦士"
+        ],
+        [
+          "[セーラーサターン](/characters/sailor-moon-saturn/)",
+          "土星",
+          "サトゥルヌス",
+          "[クロノス](/figures/cronus/)",
+          "子に王座を奪われた神々のかつての王",
+          "破滅と誕生の戦士"
+        ]
+      ],
+      "claimIds": [
+        "w-sailor-moon-tsukino-usagi-w1",
+        "w-sailor-moon-tsukino-usagi-o1",
+        "w-sailor-moon-mercury-w2",
+        "w-sailor-moon-mercury-o1",
+        "w-sailor-moon-mercury-o2",
+        "w-sailor-moon-mercury-cmp",
+        "w-sailor-moon-mars-w2",
+        "w-sailor-moon-mars-o2",
+        "w-sailor-moon-mars-cmp",
+        "w-sailor-moon-jupiter-w2",
+        "w-sailor-moon-jupiter-o1",
+        "w-sailor-moon-jupiter-cmp",
+        "w-sailor-moon-venus-w2",
+        "w-sailor-moon-venus-o1",
+        "w-sailor-moon-venus-cmp",
+        "w-sailor-moon-uranus-w2",
+        "w-sailor-moon-uranus-o1",
+        "w-sailor-moon-neptune-w2",
+        "w-sailor-moon-neptune-o1",
+        "w-sailor-moon-neptune-cmp",
+        "w-sailor-moon-pluto-w2",
+        "w-sailor-moon-pluto-o1",
+        "w-sailor-moon-saturn-w2",
+        "w-sailor-moon-saturn-o1",
+        "w-sailor-moon-saturn-cmp",
+        "smw-names"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前は神話から、力は漢字から",
+      "anchor": "kanji"
+    },
+    {
+      "type": "paragraph",
+      "text": "ここで気になるのが、水星の戦士が「水」、火星の戦士が「火」の力を使うことです。元ネタのヘルメスは伝令の神で、水の神ではありません。アレスも戦いの神で、火の神ではありません。戦士の力は神話よりも、「水星」「火星」という日本語の漢字から来ていると考えると、すっきり説明できます。本名も水野、火野、木野と、同じ字が入っています。",
+      "claimIds": [
+        "w-sailor-moon-mercury-w1",
+        "w-sailor-moon-mercury-w2",
+        "w-sailor-moon-mercury-o1",
+        "w-sailor-moon-mars-w1",
+        "w-sailor-moon-mars-w2",
+        "w-sailor-moon-mars-o2",
+        "w-sailor-moon-jupiter-w1",
+        "smw-kanji"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "いっぽう、木野まことの雷は、漢字の「木」からは出てきません。こちらは雷を武器とするゼウスの力です。海王みちるの海も、漢字と神話の両方に重なります。戦士ごとに、漢字に寄せた力と神話に寄せた力が混ざっているのが、この作品の面白いところです。",
+      "claimIds": [
+        "w-sailor-moon-jupiter-w2",
+        "w-sailor-moon-jupiter-o1",
+        "w-sailor-moon-neptune-w2",
+        "w-sailor-moon-neptune-o1",
+        "smw-kanji"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "うさぎと衛の恋は、月の女神と眠る青年の物語",
+      "anchor": "endymion"
+    },
+    {
+      "type": "paragraph",
+      "text": "[月野うさぎ](/characters/sailor-moon-tsukino-usagi/)の前世は月の王女セレニティ、[地場衛](/characters/sailor-moon-chiba-mamoru/)の前世は地球国の王子エンディミオンです。ギリシャ神話にも、月の女神と、地上の美しい青年エンデュミオンの恋があります。ただし結末はまるで違います。神話の青年は、ゼウスに望みを問われ、老いることのない永遠の眠りを選びました。",
+      "claimIds": [
+        "w-sailor-moon-tsukino-usagi-w2",
+        "w-sailor-moon-tsukino-usagi-w3",
+        "w-sailor-moon-chiba-mamoru-w2",
+        "w-sailor-moon-chiba-mamoru-o2"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "青年が眠りについて止まってしまう神話の恋に対し、作品の二人は生まれ変わって出会い直します。30世紀の未来では、衛はキング・エンディミオンを名のっています。止まった恋を、転生によって先へ進めた物語と読むこともできそうです。",
+      "claimIds": [
+        "w-sailor-moon-chiba-mamoru-w3",
+        "w-sailor-moon-chiba-mamoru-o2",
+        "smw-endymion"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "外部太陽系の戦士は、神話の王座をめぐる一族",
+      "anchor": "outer"
+    },
+    {
+      "type": "paragraph",
+      "text": "天王星、土星、海王星、冥王星の四人の元ネタは、神話では一つの家族です。クロノス（サターン）は父ウラノスを大鎌で傷つけ、その子のハデス、ポセイドン、ゼウスの世代に敗れました。王座を奪い合った三世代が、作品では仲間として肩を並べています。ギリシャとローマの神々の対応関係は[ギリシャ神話とローマ神話の違い](/articles/greek-and-roman-mythology/)でくわしく紹介しています。",
+      "claimIds": [
+        "w-sailor-moon-uranus-o2",
+        "w-sailor-moon-saturn-o1",
+        "w-sailor-moon-saturn-o2",
+        "w-sailor-moon-pluto-o1",
+        "smw-outer"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "smw-names",
+      "text": "惑星の英語名とローマの神、ギリシャの神の対応は一般に知られるもので、戦士ごとの整理は編集部による。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-tsukino-usagi-w1",
+      "text": "月野うさぎは、ドジで泣き虫な明るい少女。月を守護にもつ愛と正義の戦士セーラームーンに変身する、本作の主人公である。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-tsukino-usagi-o1",
+      "text": "テイアはヒュペリオンと結ばれ、太陽ヘリオス、月セレネ、曙エオスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』371–374行"
+    },
+    {
+      "id": "w-sailor-moon-mercury-w2",
+      "text": "水の星・水星を守護にもつ知の戦士セーラーマーキュリーに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-mercury-o1",
+      "text": "ゼウスはヘルメスを、自分と冥界の神々の伝令に任じた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "w-sailor-moon-mercury-o2",
+      "text": "ヘルメスは亀の甲羅に牛の腸の弦を張って竪琴を作り、撥も発明した。アポロンは竪琴の音を聞き、牛と引き換えにそれを得た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "w-sailor-moon-mercury-cmp",
+      "text": "水星の英語名マーキュリーは、ヘルメスにあたるローマの神メルクリウスに由来する。知の戦士という設定にも、この神の機知が重なって見える。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-mars-w2",
+      "text": "火の星・火星を守護にもつ戦いの戦士セーラーマーズに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-mars-o2",
+      "text": "オリュンポスで嘆くアレスに、ゼウスは、争いと戦いばかりを好むお前が神々のなかで最も憎いと言う。それでも、わが子であるため苦しみ続けさせはしなかった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889–898"
+    },
+    {
+      "id": "w-sailor-moon-mars-cmp",
+      "text": "火星の英語名マーズは、アレスにあたるローマの神マルスに由来する。西洋の軍神の星と日本の神社を一人の少女に重ねた点が、この作品らしい組み合わせになっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-jupiter-w2",
+      "text": "雷の星・木星を守護にもつ保護の戦士セーラージュピターに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-jupiter-o1",
+      "text": "ティタンとの戦いに際し、キュクロプスたちはゼウスに雷鳴と稲妻と雷霆を、プルトン（ハデス）に兜を、ポセイドンに三叉の矛を与えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "w-sailor-moon-jupiter-cmp",
+      "text": "木星の英語名ジュピターは、ゼウスにあたるローマの神ユピテルに由来する。「木」の字と「雷」の神話を両方生かした、漢字と神話の二重の由来をもつ戦士といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-venus-w2",
+      "text": "内部太陽系戦士のリーダーで、美の星・金星を守護にもつ愛の戦士セーラーヴィーナスに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-venus-o1",
+      "text": "アフロディテは海に漂う白い泡の中で育ち、キュプロス島に上がった。その足もとには草が生えた。乙女のささやき、ほほえみ、欺き、甘い喜びと愛を受けもつ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』190–206行"
+    },
+    {
+      "id": "w-sailor-moon-venus-cmp",
+      "text": "ヴィーナスは、アフロディテにあたるローマの女神ウェヌスの英語名。「戦いには向かない」とされた女神の名を戦士に与えたことで、愛のために戦うという作品の主題が際立つ。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-uranus-w2",
+      "text": "天空の星・天王星を守護にもつ飛翔の戦士セーラーウラヌスに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-uranus-o1",
+      "text": "ガイアは、自分と同じ大きさで自分をすっかりおおう、星のきらめく天ウラノスを産んだ。二人のあいだに、オケアノス、クレイオス、テミス、クロノスらが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』126–138行"
+    },
+    {
+      "id": "w-sailor-moon-neptune-w2",
+      "text": "深海の星・海王星を守護にもつ抱擁の戦士セーラーネプチューンに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-neptune-o1",
+      "text": "ポセイドンはクロノスとレアの子で、くじ引きによって海を得た。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "w-sailor-moon-neptune-cmp",
+      "text": "ネプチューンは、ポセイドンにあたるローマの神ネプトゥヌスの英語名。同じ海の神でも、荒れる海ではなく深海の静けさを選んだ解釈が特徴的である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-pluto-w2",
+      "text": "時空の星・冥王星を守護にもつ変革の戦士セーラープルートに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-pluto-o1",
+      "text": "ティタンに勝ったのち、神々はくじを引き、ゼウスは天空、ポセイドンは海、プルトン（ハデス）は冥界の支配を割り当てられた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "w-sailor-moon-saturn-w2",
+      "text": "沈黙の星・土星を守護にもつ破滅と誕生の戦士セーラーサターンに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-saturn-o1",
+      "text": "レアはクロノスとのあいだにヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。クロノスは自分の子に打ち倒される運命だと大地と天から聞き、生まれた子を次々に飲みこんだ。レアは末子ゼウスをクレタで産んで隠し、クロノスには産着に包んだ石を飲ませた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』453–491行"
+    },
+    {
+      "id": "w-sailor-moon-saturn-cmp",
+      "text": "サターンは、クロノスにあたるローマの神サトゥルヌスの英語名。古い時代を終わらせて次の世代を生んだ神の物語と、「破滅と誕生」という言葉はよく響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-mercury-w1",
+      "text": "水野亜美は、IQ300を超えると噂される天才少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-mars-w1",
+      "text": "火野レイは、火川神社の霊感少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-jupiter-w1",
+      "text": "木野まことは、男勝りな怪力少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "smw-kanji",
+      "text": "戦士の力に漢字由来のものと神話由来のものがあるという見方は編集部の考察で、作者の説明ではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-tsukino-usagi-w2",
+      "text": "月の王国「シルバー・ミレニアム」の王女プリンセス・セレニティの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-tsukino-usagi-w3",
+      "text": "恋人の地場衛は、地球国の王子プリンス・エンディミオンの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-chiba-mamoru-w2",
+      "text": "地球国の王子プリンス・エンディミオンの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-sailor-moon-chiba-mamoru-o2",
+      "text": "月の女神は、並外れて美しいエンデュミオンに恋をした。ゼウスが望むものを選ばせると、彼は不死不老のまま永遠に眠ることを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    },
+    {
+      "id": "w-sailor-moon-chiba-mamoru-w3",
+      "text": "30世紀の未来では、クリスタル・トーキョーの王キング・エンディミオンを名のっている。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "smw-endymion",
+      "text": "転生を、永遠の眠りで止まった神話の恋の続きとみる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-sailor-moon-uranus-o2",
+      "text": "クロノスは待ち伏せして父ウラノスの体の一部を大鎌で切り落とし、海へ投げこんだ。そこに生じた泡から、アフロディテが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』176–200行"
+    },
+    {
+      "id": "w-sailor-moon-saturn-o2",
+      "text": "ティタンたちはコットス、ブリアレオス、ギュゲスに打ち負かされ、天が地から離れているのと同じだけ大地の下にあるタルタロスへ投げこまれて、鎖につながれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』713–725行"
+    },
+    {
+      "id": "smw-outer",
+      "text": "外部太陽系の戦士の元ネタを三世代の一族としてまとめたのは編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

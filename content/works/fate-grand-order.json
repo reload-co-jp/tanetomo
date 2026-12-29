@@ -24,7 +24,24 @@
     "early-modern-japan"
   ],
   "articleIds": [],
-  "sourceIds": ["work-fate-grand-order"],
+  "sourceIds": [
+    "work-fate-grand-order",
+    "gilgamesh-epic",
+    "enuma-elish",
+    "sahagun-historia",
+    "mahabharata",
+    "tain-bo-cuailnge",
+    "malory-morte-darthur",
+    "gikeiki",
+    "taiheiki",
+    "shiji",
+    "suetonius-nero",
+    "tacitus-annals",
+    "joan-condemnation-trial",
+    "vasari-lives",
+    "hakluyt-famous-voyage",
+    "britannica-1911-marie-antoinette"
+  ],
   "highlights": [
     {
       "title": "すべての生命の母ティアマト",
@@ -46,5 +63,660 @@
   "officialImage": {
     "pageUrl": "https://www.fate-go.jp/",
     "copyright": "©TYPE-MOON / FGO PROJECT"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "サーヴァントの元ネタ早見表：神話・伝説・歴史",
+      "anchor": "servants"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/Grand Order』のサーヴァントの元ネタは、神話の神々、伝説や物語の英雄、実在した歴史上の人物に分けられます。元ネタの種類によって、もとの姿を伝える資料も、作品での変え方も異なります。タネトモで解説しているサーヴァントを、種類ごとに整理しました。",
+      "claimIds": ["fgow-kinds"]
+    },
+    {
+      "type": "table",
+      "caption": "神話・伝説が元ネタのサーヴァント",
+      "head": ["サーヴァント", "元ネタ", "伝える資料", "原典の姿"],
+      "rows": [
+        [
+          "[イシュタル](/characters/fgo-ishtar/)",
+          "[イシュタル](/figures/ishtar/)",
+          "『ギルガメシュ叙事詩』",
+          "ギルガメシュに求婚して断られ、天の牡牛を差し向ける"
+        ],
+        [
+          "[ティアマト](/characters/fgo-tiamat/)",
+          "[ティアマト](/figures/tiamat/)",
+          "『エヌマ・エリシュ』",
+          "怪物を生んで神々に挑み、マルドゥクに体を裂かれる"
+        ],
+        [
+          "[ケツァル・コアトル](/characters/fgo-quetzalcoatl/)",
+          "[ケツァルコアトル](/figures/quetzalcoatl/)",
+          "サアグン『諸事物概史』",
+          "風の神で、トゥーラで崇められた"
+        ],
+        [
+          "[テスカトリポカ](/characters/fgo-tezcatlipoca/)",
+          "[テスカトリポカ](/figures/tezcatlipoca/)",
+          "サアグン『諸事物概史』",
+          "目に見えない全能の神。人々を争わせる"
+        ],
+        [
+          "[アルジュナ](/characters/fgo-arjuna/)",
+          "[アルジュナ](/figures/arjuna/)",
+          "『マハーバーラタ』",
+          "弓ガーンディーヴァを得て、宿敵カルナを討つ"
+        ],
+        [
+          "[スカサハ](/characters/fgo-scathach/)",
+          "[スカアハ](/figures/scathach/)",
+          "『クアルンゲの牛捕り』",
+          "クー・フーリンに戦いの技を教える"
+        ],
+        [
+          "[メイヴ](/characters/fgo-medb/)",
+          "[メドヴ](/figures/medb/)",
+          "『クアルンゲの牛捕り』",
+          "牛を奪うために軍を起こし、クー・フーリンに阻まれる"
+        ],
+        [
+          "[マーリン](/characters/fgo-merlin/)",
+          "[マーリン](/figures/merlin/)",
+          "マロリー『アーサー王の死』",
+          "アーサーを導くが、恋した乙女に封じ込められる"
+        ],
+        [
+          "[武蔵坊弁慶](/characters/fgo-benkei/)",
+          "[弁慶](/figures/benkei/)",
+          "『義経記』",
+          "衣川で立ったまま死ぬ"
+        ],
+        [
+          "[渡辺綱](/characters/fgo-watanabe-no-tsuna/)",
+          "[渡辺綱](/figures/watanabe-no-tsuna/)",
+          "『太平記』",
+          "太刀で妖怪の腕を斬り落とす"
+        ]
+      ],
+      "claimIds": [
+        "w-fgo-ish-myth-proposal",
+        "w-fgo-ish-myth-bull",
+        "w-fgo-tia-myth-monsters",
+        "w-fgo-tia-myth-death",
+        "w-fgo-qc-myth-wind",
+        "w-fgo-tezcatlipoca-myth-war",
+        "w-fgo-tezcatlipoca-myth-almighty",
+        "w-fgo-arj-myth-gandiva",
+        "w-fgo-arj-myth-karna",
+        "w-fgo-sca-myth-teacher",
+        "w-fgo-medb-myth-tain",
+        "w-fgo-medb-myth-cu",
+        "w-fgo-merlin-myth-birth",
+        "w-fgo-merlin-myth-nimue",
+        "w-fgo-benkei-myth-death",
+        "w-fgo-tsuna-myth-arm"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "実在の人物が元ネタのサーヴァント",
+      "head": ["サーヴァント", "元ネタ", "伝える資料", "記録に残る姿"],
+      "rows": [
+        [
+          "[始皇帝](/characters/fgo-qin-shi-huang/)",
+          "[始皇帝](/figures/qin-shi-huang/)",
+          "『史記』",
+          "天下を統一し、「皇帝」「朕」の称を定める"
+        ],
+        [
+          "[項羽](/characters/fgo-xiang-yu/)",
+          "[項羽](/figures/xiang-yu/)",
+          "『史記』",
+          "秦を滅ぼして西楚の覇王を名のり、垓下で追いつめられる"
+        ],
+        [
+          "[ネロ・クラウディウス](/characters/fgo-nero/)",
+          "[ネロ](/figures/nero/)",
+          "スエトニウス『ネロ伝』",
+          "舞台に立って歌い、「黄金の館」を建てる"
+        ],
+        [
+          "[ブーディカ](/characters/fgo-boudica/)",
+          "[ブーディカ](/figures/boudica/)",
+          "タキトゥス『年代記』",
+          "ローマに反乱を起こし、敗れて毒を飲む"
+        ],
+        [
+          "[源頼光](/characters/fgo-raikou/)",
+          "[源頼光](/figures/minamoto-no-yorimitsu/)",
+          "『太平記』の説話",
+          "母に化けた牛鬼の首を斬る"
+        ],
+        [
+          "[ジャンヌ・ダルク〔オルタ〕](/characters/fgo-jeanne-alter/)",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
+          "処刑裁判の記録",
+          "剣より旗を好み、一人も殺したことはないと語る"
+        ],
+        [
+          "[レオナルド・ダ・ヴィンチ](/characters/fate-grand-order-da-vinci/)",
+          "[レオナルド・ダ・ヴィンチ](/figures/leonardo-da-vinci/)",
+          "ヴァザーリ『美術家列伝』",
+          "モナ・リザの肖像を4年かけて描き、未完のまま残す"
+        ],
+        [
+          "[フランシス・ドレイク](/characters/fgo-drake/)",
+          "[フランシス・ドレーク](/figures/francis-drake/)",
+          "『サー・フランシス・ドレイクの名高き航海』",
+          "世界を一周し、スペインの財宝船を捕らえる"
+        ],
+        [
+          "[マリー・アントワネット](/characters/fgo-marie-antoinette/)",
+          "[マリー・アントワネット](/figures/marie-antoinette/)",
+          "1911年版『ブリタニカ百科事典』ほか",
+          "革命裁判所で有罪となり、ギロチンで処刑される"
+        ]
+      ],
+      "claimIds": [
+        "w-fgo-qsh-myth-title",
+        "w-fgo-xiangyu-myth-hegemon",
+        "w-fgo-xiangyu-myth-gaixia",
+        "w-fgo-nero-myth-stage",
+        "w-fgo-nero-myth-domus",
+        "w-fgo-boudica-myth-cause",
+        "w-fgo-boudica-myth-end",
+        "w-fgo-raikou-myth-ushioni",
+        "w-fgo-ja-myth-banner",
+        "w-fgo-dv-myth-mona",
+        "w-fgo-drake-myth-voyage",
+        "w-fgo-drake-myth-cacafuego",
+        "w-fgo-marie-myth-guillotine"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典から何を変えたのか：四つの型",
+      "anchor": "changes"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典との違いにも、いくつかの型があります。次の表は編集部による整理です。",
+      "claimIds": ["fgow-changes"]
+    },
+    {
+      "type": "table",
+      "caption": "サーヴァント化で変えられたところ（編集部の整理）",
+      "head": ["変え方", "例", "内容"],
+      "rows": [
+        [
+          "性別を変える",
+          "ネロ、源頼光、ドレイク、ケツァル・コアトル",
+          "男性として伝わる人物や神を、女性として描く。ドレイクには「周囲の誰もが彼女を女性として見なかった」という説明もつく"
+        ],
+        [
+          "最期を力に変える",
+          "マリー・アントワネット、マーリン",
+          "ギロチンの名をもつ宝具や、塔への幽閉のように、結末の場面が能力や設定になる"
+        ],
+        [
+          "性格を裏返す",
+          "ジャンヌ〔オルタ〕、ブーディカ",
+          "「一人も殺したことはない」と語った聖女が復讐者に、復讐の女王が慈しみの女王になる"
+        ],
+        ["正体をずらす", "武蔵坊弁慶", "弁慶を名のる別人、常陸坊海尊とする"]
+      ],
+      "claimIds": [
+        "w-fgo-nero-work",
+        "w-fgo-raikou-work",
+        "w-fgo-drake-work-gender",
+        "w-fgo-qc-work",
+        "w-fgo-marie-work-np",
+        "w-fgo-merlin-work-tower",
+        "w-fgo-merlin-myth-nimue",
+        "w-fgo-ja-work",
+        "w-fgo-boudica-work-mother",
+        "w-fgo-boudica-myth-chariot",
+        "w-fgo-benkei-work",
+        "fgow-changes"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "正体をずらした弁慶は、とくに凝った例です。『義経記』の衣川の合戦では、弁慶が矢を受けて立ったまま死ぬいっぽう、常陸坊海尊は朝から寺参りに出たまま戻りませんでした。主君のために死んだ者と、その場にいなかった者。居合わせなかった側が弁慶を名のるという設定は、この対比を知るとぐっと切なくなります。",
+      "claimIds": [
+        "w-fgo-benkei-myth-death",
+        "w-fgo-benkei-myth-kaison",
+        "w-fgo-benkei-work",
+        "w-fgo-benkei-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典の因縁が、サーヴァント同士の関係になる",
+      "anchor": "relations"
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ原典から複数の人物が登場すると、もとの因縁も受け継がれます。イシュタルとギルガメシュの険悪さは求婚を断られた事件、メイヴのクー・フーリンへの執着は戦場での敵対が土台です。テスカトリポカがケツァル・コアトルをからかうのも、酒を飲ませて国を去らせた神話を思わせます。",
+      "claimIds": [
+        "w-fgo-ish-work-gil",
+        "w-fgo-ish-myth-proposal",
+        "w-fgo-medb-work",
+        "w-fgo-medb-myth-cu",
+        "w-fgo-tezcatlipoca-work-rival",
+        "w-fgo-tezcatlipoca-myth-quetzalcoatl",
+        "fgow-relations"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "始皇帝と項羽では、逆に関係が反転します。『史記』の項羽は、始皇帝の行列を見て「取って代わることができる」と言い、のちに秦を滅ぼした人物です。作中の始皇帝は、その項羽を臣下に下げ渡す立場にいます。始皇帝については[元ネタの解説記事](/articles/fgo-qin-shi-huang/)、ジャンヌ〔オルタ〕については[史実との比較記事](/articles/fgo-jeanne-alter/)でくわしく扱っています。シリーズ全体の英霊は[Fateのサーヴァントの元ネタ](/articles/fate-servants-origins/)をご覧ください。",
+      "claimIds": [
+        "w-fgo-qsh-myth-xiangyu",
+        "w-fgo-xiangyu-myth-hegemon",
+        "w-fgo-qsh-work",
+        "w-fgo-qsh-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fgow-kinds",
+      "text": "サーヴァントの元ネタを神話・伝説と実在の人物に分けたのは編集部の整理である。源頼光のように、実在の人物に伝説が加わった例もある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-ish-myth-proposal",
+      "text": "イシュタルはギルガメシュに求婚し、黄金の戦車を約束した。ギルガメシュは、イシュタルが愛した者たち（タンムズ、鳥、獅子、馬、羊飼いなど）の末路を挙げて拒んだ。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "w-fgo-ish-myth-bull",
+      "text": "イシュタルは父アヌに天の牡牛を造らせた。ギルガメシュとエンキドゥは牡牛を殺し、その心臓を太陽神に捧げた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "w-fgo-tia-myth-monsters",
+      "text": "アプスーが殺されたのち、ティアマトは毒を血管に満たした大蛇、竜、蠍人間などの怪物を生み出し、キングゥを軍勢の長として神々に戦いを挑んだ。",
+      "classification": "fact",
+      "sourceIds": ["enuma-elish"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『エヌマ・エリシュ』第1粘土板 後半（King 英訳）"
+    },
+    {
+      "id": "w-fgo-tia-myth-death",
+      "text": "マルドゥクはティアマトを倒したのち、その体を干し魚のように二つに裂き、半分を天の覆いとした。",
+      "classification": "fact",
+      "sourceIds": ["enuma-elish"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『エヌマ・エリシュ』第4粘土板 135–138行"
+    },
+    {
+      "id": "w-fgo-qc-myth-wind",
+      "text": "ケツァルコアトルは風の神とされ、雨の神々のために道を掃き清めるといわれた。トゥーラで古くから神として崇められていた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第1書第5章、第3書第3章"
+    },
+    {
+      "id": "w-fgo-tezcatlipoca-myth-war",
+      "text": "テスカトリポカは目に見えない真の神とされ、天にも地にも冥界にもいて、地上を歩くときは戦争・敵意・不和を引き起こし、人々を互いにけしかけて戦わせると恐れられた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第1書第3章"
+    },
+    {
+      "id": "w-fgo-tezcatlipoca-myth-almighty",
+      "text": "ティトラカワン（テスカトリポカの別名）は目に見えず、闇や風のようで、人々の心の秘密を知るとされ、「全能の神」と呼びかけられた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第3書第2章"
+    },
+    {
+      "id": "w-fgo-arj-myth-gandiva",
+      "text": "アグニはカーンダヴァの森を焼くためにヴァルナに弓ガーンディーヴァを求め、それをアルジュナに与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』始まりの巻 カーンダヴァの森炎上の段（Ganguli 英訳 225節前後）"
+    },
+    {
+      "id": "w-fgo-arj-myth-karna",
+      "text": "カルナは車輪を引き上げるまで待てとアルジュナに訴えたが、ヴァースデーヴァ（クリシュナ）はカルナの過去の行いを挙げて退けた。アルジュナはアンジャリカと呼ばれる矢でカルナの首を落とした。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』カルナの巻 90–91節（Ganguli 英訳）"
+    },
+    {
+      "id": "w-fgo-sca-myth-teacher",
+      "text": "クー・フーリンとフェル・ディアドは、ともにスカアハのもとで同じ戦いの技を学んだ。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 O'Rahilly 英訳 174頁・207頁"
+    },
+    {
+      "id": "w-fgo-medb-myth-tain",
+      "text": "コナハトの女王メドヴと夫アリルはクルアハンにアイルランドの軍勢を集め、ドン・クアルンゲを奪うためにアルスターへ遠征した。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本 冒頭（O'Rahilly 英訳）"
+    },
+    {
+      "id": "w-fgo-medb-myth-cu",
+      "text": "アルスターの戦士たちが呪いで動けないあいだ、クー・フーリンは一人で浅瀬に立ち、メドヴの軍勢の勇士たちと一騎打ちを重ねて進軍を食い止めた。",
+      "classification": "fact",
+      "sourceIds": ["tain-bo-cuailnge"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『クアルンゲの牛捕り』第1校訂本（O'Rahilly 英訳）"
+    },
+    {
+      "id": "w-fgo-merlin-myth-birth",
+      "text": "マーリンはユーサー王をコーンウォール公の姿に変えてティンタジェル城に送り、生まれた子を自分に引き渡させた。アーサーはマーリンの手で騎士エクターに預けられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第1〜3章"
+    },
+    {
+      "id": "w-fgo-merlin-myth-nimue",
+      "text": "マーリンは湖の乙女ニミュエに恋をし、魔法を学び尽くした彼女によって岩の下に封じ込められた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第4巻第1章"
+    },
+    {
+      "id": "w-fgo-benkei-myth-death",
+      "text": "衣川の合戦で弁慶は鎧に無数の矢を受けながら戦い、薙刀を逆さに杖にして仁王立ちのまま死んだ。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」"
+    },
+    {
+      "id": "w-fgo-tsuna-myth-arm",
+      "text": "空から髪をつかまれた綱は太刀で払い、毛の生えた三本指の腕を斬り落とした。のちに牛鬼が頼光の母の姿で現れ、腕を取り返そうとした。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第三十二「直冬上洛事付鬼丸鬼切事」"
+    },
+    {
+      "id": "w-fgo-qsh-myth-title",
+      "text": "天下を統一した秦王政は、三皇の「皇」と五帝の「帝」の位号をあわせて「皇帝」と号し、自らを始皇帝とした。天子の自称を「朕」とすることもこのとき定められた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇26年条）"
+    },
+    {
+      "id": "w-fgo-xiangyu-myth-hegemon",
+      "text": "項籍（字は羽）は身の丈八尺あまりで、鼎を持ち上げるほどの力があった。秦を滅ぼしたのち、自ら西楚の覇王と号した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻7 項羽本紀"
+    },
+    {
+      "id": "w-fgo-xiangyu-myth-gaixia",
+      "text": "垓下で漢軍に幾重にも囲まれた項羽は、夜に四面から楚歌が聞こえるのを聞いて驚き、虞美人を前に「力抜山兮気蓋世」と悲歌をうたった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻7 項羽本紀"
+    },
+    {
+      "id": "w-fgo-nero-myth-stage",
+      "text": "ネロは歌と竪琴に熱中し、ナポリを皮切りに自ら舞台に立って歌った。",
+      "classification": "fact",
+      "sourceIds": ["suetonius-nero"],
+      "verificationStatus": "verified",
+      "sourceLocation": "スエトニウス『ネロ伝』20–21章"
+    },
+    {
+      "id": "w-fgo-nero-myth-domus",
+      "text": "ネロはパラティウムからエスクィリヌスに及ぶ宮殿を建て、大火ののちに再建したものを「黄金の館」と呼んだ。入口には高さ120ペースの自像が立ち、完成時に「これでやっと人間らしく住み始められる」と言った。",
+      "classification": "fact",
+      "sourceIds": ["suetonius-nero"],
+      "verificationStatus": "verified",
+      "sourceLocation": "スエトニウス『ネロ伝』31章"
+    },
+    {
+      "id": "w-fgo-boudica-myth-cause",
+      "text": "イケニ族の王プラスタグスは皇帝と二人の娘を相続人としたが、死後、王国は略奪され、妻ブーディカは鞭打たれ、娘たちは辱められた。イケニ族はトリノバンテス族などとともに蜂起した。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.31"
+    },
+    {
+      "id": "w-fgo-boudica-myth-end",
+      "text": "ブリトン人はローマ軍に大敗し、ブーディカは毒を飲んで命を絶った。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.37"
+    },
+    {
+      "id": "w-fgo-raikou-myth-ushioni",
+      "text": "七日の物忌みの最後の夜、頼光の母が訪ねてきて腕を手に取ると牛鬼の姿に変わった。頼光はその首を太刀で斬り落とした。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第三十二「直冬上洛事付鬼丸鬼切事」"
+    },
+    {
+      "id": "w-fgo-ja-myth-banner",
+      "text": "ジャンヌは剣より旗のほうがずっと好きだと答え、敵を攻めるときは誰も殺さないように自ら旗を掲げ、一人も殺したことはないと述べた。",
+      "classification": "fact",
+      "sourceIds": ["joan-condemnation-trial"],
+      "verificationStatus": "verified",
+      "sourceLocation": "処刑裁判記録 1431年2月27日の尋問"
+    },
+    {
+      "id": "w-fgo-dv-myth-mona",
+      "text": "レオナルドはフランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を4年かけて描き、未完のまま残した。描く間は歌い手や楽士、道化を呼んで彼女を楽しませ、憂いを帯びた表情にならないようにした。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    },
+    {
+      "id": "w-fgo-drake-myth-voyage",
+      "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡を経て太平洋に出た。太平洋を横断して喜望峰を回り、1580年にイングランドへ帰着した。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+    },
+    {
+      "id": "w-fgo-drake-myth-cacafuego",
+      "text": "ドレイクの船はカカフエゴを追い、サン・フランシスコ岬付近で追いつくと、砲を3発撃ち込んで後檣を倒し、乗り込んで銀貨13箱、金80ポンド、銀26トンなどの財宝を見つけた。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』（カカフエゴ捕獲の場面）"
+    },
+    {
+      "id": "w-fgo-marie-myth-guillotine",
+      "text": "マリー・アントワネットは革命裁判所の陪審に全員一致で有罪とされ、1793年10月16日にギロチンで処刑された。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-marie-antoinette"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1911年版『ブリタニカ百科事典』「Marie Antoinette」"
+    },
+    {
+      "id": "fgow-changes",
+      "text": "原典からの変え方を四つに分けたのは編集部の整理で、制作者の説明ではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-nero-work",
+      "text": "ネロ・クラウディウスはセイバーのサーヴァントで、少女の姿で描かれる。宝具「招き蕩う黄金劇場（アエストゥス・ドムス・アウレア）」で自らの劇場を出現させる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-raikou-work",
+      "text": "源頼光はバーサーカーのサーヴァントで、母性的な女性として描かれる。牛頭天王・丑御前と結びつけられた鬼の側面を秘めている。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-drake-work-gender",
+      "text": "史実では男性だが、本作のドレイクは女性として現れる。周囲の誰もが彼女を女性として見なかったためと説明される。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-qc-work",
+      "text": "ケツァル・コアトルはライダーのサーヴァントとして女性の姿で現界し、第七特異点バビロニアで登場する。ルチャ・リブレを愛する陽気な善神として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-marie-work-np",
+      "text": "宝具は「百合の王冠に栄光あれ（ギロチン・ブレイカー）」。悲劇の消去を聖杯に願うことはない。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-merlin-work-tower",
+      "text": "マーリンは世界の果ての塔（アヴァロン）に幽閉されたまま世界を眺めている。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-ja-work",
+      "text": "ジャンヌ・ダルク〔オルタ〕はアヴェンジャーのサーヴァントで、第一特異点「邪竜百年戦争 オルレアン」で初登場する。召喚者が聖杯に歪んだ願望をかけて呼び出した存在である。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fgo-boudica-work-mother",
+      "text": "英霊としてのブーディカは慈愛の面が前に出ており、ブリテン島にまつわる後世の英霊たちをわが子のように慈しむ。料理や子守が得意とされる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-boudica-myth-chariot",
+      "text": "ブーディカは娘たちを前に乗せた戦車で部族の間を回り、失われた自由、鞭打たれた身体、辱められた娘たちのための復讐を訴えた。",
+      "classification": "fact",
+      "sourceIds": ["tacitus-annals"],
+      "verificationStatus": "verified",
+      "sourceLocation": "タキトゥス『年代記』14.35"
+    },
+    {
+      "id": "w-fgo-benkei-work",
+      "text": "武蔵坊弁慶はランサーのサーヴァントだが、その正体は弁慶を名乗る常陸坊海尊である。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-benkei-myth-kaison",
+      "text": "衣川の合戦の朝、常陸坊をはじめとする十一人は近くの山寺を拝みに出ていて戻らなかった。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」"
+    },
+    {
+      "id": "w-fgo-benkei-cmp",
+      "text": "作品は、原典で対照的な運命をたどった弁慶と海尊を一人の人物に重ねている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-ish-work-gil",
+      "text": "作中のイシュタルとギルガメシュは互いを嫌う険悪な関係として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-medb-work",
+      "text": "メイヴはライダーのサーヴァントで、コノートの女王。クー・フーリンに執着し、第五特異点では聖杯でクー・フーリン（オルタ）を生み出した。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-tezcatlipoca-work-rival",
+      "text": "ケツァル・コアトルのライバルで、彼女をからかうのが大好きな一面をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-tezcatlipoca-myth-quetzalcoatl",
+      "text": "ティトラカワンは白髪の老人に化けて病のケツァルコアトルを訪ね、薬と称してリュウゼツランの酒を飲ませた。ケツァルコアトルは酔って泣き、国を去ることを決めた。",
+      "classification": "fact",
+      "sourceIds": ["sahagun-historia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "サアグン『諸事物概史』第3書第4章"
+    },
+    {
+      "id": "fgow-relations",
+      "text": "作中の人物関係と原典の因縁を結びつける見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fgo-qsh-myth-xiangyu",
+      "text": "秦の始皇帝が会稽に巡行したとき、項羽はそれを見て「彼に取って代わることができる」と言った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻7 項羽本紀"
+    },
+    {
+      "id": "w-fgo-qsh-work",
+      "text": "始皇帝はルーラーのサーヴァントで、Lostbelt No.3「人智統合真国 シン」に登場する中国異聞帯の王。芥ヒナコに項羽を下賜した。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-grand-order"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Grand Order」「Fate/Grand Orderの登場キャラクター」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fgo-qsh-cmp",
+      "text": "項羽を始皇帝の配下とする構図が史実の敵対関係の反転にあたるという評価は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

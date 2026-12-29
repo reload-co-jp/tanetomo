@@ -16,7 +16,14 @@
     "japanese-legends"
   ],
   "articleIds": [],
-  "sourceIds": ["work-naruto"],
+  "sourceIds": [
+    "work-naruto",
+    "kojiki",
+    "taketori-monogatari",
+    "jiraiya-goketsu-monogatari",
+    "shanhaijing",
+    "fengshen-yanyi"
+  ],
   "highlights": [
     {
       "title": "天照・月読・須佐能乎",
@@ -36,5 +43,484 @@
     "pageUrl": "https://naruto-official.com/",
     "label": "NARUTO OFFICIAL SITE",
     "copyright": "©岸本斉史 スコット／集英社"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "元ネタは四つ：日本神話、江戸の物語、竹取物語、中国の妖狐",
+      "anchor": "sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "『NARUTO -ナルト-』の元ネタは、一つの神話にまとまっていません。うちは一族の術は日本神話、伝説の三忍は江戸時代の物語、大筒木カグヤは『竹取物語』、九尾は中国の古典と、出どころが分かれています。",
+      "claimIds": ["narw-four"]
+    },
+    {
+      "type": "table",
+      "caption": "『NARUTO』のキャラクターと元ネタ",
+      "head": ["キャラクター", "元ネタ", "伝える資料", "名前・設定の重なり"],
+      "rows": [
+        [
+          "[うちはイタチ](/characters/naruto-uchiha-itachi/)",
+          "[アマテラス](/figures/amaterasu/)・[ツクヨミ](/figures/tsukuyomi/)・[スサノオ](/figures/susanoo/)",
+          "『古事記』",
+          "術「天照」「月読」「須佐能乎」、十拳剣"
+        ],
+        [
+          "[うちはサスケ](/characters/naruto-uchiha-sasuke/)",
+          "アマテラス・[カグツチ](/figures/kagutsuchi/)・スサノオ",
+          "『古事記』",
+          "左目の「天照」、「炎遁・加具土命」、草薙の剣"
+        ],
+        [
+          "[うちはマダラ](/characters/naruto-madara/)・[うちはオビト](/characters/naruto-obito/)",
+          "[ツクヨミ](/figures/tsukuyomi/)",
+          "『古事記』",
+          "「無限月読」"
+        ],
+        [
+          "[大筒木カグヤ](/characters/naruto-kaguya/)",
+          "[かぐや姫](/figures/kaguya-hime/)",
+          "『竹取物語』",
+          "名前、月とのつながり"
+        ],
+        [
+          "[自来也](/characters/naruto-jiraiya/)",
+          "[児雷也](/figures/jiraiya/)",
+          "『児雷也豪傑譚』",
+          "蝦蟇の術"
+        ],
+        [
+          "[大蛇丸](/characters/naruto-orochimaru/)",
+          "[大蛇丸](/figures/orochimaru/)",
+          "『児雷也豪傑譚』",
+          "蛇の術"
+        ],
+        [
+          "[綱手](/characters/naruto-tsunade/)",
+          "[綱手](/figures/tsunade/)",
+          "『児雷也豪傑譚』",
+          "蛞蝓の術"
+        ],
+        [
+          "[九喇嘛](/characters/naruto-kurama/)",
+          "[九尾の狐](/figures/nine-tailed-fox/)",
+          "『山海経』、『封神演義』",
+          "九本の尾、恐れられる妖狐"
+        ]
+      ],
+      "claimIds": [
+        "w-n-itachi-work-tsukuyomi",
+        "w-n-itachi-work-amaterasu",
+        "w-n-itachi-work-totsuka",
+        "w-n-itachi-myth-three",
+        "w-n-itachi-myth-orochi",
+        "w-n-sasuke-work-eyes",
+        "w-n-sasuke-work-susanoo",
+        "w-n-sasuke-work-kusanagi",
+        "w-n-sasuke-myth-kagutsuchi",
+        "w-n-sasuke-myth-orochi",
+        "w-naruto-madara-work-1",
+        "w-naruto-obito-work-2",
+        "w-naruto-madara-myth-tsuku",
+        "w-naruto-kaguya-work-2",
+        "w-naruto-kaguya-myth-moon",
+        "w-nrjr-work",
+        "w-nrjr-myth",
+        "w-nror-work",
+        "w-nror-myth",
+        "w-nrts-work",
+        "w-nrts-myth",
+        "w-naruto-kurama-work",
+        "w-naruto-kurama-myth-shanhaijing",
+        "w-naruto-kurama-myth-daji"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "伝説の三忍と『児雷也豪傑譚』の「三すくみ」",
+      "anchor": "sansukumi"
+    },
+    {
+      "type": "paragraph",
+      "text": "自来也、大蛇丸、綱手は、作中で「伝説の三忍」と呼ばれます。三人の名と、蝦蟇・蛇・蛞蝓を操ることは、江戸時代の『児雷也豪傑譚』から来ています。作者の岸本斉史は、自来也の名を歌舞伎から着想したとされます。",
+      "claimIds": [
+        "w-nrjr-work-sannin",
+        "w-nror-work-origin",
+        "w-nrts-work-origin",
+        "w-nrjr-work-origin"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "三すくみと、物語での三人の関係",
+      "head": ["人物", "術", "強弱", "『児雷也豪傑譚』", "『NARUTO』"],
+      "rows": [
+        [
+          "自来也（児雷也）",
+          "蝦蟇",
+          "蛇に弱い",
+          "妙香山で蝦蟇の術を授かった主人公",
+          "ナルトの師"
+        ],
+        [
+          "大蛇丸",
+          "蛇",
+          "蝦蟇に強く、蛞蝓に弱い",
+          "大蛇と男の子に生まれた悪賊",
+          "里を抜けた忍"
+        ],
+        [
+          "綱手",
+          "蛞蝓",
+          "蛇に強い",
+          "蛞蝓の術を使う、児雷也の妻",
+          "五代目火影で、サクラの師"
+        ]
+      ],
+      "claimIds": [
+        "w-nrjr-myth-sansukumi",
+        "w-nrjr-myth",
+        "w-nror-myth",
+        "w-nrts-myth",
+        "w-nrjr-work",
+        "w-nror-work",
+        "w-nrts-work"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "原作では、児雷也と綱手は夫婦で、大蛇丸は悪賊です。『NARUTO』はこの三人を、かつて同じ側にいた三忍へ組み替えました。悪役だった相手を、道を分かった仲間に変えたことで、三すくみは術の相性だけでなく、断ち切れない縁の物語になっています。",
+      "claimIds": [
+        "w-nrts-myth",
+        "w-nror-myth",
+        "w-nrjr-work-sannin",
+        "w-nror-work",
+        "narw-sannin"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "月へ帰る姫と、月に封じられる鬼",
+      "anchor": "kaguya"
+    },
+    {
+      "type": "paragraph",
+      "text": "[大筒木カグヤ](/characters/naruto-kaguya/)の名は、『竹取物語』のかぐや姫と重なります。二人とも最後は月へ行きますが、意味は逆です。かぐや姫にとって月は帰るべき故郷で、迎えの天人とともに昇っていきます。カグヤにとっての月は、息子たちに敗れて閉じ込められた牢でした。さらに彼女は「卯の女神」とあがめられ、十尾と化すと巨大な兎の姿になります。月と兎の取り合わせが、姫の物語に重ねられています。",
+      "claimIds": [
+        "w-naruto-kaguya-work-1",
+        "w-naruto-kaguya-work-2",
+        "w-naruto-kaguya-myth-moon",
+        "w-naruto-kaguya-cmp",
+        "narw-kaguya"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "うちは一族の術は「目から生まれた神々」",
+      "anchor": "uchiha"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』では、イザナギが左目を洗うとアマテラス、右目を洗うとツクヨミ、鼻を洗うとスサノオが生まれます。瞳術の名に、目から生まれた神々が選ばれているわけです。サスケの「天照」が左目に宿るのも、原典の並びと同じです。術ごとの詳しい比較は[うちは一族の術の元ネタの記事](/articles/naruto-japanese-mythology/)で解説しています。",
+      "claimIds": [
+        "w-n-sasuke-myth-left",
+        "w-n-sasuke-work-eyes",
+        "w-n-sasuke-cmp-left"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "narw-four",
+      "text": "元ネタを四つの出どころに分けたのは編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-n-itachi-work-tsukuyomi",
+      "text": "イタチは万華鏡写輪眼による幻術「月読」を操り、その効力はサスケの幻術よりはるかに大きい。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+    },
+    {
+      "id": "w-n-itachi-work-amaterasu",
+      "text": "イタチはトビとの遭遇に備え、口封じのためにサスケの目に「天照」を仕込んでいた。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「暁 (NARUTO)」の記述で確認。"
+    },
+    {
+      "id": "w-n-itachi-work-totsuka",
+      "text": "イタチは草薙の剣の一種で実体をもたない霊剣を所有し、サスケに取りついていた大蛇丸を封印した。また須佐能乎の十拳剣で長門を封印した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「NARUTO -ナルト-」の記述で確認。「暁 (NARUTO)」も参照。"
+    },
+    {
+      "id": "w-n-itachi-myth-three",
+      "text": "イザナギが左の目を洗ったときに天照大御神、右の目を洗ったときに月読命、鼻を洗ったときに建速須佐之男命が生まれた。イザナギは天照大御神に高天原を治めるよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）"
+    },
+    {
+      "id": "w-n-itachi-myth-orochi",
+      "text": "須佐之男命は八塩折の酒でヤマタノオロチを酔わせ、腰に帯びた十拳剣で斬り散らした。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）"
+    },
+    {
+      "id": "w-n-sasuke-work-eyes",
+      "text": "サスケの万華鏡写輪眼は、左目に強力無比な黒炎を発生させる瞳術「天照」、右目に黒炎を制御する「炎遁・加具土命」が覚醒した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+    },
+    {
+      "id": "w-n-sasuke-work-susanoo",
+      "text": "サスケは第三の力「須佐能乎」を身につけ、当初は肋骨の形状しか出せなかったが戦いを経て進化し、「完成体須佐能乎」を顕現させた。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。"
+    },
+    {
+      "id": "w-n-sasuke-work-kusanagi",
+      "text": "第二部からサスケは大蛇丸と同じ「草薙の剣」を有する。サスケの剣は鞘や拵えが異なり、刀身は直刀である。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「うちはサスケ」の記述で確認。「NARUTO -ナルト-」も参照。"
+    },
+    {
+      "id": "w-n-sasuke-myth-kagutsuchi",
+      "text": "イザナミは火之迦具土神を生んだために陰部を焼かれて病み、亡くなった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（神生み〜伊耶那美命の神避り）"
+    },
+    {
+      "id": "w-n-sasuke-myth-orochi",
+      "text": "須佐之男命はヤマタノオロチを斬り、中の尾から出てきた大刀を天照大御神に献上した。これが草那芸之大刀である。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）"
+    },
+    {
+      "id": "w-naruto-madara-work-1",
+      "text": "うちはマダラはうちは一族の長で、木ノ葉隠れの里の創始者の一人。千手柱間の宿敵。柱間に敗れて死んだとされたが、復活して「月の眼計画」を進めた。計画の最終段階で「無限月読」が発動する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-naruto-obito-work-2",
+      "text": "オビトはリンの死で現実に絶望し、全人類を理想の夢に閉じ込める幻術をかけようとする。仮面で正体を隠して「トビ」、のちにマダラを名乗り、十尾の人柱力となって無限月読を実現する「月の眼計画」を語って、第四次忍界大戦を宣言した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」と英語版「Obito Uchiha」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-naruto-madara-myth-tsuku",
+      "text": "イザナギが右の目を洗ったときに月読命が生まれ、イザナギは月読命に夜の食国を治めるよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）"
+    },
+    {
+      "id": "w-naruto-kaguya-work-2",
+      "text": "カグヤは息子たちに分かれたチャクラを取り戻そうと戦い、敗れて月に封印された。第四次忍界大戦の終盤に、マダラを触媒にして復活する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-naruto-kaguya-myth-moon",
+      "text": "かぐや姫は自らを月の都の人だと明かした。八月十五日、帝の使いとして二千人の人が竹取の翁の家に遣わされたが、人々は戦う心を失い、姫は迎えに来た天人とともに月へ帰った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』かぐや姫の昇天"
+    },
+    {
+      "id": "w-nrjr-work",
+      "text": "自来也は「伝説の三忍」の一人で、蝦蟇を口寄せし「蝦蟇仙人」と呼ばれる。ナルトの師となる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "w-nrjr-myth",
+      "text": "尾形周馬弘行は妙香山で蝦蟇の精霊・仙素道人から蝦蟇をあやつる妖術を授かり、児雷也と名乗る。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "w-nror-work",
+      "text": "大蛇丸は「伝説の三忍」の一人で、蛇を口寄せし、その術の多くが蛇にまつわる。木ノ葉隠れの里を抜けた。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "w-nror-myth",
+      "text": "越後国で大蛇と男のあいだに生まれた子が悪賊・大蛇丸となり、大蛇の妖術を使う。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "w-nrts-work",
+      "text": "綱手は「伝説の三忍」の一人で、蛞蝓を口寄せする。のちに五代目火影となり、サクラの師となる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "w-nrts-myth",
+      "text": "綱手は蛞蝓仙人から武術と妙術を授かり、蛞蝓の術を使う。児雷也の妻となる。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "w-naruto-kurama-work",
+      "text": "九喇嘛は九尾の妖狐で、うずまきナルトの体内に封印されている。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-naruto-kurama-myth-shanhaijing",
+      "text": "青丘の山に、狐のような姿で九本の尾をもち、赤子のような声で鳴き人を食う獣がいる。",
+      "classification": "fact",
+      "sourceIds": ["shanhaijing"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『山海経』南山経（青丘之山）"
+    },
+    {
+      "id": "w-naruto-kurama-myth-daji",
+      "text": "冀州侯蘇護の娘妲己は千年狐狸に魂魄を吸われて死に、狐がその体を借りて紂王を惑わした。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第4回"
+    },
+    {
+      "id": "w-nrjr-work-sannin",
+      "text": "自来也・大蛇丸・綱手は「伝説の三忍」と呼ばれ、それぞれ蝦蟇・蛇・蛞蝓を口寄せする。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」「Orochimaru (Naruto)」、日本語版「NARUTO -ナルト-の登場人物」の記述で確認。"
+    },
+    {
+      "id": "w-nror-work-origin",
+      "text": "大蛇丸は日本の民話『児雷也豪傑譚』に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Orochimaru (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "w-nrts-work-origin",
+      "text": "伝説の三忍（自来也・大蛇丸・綱手）は『児雷也豪傑譚』の主要人物を基にしている。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「児雷也豪傑譚」、英語版「Orochimaru (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "w-nrjr-work-origin",
+      "text": "岸本斉史は自来也の名を歌舞伎から着想し、蛙のような特徴をもつ術者として構想した。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Jiraiya (Naruto)」の記述で確認。"
+    },
+    {
+      "id": "w-nrjr-myth-sansukumi",
+      "text": "児雷也・大蛇丸・綱手は蝦蟇・蛇・蛞蝓の三すくみの術を使う。蛇の術は蝦蟇の術に強く、蛞蝓の術は蛇の術に強い。",
+      "classification": "fact",
+      "sourceIds": ["jiraiya-goketsu-monogatari"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全編の梗概",
+      "note": "原本は未見。Wikipedia日本語版「児雷也豪傑譚」が引く『日本古典文学大辞典』の梗概、同「自来也」の記述で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "narw-sannin",
+      "text": "悪役と夫婦という関係を、元の仲間同士へ組み替えたという比較は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-naruto-kaguya-work-1",
+      "text": "大筒木カグヤはハゴロモとハムラの母。神樹の実を食べて得た力で乱世を治め、「卯の女神」とあがめられたが、人々を支配して「鬼」と恐れられた。十尾と化すと巨大な兎の姿になる。",
+      "classification": "creative",
+      "sourceIds": ["work-naruto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「NARUTO -ナルト-の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-naruto-kaguya-cmp",
+      "text": "月へ去る結末を、月への封印に読みかえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "narw-kaguya",
+      "text": "月と兎の取り合わせをかぐや姫の物語と重ねる見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-n-sasuke-myth-left",
+      "text": "イザナギが左の目を洗ったときに天照大御神、右の目を洗ったときに月読命、鼻を洗ったときに建速須佐之男命が生まれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（伊耶那岐命の禊）"
+    },
+    {
+      "id": "w-n-sasuke-cmp-left",
+      "text": "左目に天照が宿る設定は、天照大御神が左目から生まれたという記述と一致する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、一致の指摘にとどめる。"
+    }
+  ]
 }

@@ -12,7 +12,15 @@
   "synopsis": "幼いころ姉と引き離され、ギリシャの聖域へ修行に送られた少年・星矢。6年の厳しい修行の末、星矢はペガサス星座の聖衣を手に入れ、聖闘士となって日本へ帰ってきます。\n\n日本では、グラード財団の令嬢・城戸沙織が、聖闘士どうしが聖衣をかけて戦う「銀河戦争（ギャラクシアンウォーズ）」を開いていました。ともに世界各地へ修行に送られた仲間たち、ドラゴン紫龍、キグナス氷河、アンドロメダ瞬らと再会した星矢は、戦いのなかで、聖域にひそむ大きな陰謀と、沙織に隠された秘密に迫っていきます。",
   "mythologyIds": ["greek"],
   "articleIds": [],
-  "sourceIds": ["work-saint-seiya"],
+  "sourceIds": [
+    "work-saint-seiya",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "homer-iliad",
+    "ovid-metamorphoses",
+    "homer-odyssey",
+    "pindar-odes"
+  ],
   "highlights": [
     {
       "title": "天馬ペガサスと、鎖につながれたアンドロメダ",
@@ -27,5 +35,449 @@
       "text": "物語の終盤で戦うことになる冥王ハーデスは、死者の国を治める神です。神話のエリュシオン（エリシオン）は、神々に愛された英雄たちが死後に送られる楽園で、作中ではハーデスの本拠地として描かれます。ハーデスに仕える眠りの神ヒュプノスと死の神タナトスは、神話でも夜の女神ニュクスの子で、双子の兄弟とされています。"
     }
   ],
-  "imageIds": ["uranias-mirror-pegasus"]
+  "imageIds": ["uranias-mirror-pegasus"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ペガサス、アンドロメダ、ペルセウス：三人の星座は一つの神話",
+      "anchor": "perseus"
+    },
+    {
+      "type": "paragraph",
+      "text": "[星矢](/characters/saint-seiya-seiya/)のペガサス、[瞬](/characters/saint-seiya-shun/)のアンドロメダ、[アルゴル](/characters/saint-seiya-algol/)のペルセウス。この三つの星座は、実は英雄[ペルセウス](/figures/perseus/)の冒険という一つの物語から生まれています。ペルセウスが[メデューサ](/articles/medusa/)の首を切ると、そこから天馬[ペガソス](/articles/pegasus/)が生まれました。その帰り道に、岩につながれた王女アンドロメダを救います。",
+      "claimIds": [
+        "w-ss-seiya-work-pegasus",
+        "w-ss-seiya-myth-birth",
+        "w-ss-shun-work",
+        "w-ss-shun-myth-rescue",
+        "w-saint-seiya-algol-work-1",
+        "w-saint-seiya-algol-myth-shield",
+        "ssw-perseus"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ところが作品では、三者の関係がひっくり返ります。ペルセウス座の聖闘士アルゴルは敵として現れ、メデューサの盾で星矢と瞬を石に変えてしまうのです。神話ではアンドロメダを救い、ペガソス誕生のきっかけをつくった英雄が、その二人を倒す側に回っています。盾の役目も、メデューサから身を守る鏡から、相手を石にする武器へ変わりました。",
+      "claimIds": [
+        "w-saint-seiya-algol-work-1",
+        "w-ss-shun-myth-rescue",
+        "w-ss-seiya-myth-birth",
+        "w-saint-seiya-algol-myth-shield",
+        "w-saint-seiya-algol-cmp",
+        "ssw-perseus"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "キャラクターと元ネタの早見表",
+      "anchor": "characters"
+    },
+    {
+      "type": "table",
+      "caption": "『聖闘士星矢』のキャラクターとギリシャ神話",
+      "head": ["キャラクター", "元ネタ", "原典の姿", "作品で変えたところ"],
+      "rows": [
+        [
+          "[星矢](/characters/saint-seiya-seiya/)",
+          "[ペガソス](/figures/pegasus/)",
+          "英雄を乗せ、ゼウスに雷を運ぶ天馬",
+          "天馬の名をもつ少年戦士が主人公に"
+        ],
+        [
+          "[瞬](/characters/saint-seiya-shun/)",
+          "[アンドロメダ](/figures/andromeda/)",
+          "怪物の生贄として岩に縛られた王女",
+          "縛める鎖が、戦うための武器に"
+        ],
+        [
+          "[城戸沙織](/characters/saint-seiya-saori/)",
+          "[アテナ](/figures/athena/)",
+          "アイギスをまとい、自ら戦場に立つ女神",
+          "聖闘士に守られる少女に"
+        ],
+        [
+          "[双子座のサガ](/characters/saint-seiya-saga/)・[カノン](/characters/saint-seiya-kanon/)",
+          "[カストル](/figures/castor/)と[ポリュデウケス](/figures/polydeuces/)",
+          "不死を分け合い、一日おきに天と地で過ごす双子",
+          "光と影に分かれて争う兄弟に"
+        ],
+        [
+          "[琴座のオルフェ](/characters/saint-seiya-orphee/)",
+          "[オルフェウス](/figures/orpheus/)",
+          "妻を連れ戻す途中で振り返り、失う",
+          "振り返ったのは敵の計略のせいに"
+        ],
+        [
+          "[ポセイドン](/characters/saint-seiya-poseidon/)",
+          "[ポセイドン](/figures/poseidon/)",
+          "アッティカをアテナと争って敗れ、平野を水浸しにする",
+          "地上の支配をめぐってアテナと戦う"
+        ],
+        [
+          "[ハーデス](/characters/saint-seiya-hades/)",
+          "[ハデス](/figures/hades/)",
+          "くじで闇の世界を得た、恐れられる神",
+          "物語の終盤で敵対する冥王に"
+        ],
+        [
+          "[エリシオン](/characters/saint-seiya-elysion/)",
+          "エリュシオンの野",
+          "大地の果てにある、雪も嵐もない楽園",
+          "ハーデスの本拠に"
+        ]
+      ],
+      "claimIds": [
+        "w-ss-seiya-work",
+        "w-ss-seiya-myth-zeus",
+        "w-ss-seiya-myth-bellerophon",
+        "w-ss-shun-myth-bound",
+        "w-ss-shun-work-chain",
+        "w-ss-saori-work",
+        "w-ss-saori-myth-aegis",
+        "w-ss-saori-cmp-protect",
+        "w-saint-seiya-saga-work-1",
+        "w-saint-seiya-saga-work-2",
+        "w-saint-seiya-saga-myth-twins",
+        "w-saint-seiya-kanon-work-2",
+        "w-saint-seiya-kanon-myth-twins",
+        "w-saint-seiya-orphee-work-2",
+        "w-saint-seiya-orphee-myth-look",
+        "w-ss-poseidon-work",
+        "w-ss-poseidon-myth-attica",
+        "w-ss-hades-work",
+        "w-ss-hades-myth-lot",
+        "w-ss-hades-cmp-not-evil",
+        "w-ss-ely-work",
+        "w-ss-ely-myth"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "アテナがペガサスを導く構図は、原典にもある",
+      "anchor": "athena"
+    },
+    {
+      "type": "paragraph",
+      "text": "星矢が沙織を守って戦う関係にも、下敷きになりそうな神話があります。古代ギリシャの詩人ピンダロスは、アテナが英雄ベレロポンの夢に現れ、天馬ペガソスを従える黄金の手綱を授けたと歌いました。女神が天馬の力を戦いへ向かわせる、という点は作品と同じです。",
+      "claimIds": [
+        "w-ss-seiya-myth-bridle",
+        "w-ss-saori-myth-bridle",
+        "w-ss-seiya-cmp-athena"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし原典のアテナは、守られるだけの女神ではありません。戦の神アレスとも渡り合う武神です。ポセイドンやハーデスとの因縁を含め、神々の比較は[聖闘士星矢とギリシャ神話の記事](/articles/saint-seiya-greek-gods/)でくわしく解説しています。",
+      "claimIds": [
+        "w-ss-saori-myth-aegis",
+        "w-ss-hades-myth-cap",
+        "w-ss-saori-cmp-protect"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "双子座のサガとカノン：分け合う双子から、争う双子へ",
+      "anchor": "gemini"
+    },
+    {
+      "type": "paragraph",
+      "text": "双子座の元ネタは、カストルとポリュデウケスです。兄弟の一人が殺されると、残された一人は自分だけ不死になることを拒み、二人は一日おきに天と地で過ごすことになりました。サガの中では善と悪の人格が入れ替わります。「交代で現れる二人」という神話の仕組みを、一人の心の中に移したようにも読めます。カノンが兄の亡きあとに双子座を継ぐ展開では、神話の兄弟の絆がようやく戻ってきます。",
+      "claimIds": [
+        "w-saint-seiya-saga-myth-twins",
+        "w-saint-seiya-saga-work-2",
+        "w-saint-seiya-kanon-work-3",
+        "w-saint-seiya-saga-cmp",
+        "ssw-gemini"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-ss-seiya-work-pegasus",
+      "text": "星矢はペガサス（天馬星座）の聖衣をまとう聖闘士として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-seiya-myth-birth",
+      "text": "ペルセウスがメデューサの首を切ると、クリュサオルと馬のペガソスが生まれ出た。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』280–281行"
+    },
+    {
+      "id": "w-ss-shun-work",
+      "text": "瞬はアテナを守る聖闘士の一人で、アンドロメダ星座の聖衣をまとう。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-shun-myth-rescue",
+      "text": "メデューサの首を取った帰りのペルセウスは、アンドロメダを妻とすることを条件に怪物を倒し、彼女を救った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.3"
+    },
+    {
+      "id": "w-saint-seiya-algol-work-1",
+      "text": "ペルセウス座の白銀聖闘士アルゴルは、メドゥサの盾の力で星矢と瞬を石に変える。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」・英語版の登場人物一覧と、アニメのあらすじ紹介の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-algol-myth-shield",
+      "text": "ペルセウスは眠っているゴルゴンたちのそばに立ち、アテナに手を導かれながら、青銅の盾に映るゴルゴンの姿を見て、メドゥーサの首を切った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "ssw-perseus",
+      "text": "三つの星座がペルセウスの物語でつながり、作中で関係が反転しているという整理は編集部による。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-saint-seiya-algol-cmp",
+      "text": "神話の英雄と怪物の役回りが入れ替わっていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-seiya-work",
+      "text": "星矢は『聖闘士星矢』の主人公で、アテナを守る聖闘士の一人である。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-seiya-myth-zeus",
+      "text": "ペガソスはゼウスの館に住み、ゼウスに雷鳴と稲妻を運ぶ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』284–286行"
+    },
+    {
+      "id": "w-ss-seiya-myth-bellerophon",
+      "text": "ベレロポンは翼ある馬ペガソスに乗って舞い上がり、空からキマイラを射倒した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.3.2"
+    },
+    {
+      "id": "w-ss-shun-myth-bound",
+      "text": "神託に従い、ケペウスは娘アンドロメダを怪物の生贄として岩に縛りつけた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.3"
+    },
+    {
+      "id": "w-ss-shun-work-chain",
+      "text": "瞬は聖衣に備わった鎖を武器として戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-saori-work",
+      "text": "城戸沙織は作中で女神アテナとされ、聖闘士たちに守られる存在である。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-saori-myth-aegis",
+      "text": "アテナはゼウスの娘で、ゴルゴンの首のあるアイギスを身につけ、武装して戦場に臨む。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.733–742"
+    },
+    {
+      "id": "w-ss-saori-cmp-protect",
+      "text": "作品では、アテナは聖闘士に守られる女神として位置づけられ、原典の「自ら戦う女神」の側面とは異なる関係が強調されている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-saint-seiya-saga-work-1",
+      "text": "サガは双児宮を守護する双子座の黄金聖闘士で、カノンの双子の兄。「神の化身」と称されるほど優しく清らかな心の持ち主といわれていた。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-saga-work-2",
+      "text": "悪の人格が目覚めて二重人格に苦しみ、前教皇シオンを暗殺して成り代わる。赤子のアテナを殺害しようとした。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-saga-myth-twins",
+      "text": "カストルはイダスに殺された。ポリュデウケスは兄弟が死んでいるのに不死を受けることを拒み、ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "w-saint-seiya-kanon-work-2",
+      "text": "アテナと教皇の暗殺をサガにそそのかして怒りを買い、スニオン岬の岩牢に幽閉される。そこでアテナの壺に封印されていたポセイドンを目覚めさせ、海龍と偽って海闘士たちを指揮し、地上と海の支配を企てる。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-kanon-myth-twins",
+      "text": "カストルはイダスに殺された。ポリュデウケスは兄弟が死んでいるのに不死を受けることを拒み、ゼウスは二人が一日おきに神々のもとと人間のもとで過ごすことを許した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』3.11.2"
+    },
+    {
+      "id": "w-saint-seiya-orphee-work-2",
+      "text": "ハーデスから「地上へ出るまで後ろを振り返ってはならない」と条件をつけられたが、あと一歩のところで冥闘士ファラオの計略にかかって振り返り、ユリティースの体は岩と化した。オルフェは聖闘士の務めを放棄して聖域から姿を消した。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「聖闘士星矢の登場人物」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-orphee-myth-look",
+      "text": "地上に出るまで振り返ってはならないという条件を破り、オルフェウスが振り返ると、エウリュディケは冥界に引き戻された。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.50–63"
+    },
+    {
+      "id": "w-ss-poseidon-work",
+      "text": "作中のポセイドンは海を支配する神として登場し、アテナと対立する。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-poseidon-myth-attica",
+      "text": "ポセイドンはアッティカの地をめぐってアテナと争い、国はアテナのものとされた。怒ったポセイドンはトリアシオンの平野を水浸しにした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.14.1"
+    },
+    {
+      "id": "w-ss-hades-work",
+      "text": "作中のハーデスは冥界の王として登場し、物語終盤でアテナと聖闘士たちに敵対する。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-hades-myth-lot",
+      "text": "ゼウス・ポセイドン・ハデスはくじで世界を分け、ハデスは霧深い闇を得た。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "w-ss-hades-cmp-not-evil",
+      "text": "原典のハデスは恐れられる神だが、悪の化身としては描かれていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-ss-ely-work",
+      "text": "幾多の困難の末、星矢たちはハーデスのいるエリシオンにたどり着く。その行く手を、ハーデス側近の双子の神ヒュプノスとタナトスが阻む。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「聖闘士星矢」の記述で確認。"
+    },
+    {
+      "id": "w-ss-ely-myth",
+      "text": "メネラオスよ、お前はアルゴスで死ぬ定めではない。不死の神々はお前を大地の果てのエリュシオンの野へ送るだろう。そこには金髪のラダマンテュスがいて、人はいとも安らかに暮らし、雪も激しい嵐も雨もなく、オケアノスがいつも西風を送って人々を涼ませる。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』4.561–569"
+    },
+    {
+      "id": "w-ss-seiya-myth-bridle",
+      "text": "ベレロポンは、アテナが夢の中で授けた黄金の手綱を使ってペガソスを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["pindar-odes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オリュンピア祝勝歌』第13歌 63–87行"
+    },
+    {
+      "id": "w-ss-saori-myth-bridle",
+      "text": "アテナはベレロポンに、ペガソスを手なずける黄金の手綱を授けた。",
+      "classification": "fact",
+      "sourceIds": ["pindar-odes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オリュンピア祝勝歌』第13歌 65–75行"
+    },
+    {
+      "id": "w-ss-seiya-cmp-athena",
+      "text": "アテナとペガソスの結びつきは、原典と作品の構図に共通して見られる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者が原典のこの挿話を意識したかどうかは確認できないため、共通点の指摘にとどめる。"
+    },
+    {
+      "id": "w-ss-hades-myth-cap",
+      "text": "アテナはアレスに見られないよう「ハデスの帽子」をかぶった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.844–845"
+    },
+    {
+      "id": "w-saint-seiya-kanon-work-3",
+      "text": "カノンはアテナの愛に触れて改心し、冥界編ではサガ亡き後の双子座の聖闘士として戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「黄金聖闘士」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-saint-seiya-saga-cmp",
+      "text": "双子の主題を、一人の人間の二重人格に移している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ssw-gemini",
+      "text": "双子の神話と二重人格、双子座の継承を結びつける読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

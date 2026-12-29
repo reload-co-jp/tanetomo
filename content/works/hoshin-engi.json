@@ -12,7 +12,12 @@
   "synopsis": "崑崙山の道士・太公望は、師の元始天尊から封神計画の実行を命じられます。霊獣の四不象（スープーシャン）を相棒に人間界へ降りた太公望は、さっそく殷の都・朝歌に乗り込み、妲己に挑みますが、圧倒的な力の差を思い知らされてしまいました。\n\n正面から戦っても勝ち目はないと悟った太公望は、殷に代わる新しい国をつくることを考えます。人望の厚い西岐の領主・姫昌のもとを訪ねた太公望は、仙道の仲間たちや、のちに自分が軍師として仕えることになる周の人々と出会い、殷を倒すための長い戦いに乗り出していきます。",
   "mythologyIds": ["chinese"],
   "articleIds": [],
-  "sourceIds": ["work-hoshin-engi"],
+  "sourceIds": [
+    "work-hoshin-engi",
+    "shiji",
+    "fengshen-yanyi",
+    "wikipedia-ja-hoshin-engi-manga"
+  ],
   "highlights": [
     {
       "title": "まっすぐな釣り針の「太公望」",
@@ -27,5 +32,377 @@
       "text": "哪吒は、小説『封神演義』で大暴れする少年神です。父と対立して自ら命を絶ったあと、師の太乙真人が蓮の花と葉で新しい体を作り、よみがえらせました。本作で哪吒が、太乙真人の作った「宝貝人間」として描かれるのは、この人ならざる体の伝承を踏まえたものです。"
     }
   ],
-  "imageIds": ["fengshen-illustration"]
+  "imageIds": ["fengshen-illustration"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原作小説『封神演義』との違い早見表",
+      "anchor": "compare"
+    },
+    {
+      "type": "paragraph",
+      "text": "藤崎竜の漫画『封神演義』は、明代の小説『封神演義』を原作としています。主要人物の名前や持ち物は小説を受け継ぎつつ、立場や正体は大胆に変えられました。元になった小説のあらすじは[封神演義とは](/articles/hoshin-engi/)の記事で解説しています。",
+      "claimIds": ["hew-list", "w-hs-nz-cmp"]
+    },
+    {
+      "type": "table",
+      "caption": "漫画と原作小説の人物の違い",
+      "head": ["キャラクター", "小説『封神演義』など原典の姿", "漫画での姿"],
+      "rows": [
+        [
+          "[太公望](/characters/hoshin-engi-taikobo/)（[姜子牙](/figures/jiang-ziya/)）",
+          "釣りをしていて西伯に見いだされ、師となる（『史記』）",
+          "うつけを装う策士。正体は[伏羲](/figures/fuxi/)"
+        ],
+        [
+          "[妲己](/characters/hoshin-engi-daji/)（[元ネタ](/figures/daji/)）",
+          "女媧の命を受けた千年狐が、娘の体を借りる",
+          "1500年生きた狐の仙女。のちに女媧の体を乗っ取る"
+        ],
+        [
+          "[女媧](/characters/hoshin-engi-joka/)（[元ネタ](/figures/nuwa/)）",
+          "紂王に辱められ、三妖を送って殷を傾ける",
+          "歴史をあやつる黒幕「歴史の道標」"
+        ],
+        [
+          "[哪吒](/characters/hoshin-engi-nataku/)（[元ネタ](/figures/nezha/)）",
+          "霊珠子の化身。死後、蓮の花の体でよみがえる",
+          "霊珠を本体とする「宝貝人間」"
+        ],
+        [
+          "[申公豹](/characters/hoshin-engi-shen-gongbao/)（[元ネタ](/figures/shen-gongbao/)）",
+          "姜子牙に背き、殷に味方する敵役",
+          "どちらにもつかない最強の道士。狂言回し"
+        ]
+      ],
+      "claimIds": [
+        "w-hs-tk-myth-shiji",
+        "w-hs-tk-work",
+        "w-hs-tk-work-fuxi",
+        "w-hs-dj-myth-fox",
+        "w-hs-dj-myth-nuwa",
+        "w-hs-dj-work",
+        "w-hs-dj-work-nuwa",
+        "w-hs-nz-myth-birth",
+        "w-hs-nz-myth-lotus",
+        "w-hs-nz-work",
+        "w-hoshin-engi-joka-work-1",
+        "w-hoshin-engi-shen-gongbao-work-1",
+        "w-hoshin-engi-shen-gongbao-work-2",
+        "w-hoshin-engi-shen-gongbao-myth-tempt",
+        "w-hoshin-engi-shen-gongbao-myth-end"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "黒幕は女媧：小説の「発端」が、漫画の「真相」になった",
+      "anchor": "nuwa"
+    },
+    {
+      "type": "paragraph",
+      "text": "小説の物語は、紂王が女神[女媧](/articles/nuwa/)を詩で辱めるところから始まります。怒った女媧が狐たちを呼び、殷を滅ぼすよう命じる。つまり小説でも、王朝を傾けた大もとは女媧です。ただし読者は、それを第1回で知らされます。",
+      "claimIds": ["w-hs-dj-myth-nuwa", "hew-nuwa"]
+    },
+    {
+      "type": "paragraph",
+      "text": "漫画はこの順番を入れ替えました。はじめは妲己が最大の敵に見え、その背後に女媧がいたことは、あとから明らかになります。一度の怒りだった女媧の命令は、いくつもの王朝をあやつる長い計画へと広がりました。そして命じられる側だった妲己が、最後には女媧の体まで奪います。原作の人物関係を残しながら、力関係だけを逆転させた結末です。",
+      "claimIds": [
+        "w-hoshin-engi-joka-work-1",
+        "w-hoshin-engi-joka-work-2",
+        "w-hs-dj-work-nuwa",
+        "w-hs-dj-cmp",
+        "hew-nuwa"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "同じ出来事が、語り直されるたびに変わる",
+      "anchor": "layers"
+    },
+    {
+      "type": "paragraph",
+      "text": "殷の滅亡は、歴史書、小説、漫画と、二千年にわたって語り直されてきました。酒池肉林の宴と太公望を例に、変わり方を比べます。",
+      "claimIds": ["hew-layers"]
+    },
+    {
+      "type": "table",
+      "caption": "歴史書『史記』と漫画の比較",
+      "head": ["題材", "『史記』", "漫画"],
+      "rows": [
+        [
+          "[酒池肉林](/characters/hoshin-engi-shuchi-nikurin/)",
+          "紂王が酒の池と肉の林をつくり、長夜の宴を開く",
+          "妲己が発案し、いさめた諸侯が殺される"
+        ],
+        [
+          "太公望の策",
+          "周の西伯と、殷を傾ける謀をひそかにめぐらす。後世、兵法の祖とされる",
+          "卑怯な手も堂々と使う策士"
+        ],
+        [
+          "太公望の出自",
+          "年老いて困窮し、釣りをしていた",
+          "12歳で家族を失い、仙人界で修業した"
+        ]
+      ],
+      "claimIds": [
+        "w-hoshin-engi-shuchi-nikurin-f1",
+        "w-hoshin-engi-shuchi-nikurin-w",
+        "w-hs-tk-myth-strategy",
+        "w-hs-tk-myth-shiji",
+        "w-hs-tk-work",
+        "w-hs-tk-work-origin"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "『史記』の太公望は、清らかな賢者というより謀略の人です。ずるい手を平気で使う漫画の太公望は、破天荒に見えて、案外この古い姿に近いのかもしれません。",
+      "claimIds": [
+        "w-hs-tk-myth-strategy",
+        "w-hs-tk-work",
+        "w-hs-tk-cmp-strategy"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "哪吒の武器は原作どおり",
+      "anchor": "nezha"
+    },
+    {
+      "type": "paragraph",
+      "text": "変更の多い漫画のなかで、哪吒の持ち物は小説によく合っています。火尖鎗、風火輪、乾坤圏、混天綾、金磚。どれも小説で太乙真人が授けたか、生まれたときから身につけていた宝物です。変わったのは中身のほうで、霊珠の化身という設定を一歩進め、霊珠そのものを本体とする人造の戦士にしました。",
+      "claimIds": [
+        "w-hs-nz-work-weapons",
+        "w-hs-nz-myth-weapons",
+        "w-hs-nz-myth-birth",
+        "w-hs-nz-work",
+        "w-hs-nz-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "hew-list",
+      "text": "漫画と原典の人物の対比は、各キャラクターページの根拠をもとに編集部がまとめた。漫画が直接の原作とした安能務の訳書との照合はしていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-hs-nz-cmp",
+      "text": "宝貝の名や蓮の化身の筋は原典を踏まえ、霊珠そのものを本体とする宝貝人間という造形は作品独自である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-hs-tk-myth-shiji",
+      "text": "呂尚は年老いて困窮し、釣りをして周の西伯に近づいた。西伯は渭水の北で彼に会い、「吾が太公、子を望むこと久し」と言って太公望と号し、車に乗せて帰って師とした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻32 斉太公世家"
+    },
+    {
+      "id": "w-hs-tk-work",
+      "text": "太公望は本作の主人公で、元始天尊の直弟子にして周の軍師。うつけ者を装っているが崑崙一の頭脳を持つ策士。主要武器は風を操る宝貝「打神鞭」。目的のために卑怯な手も堂々と使う。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hs-tk-work-fuxi",
+      "text": "物語の終盤で、太公望の正体は伏羲であることが明かされる。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。妲己の項に「太公望（伏羲）」とある。"
+    },
+    {
+      "id": "w-hs-dj-myth-fox",
+      "text": "冀州侯蘇護の娘妲己は恩州の駅舎で千年狐狸に魂魄を吸われて死に、狐がその体を借りて形を成し、紂王を惑わした。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第4回"
+    },
+    {
+      "id": "w-hs-dj-myth-nuwa",
+      "text": "紂王に詩で辱められた女媧は軒轅墳の三妖（千年狐狸精・九頭雉雞精・玉石琵琶精）を呼び、紂王の心を惑わして殷を滅ぼすよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第1回"
+    },
+    {
+      "id": "w-hs-dj-work",
+      "text": "妲己は本作のヒロインかつラスボスで、金鰲島出身の仙女であり殷の皇后。正体は1500年生きた狐の妖怪仙人。宝貝「傾世元禳」による誘惑の術で紂王を誑かす。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hs-dj-work-nuwa",
+      "text": "妲己は末喜時代に女媧と出会って配下となり、その指示通りに時の王朝を衰退させていた。のちに女媧の肉体を乗っ取る。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hs-nz-myth-birth",
+      "text": "陳塘関に生まれた哪吒は霊珠子の化身で、右手に金の腕輪、腹に赤い綾を巻いていた。金の腕輪は乾坤圏、赤い綾は混天綾である。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第12回"
+    },
+    {
+      "id": "w-hs-nz-myth-lotus",
+      "text": "哪吒は敖丙を殺した責めを負い、腹を裂き骨肉を父母に返して死んだ。太乙真人は蓮の花と荷葉で体を作り、哪吒の魂魄を推し入れて蓮花の化身としてよみがえらせた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第13–14回"
+    },
+    {
+      "id": "w-hs-nz-work",
+      "text": "哪吒は崑崙山の道士で宝貝人間。本体は太乙真人が作った宝貝・霊珠。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hoshin-engi-joka-work-1",
+      "text": "女媧は「歴史の道標」と呼ばれ、「最初の人」の中心で最強の力をもつ。物語の黒幕である。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-hoshin-engi-shen-gongbao-work-1",
+      "text": "申公豹は本作の狂言回し。最強のスーパー宝貝「雷公鞭」をもち、最強の霊獣・黒点虎に乗る最強の道士で、太上老君の弟子。道化師のような容貌をしている。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-hoshin-engi-shen-gongbao-work-2",
+      "text": "妲己の客人として殷に居座るが、殷と周のどちらにも味方しない中立の立場をとる。自分に傷を負わせた太公望をライバル扱いしている。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-hoshin-engi-shen-gongbao-myth-tempt",
+      "text": "申公豹は師兄の姜子牙を呼び止め、自分は首を取って空に放っても元に戻せると言い、封神榜を焼いて殷に仕えるよう迫った。申公豹が首を放つと、南極仙翁の命を受けた白鶴童子が仙鶴に化けて首をくわえ去った。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第37回"
+    },
+    {
+      "id": "w-hoshin-engi-shen-gongbao-myth-end",
+      "text": "申公豹は闡教に属しながら逆賊を助けたとして北海に塞がれたが、修行の苦労を考慮され、東海を司り、朝に日の出を見て暮れに天河をめぐらせる分水将軍に封じられた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第99回"
+    },
+    {
+      "id": "hew-nuwa",
+      "text": "女媧の役割が発端から真相へ移り、妲己との力関係が逆転したという見方は編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-hoshin-engi-joka-work-2",
+      "text": "妲己は末喜を名乗っていた時代に女媧と出会って配下となり、その指示どおりに王朝を衰退させるため、王に悪政を行わせていた。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「封神演義 (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-hs-dj-cmp",
+      "text": "狐が娘の体を借りる点、女媧の命で王朝を傾ける点は原典と共通し、女媧の体を乗っ取る展開は作品独自である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "hew-layers",
+      "text": "歴史書と漫画の比較は編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-hoshin-engi-shuchi-nikurin-f1",
+      "text": "紂王は妲己を愛してその言葉に従い、「酒を以て池と為し、肉を県けて林と為し」、長夜の宴を開いた。九侯の娘を殺して九侯を塩漬けにし、強くいさめた鄂侯を干し肉にした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻3 殷本紀"
+    },
+    {
+      "id": "w-hoshin-engi-shuchi-nikurin-w",
+      "text": "酒池肉林は妲己が発案した宴で、これをいさめた四大諸侯の姜桓楚と鄂崇禹が殺害される。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi", "wikipedia-ja-hoshin-engi-manga"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「封神演義 (漫画)」：姜桓楚・鄂崇禹・周保の項",
+      "note": "Wikipedia 日本語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-hs-tk-myth-strategy",
+      "text": "西伯は呂尚とひそかに徳を修めて殷を傾ける謀をめぐらし、その多くは兵権と奇計であったため、後世に兵法を語る者はみな太公を祖とした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻32 斉太公世家"
+    },
+    {
+      "id": "w-hs-tk-work-origin",
+      "text": "太公望は元々は羌族の統領子息で、12歳の時に家族を人狩りで失い、元始天尊にスカウトされて仙人界で修業を積んだ。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hs-tk-cmp-strategy",
+      "text": "卑怯な手も使う策士という造形は、兵法の祖とされた太公望の伝承を誇張したものといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-hs-nz-work-weapons",
+      "text": "哪吒の宝貝は霊珠、乾坤圏、風火輪、混天綾、金磚、火尖鎗など。",
+      "classification": "creative",
+      "sourceIds": ["work-hoshin-engi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「封神演義 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-hs-nz-myth-weapons",
+      "text": "太乙真人は哪吒に火尖鎗を伝え、風火二輪を与え、豹皮の袋に乾坤圏・混天綾・金磚を入れて授けた。",
+      "classification": "fact",
+      "sourceIds": ["fengshen-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『封神演義』第14回"
+    }
+  ]
 }

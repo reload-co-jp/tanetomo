@@ -17,7 +17,15 @@
     "japanese-legends"
   ],
   "articleIds": [],
-  "sourceIds": ["work-drifters"],
+  "sourceIds": [
+    "work-drifters",
+    "shincho-koki",
+    "polybius-histories",
+    "okagami",
+    "joan-condemnation-trial",
+    "pernoud-joan-of-arc",
+    "gikeiki"
+  ],
   "highlights": [
     {
       "title": "歴史上の人物の「その後」",
@@ -28,5 +36,338 @@
       "text": "廃棄物には、ジャンヌ・ダルクや、ジャンヌの戦友だったジル・ド・レ、ロシア皇女アナスタシアなど、無念の死を遂げた人物が多く選ばれています。生前の最期が、その能力や憎しみに結びつけられているのが特徴です。"
     }
   ],
-  "imageIds": ["stilke-joan-death-at-stake"]
+  "imageIds": ["stilke-joan-death-at-stake"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場する歴史上の人物と史実の早見表",
+      "anchor": "figures"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ドリフターズ』の登場人物は、実在した歴史上の人物が中心です。時代も国もばらばらな人々が、生前の戦いや無念を抱えたまま異世界に現れます。史料に残る姿と、作品での姿を比べました。",
+      "claimIds": ["drw-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『ドリフターズ』の登場人物と史実",
+      "head": ["キャラクター", "元ネタ", "史料に残る姿", "作品での姿"],
+      "rows": [
+        [
+          "[織田信長](/characters/drifters-nobunaga/)",
+          "[織田信長](/figures/oda-nobunaga/)",
+          "本能寺で「是非に及ばず」と言い、戦って自害する（『信長公記』）",
+          "豊久を王に立て、参謀と汚れ役に回る"
+        ],
+        [
+          "[ハンニバル](/characters/drifters-hannibal/)",
+          "[ハンニバル](/figures/hannibal/)",
+          "カンナエでローマ軍を包囲し、ザマでスキピオに敗れる（ポリュビオス『歴史』）",
+          "スキピオと言い争う、老いた軍師"
+        ],
+        [
+          "[安倍晴明](/characters/drifters-abe-no-seimei/)",
+          "[安倍晴明](/figures/abe-no-seimei/)",
+          "天変から帝の退位を知り、式神を使う（『大鏡』）",
+          "漂流者を集める十月機関の長"
+        ],
+        [
+          "[ジャンヌ・ダルク](/characters/drifters-jeanne/)",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
+          "剣より旗を好み、火刑に処される（裁判記録ほか）",
+          "炎を操る、憎しみに満ちた廃棄物"
+        ],
+        [
+          "[源義経](/characters/drifters-yoshitsune/)",
+          "[源義経](/figures/minamoto-no-yoshitsune/)",
+          "身軽に築地へ飛び上がり、奥州で裏切られる（『義経記』）",
+          "どちらにつくかを面白さで決める美少年"
+        ]
+      ],
+      "claimIds": [
+        "w-dft-on-myth-honnoji",
+        "w-dft-on-work-king",
+        "w-drifters-hb-myth-cannae",
+        "w-drifters-hb-myth-zama",
+        "w-drifters-hb-work",
+        "w-drifters-hb-work-senile",
+        "w-drifters-as-myth-kazan",
+        "w-drifters-as-work",
+        "w-drifters-as-work-org",
+        "w-dft-ja-myth-banner",
+        "w-dft-ja-myth-death",
+        "w-dft-ja-work",
+        "w-dft-ja-work-fire",
+        "w-drifters-yoshitsune-myth-jump",
+        "w-drifters-yoshitsune-myth-koromo",
+        "w-drifters-yoshitsune-work-1"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "史実の「最期」が、異世界での生き方を決める",
+      "anchor": "last-days"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品の人物は、死に方や負け方に縛られています。もっともはっきりしているのがジャンヌです。火あぶりの記憶が炎の力になり、「一人も殺したことはない」と裁判で語った人が、兵士を虐殺する側に回ります。史料の言葉を知っているほど、その変わりようが恐ろしく見える造形です。",
+      "claimIds": [
+        "w-dft-ja-myth-death",
+        "w-dft-ja-myth-banner",
+        "w-dft-ja-work",
+        "w-dft-ja-work-fire",
+        "w-dft-ja-cmp-1"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "信長の場合は、失った時間が重荷になります。『信長公記』の信長は「人間五十年」と敦盛を舞って桶狭間へ向かいました。作中の信長は50歳。まさにその五十年を使い果たした男です。自分がもう一度王になるのではなく、若い豊久を王にすると決めるところに、史実の信長にはなかった第二の人生が描かれています。",
+      "claimIds": [
+        "w-dft-on-myth-atsumori",
+        "w-dft-on-work",
+        "w-dft-on-work-king",
+        "w-dft-on-cmp-1",
+        "drw-last"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ハンニバルとスキピオの口げんかは、史実の戦術論",
+      "anchor": "hannibal"
+    },
+    {
+      "type": "paragraph",
+      "text": "二人の老将が言い争うのは、戦術の盗用をめぐってです。史実でもハンニバルは、カンナエの戦いで中央をわざと後退させ、深入りしたローマ軍を両側から挟み撃ちにしました。そのローマの将スキピオに、のちのザマの戦いで敗れます。自分の戦術で負けたという作中のハンニバルの恨み言は、この二つの戦いを知っていると、笑えるだけでなく少し切なく響きます。",
+      "claimIds": [
+        "w-drifters-hb-work",
+        "w-drifters-hb-myth-cannae",
+        "w-drifters-hb-myth-zama",
+        "w-drifters-hb-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "義経の身軽さも、伝説のとおり",
+      "anchor": "yoshitsune"
+    },
+    {
+      "type": "paragraph",
+      "text": "抜かれた剣の上にひらりと乗る義経の離れ業は、『義経記』の一場面を思わせます。若き日の義経は、九尺の築地へ軽々と飛び上がり、弁慶の太刀を取り上げました。人物としては、裏切られて追いつめられる悲劇の英雄から、戦いそのものを楽しむ気まぐれな天才へと描き替えられています。悲運の貴公子という見慣れた像を外したからこそ、漂流者と廃棄物のどちらにも転ぶ危うさが生まれました。",
+      "claimIds": [
+        "w-drifters-yoshitsune-work-2",
+        "w-drifters-yoshitsune-myth-jump",
+        "w-drifters-yoshitsune-myth-koromo",
+        "w-drifters-yoshitsune-work-1",
+        "w-drifters-yoshitsune-cmp",
+        "drw-yoshitsune"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "drw-list",
+      "text": "登場人物と史料の対比は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dft-on-myth-honnoji",
+      "text": "本能寺を明智光秀の軍勢に囲まれた信長は、謀反と知って誰の企てかと問い、明智の手の者と聞くと「是非に及ばず」と言った。弓で戦い、弦が切れると槍で戦ったが、肘に傷を負って退き、女たちを逃がしたのち、御殿の奥で自害した。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』巻十五「信長公本能寺にて御腹めされ候事」"
+    },
+    {
+      "id": "w-dft-on-work-king",
+      "text": "信長は、嫡男が自分に殉じて戦死したことや自分の人生50年が無になったこと、織田家の凋落といった自身の死後の出来事に大きな衝撃を受けた。自分には君主の資格が無いと感じ、器を見込んだ島津豊久を「王」にすると決め、自身は参謀兼汚れ役を全て受け持つことにしている。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-drifters-hb-myth-cannae",
+      "text": "カンナエの戦いで、ハンニバルは中央のイベリア兵とケルト兵を三日月形に張り出させた。中央が後退し、ローマ軍が追って深入りすると、両翼のリビア兵が側面を突き、ハンニバルの計画どおりローマ軍は挟み撃ちになった。",
+      "classification": "fact",
+      "sourceIds": ["polybius-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ポリュビオス『歴史』3.113–115"
+    },
+    {
+      "id": "w-drifters-hb-myth-zama",
+      "text": "ハンニバルはザマの戦いでスキピオの軍に敗れた。",
+      "classification": "fact",
+      "sourceIds": ["polybius-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ポリュビオス『歴史』15.9–14"
+    },
+    {
+      "id": "w-drifters-hb-work",
+      "text": "老いた漂流者のハンニバルは、ザマの戦いでスキピオがカンナエの戦術を「盗用」したと言い争う。スキピオは、勝者がすべてを得ると主張する。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-drifters-hb-work-senile",
+      "text": "スキピオと離れたハンニバルは気落ちして呆けたようになるが、遠まわしな方法で戦術を伝え、信長の軍事顧問の役を果たす。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-drifters-as-myth-kazan",
+      "text": "寛和二年六月、花山天皇がひそかに出家に向かう途中で安倍晴明の家の前を通ると、晴明は帝の退位を示す天変があったと言い、式神一人に内裏へ参るよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["okagami"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『大鏡』花山院"
+    },
+    {
+      "id": "w-drifters-as-work",
+      "text": "安倍晴明は漂流者の一人で、本来の名の読みは「はるあきら」。伝説的な術者として知られ、この世界に現れてまもなく、廃棄物を滅ぼすことに身を捧げるようになった。符を用いた術に長け、たがいの言葉を理解できるようにする札をつくる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ドリフターズ (漫画)」および英語版の登場人物一覧の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-drifters-as-work-org",
+      "text": "晴明が率いる十月機関は、この世界の魔導師たちの組織で、漂流者を観察して集め、廃棄物と戦わせることを使命とする。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Drifters characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-dft-ja-myth-banner",
+      "text": "ジャンヌは剣より旗のほうがずっと好きだと答え、敵を攻めるときは誰も殺さないように自ら旗を掲げ、一人も殺したことはないと述べた。",
+      "classification": "fact",
+      "sourceIds": ["joan-condemnation-trial"],
+      "verificationStatus": "verified",
+      "sourceLocation": "処刑裁判記録 1431年2月27日の尋問"
+    },
+    {
+      "id": "w-dft-ja-myth-death",
+      "text": "ジャンヌは戻り異端とされ、1431年5月30日にルーアンの旧市場広場で火刑に処された。",
+      "classification": "fact",
+      "sourceIds": ["pernoud-joan-of-arc"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Pernoud & Clin, Joan of Arc: Her Story, 第8章"
+    },
+    {
+      "id": "w-dft-ja-work",
+      "text": "ジャンヌ・ダルクは百年戦争でフランスに勝利をもたらした「聖女」で、廃棄物となり黒王軍に加わっている。異世界に来る前に魔女として貶められ、恥辱と嘲りの中で火刑による苦痛に充ちた最期を遂げており、「この世の全てが燃えて落ちればいい」と兵士を虐殺するなど、言動に狂気と憎悪をにじませる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-dft-ja-work-fire",
+      "text": "ジャンヌは炎を発生させる能力をもち、自身から炎を放つほか、投げたナイフが刺さった地点からも発炎が可能。ジル・ド・レとともに騎兵部隊を率いて豊久たちを強襲し、彼らの拠点である廃城を焼き払う。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-drifters-yoshitsune-myth-jump",
+      "text": "五条の天神で若者（義経）は身軽に九尺の築地へ飛び上がり、弁慶の太刀を取り上げた。翌晩、清水寺で再び敗れた弁慶は義経の家来となった。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第三「弁慶洛中にて人の太刀を奪ひ取る事」「弁慶義経に君臣の契約申す事」"
+    },
+    {
+      "id": "w-drifters-yoshitsune-myth-koromo",
+      "text": "奥州の藤原泰衡に裏切られ、義経のいる衣川の館に大軍が押し寄せた。",
+      "classification": "fact",
+      "sourceIds": ["gikeiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『義経記』巻第八「衣河合戦の事」"
+    },
+    {
+      "id": "w-drifters-yoshitsune-work-1",
+      "text": "源義経は平安時代末期の武将で、長い髪に細身の美少年の姿。黒王軍に加わっているが、漂流者か廃棄物か面白そうなほうにつくと語り、人間と化け物の戦争を楽しんでいる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ドリフターズ (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-dft-ja-cmp-1",
+      "text": "史実のジャンヌは、裁判で一人も殺したことはないと述べている。本作のジャンヌは、火刑の記憶を炎の能力と憎しみに変え、兵士を虐殺する側に回っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dft-on-myth-atsumori",
+      "text": "丸根・鷲津の砦が攻撃されたとの知らせを受けた信長は、「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞い、具足をつけて清洲城から出陣した。桶狭間で今川義元を討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』首巻「今川義元討死の事」"
+    },
+    {
+      "id": "w-dft-on-work",
+      "text": "織田信長は、戦国時代に第六天魔王を自称し、「天下布武」を掲げて戦った英傑。49歳時の「本能寺の変」から初登場の時点で半年以上経過しているため年齢は50歳になる。本能寺の変に先立って辞した右大臣職をもって「織田前右府」とも名乗り、右目に眼帯を着けている。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ドリフターズ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-dft-on-cmp-1",
+      "text": "『信長公記』の信長は、敦盛の「人間五十年」を舞って桶狭間に出陣した。本作の信長は、まさにその50年を本能寺で失った男として、異世界でもう一度天下取りに挑む。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "drw-last",
+      "text": "信長の年齢と「人間五十年」を結びつける読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-drifters-hb-cmp",
+      "text": "史実の二つの戦いを、作品は老いた宿敵どうしの口げんかに仕立てている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-drifters-yoshitsune-work-2",
+      "text": "十月機関の背後に現れた際、抜かれた剣を瞬時にかわし、その剣の上に乗るという離れ業を見せる。",
+      "classification": "creative",
+      "sourceIds": ["work-drifters"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「ドリフターズ (漫画)」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-drifters-yoshitsune-cmp",
+      "text": "悲運の英雄を、危うい天才として描きなおしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "drw-yoshitsune",
+      "text": "義経の造形についての見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

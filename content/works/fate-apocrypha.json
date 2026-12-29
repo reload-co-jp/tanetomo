@@ -20,7 +20,19 @@
     "early-modern-japan"
   ],
   "articleIds": [],
-  "sourceIds": ["work-fate-apocrypha"],
+  "sourceIds": [
+    "work-fate-apocrypha",
+    "fate-apocrypha-official",
+    "stoker-dracula",
+    "shelley-frankenstein",
+    "mahabharata",
+    "malory-morte-darthur",
+    "plutarch-lives",
+    "joan-condemnation-trial",
+    "pernoud-joan-of-arc",
+    "shiro-hattosho",
+    "hosokawa-tadatoshi-letter-1638"
+  ],
   "highlights": [
     {
       "title": "黄金の鎧をまとう施しの英雄カルナ",
@@ -40,5 +52,463 @@
     "pageUrl": "https://fate-apocrypha.com/",
     "label": "TVアニメ「Fate/Apocrypha」公式サイト",
     "copyright": "©東出祐一郎・TYPE-MOON / FAPC"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "サーヴァントの真名と元ネタ早見表",
+      "anchor": "servants"
+    },
+    {
+      "type": "paragraph",
+      "text": "『Fate/Apocrypha』では、「黒」と「赤」の二陣営に分かれたサーヴァントと、審判役のルーラーが登場します。以下はサーヴァントの正体（真名）を含みます。元ネタは、叙事詩や騎士物語、近代小説、実在の人物とさまざまです。",
+      "claimIds": ["faw-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『Fate/Apocrypha』のサーヴァントの真名と元ネタ",
+      "head": [
+        "キャラクター",
+        "真名・元ネタ",
+        "伝える資料",
+        "原典・史料での姿"
+      ],
+      "rows": [
+        [
+          "[黒のランサー](/characters/fate-apocrypha-black-lancer/)",
+          "ヴラド三世／[ドラキュラ](/figures/dracula/)",
+          "ストーカー『吸血鬼ドラキュラ』",
+          "トルコと何度も戦った一族の者で、鏡に映らない伯爵"
+        ],
+        [
+          "[黒のバーサーカー](/characters/fate-apocrypha-black-berserker/)",
+          "[フランケンシュタインの怪物](/figures/frankensteins-creature/)",
+          "シェリー『フランケンシュタイン』",
+          "名前がなく、自分と同じ伴侶を求める"
+        ],
+        [
+          "[赤のランサー](/characters/fate-apocrypha-red-lancer/)",
+          "[カルナ](/figures/karna/)",
+          "『マハーバーラタ』",
+          "太陽神の子。生まれつきの鎧を自ら剝いで与える"
+        ],
+        [
+          "[赤のセイバー](/characters/fate-apocrypha-red-saber/)",
+          "[モードレッド](/figures/mordred/)",
+          "マロリー『アーサー王の死』",
+          "父アーサーと相打ちになる"
+        ],
+        [
+          "[赤のバーサーカー](/characters/fate-apocrypha-red-berserker/)",
+          "[スパルタクス](/figures/spartacus/)",
+          "プルタルコス『英雄伝』",
+          "剣闘士の反乱を率いた、賢明で穏やかな人"
+        ],
+        [
+          "[ルーラー](/characters/fate-apocrypha-ruler/)",
+          "[ジャンヌ・ダルク](/figures/jeanne-d-arc/)",
+          "処刑裁判の記録",
+          "剣より旗を好み、火刑に処される"
+        ],
+        [
+          "[シロウ・コトミネ](/characters/fate-apocrypha-shirou-kotomine/)",
+          "[天草四郎](/figures/amakusa-shiro/)",
+          "四郎法度書、細川忠利書状",
+          "原城に籠城し、討ち取られる"
+        ]
+      ],
+      "claimIds": [
+        "w-fapo-vlad-work",
+        "w-fapo-vlad-myth-mirror",
+        "w-fapo-vlad-myth-turk",
+        "w-fapo-fran-work",
+        "w-fapo-fran-myth-name",
+        "w-fapo-fran-myth-bride",
+        "w-fapo-karna-work",
+        "w-fapo-karna-myth-birth",
+        "w-fapo-karna-myth-armor",
+        "w-fa-mordred-work",
+        "w-fa-mordred-myth-camlann",
+        "w-fapo-spa-work",
+        "w-fapo-spa-myth-character",
+        "w-fapo-jeanne-work",
+        "w-fapo-jeanne-myth-banner",
+        "w-fapo-jeanne-myth-death",
+        "w-fapo-sk-work",
+        "w-fapo-sk-myth-hatto",
+        "w-fapo-sk-myth-death"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "宝具に刻まれた、原典の忘れられない場面",
+      "anchor": "noble-phantasms"
+    },
+    {
+      "type": "paragraph",
+      "text": "それぞれの宝具は、原典の印象的な場面、とりわけ最期や傷を思わせる名前と能力になっています。",
+      "claimIds": ["faw-np"]
+    },
+    {
+      "type": "table",
+      "caption": "宝具と、思い起こされる原典の場面（編集部の整理）",
+      "head": ["キャラクター", "宝具", "原典の場面"],
+      "rows": [
+        [
+          "黒のバーサーカー",
+          "磔刑の雷樹。発動すれば自分も死ぬ",
+          "15歳のヴィクターが見た、雷で焼け失せた樫の木"
+        ],
+        [
+          "ルーラー",
+          "紅蓮の聖女。発動すれば自分も滅びる",
+          "ルーアンの広場での火刑"
+        ],
+        [
+          "赤のランサー",
+          "梵天よ、我を呪え",
+          "呪いのため、決戦の場で必殺の武器を忘れる"
+        ],
+        [
+          "赤のバーサーカー",
+          "疵獣の咆吼。受けた傷を力に変える",
+          "包囲されても最後まで戦って倒れる"
+        ],
+        [
+          "黒のランサー",
+          "鮮血の伝承。吸血鬼の姿になる",
+          "小説が描いた吸血鬼の伯爵"
+        ]
+      ],
+      "claimIds": [
+        "w-fapo-fran-work-tree",
+        "w-fapo-fran-myth-oak",
+        "w-fapo-jeanne-work-pucelle",
+        "w-fapo-jeanne-myth-death",
+        "w-fapo-karna-work-brahma",
+        "w-fapo-karna-myth-death",
+        "w-fapo-spa-work-np",
+        "w-fapo-spa-myth-death",
+        "w-fapo-vlad-work-legend",
+        "w-fapo-vlad-myth-mirror",
+        "faw-np"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典にはない「もしも」：鎧と槍をともに持つカルナ",
+      "anchor": "karna"
+    },
+    {
+      "type": "paragraph",
+      "text": "[赤のランサー](/characters/fate-apocrypha-red-lancer/)は、黄金の鎧と、神をも倒す槍をどちらも宝具としてもっています。これは原典ではありえない組み合わせです。『マハーバーラタ』の[カルナ](/articles/karna/)は、インドラに鎧と耳飾りを与え、引き換えに一度だけ使える槍を得ました。鎧を失ったからこその槍だったのです。両方をそろえた姿は、「もしあの取引がなかったら」という想像に答えるものになっています。",
+      "claimIds": [
+        "w-fapo-karna-work-armor",
+        "w-fapo-karna-work-shakti",
+        "w-fapo-karna-myth-armor",
+        "w-fapo-karna-cmp-armor",
+        "faw-karna"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "二人の「聖人」の対立",
+      "anchor": "saints"
+    },
+    {
+      "type": "paragraph",
+      "text": "物語の軸になるルーラーとシロウは、どちらも若くして信仰のために戦い、敗れた人物です。ジャンヌは1431年にルーアンで、天草四郎は1638年に原城で命を落としました。片方は人を殺さないために旗を掲げたと語り、もう片方は籠城する人々に掟を示しています。似た最期を遂げた二人が、「全人類の救済」をめぐって向かい合うところに、この作品ならではの配役の妙があります。",
+      "claimIds": [
+        "w-fapo-jeanne-myth-death",
+        "w-fapo-jeanne-myth-banner",
+        "w-fapo-sk-myth-death",
+        "w-fapo-sk-myth-hatto",
+        "w-fapo-sk-work",
+        "faw-saints"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "シリーズのほかの英霊については、[Fateのサーヴァントの元ネタ](/articles/fate-servants-origins/)で紹介しています。",
+      "claimIds": ["faw-list"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "faw-list",
+      "text": "サーヴァントと元ネタの対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fapo-vlad-work",
+      "text": "黒のランサーの真名は串刺し公と畏怖されたワラキアの領主ヴラド三世。当時最強の軍事力を誇ったオスマン帝国の侵攻を幾たびも退けた護国の大英雄。聖杯への願いは「吸血鬼ドラキュラ」として汚された自身の名誉の復権。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ヴラド三世」（解説コラム）"
+    },
+    {
+      "id": "w-fapo-vlad-myth-mirror",
+      "text": "ハーカーがひげを剃っていると背後に伯爵が現れたが、鏡には部屋全体が映っているのに伯爵の姿は映っていなかった。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第2章"
+    },
+    {
+      "id": "w-fapo-vlad-myth-turk",
+      "text": "ヴァン・ヘルシングは、ドラキュラをかつて大河を越えて何度もトルコの地に軍を進め、打ち負かされてもただ一人で戻ってきては戦い続けた一族の者として語る。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第25章"
+    },
+    {
+      "id": "w-fapo-fran-work",
+      "text": "黒のバーサーカーは白いドレスを着た虚ろな瞳の少女で、真名はヴィクター・フランケンシュタインの生み出した人造人間フランケンシュタイン。伝説上の醜い大男とは全く異なる容姿をしている。言語能力は失われているが、極めて冷静沈着で思慮深い。聖杯への願いは「自分と同じ存在の伴侶を得ること」。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名、ヴィクター・フランケンシュタインに造られたこと、小説の怪物と異なり容貌が美しいこと、言葉を発せないが高度な思考能力をもつことは公式サイトで確認。服装と聖杯への願いはWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「フランケンシュタイン」"
+    },
+    {
+      "id": "w-fapo-fran-myth-name",
+      "text": "ヴィクター・フランケンシュタインが作り出した生き物には名前がなく、作中では「怪物」「悪魔」「生き物」などと呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第5章ほか"
+    },
+    {
+      "id": "w-fapo-fran-myth-bride",
+      "text": "怪物はヴィクターに「自分のために女を作ってほしい」と求め、自分と同じく醜い、別の性の生き物を望んだ。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第17章"
+    },
+    {
+      "id": "w-fapo-karna-work",
+      "text": "赤のランサーは肉体と一体化したかのような黄金の鎧を纏う青年で、真名はインドの叙事詩「マハーバーラタ」に登場する不死身の大英雄カルナ。慎ましくも誇り高い性格で、敵であろうとその手練は賞賛する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名が『マハーバーラタ』の不死身の英雄カルナであること、肉体と一体化した黄金の鎧をもつこと、誇り高い人物像は公式サイトで確認。敵の手練を賞賛するという描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「カルナ」"
+    },
+    {
+      "id": "w-fapo-karna-myth-birth",
+      "text": "クンティーが太陽神スーリヤを呼び出して身ごもった子は、耳飾りと鎧を身につけて生まれた。クンティーは親族を恐れて子を水に流し、子はラーダーの夫に拾われて育てられた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』始まりの巻 67節（Ganguli 英訳）"
+    },
+    {
+      "id": "w-fapo-karna-myth-armor",
+      "text": "カルナはヴァーサヴァ（インドラ）に、鎧と耳飾りと引き換えに必ず敵を倒す槍を求めた。インドラは、カルナの手では一人の強大な敵を倒したのち自分のもとへ戻る槍を与えた。カルナは顔色一つ変えずに体から鎧を剝がし、耳飾りを切り取ってインドラに与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 308節（Ganguli 英訳）"
+    },
+    {
+      "id": "w-fa-mordred-work",
+      "text": "赤のセイバーの真名はモードレッドで、女性扱いを嫌い、父アーサー王に認められることを望む。宝具は「我が麗しき父への叛逆」。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fa-mordred-myth-camlann",
+      "text": "最後の戦いでアーサーはモードレッドを槍で貫き、モードレッドは死に際にアーサーの頭に致命傷を与えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第21巻第4章"
+    },
+    {
+      "id": "w-fapo-spa-work",
+      "text": "赤のバーサーカーは全身に数え切れないほどの傷跡を持つ筋骨隆々とした巨漢の戦士で、真名はトラキアの剣闘士であり第三次奴隷戦争の指導者スパルタクス。常に微笑を浮かべ、敵の攻撃をあえて受けながら敵を殺戮する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名がトラキア出身の剣闘士で第三次奴隷戦争の指導者スパルタクスであることは公式サイトで確認。外見と戦い方の描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「スパルタクス」"
+    },
+    {
+      "id": "w-fapo-spa-myth-character",
+      "text": "スパルタクスは遊牧のトラキア人の出身で、大きな勇気と力をもつだけでなく、境遇に似合わず賢明で穏やかであり、トラキア人というよりギリシャ人らしい人物だった。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』クラッスス伝 8"
+    },
+    {
+      "id": "w-fapo-jeanne-work",
+      "text": "ルーラーの真名は「オルレアンの乙女」と呼ばれたフランスの英雄ジャンヌ・ダルク。聖杯大戦の審判として大聖杯に召喚された15体目のサーヴァントで、全サーヴァントの真名の把握などの能力をもつ。肉体・霊格が一致するレティシアに憑依する形で現界した。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "真名と、聖杯大戦の監督役として大聖杯によって召喚されたことは公式サイトで確認。15体目のサーヴァントであることや憑依の設定はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ジャンヌ・ダルク」"
+    },
+    {
+      "id": "w-fapo-jeanne-myth-banner",
+      "text": "ジャンヌの旗は、百合の花を散らした白い亜麻布に、世界と両側の二人の天使を描き、「イエス・マリア」の名を記したもの。剣と旗のどちらが好きかと問われ、旗のほうがずっと好きだと答えた。敵を攻めるときは誰も殺さないように自ら旗を掲げ、一人も殺したことはないと述べた。",
+      "classification": "fact",
+      "sourceIds": ["joan-condemnation-trial"],
+      "verificationStatus": "verified",
+      "sourceLocation": "処刑裁判記録 1431年2月27日の尋問"
+    },
+    {
+      "id": "w-fapo-jeanne-myth-death",
+      "text": "ジャンヌは戻り異端とされ、1431年5月30日にルーアンの旧市場広場で火刑に処された。",
+      "classification": "fact",
+      "sourceIds": ["pernoud-joan-of-arc"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Pernoud & Clin, Joan of Arc: Her Story, 第8章"
+    },
+    {
+      "id": "w-fapo-sk-work",
+      "text": "シロウ・コトミネは赤のアサシンのマスターで、聖堂教会から派遣された監督役を兼任する若い神父。その正体は人間ではなく16体目のサーヴァントで、第三次聖杯戦争にてアインツベルンが召喚したルーラーのサーヴァント、天草四郎時貞である。大聖杯に触れて受肉し、監督役の言峰璃正の支援を受けて養子の立場を得て、60年もの間次の聖杯戦争を待ち続けていた。聖杯にかける願いは「全人類の救済」だという。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "聖堂教会から派遣された監督役の神父でセミラミス（赤のアサシン）のマスターであること、第三次聖杯戦争でアインツベルンにルーラーとして召喚され、大聖杯に触れて受肉したことは公式サイトで確認。言峰璃正との関係はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「天草四郎時貞」"
+    },
+    {
+      "id": "w-fapo-sk-myth-hatto",
+      "text": "原城に籠城した一揆勢に対し、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名義の掟書が出された。",
+      "classification": "fact",
+      "sourceIds": ["shiro-hattosho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "四郎法度書（寛永15年2月1日付）"
+    },
+    {
+      "id": "w-fapo-sk-myth-death",
+      "text": "原城に乗り込んだ細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["hosokawa-tadatoshi-letter-1638"],
+      "verificationStatus": "verified",
+      "sourceLocation": "細川忠利書状（1638年3月1日付、木下延俊宛）"
+    },
+    {
+      "id": "faw-np",
+      "text": "宝具と原典の場面の対応は編集部の考察で、作者の説明ではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-fapo-fran-work-tree",
+      "text": "黒のバーサーカーは切り札として宝具「磔刑の雷樹（ブラステッド・ツリー）」を有するが、いわゆる自爆攻撃であり、発動すると自身は確実に死を迎える。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-fran-myth-oak",
+      "text": "15歳のころ、ヴィクターは古く美しい樫の木から炎がほとばしるのを見た。光が消えると木は消え失せ、焼け焦げた切り株だけが残っていた。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第2章"
+    },
+    {
+      "id": "w-fapo-jeanne-work-pucelle",
+      "text": "ルーラーは第二の宝具として、一度発動すれば自らを滅ぼす概念結晶武装「紅蓮の聖女（ラ・ピュセル）」をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-karna-work-brahma",
+      "text": "赤のランサーは対国宝具「梵天よ、我を呪え（ブラフマーストラ・クンダーラ）」を有する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-karna-myth-death",
+      "text": "カルナの死の時が来ると、バラモンの呪いにより、パラシュラーマから授かったブラフマーストラはカルナの記憶から失われ、大地が戦車の左の車輪を呑み込んだ。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』カルナの巻 90節（Ganguli 英訳）"
+    },
+    {
+      "id": "w-fapo-spa-work-np",
+      "text": "赤のバーサーカーの宝具「疵獣の咆吼（クライング・ウォーモンガー）」は、受けたダメージの一部を魔力に変換して体内に蓄積する常時発動型の宝具。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-spa-myth-death",
+      "text": "最後の決戦の前、スパルタクスは自分の馬を殺し、勝てば敵の馬が手に入り、負ければ馬はいらないと言った。そしてクラッスス本人を目指して進み、包囲されて最後まで戦って倒れた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』クラッスス伝 11"
+    },
+    {
+      "id": "w-fapo-vlad-work-legend",
+      "text": "黒のランサーは、多くの伝説に伝わる吸血鬼ドラキュラの姿に変貌する宝具「鮮血の伝承（レジェンド・オブ・ドラキュリア）」を有する。日光や聖印に弱いという吸血鬼特有の弱点も抱えてしまうため、本人は「人の王としての誇りのないただの化け物」に成り下がるとしてこれを酷く忌み嫌う。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha", "fate-apocrypha-official"],
+      "verificationStatus": "partially_verified",
+      "note": "宝具「鮮血の伝承」で吸血鬼そのものに変貌すること、本人がこれを憎むことは公式サイトで確認。吸血鬼の弱点の描写はWikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。",
+      "sourceLocation": "fate-apocrypha-official: 公式サイト キャラクター「ヴラド三世」（解説コラム）"
+    },
+    {
+      "id": "w-fapo-karna-work-armor",
+      "text": "黄金の鎧「日輪よ、具足となれ（カヴァーチャ＆クンダーラ）」は最高レベルの防御力を持つとされる宝具。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-karna-work-shakti",
+      "text": "赤のランサーは対神宝具「日輪よ、死に随え（ヴァサヴィ・シャクティ）」を有する。",
+      "classification": "creative",
+      "sourceIds": ["work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia日本語版「Fate/Apocrypha」の記述で確認。作品本編・公式資料での照合は未了。"
+    },
+    {
+      "id": "w-fapo-karna-cmp-armor",
+      "text": "鎧と、それと引き換えに得たはずの槍をともに所持している点は作品独自の設定である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "faw-karna",
+      "text": "鎧と槍をともに持つ姿を「取引がなかった場合」の想像とみる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "faw-saints",
+      "text": "ジャンヌと天草四郎を、信仰のために戦って敗れた若者として並べる見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

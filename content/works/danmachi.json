@@ -12,7 +12,16 @@
   "synopsis": "駆け出しの冒険者ベル・クラネルは、女神ヘスティアが率いる、眷族がたった一人だけの弱小ファミリアに所属しています。ある日ダンジョンの上層で、本来いるはずのない強力なモンスター・ミノタウロスに追い詰められたベルは、ロキ・ファミリアの剣士アイズ・ヴァレンシュタインに命を救われます。\n\nアイズにひと目ぼれしたベルは、彼女に追いつきたい一心で冒険にのめり込みます。するとベルの背中には、思いの強さに応じて成長が早まる不思議なスキルが現れていました。ヘスティアはベルを守るため、そのスキルの存在を本人にも隠したまま、彼を見守り続けます。",
   "mythologyIds": ["greek", "norse", "mesopotamian"],
   "articleIds": [],
-  "sourceIds": ["work-danmachi"],
+  "sourceIds": [
+    "work-danmachi",
+    "homeric-hymn-aphrodite",
+    "homer-iliad",
+    "apollodorus-library",
+    "homeric-hymn-demeter",
+    "snorri-edda",
+    "poetic-edda",
+    "gilgamesh-epic"
+  ],
   "highlights": [
     {
       "title": "貧乏神になった「かまどの女神」ヘスティア",
@@ -31,5 +40,429 @@
   "officialImage": {
     "pageUrl": "https://danmachi.com/",
     "label": "「ダンまち」シリーズポータルサイト"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場する神々の元ネタ早見表",
+      "anchor": "gods"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ダンジョンに出会いを求めるのは間違っているだろうか』（ダンまち）の主神たちは、ギリシャ、北欧、メソポタミアなど、異なる神話の神々です。名前はほぼそのままですが、性別や性格は大きく変えられている神もいます。",
+      "claimIds": ["dmw-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『ダンまち』の神々と元ネタ",
+      "head": ["キャラクター", "元ネタの神話", "原典の姿", "作品での姿"],
+      "rows": [
+        [
+          "[ヘスティア](/characters/danmachi-hestia/)",
+          "[ギリシャ神話・炉の女神](/figures/hestia/)",
+          "求婚を拒み、生涯処女でいると誓う",
+          "ベルに好意を寄せる主神"
+        ],
+        [
+          "[ヘファイストス](/characters/danmachi-hephaistos/)",
+          "[ギリシャ神話・鍛冶の神](/figures/hephaestus/)",
+          "足の曲がった男神。アキレウスの武具を作る",
+          "眼帯をつけた赤髪の女神"
+        ],
+        [
+          "[ヘルメス](/characters/danmachi-hermes/)",
+          "[ギリシャ神話・伝令の神](/figures/hermes/)",
+          "生まれてすぐアポロンの牛を盗む",
+          "策略を好む男神"
+        ],
+        [
+          "[アポロン](/characters/danmachi-apollon/)",
+          "[ギリシャ神話・銀の弓の神](/figures/apollo/)",
+          "疫病の矢でギリシャ軍を倒す",
+          "ベルを欲して戦いを仕掛ける"
+        ],
+        [
+          "[デメテル](/characters/danmachi-demeter/)",
+          "[ギリシャ神話・実りの女神](/figures/demeter/)",
+          "娘を奪われ、大地の実りを止める",
+          "街の食料を支える大らかな女神"
+        ],
+        [
+          "[ロキ](/characters/danmachi-loki/)",
+          "[北欧神話・狡知の神](/figures/loki/)",
+          "悪だくみで神々を困らせ、策で救う男神",
+          "エセ関西弁で酒好きの女神"
+        ],
+        [
+          "[フレイヤ](/characters/danmachi-freya/)",
+          "[北欧神話・愛の女神](/figures/freyja/)",
+          "戦死者の半分を得る",
+          "美で他者を魅了する主神"
+        ],
+        [
+          "[オッタル](/characters/danmachi-ottar/)",
+          "[北欧神話・女神の信奉者](/figures/ottar/)",
+          "石の祭壇を築いてフレイヤを祀る人間",
+          "フレイヤの右腕で都市最高位の冒険者"
+        ],
+        [
+          "[イシュタル](/characters/danmachi-ishtar/)",
+          "[メソポタミア神話・女神イシュタル](/figures/ishtar/)",
+          "ギルガメシュに拒まれ、天の牡牛を送る",
+          "歓楽街を支配する美の女神"
+        ]
+      ],
+      "claimIds": [
+        "w-dm-hestia-myth-virgin",
+        "w-dm-hestia-work",
+        "w-dm-hestia-cmp-love",
+        "w-dm-hephaistos-myth-house",
+        "w-dm-hephaistos-myth-forge",
+        "w-dm-hephaistos-work-smith",
+        "w-dm-hermes-myth-cattle",
+        "w-dm-hermes-work",
+        "w-dm-hermes-work-scheme",
+        "w-danmachi-apollon-myth-bow",
+        "w-danmachi-apollon-work-2",
+        "w-danmachi-demeter-myth-famine",
+        "w-danmachi-demeter-work-1",
+        "w-dm-loki-myth-loki",
+        "w-dm-loki-work",
+        "w-dm-freya-myth-folkvangr",
+        "w-dm-freya-work-charm",
+        "w-dm-ottar-myth-altar",
+        "w-dm-ottar-work",
+        "w-danmachi-ishtar-myth-proposal",
+        "w-danmachi-ishtar-myth-bull",
+        "w-danmachi-ishtar-work-2"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ヘスティアとアポロンの対決は、神話の求婚を思わせる",
+      "anchor": "war-game"
+    },
+    {
+      "type": "paragraph",
+      "text": "作中のアポロンは、ベルを手に入れるためにヘスティア・ファミリアへ総力戦を仕掛け、敗れます。実はこの二柱、原典の『アプロディテ讃歌』でも接点があります。アポロンはポセイドンとともにヘスティアへ求婚し、断られているのです。作者がこれを意識したかはわかりませんが、神話でも作品でも、アポロンの望みは[ヘスティア](/articles/hestia/)に退けられています。",
+      "claimIds": [
+        "w-danmachi-apollon-work-2",
+        "w-dm-hestia-myth-virgin",
+        "dmw-apollo"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "武器をめぐる場面にも原典の影があります。ヘスティアが友のヘファイストスに頼み込んで、ベルのためのナイフを打ってもらう展開は、『イリアス』で女神テティスが息子アキレウスの武具を頼む場面とよく似ています。どちらも、戦いに出る若者を案じる女神が、鍛冶の神を動かします。",
+      "claimIds": [
+        "w-dm-hephaistos-work-knife",
+        "w-dm-hephaistos-myth-forge",
+        "w-dm-hephaistos-cmp-request"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "フレイヤ・ファミリアには、北欧神話の細部が詰まっている",
+      "anchor": "freya"
+    },
+    {
+      "type": "paragraph",
+      "text": "元ネタがもっとも細かく生かされているのが、フレイヤの陣営です。本拠の名「戦いの野」は、原典の住まいフォールクヴァングを思わせます。英訳者はこの名を「軍勢の野」とも訳しており、そこは戦死者の半分が迎えられる場所でした。強者を集めるフレイヤ・ファミリアの姿は、戦死者を選び取る[北欧神話のフレイヤ](/articles/freyja/)と重なります。",
+      "claimIds": [
+        "w-dm-freya-work-home",
+        "w-dm-freya-myth-folkvangr",
+        "w-dm-freya-cmp-home",
+        "dmw-freya"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "団長オッタルも、神話でフレイヤの祭壇を血で染めるほど信仰した人間の名です。原典のフレイヤは、家柄を競う賭けに臨む彼を助けました。人が女神に尽くし、女神が人に肩入れする。主神と眷族という作品の仕組みの、よい見本のような二人です。",
+      "claimIds": [
+        "w-dm-ottar-myth-altar",
+        "w-dm-ottar-myth-lineage",
+        "w-dm-ottar-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "違う神話の「美の女神」が争う",
+      "anchor": "two-goddesses"
+    },
+    {
+      "type": "paragraph",
+      "text": "メソポタミアのイシュタルと、北欧のフレイヤ。原典では出会うはずのない二柱が、作中では都市の美の座をめぐってぶつかります。敗れるのはイシュタルです。ギルガメシュに拒まれた怒りで天の牡牛を送り、その牡牛も倒されてしまう原典のイシュタルと同じように、欲したものに手が届かない役回りになっています。",
+      "claimIds": [
+        "w-danmachi-ishtar-work-1",
+        "w-danmachi-ishtar-work-2",
+        "w-danmachi-ishtar-myth-proposal",
+        "w-danmachi-ishtar-myth-bull",
+        "dmw-two"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "dmw-list",
+      "text": "神々の原典の姿と作品での姿の対比は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dm-hestia-myth-virgin",
+      "text": "アテナ、アルテミス、ヘスティアの三柱は、アプロディテの力が及ばない女神である。ヘスティアはポセイドンとアポロンに求婚されたが拒み、ゼウスの頭に手を触れて生涯処女でいると誓った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-aphrodite"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アプロディテ讃歌』7–28行"
+    },
+    {
+      "id": "w-dm-hestia-work",
+      "text": "ヘスティアは主人公ベル・クラネルが所属するヘスティア・ファミリアの主神で、物語開始時、ベルはファミリアに所属する唯一の眷族だった。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-hestia-cmp-love",
+      "text": "原典では求婚を拒んだ処女神だが、作品ではベルに好意を寄せる女神として描かれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dm-hephaistos-myth-house",
+      "text": "テティスは、足の曲がった神ヘパイストスが自ら建てた、青銅でできた不滅の館を訪れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』18.369–371"
+    },
+    {
+      "id": "w-dm-hephaistos-myth-forge",
+      "text": "ヘパイストスはテティスの願いを受け、二十の鞴を炉に向けて働かせ、金床と槌を用いてアキレウスの盾を作った。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』18.468–482"
+    },
+    {
+      "id": "w-dm-hephaistos-work-smith",
+      "text": "ヘファイストスは鍛冶の神として他の追随を許さない技術を保有し、右目に眼帯をつけた赤髪の女神として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-hermes-myth-cattle",
+      "text": "ヘルメスは揺りかごを抜け出してアポロンの牛を盗み、足跡が残らないよう履物をはかせた。ゼウスの前でも牛を持っていないと否定した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "w-dm-hermes-work",
+      "text": "ヘルメスはヘルメス・ファミリアを率いる男神で、団長はアスフィ・アル・アンドロメダである。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-hermes-work-scheme",
+      "text": "作中では、ヘルメスの策略によってヘスティアが攫われる。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-danmachi-apollon-myth-bow",
+      "text": "クリュセスが「銀の弓の神」アポロンに祈ると、アポロンはオリュンポスから下り、九日にわたってギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.37–52"
+    },
+    {
+      "id": "w-danmachi-apollon-work-2",
+      "text": "アポロンはベルを我が物にするため本拠を襲撃し、ファミリア同士の総力戦「戦争遊戯」を実現させるが、ヘスティア・ファミリアに敗れる。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-danmachi-demeter-myth-famine",
+      "text": "デメテルは、娘を自分の目で見るまでオリュンポスに足を踏み入れず、大地に実りをもたらさないと誓った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-demeter"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『デメテル讃歌』331–333行"
+    },
+    {
+      "id": "w-danmachi-demeter-work-1",
+      "text": "デメテルは豊穣の女神で、そのファミリアはオラリオ周辺の農場の多くを所有し、街の食料の大半を供給している。大らかな心をもち、だれも彼女に敵意を抱けないとロキは語る。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Is It Wrong to Try to Pick Up Girls in a Dungeon? characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-dm-loki-myth-loki",
+      "text": "ロキは巨人ファールバウティの子で、アース神族に数えられる。「アース神族の悪だくみの張本人」「偽りの祖」と呼ばれ、狡知にたけ、神々を窮地に陥れては策で救い出す。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "w-dm-loki-work",
+      "text": "ロキはロキ・ファミリアの主神で、朱色の瞳と髪をもつ女神。エセ関西弁で話す無類の酒好きで、団長フィン・ディムナは最初の眷族である。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-freya-myth-folkvangr",
+      "text": "フレイヤは天の住まいフォールクヴァングをもち、戦場では戦死者の半分を得て、残る半分はオーディンのものとなる。英訳者はこの名を「民の野、軍勢の野」と訳している。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 24章（名の意味は Brodeur 訳注40）"
+    },
+    {
+      "id": "w-dm-freya-work-charm",
+      "text": "フレイヤの美による魅了は、モンスターや神ですら簡単に虜にするほど強い。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-ottar-myth-altar",
+      "text": "フレイヤは、オッタルが自分のために石を積んで祭壇を築き、獣の血で何度も赤く染めたので、石はガラスのようになったと語り、オッタルはつねに女神たちを信じてきたと言った。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ヒュンドラの歌」10節"
+    },
+    {
+      "id": "w-dm-ottar-work",
+      "text": "オッタルはフレイヤ・ファミリアの団長でフレイヤの右腕。レベル7で、オラリオ最高位の冒険者である。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of Is It Wrong to Try to Pick Up Girls in a Dungeon? characters」の記述で確認。"
+    },
+    {
+      "id": "w-danmachi-ishtar-myth-proposal",
+      "text": "イシュタルはギルガメシュに求婚し、黄金の戦車を約束した。ギルガメシュは、イシュタルが愛した者たち（タンムズ、鳥、獅子、馬、羊飼いなど）の末路を挙げて拒んだ。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "w-danmachi-ishtar-myth-bull",
+      "text": "イシュタルは父アヌに天の牡牛を造らせた。ギルガメシュとエンキドゥは牡牛を殺し、その心臓を太陽神に捧げた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "w-danmachi-ishtar-work-2",
+      "text": "イシュタルが支配する歓楽街では、春姫を犠牲にする殺生石の儀式が行われようとする。ベルに手を出したことでフレイヤの怒りを買い、攻め込まれてイシュタル・ファミリアは壊滅し、イシュタルは天界に送還される。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "dmw-apollo",
+      "text": "戦争遊戯と『アプロディテ讃歌』の求婚を結びつける見方は編集部の考察で、作者の説明は確認していない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dm-hephaistos-work-knife",
+      "text": "ヘファイストスはヘスティアに強引に頼み込まれ、「神（ヘスティア）のナイフ」を作製した。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-hephaistos-cmp-request",
+      "text": "女神の頼みを受けて英雄のための武具を作る構図は、原典のアキレウスの武具の挿話と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、共通点の指摘にとどめる。"
+    },
+    {
+      "id": "w-dm-freya-work-home",
+      "text": "フレイヤ・ファミリアの本拠は「戦いの野」と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。"
+    },
+    {
+      "id": "w-dm-freya-cmp-home",
+      "text": "本拠の名「戦いの野」は、原典のフレイヤの住まい「フォールクヴァング（軍勢の野）」と重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、共通点の指摘にとどめる。"
+    },
+    {
+      "id": "dmw-freya",
+      "text": "強者を集めるファミリアと、戦死者を選ぶ原典のフレイヤの対比は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-dm-ottar-myth-lineage",
+      "text": "オッタルはアンガンチュールと家系の正しさを競う賭けをしており、フレイヤは巫女ヒュンドラに彼の祖先を語らせて、彼を助けようとした。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ヒュンドラの歌」9節以下"
+    },
+    {
+      "id": "w-dm-ottar-cmp",
+      "text": "女神と信奉者という原典の関係が、主神と眷族の関係に置き換えられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-danmachi-ishtar-work-1",
+      "text": "イシュタルは【イシュタル・ファミリア】の主神。美の化身フレイヤと並び立つとまで言われる「もうひとりの美の女神」で、彼女の欲望が都市に波乱を運ぶ。",
+      "classification": "creative",
+      "sourceIds": ["work-danmachi"],
+      "verificationStatus": "partially_verified",
+      "note": "ダンまちⅡ公式サイトのキャラクター紹介と、Wikipedia 日本語版「ダンジョンに出会いを求めるのは間違っているだろうか」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "dmw-two",
+      "text": "イシュタルの敗北と『ギルガメシュ叙事詩』の対比は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

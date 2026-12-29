@@ -12,7 +12,7 @@
   "synopsis": "巨大なジン「ウーゴくん」が宿る笛を持った不思議な少年アラジンは、旅の途中、砂漠の町チーシャンで、迷宮攻略を夢見る青年アリババと出会います。二人は意気投合し、ともに第7迷宮「アモン」に挑むことに。\n\n迷宮では、領主に奴隷として連れられてきた少女モルジアナとも関わることになります。過酷な試練を乗り越えた二人は迷宮を攻略し、アリババはジン「アモン」の力を手にします。しかし迷宮の崩壊とともに、二人は離ればなれになってしまいました。やがてアラジンは、自分が「マギ」と呼ばれる存在であることを知っていきます。",
   "mythologyIds": ["arabian-nights", "goetia"],
   "articleIds": [],
-  "sourceIds": ["work-magi"],
+  "sourceIds": ["work-magi", "work-genshin-impact", "goetia", "arabian-nights"],
   "highlights": [
     {
       "title": "『千夜一夜物語』の主人公たちが勢ぞろい",
@@ -27,5 +27,398 @@
       "text": "迷宮に眠るジンたちの名前、アモン、バアル、フォカロルなどは、魔術書『ゲーティア』に記された「ソロモン72柱」の悪魔の名前から取られています。伝説では、古代イスラエルの王ソロモンは指輪の力でジン（魔神）を従えたとされ、この伝承が作品全体の世界観を支えています。"
     }
   ],
-  "imageIds": ["morgiana-forty-thieves-jars"]
+  "imageIds": ["morgiana-forty-thieves-jars"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "人物は『千夜一夜物語』、ジンは「ソロモン72柱」から",
+      "anchor": "two-sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "『マギ』の名前の元ネタは、大きく二つに分かれます。アラジンやシンドバッドなど人物の名は『千夜一夜物語』から、迷宮のジンの名は、[ソロモン72柱の悪魔](/articles/solomon-72-demons/)を記した魔術書『ゴエティア』の霊と一致します。一見かけ離れた二つですが、ソロモン王が霊たちを器に閉じ込めたという言い伝えと、こすると魔神が現れるランプの物語は、「道具に封じられた力」という点でよく似ています。",
+      "claimIds": [
+        "w-magi-names-aladdin",
+        "magiw-ship-names",
+        "magiw-vessel",
+        "w-magi-aladdin-myth",
+        "magiw-two"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『千夜一夜物語』が元ネタのキャラクター",
+      "anchor": "nights"
+    },
+    {
+      "type": "table",
+      "caption": "『マギ』の人物と『千夜一夜物語』",
+      "head": ["キャラクター", "原作の物語", "原作での姿", "『マギ』での姿"],
+      "rows": [
+        [
+          "[アラジン](/characters/magi-aladdin/)",
+          "「[アラジン](/figures/aladdin/)と魔法のランプ」",
+          "ランプの魔神の力で富を得て、スルタンの姫と結婚する",
+          "ジンが宿る笛をもつ「マギ」の少年"
+        ],
+        [
+          "[アリババ・サルージャ](/characters/magi-alibaba/)",
+          "「[アリババ](/figures/ali-baba/)と40人の盗賊」",
+          "きこり。「開け、ゴマ」で盗賊の財宝を手に入れる",
+          "元第三王子。第7迷宮「アモン」を攻略する"
+        ],
+        [
+          "[モルジアナ](/characters/magi-morgiana/)",
+          "「アリババと40人の盗賊」（[モルジアナ](/figures/morgiana/)）",
+          "アリババの女奴隷。盗賊を退治し、自由の身になる",
+          "元奴隷の戦士。アリババの眷族になる"
+        ],
+        [
+          "[シンドバッド](/characters/magi-sinbad/)",
+          "「船乗り[シンドバッド](/figures/sinbad/)の物語」",
+          "七度の航海で富を得た、バグダードの商人",
+          "七体のジンをもつシンドリア王国の国王"
+        ]
+      ],
+      "claimIds": [
+        "w-magi-aladdin-myth",
+        "w-magi-aladdin-work",
+        "w-magi-alibaba-myth",
+        "w-magi-alibaba-work",
+        "w-magi-morgiana-myth",
+        "w-magi-morgiana-work",
+        "w-magi-sinbad-myth",
+        "w-magi-sinbad-work"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "原作では、アラジン、アリババ、シンドバッドの物語は別々の話で、三人が顔を合わせることはありません。アリババとモルジアナだけが、同じ物語の主人と奴隷です。『マギ』は、この二人の主従を残したまま、助ける側を入れ替えました。原作では奴隷のモルジアナが知恵と度胸でアリババを救いますが、作品ではアリババが彼女を奴隷の身から救い出します。",
+      "claimIds": [
+        "w-magi-aladdin-myth",
+        "w-magi-alibaba-myth",
+        "w-magi-sinbad-myth",
+        "w-magi-morgiana-myth",
+        "w-magi-morgiana-work",
+        "w-magi-morgiana-cmp",
+        "magiw-separate"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "数にも遊びがあります。シンドバッドの七体のジンは、原作の七度の航海と同じ数です。財宝の眠る迷宮を攻略するという物語の骨組みも、呪文で開く洞窟から財宝を持ち出すアリババの話を思わせます。",
+      "claimIds": [
+        "w-magi-sinbad-work",
+        "w-magi-sinbad-myth",
+        "w-magi-sinbad-cmp",
+        "w-magi-alibaba-myth",
+        "w-magi-alibaba-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『ゴエティア』と同じ名をもつジン",
+      "anchor": "djinn"
+    },
+    {
+      "type": "table",
+      "caption": "『マギ』のジンと『ゴエティア』の霊",
+      "head": [
+        "ジン",
+        "『ゴエティア』の番号と位",
+        "『ゴエティア』での力",
+        "『マギ』での主と力"
+      ],
+      "rows": [
+        [
+          "[バアル](/characters/magi-baal/)",
+          "第1の霊・王（[バエル](/figures/bael/)）",
+          "東方を治め、人を透明にする",
+          "シンドバッド。第1迷宮のジン"
+        ],
+        [
+          "[バルバトス](/characters/magi-barbatos/)",
+          "第8の霊・公爵（[バルバトス](/figures/barbatos/)）",
+          "鳥や獣の声を理解させ、友を和解させる",
+          "ムー・アレキウス。三叉の槍で遠距離の衝撃波を放つ"
+        ],
+        [
+          "[パイモン](/characters/magi-paimon/)",
+          "第9の霊・王（[パイモン](/figures/paimon/)）",
+          "学芸を教え、隠されたことを明かす",
+          "練白瑛。扇を通じて風を操る"
+        ],
+        [
+          "[フォカロル](/characters/magi-focalor/)",
+          "第41の霊・公爵（[フォカロル](/figures/focalor/)）",
+          "風と海を支配し、軍船を沈める",
+          "シンドバッド。竜巻を起こす"
+        ]
+      ],
+      "claimIds": [
+        "w-magi-baal-myth-one",
+        "w-magi-baal-work-1",
+        "w-magi-gi-bb-myth",
+        "w-magi-barbatos-work-1",
+        "w-magi-paimon-myth-nine",
+        "w-magi-paimon-work-1",
+        "w-magi-gi-fr-myth",
+        "w-magi-focalor-myth-wind",
+        "w-magi-focalor-work-1"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "力まで原典に近いのはフォカロルです。風と海を支配する霊が、船乗りの名をもつシンドバッドのもとで竜巻を起こします。反対にバルバトスは、人を和解させる霊が帝国最強の戦士の武器になりました。バアルが最初の迷宮に置かれているのは、『ゴエティア』でも第1の霊であることと合っています。",
+      "claimIds": [
+        "w-magi-focalor-cmp",
+        "w-magi-barbatos-cmp",
+        "w-magi-baal-cmp"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "同じ名は、ほかの作品でも別の姿で登場します。たとえば『原神』では、バルバトスは風の神、パイモンは旅の案内役です。読み比べは[原神とソロモン72柱の記事](/articles/genshin-impact-goetia/)をどうぞ。",
+      "claimIds": ["w-magi-gi-bb-work", "w-magi-gi-pm-work"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-magi-names-aladdin",
+      "text": "『マギ』は『千夜一夜物語』をモチーフにした冒険活劇で、登場人物の名前の一部も『千夜一夜物語』から採られている。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「マギ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "magiw-ship-names",
+      "text": "『原神』の神々と『マギ』のジンには、バアル、バルバトス、パイモン、フォカロルなど、ソロモン72柱と同じ名をもつものがいる。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact", "work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "『マギ』のジンと『ゴエティア』の霊の対応は名前の一致による。作品側の公式な説明は未確認。"
+    },
+    {
+      "id": "magiw-vessel",
+      "text": "ソロモンは72の霊を軍団ごと真鍮の器に閉じ込め、バビロンの深い湖（または穴）に投げ込んだ。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第72の霊（Andromalius）の後の記述"
+    },
+    {
+      "id": "w-magi-aladdin-myth",
+      "text": "アラジンは魔法使いの命で地下の洞窟から古いランプを持ち出した。母がランプを磨こうとこするとジンが現れ、アラジンはその力で富を得てスルタンの姫と結婚した。",
+      "classification": "fact",
+      "sourceIds": ["arabian-nights"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ガラン訳『千夜一夜物語』「アラジンと魔法のランプ」"
+    },
+    {
+      "id": "magiw-two",
+      "text": "『千夜一夜物語』の魔神と『ゴエティア』の霊を「道具に封じられた力」として比べる見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-magi-aladdin-work",
+      "text": "アラジンは本作の主人公。巨大なジン・ウーゴくんが宿る笛を持つ。創世の魔法使い「マギ」の一人。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「マギ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-magi-alibaba-myth",
+      "text": "きこりのアリババは、40人の盗賊が「開け、ゴマ」と唱えて岩の扉を開け、洞窟に財宝を隠すのを見て、同じ呪文でその財宝を手に入れた。",
+      "classification": "fact",
+      "sourceIds": ["arabian-nights"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ガラン訳『千夜一夜物語』「アリババと40人の盗賊」"
+    },
+    {
+      "id": "w-magi-alibaba-work",
+      "text": "アリババ・サルージャは本作のもう一人の主人公で、元バルバッド第三王子。アラジンに導かれる形で第7迷宮「アモン」を攻略する。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「マギ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-magi-morgiana-myth",
+      "text": "アリババの女奴隷モルジアナは、油の壺に隠れた盗賊たちに煮えた油を注いで退治し、さらに首領を踊りの最中に短剣で倒した。アリババは彼女を自由の身にし、身内と結婚させた。",
+      "classification": "fact",
+      "sourceIds": ["arabian-nights"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ガラン訳『千夜一夜物語』「アリババと40人の盗賊」"
+    },
+    {
+      "id": "w-magi-morgiana-work",
+      "text": "モルジアナは本作のヒロインで、狩猟民族ファナリスの出身。元は奴隷だったがアリババによって救われ、彼の眷族となる。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「マギ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-magi-sinbad-myth",
+      "text": "バグダードの商人シンドバッドは、七度の航海でロック鳥や「海の老人」などの危険を乗り越えて富を得た物語を語った。",
+      "classification": "fact",
+      "sourceIds": ["arabian-nights"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『千夜一夜物語』「船乗りシンドバッドの物語」"
+    },
+    {
+      "id": "w-magi-sinbad-work",
+      "text": "シンドバッドはシンドリア王国国王。七体のジンを携えた複数迷宮攻略者。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「マギ (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-magi-morgiana-cmp",
+      "text": "救う側と救われる側を入れ替えつつ、奴隷の身分とアリババへの忠誠という原作の関係を受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "magiw-separate",
+      "text": "原作の三つの物語が別々の話であるという整理は、各物語の内容をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-magi-sinbad-cmp",
+      "text": "七体のジンという設定は、原作の七つの航海を思わせる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
+    },
+    {
+      "id": "w-magi-alibaba-cmp",
+      "text": "財宝の洞窟という原作の要素を迷宮攻略に重ね、主人公の身分をきこりから王子に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、連想の指摘にとどめる。"
+    },
+    {
+      "id": "w-magi-baal-myth-one",
+      "text": "第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "w-magi-baal-work-1",
+      "text": "第1迷宮「バアル」は、シンドバッドが14歳のときに攻略した最初の迷宮。シンドバッドはその後さらに迷宮を攻略し、七体のジンを従えるようになった。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「マギ (漫画)」の記述と英語版の登場人物一覧の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-magi-gi-bb-myth",
+      "text": "第8の霊バルバトスは偉大な公爵。太陽が人馬宮にあるとき4人の王と従者を伴って現れ、鳥のさえずり・獣の声・犬の吠える声を理解させる。過去と未来を知り、友や権力者を和解させる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第8の霊（Barbatos）"
+    },
+    {
+      "id": "w-magi-barbatos-work-1",
+      "text": "ムー・アレキウスはレーム帝国の精鋭ファナリス兵団の団長で、帝国最強の戦士とされる。剣に宿るジン、バルバトスは、全身魔装で三叉の槍となり、遠距離の衝撃波を放つ。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-magi-paimon-myth-nine",
+      "text": "第9の霊パイモンはルシファーによく従う偉大な王。冠をかぶりヒトコブラクダに乗った人の姿で、前を楽隊が進む。あらゆる学芸と学問を教え、隠されたことを明かす。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第9の霊（Paimon）"
+    },
+    {
+      "id": "w-magi-paimon-work-1",
+      "text": "練白瑛は煌帝国の第一皇女で、西方軍の将軍。迷宮を攻略して得たジン、パイモンは、扇を通じて風の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-magi-gi-fr-myth",
+      "text": "第41の霊フォカロルは偉大で強い公爵で、グリフォンの翼をもつ男の姿で現れ、風と海を支配する。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "w-magi-focalor-myth-wind",
+      "text": "フォカロルは人を殺して水に沈め、軍船を転覆させる。風と海を支配するが、術者が命じれば人にも物にも害を加えない。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "w-magi-focalor-work-1",
+      "text": "フォカロルは支配と服従のジンで、シンドバッドの五番目のジン。竜巻を起こす力をもち、シンドバッドが右手首にはめた銀の腕輪に宿る。",
+      "classification": "creative",
+      "sourceIds": ["work-magi"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 英語版「List of Magi: The Labyrinth of Magic characters」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-magi-focalor-cmp",
+      "text": "船を沈める霊が、船乗りシンドバッドに由来する人物の力になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-magi-barbatos-cmp",
+      "text": "原典の和解の霊が、作品では戦士の武器の力になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-magi-baal-cmp",
+      "text": "魔術書での順番と、作品の迷宮の番号がそろっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-magi-gi-bb-work",
+      "text": "モンドは風神・バルバトスが加護する国である。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「原神」の記述で確認。"
+    },
+    {
+      "id": "w-magi-gi-pm-work",
+      "text": "パイモンは旅人の案内役であり、相棒である。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Genshin Impact」（\"Paimon, the Traveler's guide and companion\"）で確認。"
+    }
+  ]
 }

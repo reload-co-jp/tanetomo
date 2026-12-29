@@ -30,7 +30,14 @@
     "wikipedia-en-john-hawkins",
     "hakluyt-famous-voyage",
     "wikipedia-en-chui-apoo",
-    "wikipedia-en-aruj-barbarossa"
+    "wikipedia-en-aruj-barbarossa",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "ovid-metamorphoses",
+    "homer-iliad",
+    "snorri-edda",
+    "taiheiki",
+    "huainanzi"
   ],
   "highlights": [
     {
@@ -46,5 +53,648 @@
       "text": "巨人族の国エルバフは、ヴァイキングや北欧神話を思わせる戦士の国として描かれます。王子ロキの名は北欧神話のいたずら好きの神ロキ、彼が変身するニーズヘッグは、世界樹ユグドラシルの根をかじり続けるとされる竜の名です。"
     }
   ],
-  "imageIds": []
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前の元ネタは「実在の海賊」と「神話・伝承」の二系統",
+      "anchor": "two-lines"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ONE PIECE』の登場人物の名前には、大きく二つの系統があります。一つは[トラファルガー・ロー](/characters/one-piece-law/)や[ユースタス・キッド](/characters/one-piece-kid/)のように、実在した海賊の名を借りたもの。もう一つは、[ボア・ハンコック](/characters/one-piece-boa-hancock/)のゴルゴンや[ロキ](/characters/one-piece-loki/)のように、神話や伝承の神・怪物を下敷きにしたものです。前者は名前だけを借りることが多く、後者は姿や能力にまで元ネタが及んでいます。",
+      "claimIds": [
+        "w-one-piece-law-w3",
+        "w-one-piece-kid-w3",
+        "w-op-marigold-work-origin",
+        "w-op-loki-work",
+        "opw-two"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "実在の海賊が元ネタのキャラクター",
+      "anchor": "pirates"
+    },
+    {
+      "type": "table",
+      "caption": "『ONE PIECE』のキャラクターと、名前の由来になった実在の人物",
+      "head": ["キャラクター", "由来の人物", "どんな人物か"],
+      "rows": [
+        [
+          "[マーシャル・D・ティーチ（黒ひげ）](/characters/one-piece-blackbeard/)",
+          "[エドワード・ティーチ](/figures/blackbeard/)",
+          "長い黒ひげを編み、帽子の下に火のついた導火線を差して戦った海賊「黒髭」"
+        ],
+        [
+          "[エドワード・ニューゲート（白ひげ）](/characters/one-piece-whitebeard/)",
+          "[エドワード・ティーチ](/figures/blackbeard/)",
+          "同じ「黒髭」。1718年、オクラコーク島沖の戦いで倒れた"
+        ],
+        [
+          "[トラファルガー・ロー](/characters/one-piece-law/)",
+          "[エドワード・ロー](/figures/edward-low/)",
+          "黒い旗を作って全世界に宣戦した海賊"
+        ],
+        [
+          "[ユースタス・キッド](/characters/one-piece-kid/)",
+          "[ウィリアム・キッド](/figures/william-kidd/)、修道士ユースタス",
+          "キッドは海賊を討つ任務で出航し、自分が海賊として裁かれた。埋めた財宝の噂を残す"
+        ],
+        [
+          "[ジュエリー・ボニー](/characters/one-piece-bonney/)",
+          "[アン・ボニー](/figures/anne-bonny/)",
+          "ラカムの船に乗った女海賊。最後まで甲板に残って戦った"
+        ],
+        [
+          "[X・ドレーク](/characters/one-piece-drake/)",
+          "[フランシス・ドレーク](/figures/francis-drake/)",
+          "世界一周を果たした私掠船長"
+        ],
+        [
+          "[バジル・ホーキンス](/characters/one-piece-hawkins/)",
+          "[ジョン・ホーキンス](/figures/john-hawkins/)、バジル・リングローズ",
+          "ホーキンスは私掠船長・奴隷商人で、のちに無敵艦隊とも戦った"
+        ],
+        [
+          "[ウルージ](/characters/one-piece-urouge/)",
+          "[ウルージ・バルバロッサ](/figures/oruc-reis/)",
+          "アルジェの君主になった、地中海のバルバリア海賊"
+        ],
+        [
+          "[スクラッチメン・アプー](/characters/one-piece-apoo/)",
+          "[チュイ・アプー（徐亞保）](/figures/chui-apoo/)",
+          "50隻を超えるジャンク船を率いた、南シナ海の海賊"
+        ],
+        [
+          "[カポネ・ベッジ](/characters/one-piece-bege/)",
+          "[アル・カポネ](/figures/al-capone/)、ウィリアム・レ・ソーベッジ",
+          "カポネは海賊ではなく、シカゴの犯罪組織のボス"
+        ],
+        [
+          "[アルビダ](/characters/one-piece-alvida/)",
+          "[アルフヒルド](/figures/alfhild/)",
+          "求婚者を退け、男の服を着て海賊になった、デンマークの歴史書の王女"
+        ]
+      ],
+      "claimIds": [
+        "w-op-bb-work-name",
+        "w-op-bb-myth-beard",
+        "w-one-piece-whitebeard-w3",
+        "w-one-piece-whitebeard-o2",
+        "w-one-piece-law-w3",
+        "w-one-piece-law-o1",
+        "w-one-piece-kid-w3",
+        "w-one-piece-kid-o1",
+        "w-one-piece-kid-o2",
+        "w-one-piece-bonney-w3",
+        "w-one-piece-bonney-o1",
+        "w-one-piece-drake-w3",
+        "w-one-piece-drake-o1",
+        "w-one-piece-drake-o2",
+        "w-one-piece-hawkins-w3",
+        "w-one-piece-hawkins-o1",
+        "w-one-piece-hawkins-o2",
+        "w-one-piece-urouge-w3",
+        "w-one-piece-urouge-o1",
+        "w-one-piece-urouge-o2",
+        "w-one-piece-apoo-w3",
+        "w-one-piece-apoo-o1",
+        "w-one-piece-bege-w3",
+        "w-one-piece-bege-o1",
+        "w-one-piece-alvida-w3",
+        "w-one-piece-alvida-o1"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "時代も海もばらばらなのが、この顔ぶれの面白さです。ウルージは1518年に戦死し、ドレークは1577年に世界一周へ出航、キッドの処刑は1701年、黒髭の最期は1718年。徐亞保は1849年に懸賞金をかけられ、カポネにいたっては20世紀の人物です。およそ400年にわたる無法者たちが、作中では「最悪の世代」として同じ時代の海で競い合っています。",
+      "claimIds": [
+        "w-one-piece-urouge-o2",
+        "w-one-piece-drake-o1",
+        "w-one-piece-kid-o2",
+        "w-one-piece-whitebeard-o2",
+        "w-one-piece-apoo-o1",
+        "w-one-piece-bege-o1",
+        "w-one-piece-apoo-w1",
+        "opw-span"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「白ひげ」と「黒ひげ」は、一人の海賊を分け合っている",
+      "anchor": "two-beards"
+    },
+    {
+      "type": "paragraph",
+      "text": "白ひげの本名エドワード・ニューゲートと、黒ひげの名マーシャル・D・ティーチ。並べると「エドワード」と「ティーチ」に分かれていて、合わせれば実在の海賊「黒髭」エドワード・ティーチになります。作中では、ティーチはもともと白ひげ海賊団の隊員でした。親子のような関係から決別へ向かう二人が、もとは同じ一人の名前だったと知ると、対決の見え方も変わってきます。",
+      "claimIds": [
+        "w-one-piece-whitebeard-w3",
+        "w-op-bb-work-name",
+        "w-op-bb-work",
+        "opw-beards"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "神話・伝承が元ネタのキャラクター",
+      "anchor": "myths"
+    },
+    {
+      "type": "table",
+      "caption": "『ONE PIECE』のキャラクターと、神話・伝承の元ネタ",
+      "head": ["キャラクター", "元ネタ", "伝える資料", "重なるところ"],
+      "rows": [
+        [
+          "[ボア・ハンコック](/characters/one-piece-boa-hancock/)",
+          "[メデューサ](/figures/medusa/)（ゴルゴン三姉妹）",
+          "ヘシオドス『神統記』、オウィディウス『変身物語』ほか",
+          "三姉妹、美貌、石化"
+        ],
+        [
+          "[サンダーソニア](/characters/one-piece-boa-sandersonia/)・[マリーゴールド](/characters/one-piece-boa-marigold/)",
+          "[ゴルゴン](/figures/gorgon/)",
+          "ヘシオドス『神統記』",
+          "ゴルゴン三姉妹の妹たちという関係"
+        ],
+        [
+          "[しらほし](/characters/one-piece-shirahoshi/)",
+          "[ポセイドン](/figures/poseidon/)",
+          "ホメロス『イリアス』",
+          "海の獣が従う力"
+        ],
+        [
+          "[ロキ](/characters/one-piece-loki/)",
+          "[ロキ](/figures/loki/)と竜ニーズヘッグ",
+          "スノッリ『散文エッダ』",
+          "巨人の血筋、名前"
+        ],
+        [
+          "[マーカス・マーズ聖](/characters/one-piece-mars/)",
+          "[以津真天](/figures/itsumade/)",
+          "『太平記』",
+          "蛇の体をもつ怪鳥"
+        ],
+        [
+          "[トップマン・ウォーキュリー聖](/characters/one-piece-warcury/)",
+          "[封豨](/figures/fengxi/)",
+          "『淮南子』",
+          "大猪の怪物"
+        ]
+      ],
+      "claimIds": [
+        "w-op-boa-hancock-work",
+        "w-op-boa-hancock-work-stone",
+        "w-op-boa-hancock-myth-sisters",
+        "w-op-boa-hancock-myth-stone",
+        "w-op-boa-hancock-myth-beauty",
+        "w-op-sandersonia-work",
+        "w-op-marigold-work",
+        "w-op-shirahoshi-work-poseidon",
+        "w-op-shirahoshi-myth-beasts",
+        "w-op-loki-work",
+        "w-op-loki-myth-giant",
+        "w-op-loki-myth-nidhogg",
+        "w-op-mars-work",
+        "w-op-mars-myth",
+        "w-op-warcury-work",
+        "w-op-warcury-myth"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "変えられたところにも注目すると、作品の工夫が見えます。神話で不死なのは二人の姉で、死すべき身は[メデューサ](/articles/medusa/)だけですが、作中ではそのメデューサの役回りが長女に移っています。また『太平記』の怪鳥も『淮南子』の大猪も、都や民を脅かして弓で射られる側でした。それを世界の最高権力者の姿にしたのは、作品独自の逆転といえます。",
+      "claimIds": [
+        "w-op-boa-hancock-myth-mortal",
+        "w-op-boa-hancock-work",
+        "w-op-mars-myth",
+        "w-op-warcury-myth",
+        "opw-reverse"
+      ]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "由来の確かさについて",
+      "text": "実在の海賊に由来するという情報は、多くが日本語版ウィキペディアの記述で確認したもので、単行本などでの照合はまだ済んでいません。神話・伝承との対応は、原典の記述と作品を見比べた編集部の整理です。",
+      "claimIds": ["opw-note"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-one-piece-law-w3",
+      "text": "名前の由来は実在の海賊エドワード・ローである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-kid-w3",
+      "text": "名前の由来は海賊ウィリアム・キッドと、海賊になった修道士ユースタスである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-op-marigold-work-origin",
+      "text": "ハンコックと二人の妹は「ゴルゴン三姉妹」と呼ばれ、この呼び名はギリシャ神話の三人のゴルゴンにもとづく。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。"
+    },
+    {
+      "id": "w-op-loki-work",
+      "text": "ロキはエルバフの王子でハラルド王の息子。リュウリュウの実 幻獣種 モデル“ニーズヘッグ”の能力者で、大槌ラグニルを使う。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece characters」の記述で確認。"
+    },
+    {
+      "id": "opw-two",
+      "text": "名前の元ネタを「実在の海賊」と「神話・伝承」の二系統に分け、借り方の違いを比べたのは編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-op-bb-work-name",
+      "text": "マーシャル・D・ティーチのモデルは、実在した海賊である「黒髭」エドワード・ティーチである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「海賊 (ONE PIECE)」の記述で確認。"
+    },
+    {
+      "id": "w-op-bb-myth-beard",
+      "text": "黒髭の名は、顔をおおう長い黒ひげに由来する。ひげはリボンで小さな束に編まれ、戦いのときには肩から吊った帯に3対のピストルを下げ、帽子の下に火のついた導火線を差していた。その姿は地獄の怒りの化身でもこれ以上恐ろしくは想像できないほどだったと記される。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "w-one-piece-whitebeard-w3",
+      "text": "名前の由来は海賊「黒髭」の本名とされるエドワード・ティーチ。キャラクターのモデルは、作者がよく行っていた飲み屋の主人である。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-whitebeard-o2",
+      "text": "1718年、オクラコーク島沖の戦いで黒髭は5発の銃弾と20か所の切り傷を受けて倒れ、首は船の舳先に吊るされた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "w-one-piece-law-o1",
+      "text": "ローはウェストミンスターに生まれ、ボストンの索具工場で働いた。その後、仲間12人と海に出て船を奪い、黒い旗を作って全世界に宣戦した。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第13章「ロー船長とその一味」"
+    },
+    {
+      "id": "w-one-piece-kid-o1",
+      "text": "キッドは1695年に海賊と敵国フランスの船を討つ任務を受け、翌年アドベンチャー・ギャレー号で出航した。1698年に大型船クェダ・マーチャント号を捕らえたが、海賊と非難され、逮捕された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-kid-o2",
+      "text": "キッドはロンドンで裁かれて1701年に絞首刑となった。死後、埋めた財宝を残したという話が広まり、多くの宝探しを生んだ。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-bonney-w3",
+      "text": "名前の由来は女海賊アン・ボニーである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-bonney-o1",
+      "text": "ラカムの船が捕らえられたとき、甲板に残ったのはメアリ・リードとアン・ボニーともう一人だけだった。危険な企てにこの二人ほど果敢な者はいなかったと証言された。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第7章に続くメアリ・リードの伝記"
+    },
+    {
+      "id": "w-one-piece-drake-w3",
+      "text": "名前の由来は私掠船長フランシス・ドレークである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-drake-o1",
+      "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡を経て太平洋に出た。南米西岸でスペインの財宝船カカフエゴを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+    },
+    {
+      "id": "w-one-piece-drake-o2",
+      "text": "ドレイクの船は太平洋を横断して喜望峰を回り、1580年9月にプリマスへ帰着した。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』末尾"
+    },
+    {
+      "id": "w-one-piece-hawkins-w3",
+      "text": "名前の由来は、私掠船長ジョン・ホーキンスと海賊バジル・リングローズである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-hawkins-o1",
+      "text": "ホーキンスは私掠船長・奴隷商人として、アフリカの人々をスペイン領の西インド諸島へ売り、大西洋奴隷貿易へのイングランドの関与を早くに推し進めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-hawkins-o2",
+      "text": "ホーキンスは1588年に副提督としてスペイン無敵艦隊と戦い、騎士に叙された。海軍財務官として、船をより速く扱いやすく改めた。のちにドレイクとともに西インド諸島へ向かう遠征の途中、海上で没した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-urouge-w3",
+      "text": "名前の由来はバルバリア海賊ウルージ・バルバロッサである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-urouge-o1",
+      "text": "ウルージはレスボス島生まれの海賊で、スペインを追われたムスリムたちを北アフリカへ運んだことから「ババ・ウルージ（父ウルージ）」と呼ばれた。ヨーロッパではバルバロッサの名で知られた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、1504〜1510年の活動についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-urouge-o2",
+      "text": "ウルージは1512年の戦いで左腕を失った。のちにアルジェの君主となり、1518年、スペイン軍に追われるなか、取り残された部下のもとへ引き返して戦死したと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "左腕の喪失、最期についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-apoo-w3",
+      "text": "名前の由来は中国の海賊チュイ・アプーである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-apoo-o1",
+      "text": "徐亞保は、50隻を超えるジャンク船の船団を南シナ海で率いた清の海賊である。1849年にイギリス士官二人を殺害し、500ポンドの懸賞金をかけられた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-chui-apoo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-bege-w3",
+      "text": "名前の由来は、ギャングのアル・カポネと海賊ウィリアム・レ・ソーベッジである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-bege-o1",
+      "text": "カポネは1899年1月17日にニューヨークのイタリア系移民の家に生まれ、1925年から1931年までシカゴの犯罪組織のボスを務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-al-capone"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-alvida-w3",
+      "text": "名前の由来は女海賊アルビダである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-one-piece-alvida-o1",
+      "text": "ゴート人の王の娘アルフヒルドは、求婚者アルフを退け、男の服を着て海賊となった。同じ志の娘たちを率い、頭を失った海賊の一団からも、その美しさのために頭に選ばれた。",
+      "classification": "fact",
+      "sourceIds": ["saxo-gesta-danorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7巻"
+    },
+    {
+      "id": "w-one-piece-apoo-w1",
+      "text": "スクラッチメン・アプーはオンエア海賊団の船長で、「最悪の世代」の一人。異名は「海鳴り」。手長族で、辮髪に中華風の衣服を身につける。陽気だが現実主義者で、同世代が組んだ程度では四皇は倒せないと考える。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "opw-span",
+      "text": "由来になった人物の年代の幅を約400年としたのは、没年や活動年をもとにした編集部の計算である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-op-bb-work",
+      "text": "マーシャル・D・ティーチは黒ひげ海賊団の船長（のち提督）で、四皇の一人。通称「黒ひげ」。元白ひげ海賊団2番隊隊員。トレードマークの黒いあごひげを持つ大男で、「海賊王」という野望達成のためには一切の手段を選ばない。自然系悪魔の実「ヤミヤミの実」の能力者。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「海賊 (ONE PIECE)」の記述で確認。"
+    },
+    {
+      "id": "opw-beards",
+      "text": "ニューゲートとティーチの名を合わせると黒髭の本名になるという見方は、名前の由来の情報をもとにした編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-op-boa-hancock-work",
+      "text": "ボア・ハンコックは「海賊女帝」の異名をもつ九蛇海賊団船長で、アマゾン・リリーの皇帝。ゴルゴン三姉妹の長女である。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「王下七武海」の記述で確認。"
+    },
+    {
+      "id": "w-op-boa-hancock-work-stone",
+      "text": "ハンコックはメロメロの実の能力者で、自分に見惚れた者を石化させることができる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「王下七武海」の記述で確認。"
+    },
+    {
+      "id": "w-op-boa-hancock-myth-sisters",
+      "text": "ゴルゴンはポルキュスとケトの娘で、ステンノ・エウリュアレ・メデューサの三姉妹である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』270–276行"
+    },
+    {
+      "id": "w-op-boa-hancock-myth-stone",
+      "text": "ゴルゴンたちは、見た者を石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "w-op-boa-hancock-myth-beauty",
+      "text": "メデューサはもともと美しさで知られ、とくに髪が美しく、多くの求婚者がいた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』4.791–798"
+    },
+    {
+      "id": "w-op-sandersonia-work",
+      "text": "ボア・サンダーソニアは九蛇海賊団の一員でボア・ハンコックの妹（三姉妹の次女）。ヘビヘビの実 モデル“アナコンダ”の能力者で、アナコンダや半人半蛇の姿に変身できる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。"
+    },
+    {
+      "id": "w-op-marigold-work",
+      "text": "ボア・マリーゴールドは九蛇海賊団の一員でボア・ハンコックの妹（三姉妹の三女）。ヘビヘビの実 モデル“キングコブラ”の能力者で、キングコブラや半人半蛇の姿に変身できる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of One Piece pirates」（Kuja Pirates の節）の記述で確認。"
+    },
+    {
+      "id": "w-op-shirahoshi-work-poseidon",
+      "text": "海王類と会話ができる人魚は数百年に一人生まれ、世界を滅ぼしかねない力として古代兵器ポセイドンの名を受け継ぐ。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ONE PIECEの登場人物一覧」「ONE PIECEの用語一覧」の記述で確認。"
+    },
+    {
+      "id": "w-op-shirahoshi-myth-beasts",
+      "text": "ポセイドンが戦車で波の上を駆けると、海の獣たちは主を知って深みから現れ、戯れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』13.27–29"
+    },
+    {
+      "id": "w-op-loki-myth-giant",
+      "text": "ロキは巨人ファールバウティの子でアース神族に数えられ、悪だくみの張本人、偽りの祖と呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "w-op-loki-myth-nidhogg",
+      "text": "ユグドラシルの三本の根の一つはニヴルヘイムに伸び、その下にフヴェルゲルミルの泉があり、ニーズヘッグが下から根をかじっている。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 15–16章"
+    },
+    {
+      "id": "w-op-mars-work",
+      "text": "マーカス・マーズ聖は五老星「環境武神」。蛇の胴体を持つ極彩色の怪鳥「以津真天」に変身する能力を持ち、口から炎を吐くことができる。エッグヘッドでは逃走する巨兵海賊団を襲撃した。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ONE PIECEの登場人物一覧」の記述で確認。"
+    },
+    {
+      "id": "w-op-mars-myth",
+      "text": "建武元年の秋、紫宸殿の上に怪鳥が現れて「いつまで、いつまで」と鳴いた。隠岐次郎左衛門広有がこれを射落とすと、顔は人のようで、曲がった嘴に鋸のような歯が並び、体は蛇のようで、両足の爪は剣のように鋭く、翼の長さは一丈六尺あった。",
+      "classification": "fact",
+      "sourceIds": ["taiheiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『太平記』巻第十二「広有射怪鳥事」"
+    },
+    {
+      "id": "w-op-warcury-work",
+      "text": "トップマン・ウォーキュリー聖は五老星「法務武神」。二対の巨大な牙を持つ大猪「封豨」に変身する能力を持ち、大牙は刃に変化する。ルフィの「ギア5」による攻撃も通用しないほどの耐久力を持つ。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ONE PIECEの登場人物一覧」の記述で確認。"
+    },
+    {
+      "id": "w-op-warcury-myth",
+      "text": "堯の時代、十の太陽が並んで昇って作物を焼いた。猰貐・鑿歯・九嬰・大風・封豨・修蛇はみな民の害となった。堯は羿に命じてこれらを退治させ、羿は封豨を桑林で生け捕りにした。",
+      "classification": "fact",
+      "sourceIds": ["huainanzi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『淮南子』本経訓"
+    },
+    {
+      "id": "w-op-boa-hancock-myth-mortal",
+      "text": "三姉妹のうちメデューサだけが死すべき存在で、他の二人は不死で不老である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』276–277行"
+    },
+    {
+      "id": "opw-reverse",
+      "text": "退治される怪物を権力者の姿に、死すべき末のメデューサの役回りを長女に移したという比較は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "opw-note",
+      "text": "名前の由来の多くは二次資料による確認であり、神話・伝承との対応は編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }
