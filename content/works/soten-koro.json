@@ -12,7 +12,7 @@
   "synopsis": "後漢の末、洛陽の宦官の家に育った少年・曹操（幼名・阿瞞）は、既存の価値観にとらわれない破格の発想で周囲を驚かせていました。やがて朝廷に仕えた曹操は、黄巾の乱や董卓の専横といった戦乱の中で頭角を現していきます。\n\n「唯才」、すなわち才能さえあれば出自を問わずに人を用いる方針のもと、曹操は多くの人材を集め、天下の覇権をめざして歩みはじめます。",
   "mythologyIds": ["three-kingdoms"],
   "articleIds": [],
-  "sourceIds": ["work-soten-koro"],
+  "sourceIds": ["work-soten-koro", "sanguo-yanyi", "sanguozhi"],
   "highlights": [
     {
       "title": "「乱世の奸雄」を主人公に",
@@ -23,5 +23,314 @@
       "text": "本作は正史と『三国志演義』の両方を下敷きにしつつ、どちらとも違う独自の解釈を加えています。たとえば夏侯惇が左目を失うのは、正史よりずっと早い董卓討伐のときとして描かれています。"
     }
   ],
-  "imageIds": ["yoshitoshi-nanpeizan-cao-cao"]
+  "imageIds": ["yoshitoshi-nanpeizan-cao-cao"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "『三国志演義』との違い：七人の描かれ方を比べる",
+      "anchor": "compare"
+    },
+    {
+      "type": "paragraph",
+      "text": "『蒼天航路』の面白さは、よく知られた三国志の人物像を一人ずつ描き直しているところにあります。『三国志演義』の代表的な場面と並べると、どこを変えたのかが見えてきます。",
+      "claimIds": ["skw-compare"]
+    },
+    {
+      "type": "table",
+      "caption": "『三国志演義』と『蒼天航路』の人物像",
+      "head": ["キャラクター", "『三国志演義』での姿", "『蒼天航路』での姿"],
+      "rows": [
+        [
+          "[曹操](/characters/soten-koro-cao-cao/)（[元ネタ](/figures/cao-cao/)）",
+          "「乱世の奸雄」と評されて喜ぶ",
+          "人に最も興味を示した主人公。皇帝になることは拒み続ける"
+        ],
+        [
+          "[劉備](/characters/soten-koro-liu-bei/)（[元ネタ](/figures/liu-bei/)）",
+          "桃園で誓いを立てる、徳の人",
+          "べらんめえ口調の侠の頭。「大うつけ」とも呼ばれる"
+        ],
+        [
+          "[関羽](/characters/soten-koro-guan-yu/)（[元ネタ](/figures/guan-yu/)）",
+          "酒が冷めないうちに華雄を討つ",
+          "義侠集団の頭目から、神へ昇りつめる存在"
+        ],
+        [
+          "[張飛](/characters/soten-koro-zhang-fei/)（[元ネタ](/figures/zhang-fei/)）",
+          "長坂橋で「燕人張翼徳」と名のる",
+          "三兄弟でいちばん常識的。字は「益徳」で「翼徳」は誤伝とする"
+        ],
+        [
+          "[趙雲](/characters/soten-koro-zhao-yun/)（[元ネタ](/figures/zhao-yun/)）",
+          "阿斗を抱いて敵陣を突破する",
+          "返り血ひとつ浴びない武人。初登場から単騎で敵陣を抜ける"
+        ],
+        [
+          "[諸葛亮](/characters/soten-koro-zhuge-liang/)（[元ネタ](/figures/zhuge-liang/)）",
+          "身の丈八尺、仙人のような風格",
+          "筋骨隆々の大男で、権謀術数に恍惚とする妖しい異才"
+        ],
+        [
+          "[呂布](/characters/soten-koro-lu-bu/)（[元ネタ](/figures/lu-bu/)）",
+          "赤兎馬と方天画戟の最強の武将",
+          "ドレッドヘアーの「純粋戦士」。「龍」をめざす"
+        ]
+      ],
+      "claimIds": [
+        "w-stk-cc-myth-kanyu",
+        "w-stk-cc-work",
+        "w-stk-cc-work-talent",
+        "w-stk-lb-myth-oath",
+        "w-stk-lb-work",
+        "w-stk-lb-cmp-1",
+        "w-stk-gy-myth-wine",
+        "w-stk-gy-work",
+        "w-soten-koro-zhang-fei-myth-bridge",
+        "w-soten-koro-zhang-fei-work-1",
+        "w-soten-koro-zhao-yun-myth-ride",
+        "w-soten-koro-zhao-yun-work-1",
+        "w-soten-koro-zhuge-liang-myth-look",
+        "w-soten-koro-zhuge-liang-work-1",
+        "w-soten-koro-lu-bu-myth-tiger",
+        "w-soten-koro-lu-bu-myth-ge",
+        "w-soten-koro-lu-bu-work-1"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "曹操を主人公にできた理由：正史の「唯才」",
+      "anchor": "talent"
+    },
+    {
+      "type": "paragraph",
+      "text": "曹操を英雄として描く土台は、歴史書にあります。正史『三国志』によれば、曹操は建安15年（210年）の令で「唯だ才のみ是れ挙げよ」と述べ、才能のある者を推挙するよう求めました。家柄や評判ではなく才能で人を選ぶという、この一つの命令を、作品は曹操という人物の芯に据えています。",
+      "claimIds": ["w-stk-cc-myth-talent", "w-stk-cc-work-talent", "skw-talent"]
+    },
+    {
+      "type": "paragraph",
+      "text": "いっぽうで「乱世の奸雄」の評も捨てていません。作中の曹操は、虐殺も粛清もいとわない人物です。演義の悪評を打ち消すのではなく、悪評ごと引き受けさせたうえで魅力的に描く。そこが、単なる名誉回復の物語と違うところです。",
+      "claimIds": ["w-stk-cc-work", "w-stk-cc-myth-kanyu", "w-stk-cc-cmp-1"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典の細部が、絵と設定に生きている",
+      "anchor": "details"
+    },
+    {
+      "type": "paragraph",
+      "text": "奇抜に見える造形にも、原典の裏づけがあります。劉備の大きな耳は、演義で呂布が死に際に「この大耳め」とののしる場面を思い出させます。諸葛亮の並外れた体格も、演義の「身の丈八尺」を文字どおり押し広げたものと読めます。張飛の字をめぐる「益徳」と「翼徳」の違いまで、講談師の間で広まった誤りとして物語に取りこまれました。",
+      "claimIds": [
+        "w-stk-lb-work",
+        "w-stk-lb-myth-ears",
+        "w-soten-koro-zhuge-liang-work-1",
+        "w-soten-koro-zhuge-liang-myth-look",
+        "w-soten-koro-zhang-fei-work-1",
+        "w-soten-koro-zhang-fei-cmp",
+        "skw-details"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "演義の名場面をまっすぐ描いた漫画としては、横山光輝の[『三国志』](/works/yokoyama-sangokushi/)があります。先に読んでおくと、本作がどれほど大胆に裏返しているかを味わえます。",
+      "claimIds": ["w-soten-koro-yks-gy-cmp-1", "skw-compare"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "skw-compare",
+      "text": "演義と作品の人物像の対比は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-stk-cc-myth-kanyu",
+      "text": "『三国志演義』第1回では、汝南の許劭が若き曹操を「子は治世の能臣、乱世の奸雄なり」と評し、曹操はこれを聞いて大いに喜んだ。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-stk-cc-work",
+      "text": "曹操（字・孟徳、幼名・阿瞞）は本作の主人公。既存の概念にとらわれない破格の発想と才覚をもつ英傑で、虐殺も粛清もいとわぬ覇業から「乱世の奸雄」と評される。最高権力を握る立場に至ったのちも、自らが皇帝になることは拒み続けた。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "w-stk-cc-work-talent",
+      "text": "曹操は「最も人に興味を示した英雄」として描かれ、国の要はあくまで人と考えて貪婪なまでに人材を求める。「唯才」の思想のもと、才能があれば出自や経歴に関係なく任用・抜擢する。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "w-stk-lb-myth-oath",
+      "text": "劉備・関羽・張飛は張飛の屋敷の裏の桃園で天地をまつり、「同年同月同日に生まれることは求めないが、同年同月同日に死ぬことを願う」と誓って義兄弟となった。劉備が長兄、関羽が次兄、張飛が末弟となった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第1回"
+    },
+    {
+      "id": "w-stk-lb-work",
+      "text": "劉備は、非常に長い腕と大きな耳の持ち主で、一人称は「おいら」、江戸っ子のべらんめえ口調で話す。関羽と張飛には「長兄」と呼ばれる。初登場時は、昼は草鞋を売りながら、夜は侠の頭「鬼嚢」として民草を助けていた。関羽・張飛と義兄弟の契りを交わし、徒手空拳から天下を狙う。民草に戴かれるほどの人気をもつ一方、「梟雄」「鼠賊」「大うつけ」とも非難される。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "w-stk-lb-cmp-1",
+      "text": "『三国志演義』の劉備は徳の人として描かれる。本作の劉備は、民に担がれるほどの人気をもちながら、「梟雄」「大うつけ」とも非難される、型破りな人物に描き直されている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-stk-gy-myth-wine",
+      "text": "関羽は華雄討伐を申し出て、曹操が勧めた温かい酒を「戻ってから飲む」と言って出陣し、華雄の首を提げて戻った。そのとき酒はまだ温かかった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "w-stk-gy-work",
+      "text": "関羽は、美髯をもち青龍偃月刀を愛用する、義侠と理知に富んだ士。肌の色は赤みを帯び、「美髯団」という義侠集団の頭目として初登場する。若き日の劉備と出会い、その民を想う心意気に打たれて、張飛とともに義兄弟の契りを交わす。呂布と互角に渡り合うほどの武芸者。あくまでも大地に根ざした理想を掲げる曹操とは対照的に、神へ昇りつめる存在として描かれている。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「蒼天航路」の記述で確認。"
+    },
+    {
+      "id": "w-soten-koro-zhang-fei-myth-bridge",
+      "text": "殿の張飛は長坂橋の上でただ一騎、「我こそは燕人張翼徳なり、死を決して戦う者はおらぬか」と大喝し、曹操の軍を退かせた。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41–42回"
+    },
+    {
+      "id": "w-soten-koro-zhang-fei-work-1",
+      "text": "張飛は虎髭を生やし蛇矛を扱う、大酒飲みで侠気あふれる豪傑。字は「益徳」だが、講談師などの間では「翼徳」が誤って広まっている。なし崩しに劉備の義弟となり、三兄弟の中では常識的な言動をとる。長坂の戦いでは天下無双の武を見せる。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-soten-koro-zhao-yun-myth-ride",
+      "text": "長坂の戦いで、趙雲は劉備の夫人と幼い阿斗を探して敵中を駆け回り、糜夫人から阿斗を託されると、阿斗を鎧の胸元に抱いて敵陣を突破した。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第41〜42回"
+    },
+    {
+      "id": "w-soten-koro-zhao-yun-work-1",
+      "text": "趙雲は冷静沈着の偉丈夫で、劉備は「きれいな男、返り血ひとつ浴びない武人」と評する。初登場の際には袁紹陣営を単騎で通り抜けて公孫瓚陣営に加わり、麴義を一撃で討ち取った。母の喪に服して一時失明するが、再会した劉備によって再び目が開く。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-soten-koro-zhuge-liang-myth-look",
+      "text": "『三国志演義』第38回では、劉備が見た孔明は身の丈八尺、顔は冠の玉のようで、綸巾をかぶり鶴氅をまとい、仙人のような風格があった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第38回"
+    },
+    {
+      "id": "w-soten-koro-zhuge-liang-work-1",
+      "text": "諸葛亮は、初登場時は曹操の覇業に興味をもつ神秘的な少年だったが、十数年を経て、張飛よりも背の高い筋骨隆々の大男として再登場する。桃源郷のような場所を住処にし、権謀術数に恍惚を見いだす妖しい異才。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-soten-koro-lu-bu-myth-tiger",
+      "text": "『三国志演義』第5回は、赤兎馬にまたがる呂布を「人中呂布、馬中赤兔」と称え、張飛・関羽・劉備の三人に囲まれても呂布を倒せなかったと語る。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第5回"
+    },
+    {
+      "id": "w-soten-koro-lu-bu-myth-ge",
+      "text": "『三国志演義』の呂布は方天画戟を手にして登場する。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第3回"
+    },
+    {
+      "id": "w-soten-koro-lu-bu-work-1",
+      "text": "呂布はドレッドヘアーが特徴の武人。超人的な武勇を誇り、「龍」になることをめざす。曹操から「純粋戦士」、劉備から「哀しい男」と評される。武器はおもに矛と剣で、双戟や方天画戟も扱う。",
+      "classification": "creative",
+      "sourceIds": ["work-soten-koro"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia 日本語版「蒼天航路」の記述で確認。作品本編との照合は未実施。"
+    },
+    {
+      "id": "w-stk-cc-myth-talent",
+      "text": "正史『三国志』武帝紀によれば、曹操は建安15年（210年）の令で「唯だ才のみ是れ挙げよ、吾れ得て之を用いん」と述べ、才能ある者の推挙を求めた。",
+      "classification": "fact",
+      "sourceIds": ["sanguozhi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "正史『三国志』魏書 武帝紀（建安15年）"
+    },
+    {
+      "id": "skw-talent",
+      "text": "唯才の令を曹操像の芯とみる見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-stk-cc-cmp-1",
+      "text": "「乱世の奸雄」という評は、演義では曹操の野心を示す言葉として置かれている。本作はこの評を引き受けつつ、人材を愛し新しい価値観を切り開く英雄として、曹操の像を描き直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-stk-lb-myth-ears",
+      "text": "白門楼で劉備が「丁原と董卓のことをお忘れか」と言うと、曹操は呂布を絞め殺させた。呂布は最後に劉備を「この大耳め」とののしった。",
+      "classification": "fact",
+      "sourceIds": ["sanguo-yanyi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『三国志演義』第19回"
+    },
+    {
+      "id": "w-soten-koro-zhang-fei-cmp",
+      "text": "正史と演義の違いを、作中の誤伝として取り込んでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "skw-details",
+      "text": "劉備の耳や諸葛亮の体格を演義の描写と結びつける見方は編集部の考察で、作者の説明は確認していない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-soten-koro-yks-gy-cmp-1",
+      "text": "本作の関羽は、『三国志演義』の名場面をほぼそのまま描く。ただし、学問を教える塾を開いていたという前歴など、細部には独自の脚色も見られる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

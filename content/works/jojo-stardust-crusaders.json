@@ -12,7 +12,12 @@
   "synopsis": "日本の高校生・空条承太郎は、自分に「悪霊」が取りついたと思い込み、自ら留置場に閉じこもっていました。祖父のジョセフ・ジョースターと、エジプト人の占い師アヴドゥルは、それが「スタンド」と呼ばれる能力であることを承太郎に教えます。\n\nDIOの復活によって、ジョースター家の血を引く者たちにもスタンドが目覚めていたのです。ところが承太郎の母ホリーは、スタンドの力に耐えられずに倒れてしまいます。母を救うにはDIOを倒すしかない。承太郎たちは、DIOが潜むエジプトのカイロを目指し、刺客たちを退けながら、アジアを横断する長い旅に出ます。",
   "mythologyIds": ["egyptian"],
   "articleIds": [],
-  "sourceIds": ["work-jojo-stardust-crusaders"],
+  "sourceIds": [
+    "work-jojo-stardust-crusaders",
+    "book-of-the-dead",
+    "plutarch-isis-osiris",
+    "herodotus-histories"
+  ],
   "highlights": [
     {
       "title": "エジプトの神々の名をもつスタンド",
@@ -35,5 +40,360 @@
     "pageUrl": "https://jojo-portal.com/",
     "label": "「ジョジョの奇妙な冒険」公式ポータルサイト",
     "copyright": "©荒木飛呂彦&LUCKY LAND COMMUNICATIONS/集英社"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "スタンドとエジプトの神々の早見表",
+      "anchor": "stands"
+    },
+    {
+      "type": "paragraph",
+      "text": "エジプト上陸後の刺客は、エジプトの神々の名をもつスタンドを使います。「エジプト9栄神」というくくりは作品独自のものです。神の名と能力がどれだけ重なるかを、タネトモで解説している六つのスタンドで比べました。",
+      "claimIds": ["w-jj-anubis-work-nine", "jjw-fit"]
+    },
+    {
+      "type": "table",
+      "caption": "『ジョジョ』第3部のスタンドとエジプト神話",
+      "head": [
+        "スタンド",
+        "本体",
+        "元ネタの神",
+        "能力",
+        "神話との重なり（編集部の見方）"
+      ],
+      "rows": [
+        [
+          "オシリス神",
+          "[ダニエル・J・ダービー](/characters/jojo-daniel-j-darby/)",
+          "[オシリス](/figures/osiris/)",
+          "負けた相手の魂を奪い、コインにする",
+          "強い。死者を迎える冥界の王"
+        ],
+        [
+          "トト神",
+          "[ボインゴ](/characters/jojo-boingo/)",
+          "[トト](/figures/thoth/)",
+          "漫画に描かれた未来が必ず起きる",
+          "強い。記録をつける書記の神"
+        ],
+        [
+          "ホルス神",
+          "[ペット・ショップ](/characters/jojo-pet-shop/)",
+          "[ホルス](/figures/horus/)",
+          "冷気と氷を操る",
+          "姿だけ。本体が隼"
+        ],
+        [
+          "アヌビス神",
+          "[刀に宿る（故人の刀鍛冶）](/characters/jojo-anubis/)",
+          "[アヌビス](/figures/anubis/)",
+          "刀を抜いた者を操る",
+          "姿だけ。戦う神ではない"
+        ],
+        [
+          "セト神",
+          "[アレッシー](/characters/jojo-alessi/)",
+          "[セト](/figures/set/)",
+          "影に触れた相手を若返らせる",
+          "弱い。若いホルスを脅かす役回りに近い"
+        ],
+        [
+          "バステト女神",
+          "[マライア](/characters/jojo-mariah/)",
+          "[バステト](/figures/bastet/)",
+          "触れた相手を磁石にする",
+          "名前のみ"
+        ]
+      ],
+      "claimIds": [
+        "w-jj-darby-work-osiris",
+        "w-jj-darby-cmp",
+        "w-jj-boingo-work-thoth",
+        "w-jj-boingo-cmp",
+        "w-jj-petshop-work-horus",
+        "w-jj-petshop-cmp",
+        "w-jj-anubis-work",
+        "w-jj-anubis-work-blade",
+        "w-jj-anubis-cmp",
+        "w-jj-alessi-work-set",
+        "w-jj-alessi-cmp",
+        "w-jj-mariah-work-bastet",
+        "w-jj-mariah-cmp",
+        "jjw-fit"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "四つのスタンドの神は、同じ一枚の絵に描かれている",
+      "anchor": "judgement"
+    },
+    {
+      "type": "paragraph",
+      "text": "アヌビス、トト、ホルス、オシリス。ばらばらに登場する刺客たちの神は、古代エジプトの『死者の書』第125章の挿絵で一堂に会しています。死者の心臓を天秤にかけ、生前の行いを裁く場面です。[アヌビス](/articles/anubis/)が天秤に立ち会い、トトが結果を書き留め、ホルスが死者を導き、玉座の[オシリス](/articles/osiris/)が迎えます。",
+      "claimIds": [
+        "w-jj-anubis-myth",
+        "w-jj-boingo-myth",
+        "w-jj-petshop-myth-falcon",
+        "w-jj-darby-myth-judge",
+        "jjw-judgement"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "「心臓の計量」での役目と、スタンドの能力",
+      "head": ["神", "裁きの場面での役目", "スタンドの能力"],
+      "rows": [
+        ["アヌビス", "心臓を量る天秤に立ち会う", "相手の攻撃を憶え、見切る"],
+        ["トト", "結果を記録する", "未来を漫画に描く"],
+        ["ホルス", "死者をオシリスの前へ導く", "館に近づく者を襲う"],
+        ["オシリス", "玉座で死者を迎える", "賭けに負けた者の魂を奪う"]
+      ],
+      "claimIds": [
+        "w-jj-anubis-myth",
+        "w-jj-anubis-work",
+        "w-jj-boingo-myth",
+        "w-jj-boingo-work-thoth",
+        "w-jj-petshop-myth-falcon",
+        "w-jj-petshop-work",
+        "w-jj-darby-myth-judge",
+        "w-jj-darby-work-osiris"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "並べると、作品が役目をどう裏返したかもわかります。死者を導くホルスは、侵入者を追い返す番鳥に。起きたことを書くトトは、これから起きることを描く予言者に。公正な裁きの主オシリスの名は、イカサマもいとわない賭博師のものになりました。",
+      "claimIds": [
+        "w-jj-petshop-work",
+        "w-jj-petshop-myth-falcon",
+        "w-jj-boingo-work-thoth",
+        "w-jj-boingo-myth",
+        "w-jj-darby-work",
+        "w-jj-darby-myth-judge",
+        "jjw-judgement"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "オシリス、セト、ホルスは神話では敵どうし",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "作中では同じDIOの配下ですが、神話の三神は激しく争った家族です。セトはオシリスを箱に閉じこめて殺し、遺体を切り分けました。息子のホルスは父の仇と長く戦い、勝利します。セト神の使い手アレッシーが、相手を子どもに戻して襲う卑劣な男であることは、王位を争う若いホルスを脅かしたセトの役回りと重ねて読めます。神々ごとの詳しい解説は[ジョジョとエジプトの神々](/articles/jojo-egyptian-gods/)、神話の全体像は[エジプト神話の神様一覧](/articles/egyptian-gods/)へどうぞ。",
+      "claimIds": [
+        "w-jj-alessi-myth",
+        "w-jj-darby-myth-osiris",
+        "w-jj-petshop-myth-horus",
+        "w-jj-alessi-work",
+        "w-jj-alessi-cmp"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-jj-anubis-work-nine",
+      "text": "エジプト上陸後の刺客は「エジプト9栄神」のカードの暗示をもつスタンド使いとされる。実際のエジプト神話に「9栄神」という区分はなく、作品独自の設定である。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "jjw-fit",
+      "text": "スタンドの能力と神の役割の重なりの強弱は編集部の評価である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-darby-work-osiris",
+      "text": "スタンド「オシリス神」は、勝負前に魂を賭けると宣言させ、敗北を認めた相手の魂を無条件で奪い、コインとして実体化させる。名前の由来は冥界の神オシリス。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-darby-cmp",
+      "text": "魂を取り立てる「オシリス神」の能力は、死者の魂の行方を決める冥界の王のイメージと重なる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-boingo-work-thoth",
+      "text": "スタンド「トト神」は本に描かれた漫画を通し、ごく近い未来を予知する。漫画の内容は絶対に覆らない。名前の由来は書物の神トート。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-boingo-cmp",
+      "text": "書かれた漫画が未来を確定させる能力は、記録をつかさどる書記の神のイメージと結びつけて読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-petshop-work-horus",
+      "text": "スタンド「ホルス神」は冷気と氷を操り、ツララ状の氷をミサイルとして撃ち出す。名前の由来は天空の神ホルス。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-petshop-cmp",
+      "text": "本体がハヤブサである点はホルスと共通するが、氷の能力は作品独自のもの。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-anubis-work",
+      "text": "アヌビス神は自我を備えた特殊なスタンドで、本体は500年前のエジプトの刀鍛冶で故人。刀を鞘から抜いた者を新しい本体として操り、一度受けた攻撃を憶えて見切る。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-anubis-work-blade",
+      "text": "アヌビス神は三日月刀に宿り、半人半獣のアヌビスそのものの像をもつ。チャカ、カーン、ポルナレフに憑依して戦った。名前の由来は冥界の神アヌビス。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-anubis-cmp",
+      "text": "持ち主を乗り換えていく妖刀という性格は作品独自のもので、原典のアヌビスは戦う神ではない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-alessi-work-set",
+      "text": "スタンド「セト神」は本体の影と一体化し、影に触れた相手を無制限に若返らせる。若返らせた相手の記憶力や知性、スタンド能力も当時の状態に戻る。名前の由来は嵐と暴力の神セト。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-alessi-cmp",
+      "text": "子どもに戻した相手を襲う能力には、若きホルスを脅かすセトのイメージを重ねて読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者の意図は確認できないため、筆者の読みとして示す。"
+    },
+    {
+      "id": "w-jj-mariah-work-bastet",
+      "text": "スタンド「バステト女神」はコンセントの像をしており、触れた相手を磁石化させる。磁力は時間とともに強くなる。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-mariah-cmp",
+      "text": "原典のバステトに磁力との関係は見られず、名前のみを借りた設定と考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-anubis-myth",
+      "text": "「死者の書」第125章の挿絵では、ジャッカルの頭をもつアヌビスが、死者の心臓を真理の女神マアトの羽根と比べる天秤に立ち会っている。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "w-jj-boingo-myth",
+      "text": "「死者の書」第125章の挿絵では、トキの頭をもつトトが、心臓の計量の結果を記録している。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "w-jj-petshop-myth-falcon",
+      "text": "「死者の書」の挿絵では、ホルスは隼の頭をもつ姿で描かれ、心臓の計量を終えた死者をオシリスの前に導く。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "w-jj-darby-myth-judge",
+      "text": "「死者の書」第125章の挿絵では、死者の心臓が天秤で量られたのち、死者は玉座のオシリスの前に導かれる。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "jjw-judgement",
+      "text": "四つのスタンドの神が「心臓の計量」の場面にそろうという指摘と、役目の対比は編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-jj-petshop-work",
+      "text": "ペット・ショップはDIOの館の番犬ならぬ番鳥で、館への侵入者に襲い掛かるスタンド使いのハヤブサ。一度敵と判断した者は殺すまで追跡し続ける。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-darby-work",
+      "text": "ダニエル・J・ダービーは、ギャンブル勝負に敗れた者の魂を奪うスタンド使い。生まれついてのギャンブラーを自称し、イカサマの達人でもある。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    },
+    {
+      "id": "w-jj-alessi-myth",
+      "text": "テュポン（セト）は72人の共謀者と箱を用いてオシリスを殺し、のちにその遺体を14に切り分けた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』13・18章"
+    },
+    {
+      "id": "w-jj-darby-myth-osiris",
+      "text": "オシリスはテュポン（セト）の策略で箱に閉じ込められて殺され、のちに冥界からホルスのもとに来て、戦いに備えて鍛えた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』13・19章"
+    },
+    {
+      "id": "w-jj-petshop-myth-horus",
+      "text": "ホルスは長い戦いの末にテュポン（セト）に勝利した。ヘロドトスは、エジプトを治めた最後の神はオシリスの子ホルスで、テュポンを退けたと記す。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris", "herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』19章、ヘロドトス『歴史』2.144"
+    },
+    {
+      "id": "w-jj-alessi-work",
+      "text": "アレッシーは子どものような弱者をいじめることで快楽を得る陰湿な性格のスタンド使い。「セト神」で相手を幼児化させ、相対的に有利となる。",
+      "classification": "creative",
+      "sourceIds": ["work-jojo-stardust-crusaders"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「スターダストクルセイダース」の記述で確認。"
+    }
+  ]
 }

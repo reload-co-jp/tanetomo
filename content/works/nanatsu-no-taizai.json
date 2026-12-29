@@ -12,7 +12,11 @@
   "synopsis": "リオネス王国の第三王女エリザベスは、王国を乗っ取った聖騎士たちの暴挙を止めるため、伝説の騎士団〈七つの大罪〉を探して旅に出ます。\n\nたどり着いた酒場「豚の帽子亭」の少年店主メリオダスこそ、〈七つの大罪〉の団長〈憤怒の罪〉でした。二人は散り散りになった団員たちを探しながら、聖騎士たちに立ち向かっていきます。",
   "mythologyIds": ["arthurian"],
   "articleIds": [],
-  "sourceIds": ["work-nanatsu-no-taizai"],
+  "sourceIds": [
+    "work-nanatsu-no-taizai",
+    "malory-morte-darthur",
+    "sir-gowther"
+  ],
   "highlights": [
     {
       "title": "少年王アーサーと聖剣",
@@ -23,5 +27,331 @@
       "text": "作品の骨組みには、キリスト教の「七つの大罪」とアーサー王伝説が組み合わされています。〈暴食の罪〉のマーリンをはじめ、アーサー王伝説ゆかりの名をもつ人物が、伝説とは違った役回りで次々に登場します。"
     }
   ],
-  "imageIds": ["rossetti-sanct-grael"]
+  "imageIds": ["rossetti-sanct-grael"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "〈七つの大罪〉の名前は、アーサー王伝説の人物から",
+      "anchor": "names"
+    },
+    {
+      "type": "paragraph",
+      "text": "『七つの大罪』という題名はキリスト教の[七つの大罪](/articles/seven-deadly-sins/)から来ていますが、団員や王の名前をたどると、別の元ネタが見えてきます。[アーサー王伝説](/articles/arthurian-legend-overview/)とその周辺の騎士物語です。タネトモで解説している五人を整理しました。",
+      "claimIds": ["nnw-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『七つの大罪』のキャラクターと元ネタ",
+      "head": [
+        "キャラクター",
+        "罪",
+        "元ネタの人物",
+        "原典の姿",
+        "重なるところ"
+      ],
+      "rows": [
+        [
+          "[メリオダス](/characters/nanatsu-no-taizai-meliodas/)",
+          "憤怒（龍）",
+          "[リオネス王メリオダス](/figures/meliodas/)",
+          "トリストラムの父。妻はエリザベス",
+          "名前、国、妻と息子の名"
+        ],
+        [
+          "[マーリン](/characters/nanatsu-no-taizai-merlin/)",
+          "暴食（豚）",
+          "[マーリン](/figures/merlin/)",
+          "アーサーを王位へ導く魔術師",
+          "アーサーの師という立場"
+        ],
+        [
+          "[ゴウセル](/characters/nanatsu-no-taizai-gowther/)",
+          "色欲（山羊）",
+          "[騎士ゴウザー](/figures/gowther/)",
+          "人ならぬ者の子に生まれ、口をきかない贖罪を果たす",
+          "名前、ふつうの人と違う出生"
+        ],
+        [
+          "[エスカノール](/characters/nanatsu-no-taizai-escanor/)",
+          "傲慢（獅子）",
+          "[ガウェイン](/figures/gawain/)（編集部の考察）",
+          "朝から正午まで力が増し、午後は元に戻る",
+          "正午に最強となる力"
+        ],
+        [
+          "[アーサー・ペンドラゴン](/characters/nanatsu-no-taizai-arthur/)",
+          "—",
+          "[アーサー王](/figures/arthur/)",
+          "石と鉄床に刺さった剣を抜いて王になる",
+          "剣を抜く少年王"
+        ]
+      ],
+      "claimIds": [
+        "w-nnt-ml-work",
+        "w-nnt-ml-work-family",
+        "w-nnt-ml-myth",
+        "w-nnt-ml-myth-birth",
+        "w-nnt-mr-work",
+        "w-nnt-mr-work-arthur",
+        "w-nnt-mr-myth-birth",
+        "w-nnt-gw-work",
+        "w-nnt-gw-work-doll",
+        "w-nnt-gw-myth-birth",
+        "w-nnt-gw-myth-penance",
+        "w-nnt-es-work",
+        "w-nnt-es-myth-4",
+        "w-nnt-es-myth-20",
+        "w-nnt-ar-work",
+        "w-nnt-ar-myth-sword",
+        "nnw-list"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "メリオダスとエリザベスの結末は、原典の一文から",
+      "anchor": "meliodas"
+    },
+    {
+      "type": "paragraph",
+      "text": "主人公とヒロインの名前は、マロリー『アーサー王の死』に夫婦として登場します。リオネスの王メリオダスが、エリザベスという名の妃を迎える、という短い記事です。作品でも二人は結ばれ、メリオダスはリオネスの王に、息子はトリスタンと名づけられます。名前の組み合わせは、原典のとおりです。",
+      "claimIds": ["w-nnt-ml-myth", "w-nnt-ml-work-family", "w-nnt-ml-cmp"]
+    },
+    {
+      "type": "paragraph",
+      "text": "けれども物語の温度はまるで違います。原典のエリザベスは森で子を産んで亡くなり、悲しみのなかで生まれた子としてトリストラムの名を与えました。原典ではすぐに引き裂かれた夫婦が、作品では長い旅の末に家族になる。悲しい一文を幸せな結末へ書き換えた、とも読めます。",
+      "claimIds": ["w-nnt-ml-myth-birth", "w-nnt-ml-work-family", "nnw-ending"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エスカノールの「正午に最強」はガウェインの力",
+      "anchor": "escanor"
+    },
+    {
+      "type": "paragraph",
+      "text": "日の出とともに強くなり、正午に頂点を迎え、夜は気弱になる。[エスカノール](/characters/nanatsu-no-taizai-escanor/)のこの力とよく似た性質が、円卓の騎士ガウェインにあります。マロリーによれば、ガウェインの力は朝から正午まで増し、昼を過ぎると元に戻りました。[円卓の騎士](/articles/knights-of-the-round-table/)ランスロットは、その間ひたすら守りに徹してしのぎます。作品側がガウェインを元ネタと明言した資料は確認できていません。",
+      "claimIds": [
+        "w-nnt-es-work",
+        "w-nnt-es-myth-4",
+        "w-nnt-es-myth-20",
+        "w-nnt-es-cmp"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "マーリンとゴウセルは、伝説では兄弟？",
+      "anchor": "gowther"
+    },
+    {
+      "type": "paragraph",
+      "text": "意外なつながりもあります。中世イングランドの物語『ゴウザー卿』では、主人公ゴウザーはマーリンの異母兄弟とされています。作品のマーリンとゴウセルは兄弟ではありませんが、同じ騎士団の仲間として並んでいます。また、贖罪のために口をきかなかったゴウザーと、感情に乏しく人づきあいの苦手なゴウセルの姿も、どこか通じるものがあります。",
+      "claimIds": [
+        "w-nnt-gw-myth-birth",
+        "w-nnt-gw-myth-penance",
+        "w-nnt-gw-work",
+        "w-nnt-mr-work",
+        "w-nnt-gw-cmp",
+        "nnw-brothers"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "岩に刺さった剣は、エクスカリバーなのか",
+      "anchor": "excalibur"
+    },
+    {
+      "type": "paragraph",
+      "text": "作中のアーサーは、大岩から「エクスカリバー」を引き抜きます。よく知られた場面ですが、マロリーでは石に刺さった剣と、湖の乙女から授かるエクスカリバーは別の剣です。作品は二つを一本にまとめました。聖剣の違いは[アーサー王の記事](/articles/king-arthur/)でくわしく紹介しています。",
+      "claimIds": ["w-nnt-ar-work", "w-nnt-ar-myth-sword", "w-nnt-ar-cmp-1"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "nnw-list",
+      "text": "キャラクターと元ネタの対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-nnt-ml-work",
+      "text": "メリオダスは〈七つの大罪〉団長、〈憤怒の罪（ドラゴン・シン）〉で、印となる獣は龍。移動酒場〈豚の帽子〉亭の店主で、魔神王の息子。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-ml-work-family",
+      "text": "メリオダスはリオネス王国第3王女エリザベスと結婚してリオネス王国の新王となり、二人のあいだに息子トリスタンが生まれた。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-ml-myth",
+      "text": "リオネスの王メリオダスは、コーンウォールのマーク王の妹エリザベスを妻とした。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    },
+    {
+      "id": "w-nnt-ml-myth-birth",
+      "text": "エリザベスは森の中で男の子を産んで亡くなり、悲しみの中で生まれた子としてトリストラムと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第8巻第1章",
+      "note": "章題はWikisource（リース版）の目次で確認。"
+    },
+    {
+      "id": "w-nnt-mr-work",
+      "text": "マーリンは〈七つの大罪〉の一員で、通称「〈暴食の罪（ボア・シン）〉のマーリン」。印となる獣は豚。「マーリン」は本名ではなく、本人によると本当の名は人間には発音できないという。魔力は「無限（インフィニティ）」、神器は球状の「明星アルダン」。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-mr-work-arthur",
+      "text": "マーリンは10年前の事件ののち、キャメロットに身を寄せ、アーサー王の側近として傍に控えていた。アーサーからは「友であり、師でもある」として信頼されている。その正体は賢者たちの都ベリアルインで実験体となった子どものひとりで、極めて強く特異な魔力をもって生まれた天才児だった。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-mr-myth-birth",
+      "text": "マーリンはユーサー王をコーンウォール公の姿に変えてティンタジェル城に送り、生まれた子を自分に引き渡させた。アーサーはマーリンの手で騎士エクターに預けられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第1〜3章"
+    },
+    {
+      "id": "w-nnt-gw-work",
+      "text": "ゴウセルは〈色欲の罪（ゴート・シン）〉で、右胸に山羊の印をもつ。人の心に侵入して操る魔力「侵入（インベイション）」を使う。当初は感情に乏しく、人づきあいが苦手な人物として描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of The Seven Deadly Sins characters」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-gw-work-doll",
+      "text": "ゴウセルの正体は、同じ名をもつ魔神族の魔術士ゴウセルが作り出した人形である。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「List of The Seven Deadly Sins characters」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-gw-myth-birth",
+      "text": "子に恵まれないオーストリア公の妃は、夫だと思った者と交わってゴウザーを身ごもる。ゴウザーはマーリンの異母兄弟とされる。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "w-nnt-gw-myth-penance",
+      "text": "ゴウザーは出生の秘密を知ってローマで赦しを求め、口をきかず、犬の口に入ったものしか食べない贖罪を果たし、のちに神の赦しを得た。",
+      "classification": "fact",
+      "sourceIds": ["sir-gowther"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "全体の筋（スコットランド国立図書館写本の本文）",
+      "note": "原文は未見。Wikipedia英語版「Sir Gowther」の梗概で確認。原資料の該当箇所は未確認（2026年12月の再確認でも原文テキストを取得できなかった）。"
+    },
+    {
+      "id": "w-nnt-es-work",
+      "text": "エスカノールは〈傲慢の罪（ライオン・シン）〉で、魔力「太陽」により日の出から力が高まり、正午に最強となる。正午の1分間だけ「天上天下唯我独尊（ザ・ワン）」の状態になり、夜は気弱になる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-es-myth-4",
+      "text": "ガウェインは朝9時を過ぎると正午まで強さを増し、正午を過ぎると力が衰えた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第4巻第18章",
+      "note": "Wikisource（リース版）で確認。"
+    },
+    {
+      "id": "w-nnt-es-myth-20",
+      "text": "ガウェインの力は朝から正午までの3時間に3倍に増し、正午を過ぎるとふつうの力に戻った。ランスロットはそのあいだ守りに徹した。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第20巻第21章",
+      "note": "Wikisource（リース版）で確認。"
+    },
+    {
+      "id": "w-nnt-ar-work",
+      "text": "アーサー＝ペンドラゴンは、新興国キャメロットにおいて、突如出現した大岩に刺さっていた自分よりも大きな剣「エクスカリバー」を引き抜いたことから王座に就いた新王。16歳。〈七つの大罪〉を英雄視して尊敬しており、強大な魔力を持つが、その性質を知らず扱えずにいる。",
+      "classification": "creative",
+      "sourceIds": ["work-nanatsu-no-taizai"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「七つの大罪 (漫画)」の記述で確認。"
+    },
+    {
+      "id": "w-nnt-ar-myth-sword",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "w-nnt-ml-cmp",
+      "text": "名前と家族関係の対応、および人物像の比較は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nnw-ending",
+      "text": "原典の悲劇を幸せな結末へ書き換えたとみる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-nnt-es-cmp",
+      "text": "エスカノールの能力とガウェインの特徴の対応は編集部の考察で、作品側が明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-nnt-gw-cmp",
+      "text": "名前の対応と人物像の比較は編集部の考察で、作品側が由来を明言した資料は確認できていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "nnw-brothers",
+      "text": "『ゴウザー卿』の兄弟関係と作中の仲間関係を並べる見方は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-nnt-ar-cmp-1",
+      "text": "伝説では、石から抜いた剣と、湖の乙女から授かったエクスカリバーは別の剣として語られる。本作では、岩に刺さった剣そのものがエクスカリバーとされている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

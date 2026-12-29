@@ -12,7 +12,13 @@
   "synopsis": "クレイトスの妻フェイが亡くなりました。彼女が遺した願いは、「九つの世界でいちばん高い山の頂から、自分の遺灰をまいてほしい」というもの。クレイトスは、まだ幼く弓の腕も未熟な息子アトレウスを連れて、その願いをかなえる旅に出ることを決めます。\n\nところが旅立ちの直前、家に見知らぬ男が現れます。どんな攻撃を受けても傷つかず、痛みすら感じないその男は、クレイトスにしつこく戦いを挑んできました。追っ手の影を感じながら、父と子は森の魔女や、頭だけになった賢者ミーミルの助けを借りて、九つの世界をめぐる旅を進めます。",
   "mythologyIds": ["norse", "greek"],
   "articleIds": [],
-  "sourceIds": ["work-god-of-war-2018"],
+  "sourceIds": [
+    "work-god-of-war-2018",
+    "hesiod-theogony",
+    "snorri-edda",
+    "poetic-edda",
+    "wikipedia-en-god-of-war-2018"
+  ],
   "highlights": [
     {
       "title": "決して傷つかない神バルドル",
@@ -32,5 +38,325 @@
     "pageUrl": "https://www.playstation.com/ja-jp/games/god-of-war/",
     "label": "PlayStation公式サイト『ゴッド・オブ・ウォー』",
     "copyright": "©Sony Interactive Entertainment LLC."
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場する神々と北欧神話の早見表",
+      "anchor": "gods"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ゴッド・オブ・ウォー』（2018年）は、ギリシャの神々と戦った主人公が、北欧神話の世界へ移り住んだあとの物語です。登場する神々の名は原典どおりですが、家族関係や役割は組み替えられています。以下は物語の結末に触れます。",
+      "claimIds": ["gwo-list"]
+    },
+    {
+      "type": "table",
+      "caption": "『ゴッド・オブ・ウォー』の登場人物と原典",
+      "head": ["キャラクター", "元ネタ", "原典の姿", "ゲームでの姿"],
+      "rows": [
+        [
+          "[クレイトス](/characters/god-of-war-kratos/)",
+          "[クラトス](/figures/kratos/)",
+          "ギリシャの「力」の神。つねにゼウスのそばにいる",
+          "ギリシャの神々に復讐を果たした戦士"
+        ],
+        [
+          "[アトレウス](/characters/god-of-war-atreus/)",
+          "[ロキ](/figures/loki/)",
+          "巨人ファールバウティの子。母はラウフェイ",
+          "巨人フェイの息子。母がつけた名はロキ"
+        ],
+        [
+          "[バルドル](/characters/god-of-war-baldur/)",
+          "[バルドル](/figures/baldr/)",
+          "母が万物に誓わせ、何にも傷つかない神",
+          "傷つかない代わりに、何も感じられない"
+        ],
+        [
+          "[フレイヤ](/characters/god-of-war-freya/)",
+          "[フレイヤ](/figures/freyja/)と[フリッグ](/figures/frigg/)",
+          "フレイヤはオーズの妻、フリッグはオーディンの妻でバルドルの母",
+          "オーディンの元妻で、バルドルの母"
+        ],
+        [
+          "[ミーミル](/characters/god-of-war-mimir/)",
+          "[ミーミル](/figures/mimir/)",
+          "知恵の泉の主。オーディンがその首に耳を傾ける",
+          "首だけになって旅に同行する知恵者"
+        ],
+        [
+          "[ヘルヘイム](/characters/god-of-war-helheim/)",
+          "[ヘル](/figures/hel/)の国",
+          "病や老いで死んだ者の住まい",
+          "戦死者まで流れこみ、満員になった死者の国"
+        ]
+      ],
+      "claimIds": [
+        "w-gow-kratos-work",
+        "w-gow-kratos-myth",
+        "w-gow-atreus-work-loki",
+        "w-gow-atreus-myth",
+        "w-gow-baldur-work",
+        "w-gow-baldur-myth-oath",
+        "w-gow-freya-work",
+        "w-gow-freya-myth",
+        "w-gow-freya-myth-frigg",
+        "w-gow-mimir-work",
+        "w-gow-mimir-myth-well",
+        "w-gow-mimir-myth-head",
+        "w-gow-hel-work",
+        "w-gow-hel-myth"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "不死を破ったヤドリギの持ち主は、やはり「ロキ」だった",
+      "anchor": "mistletoe"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典でバルドルを死なせたのはロキです。誓いを立てていないヤドリギを見つけ、盲目の神ヘズに渡して投げさせました。ゲームでバルドルの不死を破るのも、ヤドリギの矢じりです。それを持っていたのはアトレウス。結末で本当の名がロキだと明かされると、この場面の意味が変わります。悪意も計画もなかったのに、少年は知らないうちに神話のロキと同じ役目を果たしていたことになります。",
+      "claimIds": [
+        "w-gow-baldur-myth-death",
+        "w-gow-baldur-work-mistletoe",
+        "w-gow-atreus-work-loki",
+        "gwo-mistletoe"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "「バルドルの死」の原典とゲームの違い",
+      "head": ["項目", "原典（『散文エッダ』）", "ゲーム"],
+      "rows": [
+        ["守った人", "母フリッグ", "母フレイヤ"],
+        ["守り方", "万物に誓わせる", "不死の呪文をかける"],
+        ["代償", "—", "痛みも喜びも感じられなくなる"],
+        ["弱点", "誓わせなかった若いヤドリギ", "ヤドリギ"],
+        ["きっかけをつくった人", "ロキ", "アトレウス（ロキ）"],
+        ["手を下した人", "ヘズ", "クレイトス"]
+      ],
+      "claimIds": [
+        "w-gow-baldur-myth-oath",
+        "w-gow-baldur-myth-death",
+        "w-god-of-war-baldur-death-w",
+        "w-god-of-war-baldur-death-f1",
+        "w-gow-atreus-work-loki"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "原典では、神々にとって最大の不幸とされる事件です。[ゲームのバルドルの死](/characters/god-of-war-baldur-death/)は、それを母と子のすれ違いの悲劇に組み替えました。クレイトスとアトレウス、フレイヤとバルドル。親が子を守ろうとする二組の家族を向かい合わせるための変更と読めます。",
+      "claimIds": [
+        "w-god-of-war-baldur-death-f1",
+        "w-god-of-war-baldur-death-e",
+        "gwo-family"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "フレイヤは、二人の女神を一人にまとめた姿",
+      "anchor": "freya"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典の[フレイヤ](/articles/freyja/)には、旅に出た夫オーズを思って黄金の涙を流す話があります。オーディンの妻でバルドルの母なのは、別の女神フリッグです。ゲームのフレイヤはフリッグの立場を受け継いでいます。二人を同じ起源とみる説もあり、まったく根拠のない合体ではありません。",
+      "claimIds": [
+        "w-gow-freya-myth",
+        "w-gow-freya-myth-frigg",
+        "w-gow-freya-work",
+        "w-gow-freya-cmp"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲーム全体と北欧神話の関係、続編で描かれるラグナロクについては、[ゴッド・オブ・ウォーと北欧神話の記事](/articles/god-of-war-norse-mythology/)と[ラグナロクとは](/articles/ragnarok/)をあわせてご覧ください。",
+      "claimIds": ["gwo-list"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "gwo-list",
+      "text": "登場人物と原典の対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-gow-kratos-work",
+      "text": "クレイトスはギリシャの神々への復讐を果たしたのち、北欧の地へ流れ着き、新たな家庭を築いた。妻フェイを亡くし、息子アトレウスと旅に出る。寡黙な戦士である。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。"
+    },
+    {
+      "id": "w-gow-kratos-myth",
+      "text": "オケアノスの娘ステュクスはパラスと交わり、ゼロス（競争心）、ニケ（勝利）、クラトス（力）、ビア（暴力）を産んだ。彼らはゼウスと離れた住まいをもたず、つねにゼウスのそばにいる。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』383–388行"
+    },
+    {
+      "id": "w-gow-atreus-work-loki",
+      "text": "旅の終わりに、母フェイが巨人であり、アトレウスが神と人間と巨人の血を引いていること、母が付けた名前が「ロキ」であることが明かされる。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。"
+    },
+    {
+      "id": "w-gow-atreus-myth",
+      "text": "ロキ（ロプト）は巨人ファールバウティの子で、母はラウフェイまたはナール。アース神族に数えられる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "w-gow-baldur-work",
+      "text": "バルドルはオーディンの息子で、母フレイヤの魔法によって傷つかない体を得たが、何も感じられなくなり、母を憎んでいる。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-gow-baldur-myth-oath",
+      "text": "フリッグは火や水、鉄、石、病、獣、毒などあらゆるものにバルドルを傷つけないと誓わせたが、若いヤドリギには誓わせていなかった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章"
+    },
+    {
+      "id": "w-gow-freya-work",
+      "text": "フレイヤは森の魔女としてクレイトス親子に協力するが、実はヴァン神族の女神でオーディンの追放された妻であり、バルドルの母であった。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。"
+    },
+    {
+      "id": "w-gow-freya-myth",
+      "text": "フレイヤはフリッグと並ぶ高貴な女神で、オーズという男の妻である。オーズが遠い旅に出たため、フレイヤは彼を思って泣き、その涙は赤い黄金である。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 35章"
+    },
+    {
+      "id": "w-gow-freya-myth-frigg",
+      "text": "オーディンの妻はフリッグで、バルドルはオーディンの二番目の息子。フリッグは火や水、鉄や石、獣や毒などにバルドルを傷つけないと誓わせた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 9章・22章・49章"
+    },
+    {
+      "id": "w-gow-mimir-work",
+      "text": "ミーミルはかつてオーディンの助言者で、自らを知の巨人と呼ぶ。オーディンを裏切った疑いで罰を受けていたが、クレイトスに自らの首を切り落とさせ、その首を森の魔女の力で蘇生させて旅に同行した。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。"
+    },
+    {
+      "id": "w-gow-mimir-myth-well",
+      "text": "霜の巨人の方へのびる世界樹の根の下にミーミルの泉があり、知恵と理解が蓄えられている。オーディンは泉の水を一口飲むために片目を担保とした。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 15章"
+    },
+    {
+      "id": "w-gow-mimir-myth-head",
+      "text": "ユグドラシルが揺れ、巨人が解き放たれるとき、オーディンはミームの首に耳を傾ける。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「巫女の予言」47節（ベロウズ訳の節番号。一般的な節番号では46節）"
+    },
+    {
+      "id": "w-gow-hel-work",
+      "text": "ヘルヘイムは凍てついた死者の国。本来ヴァルハラへ行くべき戦死者の魂までもがヘルヘイムへと行ってしまい、満員となったヘルヘイムは冥府として機能しなくなっている。クレイトスは病にかかったアトレウスを救うためにヘルヘイムに行く必要が生じた。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「ゴッド・オブ・ウォー (2018)」の記述で確認。"
+    },
+    {
+      "id": "w-gow-hel-myth",
+      "text": "オーディンはヘルをニヴルヘイムに投げ込んで、病や老いで死んだ者たちに住まいを割り当てる九つの世界の支配を任せた。戦いで倒れた者たちはエインヘリャルとしてヴァルハラでオーディンのもとに集う。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 20章・34章"
+    },
+    {
+      "id": "w-gow-baldur-myth-death",
+      "text": "ロキはヤドリギを取ってきて盲目のヘズに渡し、狙いを教えて投げさせた。ヤドリギはバルドルを貫き、バルドルは死んだ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章"
+    },
+    {
+      "id": "w-gow-baldur-work-mistletoe",
+      "text": "アトレウスの持つヤドリギの矢じりが触れたことで魔法が解け、バルドルは傷つくようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "gwo-mistletoe",
+      "text": "アトレウスのヤドリギの矢を神話のロキの役目と重ねる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-god-of-war-baldur-death-w",
+      "text": "フレイヤは息子の死の予言を避けるため不死の呪文をかけるが、バルドルは痛みも喜びも感じられなくなり、母を恨む。弱点はヤドリギだけだった。アトレウスのヤドリギの矢で呪文が破れ、母の首を絞めたバルドルをクレイトスが殺す。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018", "wikipedia-en-god-of-war-2018"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「God of War (2018 video game)」：Setting、Plot",
+      "note": "Wikipedia 英語版の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "w-god-of-war-baldur-death-f1",
+      "text": "フリッグは万物にバルドルを傷つけないと誓わせたが、ヤドリギは若すぎると見て誓わせなかった。それを知ったロキは盲目のヘズにヤドリギを渡して投げさせ、バルドルは倒れて死んだ。神々にとって最大の不幸だったという。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文のエッダ』「ギュルヴィのたぶらかし」49章"
+    },
+    {
+      "id": "w-god-of-war-baldur-death-e",
+      "text": "守ろうとする親の愛が子を苦しめるという、ゲーム全体の主題に合わせて作りかえたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "制作者がこの関係を明言した資料は確認していない。"
+    },
+    {
+      "id": "gwo-family",
+      "text": "二組の親子を向かい合わせるための変更という見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-gow-freya-cmp",
+      "text": "作品はフリッグとフレイヤの役割を一人にまとめている。オーズとオーディンの名の類似から両女神の同一起源を論じる説がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "同一起源説は研究者の一般的な議論として紹介するもので、本記事で登録した出典にもとづくものではない。"
+    }
+  ]
 }
