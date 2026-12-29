@@ -31,7 +31,8 @@
     "hades",
     "poseidon",
     "pandoras-box",
-    "greek-and-roman-mythology"
+    "greek-and-roman-mythology",
+    "prometheus"
   ],
   "body": [
     {
@@ -188,7 +189,7 @@
     },
     {
       "type": "paragraph",
-      "text": "それでも万能ではありません。同じ『イリアス』で、ゼウスは黄金の秤に両軍の運命を載せ、傾いたほうを見て戦いの行方を決めます。プロメテウスには火を盗まれ、その仕返しとして人間に贈ったのが、[パンドラの箱](/articles/pandoras-box/)で知られるパンドラでした。",
+      "text": "それでも万能ではありません。同じ『イリアス』で、ゼウスは黄金の秤に両軍の運命を載せ、傾いたほうを見て戦いの行方を決めます。[プロメテウス](/articles/prometheus/)には火を盗まれ、その仕返しとして人間に贈ったのが、[パンドラの箱](/articles/pandoras-box/)で知られるパンドラでした。",
       "claimIds": ["zeus-scales", "zeus-pandora"]
     },
     {

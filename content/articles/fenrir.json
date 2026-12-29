@@ -1,0 +1,390 @@
+{
+  "id": "fenrir",
+  "slug": "fenrir",
+  "title": "フェンリルとは？北欧神話の狼の能力と大きさ、鎖グレイプニル、オーディンとの戦いを原典で解説",
+  "shortTitle": "フェンリルとは？",
+  "eyecatchText": "フェンリル",
+  "description": "フェンリルは、ロキの子でオーディンを呑みこむ北欧神話の狼。兄弟のヨルムンガンドとヘル、神々を欺いた三つの足かせ、テュールの右手、大きさと強さ、ヴィーザルに倒される最期までを『エッダ』から解説します。",
+  "lead": "ゲームや漫画では氷を操る魔狼として、あるいは主人公の相棒として登場するフェンリル。原典の『エッダ』が語るのは、神々に育てられ、神々にだまされて縛られ、最後に主神を呑みこむ狼の物語です。",
+  "category": "monsters",
+  "tags": [
+    "フェンリル",
+    "北欧神話",
+    "ロキ",
+    "グレイプニル",
+    "ラグナロク",
+    "テュール"
+  ],
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["loki", "odin", "hel"],
+  "noSubject": true,
+  "mythologyIds": ["norse"],
+  "storyIds": ["ragnarok"],
+  "workIds": ["high-school-dxd", "record-of-ragnarok", "god-of-war-ragnarok"],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "snorri-edda",
+    "poetic-edda",
+    "work-high-school-dxd",
+    "wikipedia-ja-high-school-dxd"
+  ],
+  "relatedArticleIds": [
+    "ragnarok",
+    "loki",
+    "norse-gods",
+    "odin",
+    "norse-nine-worlds"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "フェンリルとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "フェンリルは、北欧神話に登場する巨大な狼です。父は[ロキ](/articles/loki/)、母は巨人の女アングルボザ。世界の終末[ラグナロク](/articles/ragnarok/)で、主神[オーディン](/articles/odin/)を呑みこみます。",
+      "claimIds": ["fen-birth", "fen-odin"]
+    },
+    {
+      "type": "table",
+      "caption": "フェンリルの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["ほかの呼び名", "フェンリス狼、フローズヴィトニル"],
+        ["親", "ロキとアングルボザ"],
+        ["兄弟", "ミズガルズの大蛇（ヨルムンガンド）、[ヘル](/figures/hel/)"],
+        ["縛った足かせ", "グレイプニル"],
+        ["倒した相手", "オーディン"],
+        ["倒された相手", "オーディンの息子ヴィーザル"]
+      ],
+      "claimIds": [
+        "fen-birth",
+        "fen-names",
+        "fen-gleipnir",
+        "fen-odin",
+        "fen-vidar"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "兄弟はヨルムンガンドとヘル",
+      "anchor": "siblings"
+    },
+    {
+      "type": "paragraph",
+      "text": "神々は、ロキの三人の子から大きな災いが来ると予言で知りました。オーディンは大蛇を海へ、ヘルをニヴルヘイムへ投げこみます。ところが狼だけは、神々のもとで育てられました。えさを与えに近づく勇気があったのは、テュール神ただ一人だったといいます。",
+      "claimIds": ["fen-birth", "fen-raised"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々をあざむいた三つの足かせ",
+      "anchor": "fetters"
+    },
+    {
+      "type": "paragraph",
+      "text": "狼は日ごとに大きくなり、どの予言も、神々を滅ぼすのはこの狼だと告げました。神々は力試しを装って足かせをはめようとします。",
+      "claimIds": ["fen-prophecy"]
+    },
+    {
+      "type": "table",
+      "caption": "フェンリルにはめられた足かせ",
+      "head": ["名前", "結果"],
+      "rows": [
+        ["レージング", "一度の抵抗で壊れた"],
+        ["ドローミ", "レージングの一倍半の強さ。これも砕け散った"],
+        [
+          "グレイプニル",
+          "絹のひものように細くなめらかだが、もがくほど強く締まり、切れなかった"
+        ]
+      ],
+      "claimIds": ["fen-first-two", "fen-gleipnir"]
+    },
+    {
+      "type": "paragraph",
+      "text": "グレイプニルは、小人たちが六つの材料から作りました。音のしない猫の足音や、女のひげなど、見つからないものが並びます。",
+      "claimIds": ["fen-six"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "猫の足音",
+        "女のひげ",
+        "岩の根",
+        "熊の腱",
+        "魚の息",
+        "鳥のつば"
+      ],
+      "claimIds": ["fen-six"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "テュールの右手",
+      "anchor": "tyr"
+    },
+    {
+      "type": "paragraph",
+      "text": "細すぎるひもを怪しんだ狼は、だます気がない証しとして、誰かの手を自分の口に入れるよう求めました。神々は顔を見合わせ、差し出したのはテュールだけです。ひもは切れず、神々はみな笑いました。右手を失ったテュールを除いて。",
+      "claimIds": ["fen-tyr"]
+    },
+    {
+      "type": "paragraph",
+      "text": "縛られた狼は岩につながれ、口に剣を立てられました。上あごと下あごのつかえになった剣のために口は閉じず、流れ出るよだれはヴァーンという川になったといいます。",
+      "claimIds": ["fen-gag"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "なぜ殺さなかったのか",
+      "text": "『散文エッダ』によれば、神々は自分たちの聖域を狼の血で汚したくなかったためです。滅びの予言を知りながら、縛るだけにとどめたことになります。",
+      "claimIds": ["fen-whynot"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "フェンリルの能力・大きさ・強さ",
+      "anchor": "ability"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典のフェンリルに、氷や魔法の力は見当たりません。『散文エッダ』が語る恐ろしさは、体の大きさと力です。",
+      "claimIds": ["fen-noice"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**大きさ**：口を開けると下あごは大地に、上あごは天に届く。場所があればもっと開くという",
+        "**目と鼻**：炎が燃え出る",
+        "**力**：神々が作った二つの強い足かせを、自力で壊した",
+        "**言葉**：神々と話し、駆け引きをする"
+      ],
+      "claimIds": ["fen-size", "fen-first-two", "fen-tyr"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ラグナロクでの戦いと最期",
+      "anchor": "ragnarok"
+    },
+    {
+      "type": "paragraph",
+      "text": "終末のとき、あらゆる縛めが切れてフェンリルは解き放たれます。オーディンは金の兜をかぶり、槍グングニルを手に立ち向かいますが、狼に呑まれて命を落としました。",
+      "claimIds": ["fen-odin"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その仇を討つのが、「沈黙の神」ヴィーザルです。片足で狼の下あごを踏み、上あごをつかんで口を引き裂きました。その靴は、人間が靴を作るときに切り落とした革の端を、長い年月をかけて集めたものとされます。",
+      "claimIds": ["fen-vidar"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、『散文エッダ』が引く詩では、ヴィーザルは剣で狼の心臓を突きます。最期の場面にも二つの伝えがあるのです。",
+      "claimIds": ["fen-vidar-sword"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "太陽を呑むのはフェンリル？スコル？",
+      "anchor": "sun"
+    },
+    {
+      "type": "paragraph",
+      "text": "太陽を追う狼は、『散文エッダ』ではスコルと呼ばれます。ただし『古エッダ』の「ヴァフスルーズニルの歌」では、太陽を捕らえるのはフェンリルです。「巫女の予言」には、東の鉄の森で老女がフェンリルの一族を生み、その一匹が太陽を奪うとあります。",
+      "claimIds": ["fen-skoll", "fen-sun"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "フェンリルと作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "父ロキやオーディンが登場する作品では、フェンリルとの関係も見どころになります。",
+      "claimIds": ["fen-dxd"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『ハイスクールD×D』ロキ](/characters/high-school-dxd-loki/)：フェンリルの産みの親という関係は、原典を受け継ぐ",
+        "[『終末のワルキューレ』オーディン](/characters/record-of-ragnarok-odin/)：原典では、ラグナロクでフェンリルに呑まれる主神",
+        "[『ゴッド・オブ・ウォー ラグナロク』オーディン](/characters/god-of-war-ragnarok-odin/)：その予言とどう向き合うかが、原典との違いになる"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "フェンリルはロキの子で、ヨルムンガンドとヘルの兄弟",
+        "グレイプニルで縛られるとき、テュールの右手を噛み切った",
+        "ラグナロクでオーディンを呑み、ヴィーザルに倒される",
+        "氷の力は原典に見当たらず、恐ろしさは大きさと力にある"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "fen-birth",
+      "text": "ロキは巨人の女アングルボザとのあいだにフェンリス狼、ヨルムンガンド（ミズガルズの大蛇）、ヘルをもうけた。神々は予言で災いを知り、大蛇は海へ、ヘルはニヴルヘイムへ投げこまれた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-names",
+      "text": "ロキとの口論で、テュールは自分の手を奪った狼をフローズヴィトニルと呼ぶ。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ロキの口論」38–39節"
+    },
+    {
+      "id": "fen-raised",
+      "text": "狼は神々のもとで育てられ、えさを与えに近づく勇気があったのはテュールだけだった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-prophecy",
+      "text": "狼は日ごとに大きくなり、すべての予言が、狼は神々を滅ぼす定めだと告げた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-first-two",
+      "text": "狼は足かせレージングを壊し、一倍半強いドローミも砕いた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-gleipnir",
+      "text": "グレイプニルは絹のひものようになめらかで柔らかく、狼がもがくほど固く締まった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-six",
+      "text": "グレイプニルは猫の足音、女のひげ、岩の根、熊の腱、魚の息、鳥のつばの六つから、小人たちが作った。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-tyr",
+      "text": "狼は保証として誰かの手を口に入れるよう求め、テュールだけが右手を差し出した。ひもが切れないと、テュールを除く神々は笑い、テュールは手を失った。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-gag",
+      "text": "神々は狼を岩につなぎ、つばが下あごに、切っ先が上あごにあたるよう剣を口に立てた。流れるよだれはヴァーンという川になった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-whynot",
+      "text": "神々は、聖域を狼の血で汚したくなかったため狼を殺さなかった。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章"
+    },
+    {
+      "id": "fen-noice",
+      "text": "確認した『散文エッダ』34章・51章に、フェンリルが氷や魔法を使う記述はない。",
+      "classification": "editorial",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 34章・51章"
+    },
+    {
+      "id": "fen-size",
+      "text": "フェンリス狼は下あごを大地に、上あごを天につけて進み、場所があればさらに口を開く。目と鼻からは炎が燃え出る。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 51章"
+    },
+    {
+      "id": "fen-odin",
+      "text": "ラグナロクで縛めが切れて狼は解き放たれ、金の兜をかぶりグングニルを持つオーディンと戦い、これを呑みこむ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 51章"
+    },
+    {
+      "id": "fen-vidar",
+      "text": "ヴィーザルは、革の切れ端を集めた靴の足で狼の下あごを踏み、上あごをつかんで口を引き裂いた。ヴィーザルは沈黙の神と呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 29章・51章"
+    },
+    {
+      "id": "fen-vidar-sword",
+      "text": "詩の引用では、ヴィーザルは剣を狼の心臓に突き刺して父の仇を討つ。",
+      "classification": "variant",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 51章（「巫女の予言」の引用）"
+    },
+    {
+      "id": "fen-skoll",
+      "text": "太陽を追う狼はスコルという名である。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴァギニング 12章"
+    },
+    {
+      "id": "fen-sun",
+      "text": "「ヴァフスルーズニルの歌」ではフェンリルが太陽を捕らえる。「巫女の予言」では、鉄の森の老女がフェンリルの一族を生み、その一匹が太陽を奪う。",
+      "classification": "variant",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ヴァフスルーズニルの歌」46–47節、「巫女の予言」40節"
+    },
+    {
+      "id": "fen-dxd",
+      "text": "『ハイスクールD×D』のロキは、フェンリル、ミドガルズオルム、ヘルの産みの親である。",
+      "classification": "creative",
+      "sourceIds": ["work-high-school-dxd", "wikipedia-ja-high-school-dxd"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
+}

@@ -37,7 +37,8 @@
     "japanese-mythology-overview",
     "serpent-slayers",
     "three-sacred-treasures",
-    "japanese-gods"
+    "japanese-gods",
+    "yamato-takeru"
   ],
   "body": [
     {
@@ -111,7 +112,7 @@
     },
     {
       "type": "paragraph",
-      "text": "草薙剣はのちに、伊勢でヤマトヒメから甥のヤマトタケルに授けられます。相武国で野に火を放たれたヤマトタケルは、この剣で草を刈り払い、袋の火打石で向かい火をつけて難を逃れました。",
+      "text": "草薙剣はのちに、伊勢でヤマトヒメから甥の[ヤマトタケル](/articles/yamato-takeru/)に授けられます。相武国で野に火を放たれたヤマトタケルは、この剣で草を刈り払い、袋の火打石で向かい火をつけて難を逃れました。",
       "claimIds": ["or-yamatotakeru"]
     },
     {

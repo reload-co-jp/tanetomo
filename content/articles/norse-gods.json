@@ -42,7 +42,14 @@
   "characterIds": [],
   "topicIds": [],
   "sourceIds": ["snorri-edda"],
-  "relatedArticleIds": ["odin", "thor", "loki", "freyja", "japanese-gods"],
+  "relatedArticleIds": [
+    "odin",
+    "thor",
+    "loki",
+    "freyja",
+    "japanese-gods",
+    "fenrir"
+  ],
   "body": [
     {
       "type": "heading",
@@ -239,7 +246,7 @@
       "caption": "ラグナロクでの神々の対戦と結末",
       "head": ["神", "相手", "結末"],
       "rows": [
-        ["オーディン", "フェンリル狼", "狼に呑まれる"],
+        ["オーディン", "[フェンリル狼](/articles/fenrir/)", "狼に呑まれる"],
         ["トール", "ミズガルズの大蛇", "大蛇を倒すが、毒を浴びて九歩で倒れる"],
         ["フレイ", "炎の巨人スルト", "剣がないために倒れる"],
         ["テュール", "番犬ガルム", "相討ち"],

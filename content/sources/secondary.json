@@ -2284,5 +2284,49 @@
     "url": "https://ja.wikipedia.org/wiki/%E6%96%8E%E8%97%A4%E4%B8%80",
     "urlLabel": "Wikipedia",
     "notes": "生涯と改名の確認に使用。"
+  },
+  {
+    "id": "budge-legends-of-the-gods",
+    "title": "神々の伝説",
+    "originalTitle": "Legends of the Gods: The Egyptian Texts",
+    "author": "E. A. ウォーリス・バッジ",
+    "type": "secondary",
+    "publishedPeriod": "1912年",
+    "url": "https://www.gutenberg.org/ebooks/9411",
+    "urlLabel": "Project Gutenberg（英語）",
+    "notes": "創造、人類の滅亡、ラーとイシス、七年の飢饉などのエジプト語テキストの英訳と解説。訳と解釈は20世紀初頭のもの。"
+  },
+  {
+    "id": "wikipedia-en-khnum",
+    "title": "Khnum（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Khnum",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "クヌムの役割と姿の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-sekhmet",
+    "title": "Sekhmet（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Sekhmet",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "セクメトの役割と姿の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-apophis",
+    "title": "Apophis（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Apophis",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "アペプ（アポピス）の役割と姿の確認に使用。"
   }
 ]

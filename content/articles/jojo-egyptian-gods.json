@@ -43,7 +43,12 @@
     "book-of-the-dead",
     "contendings-horus-seth"
   ],
-  "relatedArticleIds": ["osiris", "anubis", "egyptian-mythology-overview"],
+  "relatedArticleIds": [
+    "osiris",
+    "anubis",
+    "egyptian-mythology-overview",
+    "egyptian-gods"
+  ],
   "body": [
     {
       "type": "heading",
