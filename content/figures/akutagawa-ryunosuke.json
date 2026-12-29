@@ -1,0 +1,45 @@
+{
+  "id": "akutagawa-ryunosuke",
+  "slug": "akutagawa-ryunosuke",
+  "name": "芥川龍之介",
+  "reading": "あくたがわりゅうのすけ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1892〜1927年。「羅生門」「鼻」「地獄変」などの短編で知られる小説家。「羅生門」は1915年に発表された初期の代表作。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "生きるための引剥"
+    },
+    {
+      "type": "paragraph",
+      "text": "「羅生門」の下人は、荒れ果てた門の上で死人の髪を抜く老婆に出会います。生きるためには仕方がないという老婆の言葉を聞くと、同じ理屈で老婆の着物を剥ぎ取り、夜の闇に消えました。",
+      "claimIds": ["fg-akutagawa-ryunosuke-1", "fg-akutagawa-ryunosuke-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-akutagawa-ryunosuke-1",
+      "text": "「羅生門」の下人は、生きるために死人の髪を抜くという老婆の言葉を聞き、「己もそうしなければ、饑死をする体なのだ」と言って着物を剥ぎ取る。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-rashomon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末の場面"
+    },
+    {
+      "id": "fg-akutagawa-ryunosuke-2",
+      "text": "下人が去ったあとの門の外には「黒洞々たる夜」が広がり、下人の行方は誰も知らない。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-rashomon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["akutagawa-rashomon"]
+}

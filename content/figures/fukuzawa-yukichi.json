@@ -1,0 +1,45 @@
+{
+  "id": "fukuzawa-yukichi",
+  "slug": "fukuzawa-yukichi",
+  "name": "福沢諭吉",
+  "reading": "ふくざわゆきち",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["思想家・教育者"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1835〜1901年。慶應義塾を開いた思想家・教育者。1872年から刊行した『学問のすすめ』で、人の生まれながらの平等と学問の大切さを説いた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "人の上に人を造らず"
+    },
+    {
+      "type": "paragraph",
+      "text": "『学問のすすめ』は「天は人の上に人を造らず人の下に人を造らずと言えり」と始まります。続けて、賢い人と愚かな人の違いは、学ぶか学ばないかによって生まれると説きます。",
+      "claimIds": ["fg-fukuzawa-yukichi-1", "fg-fukuzawa-yukichi-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-fukuzawa-yukichi-1",
+      "text": "『学問のすすめ』は「天は人の上に人を造らず人の下に人を造らず」という言葉で始まり、人は生まれながらに同じ位であるとする。",
+      "classification": "fact",
+      "sourceIds": ["fukuzawa-gakumon-no-susume"],
+      "verificationStatus": "verified",
+      "sourceLocation": "初編 冒頭"
+    },
+    {
+      "id": "fg-fukuzawa-yukichi-2",
+      "text": "同書は、賢人と愚人の別は、学ぶか学ばないかによってできるものだと説く。",
+      "classification": "fact",
+      "sourceIds": ["fukuzawa-gakumon-no-susume"],
+      "verificationStatus": "verified",
+      "sourceLocation": "初編"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["fukuzawa-gakumon-no-susume"]
+}

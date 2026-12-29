@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-kenji",
+  "slug": "bungo-stray-dogs-kenji",
+  "name": "宮沢賢治",
+  "reading": "みやざわけんじ",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "麦わら帽子の少年が、自動車を片手で放り投げる。異能の名は「雨ニモマケズ」。詩が願った「丈夫ナカラダ」を、文字どおりの怪力にした力である。",
+    "claimIds": [
+      "bungo-stray-dogs-kenji-w1",
+      "bungo-stray-dogs-kenji-w2",
+      "bungo-stray-dogs-kenji-w3",
+      "bungo-stray-dogs-kenji-o1",
+      "bungo-stray-dogs-kenji-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社の14歳の社員。電気も電話もないイーハトーヴォ村で牛を飼っていた、明るく素直な少年。",
+    "claimIds": ["bungo-stray-dogs-kenji-w1"]
+  },
+  "nameOrigin": {
+    "text": "名前は詩人・宮沢賢治と同じ。異能の名も詩「雨ニモマケズ」に由来する。",
+    "claimIds": ["bungo-stray-dogs-kenji-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "詩に描かれた丈夫な体と、欲のない素朴な人柄を、怪力の少年として形にしている。原典の体は人を助けて歩くためのもので、作品ではそれが戦う力にもなる。",
+    "claimIds": [
+      "bungo-stray-dogs-kenji-w1",
+      "bungo-stray-dogs-kenji-w2",
+      "bungo-stray-dogs-kenji-w3",
+      "bungo-stray-dogs-kenji-o1",
+      "bungo-stray-dogs-kenji-o2",
+      "bungo-stray-dogs-kenji-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "miyazawa-kenji",
+      "label": "丈夫ナカラダ",
+      "inWork": {
+        "text": "怪力と頑丈さを得て、銃弾にも耐える。",
+        "claimIds": ["bungo-stray-dogs-kenji-w2"]
+      },
+      "inMyth": {
+        "text": "雨にも風にも負けない丈夫な体をもつ。",
+        "claimIds": ["bungo-stray-dogs-kenji-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "miyazawa-kenji",
+      "label": "素朴な暮らしと笑顔",
+      "inWork": {
+        "text": "物々交換の村で育ち、裏表なく明るい。",
+        "claimIds": ["bungo-stray-dogs-kenji-w1"]
+      },
+      "inMyth": {
+        "text": "欲がなく、いつも静かに笑っている。",
+        "claimIds": ["bungo-stray-dogs-kenji-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "詩の人物がもつ「丈夫さ」と「優しさ」の両方が、少年の人物像に引き継がれている。戦いの場で車を投げるような力は、作品による大きな誇張である。",
+      "claimIds": [
+        "bungo-stray-dogs-kenji-w1",
+        "bungo-stray-dogs-kenji-w2",
+        "bungo-stray-dogs-kenji-w3",
+        "bungo-stray-dogs-kenji-o1",
+        "bungo-stray-dogs-kenji-o2",
+        "bungo-stray-dogs-kenji-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "体",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "銃弾に耐える頑丈さ",
+        "claimIds": ["bungo-stray-dogs-kenji-w2"]
+      },
+      "inMyth": {
+        "text": "雨にも暑さにも負けない",
+        "claimIds": ["bungo-stray-dogs-kenji-o1"]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "common",
+      "inWork": {
+        "text": "裏表がなく明るい",
+        "claimIds": ["bungo-stray-dogs-kenji-w1"]
+      },
+      "inMyth": {
+        "text": "欲がなく静かに笑う",
+        "claimIds": ["bungo-stray-dogs-kenji-o1"]
+      }
+    },
+    {
+      "label": "暮らし",
+      "verdict": "common",
+      "inWork": {
+        "text": "電気のない村で牛を飼う",
+        "claimIds": ["bungo-stray-dogs-kenji-w1"]
+      },
+      "inMyth": {
+        "text": "野原の小さな小屋に住む",
+        "claimIds": ["bungo-stray-dogs-kenji-o2"]
+      }
+    },
+    {
+      "label": "怪力",
+      "verdict": "original",
+      "inWork": {
+        "text": "自動車を片手で投げる",
+        "claimIds": ["bungo-stray-dogs-kenji-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-kenji-w1",
+      "text": "宮沢賢治は麦わら帽子の14歳の少年。電気も電話もないイーハトーヴォ村で牛を飼って暮らしていた。村は物々交換で成り立ち、本人は裏表のない明るい性格である。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kenji-w2",
+      "text": "異能「雨ニモマケズ」は怪力と頑丈さを得る能力。自動車を片手で投げ、無数の銃弾を受けても平然としている。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kenji-w3",
+      "text": "名前は宮沢賢治と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kenji-o1",
+      "text": "〔雨ニモマケズ〕は、雨や風、雪や夏の暑さにも負けない「丈夫ナカラダ」をもち、欲がなく、いつも静かに笑っている人を描く。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-ame-nimo-makezu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "bungo-stray-dogs-kenji-o2",
+      "text": "その人は一日に玄米四合と味噌と少しの野菜を食べ、野原の小さな小屋に住み、病気の子どもの看病や疲れた母の手助けに行く。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-ame-nimo-makezu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "中盤"
+    },
+    {
+      "id": "bungo-stray-dogs-kenji-cmp",
+      "text": "誰かを助けるための丈夫な体という詩の願いが、仲間を守る怪力の少年に姿を変えたと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "miyazawa-ame-nimo-makezu"
+  ],
+  "articleIds": []
+}

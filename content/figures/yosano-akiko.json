@@ -1,0 +1,45 @@
+{
+  "id": "yosano-akiko",
+  "slug": "yosano-akiko",
+  "name": "与謝野晶子",
+  "reading": "よさのあきこ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["歌人・詩人"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1878〜1942年。歌集『みだれ髪』で知られる歌人。日露戦争のさなか、旅順の戦場にいる弟を案じて「君死にたまふことなかれ」を発表した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "戦場の弟へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「君死にたまふことなかれ」には、旅順口包囲軍の中にいる弟を嘆いて、という詞書が添えられています。親は人を殺して死ねと育てたのか、と問い、死なないでほしいと呼びかける詩です。",
+      "claimIds": ["fg-yosano-akiko-1", "fg-yosano-akiko-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-yosano-akiko-1",
+      "text": "「君死にたまふことなかれ」は、旅順口包囲軍の中にいる弟を嘆いて書かれ、「君死にたまふことなかれ」とくり返し呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」詞書と第一連・第二連"
+    },
+    {
+      "id": "fg-yosano-akiko-2",
+      "text": "詩は、親が刃を握らせて人を殺せと教えたか、人を殺して死ねと二十四歳まで育てたか、と問いかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」第一連"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["yosano-koigoromo"]
+}

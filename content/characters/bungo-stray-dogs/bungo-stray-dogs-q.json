@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-q",
+  "slug": "bungo-stray-dogs-q",
+  "name": "夢野久作（Q）",
+  "reading": "ゆめのきゅうさく",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "人形が壊れたとき、呪われた者は幻に襲われ、周りの人を襲い始める。もっとも忌み嫌われる異能の名は、幻魔術を意味するという「ドグラ・マグラ」。",
+    "claimIds": [
+      "bungo-stray-dogs-q-w1",
+      "bungo-stray-dogs-q-w2",
+      "bungo-stray-dogs-q-w3",
+      "bungo-stray-dogs-q-o1",
+      "bungo-stray-dogs-q-o2"
+    ]
+  },
+  "description": {
+    "text": "「Q」と呼ばれる13歳。人の精神を狂わせる異能のために座敷牢へ封じられていた、ポートマフィアの一員。",
+    "claimIds": ["bungo-stray-dogs-q-w1", "bungo-stray-dogs-q-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・夢野久作と同じ。異能の名も小説『ドグラ・マグラ』に由来する。",
+    "claimIds": ["bungo-stray-dogs-q-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "読む者を惑わせる小説の題名を、人の精神を惑わせる異能に与えている。閉じ込められているという境遇も、病院の部屋で目覚める「私」と重なる。",
+    "claimIds": [
+      "bungo-stray-dogs-q-w1",
+      "bungo-stray-dogs-q-w2",
+      "bungo-stray-dogs-q-w3",
+      "bungo-stray-dogs-q-o1",
+      "bungo-stray-dogs-q-o2",
+      "bungo-stray-dogs-q-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "yumeno-kyusaku",
+      "label": "幻と狂乱",
+      "inWork": {
+        "text": "呪った相手に幻覚を見せ、狂乱させる。",
+        "claimIds": ["bungo-stray-dogs-q-w2"]
+      },
+      "inMyth": {
+        "text": "題名は幻魔術を指す言葉だと説明される。",
+        "claimIds": ["bungo-stray-dogs-q-o2"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "yumeno-kyusaku",
+      "label": "閉ざされた部屋",
+      "inWork": {
+        "text": "座敷牢に封じられていた。",
+        "claimIds": ["bungo-stray-dogs-q-w1"]
+      },
+      "inMyth": {
+        "text": "監獄か精神病院かと疑う部屋で目覚める。",
+        "claimIds": ["bungo-stray-dogs-q-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典では「私」自身が何が現実かわからなくなる。作品では、その混乱を他人に与える側に「夢野久作」がいる。",
+      "claimIds": [
+        "bungo-stray-dogs-q-w1",
+        "bungo-stray-dogs-q-w2",
+        "bungo-stray-dogs-q-w3",
+        "bungo-stray-dogs-q-o1",
+        "bungo-stray-dogs-q-o2",
+        "bungo-stray-dogs-q-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "惑わし",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "相手に幻覚を見せる呪い",
+        "claimIds": ["bungo-stray-dogs-q-w2"]
+      },
+      "inMyth": {
+        "text": "幻魔術を意味する題名",
+        "claimIds": ["bungo-stray-dogs-q-o2"]
+      }
+    },
+    {
+      "label": "閉じ込め",
+      "verdict": "common",
+      "inWork": {
+        "text": "座敷牢に封じられる",
+        "claimIds": ["bungo-stray-dogs-q-w1"]
+      },
+      "inMyth": {
+        "text": "病院の一室で目覚める",
+        "claimIds": ["bungo-stray-dogs-q-o1"]
+      }
+    },
+    {
+      "label": "惑う人",
+      "verdict": "different",
+      "inWork": {
+        "text": "呪われた相手",
+        "claimIds": ["bungo-stray-dogs-q-w2"]
+      },
+      "inMyth": {
+        "text": "語り手の「私」",
+        "claimIds": ["bungo-stray-dogs-q-o1"]
+      }
+    },
+    {
+      "label": "発動",
+      "verdict": "original",
+      "inWork": {
+        "text": "人形を壊すと呪いが始まる",
+        "claimIds": ["bungo-stray-dogs-q-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-q-w1",
+      "text": "夢野久作は「Q」と呼ばれる13歳の人物。敵味方の区別なく精神を操って相手を壊すため、太宰によって封印され、座敷牢に閉じ込められていた。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-q-w2",
+      "text": "異能「ドグラ・マグラ」は、自分を傷つけた相手を呪う能力。Qの持つ人形が壊されると呪いが発動し、相手は幻覚に冒されて周囲の人を襲う。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-q-w3",
+      "text": "名前は夢野久作と同じで、異能の名はその小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-q-o1",
+      "text": "『ドグラ・マグラ』の「私」は時計の音で目覚めるが、過去の記憶を失っており、自分のいる場所が監獄か精神病院かと疑う。",
+      "classification": "fact",
+      "sourceIds": ["yumeno-dogra-magra"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "bungo-stray-dogs-q-o2",
+      "text": "作中では「ドグラ・マグラ」という言葉が、切支丹伴天連の使う幻魔術を指した長崎地方の方言で、「堂廻目眩」「戸惑面喰」の字を当ててもよいと説明される。",
+      "classification": "fact",
+      "sourceIds": ["yumeno-dogra-magra"],
+      "verificationStatus": "verified",
+      "sourceLocation": "若林博士が「ドグラ・マグラ」の書き物を説明する場面"
+    },
+    {
+      "id": "bungo-stray-dogs-q-cmp",
+      "text": "「堂廻目眩」という当て字のとおり、目の前の現実が崩れていく感覚を、呪いとして形にしたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "yumeno-dogra-magra"
+  ],
+  "articleIds": []
+}

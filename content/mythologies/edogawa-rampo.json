@@ -16,7 +16,7 @@
       "text": "1936年からは雑誌『少年倶楽部』に『怪人二十面相』を連載し、明智と少年助手の小林芳雄、少年探偵団が怪人二十面相と対決する「少年探偵団」シリーズは、子どもたちの間で大人気となりました。明智小五郎と二十面相は、今も多くの作品で描かれています。"
     }
   ],
-  "figureIds": ["akechi-kogoro", "kaijin-nijumenso"],
+  "figureIds": ["akechi-kogoro", "kaijin-nijumenso", "edogawa-rampo"],
   "storyIds": ["twenty-faces-notice"],
   "sourceIds": ["rampo-d-zaka", "rampo-kaijin-nijumenso"],
   "kind": "literature",

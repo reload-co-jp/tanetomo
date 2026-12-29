@@ -1,0 +1,45 @@
+{
+  "id": "mori-ogai",
+  "slug": "mori-ogai",
+  "name": "森鷗外",
+  "reading": "もりおうがい",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家・軍医"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1862〜1922年。『舞姫』『高瀬舟』などで知られる小説家で、陸軍軍医でもあった。『ヰタ・セクスアリス』は、哲学者が自分の性の歴史を書きとめるという形の小説。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "哲学者の記録"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ヰタ・セクスアリス』の主人公・金井湛は哲学を職業とする人物です。金井は自分の性欲の歴史を書いてみようと思い立ち、書いてみれば自分というものがわかるだろうと考えます。",
+      "claimIds": ["fg-mori-ogai-1", "fg-mori-ogai-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-mori-ogai-1",
+      "text": "『ヰタ・セクスアリス』の金井湛は哲学を職業とし、大学で近世哲学史の講義をしている。",
+      "classification": "fact",
+      "sourceIds": ["ogai-vita-sexualis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "fg-mori-ogai-2",
+      "text": "金井は、自分の性欲がどう芽生えてどう発展したかを考えたことがないとして、その歴史を書いてみようと思い立つ。",
+      "classification": "fact",
+      "sourceIds": ["ogai-vita-sexualis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "執筆を思い立つ場面"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["ogai-vita-sexualis"]
+}

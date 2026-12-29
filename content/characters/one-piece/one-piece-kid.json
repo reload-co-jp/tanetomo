@@ -1,0 +1,182 @@
+{
+  "id": "one-piece-kid",
+  "slug": "one-piece-kid",
+  "name": "ユースタス・キッド",
+  "reading": "ゆーすたすきっど",
+  "workId": "one-piece",
+  "hook": {
+    "text": "「キャプテン・キッド」といえば、財宝伝説で名高い実在の海賊。『ONE PIECE』の赤い髪の船長は、その名をそのまま異名にしている。",
+    "claimIds": [
+      "one-piece-kid-w1",
+      "one-piece-kid-w2",
+      "one-piece-kid-w3",
+      "one-piece-kid-o1",
+      "one-piece-kid-o2"
+    ]
+  },
+  "description": {
+    "text": "キッド海賊団の船長で「最悪の世代」の一人。磁力を操り、海賊王を目指す凶暴な男。",
+    "claimIds": ["one-piece-kid-w1", "one-piece-kid-w2"]
+  },
+  "nameOrigin": {
+    "text": "海賊ウィリアム・キッドと、海賊になった修道士ユースタスに由来する。",
+    "claimIds": ["one-piece-kid-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "「キャプテン・キッド」の呼び名を受け継ぐ。私掠船長だった実在のキッドと違い、作品のキッドははじめから海賊王を狙う海賊である。",
+    "claimIds": [
+      "one-piece-kid-w1",
+      "one-piece-kid-w2",
+      "one-piece-kid-w3",
+      "one-piece-kid-o1",
+      "one-piece-kid-o2",
+      "one-piece-kid-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "william-kidd",
+      "label": "キャプテン・キッド",
+      "inWork": {
+        "text": "異名は「キャプテン・キッド」。",
+        "claimIds": ["one-piece-kid-w1", "one-piece-kid-w3"]
+      },
+      "inMyth": {
+        "text": "「キャプテン・キッド」の名で知られる私掠船長。",
+        "claimIds": ["one-piece-kid-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "william-kidd",
+      "label": "宝と海賊",
+      "inWork": {
+        "text": "海賊王になる野望を掲げる。",
+        "claimIds": ["one-piece-kid-w1"]
+      },
+      "inMyth": {
+        "text": "財宝を埋めたという伝説が残る。",
+        "claimIds": ["one-piece-kid-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "実在のキッドは海賊を討つ側から海賊とされた人物で、本人が望んだ悪名ではなかった。作品のキッドは自分の野望を笑う者を許さず、恐れられることを選んでいる。",
+      "claimIds": [
+        "one-piece-kid-w1",
+        "one-piece-kid-w2",
+        "one-piece-kid-w3",
+        "one-piece-kid-o1",
+        "one-piece-kid-o2",
+        "one-piece-kid-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "呼び名",
+      "verdict": "common",
+      "inWork": {
+        "text": "キャプテン・キッド",
+        "claimIds": ["one-piece-kid-w1"]
+      },
+      "inMyth": {
+        "text": "キャプテン・キッド",
+        "claimIds": ["one-piece-kid-o1"]
+      }
+    },
+    {
+      "label": "海賊になる経緯",
+      "verdict": "different",
+      "inWork": {
+        "text": "海賊王を目指す",
+        "claimIds": ["one-piece-kid-w1"]
+      },
+      "inMyth": {
+        "text": "海賊討伐の任務中に海賊とされた",
+        "claimIds": ["one-piece-kid-o1"]
+      }
+    },
+    {
+      "label": "宝",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "海賊王の座を狙う",
+        "claimIds": ["one-piece-kid-w1"]
+      },
+      "inMyth": {
+        "text": "埋めた財宝の伝説",
+        "claimIds": ["one-piece-kid-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "磁力で金属を操る",
+        "claimIds": ["one-piece-kid-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-kid-w1",
+      "text": "ユースタス・キッドはキッド海賊団の船長で、「最悪の世代」の一人。異名は「キャプテン・キッド」。血の気が多く、海賊王になる野望を笑う者を許さない。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-kid-w2",
+      "text": "「ジキジキの実」の能力者で、磁力を操り、金属を集めて巨大な腕や鎧を作る。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-kid-w3",
+      "text": "名前の由来は海賊ウィリアム・キッドと、海賊になった修道士ユースタスである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-kid-o1",
+      "text": "キッドは1695年に海賊と敵国フランスの船を討つ任務を受け、翌年アドベンチャー・ギャレー号で出航した。1698年に大型船クェダ・マーチャント号を捕らえたが、海賊と非難され、逮捕された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-kid-o2",
+      "text": "キッドはロンドンで裁かれて1701年に絞首刑となった。死後、埋めた財宝を残したという話が広まり、多くの宝探しを生んだ。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-kid-cmp",
+      "text": "実在のキッドの名は「海賊といえばこの人」という知名度をもち、ルフィの好敵手の名にふさわしい重みを与えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "wikipedia-en-william-kidd"
+  ],
+  "articleIds": []
+}

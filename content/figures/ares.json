@@ -1,0 +1,46 @@
+{
+  "id": "ares",
+  "slug": "ares",
+  "name": "アレス",
+  "reading": "あれす",
+  "originalName": "Ἄρης",
+  "alternativeNames": ["マルス"],
+  "type": "god",
+  "roles": ["戦いの神"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話の戦いの神で、オリュンポス十二神の一柱。ゼウスとヘラの子。『イリアス』ではトロイア側に立って戦うが、人間のディオメデスに傷つけられ、父ゼウスからも憎まれる神として描かれる。ローマ神話のマルスにあたる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "父に憎まれた軍神"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』のアレスは、アテナの助けを受けたディオメデスの槍に腹を刺され、一万の兵のような叫び声をあげます。オリュンポスへ戻って嘆くと、ゼウスは、神々のなかでお前が最も憎いと言い放ちました。",
+      "claimIds": ["fg-ares-1", "fg-ares-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-ares-1",
+      "text": "アテナに助けられたディオメデスは、槍でアレスの腹を傷つけた。アレスは九千、一万の兵が叫ぶような声をあげた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.855–863"
+    },
+    {
+      "id": "fg-ares-2",
+      "text": "オリュンポスで嘆くアレスに、ゼウスは、争いと戦いばかりを好むお前が神々のなかで最も憎いと言う。それでも、わが子であるため苦しみ続けさせはしなかった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889–898"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["homer-iliad"]
+}

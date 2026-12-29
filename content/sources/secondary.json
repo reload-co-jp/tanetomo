@@ -1701,5 +1701,170 @@
     "url": "https://www.theoi.com/",
     "urlLabel": "Theoi Project",
     "notes": "クロノス、ハデス、ペルセポネ、エロス、ニケ、テュケ、ヘリオス、セレネ、エオス、ガイア、パン、アスクレピオスのローマ名の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-bungo-stray-dogs",
+    "title": "文豪ストレイドッグス（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E8%B1%AA%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9",
+    "urlLabel": "Wikipedia",
+    "notes": "作品の概要と登場人物の設定の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-one-piece-pirates",
+    "title": "海賊 (ONE PIECE)（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%B3%8A_(ONE_PIECE)",
+    "urlLabel": "Wikipedia",
+    "notes": "海賊たちの設定、能力、名前の由来の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-record-of-ragnarok",
+    "title": "終末のワルキューレ（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E3%81%AE%E3%83%AF%E3%83%AB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%AC",
+    "urlLabel": "Wikipedia",
+    "notes": "闘士と神々の設定の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-okita-soji",
+    "title": "沖田総司（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B2%96%E7%94%B0%E7%B7%8F%E5%8F%B8",
+    "urlLabel": "Wikipedia",
+    "notes": "生涯と逸話の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-raiden-tameemon",
+    "title": "雷電爲右エ門（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9B%B7%E9%9B%BB%E7%88%B2%E5%8F%B3%E3%82%A8%E9%96%80",
+    "urlLabel": "Wikipedia",
+    "notes": "出身、成績、禁じ手の逸話の確認に使用。"
+  },
+  {
+    "id": "wikipedia-ja-shaka",
+    "title": "釈迦（Wikipedia 日本語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%88%E8%BF%A6",
+    "urlLabel": "Wikipedia",
+    "notes": "生涯についての伝承の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-al-capone",
+    "title": "Al Capone（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Al_Capone",
+    "urlLabel": "Wikipedia",
+    "notes": "生涯と有罪判決の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-aruj-barbarossa",
+    "title": "Aruj Barbarossa（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Aruj_Barbarossa",
+    "urlLabel": "Wikipedia",
+    "notes": "ウルージ・バルバロッサの生涯の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-chui-apoo",
+    "title": "Chui A-poo（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Chui_A-poo",
+    "urlLabel": "Wikipedia",
+    "notes": "徐亞保の活動と最期の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-edward-low",
+    "title": "Edward Low（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Edward_Low",
+    "urlLabel": "Wikipedia",
+    "notes": "エドワード・ローの生涯の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-jack-the-ripper",
+    "title": "Jack the Ripper（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Jack_the_Ripper",
+    "urlLabel": "Wikipedia",
+    "notes": "事件の概要と名前の由来の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-john-hawkins",
+    "title": "John Hawkins (naval commander)（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/John_Hawkins_(naval_commander)",
+    "urlLabel": "Wikipedia",
+    "notes": "ジョン・ホーキンスの経歴の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-nikola-tesla",
+    "title": "Nikola Tesla（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+    "urlLabel": "Wikipedia",
+    "notes": "経歴と発明の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-simo-hayha",
+    "title": "Simo Häyhä（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Simo_H%C3%A4yh%C3%A4",
+    "urlLabel": "Wikipedia",
+    "notes": "冬戦争での戦歴の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-william-kidd",
+    "title": "William Kidd（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月29日閲覧",
+    "url": "https://en.wikipedia.org/wiki/William_Kidd",
+    "urlLabel": "Wikipedia",
+    "notes": "経歴と裁判、財宝伝説の確認に使用。"
   }
 ]

@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-kajii",
+  "slug": "bungo-stray-dogs-kajii",
+  "name": "梶井基次郎",
+  "reading": "かじいもとじろう",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "本屋に檸檬を置いて「爆弾だ」と空想した小説があった。『文豪ストレイドッグス』の梶井基次郎は、それを本当に爆発させてしまう。",
+    "claimIds": [
+      "bungo-stray-dogs-kajii-w1",
+      "bungo-stray-dogs-kajii-w2",
+      "bungo-stray-dogs-kajii-w3",
+      "bungo-stray-dogs-kajii-o1",
+      "bungo-stray-dogs-kajii-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアの爆弾魔。白衣にゴーグルの派手な男で、レモン形の爆弾を使う。",
+    "claimIds": ["bungo-stray-dogs-kajii-w1"]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・梶井基次郎と同じ。異能の名「檸檬爆弾」も短編「檸檬」に由来する。",
+    "claimIds": ["bungo-stray-dogs-kajii-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "「檸檬が爆弾だったら」という小説の結末の空想を、そのまま現実の武器にした人物。異能の本体は爆弾を作る力ではなく、レモン形の爆弾で傷を負わない体質である。",
+    "claimIds": [
+      "bungo-stray-dogs-kajii-w1",
+      "bungo-stray-dogs-kajii-w2",
+      "bungo-stray-dogs-kajii-w3",
+      "bungo-stray-dogs-kajii-o1",
+      "bungo-stray-dogs-kajii-o2",
+      "bungo-stray-dogs-kajii-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "kajii-motojiro",
+      "label": "檸檬の爆弾",
+      "inWork": {
+        "text": "手作りのレモン形爆弾を大量に使う。",
+        "claimIds": ["bungo-stray-dogs-kajii-w1", "bungo-stray-dogs-kajii-w2"]
+      },
+      "inMyth": {
+        "text": "檸檬を、黄金色に輝く恐ろしい爆弾だと空想する。",
+        "claimIds": ["bungo-stray-dogs-kajii-o2"]
+      }
+    },
+    {
+      "aspect": "line",
+      "figureId": "kajii-motojiro",
+      "label": "美しき紡錘形",
+      "inWork": {
+        "text": "爆発に傷つかないのは、檸檬が美しい紡錘形だからだとする。",
+        "claimIds": ["bungo-stray-dogs-kajii-w2"]
+      },
+      "inMyth": {
+        "text": "紡錘形の檸檬の形に心をひかれる。",
+        "claimIds": ["bungo-stray-dogs-kajii-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の爆弾は、憂鬱を吹き飛ばすための頭の中の遊びだった。作品はその空想を文字どおりに実行する人物を作り、作家の名をつけた。",
+      "claimIds": [
+        "bungo-stray-dogs-kajii-w1",
+        "bungo-stray-dogs-kajii-w2",
+        "bungo-stray-dogs-kajii-w3",
+        "bungo-stray-dogs-kajii-o1",
+        "bungo-stray-dogs-kajii-o2",
+        "bungo-stray-dogs-kajii-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "檸檬",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "本物の爆弾",
+        "claimIds": ["bungo-stray-dogs-kajii-w1", "bungo-stray-dogs-kajii-w2"]
+      },
+      "inMyth": {
+        "text": "爆弾だと空想した果物",
+        "claimIds": ["bungo-stray-dogs-kajii-o2"]
+      }
+    },
+    {
+      "label": "形",
+      "verdict": "common",
+      "inWork": {
+        "text": "紡錘形の美しさをたたえる",
+        "claimIds": ["bungo-stray-dogs-kajii-w2"]
+      },
+      "inMyth": {
+        "text": "紡錘形の恰好を好む",
+        "claimIds": ["bungo-stray-dogs-kajii-o1"]
+      }
+    },
+    {
+      "label": "爆発",
+      "verdict": "different",
+      "inWork": {
+        "text": "実際に爆発させる",
+        "claimIds": ["bungo-stray-dogs-kajii-w1"]
+      },
+      "inMyth": {
+        "text": "空想だけで終わる",
+        "claimIds": ["bungo-stray-dogs-kajii-o2"]
+      }
+    },
+    {
+      "label": "体質",
+      "verdict": "original",
+      "inWork": {
+        "text": "レモン形爆弾では傷つかない",
+        "claimIds": ["bungo-stray-dogs-kajii-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-kajii-w1",
+      "text": "梶井基次郎はポートマフィア構成員の28歳の男性。ゴーグルとぼろぼろの白衣を身につけ、檸檬・爆弾・科学を好む。大量の爆弾による破壊を得意とする。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kajii-w2",
+      "text": "異能「檸檬爆弾」は、レモン形爆弾による爆発のダメージを受けない能力。その理由は、檸檬が美しき紡錘形だからとされる。爆弾はすべて本人の手作りである。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kajii-w3",
+      "text": "名前は梶井基次郎と同じで、異能の名は短編小説「檸檬」に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kajii-o1",
+      "text": "「檸檬」の「私」は、えたいの知れない不吉な塊に心を圧えつけられている。紡錘形の檸檬を一つ買い、丸善に入る。",
+      "classification": "fact",
+      "sourceIds": ["kajii-lemon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭と果物屋の場面"
+    },
+    {
+      "id": "bungo-stray-dogs-kajii-o2",
+      "text": "「私」は檸檬を丸善に置いたまま外へ出て、黄金色に輝く恐ろしい爆弾を仕掛けた悪漢が自分で、丸善が大爆発するのだったらと空想する。",
+      "classification": "fact",
+      "sourceIds": ["kajii-lemon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末"
+    },
+    {
+      "id": "bungo-stray-dogs-kajii-cmp",
+      "text": "空想が現実になる可笑しさと怖さをあわせもつ、原典の結末にもっとも忠実な異能のひとつといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "kajii-lemon"
+  ],
+  "articleIds": []
+}

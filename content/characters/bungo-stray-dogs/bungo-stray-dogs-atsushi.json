@@ -1,0 +1,183 @@
+{
+  "id": "bungo-stray-dogs-atsushi",
+  "slug": "bungo-stray-dogs-atsushi",
+  "name": "中島敦",
+  "reading": "なかじまあつし",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "自分が虎になっていたことに、本人だけが気づいていなかった。『文豪ストレイドッグス』の主人公の異能「月下獣」のもとは、詩人になれなかった男が虎になる「山月記」である。",
+    "claimIds": [
+      "bungo-stray-dogs-atsushi-w1",
+      "bungo-stray-dogs-atsushi-w2",
+      "bungo-stray-dogs-atsushi-w3",
+      "bungo-stray-dogs-atsushi-o1",
+      "bungo-stray-dogs-atsushi-o2"
+    ]
+  },
+  "description": {
+    "text": "本作の主人公。孤児院を追われてヨコハマをさまよい、武装探偵社に迎えられる少年。白虎に変身する異能「月下獣」をもつ。",
+    "claimIds": ["bungo-stray-dogs-atsushi-w1", "bungo-stray-dogs-atsushi-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は「山月記」の作者である小説家・中島敦と同じ。異能の名も「山月記」に由来する。",
+    "claimIds": ["bungo-stray-dogs-atsushi-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "作者の名と、その代表作で人が虎になる設定を一人の少年に重ねている。原典の虎は李徴の自尊心と羞恥心の姿だが、作品の虎は強靭な体と再生力をもつ異能で、少年は制御を学んでいく。",
+    "claimIds": [
+      "bungo-stray-dogs-atsushi-w1",
+      "bungo-stray-dogs-atsushi-w2",
+      "bungo-stray-dogs-atsushi-w3",
+      "bungo-stray-dogs-atsushi-o1",
+      "bungo-stray-dogs-atsushi-o2",
+      "bungo-stray-dogs-atsushi-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "nakajima-atsushi",
+      "label": "虎への変身",
+      "inWork": {
+        "text": "大柄な白虎に変身する。",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      },
+      "inMyth": {
+        "text": "詩人になれなかった李徴が虎に変わる。",
+        "claimIds": ["bungo-stray-dogs-atsushi-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "nakajima-atsushi",
+      "label": "失われる自覚",
+      "inWork": {
+        "text": "異能に気づく前は、虎でいる間の記憶がなかった。",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      },
+      "inMyth": {
+        "text": "兎を見た途端、自分の中の人間が姿を消したと語る。",
+        "claimIds": ["bungo-stray-dogs-atsushi-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "どちらの虎も、人間としての意識を奪う存在として現れる。原典の李徴は人の心を失っていくのに対し、作品の敦は仲間を得て虎の力を自分のものにしていく。",
+      "claimIds": [
+        "bungo-stray-dogs-atsushi-w1",
+        "bungo-stray-dogs-atsushi-w2",
+        "bungo-stray-dogs-atsushi-w3",
+        "bungo-stray-dogs-atsushi-o1",
+        "bungo-stray-dogs-atsushi-o2",
+        "bungo-stray-dogs-atsushi-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "虎の姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "白虎に変身する",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      },
+      "inMyth": {
+        "text": "猛虎に変わる",
+        "claimIds": ["bungo-stray-dogs-atsushi-o1"]
+      }
+    },
+    {
+      "label": "自我",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "制御を学び、体の一部だけを虎にできる",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      },
+      "inMyth": {
+        "text": "人間の心をしだいに失う",
+        "claimIds": [
+          "bungo-stray-dogs-atsushi-o1",
+          "bungo-stray-dogs-atsushi-o2"
+        ]
+      }
+    },
+    {
+      "label": "虎になる理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "生まれもった異能",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      },
+      "inMyth": {
+        "text": "自尊心と羞恥心が虎になったと語る",
+        "claimIds": ["bungo-stray-dogs-atsushi-o2"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "original",
+      "inWork": {
+        "text": "銃弾を通さず、傷もすぐに再生する",
+        "claimIds": ["bungo-stray-dogs-atsushi-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-atsushi-w1",
+      "text": "中島敦は18歳の主人公。孤児院を追放されてヨコハマをさまよい、太宰治を助けたことから武装探偵社に入る。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-atsushi-w2",
+      "text": "異能「月下獣」は大柄な白虎に変身する能力で、銃弾を通さず、体を失っても高速で再生する。はじめは虎でいる間の記憶がなかったが、入社後は体の一部だけを変化させるなど制御できるようになる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-atsushi-w3",
+      "text": "名前は実在の小説家・中島敦と同じで、異能の名は短編「山月記」に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-atsushi-o1",
+      "text": "「山月記」の李徴は詩人として名を成すことを望んだが果たせず、虎に変わる。兎を見た途端に自分の中の人間が姿を消し、気づくと口が兎の血に塗れていたと語る。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "李徴の告白の場面"
+    },
+    {
+      "id": "bungo-stray-dogs-atsushi-o2",
+      "text": "李徴は、人間は誰でも猛獣使いであり、自分の場合は「尊大な羞恥心」が猛獣、すなわち虎だったと語る。最後は白く光を失った月を仰いで咆哮し、叢に姿を消す。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤と結末"
+    },
+    {
+      "id": "bungo-stray-dogs-atsushi-cmp",
+      "text": "李徴が孤独のうちに虎になったのに対し、敦が仲間の中で虎を制御する展開は、「山月記」の結末を裏返したものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "nakajima-sangetsuki"
+  ],
+  "articleIds": []
+}

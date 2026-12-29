@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-ango",
+  "slug": "bungo-stray-dogs-ango",
+  "name": "坂口安吾",
+  "reading": "さかぐちあんご",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "物に残った記憶を読む異能の名が、なぜ「堕落論」なのか。その使い手は、三つの組織の間で友を欺いた三重スパイだった。",
+    "claimIds": [
+      "bungo-stray-dogs-ango-w1",
+      "bungo-stray-dogs-ango-w2",
+      "bungo-stray-dogs-ango-w3",
+      "bungo-stray-dogs-ango-o1",
+      "bungo-stray-dogs-ango-o2"
+    ]
+  },
+  "description": {
+    "text": "内務省異能特務課の参事官補佐。物に残った記憶を読み取る異能「堕落論」をもつ、丸眼鏡の男性。",
+    "claimIds": ["bungo-stray-dogs-ango-w1", "bungo-stray-dogs-ango-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は作家・坂口安吾と同じ。異能の名も随筆「堕落論」に由来する。",
+    "claimIds": ["bungo-stray-dogs-ango-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "作家の名と代表的な随筆の題を使う。「義士も聖女も堕落する」と書いた随筆の題は、友に嘘をつき続けた諜報員の異能に与えられている。",
+    "claimIds": [
+      "bungo-stray-dogs-ango-w1",
+      "bungo-stray-dogs-ango-w2",
+      "bungo-stray-dogs-ango-w3",
+      "bungo-stray-dogs-ango-o1",
+      "bungo-stray-dogs-ango-o2",
+      "bungo-stray-dogs-ango-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "sakaguchi-ango",
+      "label": "「堕落論」の題",
+      "inWork": {
+        "text": "物に残った記憶を読み取る。",
+        "claimIds": ["bungo-stray-dogs-ango-w2"]
+      },
+      "inMyth": {
+        "text": "人間は堕落する、と説いた随筆。",
+        "claimIds": ["bungo-stray-dogs-ango-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "sakaguchi-ango",
+      "label": "裏切りと人間らしさ",
+      "inWork": {
+        "text": "マフィアに潜り込み、動向を特務課へ報告していた。",
+        "claimIds": ["bungo-stray-dogs-ango-w1"]
+      },
+      "inMyth": {
+        "text": "堕落を防ぐことはできず、そこから人間が生まれるとする。",
+        "claimIds": ["bungo-stray-dogs-ango-o1", "bungo-stray-dogs-ango-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "能力の内容は随筆と直接には結びつかない。いっぽうで、任務と友情の間で傷ついた人物に「堕落論」の名があることは、随筆の人間観を思わせる。",
+      "claimIds": [
+        "bungo-stray-dogs-ango-w1",
+        "bungo-stray-dogs-ango-w2",
+        "bungo-stray-dogs-ango-w3",
+        "bungo-stray-dogs-ango-o1",
+        "bungo-stray-dogs-ango-o2",
+        "bungo-stray-dogs-ango-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "題名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "記憶を読む異能の名",
+        "claimIds": ["bungo-stray-dogs-ango-w2", "bungo-stray-dogs-ango-w3"]
+      },
+      "inMyth": {
+        "text": "堕落を説く随筆",
+        "claimIds": ["bungo-stray-dogs-ango-o1"]
+      }
+    },
+    {
+      "label": "裏切り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "友に正体を隠した諜報員",
+        "claimIds": ["bungo-stray-dogs-ango-w1"]
+      },
+      "inMyth": {
+        "text": "義士も聖女も堕落する",
+        "claimIds": ["bungo-stray-dogs-ango-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "政府の役人",
+        "claimIds": ["bungo-stray-dogs-ango-w1"]
+      },
+      "inMyth": {
+        "text": "「生きよ堕ちよ」と書く作家",
+        "claimIds": ["bungo-stray-dogs-ango-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "触れた物の記憶を読む",
+        "claimIds": ["bungo-stray-dogs-ango-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-ango-w1",
+      "text": "坂口安吾は内務省異能特務課の参事官補佐で、丸眼鏡にスーツの26歳の男性。四年前はポートマフィアの情報員として潜り込み、特務課に報告する三重スパイとして活動した。織田作之助と太宰の友人だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ango-w2",
+      "text": "異能「堕落論」は、物に残った「記憶」を読み取る記憶抽出能力である。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ango-w3",
+      "text": "名前は坂口安吾と同じで、異能の名はその随筆に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ango-o1",
+      "text": "「堕落論」は「人間は堕落する。義士も聖女も堕落する」と述べ、それを防ぐことも、防ぐことで人を救うこともできないと説く。",
+      "classification": "fact",
+      "sourceIds": ["ango-darakuron"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤"
+    },
+    {
+      "id": "bungo-stray-dogs-ango-o2",
+      "text": "「堕落論」は、堕落という母胎によって初めて人間が誕生したとし、「生きよ堕ちよ」と呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["ango-darakuron"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤"
+    },
+    {
+      "id": "bungo-stray-dogs-ango-cmp",
+      "text": "実在の太宰治・坂口安吾・織田作之助は同時代の作家としてまとめて語られることが多く、三人が友人という設定はそれを踏まえたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "ango-darakuron"
+  ],
+  "articleIds": []
+}

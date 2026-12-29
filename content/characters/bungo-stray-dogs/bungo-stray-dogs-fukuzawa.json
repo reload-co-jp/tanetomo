@@ -1,0 +1,183 @@
+{
+  "id": "bungo-stray-dogs-fukuzawa",
+  "slug": "bungo-stray-dogs-fukuzawa",
+  "name": "福沢諭吉",
+  "reading": "ふくざわゆきち",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "部下の異能を制御できるようにする。社長の異能「人上人不造」は、「天は人の上に人を造らず」の一節がもとになっている。",
+    "claimIds": [
+      "bungo-stray-dogs-fukuzawa-w1",
+      "bungo-stray-dogs-fukuzawa-w2",
+      "bungo-stray-dogs-fukuzawa-w3",
+      "bungo-stray-dogs-fukuzawa-o1",
+      "bungo-stray-dogs-fukuzawa-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社の社長。和装で眼光の鋭い武道の達人で、部下の異能を制御できるようにする異能をもつ。",
+    "claimIds": ["bungo-stray-dogs-fukuzawa-w1", "bungo-stray-dogs-fukuzawa-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は思想家・福沢諭吉と同じ。異能の名は『学問のすすめ』の一節に由来する。",
+    "claimIds": ["bungo-stray-dogs-fukuzawa-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "平等を説いた冒頭の一節を、社員が自分の力を制御できるようにする異能の名にしている。平等を好み封建制度を嫌うという人物設定も、福沢の思想に重なる。",
+    "claimIds": [
+      "bungo-stray-dogs-fukuzawa-w1",
+      "bungo-stray-dogs-fukuzawa-w2",
+      "bungo-stray-dogs-fukuzawa-w3",
+      "bungo-stray-dogs-fukuzawa-o1",
+      "bungo-stray-dogs-fukuzawa-o2",
+      "bungo-stray-dogs-fukuzawa-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "fukuzawa-yukichi",
+      "label": "人の上に人を造らず",
+      "inWork": {
+        "text": "部下の異能の出力を調整し、制御できるようにする。",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-w2"]
+      },
+      "inMyth": {
+        "text": "人は生まれながらに同じ位だと説く。",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "fukuzawa-yukichi",
+      "label": "平等への思い",
+      "inWork": {
+        "text": "平等を好み、封建制度を嫌う。",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-w1"]
+      },
+      "inMyth": {
+        "text": "賢愚の別は、学ぶかどうかで生まれるとする。",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典は学ぶことで人が自立する道を示した。作品の福沢も、暴走しかねない力を抱えた若者たちに、自分を制御する手がかりを与えている。",
+      "claimIds": [
+        "bungo-stray-dogs-fukuzawa-w1",
+        "bungo-stray-dogs-fukuzawa-w2",
+        "bungo-stray-dogs-fukuzawa-w3",
+        "bungo-stray-dogs-fukuzawa-o1",
+        "bungo-stray-dogs-fukuzawa-o2",
+        "bungo-stray-dogs-fukuzawa-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "一節",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "異能「人上人不造」",
+        "claimIds": [
+          "bungo-stray-dogs-fukuzawa-w2",
+          "bungo-stray-dogs-fukuzawa-w3"
+        ]
+      },
+      "inMyth": {
+        "text": "天は人の上に人を造らず",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-o1"]
+      }
+    },
+    {
+      "label": "平等",
+      "verdict": "common",
+      "inWork": {
+        "text": "平等を好む",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-w1"]
+      },
+      "inMyth": {
+        "text": "生まれながらに同じ位",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-o1"]
+      }
+    },
+    {
+      "label": "導く方法",
+      "verdict": "different",
+      "inWork": {
+        "text": "異能で部下の力を整える",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-w2"]
+      },
+      "inMyth": {
+        "text": "学問をすすめる",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-o2"]
+      }
+    },
+    {
+      "label": "過去",
+      "verdict": "original",
+      "inWork": {
+        "text": "政府最強の暗殺剣士だった",
+        "claimIds": ["bungo-stray-dogs-fukuzawa-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-fukuzawa-w1",
+      "text": "福沢諭吉は武装探偵社の社長を務める45歳の男性。平等を好み、封建制度を嫌う。武道の達人で、かつては政府最強の暗殺剣士だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-fukuzawa-w2",
+      "text": "異能「人上人不造」は、異能の出力を調整して制御できるようにする能力で、自分の部下にだけ働く。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-fukuzawa-w3",
+      "text": "名前は福沢諭吉と同じで、異能の名は『学問のすゝめ』の一節に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-fukuzawa-o1",
+      "text": "『学問のすすめ』は「天は人の上に人を造らず人の下に人を造らず」という言葉で始まり、人は生まれながらに同じ位であるとする。",
+      "classification": "fact",
+      "sourceIds": ["fukuzawa-gakumon-no-susume"],
+      "verificationStatus": "verified",
+      "sourceLocation": "初編 冒頭"
+    },
+    {
+      "id": "bungo-stray-dogs-fukuzawa-o2",
+      "text": "同書は、賢人と愚人の別は、学ぶか学ばないかによってできるものだと説く。",
+      "classification": "fact",
+      "sourceIds": ["fukuzawa-gakumon-no-susume"],
+      "verificationStatus": "verified",
+      "sourceLocation": "初編"
+    },
+    {
+      "id": "bungo-stray-dogs-fukuzawa-cmp",
+      "text": "人を導いて自立させるという教育者の役割が、異能を制御させる社長という形で引き継がれていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "fukuzawa-gakumon-no-susume"
+  ],
+  "articleIds": []
+}

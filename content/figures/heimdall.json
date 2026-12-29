@@ -1,0 +1,46 @@
+{
+  "id": "heimdall",
+  "slug": "heimdall",
+  "name": "ヘイムダル",
+  "reading": "へいむだる",
+  "originalName": "Heimdallr",
+  "alternativeNames": [],
+  "type": "god",
+  "roles": ["神々の見張り番"],
+  "mythologyIds": ["norse"],
+  "description": "北欧神話の神々の見張り番。天の端に住み、虹の橋ビフレストを巨人たちから守る。鳥よりも眠りを必要とせず、百里先まで見通し、草の伸びる音まで聞く。ラグナロクでは角笛ギャラルホルンを吹いて神々を起こす。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "草の伸びる音を聞く神"
+    },
+    {
+      "type": "paragraph",
+      "text": "『散文エッダ』によれば、ヘイムダルは鳥よりも少ない眠りで足り、昼も夜も百里先を見て、地に草が、羊に毛が伸びる音まで聞きます。角笛ギャラルホルンの音は全世界に響き、ラグナロクの訪れを告げます。",
+      "claimIds": ["fg-heimdall-1", "fg-heimdall-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-heimdall-1",
+      "text": "ヘイムダルは天の端で橋を巨人から守る神々の番人で、鳥よりも少ない眠りで足り、昼も夜も百里先を見て、草や羊毛の伸びる音まで聞く。角笛ギャラルホルンの音はすべての世界に響く。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 27章"
+    },
+    {
+      "id": "fg-heimdall-2",
+      "text": "ラグナロクのとき、ヘイムダルは立ち上がってギャラルホルンを力いっぱい吹き、すべての神々を目覚めさせる。ロキとは相討ちになる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["snorri-edda"]
+}

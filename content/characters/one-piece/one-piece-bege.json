@@ -1,0 +1,182 @@
+{
+  "id": "one-piece-bege",
+  "slug": "one-piece-bege",
+  "name": "カポネ・ベッジ",
+  "reading": "かぽねべっじ",
+  "workId": "one-piece",
+  "hook": {
+    "text": "葉巻をくわえ、部下に「頭目」と呼ばれる小柄な船長。名前も誕生日も、禁酒法時代のシカゴを支配したアル・カポネから取られている。",
+    "claimIds": [
+      "one-piece-bege-w1",
+      "one-piece-bege-w2",
+      "one-piece-bege-w3",
+      "one-piece-bege-o1",
+      "one-piece-bege-o2"
+    ]
+  },
+  "description": {
+    "text": "ファイアタンク海賊団の船長で「最悪の世代」の一人。マフィア風の姿をした、駆け引きに長けた男。",
+    "claimIds": ["one-piece-bege-w1", "one-piece-bege-w2"]
+  },
+  "nameOrigin": {
+    "text": "ギャングのアル・カポネと、海賊ウィリアム・レ・ソーベッジに由来する。",
+    "claimIds": ["one-piece-bege-w3"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "カポネの名と「ギャングの首領」という人物像を海賊に移している。誕生日も同じ1月17日。自分の体を城にする力は作品独自の設定。",
+    "claimIds": [
+      "one-piece-bege-w1",
+      "one-piece-bege-w2",
+      "one-piece-bege-w3",
+      "one-piece-bege-o1",
+      "one-piece-bege-o2",
+      "one-piece-bege-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "al-capone",
+      "label": "アル・カポネ",
+      "inWork": {
+        "text": "名前は「カポネ」。",
+        "claimIds": ["one-piece-bege-w3"]
+      },
+      "inMyth": {
+        "text": "シカゴのギャング、アル・カポネ。",
+        "claimIds": ["one-piece-bege-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "al-capone",
+      "label": "組織のボス",
+      "inWork": {
+        "text": "裏社会のボスの一人だった。",
+        "claimIds": ["one-piece-bege-w1"]
+      },
+      "inMyth": {
+        "text": "シカゴの犯罪組織のボスだった。",
+        "claimIds": ["one-piece-bege-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "実在のカポネは都市の裏社会に君臨した。作品のベッジは裏社会を出て海へ乗り出し、名のある船長の首を狙う海賊になった。",
+      "claimIds": [
+        "one-piece-bege-w1",
+        "one-piece-bege-w2",
+        "one-piece-bege-w3",
+        "one-piece-bege-o1",
+        "one-piece-bege-o2",
+        "one-piece-bege-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "姓",
+      "verdict": "common",
+      "inWork": {
+        "text": "カポネ",
+        "claimIds": ["one-piece-bege-w3"]
+      },
+      "inMyth": {
+        "text": "カポネ",
+        "claimIds": ["one-piece-bege-o1"]
+      }
+    },
+    {
+      "label": "誕生日",
+      "verdict": "common",
+      "inWork": {
+        "text": "1月17日",
+        "claimIds": ["one-piece-bege-w1"]
+      },
+      "inMyth": {
+        "text": "1月17日",
+        "claimIds": ["one-piece-bege-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "裏社会のボスから海賊へ",
+        "claimIds": ["one-piece-bege-w1"]
+      },
+      "inMyth": {
+        "text": "シカゴの犯罪組織のボス",
+        "claimIds": ["one-piece-bege-o1"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "体を城に変える",
+        "claimIds": ["one-piece-bege-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-bege-w1",
+      "text": "カポネ・ベッジはファイアタンク海賊団の船長で、「最悪の世代」の一人。異名は「ギャング・ベッジ」。誕生日はアル・カポネと同じ1月17日。マフィア風の姿で、かつては西の海の裏社会を牛耳る五人のボスの一人だった。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bege-w2",
+      "text": "「シロシロの実」の能力者で、体を城に変え、小さくした人や物を体内に収める。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bege-w3",
+      "text": "名前の由来は、ギャングのアル・カポネと海賊ウィリアム・レ・ソーベッジである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bege-o1",
+      "text": "カポネは1899年1月17日にニューヨークのイタリア系移民の家に生まれ、1925年から1931年までシカゴの犯罪組織のボスを務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-al-capone"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bege-o2",
+      "text": "カポネは1931年に脱税で有罪となり、連邦刑務所での11年の刑を言い渡された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-al-capone"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bege-cmp",
+      "text": "誕生日まで一致させていることから、カポネの人物像を強く意識したキャラクターといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "wikipedia-en-al-capone"
+  ],
+  "articleIds": []
+}

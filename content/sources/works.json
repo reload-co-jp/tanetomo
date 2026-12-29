@@ -1488,5 +1488,14 @@
     "publishedPeriod": "2021年〜（ゲーム）",
     "publisher": "Yostar",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述などで確認している。"
+  },
+  {
+    "id": "work-bungo-stray-dogs",
+    "title": "文豪ストレイドッグス",
+    "author": "朝霧カフカ（原作）・春河35（漫画）",
+    "type": "work",
+    "publishedPeriod": "2013〜2026年（第一部、『ヤングエース』連載）",
+    "publisher": "KADOKAWA",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
   }
 ]

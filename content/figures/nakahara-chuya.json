@@ -1,0 +1,45 @@
+{
+  "id": "nakahara-chuya",
+  "slug": "nakahara-chuya",
+  "name": "中原中也",
+  "reading": "なかはらちゅうや",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["詩人"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1907〜1937年。詩集『山羊の歌』『在りし日の歌』で知られる詩人。「汚れつちまつた悲しみに……」は『山羊の歌』に収められている。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "小雪の降りかかる悲しみ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「汚れつちまつた悲しみに……」は、汚れてしまった悲しみに小雪が降りかかり、風が吹きすぎる情景を歌う詩です。悲しみは何も望まず、倦怠のうちに死を夢みるとされます。",
+      "claimIds": ["fg-nakahara-chuya-1", "fg-nakahara-chuya-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nakahara-chuya-1",
+      "text": "「汚れつちまつた悲しみに……」では、汚れてしまった悲しみに今日も小雪が降りかかり、風が吹きすぎる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第一連"
+    },
+    {
+      "id": "fg-nakahara-chuya-2",
+      "text": "詩の中の悲しみは、何も望まず願わず、倦怠のうちに死を夢みる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第三連"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["nakahara-yagi-no-uta"]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-koyo",
+  "slug": "bungo-stray-dogs-koyo",
+  "name": "尾崎紅葉",
+  "reading": "おざきこうよう",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "「金色夜叉」といえば、恋に裏切られて金の鬼となった男の物語。その名をもつ異能の使い手は、光の世界へ逃げようとして叶わなかった女性である。",
+    "claimIds": [
+      "bungo-stray-dogs-koyo-w1",
+      "bungo-stray-dogs-koyo-w2",
+      "bungo-stray-dogs-koyo-w3",
+      "bungo-stray-dogs-koyo-o1",
+      "bungo-stray-dogs-koyo-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアの女性幹部。鏡花の姉貴分で、甲冑武者姿の女性「金色夜叉」を操る。",
+    "claimIds": ["bungo-stray-dogs-koyo-w1", "bungo-stray-dogs-koyo-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・尾崎紅葉と同じ。異能の名も小説『金色夜叉』に由来する。",
+    "claimIds": ["bungo-stray-dogs-koyo-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "小説の題にある「夜叉」を、実際に戦う異能の武者にしている。裏切られて金貸しに身を落とす貫一の物語と、裏社会から逃れられなかった紅葉の過去には、望んだ人生を奪われる点で通じるものがある。実在の作家は男性だが、作品では女性として描かれる。",
+    "claimIds": [
+      "bungo-stray-dogs-koyo-w1",
+      "bungo-stray-dogs-koyo-w2",
+      "bungo-stray-dogs-koyo-w3",
+      "bungo-stray-dogs-koyo-o1",
+      "bungo-stray-dogs-koyo-o2",
+      "bungo-stray-dogs-koyo-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "ozaki-koyo",
+      "label": "金色の夜叉",
+      "inWork": {
+        "text": "甲冑武者姿の女性「金色夜叉」を思いのままに操る。",
+        "claimIds": ["bungo-stray-dogs-koyo-w2"]
+      },
+      "inMyth": {
+        "text": "恋を金に奪われた貫一が、高利貸しの手代となる。",
+        "claimIds": ["bungo-stray-dogs-koyo-o2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "ozaki-koyo",
+      "label": "かなわなかった願い",
+      "inWork": {
+        "text": "かつて裏社会から逃げ出そうとした過去がある。",
+        "claimIds": ["bungo-stray-dogs-koyo-w1"]
+      },
+      "inMyth": {
+        "text": "許嫁の宮を失い、涙で月を曇らせると言う。",
+        "claimIds": ["bungo-stray-dogs-koyo-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の「夜叉」は金に取りつかれた人の姿をいう比喩と読める。作品ではその比喩が、実体をもつ剣士になった。",
+      "claimIds": [
+        "bungo-stray-dogs-koyo-w1",
+        "bungo-stray-dogs-koyo-w2",
+        "bungo-stray-dogs-koyo-w3",
+        "bungo-stray-dogs-koyo-o1",
+        "bungo-stray-dogs-koyo-o2",
+        "bungo-stray-dogs-koyo-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "夜叉",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "異能で現れる甲冑武者",
+        "claimIds": ["bungo-stray-dogs-koyo-w2"]
+      },
+      "inMyth": {
+        "text": "高利貸しになった貫一",
+        "claimIds": ["bungo-stray-dogs-koyo-o2"]
+      }
+    },
+    {
+      "label": "失ったもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "裏社会を離れる望み",
+        "claimIds": ["bungo-stray-dogs-koyo-w1"]
+      },
+      "inMyth": {
+        "text": "許嫁の宮",
+        "claimIds": ["bungo-stray-dogs-koyo-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "マフィアの幹部",
+        "claimIds": ["bungo-stray-dogs-koyo-w1"]
+      },
+      "inMyth": {
+        "text": "高利貸しの手代",
+        "claimIds": ["bungo-stray-dogs-koyo-o2"]
+      }
+    },
+    {
+      "label": "嫌いなもの",
+      "verdict": "original",
+      "inWork": {
+        "text": "希望と愛を嫌う",
+        "claimIds": ["bungo-stray-dogs-koyo-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-koyo-w1",
+      "text": "尾崎紅葉は着物姿の26歳の女性で、ポートマフィアの幹部。鏡花の姉貴分として彼女を溺愛する。自身も裏社会から逃げ出そうとした過去があり、希望と愛を嫌う。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-koyo-w2",
+      "text": "異能「金色夜叉」は、鏡花の「夜叉白雪」と同じく甲冑武者姿の女性を使役する能力で、自分の意思で操作できる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-koyo-w3",
+      "text": "名前は尾崎紅葉と同じで、異能の名はその未完の小説に由来する。実在の人物は男性だが、作品では女性として登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-koyo-o1",
+      "text": "『金色夜叉』の間貫一は熱海の浜辺で宮に、来年の今月今夜になったら自分の涙で必ず月を曇らせてみせると言う。",
+      "classification": "fact",
+      "sourceIds": ["ozaki-konjiki-yasha"],
+      "verificationStatus": "verified",
+      "sourceLocation": "前編 熱海の浜の場面"
+    },
+    {
+      "id": "bungo-stray-dogs-koyo-o2",
+      "text": "宮との別れのあと、間貫一は鰐淵直行のもとに身を寄せ、高利貸しの手代となる。",
+      "classification": "fact",
+      "sourceIds": ["ozaki-konjiki-yasha"],
+      "verificationStatus": "verified",
+      "sourceLocation": "中編"
+    },
+    {
+      "id": "bungo-stray-dogs-koyo-cmp",
+      "text": "泉鏡花は尾崎紅葉の門下の作家であり、二人の姉妹のような関係と、対になる夜叉の異能は、実際の師弟関係を踏まえたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "ozaki-konjiki-yasha"
+  ],
+  "articleIds": []
+}

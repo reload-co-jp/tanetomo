@@ -1,0 +1,184 @@
+{
+  "id": "bungo-stray-dogs-ogai",
+  "slug": "bungo-stray-dogs-ogai",
+  "name": "森鷗外",
+  "reading": "もりおうがい",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "「最適解」を求める冷徹な首領が、異能で生み出したのは金髪の少女だった。その異能名は、哲学者が自分の内面を書き記した小説の題から来ている。",
+    "claimIds": [
+      "bungo-stray-dogs-ogai-w1",
+      "bungo-stray-dogs-ogai-w2",
+      "bungo-stray-dogs-ogai-w3",
+      "bungo-stray-dogs-ogai-o1",
+      "bungo-stray-dogs-ogai-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアの首領で元医師。常に冷静に最適解を選ぶ男。異能で少女の姿の生命体エリスを生み出す。",
+    "claimIds": ["bungo-stray-dogs-ogai-w1", "bungo-stray-dogs-ogai-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・森鷗外と同じ。異能の名も小説『ヰタ・セクスアリス』に由来する。",
+    "claimIds": ["bungo-stray-dogs-ogai-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "医師という経歴は軍医だった実在の鷗外に、理詰めの性格は小説の哲学者・金井に通じる。異能で現れる少女エリスを操るという設定は作品独自のもの。",
+    "claimIds": [
+      "bungo-stray-dogs-ogai-w1",
+      "bungo-stray-dogs-ogai-w2",
+      "bungo-stray-dogs-ogai-w3",
+      "bungo-stray-dogs-ogai-o1",
+      "bungo-stray-dogs-ogai-o2",
+      "bungo-stray-dogs-ogai-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "mori-ogai",
+      "label": "『ヰタ・セクスアリス』",
+      "inWork": {
+        "text": "異能生命体エリスを作り、性格まで設定する。",
+        "claimIds": ["bungo-stray-dogs-ogai-w2"]
+      },
+      "inMyth": {
+        "text": "金井は、自分の内面の歴史を書いて確かめようとする。",
+        "claimIds": ["bungo-stray-dogs-ogai-o2"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "mori-ogai",
+      "label": "理詰めの思考",
+      "inWork": {
+        "text": "その時点での最適解を導き出す。",
+        "claimIds": ["bungo-stray-dogs-ogai-w1"]
+      },
+      "inMyth": {
+        "text": "哲学を職業とする。",
+        "claimIds": ["bungo-stray-dogs-ogai-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の金井は、自分自身を観察の対象にした。作品の鷗外も感情より論理を優先するが、その目は組織と街の支配に向けられている。",
+      "claimIds": [
+        "bungo-stray-dogs-ogai-w1",
+        "bungo-stray-dogs-ogai-w2",
+        "bungo-stray-dogs-ogai-w3",
+        "bungo-stray-dogs-ogai-o1",
+        "bungo-stray-dogs-ogai-o2",
+        "bungo-stray-dogs-ogai-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "知性",
+      "verdict": "common",
+      "inWork": {
+        "text": "最適解を導く冷静さ",
+        "claimIds": ["bungo-stray-dogs-ogai-w1"]
+      },
+      "inMyth": {
+        "text": "哲学を職業とする",
+        "claimIds": ["bungo-stray-dogs-ogai-o1"]
+      }
+    },
+    {
+      "label": "向き合う相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "組織と街",
+        "claimIds": ["bungo-stray-dogs-ogai-w1"]
+      },
+      "inMyth": {
+        "text": "自分自身の歴史",
+        "claimIds": ["bungo-stray-dogs-ogai-o2"]
+      }
+    },
+    {
+      "label": "題名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "少女を生む異能の名",
+        "claimIds": ["bungo-stray-dogs-ogai-w2", "bungo-stray-dogs-ogai-w3"]
+      },
+      "inMyth": {
+        "text": "性欲の歴史の記録",
+        "claimIds": ["bungo-stray-dogs-ogai-o2"]
+      }
+    },
+    {
+      "label": "職業",
+      "verdict": "different",
+      "inWork": {
+        "text": "元医師のマフィア首領",
+        "claimIds": ["bungo-stray-dogs-ogai-w1"]
+      },
+      "inMyth": {
+        "text": "大学の講師",
+        "claimIds": ["bungo-stray-dogs-ogai-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-ogai-w1",
+      "text": "森鷗外は元医師で、ポートマフィアの首領を務める40歳の男性。常に冷静で、その時点での最適解を導き出す。大戦末期には軍医だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ogai-w2",
+      "text": "異能「ヰタ・セクスアリス」は、異能生命体エリスを作り出す能力。エリスの性格は鷗外が設定している。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ogai-w3",
+      "text": "名前は森鷗外と同じで、異能の名はその小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-ogai-o1",
+      "text": "『ヰタ・セクスアリス』の金井湛は哲学を職業とし、大学で近世哲学史の講義をしている。",
+      "classification": "fact",
+      "sourceIds": ["ogai-vita-sexualis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "bungo-stray-dogs-ogai-o2",
+      "text": "金井は、自分の性欲がどう芽生えてどう発展したかを考えたことがないとして、その歴史を書いてみようと思い立つ。",
+      "classification": "fact",
+      "sourceIds": ["ogai-vita-sexualis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "執筆を思い立つ場面"
+    },
+    {
+      "id": "bungo-stray-dogs-ogai-cmp",
+      "text": "『舞姫』のヒロインの名もエリスであり、少女の名は鷗外のもう一つの代表作を踏まえたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "ogai-vita-sexualis"
+  ],
+  "articleIds": []
+}

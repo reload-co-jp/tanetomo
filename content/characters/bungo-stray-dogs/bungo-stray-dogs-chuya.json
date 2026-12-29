@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-chuya",
+  "slug": "bungo-stray-dogs-chuya",
+  "name": "中原中也",
+  "reading": "なかはらちゅうや",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "触れたものの重さを自在に変える「重力」の異能。その名「汚れつちまつた悲しみに」は、降りかかる小雪にさえ縮こまる悲しみを歌った詩の題である。",
+    "claimIds": [
+      "bungo-stray-dogs-chuya-w1",
+      "bungo-stray-dogs-chuya-w2",
+      "bungo-stray-dogs-chuya-w3",
+      "bungo-stray-dogs-chuya-o1",
+      "bungo-stray-dogs-chuya-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアの幹部。黒い帽子の好戦的な青年で、触れたものの重力を操る。太宰のかつての相棒。",
+    "claimIds": ["bungo-stray-dogs-chuya-w1", "bungo-stray-dogs-chuya-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は詩人・中原中也と同じ。異能の名も詩「汚れつちまつた悲しみに……」に由来する。",
+    "claimIds": ["bungo-stray-dogs-chuya-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "詩の題を異能の名に、「汚れ」という言葉を暴走形態「汚濁」に結びつけている。重力を操るという力そのものは作品独自の設定。",
+    "claimIds": [
+      "bungo-stray-dogs-chuya-w1",
+      "bungo-stray-dogs-chuya-w2",
+      "bungo-stray-dogs-chuya-w3",
+      "bungo-stray-dogs-chuya-o1",
+      "bungo-stray-dogs-chuya-o2",
+      "bungo-stray-dogs-chuya-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "nakahara-chuya",
+      "label": "「汚れ」と「汚濁」",
+      "inWork": {
+        "text": "異能を完全に解放すると「汚濁」となり、死ぬまで暴走する。",
+        "claimIds": ["bungo-stray-dogs-chuya-w2"]
+      },
+      "inMyth": {
+        "text": "汚れてしまった悲しみは、倦怠のうちに死を夢みる。",
+        "claimIds": ["bungo-stray-dogs-chuya-o2"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "nakahara-chuya",
+      "label": "詩人・中原中也",
+      "inWork": {
+        "text": "ポートマフィアの幹部として登場する。",
+        "claimIds": ["bungo-stray-dogs-chuya-w1"]
+      },
+      "inMyth": {
+        "text": "『山羊の歌』の詩人。",
+        "claimIds": ["bungo-stray-dogs-chuya-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の悲しみは、静かに雪を受けて縮こまる。作品の中也は好戦的で力強く、印象は対照的だが、「汚れ」の先に死があるという点では響き合う。",
+      "claimIds": [
+        "bungo-stray-dogs-chuya-w1",
+        "bungo-stray-dogs-chuya-w2",
+        "bungo-stray-dogs-chuya-w3",
+        "bungo-stray-dogs-chuya-o1",
+        "bungo-stray-dogs-chuya-o2",
+        "bungo-stray-dogs-chuya-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "汚れ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "暴走形態「汚濁」",
+        "claimIds": ["bungo-stray-dogs-chuya-w2"]
+      },
+      "inMyth": {
+        "text": "汚れてしまった悲しみ",
+        "claimIds": ["bungo-stray-dogs-chuya-o1"]
+      }
+    },
+    {
+      "label": "死",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "解放すると死ぬまで止まらない",
+        "claimIds": ["bungo-stray-dogs-chuya-w2"]
+      },
+      "inMyth": {
+        "text": "倦怠のうちに死を夢みる",
+        "claimIds": ["bungo-stray-dogs-chuya-o2"]
+      }
+    },
+    {
+      "label": "調子",
+      "verdict": "different",
+      "inWork": {
+        "text": "好戦的で荒々しい",
+        "claimIds": ["bungo-stray-dogs-chuya-w1"]
+      },
+      "inMyth": {
+        "text": "何も望まず願わない",
+        "claimIds": ["bungo-stray-dogs-chuya-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "重力の強さと向きを操る",
+        "claimIds": ["bungo-stray-dogs-chuya-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-chuya-w1",
+      "text": "中原中也は黒い帽子をかぶった22歳のポートマフィア幹部で、好戦的な性格。マフィア時代の太宰の相棒だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-chuya-w2",
+      "text": "異能「汚れつちまつた悲しみに」は、触れたものの重力の向きと強さを操る。「汚濁」形態では強大な力を得るが、理性を失い、死ぬまで暴走し続ける。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-chuya-w3",
+      "text": "名前は中原中也と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-chuya-o1",
+      "text": "「汚れつちまつた悲しみに……」では、汚れてしまった悲しみに今日も小雪が降りかかり、風が吹きすぎる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第一連"
+    },
+    {
+      "id": "bungo-stray-dogs-chuya-o2",
+      "text": "詩の中の悲しみは、何も望まず願わず、倦怠のうちに死を夢みる。",
+      "classification": "fact",
+      "sourceIds": ["nakahara-yagi-no-uta"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「汚れつちまつた悲しみに……」第三連"
+    },
+    {
+      "id": "bungo-stray-dogs-chuya-cmp",
+      "text": "重さとは無縁に見える詩の題を重力の異能に与えたことで、悲しみの「重さ」を連想させる名になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "nakahara-yagi-no-uta"
+  ],
+  "articleIds": []
+}

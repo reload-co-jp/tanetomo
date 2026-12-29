@@ -1,0 +1,189 @@
+{
+  "id": "record-of-ragnarok-simo-hayha",
+  "slug": "record-of-ragnarok-simo-hayha",
+  "name": "シモ・ヘイヘ",
+  "reading": "しもへいへ",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "雪の中で敵を撃ち続けた「白い死神」。『終末のワルキューレ』のシモ・ヘイヘは、引き金を引くたびに自分の体を削っていく。",
+    "claimIds": [
+      "record-of-ragnarok-simo-hayha-w1",
+      "record-of-ragnarok-simo-hayha-w2",
+      "record-of-ragnarok-simo-hayha-o1",
+      "record-of-ragnarok-simo-hayha-o2"
+    ]
+  },
+  "description": {
+    "text": "人類側闘士の一人。「人類史上最強の狙撃手」と呼ばれるフィンランドの軍人で、神ロキと対峙する。",
+    "claimIds": [
+      "record-of-ragnarok-simo-hayha-w1",
+      "record-of-ragnarok-simo-hayha-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の狙撃手本人として登場する。冬戦争の戦歴や愛用の銃、顔の傷を受け継ぎ、自分の臓器を弾丸に変えるという独自の設定を加えている。",
+    "claimIds": [
+      "record-of-ragnarok-simo-hayha-w1",
+      "record-of-ragnarok-simo-hayha-w2",
+      "record-of-ragnarok-simo-hayha-o1",
+      "record-of-ragnarok-simo-hayha-o2",
+      "record-of-ragnarok-simo-hayha-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "simo-hayha",
+      "label": "白い死神",
+      "inWork": {
+        "text": "ソ連軍に「白い死神」と恐れられた。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w1"]
+      },
+      "inMyth": {
+        "text": "「白い死神」のあだ名で知られる。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o2"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "simo-hayha",
+      "label": "モシン・ナガン",
+      "inWork": {
+        "text": "神器はモシン・ナガン。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w2"]
+      },
+      "inMyth": {
+        "text": "モシン・ナガンのフィンランド製改良型を使った。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o1"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "simo-hayha",
+      "label": "顔の傷",
+      "inWork": {
+        "text": "マスクの下に銃撃の傷跡がある。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w1"]
+      },
+      "inMyth": {
+        "text": "顔を撃たれ、左顎を砕かれた。",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実のヘイヘは戦後、静かに暮らした。作品は、敵を撃つたびに抱えた罪の意識を描き、「命を撃つ痛み」を戦い方そのものに組み込んでいる。",
+      "claimIds": [
+        "record-of-ragnarok-simo-hayha-w1",
+        "record-of-ragnarok-simo-hayha-w2",
+        "record-of-ragnarok-simo-hayha-o1",
+        "record-of-ragnarok-simo-hayha-o2",
+        "record-of-ragnarok-simo-hayha-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "呼び名",
+      "verdict": "common",
+      "inWork": {
+        "text": "白い死神",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w1"]
+      },
+      "inMyth": {
+        "text": "白い死神",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o2"]
+      }
+    },
+    {
+      "label": "銃",
+      "verdict": "common",
+      "inWork": {
+        "text": "モシン・ナガン",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w2"]
+      },
+      "inMyth": {
+        "text": "モシン・ナガンの改良型",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o1"]
+      }
+    },
+    {
+      "label": "顔の傷",
+      "verdict": "common",
+      "inWork": {
+        "text": "マスクで隠す",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w1"]
+      },
+      "inMyth": {
+        "text": "左顎を砕かれた",
+        "claimIds": ["record-of-ragnarok-simo-hayha-o2"]
+      }
+    },
+    {
+      "label": "弾丸",
+      "verdict": "original",
+      "inWork": {
+        "text": "自分の臓器を弾に変える",
+        "claimIds": ["record-of-ragnarok-simo-hayha-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-simo-hayha-w1",
+      "text": "シモ・ヘイヘは冬戦争で活躍し、ソ連軍から「白い死神」と恐れられたフィンランドの軍人。「人類史上最強の狙撃手」と呼ばれる。マスクで銃撃の傷跡を隠し、愛犬を連れている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-simo-hayha-w2",
+      "text": "ロキと対峙する闘士。神器はモシン・ナガンで、自分の臓器を神に通じる弾丸に変える。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-simo-hayha-o1",
+      "text": "ヘイヘは冬戦争のコッラーの戦いで狙撃手として戦い、モシン・ナガンのフィンランド製改良型を使った。500人を超える敵兵を倒したとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-simo-hayha"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Winter War service」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-simo-hayha-o2",
+      "text": "「白い死神」のあだ名はソ連軍がつけたとされるが、フィンランドの宣伝から生まれたという見方もある。1940年3月6日、ヘイヘは顔を撃たれて左顎を砕かれる重傷を負った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-simo-hayha"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Winter War service」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-simo-hayha-cmp",
+      "text": "戦果の数ではなく、その重さを代償として描くことで、実在の兵士を単なる英雄にしない工夫が見られる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-en-simo-hayha"
+  ],
+  "articleIds": []
+}

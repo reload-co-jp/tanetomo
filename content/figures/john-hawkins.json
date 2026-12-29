@@ -1,0 +1,48 @@
+{
+  "id": "john-hawkins",
+  "slug": "john-hawkins",
+  "name": "ジョン・ホーキンス",
+  "reading": "じょんほーきんす",
+  "originalName": "John Hawkins",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["提督", "私掠船長", "奴隷商人"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "エリザベス朝イングランドの提督（1532〜1595年）。フランシス・ドレイクの親類にあたる。アフリカの人々を奴隷としてスペイン領へ売る貿易をイングランドで早くに始めた人物でもあり、海軍の改革者としても知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "海軍と奴隷貿易"
+    },
+    {
+      "type": "paragraph",
+      "text": "ホーキンスは海軍財務官として、速く動きやすい船へと艦隊を改めました。1588年にはスペイン無敵艦隊との戦いに加わり、騎士に叙されています。一方で、西アフリカから人々を連れ去り売買する奴隷貿易を推し進めました。",
+      "claimIds": ["fg-john-hawkins-1", "fg-john-hawkins-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-john-hawkins-1",
+      "text": "ホーキンスは私掠船長・奴隷商人として、アフリカの人々をスペイン領の西インド諸島へ売り、大西洋奴隷貿易へのイングランドの関与を早くに推し進めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-john-hawkins-2",
+      "text": "ホーキンスは1588年に副提督としてスペイン無敵艦隊と戦い、騎士に叙された。海軍財務官として、船をより速く扱いやすく改めた。のちにドレイクとともに西インド諸島へ向かう遠征の途中、海上で没した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-john-hawkins"]
+}

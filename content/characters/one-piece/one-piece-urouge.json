@@ -1,0 +1,186 @@
+{
+  "id": "one-piece-urouge",
+  "slug": "one-piece-urouge",
+  "name": "ウルージ",
+  "reading": "うるーじ",
+  "workId": "one-piece",
+  "hook": {
+    "text": "部下に「僧正」と呼ばれる巨漢の海賊。名のもとになった地中海の海賊も、人々から「父」と呼ばれて慕われていた。",
+    "claimIds": [
+      "one-piece-urouge-w1",
+      "one-piece-urouge-w2",
+      "one-piece-urouge-w3",
+      "one-piece-urouge-o1",
+      "one-piece-urouge-o2"
+    ]
+  },
+  "description": {
+    "text": "破戒僧海賊団の船長で「最悪の世代」の一人。空島出身の僧侶姿の巨漢。",
+    "claimIds": ["one-piece-urouge-w1", "one-piece-urouge-w2"]
+  },
+  "nameOrigin": {
+    "text": "バルバリア海賊ウルージ・バルバロッサに由来する。",
+    "claimIds": ["one-piece-urouge-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "名前と、慕われる首領という立場が重なる。僧侶の姿や空島出身という設定、傷を力に変える能力は作品独自のもの。",
+    "claimIds": [
+      "one-piece-urouge-w1",
+      "one-piece-urouge-w2",
+      "one-piece-urouge-w3",
+      "one-piece-urouge-o1",
+      "one-piece-urouge-o2",
+      "one-piece-urouge-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "oruc-reis",
+      "label": "ウルージ・バルバロッサ",
+      "inWork": {
+        "text": "名前は「ウルージ」。",
+        "claimIds": ["one-piece-urouge-w3"]
+      },
+      "inMyth": {
+        "text": "地中海の海賊ウルージ。",
+        "claimIds": ["one-piece-urouge-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "oruc-reis",
+      "label": "慕われる首領",
+      "inWork": {
+        "text": "部下に「ウルージ僧正」と呼ばれる。",
+        "claimIds": ["one-piece-urouge-w1"]
+      },
+      "inMyth": {
+        "text": "「ババ・ウルージ（父ウルージ）」と呼ばれた。",
+        "claimIds": ["one-piece-urouge-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実のウルージは腕を失ってもなお戦い続けた。作品のウルージも、傷を負うほど強くなる。直接の関係は確認できないが、印象の近い二人である。",
+      "claimIds": [
+        "one-piece-urouge-w1",
+        "one-piece-urouge-w2",
+        "one-piece-urouge-w3",
+        "one-piece-urouge-o1",
+        "one-piece-urouge-o2",
+        "one-piece-urouge-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ウルージ",
+        "claimIds": ["one-piece-urouge-w3"]
+      },
+      "inMyth": {
+        "text": "ウルージ",
+        "claimIds": ["one-piece-urouge-o1"]
+      }
+    },
+    {
+      "label": "呼ばれ方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "僧正",
+        "claimIds": ["one-piece-urouge-w1"]
+      },
+      "inMyth": {
+        "text": "父",
+        "claimIds": ["one-piece-urouge-o1"]
+      }
+    },
+    {
+      "label": "傷",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ダメージを力に変える",
+        "claimIds": ["one-piece-urouge-w2"]
+      },
+      "inMyth": {
+        "text": "左腕を失っても戦い続ける",
+        "claimIds": ["one-piece-urouge-o2"]
+      }
+    },
+    {
+      "label": "出身",
+      "verdict": "different",
+      "inWork": {
+        "text": "空島",
+        "claimIds": ["one-piece-urouge-w1"]
+      },
+      "inMyth": {
+        "text": "レスボス島",
+        "claimIds": ["one-piece-urouge-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-urouge-w1",
+      "text": "ウルージは破戒僧海賊団の船長で、「最悪の世代」の一人。異名は「怪僧」。空島出身の僧侶姿の巨漢で、部下から「ウルージ僧正」と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-urouge-w2",
+      "text": "受けたダメージに応じて力を増し、巨大化する能力者。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-urouge-w3",
+      "text": "名前の由来はバルバリア海賊ウルージ・バルバロッサである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-urouge-o1",
+      "text": "ウルージはレスボス島生まれの海賊で、スペインを追われたムスリムたちを北アフリカへ運んだことから「ババ・ウルージ（父ウルージ）」と呼ばれた。ヨーロッパではバルバロッサの名で知られた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、1504〜1510年の活動についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-urouge-o2",
+      "text": "ウルージは1512年の戦いで左腕を失った。のちにアルジェの君主となり、1518年、スペイン軍に追われるなか、取り残された部下のもとへ引き返して戦死したと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "左腕の喪失、最期についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-urouge-cmp",
+      "text": "傷と強さの結びつきは偶然の一致かもしれないが、不屈の首領という印象は共通している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "wikipedia-en-aruj-barbarossa"
+  ],
+  "articleIds": []
+}

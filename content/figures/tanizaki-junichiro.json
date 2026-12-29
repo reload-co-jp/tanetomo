@@ -1,0 +1,45 @@
+{
+  "id": "tanizaki-junichiro",
+  "slug": "tanizaki-junichiro",
+  "name": "谷崎潤一郎",
+  "reading": "たにざきじゅんいちろう",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1886〜1965年。『痴人の愛』『春琴抄』『細雪』などで知られる小説家。『細雪』は、大阪の旧家の姉妹の暮らしと、三女・雪子の縁談を描く長編。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "雪子の縁談"
+    },
+    {
+      "type": "paragraph",
+      "text": "『細雪』は、鶴子・幸子・雪子・妙子の四姉妹を中心とする物語です。三女の雪子にはたびたび縁談が持ち込まれますが、本人ははっきりした返事をしません。",
+      "claimIds": ["fg-tanizaki-junichiro-1", "fg-tanizaki-junichiro-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-tanizaki-junichiro-1",
+      "text": "『細雪』には鶴子・幸子・雪子・妙子の姉妹が登場する。",
+      "classification": "fact",
+      "sourceIds": ["tanizaki-sasameyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "下巻 冒頭近くの手紙の場面"
+    },
+    {
+      "id": "fg-tanizaki-junichiro-2",
+      "text": "雪子には縁談が持ち込まれるが、行くとも行かないともはっきりした返事をせず、「ふん」「はあ」と受け答えするだけである。",
+      "classification": "fact",
+      "sourceIds": ["tanizaki-sasameyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "下巻 冒頭近く"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["tanizaki-sasameyuki"]
+}

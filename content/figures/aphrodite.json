@@ -1,0 +1,46 @@
+{
+  "id": "aphrodite",
+  "slug": "aphrodite",
+  "name": "アフロディテ",
+  "reading": "あふろでぃて",
+  "originalName": "Ἀφροδίτη",
+  "alternativeNames": ["アプロディテ", "ウェヌス", "ヴィーナス"],
+  "type": "god",
+  "roles": ["美と愛の女神"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話の美と愛の女神で、オリュンポス十二神の一柱。『神統記』では、天空神ウラノスの体の一部が海に落ち、そこに生じた泡から生まれたと語られる。ローマ神話のウェヌス（ヴィーナス）にあたる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "泡から生まれた女神"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』によれば、アフロディテは海の白い泡の中で育ち、キュプロス島に上がると足もとに草が生えました。『イリアス』では戦場で人間のディオメデスに傷を負わされ、ゼウスから、戦いではなく結婚の営みを受けもつよう諭されます。",
+      "claimIds": ["fg-aphrodite-1", "fg-aphrodite-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-aphrodite-1",
+      "text": "アフロディテは海に漂う白い泡の中で育ち、キュプロス島に上がった。その足もとには草が生えた。乙女のささやき、ほほえみ、欺き、甘い喜びと愛を受けもつ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』190–206行"
+    },
+    {
+      "id": "fg-aphrodite-2",
+      "text": "ゼウスは傷を負ったアフロディテに、結婚の営みに心を配り、戦いはアレスとアテナに任せるように言う。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.426–430"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hesiod-theogony", "homer-iliad"]
+}

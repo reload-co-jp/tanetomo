@@ -1,0 +1,174 @@
+{
+  "id": "record-of-ragnarok-heimdall",
+  "slug": "record-of-ragnarok-heimdall",
+  "name": "ヘイムダル",
+  "reading": "へいむだる",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "世界の終わりを告げる角笛が、試合開始の合図になる。実況役ヘイムダルは、北欧神話で「ラグナロク」の始まりを知らせる神その人だ。",
+    "claimIds": [
+      "record-of-ragnarok-heimdall-w1",
+      "record-of-ragnarok-heimdall-w2",
+      "record-of-ragnarok-heimdall-o1",
+      "record-of-ragnarok-heimdall-o2"
+    ]
+  },
+  "description": {
+    "text": "「終末の番人」と謳われる北欧の神。闘士を紹介し、試合の進行と実況を務める。",
+    "claimIds": ["record-of-ragnarok-heimdall-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "北欧神話のヘイムダル本人として登場する。角笛ギャラルホルンとラグナロクの始まりを告げる役割を、試合の開始を告げる司会者に置きかえている。",
+    "claimIds": [
+      "record-of-ragnarok-heimdall-w1",
+      "record-of-ragnarok-heimdall-w2",
+      "record-of-ragnarok-heimdall-o1",
+      "record-of-ragnarok-heimdall-o2",
+      "record-of-ragnarok-heimdall-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "heimdall",
+      "label": "終末を告げる番人",
+      "inWork": {
+        "text": "「終末の番人」として試合を進行する。",
+        "claimIds": ["record-of-ragnarok-heimdall-w1"]
+      },
+      "inMyth": {
+        "text": "神々の番人で、ラグナロクの始まりを告げる。",
+        "claimIds": [
+          "record-of-ragnarok-heimdall-o1",
+          "record-of-ragnarok-heimdall-o2"
+        ]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "heimdall",
+      "label": "ギャラルホルン",
+      "inWork": {
+        "text": "角笛の音が試合開始の合図となる。",
+        "claimIds": ["record-of-ragnarok-heimdall-w2"]
+      },
+      "inMyth": {
+        "text": "角笛の音はすべての世界に響く。",
+        "claimIds": ["record-of-ragnarok-heimdall-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のギャラルホルンは、神々に最後の戦いの始まりを知らせる音である。作品のラグナロクは一対一の試合で、同じ角笛が13回の戦いの始まりを告げる。",
+      "claimIds": [
+        "record-of-ragnarok-heimdall-w1",
+        "record-of-ragnarok-heimdall-w2",
+        "record-of-ragnarok-heimdall-o1",
+        "record-of-ragnarok-heimdall-o2",
+        "record-of-ragnarok-heimdall-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "角笛",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "試合開始の合図",
+        "claimIds": ["record-of-ragnarok-heimdall-w2"]
+      },
+      "inMyth": {
+        "text": "最後の戦いを知らせる",
+        "claimIds": ["record-of-ragnarok-heimdall-o2"]
+      }
+    },
+    {
+      "label": "役割",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "司会と実況",
+        "claimIds": ["record-of-ragnarok-heimdall-w1"]
+      },
+      "inMyth": {
+        "text": "神々の番人",
+        "claimIds": ["record-of-ragnarok-heimdall-o1"]
+      }
+    },
+    {
+      "label": "ラグナロク",
+      "verdict": "different",
+      "inWork": {
+        "text": "一対一の試合を進行する",
+        "claimIds": ["record-of-ragnarok-heimdall-w1"]
+      },
+      "inMyth": {
+        "text": "自らも戦い、ロキと相討ち",
+        "claimIds": ["record-of-ragnarok-heimdall-o2"]
+      }
+    },
+    {
+      "label": "予備の角笛",
+      "verdict": "original",
+      "inWork": {
+        "text": "懐に予備を隠し持つ",
+        "claimIds": ["record-of-ragnarok-heimdall-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-heimdall-w1",
+      "text": "ヘイムダルは「終末の番人」と謳われる北欧神話の神で、闘士の紹介と試合の司会進行・実況を務める。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-heimdall-w2",
+      "text": "ギャラルホルンを吹く音が試合開始の合図となる。予備の角笛もいくつか隠し持っている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-heimdall-o1",
+      "text": "ヘイムダルは天の端で橋を巨人から守る神々の番人で、鳥よりも少ない眠りで足り、昼も夜も百里先を見て、草や羊毛の伸びる音まで聞く。角笛ギャラルホルンの音はすべての世界に響く。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 27章"
+    },
+    {
+      "id": "record-of-ragnarok-heimdall-o2",
+      "text": "ラグナロクのとき、ヘイムダルは立ち上がってギャラルホルンを力いっぱい吹き、すべての神々を目覚めさせる。ロキとは相討ちになる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章"
+    },
+    {
+      "id": "record-of-ragnarok-heimdall-cmp",
+      "text": "見通す目と響き渡る角笛をもつ神は、遠くまで試合を伝える実況役にぴったりの配役といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "raiden-tameemon",
+  "slug": "raiden-tameemon",
+  "name": "雷電爲右エ門",
+  "reading": "らいでんためえもん",
+  "alternativeNames": ["雷電為右衛門"],
+  "type": "historical",
+  "roles": ["力士", "大関"],
+  "mythologyIds": ["early-modern-japan"],
+  "description": "江戸時代の大相撲力士（1767〜1825年）。信濃国大石村の出身で、本名は関太郎吉。21年間で254勝10敗、勝率9割6分2厘を残し、史上最強の力士ともいわれる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "十度しか負けなかった大関"
+    },
+    {
+      "type": "paragraph",
+      "text": "雷電は信濃国の農家に生まれ、江戸の本場所で35場所を戦って、黒星はわずか10でした。あまりの強さに「鉄砲」「張り手」「閂」「鯖折り」を禁じられたという話が伝わりますが、事実かどうかは疑わしいとされます。",
+      "claimIds": ["fg-raiden-tameemon-1", "fg-raiden-tameemon-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-raiden-tameemon-1",
+      "text": "雷電は信濃国大石村（現在の長野県東御市）に生まれ、本名を関太郎吉という。江戸本場所に35場所出場し、254勝10敗、勝率.962を残した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-raiden-tameemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「主な成績」",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-raiden-tameemon-2",
+      "text": "あまりの強さに「鉄砲（突っ張り）」「張り手」「閂」「鯖折り」を禁じ手にされたという話が伝わるが、真実性には疑問が強い。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-raiden-tameemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "禁じ手の逸話についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-raiden-tameemon"]
+}

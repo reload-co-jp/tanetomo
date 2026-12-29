@@ -1,0 +1,47 @@
+{
+  "id": "shakyamuni",
+  "slug": "shakyamuni",
+  "name": "釈迦",
+  "reading": "しゃか",
+  "alternativeNames": ["ゴータマ・シッダールタ", "ブッダ", "仏陀"],
+  "type": "historical",
+  "roles": ["仏教の開祖"],
+  "mythologyIds": ["buddhist"],
+  "description": "仏教の開祖。釈迦族の王子ゴータマ・シッダールタとして生まれ、29歳で出家し、菩提樹の下で悟りを開いたと伝えられる。誕生のときに「天上天下唯我独尊」と唱えたという話で知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "城を出た王子"
+    },
+    {
+      "type": "paragraph",
+      "text": "伝承によれば、釈迦は城の外で老人・病人・死者・出家者に出会い、何不自由ない王族の暮らしでは苦しみを越えられないと考えました。29歳で城を抜け出し、苦行ののち、菩提樹の下で悟りを開きます。",
+      "claimIds": ["fg-shakyamuni-1", "fg-shakyamuni-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-shakyamuni-1",
+      "text": "釈迦は王族としての安逸な暮らしでは苦を克服できないと考え、29歳で出家した。のちにピッパラ樹（菩提樹）の下で悟りを開いたとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「出家」「悟り」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-shakyamuni-2",
+      "text": "生まれたばかりの釈迦が七歩歩き、右手で天を、左手で地を指して「天上天下唯我独尊」と唱えたという伝承がある。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "誕生についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-shaka"]
+}

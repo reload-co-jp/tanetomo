@@ -1804,5 +1804,156 @@
     "url": "https://www.gutenberg.org/ebooks/10",
     "urlLabel": "Project Gutenberg",
     "notes": "『イザヤ書』『エゼキエル書』『ダニエル書』や新約聖書の各書の確認に使用。箇所は書名と「章:節」で示す。"
+  },
+  {
+    "id": "nakajima-sangetsuki",
+    "title": "山月記",
+    "author": "中島敦",
+    "type": "primary",
+    "publishedPeriod": "1942年（『文學界』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/000119/card624.html",
+    "urlLabel": "青空文庫",
+    "notes": "虎に変わった詩人・李徴の物語。唐代の説話『人虎伝』を下敷きにしている。"
+  },
+  {
+    "id": "dazai-ningen-shikkaku",
+    "title": "人間失格",
+    "author": "太宰治",
+    "type": "primary",
+    "publishedPeriod": "1948年（『展望』連載）",
+    "url": "https://www.aozora.gr.jp/cards/000035/card301.html",
+    "urlLabel": "青空文庫",
+    "notes": "大庭葉蔵の三つの手記からなる長編小説。"
+  },
+  {
+    "id": "akutagawa-rashomon",
+    "title": "羅生門",
+    "author": "芥川龍之介",
+    "type": "primary",
+    "publishedPeriod": "1915年（『帝国文学』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/000879/card127.html",
+    "urlLabel": "青空文庫",
+    "notes": "平安時代の荒れた京都を舞台に、職を失った下人と老婆の出会いを描く短編。"
+  },
+  {
+    "id": "miyazawa-ame-nimo-makezu",
+    "title": "〔雨ニモマケズ〕",
+    "author": "宮沢賢治",
+    "type": "primary",
+    "publishedPeriod": "1931年頃（手帳に記された遺稿）",
+    "url": "https://www.aozora.gr.jp/cards/000081/card45630.html",
+    "urlLabel": "青空文庫",
+    "notes": "没後に手帳から見つかった詩。"
+  },
+  {
+    "id": "yosano-koigoromo",
+    "title": "恋衣",
+    "author": "山川登美子・増田雅子・与謝野晶子",
+    "type": "primary",
+    "publishedPeriod": "1905年",
+    "url": "https://www.aozora.gr.jp/cards/000318/card2086.html",
+    "urlLabel": "青空文庫",
+    "notes": "三人の合著の詩歌集。与謝野晶子の詩「君死にたまふことなかれ」を収める。"
+  },
+  {
+    "id": "kyoka-yashagaike",
+    "title": "夜叉ヶ池",
+    "author": "泉鏡花",
+    "type": "primary",
+    "publishedPeriod": "1913年（『演芸倶楽部』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/000050/card3407.html",
+    "urlLabel": "青空文庫",
+    "notes": "越前の山中の池に住む竜神・白雪の物語を描く戯曲。"
+  },
+  {
+    "id": "nakahara-yagi-no-uta",
+    "title": "山羊の歌",
+    "author": "中原中也",
+    "type": "primary",
+    "publishedPeriod": "1934年",
+    "url": "https://www.aozora.gr.jp/cards/000026/card894.html",
+    "urlLabel": "青空文庫",
+    "notes": "中原中也の第一詩集。「汚れつちまつた悲しみに……」を収める。"
+  },
+  {
+    "id": "ozaki-konjiki-yasha",
+    "title": "金色夜叉",
+    "author": "尾崎紅葉",
+    "type": "primary",
+    "publishedPeriod": "1897〜1902年（『読売新聞』連載）",
+    "url": "https://www.aozora.gr.jp/cards/000091/card522.html",
+    "urlLabel": "青空文庫",
+    "notes": "許嫁に裏切られて高利貸しになった間貫一を描く未完の長編小説。"
+  },
+  {
+    "id": "kajii-lemon",
+    "title": "檸檬",
+    "author": "梶井基次郎",
+    "type": "primary",
+    "publishedPeriod": "1925年（『青空』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/000074/card424.html",
+    "urlLabel": "青空文庫",
+    "notes": "一つの檸檬を書店の棚に置いて立ち去る「私」を描く短編。"
+  },
+  {
+    "id": "yumeno-dogra-magra",
+    "title": "ドグラ・マグラ",
+    "author": "夢野久作",
+    "type": "primary",
+    "publishedPeriod": "1935年",
+    "url": "https://www.aozora.gr.jp/cards/000096/card2093.html",
+    "urlLabel": "青空文庫",
+    "notes": "記憶を失って精神病科の一室で目を覚ました「私」を描く長編小説。"
+  },
+  {
+    "id": "ogai-vita-sexualis",
+    "title": "ヰタ・セクスアリス",
+    "author": "森鴎外",
+    "type": "primary",
+    "publishedPeriod": "1909年（『昴』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/000129/card695.html",
+    "urlLabel": "青空文庫",
+    "notes": "哲学者の金井湛が、自分の性欲の歴史を書きとめる小説。"
+  },
+  {
+    "id": "ango-darakuron",
+    "title": "堕落論",
+    "author": "坂口安吾",
+    "type": "primary",
+    "publishedPeriod": "1946年（『新潮』掲載）",
+    "url": "https://www.aozora.gr.jp/cards/001095/card42620.html",
+    "urlLabel": "青空文庫",
+    "notes": "敗戦後の日本で「堕ちよ」と説いた評論。"
+  },
+  {
+    "id": "fukuzawa-gakumon-no-susume",
+    "title": "学問のすすめ",
+    "author": "福沢諭吉",
+    "type": "primary",
+    "publishedPeriod": "1872〜1876年",
+    "url": "https://www.aozora.gr.jp/cards/000296/card47061.html",
+    "urlLabel": "青空文庫",
+    "notes": "全17編の啓蒙書。「天は人の上に人を造らず」の一節で始まる。"
+  },
+  {
+    "id": "tanizaki-sasameyuki",
+    "title": "細雪（下巻）",
+    "author": "谷崎潤一郎",
+    "type": "primary",
+    "publishedPeriod": "1947〜1948年（『婦人公論』連載）",
+    "url": "https://www.aozora.gr.jp/cards/001383/card57394.html",
+    "urlLabel": "青空文庫",
+    "notes": "大阪の旧家・蒔岡家の四姉妹を描く長編小説の下巻。"
+  },
+  {
+    "id": "saxo-gesta-danorum",
+    "title": "デーン人の事績（最初の9巻）",
+    "originalTitle": "Gesta Danorum",
+    "author": "サクソ・グラマティクス",
+    "type": "primary",
+    "publishedPeriod": "13世紀初め",
+    "url": "https://www.gutenberg.org/ebooks/1150",
+    "urlLabel": "Project Gutenberg（Oliver Elton 英訳）",
+    "notes": "デンマークの伝説と歴史をまとめたラテン語の書。箇所は巻で示す。『デンマーク人の事績』とも訳される。"
   }
 ]

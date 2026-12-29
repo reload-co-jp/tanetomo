@@ -1,0 +1,45 @@
+{
+  "id": "edogawa-rampo",
+  "slug": "edogawa-rampo",
+  "name": "江戸川乱歩",
+  "reading": "えどがわらんぽ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["edogawa-rampo"],
+  "description": "1894〜1965年。名探偵明智小五郎や怪人二十面相を生んだ、日本の探偵小説の先駆者。「D坂の殺人事件」で明智を初めて登場させた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "心の奥底を見抜く探偵"
+    },
+    {
+      "type": "paragraph",
+      "text": "「D坂の殺人事件」の明智小五郎は、一番いい探偵法は、心理的に人の心の奥底を見抜くことだと語ります。物の形に残った手がかりより、人の心を読むことを重んじる探偵です。",
+      "claimIds": ["fg-edogawa-rampo-1", "fg-edogawa-rampo-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-edogawa-rampo-1",
+      "text": "「D坂の殺人事件」の明智小五郎は、一番いい探偵法は、心理的に人の心の奥底を見抜くことだと語る。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "（下）推理"
+    },
+    {
+      "id": "fg-edogawa-rampo-2",
+      "text": "同作には、当時の名探偵という噂の高い小林刑事が登場し、現場を捜索するが、事件は不可解とされた。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "（上）事実"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["rampo-d-zaka"]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bungo-stray-dogs",
+  "slug": "bungo-stray-dogs",
+  "title": "文豪ストレイドッグス",
+  "reading": "ぶんごうすとれいどっぐす",
+  "type": "manga",
+  "mediaTypes": ["anime"],
+  "author": "朝霧カフカ（原作）・春河35（漫画）",
+  "period": "2013〜2026年（第一部、『ヤングエース』連載）",
+  "description": "太宰治や芥川龍之介など、文豪の名をもつ異能力者たちがヨコハマで戦う漫画作品。2016年にテレビアニメ化。登場人物の異能力には、「人間失格」「羅生門」「月下獣」など、同じ名の作家の作品にちなむ名前がつけられている。",
+  "world": "舞台はヨコハマ。普通の人にはない不思議な力「異能力」をもつ人々がいます。昼と夜のあいだで難事件を扱う「武装探偵社」と、裏社会を支配する「ポートマフィア」が、街をめぐって対立しています。\n\n登場人物の多くは、中島敦、太宰治、芥川龍之介といった文豪と同じ名前をもちます。異能力の名前や性質は、その作家の作品にちなんでいます。",
+  "synopsis": "孤児院を追われ、行き場をなくした中島敦は、川を流れていた太宰治を助けます。太宰は武装探偵社の一員で、街を騒がせる「人食い虎」を探していました。捜索を手伝ううちに、敦は自分こそがその虎だと知ります。\n\n敦は探偵社の仲間に迎えられますが、その身には多額の懸賞金がかけられていました。ポートマフィアの芥川龍之介が、敦を狙って動き始めます。",
+  "highlights": [
+    {
+      "title": "虎になる少年と『山月記』",
+      "text": "中島敦の『山月記』は、詩人の李徴が虎に変わる物語です。同じ名をもつ作品の主人公も、異能力「月下獣」で虎に姿を変えます。"
+    },
+    {
+      "title": "作品の題名が異能力になる",
+      "text": "太宰治の「人間失格」、芥川龍之介の「羅生門」、谷崎潤一郎の「細雪」。作家の代表作の題名が、そのまま異能力の名前になっています。"
+    },
+    {
+      "title": "異能をもたない名探偵・江戸川乱歩",
+      "text": "探偵小説の先駆者の名をもつ乱歩は、異能力者のなかで唯一、推理の力だけで事件を解きます。名探偵を生んだ作家自身が、名探偵になりました。"
+    }
+  ],
+  "mythologyIds": ["modern-japanese-literature", "edogawa-rampo"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "nakajima-sangetsuki",
+    "dazai-ningen-shikkaku",
+    "akutagawa-rashomon",
+    "miyazawa-ame-nimo-makezu",
+    "yosano-koigoromo",
+    "kyoka-yashagaike",
+    "nakahara-yagi-no-uta",
+    "ozaki-konjiki-yasha",
+    "kajii-lemon",
+    "yumeno-dogra-magra",
+    "ogai-vita-sexualis",
+    "ango-darakuron",
+    "fukuzawa-gakumon-no-susume",
+    "tanizaki-sasameyuki",
+    "rampo-d-zaka"
+  ],
+  "imageIds": []
+}

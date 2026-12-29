@@ -1,0 +1,169 @@
+{
+  "id": "bungo-stray-dogs-rampo",
+  "slug": "bungo-stray-dogs-rampo",
+  "name": "江戸川乱歩",
+  "reading": "えどがわらんぽ",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "探偵社でただひとり、異能をもたない名探偵。江戸川乱歩の「超推理」は、超能力ではなく、並外れた観察と推理の力である。",
+    "claimIds": [
+      "bungo-stray-dogs-rampo-w1",
+      "bungo-stray-dogs-rampo-w2",
+      "bungo-stray-dogs-rampo-o1",
+      "bungo-stray-dogs-rampo-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社を支える名探偵。眼鏡をかけると真相を見抜く「超推理」を使う、子どもっぽい26歳。",
+    "claimIds": ["bungo-stray-dogs-rampo-w1", "bungo-stray-dogs-rampo-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は、明智小五郎を生んだ小説家・江戸川乱歩と同じ。",
+    "claimIds": ["bungo-stray-dogs-rampo-w1"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "名探偵を生み出した作家の名を、名探偵自身に与えている。ほかの登場人物の異能が作品名から取られているのに対し、乱歩の「超推理」は異能ではなく、推理力そのものである。",
+    "claimIds": [
+      "bungo-stray-dogs-rampo-w1",
+      "bungo-stray-dogs-rampo-w2",
+      "bungo-stray-dogs-rampo-o1",
+      "bungo-stray-dogs-rampo-o2",
+      "bungo-stray-dogs-rampo-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "edogawa-rampo",
+      "label": "心を見抜く推理",
+      "inWork": {
+        "text": "被害者や犯人の心情まで見抜く。",
+        "claimIds": ["bungo-stray-dogs-rampo-w1", "bungo-stray-dogs-rampo-w2"]
+      },
+      "inMyth": {
+        "text": "明智は、心の奥底を見抜くのが一番の探偵法だと語る。",
+        "claimIds": ["bungo-stray-dogs-rampo-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "edogawa-rampo",
+      "label": "名探偵",
+      "inWork": {
+        "text": "警察に「不要」と言うほど自信に満ちる。",
+        "claimIds": ["bungo-stray-dogs-rampo-w1"]
+      },
+      "inMyth": {
+        "text": "名探偵と噂される刑事の捜索でも事件は解けない。",
+        "claimIds": ["bungo-stray-dogs-rampo-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "警察の手に負えない謎を、一人の探偵が人の心を読んで解く。明智小五郎の探偵像は、作者の名をもつ人物に引き継がれている。",
+      "claimIds": [
+        "bungo-stray-dogs-rampo-w1",
+        "bungo-stray-dogs-rampo-w2",
+        "bungo-stray-dogs-rampo-o1",
+        "bungo-stray-dogs-rampo-o2",
+        "bungo-stray-dogs-rampo-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "推理の方法",
+      "verdict": "common",
+      "inWork": {
+        "text": "人の心情まで見抜く",
+        "claimIds": ["bungo-stray-dogs-rampo-w1"]
+      },
+      "inMyth": {
+        "text": "心の奥底を見抜く",
+        "claimIds": ["bungo-stray-dogs-rampo-o1"]
+      }
+    },
+    {
+      "label": "警察との関係",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「警察は不要」と言い放つ",
+        "claimIds": ["bungo-stray-dogs-rampo-w1"]
+      },
+      "inMyth": {
+        "text": "刑事の捜索では解けない",
+        "claimIds": ["bungo-stray-dogs-rampo-o2"]
+      }
+    },
+    {
+      "label": "推理する人",
+      "verdict": "different",
+      "inWork": {
+        "text": "乱歩本人",
+        "claimIds": ["bungo-stray-dogs-rampo-w1"]
+      },
+      "inMyth": {
+        "text": "乱歩が書いた明智小五郎",
+        "claimIds": ["bungo-stray-dogs-rampo-o1"]
+      }
+    },
+    {
+      "label": "眼鏡",
+      "verdict": "original",
+      "inWork": {
+        "text": "かけると「超推理」が始まる",
+        "claimIds": ["bungo-stray-dogs-rampo-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-rampo-w1",
+      "text": "江戸川乱歩は武装探偵社の26歳の探偵。一見しただけで事件から人の過去や心情まで見抜き、警察は不要だという発言もする。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-rampo-w2",
+      "text": "「超推理」は、福沢からもらった眼鏡をかけて事件の真相を解明する力。実際は人並み外れた推理力であり、異能ではない。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-rampo-o1",
+      "text": "「D坂の殺人事件」の明智小五郎は、一番いい探偵法は、心理的に人の心の奥底を見抜くことだと語る。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "（下）推理"
+    },
+    {
+      "id": "bungo-stray-dogs-rampo-o2",
+      "text": "同作には、当時の名探偵という噂の高い小林刑事が登場し、現場を捜索するが、事件は不可解とされた。",
+      "classification": "fact",
+      "sourceIds": ["rampo-d-zaka"],
+      "verificationStatus": "verified",
+      "sourceLocation": "（上）事実"
+    },
+    {
+      "id": "bungo-stray-dogs-rampo-cmp",
+      "text": "異能者だらけの探偵社で、推理だけで立つ人物に「乱歩」の名を与えたことは、探偵小説への敬意の表れと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "rampo-d-zaka"
+  ],
+  "articleIds": []
+}

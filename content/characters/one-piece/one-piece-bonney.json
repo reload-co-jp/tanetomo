@@ -1,0 +1,180 @@
+{
+  "id": "one-piece-bonney",
+  "slug": "one-piece-bonney",
+  "name": "ジュエリー・ボニー",
+  "reading": "じゅえりーぼにー",
+  "workId": "one-piece",
+  "hook": {
+    "text": "男ばかりの海賊の世界で、最後まで甲板に残って戦った女がいた。「大喰らい」のボニーの名は、その女海賊アン・ボニーから来ている。",
+    "claimIds": [
+      "one-piece-bonney-w1",
+      "one-piece-bonney-w2",
+      "one-piece-bonney-w3",
+      "one-piece-bonney-o1",
+      "one-piece-bonney-o2"
+    ]
+  },
+  "description": {
+    "text": "ボニー海賊団の船長で「最悪の世代」の一人。桃色の髪の大食いで、年齢を操る。",
+    "claimIds": ["one-piece-bonney-w1", "one-piece-bonney-w2"]
+  },
+  "nameOrigin": {
+    "text": "女海賊アン・ボニーに由来する。",
+    "claimIds": ["one-piece-bonney-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "名前と、荒々しい女海賊という像を受け継ぐ。年齢を変える力や大食いの性格は作品独自の設定。",
+    "claimIds": [
+      "one-piece-bonney-w1",
+      "one-piece-bonney-w2",
+      "one-piece-bonney-w3",
+      "one-piece-bonney-o1",
+      "one-piece-bonney-o2",
+      "one-piece-bonney-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "anne-bonny",
+      "label": "アン・ボニー",
+      "inWork": {
+        "text": "名前は「ボニー」。",
+        "claimIds": ["one-piece-bonney-w3"]
+      },
+      "inMyth": {
+        "text": "カリブ海の女海賊アン・ボニー。",
+        "claimIds": ["one-piece-bonney-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "anne-bonny",
+      "label": "女海賊",
+      "inWork": {
+        "text": "海賊団を率いる女船長。",
+        "claimIds": ["one-piece-bonney-w1"]
+      },
+      "inMyth": {
+        "text": "ラカムの船で、最後まで甲板に残って戦った。",
+        "claimIds": ["one-piece-bonney-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アン・ボニーは男の船長の一味に加わっていた。作品のボニーは自分の海賊団を率い、「超新星」の一人に数えられる船長である。",
+      "claimIds": [
+        "one-piece-bonney-w1",
+        "one-piece-bonney-w2",
+        "one-piece-bonney-w3",
+        "one-piece-bonney-o1",
+        "one-piece-bonney-o2",
+        "one-piece-bonney-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ボニー",
+        "claimIds": ["one-piece-bonney-w3"]
+      },
+      "inMyth": {
+        "text": "ボニー",
+        "claimIds": ["one-piece-bonney-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "海賊団を率いる船長",
+        "claimIds": ["one-piece-bonney-w1"]
+      },
+      "inMyth": {
+        "text": "ラカムの一味の海賊",
+        "claimIds": ["one-piece-bonney-o1"]
+      }
+    },
+    {
+      "label": "気性",
+      "verdict": "common",
+      "inWork": {
+        "text": "口が悪く豪快",
+        "claimIds": ["one-piece-bonney-w1"]
+      },
+      "inMyth": {
+        "text": "誰よりも果敢と証言される",
+        "claimIds": ["one-piece-bonney-o1"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "人や物の年齢を操る",
+        "claimIds": ["one-piece-bonney-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-bonney-w1",
+      "text": "ジュエリー・ボニーはボニー海賊団の船長で、「最悪の世代」の一人に数えられる女海賊。異名は「大喰らい」。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bonney-w2",
+      "text": "「トシトシの実」の能力者で、人や物の年齢を自在に操り、相手を子どもや老人に変える。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bonney-w3",
+      "text": "名前の由来は女海賊アン・ボニーである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-bonney-o1",
+      "text": "ラカムの船が捕らえられたとき、甲板に残ったのはメアリ・リードとアン・ボニーともう一人だけだった。危険な企てにこの二人ほど果敢な者はいなかったと証言された。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第7章に続くメアリ・リードの伝記"
+    },
+    {
+      "id": "one-piece-bonney-o2",
+      "text": "アン・ボニーは処刑される前のラカムに、男らしく戦っていれば犬のように吊るされずに済んだものを、と言った。自身は出産まで獄に置かれて刑を何度も猶予され、その後の消息はわからないが、処刑はされなかった。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』アン・ボニーの伝記の末尾"
+    },
+    {
+      "id": "one-piece-bonney-cmp",
+      "text": "その後の消息が不明なアン・ボニーと、年齢を変えて正体を隠せるボニーには、「捕まえきれない女」という共通の印象がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "johnson-general-history-pyrates"
+  ],
+  "articleIds": []
+}

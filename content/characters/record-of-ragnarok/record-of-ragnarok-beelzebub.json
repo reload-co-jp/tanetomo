@@ -1,0 +1,181 @@
+{
+  "id": "record-of-ragnarok-beelzebub",
+  "slug": "record-of-ragnarok-beelzebub",
+  "name": "ベルゼブブ",
+  "reading": "べるぜぶぶ",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "豊かさの神か、蝿の悪魔か。一つの名が二つの顔をもつのは、作品の設定だけではない。聖書の中でも、この名は異教の神から悪魔のかしらへと姿を変えている。",
+    "claimIds": [
+      "record-of-ragnarok-beelzebub-w1",
+      "record-of-ragnarok-beelzebub-w2",
+      "record-of-ragnarok-beelzebub-o1",
+      "record-of-ragnarok-beelzebub-o2"
+    ]
+  },
+  "description": {
+    "text": "第8回戦の神側闘士。黒ずくめの青年の姿をした「蝿の王」で、冥界で研究を続ける異形の神。",
+    "claimIds": [
+      "record-of-ragnarok-beelzebub-w1",
+      "record-of-ragnarok-beelzebub-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "聖書の悪魔ベルゼブブが神側の闘士として登場する。神と悪魔という二つの顔は聖書での扱いの変化に重なり、研究者という性格や死を望む心は作品独自の設定である。",
+    "claimIds": [
+      "record-of-ragnarok-beelzebub-w1",
+      "record-of-ragnarok-beelzebub-w2",
+      "record-of-ragnarok-beelzebub-o1",
+      "record-of-ragnarok-beelzebub-o2",
+      "record-of-ragnarok-beelzebub-cmp"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "beelzebub",
+      "label": "蝿の王",
+      "inWork": {
+        "text": "「蝿の王」と呼ばれる。",
+        "claimIds": ["record-of-ragnarok-beelzebub-w1"]
+      },
+      "inMyth": {
+        "text": "エクロンの神バアル・ゼブブの名をもつ。",
+        "claimIds": ["record-of-ragnarok-beelzebub-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "beelzebub",
+      "label": "神と悪魔の二つの顔",
+      "inWork": {
+        "text": "豊穣の守護神と蝿の悪魔、二つの顔をもつ。",
+        "claimIds": ["record-of-ragnarok-beelzebub-w2"]
+      },
+      "inMyth": {
+        "text": "異教の神であり、のちに「悪魔のかしら」とされた。",
+        "claimIds": [
+          "record-of-ragnarok-beelzebub-o1",
+          "record-of-ragnarok-beelzebub-o2"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "聖書のベルゼブブは名を呼ばれるだけで、自ら語る場面はない。作品はその空白に、呪われた者としての孤独と、自分を殺せる者を探す研究者の姿を描き込んだ。",
+      "claimIds": [
+        "record-of-ragnarok-beelzebub-w1",
+        "record-of-ragnarok-beelzebub-w2",
+        "record-of-ragnarok-beelzebub-o1",
+        "record-of-ragnarok-beelzebub-o2",
+        "record-of-ragnarok-beelzebub-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "バアル・ゼブブとも呼ばれる",
+        "claimIds": ["record-of-ragnarok-beelzebub-w2"]
+      },
+      "inMyth": {
+        "text": "エクロンの神バアル・ゼブブ",
+        "claimIds": ["record-of-ragnarok-beelzebub-o1"]
+      }
+    },
+    {
+      "label": "二面性",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "豊穣の神と蝿の悪魔",
+        "claimIds": ["record-of-ragnarok-beelzebub-w2"]
+      },
+      "inMyth": {
+        "text": "異教の神から悪魔のかしらへ",
+        "claimIds": [
+          "record-of-ragnarok-beelzebub-o1",
+          "record-of-ragnarok-beelzebub-o2"
+        ]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "神側の闘士",
+        "claimIds": ["record-of-ragnarok-beelzebub-w2"]
+      },
+      "inMyth": {
+        "text": "敵対する異教の神・悪魔",
+        "claimIds": [
+          "record-of-ragnarok-beelzebub-o1",
+          "record-of-ragnarok-beelzebub-o2"
+        ]
+      }
+    },
+    {
+      "label": "目的",
+      "verdict": "original",
+      "inWork": {
+        "text": "自分を殺せる者を探して研究する",
+        "claimIds": ["record-of-ragnarok-beelzebub-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-beelzebub-w1",
+      "text": "ベルゼブブは、黒ずくめの青年の姿をした謎多き「蝿の王」である。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「ベルゼブブ」"
+    },
+    {
+      "id": "record-of-ragnarok-beelzebub-w2",
+      "text": "第8回戦でニコラ・テスラと戦う神側の闘士。「豊穣の守護神」と「蝿の悪魔」という『バアル・ゼブブ』の二つの顔をもち、自分を殺してくれる者を探して研究を続ける。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-beelzebub-o1",
+      "text": "アハズヤ王は、病から回復するかをエクロンの神バアル・ゼブブに尋ねさせようと使者を送った。主の使いに命じられたエリヤは、イスラエルに神がいないためかとただした。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『列王記下』1:2–4"
+    },
+    {
+      "id": "record-of-ragnarok-beelzebub-o2",
+      "text": "ファリサイ派の人々は、イエスが悪霊を追い出すのは、悪魔のかしらベルゼブブの力によるのだと言った。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マタイによる福音書』12:24"
+    },
+    {
+      "id": "record-of-ragnarok-beelzebub-cmp",
+      "text": "バアルを古い豊穣の神とする理解を踏まえ、悪魔に落とされた神として描いたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "wikipedia-ja-record-of-ragnarok",
+    "kjv-bible"
+  ],
+  "articleIds": []
+}

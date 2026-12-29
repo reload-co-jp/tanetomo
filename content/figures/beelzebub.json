@@ -1,0 +1,46 @@
+{
+  "id": "beelzebub",
+  "slug": "beelzebub",
+  "name": "ベルゼブブ",
+  "reading": "べるぜぶぶ",
+  "originalName": "Ba‘al Zəḇūḇ",
+  "alternativeNames": ["バアル・ゼブブ", "蝿の王"],
+  "type": "demon",
+  "roles": ["悪魔", "蝿の王"],
+  "mythologyIds": ["biblical-tradition"],
+  "description": "聖書に登場する異教の神の名で、のちに悪魔の名となった。『列王記下』ではペリシテ人の町エクロンの神バアル・ゼブブとして、福音書では「悪魔のかしら」ベルゼブブとして現れる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "エクロンの神から悪魔へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "『列王記下』では、けがをしたアハズヤ王が、エクロンの神バアル・ゼブブに病が治るかを尋ねようと使者を送り、預言者エリヤにとがめられます。福音書では、イエスが悪魔のかしらベルゼブブの力で悪霊を追い出していると非難されました。",
+      "claimIds": ["fg-beelzebub-1", "fg-beelzebub-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-beelzebub-1",
+      "text": "アハズヤ王は、病から回復するかをエクロンの神バアル・ゼブブに尋ねさせようと使者を送った。主の使いに命じられたエリヤは、イスラエルに神がいないためかとただした。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『列王記下』1:2–4"
+    },
+    {
+      "id": "fg-beelzebub-2",
+      "text": "ファリサイ派の人々は、イエスが悪霊を追い出すのは、悪魔のかしらベルゼブブの力によるのだと言った。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マタイによる福音書』12:24"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["kjv-bible"]
+}
