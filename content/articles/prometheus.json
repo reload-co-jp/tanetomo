@@ -1,0 +1,323 @@
+{
+  "id": "prometheus",
+  "slug": "prometheus",
+  "title": "プロメテウスとは？火を盗んだ神話のあらすじと肝臓の罰、「プロメテウスの火」の意味を解説",
+  "shortTitle": "プロメテウスとは？",
+  "eyecatchText": "プロメテウス",
+  "description": "プロメテウスは、ゼウスから火を盗んで人間に与えたギリシャ神話の神。火を盗んだ理由、毎日肝臓を食われる罰、ヘラクレスによる解放までのあらすじと、「プロメテウスの火」の意味を原典から解説します。",
+  "lead": "人間のために天の火を盗み、岩山で鷲に肝臓を食われ続けた神。映画や小説の題名にもなるプロメテウスは、人類の恩人なのか、災いのもとなのか。じつは、答えは原典によって違います。",
+  "category": "gods-heroes",
+  "tags": [
+    "プロメテウス",
+    "ギリシャ神話",
+    "プロメテウスの火",
+    "ゼウス",
+    "パンドラ",
+    "ティタン"
+  ],
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["prometheus", "zeus", "pandora", "heracles"],
+  "mythologyIds": ["greek"],
+  "storyIds": [],
+  "workIds": ["hades-2", "immortals-fenyx-rising", "kaos"],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "hesiod-theogony",
+    "apollodorus-library",
+    "aeschylus-prometheus",
+    "hesiod-works-days",
+    "work-hades-2",
+    "work-immortals-fenyx-rising",
+    "work-kaos"
+  ],
+  "relatedArticleIds": ["pandoras-box", "zeus", "heracles", "olympian-gods"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "プロメテウスとは何の神？",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "プロメテウスは、ティタン神族のイアペトスの子です。悪知恵にたけ、ゼウスを相手に知恵比べを挑みました。火を盗んで人間に与えた神として知られます。",
+      "claimIds": ["pro-family", "pro-fire"]
+    },
+    {
+      "type": "table",
+      "caption": "プロメテウスの家族",
+      "head": ["関係", "名前"],
+      "rows": [
+        ["父", "イアペトス"],
+        ["母", "クリュメネ（『神統記』）"],
+        ["兄弟", "アトラス、メノイティオス、エピメテウス"],
+        ["子", "デウカリオン（大洪水を生きのびた人）"]
+      ],
+      "claimIds": ["pro-family", "pro-deucalion"]
+    },
+    {
+      "type": "paragraph",
+      "text": "名前は「先に考える者」と結びつけて理解されてきました。悲劇『縛られたプロメテウス』では、鎖につながれた彼に「その名は偽りだ、おまえこそ先見が要る」という皮肉が浴びせられます。",
+      "claimIds": ["pro-name"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "メコネで牛を切り分け、骨を脂で包んでゼウスを欺こうとする",
+        "怒ったゼウスが、人間から火を隠す",
+        "プロメテウスが茴香（ういきょう）の茎に火を隠して盗み、人間に与える",
+        "ゼウスは人間への報いとして、最初の女[パンドラ](/articles/pandoras-box/)を送る",
+        "プロメテウスは縛られ、鷲に肝臓を食われ続ける",
+        "[ヘラクレス](/articles/heracles/)が鷲を射落とし、解放する"
+      ],
+      "claimIds": [
+        "pro-mecone",
+        "pro-fire",
+        "pro-pandora",
+        "pro-liver",
+        "pro-heracles"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ火を盗んだのか",
+      "anchor": "why"
+    },
+    {
+      "type": "paragraph",
+      "text": "発端は、神々と人間が取り分をめぐって争ったメコネでの出来事でした。プロメテウスは、肉を牛の胃袋で隠して見ばえを悪くし、骨をつややかな脂で包んでゼウスに選ばせます。ゼウスはたくらみを見抜きながら骨を取り、怒って人間に火を与えませんでした。",
+      "claimIds": ["pro-mecone"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』と『仕事と日』は、この出来事を人間に苦しみが訪れた原因として語ります。ゼウスは火の代わりに「災い」としてパンドラを送りました。",
+      "claimIds": ["pro-pandora"]
+    },
+    {
+      "type": "paragraph",
+      "text": "いっぽう悲劇『縛られたプロメテウス』の彼は、人間の味方です。火のほかに、数、文字、家畜の使い方、船、薬、占いまで教えたと語ります。",
+      "claimIds": ["pro-gifts"]
+    },
+    {
+      "type": "table",
+      "caption": "原典で変わるプロメテウス像",
+      "head": ["資料", "描かれ方"],
+      "rows": [
+        ["ヘシオドス", "ゼウスを欺いた知恵者。その結果、人間に災いが届く"],
+        [
+          "『縛られたプロメテウス』",
+          "人間に火と技術を与えた恩人。暴君ゼウスに抗う"
+        ],
+        ["アポロドロス", "水と土から人間を作り、火を与えた"]
+      ],
+      "claimIds": ["pro-mecone", "pro-gifts", "pro-clay"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "肝臓を食われる罰",
+      "anchor": "punishment"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスはプロメテウスを鎖で縛り、翼の長い鷲を送りました。鷲は昼のあいだ不死の肝臓を食べ、夜になると同じ分だけ元に戻ります。アポロドロスによれば、場所はカウカソス山でした。",
+      "claimIds": ["pro-liver", "pro-caucasus"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "肝臓は本当に再生する",
+      "text": "人間の肝臓は、一部を失っても大きさを取り戻す力が強い臓器です。そのため神話と結びつけて紹介されることがありますが、確認した原典に医学的な説明はありません。古代の人が再生力を知っていたと断定はできません。",
+      "claimIds": ["pro-medical"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "最後はどうなった？ヘラクレスによる解放",
+      "anchor": "end"
+    },
+    {
+      "type": "paragraph",
+      "text": "鷲を倒したのは、ゼウスの息子ヘラクレスです。『神統記』は、わが子の名声が高まることを喜んだゼウスが怒りを収めたと語ります。アポロドロスによれば、プロメテウスはヘラクレスに、黄金の林檎を自分で取らずアトラスに取りに行かせるよう助言しました。",
+      "claimIds": ["pro-heracles", "pro-advice"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「プロメテウスの火」の意味",
+      "anchor": "meaning"
+    },
+    {
+      "type": "paragraph",
+      "text": "「プロメテウスの火」は、人間に大きな力をもたらす一方で、扱いを誤れば災いを招く技術のたとえに使われます。とくに原子力を指すことが多い言葉です。恩恵と災いが一組になっている点は、火とパンドラが続けて語られるヘシオドスの神話とよく重なります。小説[『フランケンシュタイン』](/sources/frankenstein/)の副題「現代のプロメテウス」も、この神話にちなみます。",
+      "claimIds": ["pro-idiom"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "プロメテウスが元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『Hades II』プロメテウス](/characters/hades-2-prometheus/)：幽閉の恨みを抱き、クロノスの側でオリュンポスを攻める",
+        "[『イモータルズ フィニクス ライジング』プロメテウス](/characters/immortals-fenyx-rising-prometheus/)：縛られたまま、予知の力で物語を語る",
+        "[『KAOS／カオス』プロメテウス](/characters/kaos-prometheus/)：長い年月をかけてゼウスを倒す計画を進める語り手"
+      ],
+      "claimIds": ["pro-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "プロメテウスは、火を盗んで人間に与えたティタンの子",
+        "罰として、毎日再生する肝臓を鷲に食われ続けた",
+        "ヘラクレスが鷲を倒し、苦しみから解放した",
+        "ヘシオドスでは災いの発端、悲劇では人類の恩人として描かれる"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "pro-family",
+      "text": "イアペトスとクリュメネの子はアトラス、メノイティオス、プロメテウス、エピメテウスである。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』507–511行"
+    },
+    {
+      "id": "pro-deucalion",
+      "text": "デウカリオンはプロメテウスの子で、父の助言で箱を作り、大洪水を生きのびた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』1.7.2"
+    },
+    {
+      "id": "pro-name",
+      "text": "「神々がおまえをプロメテウスと呼ぶのは偽りだ。おまえ自身に先見が必要だ」とクラトス（力）が言う。",
+      "classification": "fact",
+      "sourceIds": ["aeschylus-prometheus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『縛られたプロメテウス』85–87行"
+    },
+    {
+      "id": "pro-mecone",
+      "text": "メコネでプロメテウスは肉を胃袋で隠し、骨を脂で包んでゼウスを欺こうとした。ゼウスはたくらみに気づきながら骨を取り、怒って人間に火を与えなかった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』535–564行"
+    },
+    {
+      "id": "pro-fire",
+      "text": "プロメテウスは中空の茴香の茎に火を隠し、人間のために盗み出した。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "hesiod-works-days"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』565–569行 / 『仕事と日』50–52行"
+    },
+    {
+      "id": "pro-pandora",
+      "text": "ゼウスは火の代償として人間に災いを与えると告げ、神々に女を作らせて送った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『仕事と日』54–89行"
+    },
+    {
+      "id": "pro-liver",
+      "text": "ゼウスはプロメテウスを鎖で縛り、鷲に不死の肝臓を食わせた。肝臓は、昼に食われた分だけ夜に元に戻った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』521–525行"
+    },
+    {
+      "id": "pro-caucasus",
+      "text": "ゼウスの命でヘパイストスがプロメテウスをカウカソス山に釘づけにした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』1.7.1"
+    },
+    {
+      "id": "pro-clay",
+      "text": "プロメテウスは水と土から人間を作り、茴香の茎に隠した火を与えた。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』1.7.1"
+    },
+    {
+      "id": "pro-gifts",
+      "text": "プロメテウスは、火のほか、数、文字、家畜の使役、船、薬、占いの術を人間に授けたと語る。",
+      "classification": "fact",
+      "sourceIds": ["aeschylus-prometheus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『縛られたプロメテウス』252–256行、459–506行"
+    },
+    {
+      "id": "pro-heracles",
+      "text": "ヘラクレスが鷲を殺してプロメテウスを苦しみから解いた。ゼウスは息子の名声が高まるのをよしとし、怒りを収めた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』526–534行"
+    },
+    {
+      "id": "pro-advice",
+      "text": "プロメテウスはヘラクレスに、自分で林檎を取りに行かず、天を代わりに支えてアトラスを行かせるよう助言した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "アポロドロス『ビブリオテーケー』2.5.11"
+    },
+    {
+      "id": "pro-medical",
+      "text": "神話の肝臓の再生と、医学でいう肝臓の再生力との関係は、確認した原典からは判断できない。",
+      "classification": "editorial",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』521–525行 / 『ビブリオテーケー』1.7.1"
+    },
+    {
+      "id": "pro-idiom",
+      "text": "「プロメテウスの火」は、恩恵と危険をあわせもつ技術のたとえとして使われる。ヘシオドスの神話との重なりは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pro-works",
+      "text": "『Hades II』『イモータルズ フィニクス ライジング』『KAOS／カオス』のプロメテウスの設定。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2", "work-immortals-fenyx-rising", "work-kaos"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ],
+  "thumbnail": "figure-prometheus"
+}

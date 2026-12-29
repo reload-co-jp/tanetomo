@@ -1,0 +1,406 @@
+{
+  "id": "yamato-takeru",
+  "slug": "yamato-takeru",
+  "title": "ヤマトタケルとは？何をした人か、神話のあらすじと草薙剣、妻、死因、実在説を原典で解説",
+  "shortTitle": "ヤマトタケルとは？",
+  "eyecatchText": "ヤマトタケル",
+  "description": "ヤマトタケルノミコトは、熊襲と東国を平定したと伝わる景行天皇の皇子。女装の計略、草薙剣、妻オトタチバナヒメの入水、伊吹山での敗北、白鳥になった最期まで、『古事記』と『日本書紀』の違いとともに解説します。",
+  "lead": "女装して敵の首領を討ち、草薙剣で炎を切り抜け、最後は白い鳥になって飛び去った皇子。ヤマトタケルは「無敵の英雄」と思われがちですが、『古事記』が描くのは、父に疎まれて泣く若者の姿です。",
+  "category": "gods-heroes",
+  "tags": [
+    "ヤマトタケル",
+    "日本武尊",
+    "古事記",
+    "日本書紀",
+    "草薙剣",
+    "日本神話"
+  ],
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "status": "published",
+  "featured": false,
+  "figureIds": ["yamato-takeru"],
+  "mythologyIds": ["japanese"],
+  "storyIds": ["yamato-takeru-kusanagi"],
+  "workIds": ["yamato-takeru-1994", "nihon-tanjo", "persona-4"],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "kojiki",
+    "nihon-shoki",
+    "work-yamato-takeru-1994",
+    "work-nihon-tanjo",
+    "work-persona-4"
+  ],
+  "relatedArticleIds": [
+    "three-sacred-treasures",
+    "yamata-no-orochi",
+    "japanese-mythology-overview",
+    "japanese-gods"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマトタケルは何をした人？",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヤマトタケルは、第12代とされる景行天皇の皇子です。父の命令で西の熊襲（くまそ）を討ち、続いて東国を平定する旅に出て、帰り道で亡くなりました。",
+      "claimIds": ["yt-west", "yt-east", "yt-death"]
+    },
+    {
+      "type": "table",
+      "caption": "ヤマトタケルの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["本名", "小碓命（おうすのみこと）"],
+        ["漢字表記", "倭建命（『古事記』）、日本武尊（『日本書紀』）"],
+        ["父", "景行天皇"],
+        ["叔母", "倭比売命（やまとひめのみこと）。伊勢神宮に仕える"],
+        ["剣", "草薙剣"],
+        ["おもな妻", "弟橘比売命、美夜受比売、布多遅能伊理毘売命"]
+      ],
+      "claimIds": ["yt-names", "yt-east", "yt-wives"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "paragraph",
+      "text": "**1. 兄を殺し、父に恐れられる**　食事の席に出ない兄を「教えさとせ」と命じられた小碓命は、兄をつかみつぶし、手足をもいで捨ててしまいます。天皇はその荒々しさを恐れ、西の熊曾建（くまそたける）兄弟を討つよう命じました。",
+      "claimIds": ["yt-brother"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**2. 女装して熊曾建を討つ**　叔母の衣装で少女に化けて宴にまぎれこみ、兄弟を刺します。弟は死ぬまぎわに「倭建」の名を贈りました。帰りには出雲建と友になり、木の刀とすり替えて討ち取っています。",
+      "claimIds": ["yt-west", "yt-izumo"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**3. 東国へ**　帰るとすぐに東征を命じられました。「父は私が死ねばよいとお思いなのか」。伊勢で泣くヤマトタケルに、叔母は草薙剣と袋を授けます。",
+      "claimIds": ["yt-east"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**4. 火攻めを切り抜ける**　野に誘いこまれて火をつけられると、剣で草を刈り、袋の火打石で向かい火をつけて脱出しました。その地が焼津です。",
+      "claimIds": ["yt-fire"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**5. 妻の入水**　走水の海で波が荒れると、妻の弟橘比売命が身代わりに海へ入り、波を静めました。のちに坂の上で三度嘆いて言った「あづまはや（わが妻よ）」が、東国を「あづま」と呼ぶ由来とされます。",
+      "claimIds": ["yt-oto"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**6. 伊吹山で敗れる**　尾張の美夜受比売のもとに草薙剣を置いたまま、素手で伊吹山の神を倒しに向かいます。白い猪に出会い、「神の使いだろう。帰りに殺そう」と口にしました。じつはそれが神自身で、激しい氷雨に打たれて正気を失います。",
+      "claimIds": ["yt-ibuki"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**7. 白鳥になる**　足が動かなくなり、能煩野で故郷をしのぶ「倭は国のまほろば」の歌を詠んで亡くなりました。そして大きな白い鳥となり、浜へ向かって飛び去ります。",
+      "claimIds": ["yt-death", "yt-swan"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "『古事記』と『日本書紀』の違い",
+      "anchor": "difference"
+    },
+    {
+      "type": "table",
+      "caption": "二つの書物のヤマトタケル",
+      "head": ["場面", "『古事記』", "『日本書紀』"],
+      "rows": [
+        ["兄", "つかみつぶして殺す", "殺さない。兄は東征を恐れて逃げ隠れる"],
+        ["東征", "父に疎まれたと泣く", "自ら引き受け、雄々しく出発する"],
+        ["火攻めの地", "相武国", "駿河"],
+        ["伊吹山の神", "白い猪", "大蛇"],
+        ["父の反応", "最期を嘆く場面はない", "食事も味わえないほど嘆き悲しむ"]
+      ],
+      "claimIds": [
+        "yt-brother",
+        "yt-east",
+        "yt-fire",
+        "yt-ibuki",
+        "yt-ns-brother",
+        "yt-ns-fire",
+        "yt-ns-snake",
+        "yt-ns-grief"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』は孤独な若者の悲劇、『日本書紀』は天皇に仕える理想の将軍の物語。同じ人物とは思えないほど印象が違います。",
+      "claimIds": ["yt-cmp"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマトタケルの剣・草薙剣",
+      "anchor": "sword"
+    },
+    {
+      "type": "paragraph",
+      "text": "草薙剣は、[スサノオがヤマタノオロチの尾から見つけた剣](/articles/yamata-no-orochi/)で、[三種の神器](/articles/three-sacred-treasures/)の一つです。『日本書紀』は、もとの名を叢雲（むらくも）といい、ひとりでに抜けて草を薙ぎ払ったので「草薙」と名づけたという一説を伝えます。剣は尾張の熱田の社にあるとも記しています。",
+      "claimIds": ["yt-ns-fire", "yt-atsuta", "yt-orochi"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "ヤマタノオロチと戦ったのは誰？",
+      "text": "ヤマタノオロチを退治したのはスサノオです。映画などではヤマトタケルがオロチと戦うことがありますが、原典の二人をつなぐのは草薙剣です。",
+      "claimIds": ["yt-orochi"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマトタケルの死因",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』では、伊吹山の神が降らせた氷雨に打たれたあと、足が動かなくなり、病が急に重くなって亡くなります。『日本書紀』も、山を下りてから体に痛みが出たと記し、享年を三十としています。病名にあたる記述は、どちらにもありません。",
+      "claimIds": ["yt-ibuki", "yt-death", "yt-ns-grief"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマトタケルは実在した？",
+      "anchor": "real"
+    },
+    {
+      "type": "paragraph",
+      "text": "『古事記』『日本書紀』は皇子として記しますが、神が猪や蛇の姿で現れ、本人が白鳥になるなど、伝説の要素が濃い物語です。本記事で確認した範囲では、一人の人物として実在したことを裏づける同時代の史料は見つかっていません。",
+      "claimIds": ["yt-real"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゆかりの場所",
+      "anchor": "places"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**焼津**（静岡県）：火攻めの地とされる地名",
+        "**熱田神宮**（愛知県）：『日本書紀』が草薙剣のありかと記す「熱田の社」",
+        "**白鳥陵**：『日本書紀』は、伊勢の能褒野、大和の琴弾原、河内の旧市邑の三つを挙げる"
+      ],
+      "claimIds": ["yt-fire", "yt-atsuta", "yt-tombs"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマトタケルが元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[映画『ヤマトタケル』オウス](/characters/yamato-takeru-1994-ousu/)：ヤマタノオロチに変身したツクヨミと戦う",
+        "[映画『日本誕生』日本武尊](/characters/nihon-tanjo-yamato-takeru/)：父に警戒される皇子という『古事記』の筋を生かす",
+        "[『ペルソナ4』白鐘直斗](/characters/persona-4-naoto-shirogane/)：ペルソナの名がヤマトタケル"
+      ],
+      "claimIds": ["yt-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ヤマトタケルは、熊襲と東国を平定したと伝わる景行天皇の皇子",
+        "草薙剣で火攻めを逃れたが、剣を置いて向かった伊吹山で敗れた",
+        "『古事記』では父に疎まれた若者、『日本書紀』では忠実な将軍として描かれる",
+        "死後、白鳥となって飛び去ったと伝えられる"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "yt-names",
+      "text": "小碓命は『古事記』で倭建命、『日本書紀』で日本武尊と書かれる。",
+      "classification": "fact",
+      "sourceIds": ["kojiki", "nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇） / 『日本書紀』巻第七（景行天皇） 二年三月"
+    },
+    {
+      "id": "yt-brother",
+      "text": "小碓命は朝、厠に入った兄を捕らえてつかみつぶし、手足をもいで薦に包んで投げ捨てた。天皇はその荒々しさを恐れ、熊曾建の討伐に遣わした。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-west",
+      "text": "小碓命は叔母の衣装で少女に装い、宴で熊曾建兄弟を刺した。弟から「倭建御子」の名を献じられた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-izumo",
+      "text": "倭建命は出雲建と友になり、偽の木刀と太刀を取り替えたうえで討った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-east",
+      "text": "東征を命じられた倭建命は、天皇は自分が死ねばよいと思っているのかと叔母の倭比売命に泣いて訴え、草那芸剣と袋を授かった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-fire",
+      "text": "相武国で野火に囲まれ、剣で草を刈り、袋の火打石で向かい火をつけて逃れた。その地を焼津という。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-oto",
+      "text": "弟橘比売命が海に入ると波が静まった。のちに足柄の坂で倭建命は三度嘆いて「阿豆麻波夜」と言い、その国を阿豆麻と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-ibuki",
+      "text": "美夜受比売のもとに剣を置いて伊吹山の神を素手で討ちに行き、牛ほどの白い猪を神の使いと見誤って言挙げし、大氷雨に打ち惑わされた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-death",
+      "text": "足が動かなくなり、能煩野で国をしのぶ歌を詠み、病が急に重くなって亡くなった。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-swan",
+      "text": "死後、八尋の白い鳥となって天に翔け、浜に向かって飛び去った。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-wives",
+      "text": "倭建命の妻として、布多遅能伊理毘売命、弟橘比売命らが挙げられる。美夜受比売とも結ばれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇）"
+    },
+    {
+      "id": "yt-ns-brother",
+      "text": "『日本書紀』では、東征を命じられそうになった大碓皇子が驚いて草の中に隠れ、日本武尊が雄々しく名乗り出る。",
+      "classification": "variant",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 四十年七月"
+    },
+    {
+      "id": "yt-ns-fire",
+      "text": "『日本書紀』では火攻めの地は駿河。一説に、帯びていた剣の叢雲がひとりでに抜けて草を薙ぎ払ったので、草薙と名づけたという。",
+      "classification": "variant",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 四十年"
+    },
+    {
+      "id": "yt-ns-snake",
+      "text": "『日本書紀』では、膽吹山の神は大蛇に化けて道をふさぐ。",
+      "classification": "variant",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 四十年"
+    },
+    {
+      "id": "yt-ns-grief",
+      "text": "日本武尊は下山後に初めて体の痛みを覚え、能褒野で三十歳で亡くなった。天皇は眠れず、食べても味がせず、昼夜むせび泣いた。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 四十年"
+    },
+    {
+      "id": "yt-tombs",
+      "text": "白鳥は能褒野の陵から大和の琴弾原、河内の旧市邑へ飛び、時の人はこの三つの陵を白鳥陵と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 四十年"
+    },
+    {
+      "id": "yt-atsuta",
+      "text": "日本武尊が帯びた草薙剣は、尾張国年魚市郡の熱田社にある。",
+      "classification": "fact",
+      "sourceIds": ["nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『日本書紀』巻第七（景行天皇） 五十一年八月"
+    },
+    {
+      "id": "yt-orochi",
+      "text": "須佐之男命はヤマタノオロチを斬り、尾から出た草那芸之大刀を天照大御神に献上した。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（八俣の大蛇）"
+    },
+    {
+      "id": "yt-cmp",
+      "text": "『古事記』は父に疎まれる若者の悲劇、『日本書紀』は天皇に忠実な将軍の物語という性格が強い。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki", "nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇） / 『日本書紀』巻第七（景行天皇）"
+    },
+    {
+      "id": "yt-real",
+      "text": "記紀の記事には神の変身や白鳥への変化など伝説的な要素が含まれ、本記事の調査では実在を裏づける同時代史料を確認していない。",
+      "classification": "editorial",
+      "sourceIds": ["kojiki", "nihon-shoki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』中巻（景行天皇） / 『日本書紀』巻第七（景行天皇）"
+    },
+    {
+      "id": "yt-works",
+      "text": "映画『ヤマトタケル』、映画『日本誕生』、『ペルソナ4』の設定。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-yamato-takeru-1994",
+        "work-nihon-tanjo",
+        "work-persona-4"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ],
+  "thumbnail": "figure-yamato-takeru"
+}

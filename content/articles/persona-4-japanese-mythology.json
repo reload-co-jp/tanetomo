@@ -43,7 +43,8 @@
     "izanagi-and-orpheus",
     "amaterasu",
     "japanese-mythology-overview",
-    "japanese-gods"
+    "japanese-gods",
+    "yamato-takeru"
   ],
   "body": [
     {
@@ -175,7 +176,7 @@
     },
     {
       "type": "paragraph",
-      "text": "直斗のペルソナはスクナヒコナから、ヤマトタケル、ヤマトスメラミコトへと変化します。『古事記』のヤマトタケル（小碓命）は、熊曾建を討つために少女の姿に装って宴にまぎれこみました。男性として振る舞う女性として描かれる直斗の物語と、性別を装って敵を欺くヤマトタケルの逸話には通じるものがあります。",
+      "text": "直斗のペルソナはスクナヒコナから、[ヤマトタケル](/articles/yamato-takeru/)、ヤマトスメラミコトへと変化します。『古事記』のヤマトタケル（小碓命）は、熊曾建を討つために少女の姿に装って宴にまぎれこみました。男性として振る舞う女性として描かれる直斗の物語と、性別を装って敵を欺くヤマトタケルの逸話には通じるものがあります。",
       "claimIds": ["p4a-work-naoto", "p4a-myth-yamatotakeru", "p4a-cmp-naoto"]
     },
     {

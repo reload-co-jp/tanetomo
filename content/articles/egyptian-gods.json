@@ -1,0 +1,404 @@
+{
+  "id": "egyptian-gods",
+  "slug": "egyptian-gods",
+  "title": "エジプト神話の神様一覧｜ラー・オシリス・アヌビスなど名前と役割、動物の姿、家系図を解説",
+  "shortTitle": "エジプト神話の神様一覧",
+  "eyecatchText": "エジプトの神々",
+  "description": "エジプト神話の神様を一覧表で紹介。ラー、オシリス、イシス、ホルス、セト、アヌビス、トト、バステトなど、名前と役割、犬・猫・鳥などの動物の姿、家系図、死者の審判での役目を原典にもとづいて解説します。",
+  "lead": "犬の頭のアヌビス、猫のバステト、隼のホルス。エジプトの神様は、動物の姿を手がかりにすると一気に覚えやすくなります。主な神々の名前と役割、親子関係、「心臓の天秤」での役目までを一覧にまとめました。",
+  "category": "gods-heroes",
+  "tags": [
+    "エジプト神話",
+    "ラー",
+    "オシリス",
+    "アヌビス",
+    "ホルス",
+    "バステト"
+  ],
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "status": "published",
+  "featured": false,
+  "figureIds": [
+    "ra",
+    "osiris",
+    "isis",
+    "horus",
+    "set",
+    "anubis",
+    "thoth",
+    "bastet"
+  ],
+  "noSubject": true,
+  "mythologyIds": ["egyptian"],
+  "storyIds": [
+    "destruction-of-mankind",
+    "death-of-osiris",
+    "weighing-of-the-heart"
+  ],
+  "workIds": [
+    "jojo-stardust-crusaders",
+    "kamigami-no-asobi",
+    "gods-of-egypt",
+    "blue-archive"
+  ],
+  "characterIds": [],
+  "topicIds": [],
+  "sourceIds": [
+    "budge-legends-of-the-gods",
+    "plutarch-isis-osiris",
+    "book-of-the-dead",
+    "herodotus-histories",
+    "book-of-heavenly-cow",
+    "wikipedia-en-khnum",
+    "wikipedia-en-sekhmet",
+    "wikipedia-en-apophis",
+    "work-jojo-stardust-crusaders",
+    "work-kamigami-no-asobi",
+    "work-gods-of-egypt",
+    "work-blue-archive"
+  ],
+  "relatedArticleIds": [
+    "egyptian-mythology-overview",
+    "osiris",
+    "anubis",
+    "jojo-egyptian-gods"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エジプト神話の神様一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "table",
+      "caption": "エジプト神話の主な神々",
+      "head": ["名前", "役割", "姿・目印"],
+      "rows": [
+        ["[ラー](/figures/ra/)", "太陽神", "太陽の船"],
+        ["シュウ", "大気の神", "空を支える"],
+        ["テフヌト", "湿気の女神", "—"],
+        ["ゲブ", "大地の神", "—"],
+        ["ヌト", "天空の女神", "大地の上に広がる空"],
+        ["[オシリス](/articles/osiris/)", "冥界の王", "玉座に座る死者の裁き手"],
+        ["[イシス](/figures/isis/)", "魔術にたけた女神。オシリスの妻", "—"],
+        ["[セト](/figures/set/)", "オシリスを殺した弟", "—"],
+        ["ネフティス", "イシスの妹", "—"],
+        ["[ホルス](/figures/horus/)", "オシリスの跡を継ぐ王", "隼"],
+        ["[アヌビス](/articles/anubis/)", "墓とミイラづくりの神", "ジャッカル"],
+        ["[トト](/figures/thoth/)", "知恵と文字の神、神々の書記", "トキ"],
+        ["[バステト](/figures/bastet/)", "ブバスティスの女神", "猫"],
+        ["ハトホル", "人類を罰した「ラーの目」", "—"],
+        ["セクメト", "戦いと医療の女神", "—"],
+        ["マアト", "真理の女神", "羽根"],
+        ["クヌム", "ナイル川の急流の神。粘土で人を作る", "ろくろ"],
+        ["アペプ", "ラーの敵", "大蛇"]
+      ],
+      "claimIds": [
+        "eg-ennead",
+        "eg-hall",
+        "eg-bastet",
+        "eg-isis-ra",
+        "eg-eye",
+        "eg-sekhmet",
+        "eg-khnum",
+        "eg-apep",
+        "eg-anubis"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "エジプト神話には、神々をまとめた一冊の「聖典」がありません。時代や都市で役割も家族関係も変わるため、この一覧は代表的な形です。資料の特徴は[エジプト神話とは？](/articles/egyptian-mythology-overview/)で解説しています。",
+      "claimIds": ["eg-policy"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "動物で見分けるエジプトの神様",
+      "anchor": "animals"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**犬（ジャッカル）**：アヌビス",
+        "**猫**：バステト",
+        "**鳥**：隼ならホルス、くちばしの長いトキならトト",
+        "**蛇**：ラーに敵対するアペプ",
+        "**ワニ・ライオン・カバの合体**：罪ある心臓を食べるアメミト"
+      ],
+      "claimIds": ["eg-anubis", "eg-bastet", "eg-hall", "eg-apep", "eg-ammit"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々の家系図",
+      "anchor": "family"
+    },
+    {
+      "type": "paragraph",
+      "text": "世界の始まりを語るパピルスでは、原初の水から現れた創造神がシュウとテフヌトを生み、二人からゲブとヌト、さらにオシリスたちが生まれます。",
+      "claimIds": ["eg-ennead"]
+    },
+    {
+      "type": "table",
+      "caption": "創造神から始まる家系",
+      "head": ["世代", "神々"],
+      "rows": [
+        ["1", "創造神（ケペラ。ラーの朝の姿とも）"],
+        ["2", "シュウ（大気）＝テフヌト（湿気）"],
+        ["3", "ゲブ（大地）＝ヌト（天空）"],
+        ["4", "オシリス＝イシス、セト＝ネフティス、（大ホルス）"],
+        ["5", "ホルス（オシリスとイシスの子）、アヌビス（ネフティスの子）"]
+      ],
+      "claimIds": ["eg-ennead", "eg-names", "eg-five"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アヌビスの父は、プルタルコスの伝えではオシリスです。ネフティスは夫セトを恐れて子を捨て、イシスが拾って育てました。",
+      "claimIds": ["eg-anubis-birth"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "心臓の天秤——死者の審判で働く神々",
+      "anchor": "judgement"
+    },
+    {
+      "type": "paragraph",
+      "text": "「死者の書」には、死者の心臓を天秤で量る審判の場面が描かれています。ここでは神々が役目を分担します。",
+      "claimIds": ["eg-hall", "eg-ammit"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**マアト**：もう一方の皿にのる羽根が、真理を表す",
+        "**アヌビス**：天秤を確かめる",
+        "**トト**：結果を書き記す",
+        "**アメミト**：罪ある者の心臓を食べる",
+        "**ホルス**：審判を通った死者を導く",
+        "**オシリス**：玉座で死者を迎える"
+      ],
+      "claimIds": ["eg-hall", "eg-ammit"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "知っておきたい神話3選",
+      "anchor": "myths"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ラーと人類の滅亡**　老いたラーに人間が背いたため、ラーは自分の「目」をハトホルの姿で送り、人間を殺させました。止めるために用意したのは、血などを混ぜた7,000杯のビールです。女神は酔い、人間を追うのをやめます。",
+      "claimIds": ["eg-eye"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**イシスとラーの秘密の名**　イシスはラーのよだれと土から毒蛇を作り、ラーを噛ませます。苦しむラーから秘密の名を手に入れると、呪文で毒を消しました。",
+      "claimIds": ["eg-isis-ra"]
+    },
+    {
+      "type": "paragraph",
+      "text": "**オシリスの死とホルスの仇討ち**　弟セトに殺されたオシリスの跡を、息子ホルスが継ぐ物語です。詳しくは[オシリス神話とは？](/articles/osiris/)で紹介しています。",
+      "claimIds": ["eg-osiris"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エジプト神話で最強の神は？",
+      "anchor": "strongest"
+    },
+    {
+      "type": "paragraph",
+      "text": "原典に強さの順位はありません。太陽神ラーは人間を滅ぼしかけるほどの力をもちますが、そのラーもイシスの知恵に敗れて秘密の名を渡しています。",
+      "claimIds": ["eg-isis-ra", "eg-rank"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エジプトの神々が元ネタのキャラクター",
+      "anchor": "characters"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『ジョジョ』エジプト9栄神の元ネタ](/articles/jojo-egyptian-gods/)：オシリス、バステト、トトなどの名をもつスタンド",
+        "[『神々の悪戯』アヌビス・マアト](/characters/kamigami-anubis/)と[トト・カドゥケウス](/characters/kamigami-thoth/)",
+        "[『キング・オブ・エジプト』ホルス](/characters/gods-of-egypt-horus/)：セトに両目を奪われた神",
+        "[『ブルーアーカイブ』アヌビス](/characters/blue-archive-shiroko-anubis/)：もう一人のシロコの呼び名"
+      ],
+      "claimIds": ["eg-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "太陽神ラー、冥界の王オシリス、王権を継ぐホルスが物語の中心",
+        "アヌビスはジャッカル、バステトは猫、ホルスは隼、トトはトキが目印",
+        "家系図は創造神からシュウ、ゲブ、オシリスへと続く",
+        "家族関係や役割は、資料によって異なる"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "eg-ennead",
+      "text": "創造神ケペラは原初の水ヌウから現れ、シュウとテフヌトを生んだ。二人からゲブとヌトが、ゲブとヌトからオシリス、ホルス、セト、イシス、ネフティスが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["budge-legends-of-the-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "バッジ『神々の伝説』序論 I（創造の伝説）"
+    },
+    {
+      "id": "eg-names",
+      "text": "ラーは、自分は朝はケペラ、昼はラー、夕方はテムだと語る。",
+      "classification": "fact",
+      "sourceIds": ["budge-legends-of-the-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "バッジ『神々の伝説』序論（ラーとイシスの伝説）"
+    },
+    {
+      "id": "eg-five",
+      "text": "プルタルコスは、五日間にオシリス、アルエリス（大ホルス）、テュポン（セト）、イシス、ネフティスが生まれたと伝える。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』12章"
+    },
+    {
+      "id": "eg-hall",
+      "text": "「死者の書」第125章の挿絵では、死者の心臓がマアトの羽根と量り比べられ、アヌビスが天秤に、トトが記録にあたる。隼の頭のホルスが死者を玉座のオシリスのもとへ導く。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "eg-ammit",
+      "text": "アメミトは頭がワニ、前半身がライオン、後ろ半身がカバで、罪ある者の心臓を食べる。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "eg-anubis",
+      "text": "アヌビスはジャッカルの頭をもつ姿で表される、墓とミイラづくりの神である。",
+      "classification": "fact",
+      "sourceIds": ["book-of-the-dead"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「死者の書」第125章の挿絵ほか",
+      "note": "称号の細部は当サイトのアヌビスの記事と同じ資料による。"
+    },
+    {
+      "id": "eg-anubis-birth",
+      "text": "オシリスとネフティスの子アヌビスは、テュポン（セト）を恐れた母に捨てられ、イシスに育てられた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』14章"
+    },
+    {
+      "id": "eg-bastet",
+      "text": "ブバスティスの女神の祭りはエジプトで最も盛大で、死んだ猫はブバスティスに運ばれて葬られた。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』2.59–60、2.67"
+    },
+    {
+      "id": "eg-eye",
+      "text": "人間が背いたため、ラーは「目」をハトホルの姿で送って滅ぼさせた。のちに血などを混ぜたビール7,000杯を野に注がせ、女神は酔って人間を顧みなくなった。",
+      "classification": "fact",
+      "sourceIds": ["book-of-heavenly-cow", "budge-legends-of-the-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「天の牝牛の書」／バッジ『神々の伝説』序論（人類滅亡の伝説）"
+    },
+    {
+      "id": "eg-isis-ra",
+      "text": "イシスはラーのよだれと土で毒蛇を作って噛ませ、秘密の名を手に入れてから呪文で毒を除いた。",
+      "classification": "fact",
+      "sourceIds": ["budge-legends-of-the-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "バッジ『神々の伝説』序論（ラーとイシスの伝説）"
+    },
+    {
+      "id": "eg-khnum",
+      "text": "クヌムはナイル川の急流の神。ジェセル王の時代の飢饉は、この神への崇拝を怠ったためとされた。ろくろと粘土で人の体を作るともいう。",
+      "classification": "fact",
+      "sourceIds": ["budge-legends-of-the-gods", "wikipedia-en-khnum"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "バッジ『神々の伝説』序論（七年の飢饉の伝説）／Wikipedia 英語版「Khnum」冒頭",
+      "note": "ろくろで人を作るという部分は Wikipedia 英語版での確認にとどまる。"
+    },
+    {
+      "id": "eg-sekhmet",
+      "text": "セクメトは戦いと医療の女神で、「ラーの目」とも呼ばれる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-sekhmet"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版「Sekhmet」冒頭",
+      "note": "Wikipedia 英語版での確認にとどまる。"
+    },
+    {
+      "id": "eg-apep",
+      "text": "アペプ（アポピス）は大蛇の姿で表される混沌の神で、ラーに敵対する。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-apophis"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia 英語版「Apophis」冒頭",
+      "note": "Wikipedia 英語版での確認にとどまる。"
+    },
+    {
+      "id": "eg-osiris",
+      "text": "テュポン（セト）はオシリスを殺し、ホルスは長い戦いの末にテュポンに勝利した。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『イシスとオシリスについて』13–19章"
+    },
+    {
+      "id": "eg-policy",
+      "text": "エジプトの神々の役割や家族関係は資料によって異なり、本記事の一覧は代表的な形をまとめたものである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "eg-rank",
+      "text": "確認した資料に、神々の強さの順位を示す記述はない。",
+      "classification": "editorial",
+      "sourceIds": [
+        "budge-legends-of-the-gods",
+        "plutarch-isis-osiris",
+        "book-of-the-dead"
+      ],
+      "verificationStatus": "verified",
+      "sourceLocation": "各資料の該当箇所"
+    },
+    {
+      "id": "eg-works",
+      "text": "『ジョジョの奇妙な冒険 第3部』『神々の悪戯』『キング・オブ・エジプト』『ブルーアーカイブ』の設定。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-jojo-stardust-crusaders",
+        "work-kamigami-no-asobi",
+        "work-gods-of-egypt",
+        "work-blue-archive"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ],
+  "thumbnail": "figure-ra"
+}

@@ -28,7 +28,12 @@
   "workIds": [],
   "characterIds": [],
   "topicIds": [],
-  "relatedArticleIds": ["zeus", "olympian-gods", "greek-mythology-sources"],
+  "relatedArticleIds": [
+    "zeus",
+    "olympian-gods",
+    "greek-mythology-sources",
+    "prometheus"
+  ],
   "body": [
     {
       "type": "heading",
@@ -56,7 +61,7 @@
       "type": "list",
       "ordered": true,
       "items": [
-        "プロメテウスが、ゼウスの隠した火を盗んで人間に与える",
+        "[プロメテウス](/articles/prometheus/)が、ゼウスの隠した火を盗んで人間に与える",
         "怒ったゼウスは、火の代償として人間に災いを贈ると決める",
         "ヘパイストスが土と水から美しい乙女を作り、神々が贈り物を授ける",
         "ゼウスはこの乙女パンドラを、プロメテウスの弟エピメテウスのもとへ送る",

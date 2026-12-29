@@ -42,7 +42,8 @@
     "amaterasu",
     "yamata-no-orochi",
     "japanese-gods",
-    "legendary-weapons"
+    "legendary-weapons",
+    "yamato-takeru"
   ],
   "body": [
     {
@@ -156,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "剣は、伊勢で倭比売命から[倭建命（ヤマトタケル）](/figures/yamato-takeru/)に授けられました。倭建命は剣を尾張の美夜受比売のもとに置いたまま伊服岐の山の神に挑み、その後、命を落とします。熱田神宮は、残された剣を祀ったことが神社の始まりだと伝えています。",
+      "text": "剣は、伊勢で倭比売命から[倭建命（ヤマトタケル）](/articles/yamato-takeru/)に授けられました。倭建命は剣を尾張の美夜受比売のもとに置いたまま伊服岐の山の神に挑み、その後、命を落とします。熱田神宮は、残された剣を祀ったことが神社の始まりだと伝えています。",
       "claimIds": ["jn-takeru", "jn-atsuta"]
     },
     {

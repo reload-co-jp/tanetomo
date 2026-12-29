@@ -40,7 +40,12 @@
     "book-of-heavenly-cow",
     "work-jojo-stardust-crusaders"
   ],
-  "relatedArticleIds": ["osiris", "anubis", "jojo-egyptian-gods"],
+  "relatedArticleIds": [
+    "osiris",
+    "anubis",
+    "jojo-egyptian-gods",
+    "egyptian-gods"
+  ],
   "body": [
     {
       "type": "heading",
@@ -100,6 +105,11 @@
       "level": 2,
       "text": "主な神々",
       "anchor": "gods"
+    },
+    {
+      "type": "paragraph",
+      "text": "代表的な神々を挙げます。動物の姿や家系図は[エジプト神話の神様一覧](/articles/egyptian-gods/)にまとめています。",
+      "claimIds": []
     },
     {
       "type": "list",
