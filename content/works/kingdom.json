@@ -16,7 +16,9 @@
     "work-kingdom",
     "kingdom-official",
     "natalie-kingdom-interview",
-    "shiji"
+    "shiji",
+    "wikipedia-ja-kingdom-characters",
+    "wikipedia-ja-kingdom"
   ],
   "highlights": [
     {
@@ -37,5 +39,724 @@
     "pageUrl": "https://kingdom-anime.com/",
     "label": "TVアニメ「キングダム」公式サイト",
     "copyright": "©原泰久／集英社・キングダム製作委員会"
-  }
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "キングダムは史実？『史記』にいる人物、記録のない部分",
+      "anchor": "history"
+    },
+    {
+      "type": "paragraph",
+      "text": "『キングダム』の骨組みは、司馬遷の『史記』に記された秦の統一戦争です。[信](/characters/kingdom-shin/)、[嬴政](/characters/kingdom-ei-sei/)、[王賁](/characters/kingdom-ouhon/)、[蒙恬](/characters/kingdom-mouten/)など、主要人物の多くは『史記』に名前があります。ただし記録は短く、生い立ちや性格はほとんど書かれていません。作者の原泰久は、記載のあることはねじ曲げず、記載のないことは「そうだったかもしれない」と自由に描くと語っています。",
+      "claimIds": [
+        "w-kd-kyokai-i",
+        "w-kd-ouki-i",
+        "w-kd-shin-f1",
+        "w-kd-shin-f3",
+        "w-kd-eisei-myth-emperor",
+        "w-kd-ouhon-f1",
+        "w-kd-mouten-f1"
+      ]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "ネタバレについて",
+      "text": "ここから先は『史記』の記録を紹介するため、作中でまだ描かれていない可能性のある出来事や、人物の最期を含みます。",
+      "claimIds": ["kdw-spoiler"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "主な登場人物と『史記』の記録",
+      "anchor": "figures"
+    },
+    {
+      "type": "table",
+      "caption": "『キングダム』の登場人物と『史記』の記録",
+      "head": [
+        "キャラクター",
+        "『史記』での名前",
+        "『史記』に書かれていること",
+        "『史記』にないこと（作品の設定）"
+      ],
+      "rows": [
+        [
+          "[信](/characters/kingdom-shin/)",
+          "[李信](/figures/li-xin/)",
+          "若く勇ましい秦の将軍。燕の太子丹を追って破り、のちに楚で大敗する",
+          "下僕の少年時代"
+        ],
+        [
+          "[嬴政](/characters/kingdom-ei-sei/)",
+          "[秦王政（始皇帝）](/figures/qin-shi-huang/)",
+          "趙の邯鄲で生まれ、天下を統一して始皇帝となる",
+          "信との友情"
+        ],
+        [
+          "[王騎](/characters/kingdom-ouki/)",
+          "[王齮](/figures/wang-yi/)",
+          "将軍として名があり、始皇3年に「王齮死」とだけ記される",
+          "六大将軍、大矛、李牧の策による最期"
+        ],
+        [
+          "[羌瘣](/characters/kingdom-kyokai/)",
+          "[羌瘣](/figures/qiang-lei/)",
+          "始皇18〜19年に趙を攻め、王翦とともに趙を平定する",
+          "女性であること、「蚩尤」の一族"
+        ],
+        [
+          "[楊端和](/characters/kingdom-youtanwa/)",
+          "[楊端和](/figures/yang-duanhe/)",
+          "鄴や邯鄲を攻めた将軍",
+          "山の民の女王"
+        ],
+        [
+          "[桓騎](/characters/kingdom-kanki/)",
+          "[桓齮](/figures/huan-yi/)",
+          "趙で十万を斬首。のちに李牧に破られたとも記される",
+          "野盗の頭領だった過去"
+        ],
+        [
+          "[王翦](/characters/kingdom-ousen/)",
+          "[王翦](/figures/wang-jian/)",
+          "六十万の兵で楚を破る。王に疑われないよう褒美をねだった",
+          "仮面、自ら王になる野心"
+        ],
+        [
+          "[王賁](/characters/kingdom-ouhon/)",
+          "[王賁](/figures/wang-ben/)",
+          "王翦の子。川の水を引いて魏の都を落とし、燕・代・斉の王を捕らえる",
+          "槍の名手、父との確執"
+        ],
+        [
+          "[蒙恬](/characters/kingdom-mouten/)",
+          "[蒙恬](/figures/meng-tian/)",
+          "蒙驁の孫。統一後に長城を築き、始皇帝の死後に自殺へ追い込まれる",
+          "飄々とした性格"
+        ],
+        [
+          "[李牧](/characters/kingdom-riboku/)",
+          "[李牧](/figures/li-mu/)",
+          "匈奴と秦を破った趙の名将。讒言によって趙王に殺される",
+          "王騎や麃公を討ったこと"
+        ],
+        [
+          "[呂不韋](/characters/kingdom-ryofui/)",
+          "[呂不韋](/figures/lu-buwei/)",
+          "子楚を「奇貨」として王にし、相国となった大商人",
+          "自ら王位を狙うこと"
+        ]
+      ],
+      "claimIds": [
+        "w-kd-shin-w",
+        "w-kd-shin-f1",
+        "w-kd-shin-f2",
+        "w-kd-shin-f3",
+        "w-kd-eisei-work",
+        "w-kd-eisei-myth-emperor",
+        "w-kd-ouki-w2",
+        "w-kd-ouki-p",
+        "w-kd-ouki-f1",
+        "w-kd-kyokai-w",
+        "w-kd-kyokai-f1",
+        "w-kd-kyokai-f2",
+        "w-kd-youtanwa-w",
+        "w-kd-youtanwa-f1",
+        "w-kd-youtanwa-f2",
+        "w-kd-kanki-w",
+        "w-kd-kanki-f2",
+        "w-kd-kanki-f3",
+        "w-kd-kanki-f4",
+        "w-kd-ousen-w",
+        "w-kd-ousen-p",
+        "w-kd-ousen-f2",
+        "w-kd-ousen-f3",
+        "w-kd-ouhon-w",
+        "w-kd-ouhon-f1",
+        "w-kd-ouhon-f2",
+        "w-kd-ouhon-f3",
+        "w-kd-ouhon-f4",
+        "w-kd-mouten-w",
+        "w-kd-mouten-f1",
+        "w-kd-mouten-f2",
+        "w-kd-mouten-f4",
+        "w-kd-riboku-w",
+        "w-kd-riboku-f1",
+        "w-kd-riboku-f2",
+        "w-kd-riboku-f3",
+        "w-kd-riboku-f4",
+        "w-kd-ryofui-p",
+        "w-kd-ryofui-f1",
+        "w-kd-ryofui-f2",
+        "w-kd-ryofui-f5"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "史実の年表：『史記』でたどる秦の統一",
+      "anchor": "timeline"
+    },
+    {
+      "type": "paragraph",
+      "text": "作中の大きな戦いや反乱を、『史記』の年代順に並べると次のようになります。西暦は、始皇元年を紀元前246年として換算しました。",
+      "claimIds": ["kdw-years"]
+    },
+    {
+      "type": "table",
+      "caption": "『史記』にみる秦の統一までの出来事",
+      "head": ["年", "『史記』の出来事", "作中の対応"],
+      "rows": [
+        ["始皇3年（前244年）", "将軍の王齮が死ぬ", "王騎の最期"],
+        [
+          "始皇6年（前241年）",
+          "韓・魏・趙・衛・楚が秦を攻め、函谷関で退く",
+          "[合従軍の侵攻](/characters/kingdom-gasshogun/)"
+        ],
+        [
+          "始皇8年（前239年）",
+          "王の弟の成蟜が趙を攻める途中でそむき、屯留で死ぬ",
+          "[成蟜の反乱](/characters/kingdom-seikyo-rebellion/)"
+        ],
+        [
+          "始皇9年（前238年）",
+          "嫪毐が兵を挙げ、咸陽で敗れる",
+          "[毐国の反乱](/characters/kingdom-aikoku-rebellion/)"
+        ],
+        ["始皇10年（前237年）", "呂不韋が相国を免じられる", "嬴政が実権を握る"],
+        [
+          "始皇11年（前236年）",
+          "王翦・桓齮・楊端和が鄴を攻める",
+          "趙国への侵攻"
+        ],
+        [
+          "始皇13年（前234年）",
+          "桓齮が平陽で趙将の扈輒を殺し、十万を斬首する",
+          "桓騎軍の趙攻め"
+        ],
+        [
+          "始皇19年（前228年）",
+          "王翦と羌瘣が趙の地を平定し、趙王を捕らえる",
+          "—"
+        ],
+        ["始皇22年（前225年）", "王賁が水攻めで魏を降伏させる", "—"],
+        [
+          "始皇26年（前221年）",
+          "王賁が斉王を捕らえ、天下が統一される。秦王政が始皇帝と号する",
+          "—"
+        ]
+      ],
+      "claimIds": [
+        "w-kd-ouki-f1",
+        "w-kd-gassho-f1",
+        "w-kd-gassho-f2",
+        "w-kd-gassho-w1",
+        "w-kd-eisei-myth-chengjiao",
+        "w-kingdom-seikyo-rebellion-f1",
+        "w-kingdom-aikoku-rebellion-f2",
+        "w-kingdom-aikoku-rebellion-f4",
+        "w-kd-ryofui-w",
+        "w-kd-kanki-f1",
+        "w-kd-kanki-f2",
+        "w-kd-kanki-w",
+        "w-kd-kyokai-f1",
+        "w-kd-ouhon-f2",
+        "w-kd-ouhon-f3",
+        "w-kd-eisei-myth-emperor",
+        "kdw-years"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "一行の記録が、長い物語になるまで",
+      "anchor": "gap"
+    },
+    {
+      "type": "paragraph",
+      "text": "史実と作品の距離がよくわかるのが、合従軍の戦いです。『史記』では、秦の年代記、楚の春申君の伝、趙の年代記が、それぞれ短く別々の場面を伝えています。李牧が加わったことも、嬴政が自ら城に立ったことも書かれていません。作品はばらばらの記事を一つの作戦としてつなぎ、空白に最大の山場を置きました。",
+      "claimIds": [
+        "w-kd-gassho-f1",
+        "w-kd-gassho-f2",
+        "w-kd-gassho-f3",
+        "w-kd-gassho-f4",
+        "w-kd-gassho-e"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "主人公に李信を選んだことにも、同じ工夫が見えます。『史記』の李信は、二十万の兵で足りると答えて楚に大敗した将軍として記されています。そこへ至る若い日の記録がないからこそ、下僕から大将軍を目指す物語を自由に描けるのです。",
+      "claimIds": ["w-kd-shin-f2", "w-kd-shin-f3", "w-kd-shin-e"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "w-kd-kyokai-i",
+      "text": "作者の原泰久は、記載があるものはねじ曲げず、記載がないものは「そうだったかもしれない」と自由に描くと述べ、羌瘣が女性なのも「『史記』に男とは書いてないよね」というスタンスだと語った。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kingdom-interview"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「史実をねじ曲げたことはない」の節"
+    },
+    {
+      "id": "w-kd-ouki-i",
+      "text": "作者の原泰久は、『史記』の文献は年表の一行ほどしかないことが多く、「○○死す」のような原文を骨子にして物語を作っていると語った。",
+      "classification": "creative",
+      "sourceIds": ["natalie-kingdom-interview"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「史実をねじ曲げたことはない」の節"
+    },
+    {
+      "id": "w-kd-shin-f1",
+      "text": "秦の将軍李信は年が若く勇ましく、数千の兵で燕の太子丹を追って破り、秦王政に賢勇と評価された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-shin-f3",
+      "text": "王翦の伝は李信を将軍として登場させ、その出自や将軍になるまでの経歴には触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-eisei-myth-emperor",
+      "text": "秦王政は趙の邯鄲で生まれた。天下を統一すると、三皇の「皇」と五帝の「帝」をあわせて「皇帝」と号し、自らを始皇帝とした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀"
+    },
+    {
+      "id": "w-kd-ouhon-f1",
+      "text": "王賁は王翦の子で、李信とともに燕・斉の地を平定した。天下統一では王氏と蒙氏の功が多く、名は後世に伝わった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-mouten-f1",
+      "text": "蒙恬の祖父は蒙驁、父は蒙武で、いずれも秦の将軍。蒙恬はかつて裁判の文書をつかさどった。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "kdw-spoiler",
+      "text": "『史記』の記事には、作品でまだ描かれていない可能性のある出来事が含まれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-kd-shin-w",
+      "text": "信は秦軍所属の飛信隊隊長で、元は下僕。「天下の大将軍」を目標とし、直感的に戦いの流れを見極める「本能型の将」とされる。嬴政とは王都のクーデターで共闘し、互いに信頼し合う仲となった。蒙恬・王賁とはライバル同士である。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：信"
+    },
+    {
+      "id": "w-kd-shin-f2",
+      "text": "楚を攻めるのに李信は二十万で足りると答え、王は王翦ではなく李信の言を採った。李信は蒙恬とともに出征したが、楚軍に大敗した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-eisei-work",
+      "text": "嬴政は中華統一を目指す秦の若き王で、信の助けで異母弟・成蟜から王位を取り戻す。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Kingdom (manga)」の記述で確認。"
+    },
+    {
+      "id": "w-kd-ouki-w2",
+      "text": "李牧は策略により、秦の大将軍・王騎と麃公を討ち取った。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：李牧"
+    },
+    {
+      "id": "w-kd-ouki-p",
+      "text": "王騎は昭王に仕えた六大将軍の一人で、得物は大矛、異名は「秦の怪鳥」。独特の口調と笑い方をし、個人の武勇と戦場全体を見渡せる知略を兼ね備える。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "王騎の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "w-kd-ouki-f1",
+      "text": "秦王政が即位したとき、王齮は蒙驁・麃公らとともに将軍だった。始皇3年の条に「王齮死」とある。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（冒頭・始皇3年条）"
+    },
+    {
+      "id": "w-kd-kyokai-w",
+      "text": "羌瘣は飛信隊の副長のひとりで、「将」として一部隊も与えられ、大将軍を目指している。千年の歴史をもつ伝説の暗殺集団「蚩尤」の末裔で、特殊な呼吸法を操る「巫舞」によって身に「神」をおとし、すさまじい戦闘力を得る。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：羌瘣"
+    },
+    {
+      "id": "w-kd-kyokai-f1",
+      "text": "始皇18年、羌瘣は趙を討ち、19年に王翦とともに趙の地を平定して趙王を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    },
+    {
+      "id": "w-kd-kyokai-f2",
+      "text": "秦始皇本紀の羌瘣の記事は、性別・出身・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇18年・19年条）"
+    },
+    {
+      "id": "w-kd-youtanwa-w",
+      "text": "楊端和は「山界の死王」と呼ばれる山民族の女王。秦王都のクーデターで嬴政に味方して和平の約束を交わし、合従軍戦の功績により秦軍の将軍の地位を与えられた。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：楊端和"
+    },
+    {
+      "id": "w-kd-youtanwa-f1",
+      "text": "楊端和は始皇9年に衍氏を、11年に王翦・桓齮とともに鄴を攻め、18年に邯鄲城を囲んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    },
+    {
+      "id": "w-kd-youtanwa-f2",
+      "text": "秦始皇本紀の楊端和の記事は、出身・性別・人柄に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年・11年・18年条）"
+    },
+    {
+      "id": "w-kd-kanki-w",
+      "text": "桓騎は秦の将軍で、元は野盗の頭領。いくつもの野盗集団から成る軍を率い、「戦の天才」と言われる。目的のためには狡猾で残忍な行為もいとわない。蒙驁の下で王翦とともに活躍し、趙国攻略の戦いでも大役を任される。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：桓騎"
+    },
+    {
+      "id": "w-kd-kanki-f2",
+      "text": "始皇13年、桓齮は趙の平陽を攻め、趙将の扈輒を殺し、十万を斬首した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇13年条）"
+    },
+    {
+      "id": "w-kd-kanki-f3",
+      "text": "李牧の伝は、李牧が宜安で秦軍を破り桓齮を敗走させたと記す。秦始皇本紀は、始皇14年に桓齮が宜安を取り、平陽・武城を平定したと記す。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）／『史記』巻6 秦始皇本紀（始皇14年条）"
+    },
+    {
+      "id": "w-kd-kanki-f4",
+      "text": "秦始皇本紀の桓齮の記事は、将軍となる前の経歴に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇10年〜14年条）"
+    },
+    {
+      "id": "w-kd-ousen-w",
+      "text": "王翦は秦国の大将軍で、王賁の父、名門・王一族の現当主。危険な野心を抱く者として警戒されている。築城の戦術をもち、負ける戦は決してしないと豪語する。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：王翦"
+    },
+    {
+      "id": "w-kd-ousen-p",
+      "text": "王翦は恐ろしい形相を模した鎧に身を包み、目元を隠す仮面をつけている。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "王翦の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "w-kd-ousen-f2",
+      "text": "王翦は楚を攻めるには六十万の兵が必要だと主張した。李信の敗戦後に六十万を率いて出征する際、王に疑われないよう、良い田や屋敷を何度も求めた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-ousen-f3",
+      "text": "王翦は楚軍に対して陣を固めて戦わず、兵を休ませ、楚軍が退くところを追撃して大いに破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-ouhon-w",
+      "text": "王賁は玉鳳隊の隊長で、名門・王一族の宗家嫡男。真面目な努力家で、当代随一の槍使い。父・王翦の背を追いつつ複雑な思いを抱え、信・蒙恬とは同世代のライバルである。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：王賁"
+    },
+    {
+      "id": "w-kd-ouhon-f2",
+      "text": "始皇22年、王賁は黄河の水を引いて魏の都の大梁に注ぎ、魏王を降伏させた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇22年条）"
+    },
+    {
+      "id": "w-kd-ouhon-f3",
+      "text": "始皇25年、王賁は燕王と代王を捕らえ、26年に斉王を捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇25年・26年条）"
+    },
+    {
+      "id": "w-kd-ouhon-f4",
+      "text": "秦始皇本紀と王翦の伝は、王賁の性格や得意とした武器、父との仲に触れていない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇21年〜26年条）／『史記』巻73 白起王翦列伝（王翦の伝）"
+    },
+    {
+      "id": "w-kd-mouten-w",
+      "text": "蒙恬は楽華隊の隊長で、蒙驁を祖父、蒙武を父にもつ。一見軟派でいい加減に見えるが、頭脳明晰で軍略に明るく、武勇にも優れる。王賁とは友人でライバル、信のよきライバルで相談相手でもある。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：蒙恬"
+    },
+    {
+      "id": "w-kd-mouten-f2",
+      "text": "蒙恬は家柄によって秦の将軍となった。天下統一後は三十万の兵で北方の民を退け、長城を築き、始皇帝に厚く信任された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "w-kd-mouten-f4",
+      "text": "始皇帝の死後、趙高らの陰謀によって死を命じられ、蒙恬は毒薬を飲んで自殺した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻88 蒙恬列伝"
+    },
+    {
+      "id": "w-kd-riboku-w",
+      "text": "李牧は趙国の宰相で、当代随一の天才軍師。「趙三大天」に名を連ね、嬴政の中華統一に対立する最大の障壁である。過去に策略で秦の大将軍・王騎と麃公を討ち取った。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：李牧"
+    },
+    {
+      "id": "w-kd-riboku-f1",
+      "text": "李牧は匈奴に対し、砦にこもって戦わないよう命じて臆病と思われたが、のちに敗走を装って誘い込み、十余万騎を破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "w-kd-riboku-f2",
+      "text": "李牧は趙の大将軍となって宜安で秦軍を破り、秦将の桓齮を敗走させて武安君に封じられた。のちに番吾でも秦軍を破った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "w-kd-riboku-f3",
+      "text": "秦は趙王の寵臣郭開に金を与え、李牧が謀反を企てていると言わせた。趙王は李牧を捕らえて斬り、三か月後に趙は滅んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）"
+    },
+    {
+      "id": "w-kd-riboku-f4",
+      "text": "李牧の伝と秦始皇本紀は、李牧が王齮や麃公を討ったとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻81 廉頗藺相如列伝（李牧の伝）／『史記』巻6 秦始皇本紀（始皇元年〜19年条）"
+    },
+    {
+      "id": "w-kd-ryofui-p",
+      "text": "呂不韋は商人から相国にまで上りつめ、秦王の座を狙う人物。子楚を「奇貨」として巨額の投資をし、食客に『呂氏春秋』を編纂させて公開した。",
+      "classification": "creative",
+      "sourceIds": ["wikipedia-ja-kingdom-characters"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "呂不韋の項",
+      "note": "Wikipedia 日本語版で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "w-kd-ryofui-f1",
+      "text": "陽翟の大商人呂不韋は、趙で人質だった秦の公子子楚を見て「此れ奇貨なり、居くべし」と言い、千金を投じて跡継ぎにした。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "w-kd-ryofui-f2",
+      "text": "子楚が王になると呂不韋は丞相となり、その子の政が王になると相国となって仲父と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "w-kd-ryofui-f5",
+      "text": "呂不韋列伝は、呂不韋が自ら秦王の位を狙ったとは記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "kdw-years",
+      "text": "西暦は始皇元年を紀元前246年とする換算で、作中の出来事との対応は編集部の整理である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-kd-gassho-f1",
+      "text": "始皇六年、韓・魏・趙・衛・楚がともに秦を攻めて寿陵を取った。秦が兵を出すと、五国の兵は引き揚げた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇6年条）"
+    },
+    {
+      "id": "w-kd-gassho-f2",
+      "text": "春申君が相となって22年、諸侯は合従して西の秦を攻め、楚王が盟主となり、春申君が取りしきった。函谷関に至ったが、秦が兵を出して攻めると、諸侯の兵はみな敗走した。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻78 春申君列伝"
+    },
+    {
+      "id": "w-kd-gassho-w1",
+      "text": "始皇六年、春申君を総大将、李牧を参謀とする楚・趙・魏・韓・燕・斉の合従軍が秦へ侵攻する。秦は斉を離脱させ、全戦力を動員して函谷関で迎え撃ち、守りきる。原作の第25〜34巻で描かれる。",
+      "classification": "creative",
+      "sourceIds": ["work-kingdom", "wikipedia-ja-kingdom"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「キングダム」：合従軍編",
+      "note": "Wikipedia 日本語版の記述で確認。原作での照合は未実施。"
+    },
+    {
+      "id": "w-kd-eisei-myth-chengjiao",
+      "text": "始皇8年、王の弟の長安君成蟜は将軍として趙を攻めたが、反乱を起こし、屯留で死んだ。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇8年条）"
+    },
+    {
+      "id": "w-kingdom-seikyo-rebellion-f1",
+      "text": "始皇八年、王弟の長安君成蟜は軍を率いて趙を攻め、そむいて屯留で死んだ。軍の役人はみな斬られ、住民は臨洮へ移された。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀"
+    },
+    {
+      "id": "w-kingdom-aikoku-rebellion-f2",
+      "text": "始皇九年四月、王は雍で冠礼を行った。嫪毐は王の印璽と太后の印璽を偽って兵を集め、蘄年宮を攻めようとした。王は昌平君・昌文君らに攻めさせ、咸陽で戦って数百の首を斬った。嫪毐は捕らえられ、一族は滅ぼされた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇9年条）"
+    },
+    {
+      "id": "w-kingdom-aikoku-rebellion-f4",
+      "text": "秦王は十年に、相国の呂不韋を免じた。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻85 呂不韋列伝"
+    },
+    {
+      "id": "w-kd-ryofui-w",
+      "text": "嬴政は、相国・呂不韋から国の実権を取り戻した。",
+      "classification": "creative",
+      "sourceIds": ["kingdom-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "CHARACTER：嬴政"
+    },
+    {
+      "id": "w-kd-kanki-f1",
+      "text": "桓齮は始皇10年に将軍となり、11年に王翦・楊端和とともに鄴を攻めて九城を取った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6 秦始皇本紀（始皇10年・11年条）"
+    },
+    {
+      "id": "w-kd-gassho-f3",
+      "text": "趙の悼襄王の四年、龐煖は趙・楚・魏・燕の精兵を率いて秦の蕞を攻めたが落とせず、転じて斉を攻め、饒安を取った。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻43 趙世家（悼襄王4年条）"
+    },
+    {
+      "id": "w-kd-gassho-f4",
+      "text": "この戦いを伝える秦始皇本紀・春申君列伝・趙世家の記事は、李牧の参加や秦王の出陣、蕞がどう守られたかを記していない。",
+      "classification": "fact",
+      "sourceIds": ["shiji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『史記』巻6（始皇6年条）・巻43（悼襄王4年条）・巻78"
+    },
+    {
+      "id": "w-kd-gassho-e",
+      "text": "作品は『史記』の別々の記事を一つの作戦としてつなぎ、記録のない部分に李牧の策と嬴政の出陣を置いたと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作者がこの構成の意図を語った資料は確認していない。"
+    },
+    {
+      "id": "w-kd-shin-e",
+      "text": "作品は、『史記』に書かれていない李信の若い日を創作で補い、主人公の成長物語にしていると考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

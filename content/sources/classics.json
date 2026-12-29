@@ -55,6 +55,17 @@
     "notes": "ペルセポネの誘拐とデメテルの嘆きを語る讃歌。古くはホメロス作とされたが、作者は不詳。"
   },
   {
+    "id": "orphic-hymns",
+    "publishedPeriod": "2〜3世紀頃（諸説あり）",
+    "title": "オルペウス讃歌",
+    "originalTitle": "Orphic Hymns",
+    "author": "作者不詳（オルペウスの作に仮託）",
+    "type": "primary",
+    "url": "https://www.theoi.com/Text/OrphicHymns2.html",
+    "urlLabel": "Theoi Classical Texts Library（トマス・テイラー英訳, 1792）",
+    "notes": "オルペウスの名に帰された、神々への祈りの詩集。メリノエに捧げた第70歌を参照。"
+  },
+  {
     "id": "apollodorus-library",
     "title": "ビブリオテーケー（邦題『ギリシア神話』）",
     "originalTitle": "Bibliotheca（Βιβλιοθήκη）",

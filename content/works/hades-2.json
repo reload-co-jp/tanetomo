@@ -12,7 +12,15 @@
   "synopsis": "クロノスが冥界を乗っ取ったとき、生まれたばかりのメリノエは、ヘカテに連れられて十字路へと逃れました。それ以来、メリノエはヘカテのもとで魔術と戦いの技を学び、家族を取り戻してクロノスを倒す日に備えてきました。\n\n成長したメリノエは、ついに戦いに出ることになります。オリュンポスの神々から授かる恩恵の力を手に、冥界の深みへ、あるいは地上へと出撃しては、倒れるたびに十字路へ戻り、また挑戦を繰り返す。仲間たちの協力を得ながら、メリノエはクロノスとの決着を目指します。",
   "mythologyIds": ["greek"],
   "articleIds": [],
-  "sourceIds": ["work-hades-2"],
+  "sourceIds": [
+    "work-hades-2",
+    "orphic-hymns",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "homer-iliad",
+    "homeric-hymn-demeter",
+    "homeric-hymn-aphrodite"
+  ],
   "highlights": [
     {
       "title": "メリノエは「オルペウス讃歌」の女神",
@@ -27,5 +35,477 @@
       "text": "神話でゼウスの父として登場するティタンのクロノスと、時間を擬人化した神クロノスは、本来は別の存在でした。しかし名前が似ていることから、古代の終わりごろには同一視されるようになり、鎌を持つ「時の翁」のイメージが生まれました。本作の「時のティタン」は、この二つが重なった姿です。"
     }
   ],
-  "imageIds": ["rubens-saturn"]
+  "imageIds": ["rubens-saturn"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "主人公メリノエは実在の神話の女神？『オルペウス讃歌』との違い",
+      "anchor": "melinoe"
+    },
+    {
+      "type": "paragraph",
+      "text": "メリノエは作品のために作られた名前ではなく、古代の宗教詩『オルペウス讃歌』の一編に歌われた女神です。讃歌の彼女はペルセポネの娘で、体は半ば黒く、半ば白く、夜ごとに幽霊のような姿で現れて人々をおびえさせます。",
+      "claimIds": ["h2w-hymn-birth", "h2w-hymn-form"]
+    },
+    {
+      "type": "paragraph",
+      "text": "大きく違うのは父親です。作品のメリノエはハデスの娘ですが、讃歌では、ゼウスがハデスの姿に化けてペルセポネをだまし、もうけた娘とされます。黒と白の体は、冥界と天空の両方の血を示すものでした。作品は出生のこの部分を外し、メリノエをまっすぐ冥界の一家の娘として描いています。だからこそ、家族を取り戻す物語が成り立つのです。",
+      "claimIds": ["h2w-hymn-birth", "h2w-hymn-form", "h2w-work", "h2w-melinoe"]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "登場する神々・英雄・怪物の元ネタ早見表",
+      "anchor": "gods"
+    },
+    {
+      "type": "table",
+      "caption": "『Hades II』のキャラクターと原典の姿",
+      "head": ["キャラクター", "作品での役割", "原典での姿", "伝える資料"],
+      "rows": [
+        [
+          "[ヘカテ](/characters/hades-2-hecate/)",
+          "メリノエの師",
+          "ゼウスに敬われる、若者の養い手",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[クロノス](/characters/hades-2-chronos/)",
+          "冥界を奪った敵",
+          "子を飲みこみ、ゼウスに倒される",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[プロメテウス](/characters/hades-2-prometheus/)",
+          "クロノス側の指揮官",
+          "鎖で縛られ、鷲に肝臓を食われる",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[テュポン](/characters/hades-2-typhon/)",
+          "山頂を襲う怪物の父",
+          "百の蛇の頭をもち、ゼウスに倒される",
+          "ヘシオドス『神統記』"
+        ],
+        [
+          "[ゼウス](/characters/hades-2-zeus/)",
+          "雷の恩恵",
+          "キュクロプスから雷を授かる",
+          "アポロドロス『ビブリオテーケー』"
+        ],
+        [
+          "[ポセイドン](/characters/hades-2-poseidon/)",
+          "水の恩恵",
+          "くじで海を得る",
+          "ホメロス『イリアス』"
+        ],
+        [
+          "[デメテル](/characters/hades-2-demeter/)",
+          "冷気の恩恵",
+          "娘を奪われ、大地の実りを止める",
+          "『デメテル讃歌』"
+        ],
+        [
+          "[ヘスティア](/characters/hades-2-hestia/)",
+          "炎の恩恵",
+          "家の中心に座る炉の女神",
+          "『アプロディテ讃歌』"
+        ],
+        [
+          "[ヘパイストス](/characters/hades-2-hephaestus/)",
+          "爆発の恩恵",
+          "アキレウスの武具を作る鍛冶の神",
+          "ホメロス『イリアス』"
+        ],
+        [
+          "[ヘルメス](/characters/hades-2-hermes/)",
+          "素早さの恩恵",
+          "ゼウスと冥界の神々の伝令",
+          "アポロドロス『ビブリオテーケー』"
+        ],
+        [
+          "[ヘラクレス](/characters/hades-2-heracles/)",
+          "地上でともに戦う",
+          "ネメアの獅子を絞め殺す",
+          "アポロドロス『ビブリオテーケー』"
+        ],
+        [
+          "[メディア](/characters/hades-2-medea/)",
+          "呪いの力を授ける",
+          "薬でイアソンを助ける",
+          "アポロドロス『ビブリオテーケー』"
+        ]
+      ],
+      "claimIds": [
+        "w-h2-he-work",
+        "w-h2-he-myth-nurse",
+        "w-h2-cr-work",
+        "w-h2-cr-myth-swallow",
+        "w-h2-pr-work",
+        "w-h2-pr-myth-chain",
+        "w-h2-ty-work",
+        "w-h2-ty-myth-birth",
+        "w-h2-ty-myth-defeat",
+        "w-h2-zeus-work",
+        "w-h2-zeus-myth-bolt",
+        "w-h2-pos-work",
+        "w-h2-pos-myth-lot",
+        "w-h2-dem-work",
+        "w-h2-dem-myth-famine",
+        "w-h2-hes-work",
+        "w-h2-hes-myth-hearth",
+        "w-h2-heph-work",
+        "w-h2-heph-myth-forge",
+        "w-h2-hermes-work",
+        "w-h2-hermes-myth-herald",
+        "w-h2-heracles-work",
+        "w-h2-heracles-myth-lion",
+        "w-h2-medea-work",
+        "w-h2-medea-myth-drug"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "クロノスとの戦いは、神話の戦争の「二回戦」",
+      "anchor": "second-war"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』のクロノスは、自分の子に倒されると知って、生まれた子を次々に飲みこみました。飲まれたのはヘスティア、デメテル、ヘラ、ハデス、ポセイドン。難を逃れた末子がゼウスです。作品でメリノエに恩恵を授ける神々のうち、ゼウス、ポセイドン、デメテル、ヘスティアは、このクロノスの子どもたちにあたります。ティタンとの戦いで父を破った子どもたちが、今度は孫娘に力を貸している、という構図です。",
+      "claimIds": [
+        "w-h2-cr-myth-swallow",
+        "w-h2-cr-myth-tartarus",
+        "w-h2-zeus-work",
+        "w-h2-pos-work",
+        "w-h2-dem-work",
+        "w-h2-hes-work",
+        "h2w-second"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典と逆になっているところ",
+      "anchor": "reversed"
+    },
+    {
+      "type": "paragraph",
+      "text": "作品は、原典で決着のついた物語を、いくつも裏返しています。結末に触れるため、未プレイの方はご注意ください。",
+      "claimIds": ["h2w-reversed"]
+    },
+    {
+      "type": "table",
+      "caption": "原典と『Hades II』で逆になっているところ",
+      "head": ["人物", "原典", "『Hades II』"],
+      "rows": [
+        [
+          "クロノス",
+          "子に倒され、ティタンたちはタルタロスにつながれる",
+          "孫たちとの別の未来を見て悔い改める"
+        ],
+        [
+          "プロメテウス",
+          "ヘラクレスに解放され、ゼウスも怒りを収める",
+          "恨みを抱き続け、オリュンポスを攻める"
+        ],
+        [
+          "テュポン",
+          "ゼウスが一人で焼き倒す",
+          "メリノエとヘカテが滅ぼす方法を編み出す"
+        ],
+        [
+          "ヘカテ",
+          "『神統記』には魔術や十字路の話がない",
+          "十字路で暮らす魔女として登場する"
+        ]
+      ],
+      "claimIds": [
+        "w-h2-cr-myth-swallow",
+        "w-h2-cr-myth-tartarus",
+        "w-h2-cr-work-end",
+        "w-h2-pr-myth-chain",
+        "w-h2-pr-work",
+        "w-h2-ty-myth-defeat",
+        "w-h2-ty-work",
+        "w-h2-he-cmp-witch",
+        "w-h2-he-work",
+        "h2w-reversed"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "プロメテウスの反乱には、もっともな理由もあります。原典の彼は、毎日肝臓を食われる罰を受けた神です。和解しなかったプロメテウスを想像した「もしも」の物語といえるでしょう。もとの神話は[プロメテウスの記事](/articles/prometheus/)で紹介しています。",
+      "claimIds": ["w-h2-pr-myth-chain", "w-h2-pr-work", "w-h2-pr-cmp-revenge"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "h2w-hymn-birth",
+      "text": "『オルペウス讃歌』のメリノエは、コキュトスの川のほとりで、ペルセポネが産んだ娘である。ゼウスはプルトン（ハデス）の姿に化けてペルセポネをだました。",
+      "classification": "fact",
+      "sourceIds": ["orphic-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第70歌「メリノエに」（テイラー英訳）"
+    },
+    {
+      "id": "h2w-hymn-form",
+      "text": "メリノエの体は、プルトンによって半ば黒く、ゼウスによって半ば白い。夜に幽霊のような姿で現れて人々を恐れさせ、讃歌は、その恐れを地の果てへ追い払うよう彼女に願う。",
+      "classification": "fact",
+      "sourceIds": ["orphic-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第70歌「メリノエに」（テイラー英訳）"
+    },
+    {
+      "id": "h2w-work",
+      "text": "メリノエは冥界の王ハデスの娘で、クロノスに幽閉された家族を取り戻すために戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "h2w-melinoe",
+      "text": "出生の設定の違いが家族の物語を成り立たせているという見方は編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-he-work",
+      "text": "クロノスが冥界を乗っ取ったとき、ヘカテは生まれたばかりのメリノエを連れてエレボスの十字路（クロスロード）へ逃れた。ヘカテはメリノエを育て、いつかクロノスに復讐できるよう修行をつける。メリノエは魔術とつながりのある存在として描かれ、ヘカテはその師となる。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades II」の記述で確認。"
+    },
+    {
+      "id": "w-h2-he-myth-nurse",
+      "text": "ヘシオドス『神統記』によれば、ゼウスはヘカテを、その日以来暁の光を目にする若者たちの養い手とした。こうして初めから彼女は若者の養い手であり、それが彼女の栄誉である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』450–452行"
+    },
+    {
+      "id": "w-h2-cr-work",
+      "text": "時のティタン、クロノスは、かつて自分の子どもたちに打ち倒されたが、自分に逆らった神々と人間に復讐するためによみがえり、冥界を乗っ取ってハデス、ペルセポネ、ザグレウスを幽閉する。メリノエはタルタロスまで下ってクロノスを倒すが、クロノスは時を操る力で生き返る。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades II」の記述で確認。"
+    },
+    {
+      "id": "w-h2-cr-myth-swallow",
+      "text": "ヘシオドス『神統記』によれば、レアはクロノスとのあいだにヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。クロノスは自分の子に打ち倒される運命だと大地と天から聞き、生まれた子を次々に飲みこんだ。レアは末子ゼウスをクレタで産んで隠し、クロノスには産着でくるんだ大石を渡して飲みこませた。ゼウスはやがて力でクロノスを打ち倒し、その位を奪う定めだった。この箇所でクロノスは「狡猾なクロノス」「神々のかつての王」と呼ばれている。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』453–491行"
+    },
+    {
+      "id": "w-h2-pr-work",
+      "text": "オリュンポス山がクロノスの軍勢に攻められており、その軍を率いるのは、自分を幽閉したオリュンポスの神々への復讐を望むティタンのプロメテウスである。プロメテウスはオリュンポス山の領域のボスとして登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades II」の記述で確認。"
+    },
+    {
+      "id": "w-h2-pr-myth-chain",
+      "text": "ヘシオドス『神統記』によれば、ゼウスはプロメテウスを解けない鎖で縛り、柱を胴に通して、翼の長い鷲に不死の肝臓を食わせた。肝臓は夜のあいだに、鷲が昼に食べた分だけ元に戻った。のちにヘラクレスが、ゼウスの意に反することなくこの鷲を殺して解放し、ゼウスもかつての怒りを収めた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』521–534行"
+    },
+    {
+      "id": "w-h2-ty-work",
+      "text": "「すべての怪物の父」テュポンは、ティタンのプロメテウスとともにクロノスの軍勢としてオリュンポス山を攻め、倒されても絶えずよみがえる。山頂（サミット）のボスとして登場する。メリノエとヘカテはテュポンを完全に滅ぼす方法を編み出し、その力を使ってクロノスを永久に倒そうとする。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades II」の記述で確認。"
+    },
+    {
+      "id": "w-h2-ty-myth-birth",
+      "text": "ヘシオドス『神統記』によれば、ゼウスがティタンたちを天から追い払ったのち、大地はタルタロスと交わって末子テュポエウスを産んだ。肩からは百の蛇の頭が生え、目からは火がほとばしり、頭からはあらゆる声が出た。ゼウスがすばやく気づかなければ、その日テュポエウスは死すべき者と不死の者の王になっていただろう。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』820–838行"
+    },
+    {
+      "id": "w-h2-ty-myth-defeat",
+      "text": "ヘシオドス『神統記』によれば、ゼウスは雷と稲妻を手にオリュンポスから飛びかかって怪物の頭をすべて焼き、打ち倒した。ゼウスは怒りのうちにテュポエウスを広大なタルタロスへ投げこんだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』853–868行"
+    },
+    {
+      "id": "w-h2-zeus-work",
+      "text": "ゼウスはメリノエに恩恵を授けるオリュンポスの神々の王で、雷の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-zeus-myth-bolt",
+      "text": "ティタンとの戦いに際し、キュクロプスたちはゼウスに雷鳴と稲妻と雷霆を、プルトン（ハデス）に兜を、ポセイドンに三叉の矛を与えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "w-h2-pos-work",
+      "text": "ポセイドンはメリノエに恩恵を授けるオリュンポスの神で、敵を押し流す水の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-pos-myth-lot",
+      "text": "ゼウス・ポセイドン・ハデスはくじで世界を分け、ポセイドンは海、ハデスは闇、ゼウスは天空を得た。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "w-h2-dem-work",
+      "text": "デメテルはメリノエに恩恵を授けるオリュンポスの神で、敵を凍えさせる冷気の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-dem-myth-famine",
+      "text": "デメテルは、娘を自分の目で見るまでオリュンポスに足を踏み入れず、大地に実りをもたらさないと誓った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-demeter"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『デメテル讃歌』331–333行"
+    },
+    {
+      "id": "w-h2-hes-work",
+      "text": "ヘスティアはメリノエに恩恵を授けるオリュンポスの神で、敵を焼き焦がす炎の力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-hes-myth-hearth",
+      "text": "ゼウスは結婚の代わりにヘスティアに誉れを与え、ヘスティアは家の中心に座を占めた。あらゆる神殿で誉れを受ける。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-aphrodite"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アプロディテ讃歌』29–32行"
+    },
+    {
+      "id": "w-h2-heph-work",
+      "text": "ヘパイストスはメリノエに恩恵を授けるオリュンポスの神で、爆発を起こす力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-heph-myth-forge",
+      "text": "ヘパイストスは青銅の館で鞴と金床と槌を使い、アキレウスの盾と武具を作った。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』18.369–371, 468–482"
+    },
+    {
+      "id": "w-h2-hermes-work",
+      "text": "ヘルメスはメリノエに恩恵を授ける神々の使者で、素早さにかかわる力を与える。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-hermes-myth-herald",
+      "text": "ゼウスはヘルメスを、自分と冥界の神々の伝令に任じた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "w-h2-heracles-work",
+      "text": "ヘラクレスは地上のエピュラなどに現れ、メリノエとともに怪物と戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-heracles-myth-lion",
+      "text": "最初の難業はテュポンの子で不死身のネメアの獅子の皮を持ち帰ること。ヘラクレスは矢が効かないと知ると棍棒で追い、洞穴で首を絞めて殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.5.1"
+    },
+    {
+      "id": "w-h2-medea-work",
+      "text": "メディアは地上のエピュラで出会う魔女で、メリノエに敵を呪う力を授ける。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-medea-myth-drug",
+      "text": "メディアは一日のあいだ火にも鉄にも傷つかなくなる薬をイアソンに与え、金羊毛を守る竜を薬で眠らせた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.9.23, 1.9.27"
+    },
+    {
+      "id": "w-h2-cr-myth-tartarus",
+      "text": "ヘシオドス『神統記』によれば、ティタンたちはコットス、ブリアレオス、ギュゲスに打ち負かされ、天が地から離れているのと同じだけ大地の下にあるタルタロスへ投げこまれて、鎖につながれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』713–725行"
+    },
+    {
+      "id": "h2w-second",
+      "text": "クロノスとの戦いを神話の戦争の「二回戦」とみるのは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "h2w-reversed",
+      "text": "原典と逆になっているところの整理は編集部による。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-cr-work-end",
+      "text": "最後の戦いでメリノエは現在のクロノスを倒し、過去のザグレウスはクロノスを殺す代わりに説得する。クロノスは、メリノエたち家族と幸せに暮らす別の時間の流れを垣間見て悔い改め、ハデスたちを解放する。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Hades II」の記述で確認。"
+    },
+    {
+      "id": "w-h2-he-cmp-witch",
+      "text": "『神統記』のヘカテには、魔術や十字路との結びつきは語られていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-h2-pr-cmp-revenge",
+      "text": "原典で解放されゼウスと和解するプロメテウスを、本作は幽閉の恨みを抱き続ける反逆者として描いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

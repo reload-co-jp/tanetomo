@@ -12,7 +12,7 @@
   "synopsis": "異世界を旅していた双子の兄妹は、テイワットに降り立ったところで正体不明の神に行く手を阻まれます。双子の片割れは連れ去られ、主人公はひとりテイワットに取り残されてしまいました。\n\n長い眠りから目覚めた主人公は、湖で溺れかけていた不思議な生き物パイモンを助けます。パイモンを案内役に、主人公は生き別れた家族を探すため、七神に会う旅に出ます。最初に訪れた風の国モンドでは、巨大な風竜トワリンが町を襲い、人々を脅かしていました。",
   "mythologyIds": ["goetia"],
   "articleIds": [],
-  "sourceIds": ["work-genshin-impact"],
+  "sourceIds": ["work-genshin-impact", "goetia"],
   "highlights": [
     {
       "title": "七神の名はソロモン72柱の悪魔から",
@@ -27,5 +27,348 @@
       "text": "魔術書のモラクスは、天文学や諸学問、薬草や宝石の効能を教える悪魔とされます。博識な往生堂の客卿・鍾離の姿と重なります。一方、パイモンは悪魔たちのなかでも王の位をもつ大物で、ラクダに乗って現れるとされます。小さな相棒パイモンとのギャップも楽しめます。"
     }
   ],
-  "imageIds": []
+  "imageIds": [],
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "神の名と『ゴエティア』の霊の対応表",
+      "anchor": "names"
+    },
+    {
+      "type": "paragraph",
+      "text": "『原神』の神々は、人としての名とは別に「神の名」をもっています。その名が、魔術書『ゴエティア』に載る[ソロモン72柱の悪魔](/articles/solomon-72-demons/)と一致します。キャラクターごとに、神の名と、72の霊のなかでの番号・位・力を並べました。",
+      "claimIds": ["giw-names", "ag-like"]
+    },
+    {
+      "type": "table",
+      "caption": "『原神』のキャラクターとソロモン72柱",
+      "head": [
+        "キャラクター",
+        "神の名",
+        "作品での立場",
+        "『ゴエティア』の番号と位",
+        "『ゴエティア』での力"
+      ],
+      "rows": [
+        [
+          "[バルバトス（ウェンティ）](/characters/genshin-impact-barbatos/)",
+          "バルバトス",
+          "風の国モンドの神",
+          "第8の霊・公爵（[バルバトス](/figures/barbatos/)）",
+          "鳥や獣の声を理解させ、過去と未来を知る"
+        ],
+        [
+          "[鍾離](/characters/genshin-impact-zhongli/)",
+          "モラクス",
+          "岩の国璃月の神",
+          "第21の霊・伯爵と総裁（[モラクス](/figures/morax/)）",
+          "天文学や学芸を教え、薬草と宝石に通じる"
+        ],
+        [
+          "[雷電将軍](/characters/genshin-impact-raiden-shogun/)",
+          "バアル（影はバアルゼブルとも）",
+          "雷の国稲妻の神",
+          "第1の霊・王（[バエル](/figures/bael/)）",
+          "東方を治め、人を透明にする"
+        ],
+        [
+          "[ナヒーダ](/characters/genshin-impact-nahida/)",
+          "ブエル",
+          "草の国スメールの神",
+          "第10の霊・総裁（[ブエル](/figures/buer/)）",
+          "哲学や論理学、薬草の効能を教え、病を癒やす"
+        ],
+        [
+          "[フリーナ](/characters/genshin-impact-furina/)",
+          "フォカロルス",
+          "水の国フォンテーヌの神を演じる",
+          "第41の霊・公爵（[フォカロル](/figures/focalor/)）",
+          "風と海を支配し、人を水に沈める"
+        ],
+        [
+          "[パイモン](/characters/genshin-impact-paimon/)",
+          "（神の名かどうかは未確認）",
+          "旅人の案内役",
+          "第9の霊・王（[パイモン](/figures/paimon/)）",
+          "あらゆる学芸を教え、隠されたことを明かす"
+        ]
+      ],
+      "claimIds": [
+        "w-gi-bb-work",
+        "w-gi-bb-myth",
+        "w-gi-zl-work",
+        "w-gi-zl-myth",
+        "w-gi-rs-work",
+        "w-gi-rs-work-name",
+        "w-gi-rs-myth",
+        "w-gi-nh-work",
+        "w-gi-nh-myth",
+        "w-gi-fr-work",
+        "w-gi-fr-myth",
+        "w-gi-fr-myth-water",
+        "w-gi-pm-work",
+        "w-gi-pm-myth",
+        "giw-paimon"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "原典の力と、作品の属性は重なるか",
+      "anchor": "fit"
+    },
+    {
+      "type": "paragraph",
+      "text": "神の名は無作為に割り振られたものなのでしょうか。原典の力と作品の役割を比べると、重なり方に差があります。以下は編集部の見方です。",
+      "claimIds": ["giw-fit"]
+    },
+    {
+      "type": "table",
+      "caption": "原典と作品の重なり（編集部の考察）",
+      "head": ["神の名", "重なる点", "ずれる点"],
+      "rows": [
+        ["ブエル", "知恵を授け、植物に通じる霊が、知恵と草の神になる", "—"],
+        [
+          "フォカロル",
+          "水で人を沈める霊が、水で滅ぶと予言された国の神になる",
+          "災いをもたらす側から、国を救う側へ"
+        ],
+        [
+          "モラクス",
+          "宝石に通じる霊が、岩の神になる",
+          "雄牛の姿は受け継がれていない"
+        ],
+        [
+          "バルバトス",
+          "鳥の声を伝える霊が、風の神になる",
+          "太陽が人馬宮にあるときに王と従者を伴って現れる公爵の姿はない"
+        ],
+        [
+          "バエル",
+          "複数の姿をもつ霊が、姉妹と人形で名を分け合う",
+          "人を透明にする力や、東方の王という位置づけは見られない"
+        ]
+      ],
+      "claimIds": [
+        "w-gi-nh-myth",
+        "w-gi-nh-work",
+        "w-gi-fr-myth-water",
+        "w-gi-fr-work-prophecy",
+        "w-gi-zl-myth",
+        "w-gi-zl-work",
+        "w-gi-bb-myth",
+        "w-gi-bb-work",
+        "w-gi-rs-myth",
+        "w-gi-rs-myth-form",
+        "w-gi-rs-work-name",
+        "giw-fit"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "フォカロルの「座に戻る望み」とフォンテーヌの結末",
+      "anchor": "focalors"
+    },
+    {
+      "type": "paragraph",
+      "text": "とくに読み応えがあるのが[フリーナ](/characters/genshin-impact-furina/)の物語です。『ゴエティア』のフォカロルは、千年ののちに第七の座へ戻ることを望んでいる、と語られます。作品のフォカロルスは反対に、自分を処刑して神の座を手放し、力をヌヴィレットへ移しました。人を沈める霊が人々を水から救い、座を望む霊が座を捨てる。原典を知っていると、二重に裏返された結末に見えてきます。",
+      "claimIds": [
+        "w-gi-fr-myth-throne",
+        "w-gi-fr-myth-water",
+        "w-gi-fr-work-prophecy",
+        "giw-focalors"
+      ]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "公式の説明について",
+      "text": "名前の一致について、作品側が由来を明言した資料は確認できていません。神の名と属性の対応は編集部の考察です。モラクス、バルバトス、パイモンの詳しい比較は[原神の神の名前の元ネタ](/articles/genshin-impact-goetia/)にまとめています。",
+      "claimIds": ["w-gi-zl-cmp", "giw-fit"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "giw-names",
+      "text": "神の名と『ゴエティア』の霊の対応は、各キャラクターページの根拠をもとに編集部がまとめた。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ag-like",
+      "text": "『ゴエティア』は『ソロモンの小さな鍵』の第1部で、ソロモン王が使役したとされる72の霊について、名・位階・現れる姿・授ける知識を一覧にしている。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』序および霊の一覧"
+    },
+    {
+      "id": "w-gi-bb-work",
+      "text": "モンドは風神・バルバトスが加護する国である。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「原神」の記述で確認。"
+    },
+    {
+      "id": "w-gi-bb-myth",
+      "text": "第8の霊バルバトスは偉大な公爵。太陽が人馬宮にあるとき4人の王と従者を伴って現れ、鳥のさえずり・獣の声・犬の吠える声を理解させる。過去と未来を知り、友や権力者を和解させる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第8の霊（Barbatos）"
+    },
+    {
+      "id": "w-gi-zl-work",
+      "text": "鍾離は岩神モラクスであり、現在は葬儀屋「往生堂」の客卿。璃月の人々はモラクスを「岩王帝君」と称え、近年モラクスは「神の引退」を選んだ。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia日本語版「原神」の記述で確認。"
+    },
+    {
+      "id": "w-gi-zl-myth",
+      "text": "第21の霊モラクスは伯爵・総裁で、人の顔をもつ大きな雄牛の姿で現れる。天文学と自由学芸を教え、薬草と宝石の効能に通じる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第21の霊（Morax）",
+      "note": "メイザース訳では Marax と綴る。"
+    },
+    {
+      "id": "w-gi-rs-work",
+      "text": "雷電将軍は稲妻を治める雷神（雷の神）で、「永遠」を理想とする。日常の政務は、自らと同じ姿の人形「雷電将軍」が担っている。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "w-gi-rs-work-name",
+      "text": "雷神の神名「バアル」は本来、双子の姉・真の名で、妹の影が雷神の座とともに受け継いだ。影はバアルゼブルとも呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "w-gi-rs-myth",
+      "text": "第1の霊バエルは東方を治める王で、66の軍団を率い、人を透明にする。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "w-gi-nh-work",
+      "text": "ナヒーダはスメールを治める草神で、神名はブエル、知恵の神とされる。人々からはクラクサナリデビと呼ばれ、賢者たちによってスラサタンナ聖処に閉じ込められていた。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "w-gi-nh-myth",
+      "text": "第10の霊ブエルは偉大な総裁で、道徳哲学・自然哲学・論理学と薬草や植物の効能を教え、人のあらゆる病を癒やす。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第10の霊（Buer）"
+    },
+    {
+      "id": "w-gi-fr-work",
+      "text": "フリーナは本当の水神フォカロルスの人性の半身で、フォカロルスが約500年前に神性と人性を分けて以来、水神を演じてきた。フォンテーヌのオペラハウスでたびたび舞台に立つ。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "w-gi-fr-myth",
+      "text": "第41の霊フォカロルは偉大で強い公爵で、グリフォンの翼をもつ男の姿で現れ、風と海を支配する。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "w-gi-fr-myth-water",
+      "text": "フォカロルの務めは人を殺して水に沈め、軍船を転覆させることである。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "w-gi-pm-work",
+      "text": "パイモンは旅人の案内役であり、相棒である。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版「Genshin Impact」（\"Paimon, the Traveler's guide and companion\"）で確認。"
+    },
+    {
+      "id": "w-gi-pm-myth",
+      "text": "第9の霊パイモンはルシファーによく従う偉大な王。冠をかぶりヒトコブラクダに乗った人の姿で、前を楽隊が進む。あらゆる学芸と学問を教え、隠されたことを明かす。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第9の霊（Paimon）"
+    },
+    {
+      "id": "giw-paimon",
+      "text": "パイモンの名が七神の神名として扱われた例は、本サイトでは確認していない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "giw-fit",
+      "text": "原典の力と作品の属性の重なり・ずれの評価は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-gi-fr-work-prophecy",
+      "text": "フォンテーヌは大洪水によって滅び、人々が水に溶けて元の姿に戻るという予言があった。フォカロルスは自らを処刑し、その力をヌヴィレットに移した。",
+      "classification": "creative",
+      "sourceIds": ["work-genshin-impact"],
+      "verificationStatus": "verified",
+      "note": "Wikipedia英語版の各キャラクター記事（Raiden Shogun / Nahida (Genshin Impact) / Furina (Genshin Impact)）の記述で確認。"
+    },
+    {
+      "id": "w-gi-rs-myth-form",
+      "text": "バエルは猫・ヒキガエル・人間など様々な姿で、ときにそれらすべてを同時に備えて現れる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第1の霊（Bael）"
+    },
+    {
+      "id": "w-gi-fr-myth-throne",
+      "text": "フォカロルは1000年の後に第7の座へ戻ることを望んでいる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第41の霊（Focalor）"
+    },
+    {
+      "id": "giw-focalors",
+      "text": "フォカロルスの自己犠牲を、原典のフォカロルの望みの裏返しとみる読みは編集部の解釈である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "w-gi-zl-cmp",
+      "text": "名前は『ゴエティア』の悪魔モラクスと一致するが、作品側が由来を明言した資料は確認できていない。宝石の知識と岩の神の対応は編集部の考察である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }
