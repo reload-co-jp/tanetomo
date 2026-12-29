@@ -1,0 +1,142 @@
+{
+  "id": "momotaro-densetsu-momotaro",
+  "slug": "momotaro-densetsu-momotaro",
+  "name": "桃太郎",
+  "reading": "ももたろう",
+  "workId": "momotaro-densetsu",
+  "hook": {
+    "text": "イヌ、サル、キジを連れて鬼ヶ島へ。誰もが知る昔話を、村や都をめぐる長い冒険の旅に広げたゲームである。",
+    "claimIds": [
+      "momotaro-densetsu-momotaro-w1",
+      "momotaro-densetsu-momotaro-w2",
+      "momotaro-densetsu-momotaro-o1"
+    ]
+  },
+  "description": {
+    "text": "鬼ヶ島の鬼を退治するため、イヌ、サル、キジを連れて旅する主人公。",
+    "claimIds": ["momotaro-densetsu-momotaro-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "昔話『桃太郎』の主人公本人として登場する。鬼退治という筋と三匹のお供をそのまま受け継ぎ、ほかの昔話の人物との出会いを加えている。",
+    "claimIds": [
+      "momotaro-densetsu-momotaro-w1",
+      "momotaro-densetsu-momotaro-w2",
+      "momotaro-densetsu-momotaro-o1",
+      "momotaro-densetsu-momotaro-cmp"
+    ]
+  },
+  "originNoun": "昔話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "momotaro",
+      "label": "鬼退治の主人公",
+      "inWork": {
+        "text": "鬼ヶ島の鬼を退治する。",
+        "claimIds": ["momotaro-densetsu-momotaro-w1"]
+      },
+      "inMyth": {
+        "text": "黍団子を持って鬼ヶ島へ鬼退治に出かけた。",
+        "claimIds": ["momotaro-densetsu-momotaro-o1"]
+      }
+    },
+    {
+      "aspect": "organization",
+      "figureId": "momotaro",
+      "label": "三匹のお供",
+      "inWork": {
+        "text": "イヌ、サル、キジを連れる。",
+        "claimIds": ["momotaro-densetsu-momotaro-w1"]
+      },
+      "inMyth": {
+        "text": "団子を分け与えた犬・猿・雉を家来にした。",
+        "claimIds": ["momotaro-densetsu-momotaro-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "昔話では、桃太郎はまっすぐ鬼ヶ島へ向かう。ゲームでは、花咲かじいさんや浦島太郎たちの世界を通り抜けながら強くなっていく。",
+      "claimIds": [
+        "momotaro-densetsu-momotaro-w1",
+        "momotaro-densetsu-momotaro-w2",
+        "momotaro-densetsu-momotaro-o1",
+        "momotaro-densetsu-momotaro-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "目的",
+      "verdict": "common",
+      "inWork": {
+        "text": "鬼退治",
+        "claimIds": ["momotaro-densetsu-momotaro-w1"]
+      },
+      "inMyth": {
+        "text": "鬼退治",
+        "claimIds": ["momotaro-densetsu-momotaro-o1"]
+      }
+    },
+    {
+      "label": "お供",
+      "verdict": "common",
+      "inWork": {
+        "text": "イヌ・サル・キジ",
+        "claimIds": ["momotaro-densetsu-momotaro-w1"]
+      },
+      "inMyth": {
+        "text": "犬・猿・雉",
+        "claimIds": ["momotaro-densetsu-momotaro-o1"]
+      }
+    },
+    {
+      "label": "出会う人々",
+      "verdict": "original",
+      "inWork": {
+        "text": "金太郎や浦島太郎",
+        "claimIds": ["momotaro-densetsu-momotaro-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "momotaro-densetsu-momotaro-w1",
+      "text": "物語の大筋は、主人公の桃太郎がイヌ、サル、キジを連れて鬼ヶ島の鬼を退治するという、おとぎ話の『桃太郎』をもとにしている。",
+      "classification": "creative",
+      "sourceIds": ["work-momotaro-densetsu", "wikipedia-ja-momotaro-densetsu"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "momotaro-densetsu-momotaro-w2",
+      "text": "道中には『花咲かじいさん』『金太郎』『浦島太郎』など、ほかのおとぎ話の人物も登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-momotaro-densetsu", "wikipedia-ja-momotaro-densetsu"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "momotaro-densetsu-momotaro-o1",
+      "text": "桃から生まれた桃太郎は、おじいさんとおばあさんに育てられ、黍団子を持って鬼ヶ島へ鬼退治に出かけた。途中で団子を分け与えた犬・猿・雉を家来にし、鬼を降参させて宝物を持ち帰った。",
+      "classification": "fact",
+      "sourceIds": ["iwaya-nihon-mukashibanashi"],
+      "verificationStatus": "verified",
+      "sourceLocation": "巖谷小波『日本昔噺』第1編「桃太郎」"
+    },
+    {
+      "id": "momotaro-densetsu-momotaro-cmp",
+      "text": "西洋風の冒険が多かったころのゲームに、日本の昔話の世界を持ちこんだ点に個性がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-momotaro-densetsu",
+    "wikipedia-ja-momotaro-densetsu",
+    "iwaya-nihon-mukashibanashi"
+  ],
+  "articleIds": []
+}

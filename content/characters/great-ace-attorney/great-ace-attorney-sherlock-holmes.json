@@ -1,0 +1,188 @@
+{
+  "id": "great-ace-attorney-sherlock-holmes",
+  "slug": "great-ace-attorney-sherlock-holmes",
+  "name": "シャーロック・ホームズ",
+  "reading": "しゃーろっくほーむず",
+  "workId": "great-ace-attorney",
+  "hook": {
+    "text": "自称「大探偵にして名探偵」。倫敦の有名人ホームズは、日本から来た弁護士の卵を、推理でおおいに振り回す。",
+    "claimIds": [
+      "great-ace-attorney-sherlock-holmes-w1",
+      "great-ace-attorney-sherlock-holmes-w2",
+      "great-ace-attorney-sherlock-holmes-w3",
+      "great-ace-attorney-sherlock-holmes-o1",
+      "great-ace-attorney-sherlock-holmes-o2"
+    ]
+  },
+  "description": {
+    "text": "ベーカー街221Bに住む倫敦の探偵。小説で広く知られる有名人。",
+    "claimIds": [
+      "great-ace-attorney-sherlock-holmes-w1",
+      "great-ace-attorney-sherlock-holmes-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "コナン・ドイルの名探偵本人として登場する。住まいや観察力は原作どおりで、同居人を少女アイリスに変え、発明や喜劇の要素を加えている。",
+    "claimIds": [
+      "great-ace-attorney-sherlock-holmes-w1",
+      "great-ace-attorney-sherlock-holmes-w2",
+      "great-ace-attorney-sherlock-holmes-w3",
+      "great-ace-attorney-sherlock-holmes-o1",
+      "great-ace-attorney-sherlock-holmes-o2",
+      "great-ace-attorney-sherlock-holmes-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "sherlock-holmes",
+      "label": "名探偵",
+      "inWork": {
+        "text": "自ら「大探偵にして名探偵」と名のる。",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w1"]
+      },
+      "inMyth": {
+        "text": "世界でただ一人の「諮問探偵」だと名のる。",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-o1"]
+      }
+    },
+    {
+      "aspect": "place",
+      "figureId": "sherlock-holmes",
+      "label": "ベーカー街221B",
+      "inWork": {
+        "text": "221Bに住む。",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w1"]
+      },
+      "inMyth": {
+        "text": "ワトソンと221Bで部屋を分け合った。",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の記録者は友人の医師ワトソンだが、作品では医学博士の少女アイリス・ワトソンが小説を書いている。原作を知るほど気になる違いである。",
+      "claimIds": [
+        "great-ace-attorney-sherlock-holmes-w1",
+        "great-ace-attorney-sherlock-holmes-w2",
+        "great-ace-attorney-sherlock-holmes-w3",
+        "great-ace-attorney-sherlock-holmes-o1",
+        "great-ace-attorney-sherlock-holmes-o2",
+        "great-ace-attorney-sherlock-holmes-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "住まい",
+      "verdict": "common",
+      "inWork": {
+        "text": "ベーカー街221B",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w1"]
+      },
+      "inMyth": {
+        "text": "ベイカー街221B",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-o2"]
+      }
+    },
+    {
+      "label": "名のり",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "大探偵にして名探偵",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w1"]
+      },
+      "inMyth": {
+        "text": "諮問探偵",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-o1"]
+      }
+    },
+    {
+      "label": "同居人",
+      "verdict": "different",
+      "inWork": {
+        "text": "少女アイリス・ワトソン",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w3"]
+      },
+      "inMyth": {
+        "text": "元軍医のワトソン",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-o2"]
+      }
+    },
+    {
+      "label": "発明",
+      "verdict": "original",
+      "inWork": {
+        "text": "アイリスとさまざまな発明をする",
+        "claimIds": ["great-ace-attorney-sherlock-holmes-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "great-ace-attorney-sherlock-holmes-w1",
+      "text": "シャーロック・ホームズはベーカー街221Bに住む倫敦の探偵。自らを大探偵にして名探偵と称する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-great-ace-attorney",
+        "wikipedia-ja-great-ace-attorney"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "great-ace-attorney-sherlock-holmes-w2",
+      "text": "鋭い推理力と観察力をもつ。小説『シャーロック・ホームズの冒険』の影響で、倫敦での知名度は高い。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-great-ace-attorney",
+        "wikipedia-ja-great-ace-attorney"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "great-ace-attorney-sherlock-holmes-w3",
+      "text": "同居人のアイリス・ワトソンは医学博士号をもつ少女で、小説を連載し、ホームズとともにさまざまな発明品を生み出す。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-great-ace-attorney",
+        "wikipedia-ja-great-ace-attorney"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "great-ace-attorney-sherlock-holmes-o1",
+      "text": "ホームズは『緋色の研究』で、自分を世界でただ一人の「諮問探偵」だと説明した。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第2章"
+    },
+    {
+      "id": "great-ace-attorney-sherlock-holmes-o2",
+      "text": "ワトソンは軍医としてアフガニスタンの戦争に従軍し、マイワンドの戦いで負傷してイギリスに帰国した。その後ホームズと知り合い、ベイカー街221Bで部屋を分け合った。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第1章"
+    },
+    {
+      "id": "great-ace-attorney-sherlock-holmes-cmp",
+      "text": "名探偵を敬いながら遊ぶという、パロディとしてのほどよい距離感がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-great-ace-attorney",
+    "wikipedia-ja-great-ace-attorney",
+    "doyle-study-in-scarlet"
+  ],
+  "articleIds": []
+}

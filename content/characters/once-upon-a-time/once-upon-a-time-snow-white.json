@@ -1,0 +1,179 @@
+{
+  "id": "once-upon-a-time-snow-white",
+  "slug": "once-upon-a-time-snow-white",
+  "name": "白雪姫／メアリー・マーガレット",
+  "reading": "しらゆきひめ",
+  "workId": "once-upon-a-time",
+  "hook": {
+    "text": "自分が白雪姫だったことを、本人も忘れている。呪いで現代の街に飛ばされたおとぎ話の姫は、小学校の先生として暮らしていた。",
+    "claimIds": [
+      "once-upon-a-time-snow-white-w1",
+      "once-upon-a-time-snow-white-w2",
+      "once-upon-a-time-snow-white-w3",
+      "once-upon-a-time-snow-white-o1",
+      "once-upon-a-time-snow-white-o2"
+    ]
+  },
+  "description": {
+    "text": "おとぎの世界の白雪姫。呪いによって記憶を失い、現代の街で別人として暮らす。",
+    "claimIds": [
+      "once-upon-a-time-snow-white-w1",
+      "once-upon-a-time-snow-white-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話の白雪姫本人として登場する。悪い女王にねらわれる姫という関係を受け継ぎ、結婚式のその後と、現代での暮らしを描き足している。",
+    "claimIds": [
+      "once-upon-a-time-snow-white-w1",
+      "once-upon-a-time-snow-white-w2",
+      "once-upon-a-time-snow-white-w3",
+      "once-upon-a-time-snow-white-o1",
+      "once-upon-a-time-snow-white-o2",
+      "once-upon-a-time-snow-white-cmp"
+    ]
+  },
+  "originNoun": "グリム童話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "snow-white",
+      "label": "ねらわれる姫",
+      "inWork": {
+        "text": "悪い女王に目の敵にされる。",
+        "claimIds": ["once-upon-a-time-snow-white-w3"]
+      },
+      "inMyth": {
+        "text": "継母の妃に3度も命をねらわれる。",
+        "claimIds": ["once-upon-a-time-snow-white-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "snow-white",
+      "label": "王子との結婚",
+      "inWork": {
+        "text": "プリンス・チャーミングと結婚する。",
+        "claimIds": ["once-upon-a-time-snow-white-w1"]
+      },
+      "inMyth": {
+        "text": "ガラスの棺を王子が譲り受け、息を吹き返す。",
+        "claimIds": ["once-upon-a-time-snow-white-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "童話は婚礼で幕を閉じる。ドラマはその婚礼の場面から始まり、「めでたしめでたし」の後に奪われた幸せを取り戻す物語になっている。",
+      "claimIds": [
+        "once-upon-a-time-snow-white-w1",
+        "once-upon-a-time-snow-white-w2",
+        "once-upon-a-time-snow-white-w3",
+        "once-upon-a-time-snow-white-o1",
+        "once-upon-a-time-snow-white-o2",
+        "once-upon-a-time-snow-white-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "敵",
+      "verdict": "common",
+      "inWork": {
+        "text": "悪い女王",
+        "claimIds": ["once-upon-a-time-snow-white-w3"]
+      },
+      "inMyth": {
+        "text": "継母の妃",
+        "claimIds": ["once-upon-a-time-snow-white-o1"]
+      }
+    },
+    {
+      "label": "相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "プリンス・チャーミング",
+        "claimIds": ["once-upon-a-time-snow-white-w1"]
+      },
+      "inMyth": {
+        "text": "王子",
+        "claimIds": ["once-upon-a-time-snow-white-o2"]
+      }
+    },
+    {
+      "label": "結婚の後",
+      "verdict": "different",
+      "inWork": {
+        "text": "呪いで現代に飛ばされる",
+        "claimIds": ["once-upon-a-time-snow-white-w2"]
+      },
+      "inMyth": {
+        "text": "生き返る",
+        "claimIds": ["once-upon-a-time-snow-white-o2"]
+      }
+    },
+    {
+      "label": "今の名前",
+      "verdict": "original",
+      "inWork": {
+        "text": "メアリー・マーガレット",
+        "claimIds": ["once-upon-a-time-snow-white-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "once-upon-a-time-snow-white-w1",
+      "text": "白雪姫はおとぎの世界の魔法の森で、プリンス・チャーミングと結婚式を挙げる。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-snow-white-w2",
+      "text": "式に現れた悪い女王の呪いにより、おとぎ話の住人は現実世界に飛ばされ、自分が誰だったかを忘れて暮らしている。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-snow-white-w3",
+      "text": "現代の街ストーリーブルックでは、メアリー・マーガレットと名のる。悪い女王は、この街でも彼女を陥れようとする。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-snow-white-o1",
+      "text": "継母の妃は老婆に化けて3度小人の家を訪れ、胸ひも、毒の櫛、毒りんごで白雪姫を殺そうとした。最初の2度は小人たちが助けたが、毒りんごのときは生き返らなかった。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "once-upon-a-time-snow-white-o2",
+      "text": "小人たちは白雪姫をガラスの棺に入れて山の上に置いた。棺をゆずり受けた王子の家来が運ぶ途中で木の根につまずき、その衝撃で毒りんごのかけらが白雪姫ののどから飛び出して、白雪姫は生き返った。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "once-upon-a-time-snow-white-cmp",
+      "text": "「幸せな結末のその後」を主題にしたことで、よく知られた姫に新しい悩みと強さが生まれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-once-upon-a-time",
+    "wikipedia-ja-once-upon-a-time",
+    "grimm-household-tales"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,176 @@
+{
+  "id": "sailor-moon-chiba-mamoru",
+  "slug": "sailor-moon-chiba-mamoru",
+  "name": "地場衛／タキシード仮面",
+  "reading": "ちばまもる",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "前世の名は「エンディミオン」。月の女神に愛され、永遠に眠ることを選んだギリシャ神話の美青年と同じ名前である。",
+    "claimIds": [
+      "sailor-moon-chiba-mamoru-w1",
+      "sailor-moon-chiba-mamoru-w2",
+      "sailor-moon-chiba-mamoru-w3",
+      "sailor-moon-chiba-mamoru-o1",
+      "sailor-moon-chiba-mamoru-o2"
+    ]
+  },
+  "description": {
+    "text": "地球国の王子プリンス・エンディミオンの生まれ変わり。タキシード仮面として現れる青年。",
+    "claimIds": ["sailor-moon-chiba-mamoru-w1", "sailor-moon-chiba-mamoru-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "名前と、月の女性に愛される地上の人という立場を神話から受け継ぐ。神話では眠り続ける恋人が、作品では自ら動く人物になっている。",
+    "claimIds": [
+      "sailor-moon-chiba-mamoru-w1",
+      "sailor-moon-chiba-mamoru-w2",
+      "sailor-moon-chiba-mamoru-w3",
+      "sailor-moon-chiba-mamoru-o1",
+      "sailor-moon-chiba-mamoru-o2",
+      "sailor-moon-chiba-mamoru-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "endymion",
+      "label": "エンデュミオン",
+      "inWork": {
+        "text": "前世の名はプリンス・エンディミオン。",
+        "claimIds": ["sailor-moon-chiba-mamoru-w2"]
+      },
+      "inMyth": {
+        "text": "月の女神に愛されたエンデュミオン。",
+        "claimIds": ["sailor-moon-chiba-mamoru-o2"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "endymion",
+      "label": "地上の貴公子",
+      "inWork": {
+        "text": "地球国の王子。",
+        "claimIds": ["sailor-moon-chiba-mamoru-w2"]
+      },
+      "inMyth": {
+        "text": "エリスを建てた人。",
+        "claimIds": ["sailor-moon-chiba-mamoru-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のエンデュミオンは、美しさのまま時を止めた。作品の衛は生まれ変わりを経て、30世紀の未来では王になっている。",
+      "claimIds": [
+        "sailor-moon-chiba-mamoru-w1",
+        "sailor-moon-chiba-mamoru-w2",
+        "sailor-moon-chiba-mamoru-w3",
+        "sailor-moon-chiba-mamoru-o1",
+        "sailor-moon-chiba-mamoru-o2",
+        "sailor-moon-chiba-mamoru-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "エンディミオン",
+        "claimIds": ["sailor-moon-chiba-mamoru-w2"]
+      },
+      "inMyth": {
+        "text": "エンデュミオン",
+        "claimIds": ["sailor-moon-chiba-mamoru-o2"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "地球国の王子",
+        "claimIds": ["sailor-moon-chiba-mamoru-w2"]
+      },
+      "inMyth": {
+        "text": "エリスの建設者",
+        "claimIds": ["sailor-moon-chiba-mamoru-o1"]
+      }
+    },
+    {
+      "label": "未来",
+      "verdict": "different",
+      "inWork": {
+        "text": "30世紀の王となる",
+        "claimIds": ["sailor-moon-chiba-mamoru-w3"]
+      },
+      "inMyth": {
+        "text": "永遠に眠り続ける",
+        "claimIds": ["sailor-moon-chiba-mamoru-o2"]
+      }
+    },
+    {
+      "label": "仮面",
+      "verdict": "original",
+      "inWork": {
+        "text": "タキシード仮面として現れる",
+        "claimIds": ["sailor-moon-chiba-mamoru-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-chiba-mamoru-w1",
+      "text": "地場衛は、タキシード仮面の正体である青年。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-chiba-mamoru-w2",
+      "text": "地球国の王子プリンス・エンディミオンの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-chiba-mamoru-w3",
+      "text": "30世紀の未来では、クリスタル・トーキョーの王キング・エンディミオンを名のっている。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-chiba-mamoru-o1",
+      "text": "エンデュミオンはカリュケとアエトリオスの子で、テッサリアからアイオリス人を率いてエリスを建てた。ゼウスの子ともいわれる。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    },
+    {
+      "id": "sailor-moon-chiba-mamoru-o2",
+      "text": "月の女神は、並外れて美しいエンデュミオンに恋をした。ゼウスが望むものを選ばせると、彼は不死不老のまま永遠に眠ることを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    },
+    {
+      "id": "sailor-moon-chiba-mamoru-cmp",
+      "text": "月の女神と地上の人という神話の組み合わせを、男女の立場はそのままに、惑星をまたぐ恋へ広げている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

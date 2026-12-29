@@ -1,0 +1,189 @@
+{
+  "id": "rose-of-versailles-marie-antoinette",
+  "slug": "rose-of-versailles-marie-antoinette",
+  "name": "マリー・アントワネット",
+  "reading": "まりーあんとわねっと",
+  "workId": "rose-of-versailles",
+  "hook": {
+    "text": "14歳で嫁いだ皇女は、なぜ断頭台に立ったのか。『ベルサイユのばら』は、悪女とも悲劇の王妃とも呼ばれる女性の一生を、少女の恋から描き始める。",
+    "claimIds": [
+      "rose-of-versailles-marie-antoinette-w1",
+      "rose-of-versailles-marie-antoinette-w2",
+      "rose-of-versailles-marie-antoinette-w3",
+      "rose-of-versailles-marie-antoinette-o1",
+      "rose-of-versailles-marie-antoinette-o2"
+    ]
+  },
+  "description": {
+    "text": "ルイ16世の王妃で、本作の主人公の一人。誇り高く人を引きつけるが、深く考えることが苦手。",
+    "claimIds": [
+      "rose-of-versailles-marie-antoinette-w1",
+      "rose-of-versailles-marie-antoinette-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "フランス王妃マリー・アントワネット本人の生涯を描く。オーストリアからの輿入れから処刑までの史実をたどり、架空の男装の軍人オスカルとの友情を加えている。",
+    "claimIds": [
+      "rose-of-versailles-marie-antoinette-w1",
+      "rose-of-versailles-marie-antoinette-w2",
+      "rose-of-versailles-marie-antoinette-w3",
+      "rose-of-versailles-marie-antoinette-o1",
+      "rose-of-versailles-marie-antoinette-o2",
+      "rose-of-versailles-marie-antoinette-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "marie-antoinette",
+      "label": "フランス王妃",
+      "inWork": {
+        "text": "オーストリアの皇女で、ルイ16世の王妃。",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w1"]
+      },
+      "inMyth": {
+        "text": "革命裁判所で裁かれたフランス王妃。",
+        "claimIds": ["rose-of-versailles-marie-antoinette-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "marie-antoinette",
+      "label": "革命と最期",
+      "inWork": {
+        "text": "物語は王妃の処刑までを描く。",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w3"]
+      },
+      "inMyth": {
+        "text": "1793年10月16日にギロチンで処刑された。",
+        "claimIds": ["rose-of-versailles-marie-antoinette-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "「パンがなければ」の言葉のように、王妃には本人のものか疑わしい悪評も多い。作品は欠点を認めながら、一人の人間としての成長を追う。",
+      "claimIds": [
+        "rose-of-versailles-marie-antoinette-w1",
+        "rose-of-versailles-marie-antoinette-w2",
+        "rose-of-versailles-marie-antoinette-w3",
+        "rose-of-versailles-marie-antoinette-o1",
+        "rose-of-versailles-marie-antoinette-o2",
+        "rose-of-versailles-marie-antoinette-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "身分",
+      "verdict": "common",
+      "inWork": {
+        "text": "ルイ16世の王妃",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w1"]
+      },
+      "inMyth": {
+        "text": "フランス王妃",
+        "claimIds": ["rose-of-versailles-marie-antoinette-o1"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "処刑まで描かれる",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w3"]
+      },
+      "inMyth": {
+        "text": "ギロチンで処刑",
+        "claimIds": ["rose-of-versailles-marie-antoinette-o1"]
+      }
+    },
+    {
+      "label": "評判",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "軽はずみだが誇り高い",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w2"]
+      },
+      "inMyth": {
+        "text": "無関係な逸話まで結びつけられた",
+        "claimIds": ["rose-of-versailles-marie-antoinette-o2"]
+      }
+    },
+    {
+      "label": "友",
+      "verdict": "original",
+      "inWork": {
+        "text": "男装の麗人オスカル",
+        "claimIds": ["rose-of-versailles-marie-antoinette-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rose-of-versailles-marie-antoinette-w1",
+      "text": "マリー・アントワネットは、オーストリアの女帝マリア・テレジアの皇女で、ルイ16世の王妃。本作の主人公の一人である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-rose-of-versailles",
+        "wikipedia-ja-rose-of-versailles"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rose-of-versailles-marie-antoinette-w2",
+      "text": "美しく誇り高く、人を引きつける魅力をもつが、物事を深く考えることが苦手。オスカルを親友のように思っている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-rose-of-versailles",
+        "wikipedia-ja-rose-of-versailles"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rose-of-versailles-marie-antoinette-w3",
+      "text": "物語は、ルイ15世末期からフランス革命でのアントワネットの処刑までを描く。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-rose-of-versailles",
+        "wikipedia-ja-rose-of-versailles"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rose-of-versailles-marie-antoinette-o1",
+      "text": "マリー・アントワネットは革命裁判所の陪審に全員一致で有罪とされ、1793年10月16日にギロチンで処刑された。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-marie-antoinette"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1911年版『ブリタニカ百科事典』「Marie Antoinette」"
+    },
+    {
+      "id": "rose-of-versailles-marie-antoinette-o2",
+      "text": "ルソーは、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の話を、名前を明かさずに記している。",
+      "classification": "fact",
+      "sourceIds": ["rousseau-confessions"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『告白』第6巻"
+    },
+    {
+      "id": "rose-of-versailles-marie-antoinette-cmp",
+      "text": "日本での王妃のイメージは、この作品によって大きく形づくられたといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-rose-of-versailles",
+    "wikipedia-ja-rose-of-versailles",
+    "britannica-1911-marie-antoinette",
+    "rousseau-confessions"
+  ],
+  "articleIds": []
+}

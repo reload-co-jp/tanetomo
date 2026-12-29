@@ -1,0 +1,178 @@
+{
+  "id": "hakuoki-okita",
+  "slug": "hakuoki-okita",
+  "name": "沖田総司",
+  "reading": "おきたそうじ",
+  "workId": "hakuoki",
+  "hook": {
+    "text": "冗談か本気かわからない口ぶりの天才剣士。『薄桜鬼』の沖田総司は、史実と同じ病を抱えながら、近藤への一途な思いに生きる。",
+    "claimIds": [
+      "hakuoki-okita-w1",
+      "hakuoki-okita-w2",
+      "hakuoki-okita-w3",
+      "hakuoki-okita-o1",
+      "hakuoki-okita-o2"
+    ]
+  },
+  "description": {
+    "text": "新選組一番組組長。飄々とした天才剣士で、労咳を患っている。",
+    "claimIds": ["hakuoki-okita-w1", "hakuoki-okita-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組の沖田総司本人として登場する。剣の才、病、近藤への敬愛という史実や逸話の要素を受け継ぎ、人ならぬ力をめぐる物語を加えている。",
+    "claimIds": [
+      "hakuoki-okita-w1",
+      "hakuoki-okita-w2",
+      "hakuoki-okita-w3",
+      "hakuoki-okita-o1",
+      "hakuoki-okita-o2",
+      "hakuoki-okita-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "okita-soji",
+      "label": "一番組組長",
+      "inWork": {
+        "text": "新選組の一番組組長。",
+        "claimIds": ["hakuoki-okita-w1"]
+      },
+      "inMyth": {
+        "text": "新選組の一番隊組長。",
+        "claimIds": ["hakuoki-okita-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "okita-soji",
+      "label": "病",
+      "inWork": {
+        "text": "労咳を患い、喀血する。",
+        "claimIds": ["hakuoki-okita-w2"]
+      },
+      "inMyth": {
+        "text": "病のため戦いに加われず、病死する。",
+        "claimIds": ["hakuoki-okita-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の沖田は、近藤の死を見送ることもできずに亡くなった。作品では、近藤のためなら誰とでもぶつかる激しさが強調される。",
+      "claimIds": [
+        "hakuoki-okita-w1",
+        "hakuoki-okita-w2",
+        "hakuoki-okita-w3",
+        "hakuoki-okita-o1",
+        "hakuoki-okita-o2",
+        "hakuoki-okita-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "一番組組長",
+        "claimIds": ["hakuoki-okita-w1"]
+      },
+      "inMyth": {
+        "text": "一番隊組長",
+        "claimIds": ["hakuoki-okita-o1"]
+      }
+    },
+    {
+      "label": "病",
+      "verdict": "common",
+      "inWork": {
+        "text": "労咳",
+        "claimIds": ["hakuoki-okita-w2"]
+      },
+      "inMyth": {
+        "text": "肺の病",
+        "claimIds": ["hakuoki-okita-o2"]
+      }
+    },
+    {
+      "label": "近藤との絆",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悪口は幼子でも許さない",
+        "claimIds": ["hakuoki-okita-w3"]
+      },
+      "inMyth": {
+        "text": "同じ道場の門人",
+        "claimIds": ["hakuoki-okita-o1"]
+      }
+    },
+    {
+      "label": "好物",
+      "verdict": "original",
+      "inWork": {
+        "text": "金平糖",
+        "claimIds": ["hakuoki-okita-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hakuoki-okita-w1",
+      "text": "沖田総司は新選組一番組組長で、天才的な剣士。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-okita-w2",
+      "text": "冗談か本気かわからない口調で飄々としている。労咳を患い、発作を起こしては喀血する。好物は金平糖。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-okita-w3",
+      "text": "近藤を心から尊敬し、近藤の悪口だけは幼子でも許さない。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-okita-o1",
+      "text": "沖田総司は九歳ごろに天然理心流の試衛館に入り、近藤勇や土方歳三と同門となった。新選組では一番隊組長と撃剣師範を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-okita-o2",
+      "text": "沖田は病のため鳥羽・伏見の戦いに加われず、慶応4年（1868年）5月30日、近藤の処刑から約2か月後に病死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「病死」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-okita-cmp",
+      "text": "はかない剣士という従来の像に、危うい執着心を加えた点が個性になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-hakuoki",
+    "wikipedia-ja-hakuoki",
+    "wikipedia-ja-okita-soji"
+  ],
+  "articleIds": []
+}

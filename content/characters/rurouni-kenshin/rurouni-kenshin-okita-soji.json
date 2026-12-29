@@ -1,0 +1,167 @@
+{
+  "id": "rurouni-kenshin-okita-soji",
+  "slug": "rurouni-kenshin-okita-soji",
+  "name": "沖田総司",
+  "reading": "おきたそうじ",
+  "workId": "rurouni-kenshin",
+  "hook": {
+    "text": "人斬り抜刀斎と何度も死闘を繰り広げた、新選組最強の剣士。その刀を止めたのは、敵ではなく病だった。",
+    "claimIds": [
+      "rurouni-kenshin-okita-soji-w1",
+      "rurouni-kenshin-okita-soji-w2",
+      "rurouni-kenshin-okita-soji-o1",
+      "rurouni-kenshin-okita-soji-o2"
+    ]
+  },
+  "description": {
+    "text": "新選組一番隊組長。剣心と幾度も死闘を繰り広げた天才剣士。",
+    "claimIds": ["rurouni-kenshin-okita-soji-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組の沖田総司本人として回想などに登場する。一番隊組長の立場と病を史実から受け継ぎ、架空の剣客である剣心の好敵手として描く。",
+    "claimIds": [
+      "rurouni-kenshin-okita-soji-w1",
+      "rurouni-kenshin-okita-soji-w2",
+      "rurouni-kenshin-okita-soji-o1",
+      "rurouni-kenshin-okita-soji-o2",
+      "rurouni-kenshin-okita-soji-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "okita-soji",
+      "label": "一番隊組長",
+      "inWork": {
+        "text": "新選組一番隊組長。",
+        "claimIds": ["rurouni-kenshin-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "新選組一番隊組長。",
+        "claimIds": ["rurouni-kenshin-okita-soji-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "okita-soji",
+      "label": "肺の病",
+      "inWork": {
+        "text": "斎藤に肺の病を見抜かれ、戦いから引き下がる。",
+        "claimIds": ["rurouni-kenshin-okita-soji-w2"]
+      },
+      "inMyth": {
+        "text": "病のため鳥羽・伏見の戦いに加われなかった。",
+        "claimIds": ["rurouni-kenshin-okita-soji-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実でも作品でも、病が沖田から戦いを奪う。作品は、その直前まで剣心と渡り合った強さを見せ、失われたものの大きさを伝えている。",
+      "claimIds": [
+        "rurouni-kenshin-okita-soji-w1",
+        "rurouni-kenshin-okita-soji-w2",
+        "rurouni-kenshin-okita-soji-o1",
+        "rurouni-kenshin-okita-soji-o2",
+        "rurouni-kenshin-okita-soji-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "一番隊組長",
+        "claimIds": ["rurouni-kenshin-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "一番隊組長",
+        "claimIds": ["rurouni-kenshin-okita-soji-o1"]
+      }
+    },
+    {
+      "label": "病",
+      "verdict": "common",
+      "inWork": {
+        "text": "肺の病",
+        "claimIds": ["rurouni-kenshin-okita-soji-w2"]
+      },
+      "inMyth": {
+        "text": "病死",
+        "claimIds": ["rurouni-kenshin-okita-soji-o2"]
+      }
+    },
+    {
+      "label": "評判",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "新選組最強といわれた",
+        "claimIds": ["rurouni-kenshin-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "撃剣師範を務めた",
+        "claimIds": ["rurouni-kenshin-okita-soji-o1"]
+      }
+    },
+    {
+      "label": "好敵手",
+      "verdict": "original",
+      "inWork": {
+        "text": "人斬り抜刀斎",
+        "claimIds": ["rurouni-kenshin-okita-soji-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rurouni-kenshin-okita-soji-w1",
+      "text": "沖田総司は新選組一番隊組長で、新選組最強といわれた天才剣士。剣心と幾度も死闘を繰り広げた。",
+      "classification": "creative",
+      "sourceIds": ["work-rurouni-kenshin", "wikipedia-ja-rurouni-kenshin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-okita-soji-w2",
+      "text": "人斬り抜刀斎との戦いを前に、斎藤に肺の病を見抜かれて引き下がる。",
+      "classification": "creative",
+      "sourceIds": ["work-rurouni-kenshin", "wikipedia-ja-rurouni-kenshin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-okita-soji-o1",
+      "text": "沖田総司は九歳ごろに天然理心流の試衛館に入り、近藤勇や土方歳三と同門となった。新選組では一番隊組長と撃剣師範を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-okita-soji-o2",
+      "text": "沖田は病のため鳥羽・伏見の戦いに加われず、慶応4年（1868年）5月30日、近藤の処刑から約2か月後に病死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「病死」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-okita-soji-cmp",
+      "text": "短い登場ながら、斎藤だけが生き残ったことの重みを示す役割を果たしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-rurouni-kenshin",
+    "wikipedia-ja-rurouni-kenshin",
+    "wikipedia-ja-okita-soji"
+  ],
+  "articleIds": []
+}

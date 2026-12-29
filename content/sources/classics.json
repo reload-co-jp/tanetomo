@@ -1955,5 +1955,16 @@
     "url": "https://www.gutenberg.org/ebooks/1150",
     "urlLabel": "Project Gutenberg（Oliver Elton 英訳）",
     "notes": "デンマークの伝説と歴史をまとめたラテン語の書。箇所は巻で示す。『デンマーク人の事績』とも訳される。"
+  },
+  {
+    "id": "sir-gawain-green-knight",
+    "title": "ガウェイン卿と緑の騎士",
+    "originalTitle": "Sir Gawain and the Green Knight",
+    "author": "作者不詳（リチャード・モリス校訂）",
+    "type": "primary",
+    "publishedPeriod": "14世紀後半",
+    "url": "https://www.gutenberg.org/ebooks/14568",
+    "urlLabel": "Project Gutenberg（Richard Morris 校訂）",
+    "notes": "中英語で書かれたアーサー王物語の詩。箇所は行番号で示す。"
   }
 ]

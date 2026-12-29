@@ -1,0 +1,178 @@
+{
+  "id": "gintama-okita-sogo",
+  "slug": "gintama-okita-sogo",
+  "name": "沖田総悟",
+  "reading": "おきたそうご",
+  "workId": "gintama",
+  "hook": {
+    "text": "「天才剣士・沖田総司」と聞いて思い浮かべる、はかない美青年。その顔立ちのまま、中身を腹黒なドSに入れかえたのが沖田総悟である。",
+    "claimIds": [
+      "gintama-okita-sogo-w1",
+      "gintama-okita-sogo-w2",
+      "gintama-okita-sogo-w3",
+      "gintama-okita-sogo-o1",
+      "gintama-okita-sogo-o2"
+    ]
+  },
+  "description": {
+    "text": "真選組の一番隊隊長。美青年だが好戦的で腹黒く、土方の命と副長の座をねらう18歳。",
+    "claimIds": ["gintama-okita-sogo-w1", "gintama-okita-sogo-w2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "新選組一番隊組長・沖田総司から、姓、役職、近藤を慕う気持ち、若き剣士という像を受け継ぐ。性格は大きく作りかえられている。",
+    "claimIds": [
+      "gintama-okita-sogo-w1",
+      "gintama-okita-sogo-w2",
+      "gintama-okita-sogo-w3",
+      "gintama-okita-sogo-o1",
+      "gintama-okita-sogo-o2",
+      "gintama-okita-sogo-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "okita-soji",
+      "label": "一番隊の隊長",
+      "inWork": {
+        "text": "真選組の一番隊隊長。",
+        "claimIds": ["gintama-okita-sogo-w1"]
+      },
+      "inMyth": {
+        "text": "新選組の一番隊組長。",
+        "claimIds": ["gintama-okita-sogo-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "okita-soji",
+      "label": "近藤を慕う",
+      "inWork": {
+        "text": "幼いころに出会った近藤を強く慕う。",
+        "claimIds": ["gintama-okita-sogo-w3"]
+      },
+      "inMyth": {
+        "text": "近藤勇と同じ道場で剣を学んだ。",
+        "claimIds": ["gintama-okita-sogo-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の沖田は病のために戦いの場を去った。作品では、体の弱い役目は姉のミツバに移され、総悟は元気に悪さをしている。",
+      "claimIds": [
+        "gintama-okita-sogo-w1",
+        "gintama-okita-sogo-w2",
+        "gintama-okita-sogo-w3",
+        "gintama-okita-sogo-o1",
+        "gintama-okita-sogo-o2",
+        "gintama-okita-sogo-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "一番隊隊長",
+        "claimIds": ["gintama-okita-sogo-w1"]
+      },
+      "inMyth": {
+        "text": "一番隊組長",
+        "claimIds": ["gintama-okita-sogo-o1"]
+      }
+    },
+    {
+      "label": "道場での縁",
+      "verdict": "common",
+      "inWork": {
+        "text": "近藤の道場に通う",
+        "claimIds": ["gintama-okita-sogo-w3"]
+      },
+      "inMyth": {
+        "text": "近藤と同門",
+        "claimIds": ["gintama-okita-sogo-o1"]
+      }
+    },
+    {
+      "label": "病",
+      "verdict": "different",
+      "inWork": {
+        "text": "元気にいたずらを仕掛ける",
+        "claimIds": ["gintama-okita-sogo-w2"]
+      },
+      "inMyth": {
+        "text": "病のため戦えず病死",
+        "claimIds": ["gintama-okita-sogo-o2"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "original",
+      "inWork": {
+        "text": "バズーカを愛用する",
+        "claimIds": ["gintama-okita-sogo-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "gintama-okita-sogo-w1",
+      "text": "沖田総悟は真選組の一番隊隊長で、18歳。土方の命と副長の座を常にねらっている。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-okita-sogo-w2",
+      "text": "中性的な美青年だが、好戦的で腹黒いドS。普段はバズーカをよく使う。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-okita-sogo-w3",
+      "text": "幼くして両親を亡くし、姉に育てられた。そのころ出会った近藤に懐いて道場に通うようになり、強く慕っている。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-okita-sogo-o1",
+      "text": "沖田総司は九歳ごろに天然理心流の試衛館に入り、近藤勇や土方歳三と同門となった。新選組では一番隊組長と撃剣師範を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-okita-sogo-o2",
+      "text": "沖田は病のため鳥羽・伏見の戦いに加われず、慶応4年（1868年）5月30日、近藤の処刑から約2か月後に病死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「病死」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-okita-sogo-cmp",
+      "text": "世間に広まった「薄幸の美剣士」像を逆手に取った人物づくりといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-gintama",
+    "wikipedia-ja-gintama",
+    "wikipedia-ja-okita-soji"
+  ],
+  "articleIds": []
+}

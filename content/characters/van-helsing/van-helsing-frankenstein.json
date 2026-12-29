@@ -1,0 +1,180 @@
+{
+  "id": "van-helsing-frankenstein",
+  "slug": "van-helsing-frankenstein",
+  "name": "フランケンシュタインの怪物",
+  "reading": "ふらんけんしゅたいんのかいぶつ",
+  "workId": "van-helsing",
+  "hook": {
+    "text": "博士の亡骸を抱いて逃げる、継ぎはぎの巨人。この映画の怪物は、見た目に反してもっとも人間らしい登場人物である。",
+    "claimIds": [
+      "van-helsing-frankenstein-w1",
+      "van-helsing-frankenstein-w2",
+      "van-helsing-frankenstein-w3",
+      "van-helsing-frankenstein-o1",
+      "van-helsing-frankenstein-o2"
+    ]
+  },
+  "description": {
+    "text": "フランケンシュタイン博士に作られた人造人間。風車小屋の地下に隠れて生き延びていた。",
+    "claimIds": ["van-helsing-frankenstein-w1", "van-helsing-frankenstein-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "メアリー・シェリーの小説の怪物を、電気で動く巨人という映画の伝統的な姿で描く。人々に追われる孤独は原作から受け継いでいる。",
+    "claimIds": [
+      "van-helsing-frankenstein-w1",
+      "van-helsing-frankenstein-w2",
+      "van-helsing-frankenstein-w3",
+      "van-helsing-frankenstein-o1",
+      "van-helsing-frankenstein-o2",
+      "van-helsing-frankenstein-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "frankensteins-creature",
+      "label": "作られた命",
+      "inWork": {
+        "text": "博士に作られた人造人間。",
+        "claimIds": ["van-helsing-frankenstein-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが生命の火花を与えて生み出した。",
+        "claimIds": ["van-helsing-frankenstein-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "frankensteins-creature",
+      "label": "孤独",
+      "inWork": {
+        "text": "村人に追われ、地下に隠れて生きる。",
+        "claimIds": ["van-helsing-frankenstein-w2"]
+      },
+      "inMyth": {
+        "text": "自分と同じ姿の伴侶を作ってほしいと求めた。",
+        "claimIds": ["van-helsing-frankenstein-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の怪物は、自分を捨てた創造主を憎む。映画の怪物は、博士の死を悲しみ、亡骸を抱いて逃げる。",
+      "claimIds": [
+        "van-helsing-frankenstein-w1",
+        "van-helsing-frankenstein-w2",
+        "van-helsing-frankenstein-w3",
+        "van-helsing-frankenstein-o1",
+        "van-helsing-frankenstein-o2",
+        "van-helsing-frankenstein-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "生まれ",
+      "verdict": "common",
+      "inWork": {
+        "text": "博士が作った",
+        "claimIds": ["van-helsing-frankenstein-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが作った",
+        "claimIds": ["van-helsing-frankenstein-o1"]
+      }
+    },
+    {
+      "label": "孤独",
+      "verdict": "common",
+      "inWork": {
+        "text": "地下に隠れる",
+        "claimIds": ["van-helsing-frankenstein-w2"]
+      },
+      "inMyth": {
+        "text": "伴侶を求める",
+        "claimIds": ["van-helsing-frankenstein-o2"]
+      }
+    },
+    {
+      "label": "博士との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "亡骸を抱いて逃げる",
+        "claimIds": ["van-helsing-frankenstein-w3"]
+      },
+      "inMyth": {
+        "text": "目を開いたとたん逃げられる",
+        "claimIds": ["van-helsing-frankenstein-o1"]
+      }
+    },
+    {
+      "label": "大きさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "2メートルを超える継ぎはぎの体",
+        "claimIds": ["van-helsing-frankenstein-w1"]
+      },
+      "inMyth": {
+        "text": "醜い生き物",
+        "claimIds": ["van-helsing-frankenstein-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "van-helsing-frankenstein-w1",
+      "text": "フランケンシュタインの怪物は、博士によって生み出された人造人間。2メートルを超える継ぎはぎの体をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-frankenstein-w2",
+      "text": "風車小屋で燃え尽きたと思われていたが、地下に隠れて生き延びていた。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-frankenstein-w3",
+      "text": "博士が殺されると、その遺体を抱いて逃げ、村人たちに追いつめられた。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-frankenstein-o1",
+      "text": "11月のわびしい夜の午前1時、ろうそくが燃え尽きかけたころ、ヴィクターは生命の火花を与えようとし、怪物のにごった黄色い目が開くのを見る。恐怖と嫌悪に満たされ、部屋から飛び出す。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』第5章"
+    },
+    {
+      "id": "van-helsing-frankenstein-o2",
+      "text": "怪物はヴィクターに「自分のために女を作ってほしい」と求め、自分と同じく醜い、別の性の生き物を望んだ。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第17章"
+    },
+    {
+      "id": "van-helsing-frankenstein-cmp",
+      "text": "怪物を恐ろしい敵ではなく守られるべき者として描いた点は、原作の問いかけに近い。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-van-helsing",
+    "wikipedia-ja-van-helsing",
+    "shelley-frankenstein"
+  ],
+  "articleIds": []
+}

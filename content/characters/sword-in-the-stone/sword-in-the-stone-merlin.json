@@ -1,0 +1,188 @@
+{
+  "id": "sword-in-the-stone-merlin",
+  "slug": "sword-in-the-stone-merlin",
+  "name": "マーリン",
+  "reading": "まーりん",
+  "workId": "sword-in-the-stone",
+  "hook": {
+    "text": "未来を知る偉大な魔法使い、なのに気まぐれで怒りっぽい。ディズニーのマーリンは、未来の王の家庭教師として大奮闘する。",
+    "claimIds": [
+      "sword-in-the-stone-merlin-w1",
+      "sword-in-the-stone-merlin-w2",
+      "sword-in-the-stone-merlin-w3",
+      "sword-in-the-stone-merlin-o1",
+      "sword-in-the-stone-merlin-o2"
+    ]
+  },
+  "description": {
+    "text": "未来を見通す魔法使い。ワートに学問と知恵、優しさと強さを教える。",
+    "claimIds": ["sword-in-the-stone-merlin-w1", "sword-in-the-stone-merlin-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "アーサー王伝説の魔術師マーリン本人として登場する。幼いアーサーの運命を導く役割はそのままに、愛嬌のある教師として描いている。",
+    "claimIds": [
+      "sword-in-the-stone-merlin-w1",
+      "sword-in-the-stone-merlin-w2",
+      "sword-in-the-stone-merlin-w3",
+      "sword-in-the-stone-merlin-o1",
+      "sword-in-the-stone-merlin-o2",
+      "sword-in-the-stone-merlin-cmp"
+    ]
+  },
+  "originNoun": "アーサー王伝説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "merlin",
+      "label": "アーサーの導き手",
+      "inWork": {
+        "text": "ワートに学問と知恵を教える。",
+        "claimIds": ["sword-in-the-stone-merlin-w1"]
+      },
+      "inMyth": {
+        "text": "生まれた子アーサーを引き取り、エクターに預けた。",
+        "claimIds": ["sword-in-the-stone-merlin-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "merlin",
+      "label": "未来を知る力",
+      "inWork": {
+        "text": "未来を見通せる。",
+        "claimIds": ["sword-in-the-stone-merlin-w2"]
+      },
+      "inMyth": {
+        "text": "諸侯を集めるよう助言し、剣の試しへ導いた。",
+        "claimIds": ["sword-in-the-stone-merlin-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のマーリンは、王の誕生からすべてを仕組む謎めいた存在である。映画では、教え子と一緒に魚や鳥になって遊ぶ先生になった。",
+      "claimIds": [
+        "sword-in-the-stone-merlin-w1",
+        "sword-in-the-stone-merlin-w2",
+        "sword-in-the-stone-merlin-w3",
+        "sword-in-the-stone-merlin-o1",
+        "sword-in-the-stone-merlin-o2",
+        "sword-in-the-stone-merlin-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役割",
+      "verdict": "common",
+      "inWork": {
+        "text": "未来の王の師",
+        "claimIds": ["sword-in-the-stone-merlin-w1"]
+      },
+      "inMyth": {
+        "text": "アーサーを導く魔術師",
+        "claimIds": [
+          "sword-in-the-stone-merlin-o1",
+          "sword-in-the-stone-merlin-o2"
+        ]
+      }
+    },
+    {
+      "label": "予見",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "未来を見通す",
+        "claimIds": ["sword-in-the-stone-merlin-w2"]
+      },
+      "inMyth": {
+        "text": "王の誕生を導く",
+        "claimIds": ["sword-in-the-stone-merlin-o1"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "気まぐれな好々爺",
+        "claimIds": ["sword-in-the-stone-merlin-w2"]
+      },
+      "inMyth": {
+        "text": "王の姿を変え、策をめぐらす",
+        "claimIds": ["sword-in-the-stone-merlin-o1"]
+      }
+    },
+    {
+      "label": "相棒",
+      "verdict": "original",
+      "inWork": {
+        "text": "喋るフクロウのアルキメデス",
+        "claimIds": ["sword-in-the-stone-merlin-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sword-in-the-stone-merlin-w1",
+      "text": "マーリンは魔法使いで、ワートに学問と知恵、そして優しさと強さを教える。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-merlin-w2",
+      "text": "未来を見通せる偉大な魔法使いだが、ちょっとしたことにむきになる、気まぐれな好々爺でもある。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-merlin-w3",
+      "text": "マーリンの家には、アルキメデスという喋るフクロウが住んでいる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-merlin-o1",
+      "text": "マーリンはユーサー王をコーンウォール公の姿に変えてティンタジェル城に送り、生まれた子を自分に引き渡させた。アーサーはマーリンの手で騎士エクターに預けられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第1〜3章"
+    },
+    {
+      "id": "sword-in-the-stone-merlin-o2",
+      "text": "ユーサー王の死後、マーリンの助言でロンドンの教会に諸侯が集められ、アーサーが石と鉄床に刺さった剣を抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "sword-in-the-stone-merlin-cmp",
+      "text": "教える者としてのマーリン像は、現代の魔法学校ものの先生たちにも通じている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sword-in-the-stone",
+    "wikipedia-ja-sword-in-the-stone",
+    "malory-morte-darthur"
+  ],
+  "articleIds": []
+}

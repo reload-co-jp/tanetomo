@@ -1,0 +1,168 @@
+{
+  "id": "assassins-creed-4-blackbeard",
+  "slug": "assassins-creed-4-blackbeard",
+  "name": "エドワード・サッチ（黒髭）",
+  "reading": "えどわーどさっち",
+  "workId": "assassins-creed-4",
+  "hook": {
+    "text": "粗暴に見えて、実は計算高い。「恐ろしい姿」を武器にした海賊・黒髭の戦い方は、記録の中の姿とよく重なる。",
+    "claimIds": [
+      "assassins-creed-4-blackbeard-w1",
+      "assassins-creed-4-blackbeard-w2",
+      "assassins-creed-4-blackbeard-o1",
+      "assassins-creed-4-blackbeard-o2"
+    ]
+  },
+  "description": {
+    "text": "主人公の仲間で、ナッソーの海賊共和国を築いた一人。のちに「黒髭」として名をはせる。",
+    "claimIds": [
+      "assassins-creed-4-blackbeard-w1",
+      "assassins-creed-4-blackbeard-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の海賊「黒髭」本人として登場する。恐ろしい評判と計算高さを受け継ぎ、架空の主人公エドワード・ケンウェイの友として描く。",
+    "claimIds": [
+      "assassins-creed-4-blackbeard-w1",
+      "assassins-creed-4-blackbeard-w2",
+      "assassins-creed-4-blackbeard-o1",
+      "assassins-creed-4-blackbeard-o2",
+      "assassins-creed-4-blackbeard-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "blackbeard",
+      "label": "黒髭",
+      "inWork": {
+        "text": "「黒髭」と呼ばれる大海賊。",
+        "claimIds": ["assassins-creed-4-blackbeard-w1"]
+      },
+      "inMyth": {
+        "text": "長い黒ひげから「黒髭」と呼ばれた。",
+        "claimIds": ["assassins-creed-4-blackbeard-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "blackbeard",
+      "label": "恐怖の使い方",
+      "inWork": {
+        "text": "粗暴に見えるが、計算高い。",
+        "claimIds": ["assassins-creed-4-blackbeard-w2"]
+      },
+      "inMyth": {
+        "text": "火のついた導火線を帽子の下に差し、恐ろしい姿で戦った。",
+        "claimIds": ["assassins-creed-4-blackbeard-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "記録の黒髭は、外から見た恐怖の像である。作品では仲間の目を通して、理想の海賊の国を夢見た指導者としての顔が描かれる。",
+      "claimIds": [
+        "assassins-creed-4-blackbeard-w1",
+        "assassins-creed-4-blackbeard-w2",
+        "assassins-creed-4-blackbeard-o1",
+        "assassins-creed-4-blackbeard-o2",
+        "assassins-creed-4-blackbeard-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "呼び名",
+      "verdict": "common",
+      "inWork": {
+        "text": "黒髭",
+        "claimIds": ["assassins-creed-4-blackbeard-w1"]
+      },
+      "inMyth": {
+        "text": "黒髭",
+        "claimIds": ["assassins-creed-4-blackbeard-o1"]
+      }
+    },
+    {
+      "label": "見せかけの恐ろしさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "粗暴だが計算高い",
+        "claimIds": ["assassins-creed-4-blackbeard-w2"]
+      },
+      "inMyth": {
+        "text": "姿で敵をおびえさせる",
+        "claimIds": ["assassins-creed-4-blackbeard-o1"]
+      }
+    },
+    {
+      "label": "描かれ方",
+      "verdict": "different",
+      "inWork": {
+        "text": "海賊共和国を築いた仲間",
+        "claimIds": ["assassins-creed-4-blackbeard-w1"]
+      },
+      "inMyth": {
+        "text": "討伐される大海賊",
+        "claimIds": ["assassins-creed-4-blackbeard-o2"]
+      }
+    },
+    {
+      "label": "友",
+      "verdict": "original",
+      "inWork": {
+        "text": "ケンウェイの同僚",
+        "claimIds": ["assassins-creed-4-blackbeard-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "assassins-creed-4-blackbeard-w1",
+      "text": "エドワード・サッチは元私掠船員で、主人公ケンウェイの同僚。ナッソーを拠点にした海賊共和国の創立者の一人で、のちに「黒髭」と呼ばれる大海賊となる。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-4", "wikipedia-ja-assassins-creed-4"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-4-blackbeard-w2",
+      "text": "一見すると粗暴だが、実はかなり計算高い。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-4", "wikipedia-ja-assassins-creed-4"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-4-blackbeard-o1",
+      "text": "黒髭の名は、顔をおおう長い黒ひげに由来する。ひげはリボンで小さな束に編まれ、戦いのときには肩から吊った帯に3対のピストルを下げ、帽子の下に火のついた導火線を差していた。その姿は地獄の怒りの化身でもこれ以上恐ろしくは想像できないほどだったと記される。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "assassins-creed-4-blackbeard-o2",
+      "text": "1718年、オクラコーク島沖でメイナード大尉の部隊と戦った黒髭は、5発の銃弾と20か所の切り傷を受けて倒れ、その首はメイナードの船の舳先に吊るされた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "assassins-creed-4-blackbeard-cmp",
+      "text": "ティーチ、サッチと名の伝わり方が揺れる人物であり、作品は「サッチ」を採っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-assassins-creed-4",
+    "wikipedia-ja-assassins-creed-4",
+    "johnson-general-history-pyrates"
+  ],
+  "articleIds": []
+}

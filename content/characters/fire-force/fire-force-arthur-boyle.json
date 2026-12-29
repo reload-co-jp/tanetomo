@@ -1,0 +1,180 @@
+{
+  "id": "fire-force-arthur-boyle",
+  "slug": "fire-force-arthur-boyle",
+  "name": "アーサー・ボイル",
+  "reading": "あーさーぼいる",
+  "workId": "fire-force",
+  "hook": {
+    "text": "自らを「騎士王」と呼ぶ消防官。プラズマの剣エクスカリバーを振るう彼は、アーサー王の伝説を本気で生きている。",
+    "claimIds": [
+      "fire-force-arthur-boyle-w1",
+      "fire-force-arthur-boyle-w2",
+      "fire-force-arthur-boyle-w3",
+      "fire-force-arthur-boyle-o1",
+      "fire-force-arthur-boyle-o2"
+    ]
+  },
+  "description": {
+    "text": "第8特殊消防隊の消防官。騎士にあこがれ、プラズマの剣「エクスカリバー」で戦う第三世代能力者。",
+    "claimIds": [
+      "fire-force-arthur-boyle-w1",
+      "fire-force-arthur-boyle-w2",
+      "fire-force-arthur-boyle-w3"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "アーサー王と同じ名をもち、騎士へのあこがれと剣の名エクスカリバーを借りる。炎を使う消防官であることや、剣がプラズマでできている点は作品独自。",
+    "claimIds": [
+      "fire-force-arthur-boyle-w1",
+      "fire-force-arthur-boyle-w2",
+      "fire-force-arthur-boyle-w3",
+      "fire-force-arthur-boyle-o1",
+      "fire-force-arthur-boyle-o2",
+      "fire-force-arthur-boyle-cmp"
+    ]
+  },
+  "originNoun": "アーサー王伝説",
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "arthur",
+      "label": "エクスカリバー",
+      "inWork": {
+        "text": "炎から作ったプラズマの剣を「エクスカリバー」と呼ぶ。",
+        "claimIds": ["fire-force-arthur-boyle-w2"]
+      },
+      "inMyth": {
+        "text": "湖の乙女からエクスカリバーを授かる。",
+        "claimIds": ["fire-force-arthur-boyle-o2"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "arthur",
+      "label": "アーサー",
+      "inWork": {
+        "text": "名はアーサー。",
+        "claimIds": ["fire-force-arthur-boyle-w1"]
+      },
+      "inMyth": {
+        "text": "石と鉄床に刺さった剣を抜いたアーサー。",
+        "claimIds": ["fire-force-arthur-boyle-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のアーサーは、剣を抜くことで王の血筋を証明した。ボイルには血筋の証はなく、自分で「騎士王」と名のり、騎士らしくあろうとしている。",
+      "claimIds": [
+        "fire-force-arthur-boyle-w1",
+        "fire-force-arthur-boyle-w2",
+        "fire-force-arthur-boyle-w3",
+        "fire-force-arthur-boyle-o1",
+        "fire-force-arthur-boyle-o2",
+        "fire-force-arthur-boyle-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "アーサー",
+        "claimIds": ["fire-force-arthur-boyle-w1"]
+      },
+      "inMyth": {
+        "text": "アーサー",
+        "claimIds": ["fire-force-arthur-boyle-o1"]
+      }
+    },
+    {
+      "label": "剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "プラズマの刀身のエクスカリバー",
+        "claimIds": ["fire-force-arthur-boyle-w2"]
+      },
+      "inMyth": {
+        "text": "湖の乙女のエクスカリバー",
+        "claimIds": ["fire-force-arthur-boyle-o2"]
+      }
+    },
+    {
+      "label": "騎士らしさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "騎士にあこがれる消防官",
+        "claimIds": ["fire-force-arthur-boyle-w1", "fire-force-arthur-boyle-w3"]
+      },
+      "inMyth": {
+        "text": "正しき王として剣を抜く",
+        "claimIds": ["fire-force-arthur-boyle-o1"]
+      }
+    },
+    {
+      "label": "頭脳",
+      "verdict": "original",
+      "inWork": {
+        "text": "周囲に「バカ」と呼ばれる",
+        "claimIds": ["fire-force-arthur-boyle-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "fire-force-arthur-boyle-w1",
+      "text": "アーサー・ボイルは第8特殊消防隊の二等消防官で、17歳の第三世代能力者。",
+      "classification": "creative",
+      "sourceIds": ["work-fire-force", "wikipedia-ja-fire-force"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "fire-force-arthur-boyle-w2",
+      "text": "自分の炎を超高温にしてプラズマを作り、柄から噴き出させた炎の剣「エクスカリバー」で戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-fire-force", "wikipedia-ja-fire-force"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "fire-force-arthur-boyle-w3",
+      "text": "騎士にあこがれ、自らを「騎士王」と呼ぶ。頭を使うことは苦手で、たびたび「バカ」と言われるが、誰も気づかないことを見抜くこともある。",
+      "classification": "creative",
+      "sourceIds": ["work-fire-force", "wikipedia-ja-fire-force"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "fire-force-arthur-boyle-o1",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "fire-force-arthur-boyle-o2",
+      "text": "アーサーはマーリンに導かれた湖で、湖の乙女から剣（エクスカリバー）を授かった。マーリンは、鞘は剣の十倍の値打ちがあり、身につけているかぎりどれほど傷ついても血を失わないと告げた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第25章"
+    },
+    {
+      "id": "fire-force-arthur-boyle-cmp",
+      "text": "王の名を自分で名のる姿は滑稽だが、物語に憧れて強くなろうとする人物として読むことができる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-fire-force",
+    "wikipedia-ja-fire-force",
+    "malory-morte-darthur"
+  ],
+  "articleIds": []
+}

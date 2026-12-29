@@ -1,0 +1,165 @@
+{
+  "id": "kaibutsu-kun-franken",
+  "slug": "kaibutsu-kun-franken",
+  "name": "フランケン",
+  "reading": "ふらんけん",
+  "workId": "kaibutsu-kun",
+  "hook": {
+    "text": "大きくて、怖い顔で、泣き虫。『怪物くん』のフランケンは、見た目で恐れられた原作の怪物に、ようやく居場所を与えたような存在だ。",
+    "claimIds": [
+      "kaibutsu-kun-franken-w1",
+      "kaibutsu-kun-franken-w2",
+      "kaibutsu-kun-franken-o1",
+      "kaibutsu-kun-franken-o2"
+    ]
+  },
+  "description": {
+    "text": "怪物くんのお供の一人。フランケンシュタイン博士が作った人造人間で、怪力ののんびり屋。",
+    "claimIds": ["kaibutsu-kun-franken-w1", "kaibutsu-kun-franken-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "シェリーの小説に始まる人造人間の姿を借りる。本来は怪物を作った博士の名「フランケンシュタイン」を縮めて、怪物自身の呼び名にしている。",
+    "claimIds": [
+      "kaibutsu-kun-franken-w1",
+      "kaibutsu-kun-franken-w2",
+      "kaibutsu-kun-franken-o1",
+      "kaibutsu-kun-franken-o2",
+      "kaibutsu-kun-franken-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "frankensteins-creature",
+      "label": "人造人間",
+      "inWork": {
+        "text": "フランケンシュタイン博士の作った人造人間。",
+        "claimIds": ["kaibutsu-kun-franken-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが命を与えた生き物。",
+        "claimIds": ["kaibutsu-kun-franken-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "frankensteins-creature",
+      "label": "心優しさ",
+      "inWork": {
+        "text": "心優しく泣き虫。",
+        "claimIds": ["kaibutsu-kun-franken-w2"]
+      },
+      "inMyth": {
+        "text": "貧しい一家の暮らしを見守り、言葉を覚えた。",
+        "claimIds": ["kaibutsu-kun-franken-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の怪物は、優しさをもちながら誰にも受け入れられなかった。こちらのフランケンには、ともに暮らす仲間がいる。",
+      "claimIds": [
+        "kaibutsu-kun-franken-w1",
+        "kaibutsu-kun-franken-w2",
+        "kaibutsu-kun-franken-o1",
+        "kaibutsu-kun-franken-o2",
+        "kaibutsu-kun-franken-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "生まれ",
+      "verdict": "common",
+      "inWork": {
+        "text": "博士が作った人造人間",
+        "claimIds": ["kaibutsu-kun-franken-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが作った",
+        "claimIds": ["kaibutsu-kun-franken-o1"]
+      }
+    },
+    {
+      "label": "優しさ",
+      "verdict": "common",
+      "inWork": {
+        "text": "心優しい泣き虫",
+        "claimIds": ["kaibutsu-kun-franken-w2"]
+      },
+      "inMyth": {
+        "text": "一家をひそかに見守る",
+        "claimIds": ["kaibutsu-kun-franken-o2"]
+      }
+    },
+    {
+      "label": "知恵",
+      "verdict": "different",
+      "inWork": {
+        "text": "頭は弱い",
+        "claimIds": ["kaibutsu-kun-franken-w2"]
+      },
+      "inMyth": {
+        "text": "書物を読むまでになる",
+        "claimIds": ["kaibutsu-kun-franken-o2"]
+      }
+    },
+    {
+      "label": "仕事",
+      "verdict": "original",
+      "inWork": {
+        "text": "屋敷の手入れや荷物持ち",
+        "claimIds": ["kaibutsu-kun-franken-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaibutsu-kun-franken-w1",
+      "text": "フランケンは怪物くんのお供の一人で、フランケンシュタイン博士の作った人造人間である。",
+      "classification": "creative",
+      "sourceIds": ["work-kaibutsu-kun", "wikipedia-ja-kaibutsu-kun"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaibutsu-kun-franken-w2",
+      "text": "大柄で強面だが、のんびり屋で心優しく泣き虫。頭は弱いが、怪力と手先の器用さを生かし、屋敷の手入れや荷物持ちを担う。",
+      "classification": "creative",
+      "sourceIds": ["work-kaibutsu-kun", "wikipedia-ja-kaibutsu-kun"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaibutsu-kun-franken-o1",
+      "text": "11月のわびしい夜の午前1時、ろうそくが燃え尽きかけたころ、ヴィクターは生命の火花を与えようとし、怪物のにごった黄色い目が開くのを見る。恐怖と嫌悪に満たされ、部屋から飛び出す。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』第5章"
+    },
+    {
+      "id": "kaibutsu-kun-franken-o2",
+      "text": "怪物は、隠れ住んだ小屋の壁の隙間からド・ラセー一家の暮らしを見守り、彼らの会話を聞いて言葉を覚え、のちには文字を学んで書物を読むまでになった。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第12–13章"
+    },
+    {
+      "id": "kaibutsu-kun-franken-cmp",
+      "text": "「フランケン＝怪物の名」という日本でなじみ深い呼び方を広めた作品の一つと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kaibutsu-kun",
+    "wikipedia-ja-kaibutsu-kun",
+    "shelley-frankenstein"
+  ],
+  "articleIds": []
+}

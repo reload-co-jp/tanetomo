@@ -1,0 +1,155 @@
+{
+  "id": "harry-potter-philosophers-stone-fluffy",
+  "slug": "harry-potter-philosophers-stone-fluffy",
+  "name": "フラッフィー",
+  "reading": "ふらっふぃー",
+  "workId": "harry-potter-philosophers-stone",
+  "spoiler": "終盤の展開",
+  "hook": {
+    "text": "「ふわふわ」という名の、三つ頭の巨大な番犬。守っているのは冥界の門ではなく、学校の床の隠し扉である。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-fluffy-w1",
+      "harry-potter-philosophers-stone-fluffy-w2",
+      "harry-potter-philosophers-stone-fluffy-o1"
+    ]
+  },
+  "description": {
+    "text": "ホグワーツの禁じられた廊下で、賢者の石への道を守る三頭犬。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-fluffy-w1",
+      "harry-potter-philosophers-stone-fluffy-w2"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ギリシャ神話の冥界の番犬ケルベロスの姿と役目を借りる。冥界ではなく学校の中で宝を守り、かわいらしい名前をもつ点が作品独自。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-fluffy-w1",
+      "harry-potter-philosophers-stone-fluffy-w2",
+      "harry-potter-philosophers-stone-fluffy-o1",
+      "harry-potter-philosophers-stone-fluffy-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "cerberus",
+      "label": "多くの頭をもつ犬",
+      "inWork": {
+        "text": "三つの頭をもつ巨大な犬。",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-w1"]
+      },
+      "inMyth": {
+        "text": "『神統記』では五十の頭をもつ犬とされる。",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "cerberus",
+      "label": "番犬",
+      "inWork": {
+        "text": "賢者の石が隠された場所を守る。",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-w2"]
+      },
+      "inMyth": {
+        "text": "冥界の王ハデスの犬。",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ケルベロスの頭の数は、伝える書物によって違う。三つ頭の姿は後の時代に広く定着したもので、作品もそれに従っている。",
+      "claimIds": [
+        "harry-potter-philosophers-stone-fluffy-w1",
+        "harry-potter-philosophers-stone-fluffy-w2",
+        "harry-potter-philosophers-stone-fluffy-o1",
+        "harry-potter-philosophers-stone-fluffy-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "姿",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "三つの頭",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-w1"]
+      },
+      "inMyth": {
+        "text": "五十の頭",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-o1"]
+      }
+    },
+    {
+      "label": "役目",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "賢者の石の番",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-w2"]
+      },
+      "inMyth": {
+        "text": "ハデスの犬",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-o1"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "original",
+      "inWork": {
+        "text": "フラッフィー",
+        "claimIds": ["harry-potter-philosophers-stone-fluffy-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "harry-potter-philosophers-stone-fluffy-w1",
+      "text": "フラッフィーは、ホグワーツの4階の禁じられた廊下にいる三頭犬。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-fluffy-w2",
+      "text": "賢者の石が隠された場所を守っており、なだめる方法を知られてしまったことで守りが破られる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-fluffy-o1",
+      "text": "ケルベロスはエキドナとテュポンの子で、青銅の声をもつ五十の頭の、ハデスの犬である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』310–312行"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-fluffy-cmp",
+      "text": "恐ろしい怪物に「ふわふわ」と名づける感覚は、怪物をかわいがる飼い主ハグリッドの人柄をよく表している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-characters",
+    "hesiod-theogony"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,166 @@
+{
+  "id": "sailor-moon-venus",
+  "slug": "sailor-moon-venus",
+  "name": "愛野美奈子／セーラーヴィーナス",
+  "reading": "あいのみなこ",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "名字は「愛野」、守護星は金星。愛と美の女神ヴィーナスの名を、これほどまっすぐ受け継いだ戦士はほかにいない。",
+    "claimIds": [
+      "sailor-moon-venus-w1",
+      "sailor-moon-venus-w2",
+      "sailor-moon-venus-o1",
+      "sailor-moon-venus-o2"
+    ]
+  },
+  "description": {
+    "text": "金星を守護にもつ「愛の戦士」セーラーヴィーナスに変身する、アイドルを夢見る少女。",
+    "claimIds": ["sailor-moon-venus-w1", "sailor-moon-venus-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ヴィーナスはギリシャのアフロディテにあたるローマの女神。愛と美を受けもつ女神の役割が、「美の星」「愛の戦士」という肩書きに表れている。",
+    "claimIds": [
+      "sailor-moon-venus-w1",
+      "sailor-moon-venus-w2",
+      "sailor-moon-venus-o1",
+      "sailor-moon-venus-o2",
+      "sailor-moon-venus-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "aphrodite",
+      "label": "金星の名",
+      "inWork": {
+        "text": "守護星は金星。",
+        "claimIds": ["sailor-moon-venus-w2"]
+      },
+      "inMyth": {
+        "text": "海の泡から現れた女神アフロディテ。",
+        "claimIds": ["sailor-moon-venus-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "aphrodite",
+      "label": "愛と美",
+      "inWork": {
+        "text": "「美の星」に守られた「愛の戦士」。",
+        "claimIds": ["sailor-moon-venus-w2"]
+      },
+      "inMyth": {
+        "text": "ほほえみと愛を受けもつ女神。",
+        "claimIds": ["sailor-moon-venus-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アフロディテはゼウスから、戦いは任せて結婚の営みに励むよう諭される。美奈子は愛の名を掲げながら、先頭に立って戦う。",
+      "claimIds": [
+        "sailor-moon-venus-w1",
+        "sailor-moon-venus-w2",
+        "sailor-moon-venus-o1",
+        "sailor-moon-venus-o2",
+        "sailor-moon-venus-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "金星",
+        "claimIds": ["sailor-moon-venus-w2"]
+      },
+      "inMyth": {
+        "text": "愛の女神アフロディテ",
+        "claimIds": ["sailor-moon-venus-o1"]
+      }
+    },
+    {
+      "label": "愛",
+      "verdict": "common",
+      "inWork": {
+        "text": "愛の戦士",
+        "claimIds": ["sailor-moon-venus-w2"]
+      },
+      "inMyth": {
+        "text": "愛を受けもつ女神",
+        "claimIds": ["sailor-moon-venus-o1"]
+      }
+    },
+    {
+      "label": "戦い",
+      "verdict": "different",
+      "inWork": {
+        "text": "内部太陽系戦士のリーダー",
+        "claimIds": ["sailor-moon-venus-w2"]
+      },
+      "inMyth": {
+        "text": "戦いは任せるよう諭される",
+        "claimIds": ["sailor-moon-venus-o2"]
+      }
+    },
+    {
+      "label": "夢",
+      "verdict": "original",
+      "inWork": {
+        "text": "アイドルを夢見る",
+        "claimIds": ["sailor-moon-venus-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-venus-w1",
+      "text": "愛野美奈子は、アイドルを夢見る少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-venus-w2",
+      "text": "内部太陽系戦士のリーダーで、美の星・金星を守護にもつ愛の戦士セーラーヴィーナスに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-venus-o1",
+      "text": "アフロディテは海に漂う白い泡の中で育ち、キュプロス島に上がった。その足もとには草が生えた。乙女のささやき、ほほえみ、欺き、甘い喜びと愛を受けもつ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』190–206行"
+    },
+    {
+      "id": "sailor-moon-venus-o2",
+      "text": "ゼウスは傷を負ったアフロディテに、結婚の営みに心を配り、戦いはアレスとアテナに任せるように言う。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.426–430"
+    },
+    {
+      "id": "sailor-moon-venus-cmp",
+      "text": "ヴィーナスは、アフロディテにあたるローマの女神ウェヌスの英語名。「戦いには向かない」とされた女神の名を戦士に与えたことで、愛のために戦うという作品の主題が際立つ。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "hesiod-theogony",
+    "homer-iliad"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,179 @@
+{
+  "id": "hakuoki-hijikata",
+  "slug": "hakuoki-hijikata",
+  "name": "土方歳三",
+  "reading": "ひじかたとしぞう",
+  "workId": "hakuoki",
+  "spoiler": "終盤の展開",
+  "hook": {
+    "text": "「鬼の副長」は、本当に鬼と戦うことになる。『薄桜鬼』の土方歳三は、荒くれ者をまとめるため、みずから憎まれ役を引き受けた男である。",
+    "claimIds": [
+      "hakuoki-hijikata-w1",
+      "hakuoki-hijikata-w2",
+      "hakuoki-hijikata-w3",
+      "hakuoki-hijikata-o1",
+      "hakuoki-hijikata-o2"
+    ]
+  },
+  "description": {
+    "text": "新選組副長。「鬼の副長」と呼ばれるが、すべては新選組と近藤のためと考えて動く。",
+    "claimIds": ["hakuoki-hijikata-w1", "hakuoki-hijikata-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組副長の土方歳三本人として登場する。副長としての厳しさは史実の像を踏まえ、鬼の一族との戦いという物語を重ねている。",
+    "claimIds": [
+      "hakuoki-hijikata-w1",
+      "hakuoki-hijikata-w2",
+      "hakuoki-hijikata-w3",
+      "hakuoki-hijikata-o1",
+      "hakuoki-hijikata-o2",
+      "hakuoki-hijikata-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "hijikata-toshizo",
+      "label": "新選組副長",
+      "inWork": {
+        "text": "新選組の副長。",
+        "claimIds": ["hakuoki-hijikata-w1"]
+      },
+      "inMyth": {
+        "text": "新選組の副長。",
+        "claimIds": ["hakuoki-hijikata-o1"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "hijikata-toshizo",
+      "label": "鬼",
+      "inWork": {
+        "text": "「鬼の副長」と呼ばれ、あえて鬼役を買って出る。",
+        "claimIds": ["hakuoki-hijikata-w1", "hakuoki-hijikata-w2"]
+      },
+      "inMyth": {
+        "text": "旧幕府方の指揮をとり、箱館で戦死する。",
+        "claimIds": ["hakuoki-hijikata-o1", "hakuoki-hijikata-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の土方は箱館で戦死した。作品ではその戦いに鬼との因縁が重なり、結末も選んだ道筋によって変わる。",
+      "claimIds": [
+        "hakuoki-hijikata-w1",
+        "hakuoki-hijikata-w2",
+        "hakuoki-hijikata-w3",
+        "hakuoki-hijikata-o1",
+        "hakuoki-hijikata-o2",
+        "hakuoki-hijikata-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "新選組副長",
+        "claimIds": ["hakuoki-hijikata-w1"]
+      },
+      "inMyth": {
+        "text": "新選組副長",
+        "claimIds": ["hakuoki-hijikata-o1"]
+      }
+    },
+    {
+      "label": "厳しさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "あえて鬼役を引き受ける",
+        "claimIds": ["hakuoki-hijikata-w2"]
+      },
+      "inMyth": {
+        "text": "副長として隊を支える",
+        "claimIds": ["hakuoki-hijikata-o1"]
+      }
+    },
+    {
+      "label": "敵",
+      "verdict": "different",
+      "inWork": {
+        "text": "鬼の風間千景",
+        "claimIds": ["hakuoki-hijikata-w3"]
+      },
+      "inMyth": {
+        "text": "新政府軍",
+        "claimIds": ["hakuoki-hijikata-o2"]
+      }
+    },
+    {
+      "label": "呼び名",
+      "verdict": "original",
+      "inWork": {
+        "text": "「薄桜鬼」と称される",
+        "claimIds": ["hakuoki-hijikata-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hakuoki-hijikata-w1",
+      "text": "土方歳三は新選組副長で、「鬼の副長」と呼ばれる。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-hijikata-w2",
+      "text": "荒くれ揃いの隊士をまとめるため、あえて鬼役を買って出ている。自分にも他人にも厳しいが、根は優しい。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-hijikata-w3",
+      "text": "鬼の風間千景と戦い、彼から「薄桜鬼」と称される。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-hijikata-o1",
+      "text": "土方歳三は天保6年（1835年）に武蔵国多摩郡石田村で生まれ、新選組副長となった。蝦夷地の榎本武揚の政権では陸軍奉行並を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "本文「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-hijikata-o2",
+      "text": "明治2年5月11日、新政府軍の箱館総攻撃のなか、孤立した弁天台場を救うため出陣し、戦死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "箱館戦争についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-hijikata-cmp",
+      "text": "「鬼の副長」という比喩を、本物の鬼がいる物語の中で文字どおりに響かせた点が巧みである。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-hakuoki",
+    "wikipedia-ja-hakuoki",
+    "wikipedia-ja-hijikata-toshizo"
+  ],
+  "articleIds": []
+}

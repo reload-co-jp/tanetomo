@@ -1,0 +1,188 @@
+{
+  "id": "kabukicho-sherlock-moriarty",
+  "slug": "kabukicho-sherlock-moriarty",
+  "name": "ジェームズ・モリアーティ",
+  "reading": "じぇーむずもりあーてぃ",
+  "workId": "kabukicho-sherlock",
+  "hook": {
+    "text": "宿敵のはずの名をもつ少年は、シャーロックを「親友」と呼ぶ。原作を知る人ほど、その笑顔が気にかかる。",
+    "claimIds": [
+      "kabukicho-sherlock-moriarty-w1",
+      "kabukicho-sherlock-moriarty-w2",
+      "kabukicho-sherlock-moriarty-w3",
+      "kabukicho-sherlock-moriarty-o1",
+      "kabukicho-sherlock-moriarty-o2"
+    ]
+  },
+  "description": {
+    "text": "シャーロック顔負けの頭脳をもつ16歳の高校生。シャーロックを「親友」と呼ぶ。",
+    "claimIds": [
+      "kabukicho-sherlock-moriarty-w1",
+      "kabukicho-sherlock-moriarty-w2"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作の「犯罪界のナポレオン」と同じ名前と頭脳をもつが、教授ではなく高校生で、名探偵の友人として登場する。",
+    "claimIds": [
+      "kabukicho-sherlock-moriarty-w1",
+      "kabukicho-sherlock-moriarty-w2",
+      "kabukicho-sherlock-moriarty-w3",
+      "kabukicho-sherlock-moriarty-o1",
+      "kabukicho-sherlock-moriarty-o2",
+      "kabukicho-sherlock-moriarty-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "moriarty",
+      "label": "ジェームズ・モリアーティ",
+      "inWork": {
+        "text": "名はジェームズ・モリアーティ。",
+        "claimIds": ["kabukicho-sherlock-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "ホームズの宿敵モリアーティ。",
+        "claimIds": ["kabukicho-sherlock-moriarty-o2"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "moriarty",
+      "label": "並外れた頭脳",
+      "inWork": {
+        "text": "シャーロック顔負けの頭脳をもつ。",
+        "claimIds": ["kabukicho-sherlock-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "21歳で数学の論文を書いて名を知られた。",
+        "claimIds": ["kabukicho-sherlock-moriarty-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の二人は出会ったときから敵同士だった。作品は、同じ二人を友人として出会わせたら何が起こるかを問いかける。",
+      "claimIds": [
+        "kabukicho-sherlock-moriarty-w1",
+        "kabukicho-sherlock-moriarty-w2",
+        "kabukicho-sherlock-moriarty-w3",
+        "kabukicho-sherlock-moriarty-o1",
+        "kabukicho-sherlock-moriarty-o2",
+        "kabukicho-sherlock-moriarty-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "モリアーティ",
+        "claimIds": ["kabukicho-sherlock-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "モリアーティ",
+        "claimIds": ["kabukicho-sherlock-moriarty-o2"]
+      }
+    },
+    {
+      "label": "頭脳",
+      "verdict": "common",
+      "inWork": {
+        "text": "シャーロック顔負け",
+        "claimIds": ["kabukicho-sherlock-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "若くして数学の教授",
+        "claimIds": ["kabukicho-sherlock-moriarty-o1"]
+      }
+    },
+    {
+      "label": "ホームズとの関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "親友",
+        "claimIds": ["kabukicho-sherlock-moriarty-w2"]
+      },
+      "inMyth": {
+        "text": "宿敵",
+        "claimIds": ["kabukicho-sherlock-moriarty-o2"]
+      }
+    },
+    {
+      "label": "仲間",
+      "verdict": "original",
+      "inWork": {
+        "text": "悪ガキたちのリーダー",
+        "claimIds": ["kabukicho-sherlock-moriarty-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kabukicho-sherlock-moriarty-w1",
+      "text": "ジェームズ・モリアーティはウエストサイドに住む16歳の高校生で、シャーロック顔負けの頭脳をもつ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-moriarty-w2",
+      "text": "シャーロックとは、本人いわく「親友」「前世からの仲」。公園で落語の稽古をしていた彼と知り合った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-moriarty-w3",
+      "text": "スリを働く子どもたちのグループ「歌舞伎町遊撃隊」のリーダーのような存在でもある。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-moriarty-o1",
+      "text": "モリアーティは21歳で二項定理についての論文を書いてヨーロッパに名を知られ、小さな大学の数学の教授の職を得た。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "kabukicho-sherlock-moriarty-o2",
+      "text": "ホームズはモリアーティを、ロンドンの悪事の大半と未解決事件のほとんどを陰で操る「犯罪界のナポレオン」と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "kabukicho-sherlock-moriarty-cmp",
+      "text": "「前世からの仲」という冗談めいた言葉が、原作の宿命の対決を思わせる仕掛けになっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kabukicho-sherlock",
+    "wikipedia-ja-kabukicho-sherlock",
+    "doyle-final-problem"
+  ],
+  "articleIds": []
+}

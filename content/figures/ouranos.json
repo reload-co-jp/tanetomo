@@ -1,0 +1,46 @@
+{
+  "id": "ouranos",
+  "slug": "ouranos",
+  "name": "ウラノス",
+  "reading": "うらのす",
+  "originalName": "Οὐρανός",
+  "alternativeNames": ["ウーラノス"],
+  "type": "god",
+  "roles": ["天空神"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話の天空の神。大地の女神ガイアが自分をおおうために産んだ星空で、ティタン神族の父となった。末子クロノスに鎌で傷つけられ、支配の座を失う。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "大地をおおう星空"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』によれば、ガイアはまず、自分をすっかりおおう星空ウラノスを産みました。二人からはクロノスらティタン神族が生まれますが、ウラノスは末子クロノスに待ち伏せされ、鎌で切りつけられます。",
+      "claimIds": ["fg-ouranos-1", "fg-ouranos-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-ouranos-1",
+      "text": "ガイアは、自分と同じ大きさで自分をすっかりおおう、星のきらめく天ウラノスを産んだ。二人のあいだに、オケアノス、クレイオス、テミス、クロノスらが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』126–138行"
+    },
+    {
+      "id": "fg-ouranos-2",
+      "text": "クロノスは待ち伏せして父ウラノスの体の一部を大鎌で切り落とし、海へ投げこんだ。そこに生じた泡から、アフロディテが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』176–200行"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hesiod-theogony"]
+}

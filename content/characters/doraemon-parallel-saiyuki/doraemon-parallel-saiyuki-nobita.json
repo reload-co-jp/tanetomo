@@ -1,0 +1,162 @@
+{
+  "id": "doraemon-parallel-saiyuki-nobita",
+  "slug": "doraemon-parallel-saiyuki-nobita",
+  "name": "のび太（孫悟空）",
+  "reading": "のびた",
+  "workId": "doraemon-parallel-saiyuki",
+  "hook": {
+    "text": "いつもは頼りない少年が、如意棒を手に妖怪の群れへ飛びこむ。のび太が「孫悟空」になるのは、自分たちの失敗で変わった歴史を直すためだ。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-nobita-w1",
+      "doraemon-parallel-saiyuki-nobita-w2",
+      "doraemon-parallel-saiyuki-nobita-o1",
+      "doraemon-parallel-saiyuki-nobita-o2"
+    ]
+  },
+  "description": {
+    "text": "ヒーローマシンで孫悟空の役になる、小学生の野比のび太。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-nobita-w1",
+      "doraemon-parallel-saiyuki-nobita-w2"
+    ]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『西遊記』の孫悟空の役と持ち物を、ドラえもんの道具で借りて身につける。中身は小学生ののび太のままという点が作品独自。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-nobita-w1",
+      "doraemon-parallel-saiyuki-nobita-w2",
+      "doraemon-parallel-saiyuki-nobita-o1",
+      "doraemon-parallel-saiyuki-nobita-o2",
+      "doraemon-parallel-saiyuki-nobita-cmp"
+    ]
+  },
+  "originNoun": "西遊記",
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "sun-wukong",
+      "label": "如意棒",
+      "inWork": {
+        "text": "孫悟空の役になり、如意棒を使う。",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-w1"]
+      },
+      "inMyth": {
+        "text": "東海龍王のもとで如意棒を手に入れた。",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "sun-wukong",
+      "label": "三蔵を守る者",
+      "inWork": {
+        "text": "妖怪が三蔵法師をねらうのを防ぐため、唐の時代へ向かう。",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-w2"]
+      },
+      "inMyth": {
+        "text": "五行山の下から三蔵に救い出される。",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の悟空は、天界を騒がせた罰から救われて旅に出る。のび太は、歴史を元に戻すという自分たちの責任から旅に出る。",
+      "claimIds": [
+        "doraemon-parallel-saiyuki-nobita-w1",
+        "doraemon-parallel-saiyuki-nobita-w2",
+        "doraemon-parallel-saiyuki-nobita-o1",
+        "doraemon-parallel-saiyuki-nobita-o2",
+        "doraemon-parallel-saiyuki-nobita-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "武器",
+      "verdict": "common",
+      "inWork": {
+        "text": "如意棒",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-w1"]
+      },
+      "inMyth": {
+        "text": "如意棒",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-o1"]
+      }
+    },
+    {
+      "label": "旅の理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "変わった歴史を元に戻す",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-w2"]
+      },
+      "inMyth": {
+        "text": "三蔵に救い出される",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-o2"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "original",
+      "inWork": {
+        "text": "小学生ののび太",
+        "claimIds": ["doraemon-parallel-saiyuki-nobita-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "doraemon-parallel-saiyuki-nobita-w1",
+      "text": "のび太は、ゲームの世界に入れる道具「ヒーローマシン」で孫悟空の役になり、如意棒などを使って戦う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-doraemon-parallel-saiyuki",
+        "wikipedia-ja-doraemon-parallel-saiyuki"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-nobita-w2",
+      "text": "ゲームの中の妖怪たちが三蔵法師を襲って歴史を変えてしまったため、のび太たちは唐の時代へ向かう。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-doraemon-parallel-saiyuki",
+        "wikipedia-ja-doraemon-parallel-saiyuki"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-nobita-o1",
+      "text": "悟空は東海竜王の海蔵で金色に光る鉄の柱を見つけ、「もっと細く短く」と言うとそのとおりに縮んだ。両端に金の箍がはまり、そばに「如意金箍棒、重一万三千五百斤」と刻まれていた。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第3回"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-nobita-o2",
+      "text": "如来は掌から出られなかった悟空を五行山の下に押さえこんだ。五百年後、取経の旅に出た三蔵が両界山で悟空を救い出した。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第7回・第14回"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-nobita-cmp",
+      "text": "憧れの英雄になりきる楽しさと、その責任を同時に描いた配役といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-doraemon-parallel-saiyuki",
+    "wikipedia-ja-doraemon-parallel-saiyuki",
+    "xiyouji"
+  ],
+  "articleIds": []
+}

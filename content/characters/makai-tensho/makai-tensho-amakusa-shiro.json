@@ -1,0 +1,153 @@
+{
+  "id": "makai-tensho-amakusa-shiro",
+  "slug": "makai-tensho-amakusa-shiro",
+  "name": "天草四郎",
+  "reading": "あまくさしろう",
+  "workId": "makai-tensho",
+  "hook": {
+    "text": "原城で死んだはずの少年が、魔人となってよみがえる。日本の伝奇物語で「復活する天草四郎」といえば、この小説が源流である。",
+    "claimIds": [
+      "makai-tensho-amakusa-shiro-w1",
+      "makai-tensho-amakusa-shiro-w2",
+      "makai-tensho-amakusa-shiro-o1",
+      "makai-tensho-amakusa-shiro-o2"
+    ]
+  },
+  "description": {
+    "text": "魔界衆の一人。天草の乱を率いた指導者が、死後に魔人としてよみがえったもの。",
+    "claimIds": [
+      "makai-tensho-amakusa-shiro-w1",
+      "makai-tensho-amakusa-shiro-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "島原・天草一揆の指導者、天草四郎本人として登場する。原城での死という史実を出発点に、よみがえって幕府にあだなす魔人という物語を作っている。",
+    "claimIds": [
+      "makai-tensho-amakusa-shiro-w1",
+      "makai-tensho-amakusa-shiro-w2",
+      "makai-tensho-amakusa-shiro-o1",
+      "makai-tensho-amakusa-shiro-o2",
+      "makai-tensho-amakusa-shiro-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "amakusa-shiro",
+      "label": "一揆の指導者",
+      "inWork": {
+        "text": "天草の乱の指導者。",
+        "claimIds": ["makai-tensho-amakusa-shiro-w1"]
+      },
+      "inMyth": {
+        "text": "原城に籠城した一揆勢の中心で、掟書に名を残す。",
+        "claimIds": ["makai-tensho-amakusa-shiro-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "amakusa-shiro",
+      "label": "死と復活",
+      "inWork": {
+        "text": "死んだ後、魔人となってよみがえる。",
+        "claimIds": ["makai-tensho-amakusa-shiro-w2"]
+      },
+      "inMyth": {
+        "text": "原城で細川勢に討ち取られた。",
+        "claimIds": ["makai-tensho-amakusa-shiro-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の四郎は、信仰のもとに集まった人々の象徴だった。小説は、無念の死をとげた者の恨みを、妖しい力に変えて描き出す。",
+      "claimIds": [
+        "makai-tensho-amakusa-shiro-w1",
+        "makai-tensho-amakusa-shiro-w2",
+        "makai-tensho-amakusa-shiro-o1",
+        "makai-tensho-amakusa-shiro-o2",
+        "makai-tensho-amakusa-shiro-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "身分",
+      "verdict": "common",
+      "inWork": {
+        "text": "天草の乱の指導者",
+        "claimIds": ["makai-tensho-amakusa-shiro-w1"]
+      },
+      "inMyth": {
+        "text": "籠城した一揆勢の中心",
+        "claimIds": ["makai-tensho-amakusa-shiro-o1"]
+      }
+    },
+    {
+      "label": "死後",
+      "verdict": "original",
+      "inWork": {
+        "text": "魔界衆としてよみがえる",
+        "claimIds": ["makai-tensho-amakusa-shiro-w2"]
+      }
+    },
+    {
+      "label": "仲間",
+      "verdict": "original",
+      "inWork": {
+        "text": "宮本武蔵らの剣豪",
+        "claimIds": ["makai-tensho-amakusa-shiro-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "makai-tensho-amakusa-shiro-w1",
+      "text": "天草四郎は魔界衆の一人で、天草の乱の指導者。",
+      "classification": "creative",
+      "sourceIds": ["work-makai-tensho", "wikipedia-ja-makai-tensho"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "makai-tensho-amakusa-shiro-w2",
+      "text": "魔界衆は、死後に魔人としてよみがえった剣豪たちの一団。宮本武蔵や荒木又右衛門らが加わっている。",
+      "classification": "creative",
+      "sourceIds": ["work-makai-tensho", "wikipedia-ja-makai-tensho"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "makai-tensho-amakusa-shiro-o1",
+      "text": "原城に籠城した一揆勢に対し、寛永15年2月1日付で「益田四郎　ふらんしすこ」の名義の掟書が出された。",
+      "classification": "fact",
+      "sourceIds": ["shiro-hattosho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "四郎法度書（寛永15年2月1日付）"
+    },
+    {
+      "id": "makai-tensho-amakusa-shiro-o2",
+      "text": "原城に乗り込んだ細川勢が四郎の家を火矢で焼き、出てきたところを神野佐左衛門が討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["hosokawa-tadatoshi-letter-1638"],
+      "verificationStatus": "verified",
+      "sourceLocation": "細川忠利書状（1638年3月1日付、木下延俊宛）"
+    },
+    {
+      "id": "makai-tensho-amakusa-shiro-cmp",
+      "text": "若くして死んだ指導者に「やり直し」の機会を与える発想は、後の多くのゲームや漫画に受け継がれている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-makai-tensho",
+    "wikipedia-ja-makai-tensho",
+    "shiro-hattosho",
+    "hosokawa-tadatoshi-letter-1638"
+  ],
+  "articleIds": []
+}

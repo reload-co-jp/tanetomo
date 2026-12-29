@@ -1,0 +1,174 @@
+{
+  "id": "pirates-on-stranger-tides-blackbeard",
+  "slug": "pirates-on-stranger-tides-blackbeard",
+  "name": "黒ひげ",
+  "reading": "くろひげ",
+  "workId": "pirates-on-stranger-tides",
+  "hook": {
+    "text": "首をはねられて死んだはずの海賊が、「永遠の命」を求めて海をゆく。史上最も恐れられた黒ひげが、ジャック・スパロウの前に立ちはだかる。",
+    "claimIds": [
+      "pirates-on-stranger-tides-blackbeard-w1",
+      "pirates-on-stranger-tides-blackbeard-w2",
+      "pirates-on-stranger-tides-blackbeard-o1",
+      "pirates-on-stranger-tides-blackbeard-o2"
+    ]
+  },
+  "description": {
+    "text": "「史上最恐の海賊」と呼ばれる船長。永遠の命を求め、「生命の泉」をめざす。",
+    "claimIds": [
+      "pirates-on-stranger-tides-blackbeard-w1",
+      "pirates-on-stranger-tides-blackbeard-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の海賊「黒髭」エドワード・ティーチ本人として登場する。名前と恐ろしい評判を受け継ぎ、永遠の命を求める冒険は作品独自の筋書き。",
+    "claimIds": [
+      "pirates-on-stranger-tides-blackbeard-w1",
+      "pirates-on-stranger-tides-blackbeard-w2",
+      "pirates-on-stranger-tides-blackbeard-o1",
+      "pirates-on-stranger-tides-blackbeard-o2",
+      "pirates-on-stranger-tides-blackbeard-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "blackbeard",
+      "label": "エドワード・ティーチ",
+      "inWork": {
+        "text": "名はエドワード・ティーチ。",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w1"]
+      },
+      "inMyth": {
+        "text": "長い黒ひげから「黒髭」と呼ばれた海賊。",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "blackbeard",
+      "label": "恐怖",
+      "inWork": {
+        "text": "「史上最恐の海賊」とされる。",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w2"]
+      },
+      "inMyth": {
+        "text": "地獄の怒りの化身のような姿で恐れられた。",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の黒髭は1718年の戦いで首を落とされた。死を恐れ、泉をめざす作品の黒ひげは、その壮絶な最期を知るとより皮肉に見える。",
+      "claimIds": [
+        "pirates-on-stranger-tides-blackbeard-w1",
+        "pirates-on-stranger-tides-blackbeard-w2",
+        "pirates-on-stranger-tides-blackbeard-o1",
+        "pirates-on-stranger-tides-blackbeard-o2",
+        "pirates-on-stranger-tides-blackbeard-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "エドワード・ティーチ",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w1"]
+      },
+      "inMyth": {
+        "text": "黒髭",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-o1"]
+      }
+    },
+    {
+      "label": "評判",
+      "verdict": "common",
+      "inWork": {
+        "text": "史上最恐の海賊",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w2"]
+      },
+      "inMyth": {
+        "text": "恐ろしい姿の海賊",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-o1"]
+      }
+    },
+    {
+      "label": "命",
+      "verdict": "different",
+      "inWork": {
+        "text": "永遠の命を求める",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w2"]
+      },
+      "inMyth": {
+        "text": "銃弾と切り傷を受けて倒れる",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-o2"]
+      }
+    },
+    {
+      "label": "泉",
+      "verdict": "original",
+      "inWork": {
+        "text": "「生命の泉」をめざして航海する",
+        "claimIds": ["pirates-on-stranger-tides-blackbeard-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "pirates-on-stranger-tides-blackbeard-w1",
+      "text": "黒ひげの名はエドワード・ティーチで、イアン・マクシェーンが演じる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-pirates-on-stranger-tides",
+        "wikipedia-ja-pirates-on-stranger-tides"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "pirates-on-stranger-tides-blackbeard-w2",
+      "text": "「史上最恐の海賊」とされ、永遠の命をねらって「生命の泉」をめざす航海に出る。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-pirates-on-stranger-tides",
+        "wikipedia-ja-pirates-on-stranger-tides"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "pirates-on-stranger-tides-blackbeard-o1",
+      "text": "黒髭の名は、顔をおおう長い黒ひげに由来する。ひげはリボンで小さな束に編まれ、戦いのときには肩から吊った帯に3対のピストルを下げ、帽子の下に火のついた導火線を差していた。その姿は地獄の怒りの化身でもこれ以上恐ろしくは想像できないほどだったと記される。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "pirates-on-stranger-tides-blackbeard-o2",
+      "text": "1718年、オクラコーク島沖でメイナード大尉の部隊と戦った黒髭は、5発の銃弾と20か所の切り傷を受けて倒れ、その首はメイナードの船の舳先に吊るされた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "pirates-on-stranger-tides-blackbeard-cmp",
+      "text": "海賊伝説のなかでも最も名高い人物を、シリーズの敵役として迎えた作品である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-pirates-on-stranger-tides",
+    "wikipedia-ja-pirates-on-stranger-tides",
+    "johnson-general-history-pyrates"
+  ],
+  "articleIds": []
+}

@@ -1497,5 +1497,320 @@
     "publishedPeriod": "2013〜2026年（第一部、『ヤングエース』連載）",
     "publisher": "KADOKAWA",
     "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-sailor-moon",
+    "title": "美少女戦士セーラームーン",
+    "author": "武内直子",
+    "type": "work",
+    "publishedPeriod": "1992〜1997年（『なかよし』連載）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-gintama",
+    "title": "銀魂",
+    "author": "空知英秋",
+    "type": "work",
+    "publishedPeriod": "2004〜2019年（『週刊少年ジャンプ』ほか連載）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-hakuoki",
+    "title": "薄桜鬼 〜新選組奇譚〜",
+    "author": "アイディアファクトリー（オトメイト）",
+    "type": "work",
+    "publishedPeriod": "2008年",
+    "publisher": "アイディアファクトリー",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-rurouni-kenshin",
+    "title": "るろうに剣心 -明治剣客浪漫譚-",
+    "author": "和月伸宏",
+    "type": "work",
+    "publishedPeriod": "1994〜1999年（『週刊少年ジャンプ』連載）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-vagabond",
+    "title": "バガボンド",
+    "author": "井上雄彦（漫画）・吉川英治（原作）",
+    "type": "work",
+    "publishedPeriod": "1998年〜（『モーニング』連載、2015年から休載）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-nobunaga-concerto",
+    "title": "信長協奏曲",
+    "author": "石井あゆみ",
+    "type": "work",
+    "publishedPeriod": "2009〜2026年（『ゲッサン』連載）",
+    "publisher": "小学館",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-fire-force",
+    "title": "炎炎ノ消防隊",
+    "author": "大久保篤",
+    "type": "work",
+    "publishedPeriod": "2015〜2022年（『週刊少年マガジン』連載）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-assassins-creed-4",
+    "title": "アサシン クリード IV ブラック フラッグ",
+    "author": "ユービーアイソフト",
+    "type": "work",
+    "publishedPeriod": "2013年",
+    "publisher": "ユービーアイソフト",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-assassins-creed-2",
+    "title": "アサシン クリード II",
+    "author": "ユービーアイソフト",
+    "type": "work",
+    "publishedPeriod": "2009年",
+    "publisher": "ユービーアイソフト",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-assassins-creed-origins",
+    "title": "アサシン クリード オリジンズ",
+    "author": "ユービーアイソフト",
+    "type": "work",
+    "publishedPeriod": "2017年",
+    "publisher": "ユービーアイソフト",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-pirates-on-stranger-tides",
+    "title": "パイレーツ・オブ・カリビアン/生命の泉",
+    "author": "ロブ・マーシャル（監督）",
+    "type": "work",
+    "publishedPeriod": "2011年",
+    "publisher": "ウォルト・ディズニー・ピクチャーズ",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-sherlock-hound",
+    "title": "名探偵ホームズ",
+    "author": "コナン・ドイル（原作）・宮崎駿、御厨恭輔（監督）",
+    "type": "work",
+    "publishedPeriod": "1984〜1985年（テレビ放送）",
+    "publisher": "東京ムービー新社・RAI",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-kabukicho-sherlock",
+    "title": "歌舞伎町シャーロック",
+    "author": "Production I.G（原作・制作）",
+    "type": "work",
+    "publishedPeriod": "2019〜2020年",
+    "publisher": "Production I.G",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-great-ace-attorney",
+    "title": "大逆転裁判 -成歩堂龍ノ介の冒險-",
+    "author": "カプコン",
+    "type": "work",
+    "publishedPeriod": "2015年",
+    "publisher": "カプコン",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-disney-peter-pan",
+    "title": "ピーター・パン",
+    "author": "クライド・ジェロニミ、ウィルフレッド・ジャクソン、ハミルトン・ラスク（監督）",
+    "type": "work",
+    "publishedPeriod": "1953年",
+    "publisher": "ウォルト・ディズニー・プロダクション",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-van-helsing",
+    "title": "ヴァン・ヘルシング",
+    "author": "スティーヴン・ソマーズ（監督）",
+    "type": "work",
+    "publishedPeriod": "2004年",
+    "publisher": "ユニバーサル・ピクチャーズ",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-kaibutsu-kun",
+    "title": "怪物くん",
+    "author": "藤子不二雄Ⓐ",
+    "type": "work",
+    "publishedPeriod": "1965〜1969年（『少年画報』ほか連載）",
+    "publisher": "少年画報社ほか",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-castlevania",
+    "title": "悪魔城ドラキュラシリーズ",
+    "author": "コナミ",
+    "type": "work",
+    "publishedPeriod": "1986年〜（シリーズ）",
+    "publisher": "コナミ",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-sword-in-the-stone",
+    "title": "王様の剣",
+    "author": "ウォルフガング・ライザーマン（監督）・T・H・ホワイト（原作）",
+    "type": "work",
+    "publishedPeriod": "1963年",
+    "publisher": "ウォルト・ディズニー・プロダクション",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-the-green-knight",
+    "title": "グリーン・ナイト",
+    "author": "デヴィッド・ロウリー（監督）",
+    "type": "work",
+    "publishedPeriod": "2021年",
+    "publisher": "A24",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-king-arthur-2004",
+    "title": "キング・アーサー",
+    "author": "アントワーン・フークア（監督）",
+    "type": "work",
+    "publishedPeriod": "2004年",
+    "publisher": "タッチストーン・ピクチャーズ",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-harry-potter-philosophers-stone",
+    "title": "ハリー・ポッターと賢者の石",
+    "author": "J・K・ローリング",
+    "type": "work",
+    "publishedPeriod": "1997年",
+    "publisher": "ブルームズベリー社（日本語版は静山社）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-rose-of-versailles",
+    "title": "ベルサイユのばら",
+    "author": "池田理代子",
+    "type": "work",
+    "publishedPeriod": "1972〜1973年（『週刊マーガレット』連載）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-marie-antoinette-2006",
+    "title": "マリー・アントワネット",
+    "author": "ソフィア・コッポラ（監督）",
+    "type": "work",
+    "publishedPeriod": "2006年",
+    "publisher": "コロンビア・ピクチャーズほか",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-beelzebub-manga",
+    "title": "べるぜバブ",
+    "author": "田村隆平",
+    "type": "work",
+    "publishedPeriod": "2009〜2014年（『週刊少年ジャンプ』連載）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-azazel-san",
+    "title": "よんでますよ、アザゼルさん。",
+    "author": "久保保久",
+    "type": "work",
+    "publishedPeriod": "2007〜2019年（『イブニング』連載）",
+    "publisher": "講談社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-high-school-dxd",
+    "title": "ハイスクールD×D",
+    "author": "石踏一榮（著）・みやま零（イラスト）",
+    "type": "work",
+    "publishedPeriod": "2008年〜（富士見ファンタジア文庫）",
+    "publisher": "富士見書房（KADOKAWA）",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-iron-blooded-orphans",
+    "title": "機動戦士ガンダム 鉄血のオルフェンズ",
+    "author": "サンライズ（制作）・長井龍雪（監督）",
+    "type": "work",
+    "publishedPeriod": "2015〜2017年",
+    "publisher": "サンライズ",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-kaguya-sama",
+    "title": "かぐや様は告らせたい〜天才たちの恋愛頭脳戦〜",
+    "author": "赤坂アカ",
+    "type": "work",
+    "publishedPeriod": "2015〜2022年（『週刊ヤングジャンプ』ほか連載）",
+    "publisher": "集英社",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-doraemon-parallel-saiyuki",
+    "title": "ドラえもん のび太のパラレル西遊記",
+    "author": "芝山努（監督）・藤子・F・不二雄（原作）",
+    "type": "work",
+    "publishedPeriod": "1988年",
+    "publisher": "東宝",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-momotaro-densetsu",
+    "title": "桃太郎伝説",
+    "author": "さくまあきら（監督）",
+    "type": "work",
+    "publishedPeriod": "1987年",
+    "publisher": "ハドソン",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-penny-dreadful",
+    "title": "ペニー・ドレッドフル 〜ナイトメア 血塗られた秘密〜",
+    "author": "ジョン・ローガン（企画・脚本）",
+    "type": "work",
+    "publishedPeriod": "2014〜2016年",
+    "publisher": "Showtime",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-odin-sphere",
+    "title": "オーディンスフィア",
+    "author": "ヴァニラウェア（開発）",
+    "type": "work",
+    "publishedPeriod": "2007年",
+    "publisher": "アトラス",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-makai-tensho",
+    "title": "魔界転生",
+    "author": "山田風太郎",
+    "type": "work",
+    "publishedPeriod": "1964〜1965年（『おぼろ忍法帖』の題で新聞連載）",
+    "publisher": "講談社ほか",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
+  },
+  {
+    "id": "work-once-upon-a-time",
+    "title": "ワンス・アポン・ア・タイム",
+    "author": "エドワード・キツィス、アダム・ホロウィッツ（企画・脚本）",
+    "type": "work",
+    "publishedPeriod": "2011〜2018年",
+    "publisher": "ABC",
+    "notes": "作品内の設定について述べる際の出典。設定の記述は Wikipedia の記述で確認している。"
   }
 ]

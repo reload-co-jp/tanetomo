@@ -1,0 +1,165 @@
+{
+  "id": "high-school-dxd-odin",
+  "slug": "high-school-dxd-odin",
+  "name": "オーディン",
+  "reading": "おーでぃん",
+  "workId": "high-school-dxd",
+  "hook": {
+    "text": "片目を差し出して知恵を得た主神は、女好きのおじいさんでもあった。悪魔と天使と堕天使の世界に、北欧の神も客として現れる。",
+    "claimIds": [
+      "high-school-dxd-odin-w1",
+      "high-school-dxd-odin-w2",
+      "high-school-dxd-odin-o1",
+      "high-school-dxd-odin-o2"
+    ]
+  },
+  "description": {
+    "text": "アースガルズの前主神である隻眼の老人。神槍グングニルをもつ。",
+    "claimIds": ["high-school-dxd-odin-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "北欧神話の主神オーディン本人として登場する。片目と知恵、槍グングニルを神話から受け継ぎ、ほかの神話の勢力と手を結ぶ役割を与えている。",
+    "claimIds": [
+      "high-school-dxd-odin-w1",
+      "high-school-dxd-odin-w2",
+      "high-school-dxd-odin-o1",
+      "high-school-dxd-odin-o2",
+      "high-school-dxd-odin-cmp"
+    ]
+  },
+  "originNoun": "北欧神話",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "odin",
+      "label": "ミーミルの泉",
+      "inWork": {
+        "text": "片目を泉に差し出して力を得た。",
+        "claimIds": ["high-school-dxd-odin-w1"]
+      },
+      "inMyth": {
+        "text": "泉の水を求め、片目を担保に差し出した。",
+        "claimIds": ["high-school-dxd-odin-o1"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "odin",
+      "label": "グングニル",
+      "inWork": {
+        "text": "槍グングニルをもつ。",
+        "claimIds": ["high-school-dxd-odin-w1"]
+      },
+      "inMyth": {
+        "text": "ラグナロクで槍グングニルを手に先頭を進む。",
+        "claimIds": ["high-school-dxd-odin-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のオーディンは、滅びの日に備えて戦士を集める厳しい神である。作品では、気さくで好色な老人として、軽い笑いも引き受けている。",
+      "claimIds": [
+        "high-school-dxd-odin-w1",
+        "high-school-dxd-odin-w2",
+        "high-school-dxd-odin-o1",
+        "high-school-dxd-odin-o2",
+        "high-school-dxd-odin-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "片目",
+      "verdict": "common",
+      "inWork": {
+        "text": "ミーミルの泉に差し出した",
+        "claimIds": ["high-school-dxd-odin-w1"]
+      },
+      "inMyth": {
+        "text": "ミーミルの泉に差し出した",
+        "claimIds": ["high-school-dxd-odin-o1"]
+      }
+    },
+    {
+      "label": "槍",
+      "verdict": "common",
+      "inWork": {
+        "text": "グングニル",
+        "claimIds": ["high-school-dxd-odin-w1"]
+      },
+      "inMyth": {
+        "text": "グングニル",
+        "claimIds": ["high-school-dxd-odin-o2"]
+      }
+    },
+    {
+      "label": "得たもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "全知全能の力",
+        "claimIds": ["high-school-dxd-odin-w1"]
+      },
+      "inMyth": {
+        "text": "泉の水をひと口",
+        "claimIds": ["high-school-dxd-odin-o1"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "original",
+      "inWork": {
+        "text": "非常に女好き",
+        "claimIds": ["high-school-dxd-odin-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "high-school-dxd-odin-w1",
+      "text": "オーディンはアースガルズの前主神である隻眼の老人。槍グングニルを所持し、ミーミルの泉に片方の目を差し出したことで全知全能の力を得た。",
+      "classification": "creative",
+      "sourceIds": ["work-high-school-dxd", "wikipedia-ja-high-school-dxd"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "high-school-dxd-odin-w2",
+      "text": "非常に女好きな性格。バルドル、トール、ヴィーザルなどの神々の父である。",
+      "classification": "creative",
+      "sourceIds": ["work-high-school-dxd", "wikipedia-ja-high-school-dxd"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "high-school-dxd-odin-o1",
+      "text": "オーディンはミーミルの泉の水をひと口求め、片目を担保として差し出して飲むことができた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 15章"
+    },
+    {
+      "id": "high-school-dxd-odin-o2",
+      "text": "ラグナロクが始まるとオーディンはミーミルの泉に赴いて助言を求める。金の兜と美しい鎧を身につけ、槍グングニルを持って先頭を進み、フェンリル狼と戦うが、狼に呑みこまれる。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 51章"
+    },
+    {
+      "id": "high-school-dxd-odin-cmp",
+      "text": "さまざまな神話の神が一つの世界に集まる作品で、北欧の代表としてわかりやすい持ち物をすべて備えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-high-school-dxd",
+    "wikipedia-ja-high-school-dxd",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}

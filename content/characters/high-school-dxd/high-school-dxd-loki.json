@@ -1,0 +1,165 @@
+{
+  "id": "high-school-dxd-loki",
+  "slug": "high-school-dxd-loki",
+  "name": "ロキ",
+  "reading": "ろき",
+  "workId": "high-school-dxd",
+  "hook": {
+    "text": "神々どうしが手を結ぼうとするとき、必ず「否」と言う者がいる。『ハイスクールD×D』のロキは、和平に背く北欧の悪神である。",
+    "claimIds": [
+      "high-school-dxd-loki-w1",
+      "high-school-dxd-loki-w2",
+      "high-school-dxd-loki-o1",
+      "high-school-dxd-loki-o2"
+    ]
+  },
+  "description": {
+    "text": "アースガルズの悪神。ほかの神話との同盟に反対し、攻めこむべきだと考える。",
+    "claimIds": ["high-school-dxd-loki-w1", "high-school-dxd-loki-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "北欧神話のロキ本人として登場する。怪物たちの親であり、神々の和を乱す者という神話の役割を、神話どうしの同盟に反対する敵役に生かしている。",
+    "claimIds": [
+      "high-school-dxd-loki-w1",
+      "high-school-dxd-loki-w2",
+      "high-school-dxd-loki-o1",
+      "high-school-dxd-loki-o2",
+      "high-school-dxd-loki-cmp"
+    ]
+  },
+  "originNoun": "北欧神話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "loki",
+      "label": "災いを招く神",
+      "inWork": {
+        "text": "アースガルズの悪神（トリックスター）。",
+        "claimIds": ["high-school-dxd-loki-w1"]
+      },
+      "inMyth": {
+        "text": "「アース神族の悪だくみの張本人」と呼ばれる。",
+        "claimIds": ["high-school-dxd-loki-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "loki",
+      "label": "和を乱す",
+      "inWork": {
+        "text": "同盟に反対し、攻めこむべきだと考える。",
+        "claimIds": ["high-school-dxd-loki-w2"]
+      },
+      "inMyth": {
+        "text": "神々を大きな窮地に陥れる。",
+        "claimIds": ["high-school-dxd-loki-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のロキは、困らせた後に知恵で救うこともある。作品のロキは、信念をもって和平に背く、よりはっきりした敵として描かれる。",
+      "claimIds": [
+        "high-school-dxd-loki-w1",
+        "high-school-dxd-loki-w2",
+        "high-school-dxd-loki-o1",
+        "high-school-dxd-loki-o2",
+        "high-school-dxd-loki-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "アースガルズの悪神",
+        "claimIds": ["high-school-dxd-loki-w1"]
+      },
+      "inMyth": {
+        "text": "悪だくみの張本人",
+        "claimIds": ["high-school-dxd-loki-o1"]
+      }
+    },
+    {
+      "label": "子ども",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "フェンリルやヘルの産みの親",
+        "claimIds": ["high-school-dxd-loki-w1"]
+      },
+      "inMyth": {
+        "text": "アース神族に数えられる",
+        "claimIds": ["high-school-dxd-loki-o1"]
+      }
+    },
+    {
+      "label": "行動",
+      "verdict": "different",
+      "inWork": {
+        "text": "同盟に反対して敵対する",
+        "claimIds": ["high-school-dxd-loki-w2"]
+      },
+      "inMyth": {
+        "text": "窮地に陥れ、悪知恵で救う",
+        "claimIds": ["high-school-dxd-loki-o2"]
+      }
+    },
+    {
+      "label": "思想",
+      "verdict": "original",
+      "inWork": {
+        "text": "異なる信仰を広めた神を敵視する",
+        "claimIds": ["high-school-dxd-loki-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "high-school-dxd-loki-w1",
+      "text": "ロキはアースガルズの悪神（トリックスター）で、フェンリル、ミドガルズオルム、ヘルの産みの親。黒いローブを着た若い男の姿をしている。",
+      "classification": "creative",
+      "sourceIds": ["work-high-school-dxd", "wikipedia-ja-high-school-dxd"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "high-school-dxd-loki-w2",
+      "text": "ほかの神話と同盟するのではなく攻めこむべきだと考え、異なる信仰をもたらした「聖書の神」を特に敵視する。",
+      "classification": "creative",
+      "sourceIds": ["work-high-school-dxd", "wikipedia-ja-high-school-dxd"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "high-school-dxd-loki-o1",
+      "text": "ロキ（ロプト）は巨人ファールバウティの子で、母はラウフェイまたはナール。アース神族に数えられ、「アース神族の悪だくみの張本人」「偽りの祖」と呼ばれる。見た目は美しいが心は邪悪で移り気である。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "high-school-dxd-loki-o2",
+      "text": "ロキは狡知にすぐれ、神々を大きな窮地に陥れては悪知恵で救い出した。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 33章"
+    },
+    {
+      "id": "high-school-dxd-loki-cmp",
+      "text": "いたずらの神を「異文化との共存を拒む者」として読みかえた点が現代的である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-high-school-dxd",
+    "wikipedia-ja-high-school-dxd",
+    "snorri-edda"
+  ],
+  "articleIds": []
+}

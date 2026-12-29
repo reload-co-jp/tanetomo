@@ -1,0 +1,176 @@
+{
+  "id": "the-green-knight-gawain",
+  "slug": "the-green-knight-gawain",
+  "name": "ガウェイン",
+  "reading": "がうぇいん",
+  "workId": "the-green-knight",
+  "hook": {
+    "text": "首を切れば、一年後に自分の首を差し出さなければならない。14世紀の詩が描いた奇妙な約束を、映画は一人の若者の成長の旅に仕立てた。",
+    "claimIds": [
+      "the-green-knight-gawain-w1",
+      "the-green-knight-gawain-w2",
+      "the-green-knight-gawain-w3",
+      "the-green-knight-gawain-o1",
+      "the-green-knight-gawain-o2"
+    ]
+  },
+  "description": {
+    "text": "アーサー王の甥。まだ騎士になれず、緑の騎士との「ゲーム」に名乗り出る。",
+    "claimIds": ["the-green-knight-gawain-w1", "the-green-knight-gawain-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "中世の詩『ガウェイン卿と緑の騎士』の主人公本人として登場する。首切りの約束、一年後の旅、緑の帯という筋を受け継ぎ、立派な騎士を未熟な若者に変えている。",
+    "claimIds": [
+      "the-green-knight-gawain-w1",
+      "the-green-knight-gawain-w2",
+      "the-green-knight-gawain-w3",
+      "the-green-knight-gawain-o1",
+      "the-green-knight-gawain-o2",
+      "the-green-knight-gawain-cmp"
+    ]
+  },
+  "originNoun": "中世の物語詩",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "gawain",
+      "label": "首切りの約束",
+      "inWork": {
+        "text": "緑の騎士の首を切り、一年後に同じ傷を受ける約束を負う。",
+        "claimIds": ["the-green-knight-gawain-w2"]
+      },
+      "inMyth": {
+        "text": "一撃と引きかえに、一年と一日後に返しの一撃を受ける約束をする。",
+        "claimIds": ["the-green-knight-gawain-o1"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "gawain",
+      "label": "緑の帯",
+      "inWork": {
+        "text": "母から命を守る緑の腰帯を受け取る。",
+        "claimIds": ["the-green-knight-gawain-w3"]
+      },
+      "inMyth": {
+        "text": "城の奥方から命を守る緑の帯を受け取る。",
+        "claimIds": ["the-green-knight-gawain-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "詩のガウェインは、すでに名高い礼儀正しい騎士である。映画では武功のない若者として始まり、恐れと向き合うことが旅の目的になる。",
+      "claimIds": [
+        "the-green-knight-gawain-w1",
+        "the-green-knight-gawain-w2",
+        "the-green-knight-gawain-w3",
+        "the-green-knight-gawain-o1",
+        "the-green-knight-gawain-o2",
+        "the-green-knight-gawain-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "約束",
+      "verdict": "common",
+      "inWork": {
+        "text": "一年後に同じ傷を受ける",
+        "claimIds": ["the-green-knight-gawain-w2"]
+      },
+      "inMyth": {
+        "text": "一年と一日後に一撃を受ける",
+        "claimIds": ["the-green-knight-gawain-o1"]
+      }
+    },
+    {
+      "label": "緑の帯",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "はじめに母から受け取る",
+        "claimIds": ["the-green-knight-gawain-w3"]
+      },
+      "inMyth": {
+        "text": "奥方から贈られる",
+        "claimIds": ["the-green-knight-gawain-o2"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "まだ騎士ではない若者",
+        "claimIds": ["the-green-knight-gawain-w1"]
+      },
+      "inMyth": {
+        "text": "アーサーの騎士",
+        "claimIds": ["the-green-knight-gawain-o1"]
+      }
+    },
+    {
+      "label": "旅の道連れ",
+      "verdict": "original",
+      "inWork": {
+        "text": "途中で出会ったキツネ",
+        "claimIds": ["the-green-knight-gawain-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "the-green-knight-gawain-w1",
+      "text": "ガウェインはアーサー王の甥だが、円卓の騎士たちのような武功をもたず、まだ騎士に叙されていない。",
+      "classification": "creative",
+      "sourceIds": ["work-the-green-knight", "wikipedia-ja-the-green-knight"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "the-green-knight-gawain-w2",
+      "text": "クリスマスの宴に現れた緑の騎士の「ゲーム」を受けて立ち、首を切り落とす。一年後に緑の騎士から同じ傷を受けなければならない。",
+      "classification": "creative",
+      "sourceIds": ["work-the-green-knight", "wikipedia-ja-the-green-knight"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "the-green-knight-gawain-w3",
+      "text": "母から命を守る念をこめた緑の腰帯を受け取り、緑の礼拝堂を探す旅に出る。途中で出会ったキツネが旅に加わる。",
+      "classification": "creative",
+      "sourceIds": ["work-the-green-knight", "wikipedia-ja-the-green-knight"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "the-green-knight-gawain-o1",
+      "text": "新年の祝宴に現れた緑の騎士は、一撃を受ける代わりに、一年と一日の後に返しの一撃を与えるという勝負を持ちかける。ガウェインはアーサーに願い出て斧を取り、これを引き受ける。",
+      "classification": "fact",
+      "sourceIds": ["sir-gawain-green-knight"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1–490行（モリス版の要約と本文）"
+    },
+    {
+      "id": "the-green-knight-gawain-o2",
+      "text": "城の奥方は、身につければ誰にも殺されないという緑の帯をガウェインに贈る。ガウェインはこれを受け取り、秘密にすると約束する。",
+      "classification": "fact",
+      "sourceIds": ["sir-gawain-green-knight"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1801–1865行（モリス版の要約と本文）"
+    },
+    {
+      "id": "the-green-knight-gawain-cmp",
+      "text": "名誉とは何かという詩の問いを、「何も成しとげていない若者」の側から問い直した作品である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-the-green-knight",
+    "wikipedia-ja-the-green-knight",
+    "sir-gawain-green-knight"
+  ],
+  "articleIds": []
+}

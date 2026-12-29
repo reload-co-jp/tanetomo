@@ -1,0 +1,46 @@
+{
+  "id": "endymion",
+  "slug": "endymion",
+  "name": "エンデュミオン",
+  "reading": "えんでゅみおん",
+  "originalName": "Ἐνδυμίων",
+  "alternativeNames": [],
+  "type": "human",
+  "roles": ["エリスの建設者"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話に登場する、並外れて美しい人間。月の女神に愛され、不死不老のまま永遠に眠り続けることを選んだと伝えられる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "永遠の眠りを選んだ人"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスは、エンデュミオンをカリュケとアエトリオスの子とし、テッサリアの人々を率いてエリスを建てたと記します。ゼウスの子だという説も伝えています。",
+      "claimIds": ["fg-endymion-1", "fg-endymion-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-endymion-1",
+      "text": "エンデュミオンはカリュケとアエトリオスの子で、テッサリアからアイオリス人を率いてエリスを建てた。ゼウスの子ともいわれる。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    },
+    {
+      "id": "fg-endymion-2",
+      "text": "月の女神は、並外れて美しいエンデュミオンに恋をした。ゼウスが望むものを選ばせると、彼は不死不老のまま永遠に眠ることを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["apollodorus-library"]
+}

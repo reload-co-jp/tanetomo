@@ -1,0 +1,164 @@
+{
+  "id": "azazel-san-beelzebub",
+  "slug": "azazel-san-beelzebub",
+  "name": "ベルゼブブ優一",
+  "reading": "べるぜぶぶゆういち",
+  "workId": "azazel-san",
+  "hook": {
+    "text": "見た目はペンギン、中身は貴族、正体は蝿。「蝿の王」の名を931代も受け継いできた悪魔は、カレーライスに目がない。",
+    "claimIds": [
+      "azazel-san-beelzebub-w1",
+      "azazel-san-beelzebub-w2",
+      "azazel-san-beelzebub-w3",
+      "azazel-san-beelzebub-o1",
+      "azazel-san-beelzebub-o2"
+    ]
+  },
+  "description": {
+    "text": "ベルゼブブ931世。獄立大卒のエリートで、魔界の貴族。正体は蝿の悪魔。",
+    "claimIds": ["azazel-san-beelzebub-w1", "azazel-san-beelzebub-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "聖書に由来する悪魔ベルゼブブの名と、「蝿の王」という異名を受け継ぐ。日本の探偵事務所に呼び出されて働くという設定は作品独自。",
+    "claimIds": [
+      "azazel-san-beelzebub-w1",
+      "azazel-san-beelzebub-w2",
+      "azazel-san-beelzebub-w3",
+      "azazel-san-beelzebub-o1",
+      "azazel-san-beelzebub-o2",
+      "azazel-san-beelzebub-cmp"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "title",
+      "figureId": "beelzebub",
+      "label": "蝿の王",
+      "inWork": {
+        "text": "「蝿の王」の名のとおり、正体は蝿。",
+        "claimIds": ["azazel-san-beelzebub-w2"]
+      },
+      "inMyth": {
+        "text": "エクロンの神バアル・ゼブブの名をもつ。",
+        "claimIds": ["azazel-san-beelzebub-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "beelzebub",
+      "label": "高位の悪魔",
+      "inWork": {
+        "text": "傲慢なルシファーからも一目置かれる実力者。",
+        "claimIds": ["azazel-san-beelzebub-w3"]
+      },
+      "inMyth": {
+        "text": "「悪魔のかしら」とされた。",
+        "claimIds": ["azazel-san-beelzebub-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "聖書では一人の悪魔の名だが、作品では代々受け継がれる家の名になっている。名門の誇りと蝿の習性の落差が笑いの種である。",
+      "claimIds": [
+        "azazel-san-beelzebub-w1",
+        "azazel-san-beelzebub-w2",
+        "azazel-san-beelzebub-w3",
+        "azazel-san-beelzebub-o1",
+        "azazel-san-beelzebub-o2",
+        "azazel-san-beelzebub-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "蝿の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "背中に虫の羽をもつ",
+        "claimIds": ["azazel-san-beelzebub-w2"]
+      }
+    },
+    {
+      "label": "地位",
+      "verdict": "common",
+      "inWork": {
+        "text": "魔界の貴族",
+        "claimIds": ["azazel-san-beelzebub-w1"]
+      },
+      "inMyth": {
+        "text": "悪魔のかしら",
+        "claimIds": ["azazel-san-beelzebub-o2"]
+      }
+    },
+    {
+      "label": "名前の継承",
+      "verdict": "original",
+      "inWork": {
+        "text": "931世",
+        "claimIds": ["azazel-san-beelzebub-w1"]
+      }
+    },
+    {
+      "label": "好物",
+      "verdict": "original",
+      "inWork": {
+        "text": "カレーライス",
+        "claimIds": ["azazel-san-beelzebub-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "azazel-san-beelzebub-w1",
+      "text": "ベルゼブブ931世、通称ベルゼブブ優一は、魔界の貴族で獄立大卒のエリート。見かけはペンギンに似ている。",
+      "classification": "creative",
+      "sourceIds": ["work-azazel-san", "wikipedia-ja-azazel-san"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "azazel-san-beelzebub-w2",
+      "text": "ベルゼブブ（蝿の王）の名のとおり正体は蝿で、背中に虫の羽がある。",
+      "classification": "creative",
+      "sourceIds": ["work-azazel-san", "wikipedia-ja-azazel-san"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "azazel-san-beelzebub-w3",
+      "text": "ふるまいは優雅で、傲慢なルシファーからも一目置かれる実力者。カレーライスに並々ならぬこだわりをもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-azazel-san", "wikipedia-ja-azazel-san"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "azazel-san-beelzebub-o1",
+      "text": "アハズヤ王は、病から回復するかをエクロンの神バアル・ゼブブに尋ねさせようと使者を送った。主の使いに命じられたエリヤは、イスラエルに神がいないためかとただした。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『列王記下』1:2–4"
+    },
+    {
+      "id": "azazel-san-beelzebub-o2",
+      "text": "ファリサイ派の人々は、イエスが悪霊を追い出すのは、悪魔のかしらベルゼブブの力によるのだと言った。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マタイによる福音書』12:24"
+    },
+    {
+      "id": "azazel-san-beelzebub-cmp",
+      "text": "聖書の悪魔の名を会社員や大学卒という現代の言葉と並べる、ずらしの笑いが効いている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-azazel-san", "wikipedia-ja-azazel-san", "kjv-bible"],
+  "articleIds": []
+}

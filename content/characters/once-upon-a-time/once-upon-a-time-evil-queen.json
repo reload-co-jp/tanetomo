@@ -1,0 +1,175 @@
+{
+  "id": "once-upon-a-time-evil-queen",
+  "slug": "once-upon-a-time-evil-queen",
+  "name": "悪い女王／レジーナ",
+  "reading": "わるいじょおう",
+  "workId": "once-upon-a-time",
+  "hook": {
+    "text": "呪いの望みは、ただ一つ。「ハッピーエンドはあたしだけのもの」。白雪姫の継母は、現代の街で町長として君臨していた。",
+    "claimIds": [
+      "once-upon-a-time-evil-queen-w1",
+      "once-upon-a-time-evil-queen-w2",
+      "once-upon-a-time-evil-queen-w3",
+      "once-upon-a-time-evil-queen-o1",
+      "once-upon-a-time-evil-queen-o2"
+    ]
+  },
+  "description": {
+    "text": "白雪姫を憎み、おとぎの世界に呪いをかけた女王。現代の街では町長レジーナ。",
+    "claimIds": [
+      "once-upon-a-time-evil-queen-w1",
+      "once-upon-a-time-evil-queen-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "グリム童話の白雪姫の継母にあたる女王本人として登場する。白雪姫への憎しみを受け継ぎ、おとぎ話の世界全体を呪う大きな敵にしている。",
+    "claimIds": [
+      "once-upon-a-time-evil-queen-w1",
+      "once-upon-a-time-evil-queen-w2",
+      "once-upon-a-time-evil-queen-w3",
+      "once-upon-a-time-evil-queen-o1",
+      "once-upon-a-time-evil-queen-o2",
+      "once-upon-a-time-evil-queen-cmp"
+    ]
+  },
+  "originNoun": "グリム童話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "snow-white-queen",
+      "label": "白雪姫の敵",
+      "inWork": {
+        "text": "白雪姫を目の敵にする。",
+        "claimIds": ["once-upon-a-time-evil-queen-w2"]
+      },
+      "inMyth": {
+        "text": "白雪姫のほうが美しいと鏡に告げられた、高慢な妃。",
+        "claimIds": ["once-upon-a-time-evil-queen-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "snow-white-queen",
+      "label": "婚礼の場",
+      "inWork": {
+        "text": "白雪姫の結婚式に現れ、呪いを宣言する。",
+        "claimIds": ["once-upon-a-time-evil-queen-w1"]
+      },
+      "inMyth": {
+        "text": "白雪姫の婚礼に招かれ、罰を受けて死ぬ。",
+        "claimIds": ["once-upon-a-time-evil-queen-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "童話の妃は、婚礼の場で焼けた鉄の靴をはかされて死ぬ。ドラマの女王は同じ婚礼の場で、逆にすべての人の幸せを奪う。",
+      "claimIds": [
+        "once-upon-a-time-evil-queen-w1",
+        "once-upon-a-time-evil-queen-w2",
+        "once-upon-a-time-evil-queen-w3",
+        "once-upon-a-time-evil-queen-o1",
+        "once-upon-a-time-evil-queen-o2",
+        "once-upon-a-time-evil-queen-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "憎む相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "白雪姫",
+        "claimIds": ["once-upon-a-time-evil-queen-w2"]
+      },
+      "inMyth": {
+        "text": "白雪姫",
+        "claimIds": ["once-upon-a-time-evil-queen-o1"]
+      }
+    },
+    {
+      "label": "婚礼",
+      "verdict": "different",
+      "inWork": {
+        "text": "呪いを宣言して勝つ",
+        "claimIds": ["once-upon-a-time-evil-queen-w1"]
+      },
+      "inMyth": {
+        "text": "罰を受けて死ぬ",
+        "claimIds": ["once-upon-a-time-evil-queen-o2"]
+      }
+    },
+    {
+      "label": "今の立場",
+      "verdict": "original",
+      "inWork": {
+        "text": "町長",
+        "claimIds": ["once-upon-a-time-evil-queen-w2"]
+      }
+    },
+    {
+      "label": "養子",
+      "verdict": "original",
+      "inWork": {
+        "text": "ヘンリー少年を育てる",
+        "claimIds": ["once-upon-a-time-evil-queen-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "once-upon-a-time-evil-queen-w1",
+      "text": "悪い女王は白雪姫とプリンス・チャーミングの結婚式に現れ、皆に呪いをかけると宣言する。「ハッピーエンドはあたしだけのもの」と語る。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-evil-queen-w2",
+      "text": "現代の街ストーリーブルックでは、町長レジーナとして君臨する。白雪姫にあたるメアリー・マーガレットを、ここでも陥れようとする。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-evil-queen-w3",
+      "text": "少年ヘンリーの養母でもある。",
+      "classification": "creative",
+      "sourceIds": ["work-once-upon-a-time", "wikipedia-ja-once-upon-a-time"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "once-upon-a-time-evil-queen-o1",
+      "text": "妃は美しいが高慢で、美しさで誰にも負けたくなかった。鏡に誰がいちばん美しいかを問うと、はじめは妃だと答えたが、白雪姫が7歳になると白雪姫のほうが美しいと答えた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "once-upon-a-time-evil-queen-o2",
+      "text": "白雪姫の婚礼に招かれた妃は、火で焼いた鉄の靴をはかされ、倒れて死ぬまで踊らされた。",
+      "classification": "fact",
+      "sourceIds": ["grimm-household-tales"],
+      "verificationStatus": "verified",
+      "sourceLocation": "KHM 53「白雪姫」"
+    },
+    {
+      "id": "once-upon-a-time-evil-queen-cmp",
+      "text": "罰を受けるはずだった場面を勝利の場面に変えたことが、物語全体の出発点になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-once-upon-a-time",
+    "wikipedia-ja-once-upon-a-time",
+    "grimm-household-tales"
+  ],
+  "articleIds": []
+}

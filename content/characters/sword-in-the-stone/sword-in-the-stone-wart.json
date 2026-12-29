@@ -1,0 +1,185 @@
+{
+  "id": "sword-in-the-stone-wart",
+  "slug": "sword-in-the-stone-wart",
+  "name": "ワート（アーサー王）",
+  "reading": "わーと",
+  "workId": "sword-in-the-stone",
+  "hook": {
+    "text": "岩に刺さった剣を抜くのは、力自慢の騎士ではなく、やせっぽちの見習い少年だった。王になる前のアーサーの、修業時代の物語。",
+    "claimIds": [
+      "sword-in-the-stone-wart-w1",
+      "sword-in-the-stone-wart-w2",
+      "sword-in-the-stone-wart-w3",
+      "sword-in-the-stone-wart-o1",
+      "sword-in-the-stone-wart-o2"
+    ]
+  },
+  "description": {
+    "text": "エクター卿の城で働くやせた少年。未来の王と予言され、マーリンの教えを受ける。",
+    "claimIds": ["sword-in-the-stone-wart-w1", "sword-in-the-stone-wart-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "アーサー王の少年時代を描く。石に刺さった剣を抜いて王となる場面を伝説から受け継ぎ、T・H・ホワイトの小説をもとに、魔法による勉強の日々を加えている。",
+    "claimIds": [
+      "sword-in-the-stone-wart-w1",
+      "sword-in-the-stone-wart-w2",
+      "sword-in-the-stone-wart-w3",
+      "sword-in-the-stone-wart-o1",
+      "sword-in-the-stone-wart-o2",
+      "sword-in-the-stone-wart-cmp"
+    ]
+  },
+  "originNoun": "アーサー王伝説",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "arthur",
+      "label": "石に刺さった剣",
+      "inWork": {
+        "text": "抜いた者が王になる剣を引き抜く。",
+        "claimIds": ["sword-in-the-stone-wart-w3"]
+      },
+      "inMyth": {
+        "text": "石と鉄床に刺さった剣を抜く。",
+        "claimIds": ["sword-in-the-stone-wart-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "arthur",
+      "label": "エクターに育てられた子",
+      "inWork": {
+        "text": "エクター卿の下で働く。",
+        "claimIds": ["sword-in-the-stone-wart-w1"]
+      },
+      "inMyth": {
+        "text": "マーリンの手で騎士エクターに預けられた。",
+        "claimIds": ["sword-in-the-stone-wart-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のアーサーは王の血を引くことで剣を抜く。映画は血筋より、学ぶことで育った知恵と優しさに光を当てている。",
+      "claimIds": [
+        "sword-in-the-stone-wart-w1",
+        "sword-in-the-stone-wart-w2",
+        "sword-in-the-stone-wart-w3",
+        "sword-in-the-stone-wart-o1",
+        "sword-in-the-stone-wart-o2",
+        "sword-in-the-stone-wart-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "剣",
+      "verdict": "common",
+      "inWork": {
+        "text": "抜いた者が王となる",
+        "claimIds": ["sword-in-the-stone-wart-w3"]
+      },
+      "inMyth": {
+        "text": "抜いた者が正しき王",
+        "claimIds": ["sword-in-the-stone-wart-o1"]
+      }
+    },
+    {
+      "label": "育ての親",
+      "verdict": "common",
+      "inWork": {
+        "text": "エクター卿",
+        "claimIds": ["sword-in-the-stone-wart-w1"]
+      },
+      "inMyth": {
+        "text": "騎士エクター",
+        "claimIds": ["sword-in-the-stone-wart-o2"]
+      }
+    },
+    {
+      "label": "学び",
+      "verdict": "original",
+      "inWork": {
+        "text": "マーリンから知恵を学ぶ",
+        "claimIds": ["sword-in-the-stone-wart-w2"]
+      }
+    },
+    {
+      "label": "描かれる時期",
+      "verdict": "different",
+      "inWork": {
+        "text": "王になるまで",
+        "claimIds": ["sword-in-the-stone-wart-w3"]
+      },
+      "inMyth": {
+        "text": "王となった後も長く語られる",
+        "claimIds": ["sword-in-the-stone-wart-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sword-in-the-stone-wart-w1",
+      "text": "ワートはエクター卿の下で働くやせた少年で、本作の主人公。のちのアーサー王である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-wart-w2",
+      "text": "未来の王と予言され、魔法使いマーリンの教えを受ける。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-wart-w3",
+      "text": "ロンドンに現れた、石台に刺さった剣には「引き抜いた者こそ次の国王」と刻まれていた。映画は、剣を抜いて王になるまでの物語である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-sword-in-the-stone",
+        "wikipedia-ja-sword-in-the-stone"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sword-in-the-stone-wart-o1",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "sword-in-the-stone-wart-o2",
+      "text": "アーサーはユーサー・ペンドラゴン王とイグレインの子として生まれ、マーリンの手で騎士エクターに預けられ、エクターの妻に育てられた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第2〜3章"
+    },
+    {
+      "id": "sword-in-the-stone-wart-cmp",
+      "text": "「頭を使えば力に勝てる」という教えを、王の資質の説明にした児童向けの翻案といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sword-in-the-stone",
+    "wikipedia-ja-sword-in-the-stone",
+    "malory-morte-darthur"
+  ],
+  "articleIds": []
+}

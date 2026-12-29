@@ -1,0 +1,168 @@
+{
+  "id": "assassins-creed-origins-caesar",
+  "slug": "assassins-creed-origins-caesar",
+  "name": "カエサル",
+  "reading": "かえさる",
+  "workId": "assassins-creed-origins",
+  "spoiler": "終盤の展開",
+  "hook": {
+    "text": "クレオパトラと手を結び、最後はブルートゥスらの刃に倒れる。あまりに有名な暗殺を、このゲームは「アサシン」の歴史の始まりに置いた。",
+    "claimIds": [
+      "assassins-creed-origins-caesar-w1",
+      "assassins-creed-origins-caesar-w2",
+      "assassins-creed-origins-caesar-o1",
+      "assassins-creed-origins-caesar-o2"
+    ]
+  },
+  "description": {
+    "text": "ローマの将軍で政治家。政敵ポンペイウスを追ってエジプトに来る。",
+    "claimIds": ["assassins-creed-origins-caesar-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "古代ローマのユリウス・カエサル本人として登場する。エジプトでのクレオパトラとの同盟と、のちの暗殺という史実の大きな流れに沿っている。",
+    "claimIds": [
+      "assassins-creed-origins-caesar-w1",
+      "assassins-creed-origins-caesar-w2",
+      "assassins-creed-origins-caesar-o1",
+      "assassins-creed-origins-caesar-o2",
+      "assassins-creed-origins-caesar-cmp"
+    ]
+  },
+  "originNoun": "史書",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "julius-caesar",
+      "label": "ローマの将軍",
+      "inWork": {
+        "text": "ポンペイウスを追ってエジプトへ来た将軍。",
+        "claimIds": ["assassins-creed-origins-caesar-w1"]
+      },
+      "inMyth": {
+        "text": "クレオパトラの策略に心を奪われた。",
+        "claimIds": ["assassins-creed-origins-caesar-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "julius-caesar",
+      "label": "暗殺",
+      "inWork": {
+        "text": "ブルートゥスの手で刺殺される。",
+        "claimIds": ["assassins-creed-origins-caesar-w2"]
+      },
+      "inMyth": {
+        "text": "カスカの一撃を合図に襲われ、23か所の傷を受ける。",
+        "claimIds": ["assassins-creed-origins-caesar-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史書の伝える暗殺は、ブルトゥスら政敵たちの企てである。作品はその陰に、秘密結社と戦う主人公側の手引きがあったとする。",
+      "claimIds": [
+        "assassins-creed-origins-caesar-w1",
+        "assassins-creed-origins-caesar-w2",
+        "assassins-creed-origins-caesar-o1",
+        "assassins-creed-origins-caesar-o2",
+        "assassins-creed-origins-caesar-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "エジプト",
+      "verdict": "common",
+      "inWork": {
+        "text": "ポンペイウスを追って来る",
+        "claimIds": ["assassins-creed-origins-caesar-w1"]
+      },
+      "inMyth": {
+        "text": "クレオパトラと出会う",
+        "claimIds": ["assassins-creed-origins-caesar-o1"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "common",
+      "inWork": {
+        "text": "刺されて死ぬ",
+        "claimIds": ["assassins-creed-origins-caesar-w2"]
+      },
+      "inMyth": {
+        "text": "23か所を刺される",
+        "claimIds": ["assassins-creed-origins-caesar-o2"]
+      }
+    },
+    {
+      "label": "手引き",
+      "verdict": "original",
+      "inWork": {
+        "text": "アヤが手引きする",
+        "claimIds": ["assassins-creed-origins-caesar-w2"]
+      }
+    },
+    {
+      "label": "秘密結社",
+      "verdict": "original",
+      "inWork": {
+        "text": "「古き結社」に取りこまれる",
+        "claimIds": ["assassins-creed-origins-caesar-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "assassins-creed-origins-caesar-w1",
+      "text": "ガイウス・ユリウス・カエサルはローマの軍人で政治家。ポンペイウスを追ってエジプトへやって来た。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-assassins-creed-origins",
+        "wikipedia-ja-assassins-creed-origins"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-origins-caesar-w2",
+      "text": "「古き結社」に取りこまれていたことがわかり、アヤの手引きによりブルートゥスの手で刺殺される。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-assassins-creed-origins",
+        "wikipedia-ja-assassins-creed-origins"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-origins-caesar-o1",
+      "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を長く横たえ、シチリア人アポロドロスがそれを紐で縛って、戸口からカエサルのもとへ運び込んだ。カエサルはこの策略に、まず心を奪われたという。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 49章"
+    },
+    {
+      "id": "assassins-creed-origins-caesar-o2",
+      "text": "ティリウス・キンベルがカエサルの衣を両手でつかんで首から引き下ろすのを合図に、カスカが最初の一撃を加えた。ブルトゥスも刃を向けた。カエサルは23か所の傷を受けたといわれ、刺した者の多くも互いに傷つけあった。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 66章"
+    },
+    {
+      "id": "assassins-creed-origins-caesar-cmp",
+      "text": "誰もが知る暗殺事件を物語の到達点に置いたことで、シリーズの起源が歴史と結びついている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-assassins-creed-origins",
+    "wikipedia-ja-assassins-creed-origins",
+    "plutarch-lives"
+  ],
+  "articleIds": []
+}

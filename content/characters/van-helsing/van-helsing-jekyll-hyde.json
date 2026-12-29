@@ -1,0 +1,146 @@
+{
+  "id": "van-helsing-jekyll-hyde",
+  "slug": "van-helsing-jekyll-hyde",
+  "name": "ジキル博士とハイド氏",
+  "reading": "じきるはかせとはいどし",
+  "workId": "van-helsing",
+  "hook": {
+    "text": "ロンドンの怪人ハイドが、パリの夜に現れる。物語の幕開けを飾るのは、もう一つの怪奇小説の名作から来た殺人者である。",
+    "claimIds": [
+      "van-helsing-jekyll-hyde-w1",
+      "van-helsing-jekyll-hyde-o1",
+      "van-helsing-jekyll-hyde-o2"
+    ]
+  },
+  "description": {
+    "text": "パリで事件を起こしていた連続殺人犯。物語の冒頭でヴァン・ヘルシングと戦う。",
+    "claimIds": ["van-helsing-jekyll-hyde-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "スティーヴンソンの小説の二重人格の人物を、狩人が追う怪物として登場させる。善良な医師と凶暴な男が同じ人物という核はそのままである。",
+    "claimIds": [
+      "van-helsing-jekyll-hyde-w1",
+      "van-helsing-jekyll-hyde-o1",
+      "van-helsing-jekyll-hyde-o2",
+      "van-helsing-jekyll-hyde-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "dr-jekyll",
+      "label": "二つの姿",
+      "inWork": {
+        "text": "ジキル博士とハイド氏という二つの名をもつ。",
+        "claimIds": ["van-helsing-jekyll-hyde-w1"]
+      },
+      "inMyth": {
+        "text": "薬を飲んでハイドに変身するジキル。",
+        "claimIds": ["van-helsing-jekyll-hyde-o2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "dr-jekyll",
+      "label": "殺人",
+      "inWork": {
+        "text": "パリの連続殺人犯。",
+        "claimIds": ["van-helsing-jekyll-hyde-w1"]
+      },
+      "inMyth": {
+        "text": "老紳士をステッキで殴り殺す。",
+        "claimIds": ["van-helsing-jekyll-hyde-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作はジキルの苦しみを手紙で明かしていく心理の物語である。映画では内面より、暴れるハイドとの戦いに重点がある。",
+      "claimIds": [
+        "van-helsing-jekyll-hyde-w1",
+        "van-helsing-jekyll-hyde-o1",
+        "van-helsing-jekyll-hyde-o2",
+        "van-helsing-jekyll-hyde-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "二つの姿",
+      "verdict": "common",
+      "inWork": {
+        "text": "ジキルとハイド",
+        "claimIds": ["van-helsing-jekyll-hyde-w1"]
+      },
+      "inMyth": {
+        "text": "薬で変身する",
+        "claimIds": ["van-helsing-jekyll-hyde-o2"]
+      }
+    },
+    {
+      "label": "罪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "連続殺人犯",
+        "claimIds": ["van-helsing-jekyll-hyde-w1"]
+      },
+      "inMyth": {
+        "text": "老紳士を殺す",
+        "claimIds": ["van-helsing-jekyll-hyde-o1"]
+      }
+    },
+    {
+      "label": "舞台",
+      "verdict": "different",
+      "inWork": {
+        "text": "パリ",
+        "claimIds": ["van-helsing-jekyll-hyde-w1"]
+      },
+      "inMyth": {
+        "text": "夜の通りで凶行におよぶ",
+        "claimIds": ["van-helsing-jekyll-hyde-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "van-helsing-jekyll-hyde-w1",
+      "text": "ジキル博士とハイド氏は、パリを騒がせる連続殺人犯。モンスターハンターのヴァン・ヘルシングに退治される。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-jekyll-hyde-o1",
+      "text": "ハイドは、夜の通りで話しかけてきた老紳士ダンヴァーズ・カルー卿をステッキで殴り倒し、踏みつけて殺した。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「カルー殺人事件」"
+    },
+    {
+      "id": "van-helsing-jekyll-hyde-o2",
+      "text": "ジキルは人間の中の善と悪を切り離す薬を作り、それを飲んでハイドに変身していた。やがて薬を飲まなくても眠っているあいだにハイドに変わるようになり、ジキルはそれを止められなくなった。",
+      "classification": "fact",
+      "sourceIds": ["stevenson-jekyll-hyde"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ジキル博士とハイド氏』「ヘンリー・ジキルの陳述書」"
+    },
+    {
+      "id": "van-helsing-jekyll-hyde-cmp",
+      "text": "短い出番だが、「有名な怪物を狩る男」という主人公の仕事を一目で伝える役割を果たしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-van-helsing",
+    "wikipedia-ja-van-helsing",
+    "stevenson-jekyll-hyde"
+  ],
+  "articleIds": []
+}

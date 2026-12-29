@@ -1,0 +1,47 @@
+{
+  "id": "kondo-isami",
+  "slug": "kondo-isami",
+  "name": "近藤勇",
+  "reading": "こんどういさみ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["武士", "新選組局長"],
+  "mythologyIds": ["modern-japan"],
+  "description": "幕末の新選組局長（1834〜1868年）。天然理心流の宗家四代目を継ぎ、京で新選組を率いた。戊辰戦争では甲陽鎮撫隊の隊長となり、板橋で斬首された。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "天然理心流四代目"
+    },
+    {
+      "type": "paragraph",
+      "text": "近藤は1861年に天然理心流宗家四代目の襲名披露を行いました。のちに新選組の局長となり、幕臣にも取り立てられます。慶応4年4月25日、中山道板橋宿の近くで斬首されました。",
+      "claimIds": ["fg-kondo-isami-1", "fg-kondo-isami-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-kondo-isami-1",
+      "text": "近藤勇は新選組局長で、のちに幕臣に取り立てられ、甲陽鎮撫隊の隊長となった。文久元年（1861年）には天然理心流宗家四代目の襲名披露の野試合を行った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-kondo-isami"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、襲名披露についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-kondo-isami-2",
+      "text": "慶応4年4月25日（1868年5月17日）、近藤は中山道板橋宿近くの板橋刑場で斬首された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-kondo-isami"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "最期についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-kondo-isami"]
+}

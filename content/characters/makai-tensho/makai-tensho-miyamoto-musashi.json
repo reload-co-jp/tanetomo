@@ -1,0 +1,168 @@
+{
+  "id": "makai-tensho-miyamoto-musashi",
+  "slug": "makai-tensho-miyamoto-musashi",
+  "name": "宮本武蔵",
+  "reading": "みやもとむさし",
+  "workId": "makai-tensho",
+  "hook": {
+    "text": "生涯無敗の剣豪が、死の間際にもう一度の人生を望んだとしたら。『魔界転生』の武蔵は、満たされなかった剣の夢を抱えてよみがえる。",
+    "claimIds": [
+      "makai-tensho-miyamoto-musashi-w1",
+      "makai-tensho-miyamoto-musashi-w2",
+      "makai-tensho-miyamoto-musashi-w3",
+      "makai-tensho-miyamoto-musashi-o1",
+      "makai-tensho-miyamoto-musashi-o2"
+    ]
+  },
+  "description": {
+    "text": "魔界衆の一人。当代随一の剣豪が、魔人としてよみがえったもの。",
+    "claimIds": [
+      "makai-tensho-miyamoto-musashi-w1",
+      "makai-tensho-miyamoto-musashi-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "剣豪・宮本武蔵本人として登場する。無敗の剣士という史実の像を受け継ぎ、柳生十兵衛の前に立ちはだかる魔人としている。",
+    "claimIds": [
+      "makai-tensho-miyamoto-musashi-w1",
+      "makai-tensho-miyamoto-musashi-w2",
+      "makai-tensho-miyamoto-musashi-w3",
+      "makai-tensho-miyamoto-musashi-o1",
+      "makai-tensho-miyamoto-musashi-o2",
+      "makai-tensho-miyamoto-musashi-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "miyamoto-musashi",
+      "label": "剣豪",
+      "inWork": {
+        "text": "当代随一の剣豪。",
+        "claimIds": ["makai-tensho-miyamoto-musashi-w1"]
+      },
+      "inMyth": {
+        "text": "60回あまり勝負して一度も負けなかったと記す。",
+        "claimIds": ["makai-tensho-miyamoto-musashi-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "miyamoto-musashi",
+      "label": "果たし合い",
+      "inWork": {
+        "text": "魔界衆として柳生十兵衛と戦う。",
+        "claimIds": ["makai-tensho-miyamoto-musashi-w3"]
+      },
+      "inMyth": {
+        "text": "舟島で巌流と名乗る達人を木刀の一撃で倒した。",
+        "claimIds": ["makai-tensho-miyamoto-musashi-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の武蔵は、無敗のまま兵法書を書き残して世を去った。小説は、その静かな晩年の奥にあったかもしれない未練を取り出してみせる。",
+      "claimIds": [
+        "makai-tensho-miyamoto-musashi-w1",
+        "makai-tensho-miyamoto-musashi-w2",
+        "makai-tensho-miyamoto-musashi-w3",
+        "makai-tensho-miyamoto-musashi-o1",
+        "makai-tensho-miyamoto-musashi-o2",
+        "makai-tensho-miyamoto-musashi-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "強さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "当代随一",
+        "claimIds": ["makai-tensho-miyamoto-musashi-w1"]
+      },
+      "inMyth": {
+        "text": "生涯無敗と記す",
+        "claimIds": ["makai-tensho-miyamoto-musashi-o1"]
+      }
+    },
+    {
+      "label": "よみがえり",
+      "verdict": "original",
+      "inWork": {
+        "text": "魔人となる",
+        "claimIds": ["makai-tensho-miyamoto-musashi-w2"]
+      }
+    },
+    {
+      "label": "相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "柳生十兵衛",
+        "claimIds": ["makai-tensho-miyamoto-musashi-w3"]
+      },
+      "inMyth": {
+        "text": "巌流と名乗る達人",
+        "claimIds": ["makai-tensho-miyamoto-musashi-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "makai-tensho-miyamoto-musashi-w1",
+      "text": "宮本武蔵は魔界衆の一人で、当代随一の剣豪。",
+      "classification": "creative",
+      "sourceIds": ["work-makai-tensho", "wikipedia-ja-makai-tensho"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "makai-tensho-miyamoto-musashi-w2",
+      "text": "魔界衆は、死後に魔人としてよみがえった剣豪たちの一団である。",
+      "classification": "creative",
+      "sourceIds": ["work-makai-tensho", "wikipedia-ja-makai-tensho"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "makai-tensho-miyamoto-musashi-w3",
+      "text": "主人公の柳生十兵衛が、魔界衆に立ち向かう。",
+      "classification": "creative",
+      "sourceIds": ["work-makai-tensho", "wikipedia-ja-makai-tensho"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "makai-tensho-miyamoto-musashi-o1",
+      "text": "武蔵は13歳で新当流の有馬喜兵衛に初めて勝ち、16歳で但馬の秋山という兵法者に勝ち、21歳で都に上って天下の兵法者と勝負した。28、29歳までに60回あまり勝負して、一度も負けなかったと記している。",
+      "classification": "fact",
+      "sourceIds": ["gorin-no-sho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『五輪書』地の巻 序"
+    },
+    {
+      "id": "makai-tensho-miyamoto-musashi-o2",
+      "text": "長門と豊前の間の舟島で、「岩流」と名乗る兵法の達人が三尺の白刃を手に挑んだが、武蔵は木刀の一撃でこれを倒した。その速さは「電光猶ほ遅きが如し」と記される。",
+      "classification": "fact",
+      "sourceIds": ["kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "makai-tensho-miyamoto-musashi-cmp",
+      "text": "「最強の剣豪どうしを戦わせる」という夢を、復活という仕掛けでかなえた作品である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-makai-tensho",
+    "wikipedia-ja-makai-tensho",
+    "gorin-no-sho",
+    "kokura-hibun"
+  ],
+  "articleIds": []
+}

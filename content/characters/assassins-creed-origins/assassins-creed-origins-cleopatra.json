@@ -1,0 +1,192 @@
+{
+  "id": "assassins-creed-origins-cleopatra",
+  "slug": "assassins-creed-origins-cleopatra",
+  "name": "クレオパトラ",
+  "reading": "くれおぱとら",
+  "workId": "assassins-creed-origins",
+  "hook": {
+    "text": "弟に追われた女王は、王座を取り戻すために暗殺者の手を借りる。人の心をつかむ女王の策は、古代の伝記にも書き残されている。",
+    "claimIds": [
+      "assassins-creed-origins-cleopatra-w1",
+      "assassins-creed-origins-cleopatra-w2",
+      "assassins-creed-origins-cleopatra-w3",
+      "assassins-creed-origins-cleopatra-o1",
+      "assassins-creed-origins-cleopatra-o2"
+    ]
+  },
+  "description": {
+    "text": "宮殿を追われたエジプトの女王。王座を取り戻すため、主人公たちの力を借りる。",
+    "claimIds": [
+      "assassins-creed-origins-cleopatra-w1",
+      "assassins-creed-origins-cleopatra-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "古代エジプトの女王クレオパトラ7世本人として登場する。カエサルと手を結んで復権するという史実の流れに、主人公のアサシンたちを組みこんでいる。",
+    "claimIds": [
+      "assassins-creed-origins-cleopatra-w1",
+      "assassins-creed-origins-cleopatra-w2",
+      "assassins-creed-origins-cleopatra-w3",
+      "assassins-creed-origins-cleopatra-o1",
+      "assassins-creed-origins-cleopatra-o2",
+      "assassins-creed-origins-cleopatra-cmp"
+    ]
+  },
+  "originNoun": "史書",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "cleopatra",
+      "label": "エジプトの女王",
+      "inWork": {
+        "text": "正当なファラオだと主張し、復権をめざす。",
+        "claimIds": ["assassins-creed-origins-cleopatra-w2"]
+      },
+      "inMyth": {
+        "text": "カエサルを味方につけた女王。",
+        "claimIds": ["assassins-creed-origins-cleopatra-o1"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "cleopatra",
+      "label": "豪奢な装い",
+      "inWork": {
+        "text": "豪奢な衣装に身を包んだ妖艶な美女。",
+        "claimIds": ["assassins-creed-origins-cleopatra-w1"]
+      },
+      "inMyth": {
+        "text": "アフロディテのように装い、金色の船に乗った。",
+        "claimIds": ["assassins-creed-origins-cleopatra-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "プルタルコスの伝える女王は、機知と演出で権力者の心をつかんだ。作品でもその魅力は武器だが、助けた主人公たちにとっては苦い味方となる。",
+      "claimIds": [
+        "assassins-creed-origins-cleopatra-w1",
+        "assassins-creed-origins-cleopatra-w2",
+        "assassins-creed-origins-cleopatra-w3",
+        "assassins-creed-origins-cleopatra-o1",
+        "assassins-creed-origins-cleopatra-o2",
+        "assassins-creed-origins-cleopatra-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "王座を追われた女王",
+        "claimIds": ["assassins-creed-origins-cleopatra-w2"]
+      },
+      "inMyth": {
+        "text": "カエサルを頼る女王",
+        "claimIds": ["assassins-creed-origins-cleopatra-o1"]
+      }
+    },
+    {
+      "label": "装い",
+      "verdict": "common",
+      "inWork": {
+        "text": "豪奢な衣装",
+        "claimIds": ["assassins-creed-origins-cleopatra-w1"]
+      },
+      "inMyth": {
+        "text": "女神のような装い",
+        "claimIds": ["assassins-creed-origins-cleopatra-o2"]
+      }
+    },
+    {
+      "label": "味方",
+      "verdict": "different",
+      "inWork": {
+        "text": "バエクとアヤ",
+        "claimIds": ["assassins-creed-origins-cleopatra-w3"]
+      },
+      "inMyth": {
+        "text": "シチリア人アポロドロス",
+        "claimIds": ["assassins-creed-origins-cleopatra-o1"]
+      }
+    },
+    {
+      "label": "雰囲気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "快楽主義的な美女",
+        "claimIds": ["assassins-creed-origins-cleopatra-w1"]
+      },
+      "inMyth": {
+        "text": "策で人の心を奪う",
+        "claimIds": ["assassins-creed-origins-cleopatra-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "assassins-creed-origins-cleopatra-w1",
+      "text": "クレオパトラ7世は、豪奢な衣装に身を包んだ妖艶な美女。謀略により宮殿を追われた、現王プトレマイオスの姉である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-assassins-creed-origins",
+        "wikipedia-ja-assassins-creed-origins"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-origins-cleopatra-w2",
+      "text": "自分こそが正当なファラオだと主張し、兵を率いて復権をめざす。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-assassins-creed-origins",
+        "wikipedia-ja-assassins-creed-origins"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-origins-cleopatra-w3",
+      "text": "主人公バエクは女王のために働き、妻のアヤも王位争いのなかで女王の代理人を務める。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-assassins-creed-origins",
+        "wikipedia-ja-assassins-creed-origins"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-origins-cleopatra-o1",
+      "text": "プルタルコスによれば、クレオパトラは寝具袋の中に身を長く横たえ、シチリア人アポロドロスがそれを紐で縛って、戸口からカエサルのもとへ運び込んだ。カエサルはこの策略に、まず心を奪われたという。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』カエサル伝 49章"
+    },
+    {
+      "id": "assassins-creed-origins-cleopatra-o2",
+      "text": "プルタルコスによれば、クレオパトラは金色の船尾に紫の帆を張り、銀の櫂で漕がせた船でキュドノス川をさかのぼった。女王自身はアフロディテのように装い、金の刺繍をほどこした天蓋の下に横たわっていた。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "プルタルコス『英雄伝』アントニウス伝 26章"
+    },
+    {
+      "id": "assassins-creed-origins-cleopatra-cmp",
+      "text": "歴史の表舞台の裏で暗殺者が動いていたというシリーズの手法が、もともと策略の多いこの時代によく合っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-assassins-creed-origins",
+    "wikipedia-ja-assassins-creed-origins",
+    "plutarch-lives"
+  ],
+  "articleIds": []
+}

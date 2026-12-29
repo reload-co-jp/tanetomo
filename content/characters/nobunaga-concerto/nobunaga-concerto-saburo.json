@@ -1,0 +1,185 @@
+{
+  "id": "nobunaga-concerto-saburo",
+  "slug": "nobunaga-concerto-saburo",
+  "name": "サブロー／織田信長",
+  "reading": "さぶろー",
+  "workId": "nobunaga-concerto",
+  "hook": {
+    "text": "もし信長の正体が、日本史の苦手な高校生だったら。型破りな天下人のふるまいを、この作品は「現代っ子だから」で説明してみせる。",
+    "claimIds": [
+      "nobunaga-concerto-saburo-w1",
+      "nobunaga-concerto-saburo-w2",
+      "nobunaga-concerto-saburo-w3",
+      "nobunaga-concerto-saburo-o1",
+      "nobunaga-concerto-saburo-o2"
+    ]
+  },
+  "description": {
+    "text": "戦国時代に迷いこみ、本物の信長に代わって生きることになった高校生。",
+    "claimIds": ["nobunaga-concerto-saburo-w1", "nobunaga-concerto-saburo-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "高校生サブローが織田信長になりかわり、史実の出来事をたどっていく。信長の生涯という筋書きはそのままに、中身を別人に入れかえた設定である。",
+    "claimIds": [
+      "nobunaga-concerto-saburo-w1",
+      "nobunaga-concerto-saburo-w2",
+      "nobunaga-concerto-saburo-w3",
+      "nobunaga-concerto-saburo-o1",
+      "nobunaga-concerto-saburo-o2",
+      "nobunaga-concerto-saburo-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "oda-nobunaga",
+      "label": "織田信長",
+      "inWork": {
+        "text": "信長として天下統一を志す。",
+        "claimIds": [
+          "nobunaga-concerto-saburo-w2",
+          "nobunaga-concerto-saburo-w3"
+        ]
+      },
+      "inMyth": {
+        "text": "桶狭間で今川義元を討ち取った。",
+        "claimIds": ["nobunaga-concerto-saburo-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "oda-nobunaga",
+      "label": "定められた生涯",
+      "inWork": {
+        "text": "日本史の教科書を参考に、信長として生きる。",
+        "claimIds": ["nobunaga-concerto-saburo-w3"]
+      },
+      "inMyth": {
+        "text": "本能寺で明智光秀の軍勢に囲まれ、自害した。",
+        "claimIds": ["nobunaga-concerto-saburo-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の信長は、謀反と聞いて「是非に及ばず」と言ったという。未来を知るはずのサブローが同じ道をどう歩くのかが、物語の緊張になっている。",
+      "claimIds": [
+        "nobunaga-concerto-saburo-w1",
+        "nobunaga-concerto-saburo-w2",
+        "nobunaga-concerto-saburo-w3",
+        "nobunaga-concerto-saburo-o1",
+        "nobunaga-concerto-saburo-o2",
+        "nobunaga-concerto-saburo-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "信長として生きる",
+        "claimIds": ["nobunaga-concerto-saburo-w2"]
+      },
+      "inMyth": {
+        "text": "織田信長",
+        "claimIds": ["nobunaga-concerto-saburo-o1"]
+      }
+    },
+    {
+      "label": "歩む道",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "教科書どおりに天下を目指す",
+        "claimIds": ["nobunaga-concerto-saburo-w3"]
+      },
+      "inMyth": {
+        "text": "桶狭間から本能寺まで",
+        "claimIds": [
+          "nobunaga-concerto-saburo-o1",
+          "nobunaga-concerto-saburo-o2"
+        ]
+      }
+    },
+    {
+      "label": "人柄",
+      "verdict": "different",
+      "inWork": {
+        "text": "飄々とした勉強嫌い",
+        "claimIds": [
+          "nobunaga-concerto-saburo-w1",
+          "nobunaga-concerto-saburo-w3"
+        ]
+      },
+      "inMyth": {
+        "text": "敦盛を舞って出陣する",
+        "claimIds": ["nobunaga-concerto-saburo-o1"]
+      }
+    },
+    {
+      "label": "本物の信長",
+      "verdict": "original",
+      "inWork": {
+        "text": "瓜二つの別人として存在する",
+        "claimIds": ["nobunaga-concerto-saburo-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "nobunaga-concerto-saburo-w1",
+      "text": "サブローは勉強が苦手な高校生で、天文18年（1549年）の戦国時代にタイムスリップする。",
+      "classification": "creative",
+      "sourceIds": ["work-nobunaga-concerto", "wikipedia-ja-nobunaga-concerto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "nobunaga-concerto-saburo-w2",
+      "text": "瓜二つの本物の織田信長に頼まれ、病弱な彼の代わりに信長として生きていく。",
+      "classification": "creative",
+      "sourceIds": ["work-nobunaga-concerto", "wikipedia-ja-nobunaga-concerto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "nobunaga-concerto-saburo-w3",
+      "text": "日本史の教科書を参考にしながら、信長として天下を取らなければならないと考えている。飄々としてこだわりのない性格である。",
+      "classification": "creative",
+      "sourceIds": ["work-nobunaga-concerto", "wikipedia-ja-nobunaga-concerto"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "nobunaga-concerto-saburo-o1",
+      "text": "丸根・鷲津の砦が攻撃されたとの知らせを受けた信長は、「人間五十年、下天の内をくらぶれば、夢幻の如くなり」と敦盛を舞い、具足をつけて清洲城から出陣した。桶狭間で今川義元を討ち取った。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』首巻「今川義元討死の事」"
+    },
+    {
+      "id": "nobunaga-concerto-saburo-o2",
+      "text": "本能寺を明智光秀の軍勢に囲まれた信長は、謀反と知って誰の企てかと問い、明智の手の者と聞くと「是非に及ばず」と言った。弓で戦い、弦が切れると槍で戦ったが、肘に傷を負って退き、女たちを逃がしたのち、御殿の奥で自害した。",
+      "classification": "fact",
+      "sourceIds": ["shincho-koki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『信長公記』巻十五「信長公本能寺にて御腹めされ候事」"
+    },
+    {
+      "id": "nobunaga-concerto-saburo-cmp",
+      "text": "当時の常識に縛られない信長の行動は、現代人のものだと言われても不思議ではない。その感覚を物語の仕掛けにしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-nobunaga-concerto",
+    "wikipedia-ja-nobunaga-concerto",
+    "shincho-koki"
+  ],
+  "articleIds": []
+}

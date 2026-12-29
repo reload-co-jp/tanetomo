@@ -1,0 +1,171 @@
+{
+  "id": "kabukicho-sherlock-irene",
+  "slug": "kabukicho-sherlock-irene",
+  "name": "アイリーン・アドラー",
+  "reading": "あいりーんあどらー",
+  "workId": "kabukicho-sherlock",
+  "hook": {
+    "text": "ホームズが生涯「あの女性」と呼んだ人が、歌舞伎町では彼の部屋に転がりこむ。追われる才女アイリーンとの奇妙な同居が始まる。",
+    "claimIds": [
+      "kabukicho-sherlock-irene-w1",
+      "kabukicho-sherlock-irene-w2",
+      "kabukicho-sherlock-irene-o1",
+      "kabukicho-sherlock-irene-o2"
+    ]
+  },
+  "description": {
+    "text": "数多くの肩書きをもつ妖艶な才女。事件に巻きこまれ、シャーロックの家に居候する。",
+    "claimIds": ["kabukicho-sherlock-irene-w1", "kabukicho-sherlock-irene-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "原作でホームズの裏をかいた女性と同じ名前と才知をもつ。権力者の秘密を握るという筋も、王の写真を持っていた原作に通じる。",
+    "claimIds": [
+      "kabukicho-sherlock-irene-w1",
+      "kabukicho-sherlock-irene-w2",
+      "kabukicho-sherlock-irene-o1",
+      "kabukicho-sherlock-irene-o2",
+      "kabukicho-sherlock-irene-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "irene-adler",
+      "label": "才知",
+      "inWork": {
+        "text": "数多くの肩書きをもつ才女。",
+        "claimIds": ["kabukicho-sherlock-irene-w1"]
+      },
+      "inMyth": {
+        "text": "ホームズの計略を見抜いて姿を消した。",
+        "claimIds": ["kabukicho-sherlock-irene-o2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "irene-adler",
+      "label": "秘密の品",
+      "inWork": {
+        "text": "権力者のもとから記録媒体を奪う。",
+        "claimIds": ["kabukicho-sherlock-irene-w2"]
+      },
+      "inMyth": {
+        "text": "王が取り戻したがった写真を持っていた。",
+        "claimIds": ["kabukicho-sherlock-irene-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のアイリーンは一つの短編で去っていく。作品では居候として日々をともに過ごし、名探偵の生活をかき乱す。",
+      "claimIds": [
+        "kabukicho-sherlock-irene-w1",
+        "kabukicho-sherlock-irene-w2",
+        "kabukicho-sherlock-irene-o1",
+        "kabukicho-sherlock-irene-o2",
+        "kabukicho-sherlock-irene-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "才知",
+      "verdict": "common",
+      "inWork": {
+        "text": "妖艶な才女",
+        "claimIds": ["kabukicho-sherlock-irene-w1"]
+      },
+      "inMyth": {
+        "text": "ホームズの裏をかく",
+        "claimIds": ["kabukicho-sherlock-irene-o2"]
+      }
+    },
+    {
+      "label": "秘密の品",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "USBメモリ",
+        "claimIds": ["kabukicho-sherlock-irene-w2"]
+      },
+      "inMyth": {
+        "text": "王の写真",
+        "claimIds": ["kabukicho-sherlock-irene-o2"]
+      }
+    },
+    {
+      "label": "ホームズとの距離",
+      "verdict": "different",
+      "inWork": {
+        "text": "家に居候する",
+        "claimIds": ["kabukicho-sherlock-irene-w2"]
+      },
+      "inMyth": {
+        "text": "写真を残して去る",
+        "claimIds": ["kabukicho-sherlock-irene-o2"]
+      }
+    },
+    {
+      "label": "過去",
+      "verdict": "original",
+      "inWork": {
+        "text": "ハドソン夫人に世話になった",
+        "claimIds": ["kabukicho-sherlock-irene-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kabukicho-sherlock-irene-w1",
+      "text": "アイリーン・アドラーは妖艶な才女で、数多くの肩書きをもつ。幼いころ、ハドソン夫人に面倒を見てもらっていた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-irene-w2",
+      "text": "教え子の死を調べるため、区長のモランからUSBメモリを奪う。そのために命をねらわれ、シャーロックの家に居候する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-irene-o1",
+      "text": "シャーロック・ホームズにとって、アイリーン・アドラーはいつも「あの女性（the woman）」であり、ホームズがほかの名で彼女を呼ぶことはほとんどなかった。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第1節冒頭"
+    },
+    {
+      "id": "kabukicho-sherlock-irene-o2",
+      "text": "アイリーン・アドラーはホームズの計略を見抜き、写真を持って夫とともにイギリスを去った。ホームズは事件の報酬として、彼女が残した写真を王に求めた。",
+      "classification": "fact",
+      "sourceIds": ["doyle-scandal-in-bohemia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「ボヘミアの醜聞」第3節"
+    },
+    {
+      "id": "kabukicho-sherlock-irene-cmp",
+      "text": "一度きりの登場で名探偵に忘れがたい印象を残した人物に、長い出番を与えた翻案である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kabukicho-sherlock",
+    "wikipedia-ja-kabukicho-sherlock",
+    "doyle-scandal-in-bohemia"
+  ],
+  "articleIds": []
+}

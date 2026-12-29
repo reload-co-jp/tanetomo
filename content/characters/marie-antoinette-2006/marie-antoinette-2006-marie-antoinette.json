@@ -1,0 +1,182 @@
+{
+  "id": "marie-antoinette-2006-marie-antoinette",
+  "slug": "marie-antoinette-2006-marie-antoinette",
+  "name": "マリー・アントワネット",
+  "reading": "まりーあんとわねっと",
+  "workId": "marie-antoinette-2006",
+  "spoiler": "結末",
+  "hook": {
+    "text": "革命の悲劇ではなく、知らない国へ嫁いだ孤独な少女の物語。ソフィア・コッポラの映画は、王妃を一人の若者として見つめる。",
+    "claimIds": [
+      "marie-antoinette-2006-marie-antoinette-w1",
+      "marie-antoinette-2006-marie-antoinette-w2",
+      "marie-antoinette-2006-marie-antoinette-w3",
+      "marie-antoinette-2006-marie-antoinette-o1",
+      "marie-antoinette-2006-marie-antoinette-o2"
+    ]
+  },
+  "description": {
+    "text": "オーストリアからフランス王室へ嫁いだ皇女。陰口と重圧のなかで、パーティーや買い物にのめりこむ。",
+    "claimIds": [
+      "marie-antoinette-2006-marie-antoinette-w1",
+      "marie-antoinette-2006-marie-antoinette-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "フランス王妃マリー・アントワネット本人を描く。輿入れから宮殿を追われるまでの史実に沿いながら、若い女性の孤独と楽しみに焦点をあてている。",
+    "claimIds": [
+      "marie-antoinette-2006-marie-antoinette-w1",
+      "marie-antoinette-2006-marie-antoinette-w2",
+      "marie-antoinette-2006-marie-antoinette-w3",
+      "marie-antoinette-2006-marie-antoinette-o1",
+      "marie-antoinette-2006-marie-antoinette-o2",
+      "marie-antoinette-2006-marie-antoinette-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "marie-antoinette",
+      "label": "フランス王妃",
+      "inWork": {
+        "text": "フランス王室へ嫁ぎ、王妃となる。",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-w1"]
+      },
+      "inMyth": {
+        "text": "革命裁判所で裁かれたフランス王妃。",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "marie-antoinette",
+      "label": "民衆の怒り",
+      "inWork": {
+        "text": "財政難のなか、不満の矛先が王妃に向けられる。",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-w3"]
+      },
+      "inMyth": {
+        "text": "「ブリオッシュを食べればいい」という「さる大公妃」の話が、のちに王妃と結びつけられた。",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の王妃は断頭台で生涯を終えた。映画は宮殿を去る場面で幕を閉じ、処刑を描かずに余韻を残す。",
+      "claimIds": [
+        "marie-antoinette-2006-marie-antoinette-w1",
+        "marie-antoinette-2006-marie-antoinette-w2",
+        "marie-antoinette-2006-marie-antoinette-w3",
+        "marie-antoinette-2006-marie-antoinette-o1",
+        "marie-antoinette-2006-marie-antoinette-o2",
+        "marie-antoinette-2006-marie-antoinette-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "輿入れ",
+      "verdict": "common",
+      "inWork": {
+        "text": "同盟のため嫁ぐ",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-w1"]
+      },
+      "inMyth": {
+        "text": "フランス王妃となる",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-o1"]
+      }
+    },
+    {
+      "label": "悪評",
+      "verdict": "common",
+      "inWork": {
+        "text": "「オーストリア女」と陰口をたたかれる",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-w2"]
+      },
+      "inMyth": {
+        "text": "別人の話まで結びつけられる",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-o2"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "宮殿を追われるまで",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-w3"]
+      },
+      "inMyth": {
+        "text": "1793年に処刑",
+        "claimIds": ["marie-antoinette-2006-marie-antoinette-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-w1",
+      "text": "マリーは1769年、オーストリアとフランスの同盟を強めるため、母マリア・テレジアの命でフランス王室に嫁ぐことになる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-marie-antoinette-2006",
+        "wikipedia-ja-marie-antoinette-2006"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-w2",
+      "text": "「オーストリア女」とよそ者扱いされ、子ができないことも陰口をたたかれる。重圧のなか、パーティーやドレス、靴の買い物などの浪費に楽しみを見いだす。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-marie-antoinette-2006",
+        "wikipedia-ja-marie-antoinette-2006"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-w3",
+      "text": "国の財政が苦しくなると、民衆の不満は王妃に向けられる。革命が起こると宮殿は襲われ、王と王妃は連れ去られる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-marie-antoinette-2006",
+        "wikipedia-ja-marie-antoinette-2006"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-o1",
+      "text": "マリー・アントワネットは革命裁判所の陪審に全員一致で有罪とされ、1793年10月16日にギロチンで処刑された。",
+      "classification": "fact",
+      "sourceIds": ["britannica-1911-marie-antoinette"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1911年版『ブリタニカ百科事典』「Marie Antoinette」"
+    },
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-o2",
+      "text": "ルソーは、農民にパンがないと聞いて「それならブリオッシュを食べればいい」と答えた「さる大公妃」の話を、名前を明かさずに記している。",
+      "classification": "fact",
+      "sourceIds": ["rousseau-confessions"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『告白』第6巻"
+    },
+    {
+      "id": "marie-antoinette-2006-marie-antoinette-cmp",
+      "text": "悲劇の王妃という先入観を外し、現代の若者と変わらない姿を見せようとした作品である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-marie-antoinette-2006",
+    "wikipedia-ja-marie-antoinette-2006",
+    "britannica-1911-marie-antoinette",
+    "rousseau-confessions"
+  ],
+  "articleIds": []
+}

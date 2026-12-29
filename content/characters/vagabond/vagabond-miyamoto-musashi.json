@@ -1,0 +1,177 @@
+{
+  "id": "vagabond-miyamoto-musashi",
+  "slug": "vagabond-miyamoto-musashi",
+  "name": "宮本武蔵",
+  "reading": "みやもとむさし",
+  "workId": "vagabond",
+  "hook": {
+    "text": "「天下無双とは何か」。生涯無敗と記した剣豪は、『バガボンド』では、ただ強くなりたいだけの孤独な若者として歩き始める。",
+    "claimIds": [
+      "vagabond-miyamoto-musashi-w1",
+      "vagabond-miyamoto-musashi-w2",
+      "vagabond-miyamoto-musashi-w3",
+      "vagabond-miyamoto-musashi-o1",
+      "vagabond-miyamoto-musashi-o2"
+    ]
+  },
+  "description": {
+    "text": "本作の主人公。はじめの名は新免武蔵（たけぞう）。並外れた腕力と殺気をもつ剣士。",
+    "claimIds": ["vagabond-miyamoto-musashi-w1", "vagabond-miyamoto-musashi-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "剣豪・宮本武蔵本人の青春を描く。吉川英治の小説『宮本武蔵』を原作に、勝負を重ねた剣士の生涯へ、孤独や迷いを描き加えている。",
+    "claimIds": [
+      "vagabond-miyamoto-musashi-w1",
+      "vagabond-miyamoto-musashi-w2",
+      "vagabond-miyamoto-musashi-w3",
+      "vagabond-miyamoto-musashi-o1",
+      "vagabond-miyamoto-musashi-o2",
+      "vagabond-miyamoto-musashi-cmp"
+    ]
+  },
+  "originNoun": "史実と小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "miyamoto-musashi",
+      "label": "剣豪",
+      "inWork": {
+        "text": "剣の道に生きる主人公。",
+        "claimIds": ["vagabond-miyamoto-musashi-w1"]
+      },
+      "inMyth": {
+        "text": "28、29歳までに60回あまり勝負し、一度も負けなかったと記した。",
+        "claimIds": ["vagabond-miyamoto-musashi-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "miyamoto-musashi",
+      "label": "巌流との縁",
+      "inWork": {
+        "text": "佐々木小次郎の物語が並んで描かれる。",
+        "claimIds": ["vagabond-miyamoto-musashi-w3"]
+      },
+      "inMyth": {
+        "text": "舟島で巌流と名乗る達人を木刀の一撃で倒した。",
+        "claimIds": ["vagabond-miyamoto-musashi-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "本人の記す武蔵は、勝ち続けた記録そのものである。作品は、勝つたびに何かを失っていくような、記録に残らない心の側を描く。",
+      "claimIds": [
+        "vagabond-miyamoto-musashi-w1",
+        "vagabond-miyamoto-musashi-w2",
+        "vagabond-miyamoto-musashi-w3",
+        "vagabond-miyamoto-musashi-o1",
+        "vagabond-miyamoto-musashi-o2",
+        "vagabond-miyamoto-musashi-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "修行の旅",
+      "verdict": "common",
+      "inWork": {
+        "text": "剣の道を求めて歩く",
+        "claimIds": ["vagabond-miyamoto-musashi-w1"]
+      },
+      "inMyth": {
+        "text": "都に上り天下の兵法者と勝負する",
+        "claimIds": ["vagabond-miyamoto-musashi-o1"]
+      }
+    },
+    {
+      "label": "強さ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "殺気に満ちた若者",
+        "claimIds": ["vagabond-miyamoto-musashi-w2"]
+      },
+      "inMyth": {
+        "text": "生涯無敗と記す",
+        "claimIds": ["vagabond-miyamoto-musashi-o1"]
+      }
+    },
+    {
+      "label": "巌流",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "小次郎の生い立ちも描く",
+        "claimIds": ["vagabond-miyamoto-musashi-w3"]
+      },
+      "inMyth": {
+        "text": "決闘の相手",
+        "claimIds": ["vagabond-miyamoto-musashi-o2"]
+      }
+    },
+    {
+      "label": "幼なじみ",
+      "verdict": "original",
+      "inWork": {
+        "text": "おつうや又八に心を開く",
+        "claimIds": ["vagabond-miyamoto-musashi-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vagabond-miyamoto-musashi-w1",
+      "text": "宮本武蔵は作州の宮本村の浪人で、本作の主人公。はじめの名は新免武蔵（しんめんたけぞう）。",
+      "classification": "creative",
+      "sourceIds": ["work-vagabond", "wikipedia-ja-vagabond"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vagabond-miyamoto-musashi-w2",
+      "text": "大柄な体に並外れた腕力と殺気をもち、周囲と衝突して孤独になりがちだった。おつうや又八には幼いころから心を開いている。",
+      "classification": "creative",
+      "sourceIds": ["work-vagabond", "wikipedia-ja-vagabond"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vagabond-miyamoto-musashi-w3",
+      "text": "吉川英治の小説『宮本武蔵』を原作とし、第二章では佐々木小次郎が主人公となる。",
+      "classification": "creative",
+      "sourceIds": ["work-vagabond", "wikipedia-ja-vagabond"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vagabond-miyamoto-musashi-o1",
+      "text": "武蔵は13歳で新当流の有馬喜兵衛に初めて勝ち、16歳で但馬の秋山という兵法者に勝ち、21歳で都に上って天下の兵法者と勝負した。28、29歳までに60回あまり勝負して、一度も負けなかったと記している。",
+      "classification": "fact",
+      "sourceIds": ["gorin-no-sho"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『五輪書』地の巻 序"
+    },
+    {
+      "id": "vagabond-miyamoto-musashi-o2",
+      "text": "長門と豊前の間の舟島で、「岩流」と名乗る兵法の達人が三尺の白刃を手に挑んだが、武蔵は木刀の一撃でこれを倒した。その速さは「電光猶ほ遅きが如し」と記される。",
+      "classification": "fact",
+      "sourceIds": ["kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "vagabond-miyamoto-musashi-cmp",
+      "text": "無敗の記録を「強さとは何か」という問いに変えた点に、この作品の深みがある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vagabond",
+    "wikipedia-ja-vagabond",
+    "gorin-no-sho",
+    "kokura-hibun"
+  ],
+  "articleIds": []
+}

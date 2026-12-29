@@ -1,0 +1,165 @@
+{
+  "id": "sailor-moon-mercury",
+  "slug": "sailor-moon-mercury",
+  "name": "水野亜美／セーラーマーキュリー",
+  "reading": "みずのあみ",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "水星の英語名は、ローマ神話の神メルクリウスから来ている。知恵をめぐらすヘルメスの星は、天才少女・水野亜美の守護星になった。",
+    "claimIds": [
+      "sailor-moon-mercury-w1",
+      "sailor-moon-mercury-w2",
+      "sailor-moon-mercury-o1",
+      "sailor-moon-mercury-o2"
+    ]
+  },
+  "description": {
+    "text": "水星を守護にもつ「知の戦士」セーラーマーキュリーに変身する、IQ300を超えると噂される天才少女。",
+    "claimIds": ["sailor-moon-mercury-w1", "sailor-moon-mercury-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "守護星である水星の名を通じて、ギリシャのヘルメスにあたる神とつながる。水の力は「水星」という漢字の名に合うもので、神話のヘルメスの役目とは異なる。",
+    "claimIds": [
+      "sailor-moon-mercury-w1",
+      "sailor-moon-mercury-w2",
+      "sailor-moon-mercury-o1",
+      "sailor-moon-mercury-o2",
+      "sailor-moon-mercury-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "hermes",
+      "label": "水星の名",
+      "inWork": {
+        "text": "守護星は水星。",
+        "claimIds": ["sailor-moon-mercury-w2"]
+      },
+      "inMyth": {
+        "text": "ゼウスと冥界の神々の伝令ヘルメス。",
+        "claimIds": ["sailor-moon-mercury-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "hermes",
+      "label": "知恵",
+      "inWork": {
+        "text": "「知の戦士」とされる天才少女。",
+        "claimIds": ["sailor-moon-mercury-w1", "sailor-moon-mercury-w2"]
+      },
+      "inMyth": {
+        "text": "竪琴を作り、アポロンの牛と取りかえた。",
+        "claimIds": ["sailor-moon-mercury-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ヘルメスの知恵は、盗みや取り引きにも使われる抜け目なさである。亜美の知恵は、まじめな優等生の学力として描かれる。",
+      "claimIds": [
+        "sailor-moon-mercury-w1",
+        "sailor-moon-mercury-w2",
+        "sailor-moon-mercury-o1",
+        "sailor-moon-mercury-o2",
+        "sailor-moon-mercury-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "水星",
+        "claimIds": ["sailor-moon-mercury-w2"]
+      },
+      "inMyth": {
+        "text": "神々の伝令ヘルメス",
+        "claimIds": ["sailor-moon-mercury-o1"]
+      }
+    },
+    {
+      "label": "知恵",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "天才少女",
+        "claimIds": ["sailor-moon-mercury-w1"]
+      },
+      "inMyth": {
+        "text": "発明と取り引きの才",
+        "claimIds": ["sailor-moon-mercury-o2"]
+      }
+    },
+    {
+      "label": "役目",
+      "verdict": "different",
+      "inWork": {
+        "text": "知の戦士セーラーマーキュリー",
+        "claimIds": ["sailor-moon-mercury-w2"]
+      },
+      "inMyth": {
+        "text": "神々の伝令",
+        "claimIds": ["sailor-moon-mercury-o1"]
+      }
+    },
+    {
+      "label": "水の力",
+      "verdict": "original",
+      "inWork": {
+        "text": "水の星の戦士",
+        "claimIds": ["sailor-moon-mercury-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-mercury-w1",
+      "text": "水野亜美は、IQ300を超えると噂される天才少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-mercury-w2",
+      "text": "水の星・水星を守護にもつ知の戦士セーラーマーキュリーに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-mercury-o1",
+      "text": "ゼウスはヘルメスを、自分と冥界の神々の伝令に任じた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "sailor-moon-mercury-o2",
+      "text": "ヘルメスは亀の甲羅に牛の腸の弦を張って竪琴を作り、撥も発明した。アポロンは竪琴の音を聞き、牛と引き換えにそれを得た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "sailor-moon-mercury-cmp",
+      "text": "水星の英語名マーキュリーは、ヘルメスにあたるローマの神メルクリウスに由来する。知の戦士という設定にも、この神の機知が重なって見える。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}
