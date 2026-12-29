@@ -1,0 +1,191 @@
+{
+  "id": "doraemon-parallel-saiyuki-gyumaoh",
+  "slug": "doraemon-parallel-saiyuki-gyumaoh",
+  "name": "牛魔王",
+  "reading": "ぎゅうまおう",
+  "workId": "doraemon-parallel-saiyuki",
+  "hook": {
+    "text": "物語の中の妖怪が現実にあふれ出し、人間の歴史を塗りかえてしまった。のび太たちの前に、火焔山の牛魔王が立ちはだかる。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-gyumaoh-w1",
+      "doraemon-parallel-saiyuki-gyumaoh-w2",
+      "doraemon-parallel-saiyuki-gyumaoh-w3",
+      "doraemon-parallel-saiyuki-gyumaoh-o1",
+      "doraemon-parallel-saiyuki-gyumaoh-o2"
+    ]
+  },
+  "description": {
+    "text": "火焔山にすむ妖怪たちのボス。ゲームから抜け出し、三蔵法師をねらう。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-gyumaoh-w1",
+      "doraemon-parallel-saiyuki-gyumaoh-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『西遊記』の牛魔王本人として登場する。火焔山、妻の羅刹女、息子の紅孩児という関係を受け継ぎ、ゲームの中から現れた妖怪たちの首領としている。",
+    "claimIds": [
+      "doraemon-parallel-saiyuki-gyumaoh-w1",
+      "doraemon-parallel-saiyuki-gyumaoh-w2",
+      "doraemon-parallel-saiyuki-gyumaoh-w3",
+      "doraemon-parallel-saiyuki-gyumaoh-o1",
+      "doraemon-parallel-saiyuki-gyumaoh-o2",
+      "doraemon-parallel-saiyuki-gyumaoh-cmp"
+    ]
+  },
+  "originNoun": "西遊記",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "gyumaoh",
+      "label": "妖怪の王",
+      "inWork": {
+        "text": "火焔山の妖怪たちのボス。",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w1"]
+      },
+      "inMyth": {
+        "text": "火焔山の火を消す扇をもつ羅刹女の夫。",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "gyumaoh",
+      "label": "巨大な姿",
+      "inWork": {
+        "text": "体の大きさを自由に変えられる。",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w2"]
+      },
+      "inMyth": {
+        "text": "首を斬られても戦い、照妖鏡で本性を照らされて動けなくなる。",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の牛魔王は天界の軍勢に加勢されて、ようやく取り押さえられる。映画では、のび太が孫悟空になりきって立ち向かう。",
+      "claimIds": [
+        "doraemon-parallel-saiyuki-gyumaoh-w1",
+        "doraemon-parallel-saiyuki-gyumaoh-w2",
+        "doraemon-parallel-saiyuki-gyumaoh-w3",
+        "doraemon-parallel-saiyuki-gyumaoh-o1",
+        "doraemon-parallel-saiyuki-gyumaoh-o2",
+        "doraemon-parallel-saiyuki-gyumaoh-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "すみか",
+      "verdict": "common",
+      "inWork": {
+        "text": "火焔山",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w1"]
+      },
+      "inMyth": {
+        "text": "火焔山",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-o1"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "common",
+      "inWork": {
+        "text": "羅刹女の夫",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w1"]
+      },
+      "inMyth": {
+        "text": "羅刹女の夫",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-o1"]
+      }
+    },
+    {
+      "label": "戦う相手",
+      "verdict": "different",
+      "inWork": {
+        "text": "のび太たち",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w3"]
+      },
+      "inMyth": {
+        "text": "孫悟空と天界の軍勢",
+        "claimIds": [
+          "doraemon-parallel-saiyuki-gyumaoh-o1",
+          "doraemon-parallel-saiyuki-gyumaoh-o2"
+        ]
+      }
+    },
+    {
+      "label": "出どころ",
+      "verdict": "original",
+      "inWork": {
+        "text": "ゲームの中の妖怪",
+        "claimIds": ["doraemon-parallel-saiyuki-gyumaoh-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-w1",
+      "text": "牛魔王は火焔山にすむ妖怪たちのボスで、羅刹女の夫、リンレイ（紅孩児）の父。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-doraemon-parallel-saiyuki",
+        "wikipedia-ja-doraemon-parallel-saiyuki"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-w2",
+      "text": "自分の体の大きさを自由自在に変えることができる。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-doraemon-parallel-saiyuki",
+        "wikipedia-ja-doraemon-parallel-saiyuki"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-w3",
+      "text": "ドラえもんの道具「ヒーローマシン」の出入口が開いたままだったため、ゲームの中の妖怪たちが唐の時代に抜け出し、歴史が変わってしまった。のび太は孫悟空の役で立ち向かう。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-doraemon-parallel-saiyuki",
+        "wikipedia-ja-doraemon-parallel-saiyuki"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-o1",
+      "text": "三蔵一行は火焔山に行く手を阻まれ、孫悟空は火を消すために芭蕉扇を三度にわたって求める。扇は牛魔王の妻・羅刹女がもっている。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第59回〜第61回"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-o2",
+      "text": "托塔李天王と哪吒太子が天兵を率いて加勢し、哪吒は三頭六臂に変じて牛魔王の首を斬る。照妖鏡で本性を照らされた牛魔王は動けなくなり、哪吒は縛妖索を鼻に通して引き立てた。牛魔王は扇は妻が持っていると言う。",
+      "classification": "fact",
+      "sourceIds": ["xiyouji"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『西遊記』第61回"
+    },
+    {
+      "id": "doraemon-parallel-saiyuki-gyumaoh-cmp",
+      "text": "「もし物語の敵が本当にいたら」という発想で、西遊記の世界を現実の恐怖に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-doraemon-parallel-saiyuki",
+    "wikipedia-ja-doraemon-parallel-saiyuki",
+    "xiyouji"
+  ],
+  "articleIds": []
+}

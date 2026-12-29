@@ -1,0 +1,180 @@
+{
+  "id": "one-piece-drake",
+  "slug": "one-piece-drake",
+  "name": "X・ドレーク",
+  "reading": "でぃえすどれーく",
+  "workId": "one-piece",
+  "hook": {
+    "text": "海軍の将校でありながら海賊になった男。名のもとになったドレイクも、国の側に立ちながら敵国から財宝を奪った船乗りだった。",
+    "claimIds": [
+      "one-piece-drake-w1",
+      "one-piece-drake-w2",
+      "one-piece-drake-w3",
+      "one-piece-drake-o1",
+      "one-piece-drake-o2"
+    ]
+  },
+  "description": {
+    "text": "ドレーク海賊団の船長で「最悪の世代」の一人。元海軍少将で、恐竜に変身する。",
+    "claimIds": ["one-piece-drake-w1", "one-piece-drake-w2"]
+  },
+  "nameOrigin": {
+    "text": "私掠船長フランシス・ドレークに由来する。",
+    "claimIds": ["one-piece-drake-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "名前に加え、海軍と海賊の両方にまたがる経歴が重なる。史実のドレイクは国の後ろ盾を得て海へ出たが、作品のドレークは海軍を離れて海賊になった。",
+    "claimIds": [
+      "one-piece-drake-w1",
+      "one-piece-drake-w2",
+      "one-piece-drake-w3",
+      "one-piece-drake-o1",
+      "one-piece-drake-o2",
+      "one-piece-drake-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "francis-drake",
+      "label": "フランシス・ドレイク",
+      "inWork": {
+        "text": "名前は「ドレーク」。",
+        "claimIds": ["one-piece-drake-w3"]
+      },
+      "inMyth": {
+        "text": "世界を一周した船長ドレイク。",
+        "claimIds": ["one-piece-drake-o1", "one-piece-drake-o2"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "francis-drake",
+      "label": "海軍と海賊のあいだ",
+      "inWork": {
+        "text": "海軍少将から海賊になった。",
+        "claimIds": ["one-piece-drake-w1"]
+      },
+      "inMyth": {
+        "text": "船隊を率い、スペインの財宝船を捕らえた。",
+        "claimIds": ["one-piece-drake-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ドレイクは、イングランドでは英雄、財宝を奪われたスペインからは略奪者だった。作品のドレークの、どちらの側にも属しきらない立場と響き合う。",
+      "claimIds": [
+        "one-piece-drake-w1",
+        "one-piece-drake-w2",
+        "one-piece-drake-w3",
+        "one-piece-drake-o1",
+        "one-piece-drake-o2",
+        "one-piece-drake-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ドレーク",
+        "claimIds": ["one-piece-drake-w3"]
+      },
+      "inMyth": {
+        "text": "ドレイク",
+        "claimIds": ["one-piece-drake-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "元海軍少将の海賊",
+        "claimIds": ["one-piece-drake-w1"]
+      },
+      "inMyth": {
+        "text": "船隊を率いる私掠船長",
+        "claimIds": ["one-piece-drake-o1"]
+      }
+    },
+    {
+      "label": "功績",
+      "verdict": "different",
+      "inWork": {
+        "text": "新世界へ乗り出した海賊",
+        "claimIds": ["one-piece-drake-w1"]
+      },
+      "inMyth": {
+        "text": "世界一周を果たす",
+        "claimIds": ["one-piece-drake-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "アロサウルスに変身する",
+        "claimIds": ["one-piece-drake-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-drake-w1",
+      "text": "X・ドレークはドレーク海賊団の船長で、「最悪の世代」の一人。異名は「赤旗」。元海軍少将で、海軍の内情に詳しい。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-drake-w2",
+      "text": "「リュウリュウの実 モデル“アロサウルス”」の能力者で、恐竜に変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-drake-w3",
+      "text": "名前の由来は私掠船長フランシス・ドレークである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-drake-o1",
+      "text": "ドレイクは1577年に5隻の船隊を率いてプリマスを出航し、マゼラン海峡を経て太平洋に出た。南米西岸でスペインの財宝船カカフエゴを捕らえた。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』"
+    },
+    {
+      "id": "one-piece-drake-o2",
+      "text": "ドレイクの船は太平洋を横断して喜望峰を回り、1580年9月にプリマスへ帰着した。",
+      "classification": "fact",
+      "sourceIds": ["hakluyt-famous-voyage"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『サー・フランシス・ドレイクの名高き航海』末尾"
+    },
+    {
+      "id": "one-piece-drake-cmp",
+      "text": "私掠船長は国の許可を得て敵船を襲う存在で、海軍と海賊の境目に立つ人物の名に合っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "hakluyt-famous-voyage"
+  ],
+  "articleIds": []
+}

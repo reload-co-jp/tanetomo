@@ -1,0 +1,48 @@
+{
+  "id": "jack-the-ripper",
+  "slug": "jack-the-ripper",
+  "name": "ジャック・ザ・リッパー",
+  "reading": "じゃっくざりっぱー",
+  "originalName": "Jack the Ripper",
+  "alternativeNames": ["切り裂きジャック"],
+  "type": "historical",
+  "roles": ["正体不明の殺人犯"],
+  "mythologyIds": ["modern-world"],
+  "description": "1888年のロンドン・ホワイトチャペル地区で女性たちを殺害した、正体不明の殺人犯。「切り裂きジャック」とも訳される。名は、犯人を名のって送られた手紙に由来する。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "名前だけが残った犯人"
+    },
+    {
+      "type": "paragraph",
+      "text": "「ジャック・ザ・リッパー」の名は、犯人を名のる「親愛なるボスへ」の手紙から広まりました。手紙は偽物だったという見方が有力です。少なくとも五人の女性が被害に遭ったとされますが、犯人は特定されていません。",
+      "claimIds": ["fg-jack-the-ripper-1", "fg-jack-the-ripper-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-jack-the-ripper-1",
+      "text": "ジャック・ザ・リッパーは、1888年にロンドンのホワイトチャペル地区とその周辺で活動した、正体不明の連続殺人犯である。事件は未解決のまま終わった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-jack-the-ripper"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-jack-the-ripper-2",
+      "text": "「ジャック・ザ・リッパー」の名は、犯人を名のる「親愛なるボスへ」の手紙に由来する。手紙は偽物で、記者が書いたものとも考えられている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-jack-the-ripper"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-jack-the-ripper"]
+}

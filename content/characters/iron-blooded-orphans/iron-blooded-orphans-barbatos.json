@@ -1,0 +1,188 @@
+{
+  "id": "iron-blooded-orphans-barbatos",
+  "slug": "iron-blooded-orphans-barbatos",
+  "name": "ガンダム・バルバトス",
+  "reading": "がんだむばるばとす",
+  "workId": "iron-blooded-orphans",
+  "hook": {
+    "text": "火星の砂に埋もれていた機体の名は、悪魔バルバトス。型式番号の「08」は、古い魔術書で彼が呼び出される順番と一致する。",
+    "claimIds": [
+      "iron-blooded-orphans-barbatos-w1",
+      "iron-blooded-orphans-barbatos-w2",
+      "iron-blooded-orphans-barbatos-w3",
+      "iron-blooded-orphans-barbatos-o1",
+      "iron-blooded-orphans-barbatos-o2"
+    ]
+  },
+  "description": {
+    "text": "主人公・三日月の乗る機体。厄祭戦の時代に造られ、火星の砂漠で見つかった。",
+    "claimIds": [
+      "iron-blooded-orphans-barbatos-w1",
+      "iron-blooded-orphans-barbatos-w2"
+    ]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "魔術書『ゴエティア』に記された72の霊の一人から名前を借りる。型式番号ASW-G-08も、第8の霊という順番に合っている。能力は共通しない。",
+    "claimIds": [
+      "iron-blooded-orphans-barbatos-w1",
+      "iron-blooded-orphans-barbatos-w2",
+      "iron-blooded-orphans-barbatos-w3",
+      "iron-blooded-orphans-barbatos-o1",
+      "iron-blooded-orphans-barbatos-o2",
+      "iron-blooded-orphans-barbatos-cmp"
+    ]
+  },
+  "originNoun": "魔術書",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "barbatos",
+      "label": "バルバトス",
+      "inWork": {
+        "text": "機体名はガンダム・バルバトス。",
+        "claimIds": ["iron-blooded-orphans-barbatos-w1"]
+      },
+      "inMyth": {
+        "text": "偉大な公爵とされる霊バルバトス。",
+        "claimIds": ["iron-blooded-orphans-barbatos-o1"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "barbatos",
+      "label": "第8番",
+      "inWork": {
+        "text": "型式番号はASW-G-08。",
+        "claimIds": ["iron-blooded-orphans-barbatos-w1"]
+      },
+      "inMyth": {
+        "text": "『ゴエティア』の第8の霊。",
+        "claimIds": ["iron-blooded-orphans-barbatos-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "魔術書のバルバトスは、鳥や獣の声を理解させ、過去と未来を知る霊である。機体のほうは、敵の部品まで取りこんで戦い続ける、荒々しい戦いの道具として描かれる。",
+      "claimIds": [
+        "iron-blooded-orphans-barbatos-w1",
+        "iron-blooded-orphans-barbatos-w2",
+        "iron-blooded-orphans-barbatos-w3",
+        "iron-blooded-orphans-barbatos-o1",
+        "iron-blooded-orphans-barbatos-o2",
+        "iron-blooded-orphans-barbatos-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "バルバトス",
+        "claimIds": ["iron-blooded-orphans-barbatos-w1"]
+      },
+      "inMyth": {
+        "text": "バルバトス",
+        "claimIds": ["iron-blooded-orphans-barbatos-o1"]
+      }
+    },
+    {
+      "label": "番号",
+      "verdict": "common",
+      "inWork": {
+        "text": "08",
+        "claimIds": ["iron-blooded-orphans-barbatos-w1"]
+      },
+      "inMyth": {
+        "text": "第8の霊",
+        "claimIds": ["iron-blooded-orphans-barbatos-o1"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "武装を取りかえて強くなる",
+        "claimIds": ["iron-blooded-orphans-barbatos-w3"]
+      },
+      "inMyth": {
+        "text": "獣の声を理解させ、過去と未来を知る",
+        "claimIds": ["iron-blooded-orphans-barbatos-o2"]
+      }
+    },
+    {
+      "label": "来歴",
+      "verdict": "original",
+      "inWork": {
+        "text": "動力炉として使われていた",
+        "claimIds": ["iron-blooded-orphans-barbatos-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "iron-blooded-orphans-barbatos-w1",
+      "text": "ASW-G-08 ガンダム・バルバトスは、三日月・オーガスの搭乗機。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-iron-blooded-orphans",
+        "wikipedia-ja-iron-blooded-orphans"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "iron-blooded-orphans-barbatos-w2",
+      "text": "火星の砂漠地帯に放置されていたところを見つかり、基地の動力炉として利用されていた。襲撃の際に再起動する。厄祭戦から300年以上を経ている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-iron-blooded-orphans",
+        "wikipedia-ja-iron-blooded-orphans"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "iron-blooded-orphans-barbatos-w3",
+      "text": "各種の兵装を取りかえられる汎用性が特長で、敵機から得た部品や武装を追加しながら戦闘力を高めていく。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-iron-blooded-orphans",
+        "wikipedia-ja-iron-blooded-orphans"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "iron-blooded-orphans-barbatos-o1",
+      "text": "第8の霊バルバトスは偉大な公爵。太陽が人馬宮にあるとき4人の王と従者を伴って現れる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第8の霊（Barbatos）"
+    },
+    {
+      "id": "iron-blooded-orphans-barbatos-o2",
+      "text": "バルバトスは鳥のさえずり・獣の声・犬の吠える声を理解させる。過去と未来を知り、友や権力者を和解させる。",
+      "classification": "fact",
+      "sourceIds": ["goetia"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ゴエティア』第8の霊（Barbatos）"
+    },
+    {
+      "id": "iron-blooded-orphans-barbatos-cmp",
+      "text": "悪魔の名をもつ機体に少年が命を預けるという構図が、作品の暗い魅力を支えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-iron-blooded-orphans",
+    "wikipedia-ja-iron-blooded-orphans",
+    "goetia"
+  ],
+  "articleIds": []
+}

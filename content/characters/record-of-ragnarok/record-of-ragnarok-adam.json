@@ -1,0 +1,171 @@
+{
+  "id": "record-of-ragnarok-adam",
+  "slug": "record-of-ragnarok-adam",
+  "name": "アダム",
+  "reading": "あだむ",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "楽園を追われた男が、自分から禁断の実を食べたのだとしたら？『終末のワルキューレ』は、人類最初の「罪」を、妻を守る選択へと描き変えた。",
+    "claimIds": [
+      "record-of-ragnarok-adam-w1",
+      "record-of-ragnarok-adam-w2",
+      "record-of-ragnarok-adam-o1",
+      "record-of-ragnarok-adam-o2"
+    ]
+  },
+  "description": {
+    "text": "「全人類の父」と呼ばれる第2回戦の人類側闘士。目にした神の技をすべて写し取る。",
+    "claimIds": ["record-of-ragnarok-adam-w1", "record-of-ragnarok-adam-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "『創世記』の最初の人間アダム本人として登場する。神にかたどって造られたという出自を、神の技をまねる能力に、楽園追放をイヴのための行動に読みかえている。",
+    "claimIds": [
+      "record-of-ragnarok-adam-w1",
+      "record-of-ragnarok-adam-w2",
+      "record-of-ragnarok-adam-o1",
+      "record-of-ragnarok-adam-o2",
+      "record-of-ragnarok-adam-cmp"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "adam",
+      "label": "最初の人間",
+      "inWork": {
+        "text": "「全人類の父」と呼ばれる。",
+        "claimIds": ["record-of-ragnarok-adam-w1"]
+      },
+      "inMyth": {
+        "text": "神が土から造った最初の人。",
+        "claimIds": ["record-of-ragnarok-adam-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "adam",
+      "label": "禁断の実と楽園追放",
+      "inWork": {
+        "text": "イヴを守るため、自ら善悪の実を食べて楽園を去る。",
+        "claimIds": ["record-of-ragnarok-adam-w2"]
+      },
+      "inMyth": {
+        "text": "女に続いて実を食べ、園を追い出される。",
+        "claimIds": ["record-of-ragnarok-adam-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典では、女は蛇に誘われ、アダムも実を食べて追放された。作品では蛇神がイヴに罪を着せたことになっており、アダムの行動は過ちではなく愛情の表れである。",
+      "claimIds": [
+        "record-of-ragnarok-adam-w1",
+        "record-of-ragnarok-adam-w2",
+        "record-of-ragnarok-adam-o1",
+        "record-of-ragnarok-adam-o2",
+        "record-of-ragnarok-adam-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "全人類の父",
+        "claimIds": ["record-of-ragnarok-adam-w1"]
+      },
+      "inMyth": {
+        "text": "最初の人間",
+        "claimIds": ["record-of-ragnarok-adam-o1"]
+      }
+    },
+    {
+      "label": "実を食べる理由",
+      "verdict": "different",
+      "inWork": {
+        "text": "罪を着せられたイヴを守るため",
+        "claimIds": ["record-of-ragnarok-adam-w2"]
+      },
+      "inMyth": {
+        "text": "女に渡されて食べる",
+        "claimIds": ["record-of-ragnarok-adam-o2"]
+      }
+    },
+    {
+      "label": "楽園",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自ら去る",
+        "claimIds": ["record-of-ragnarok-adam-w2"]
+      },
+      "inMyth": {
+        "text": "神に追い出される",
+        "claimIds": ["record-of-ragnarok-adam-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "神の技を見て写し取る",
+        "claimIds": ["record-of-ragnarok-adam-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-adam-w1",
+      "text": "アダムは「全人類の父」と呼ばれる第2回戦の人類側闘士。神を模して造られたため、目にした神の技を瞬時に模倣する「神虚視」をもつ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-adam-w2",
+      "text": "かつて蛇神がイヴに無実の罪を着せた。アダムは追放される彼女を守るため、神々の前で善悪の実を食べ、蛇神に報復して楽園を去った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-adam-o1",
+      "text": "神は土の塵で人を造り、鼻に命の息を吹き入れた。眠らせてあばら骨の一本を取り、女を造った。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "2:7、2:21–22"
+    },
+    {
+      "id": "record-of-ragnarok-adam-o2",
+      "text": "蛇に誘われた女が善悪を知る木の実を食べ、人も食べた。神は二人をエデンの園から追い出した。",
+      "classification": "fact",
+      "sourceIds": ["genesis"],
+      "verificationStatus": "verified",
+      "sourceLocation": "3:1–24"
+    },
+    {
+      "id": "record-of-ragnarok-adam-cmp",
+      "text": "罪を犯して追われた父ではなく、子と妻のために戦う父として描いた点が、この作品のアダムの核になっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "genesis"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "izumi-kyoka",
+  "slug": "izumi-kyoka",
+  "name": "泉鏡花",
+  "reading": "いずみきょうか",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家・劇作家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1873〜1939年。『高野聖』『天守物語』など、幻想的な小説や戯曲で知られる作家。戯曲『夜叉ヶ池』は、池に棲む竜神・白雪姫と鐘の約束を描く。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "鐘に縛られた竜神"
+    },
+    {
+      "type": "paragraph",
+      "text": "『夜叉ヶ池』の白雪姫は池の主で、剣ヶ峰千蛇ヶ池の若君に焦がれています。けれども、人間が一昼夜に三度鐘を撞くかぎり里を水に沈めないという古い約束があり、思いのままに動けません。",
+      "claimIds": ["fg-izumi-kyoka-1", "fg-izumi-kyoka-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-izumi-kyoka-1",
+      "text": "『夜叉ヶ池』の白雪姫は夜叉ヶ池の主である。竜神は人間と約束を交わしており、人間は約束を忘れさせないため一昼夜に三度、鐘を撞き続けている。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "登場人物表、萩原晃が伝説を語る場面"
+    },
+    {
+      "id": "fg-izumi-kyoka-2",
+      "text": "白雪姫は剣ヶ峰千蛇ヶ池の若君に焦がれているが、鐘が撞かれるかぎり、人間との約束のために思いどおりに動けない。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "池の眷属たちの場面"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["kyoka-yashagaike"]
+}

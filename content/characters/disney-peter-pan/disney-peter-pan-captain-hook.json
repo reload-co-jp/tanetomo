@@ -1,0 +1,183 @@
+{
+  "id": "disney-peter-pan-captain-hook",
+  "slug": "disney-peter-pan-captain-hook",
+  "name": "フック船長",
+  "reading": "ふっくせんちょう",
+  "workId": "disney-peter-pan",
+  "hook": {
+    "text": "ネバーランドの恐ろしい海賊……のはずが、時計の音を聞くと震えあがる。フック船長の弱点は、原作から変わらない。",
+    "claimIds": [
+      "disney-peter-pan-captain-hook-w1",
+      "disney-peter-pan-captain-hook-w2",
+      "disney-peter-pan-captain-hook-w3",
+      "disney-peter-pan-captain-hook-o1",
+      "disney-peter-pan-captain-hook-o2"
+    ]
+  },
+  "description": {
+    "text": "ピーター・パンの宿敵で、海賊の船長。ティンカー・ベルの嫉妬を利用して隠れ家を探る。",
+    "claimIds": [
+      "disney-peter-pan-captain-hook-w1",
+      "disney-peter-pan-captain-hook-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "バリーの原作の海賊フック本人として登場する。鉤の手とワニという要素を受け継ぎ、おどけた場面の多い悪役になっている。",
+    "claimIds": [
+      "disney-peter-pan-captain-hook-w1",
+      "disney-peter-pan-captain-hook-w2",
+      "disney-peter-pan-captain-hook-w3",
+      "disney-peter-pan-captain-hook-o1",
+      "disney-peter-pan-captain-hook-o2",
+      "disney-peter-pan-captain-hook-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "captain-hook",
+      "label": "海賊の船長",
+      "inWork": {
+        "text": "海賊を率いるピーターの宿敵。",
+        "claimIds": ["disney-peter-pan-captain-hook-w1"]
+      },
+      "inMyth": {
+        "text": "ピーターに右手を切り落とされた海賊。",
+        "claimIds": ["disney-peter-pan-captain-hook-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "captain-hook",
+      "label": "ずる賢さ",
+      "inWork": {
+        "text": "ティンカー・ベルの嫉妬心を利用する。",
+        "claimIds": ["disney-peter-pan-captain-hook-w2"]
+      },
+      "inMyth": {
+        "text": "ピーターの蹴りを「行儀が悪い」とあざけって落ちていく。",
+        "claimIds": ["disney-peter-pan-captain-hook-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作で失ったのは右手だが、映画では左手になっている。また、原作のフックは最後まで「行儀のよさ」にこだわる誇り高い悪人である。映画では、怒ったり慌てたりする様子が笑いを誘う。",
+      "claimIds": [
+        "disney-peter-pan-captain-hook-w1",
+        "disney-peter-pan-captain-hook-w2",
+        "disney-peter-pan-captain-hook-w3",
+        "disney-peter-pan-captain-hook-o1",
+        "disney-peter-pan-captain-hook-o2",
+        "disney-peter-pan-captain-hook-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "ワニと時計",
+      "verdict": "common",
+      "inWork": {
+        "text": "時計の音をたてるワニに追われる",
+        "claimIds": ["disney-peter-pan-captain-hook-w1"]
+      },
+      "inMyth": {
+        "text": "時計を飲みこんだワニに追われる",
+        "claimIds": ["disney-peter-pan-captain-hook-o1"]
+      }
+    },
+    {
+      "label": "失った手",
+      "verdict": "different",
+      "inWork": {
+        "text": "左手",
+        "claimIds": ["disney-peter-pan-captain-hook-w1"]
+      },
+      "inMyth": {
+        "text": "右手",
+        "claimIds": ["disney-peter-pan-captain-hook-o1"]
+      }
+    },
+    {
+      "label": "策略",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ティンカー・ベルをだます",
+        "claimIds": ["disney-peter-pan-captain-hook-w2"]
+      },
+      "inMyth": {
+        "text": "行儀のよさにこだわる",
+        "claimIds": ["disney-peter-pan-captain-hook-o2"]
+      }
+    },
+    {
+      "label": "脅し",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "板の上から海へ飛びこませる",
+        "claimIds": ["disney-peter-pan-captain-hook-w3"]
+      },
+      "inMyth": {
+        "text": "ワニのもとへ落ちていく",
+        "claimIds": ["disney-peter-pan-captain-hook-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-peter-pan-captain-hook-w1",
+      "text": "フック船長は海賊を率いる、ピーターの宿敵。ピーターに切り落とされた左手をワニに食べられ、追い回されている。ワニは目覚まし時計を飲みこんでおり、時計の音で近づいたことがわかる。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-peter-pan", "wikipedia-ja-disney-peter-pan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-peter-pan-captain-hook-w2",
+      "text": "ティンカー・ベルの嫉妬心を利用して、ピーターの隠れ家を聞き出す。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-peter-pan", "wikipedia-ja-disney-peter-pan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-peter-pan-captain-hook-w3",
+      "text": "捕らえたウェンディたちに、子分にならなければ甲板に渡した板から海に飛びこませると脅す。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-peter-pan", "wikipedia-ja-disney-peter-pan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-peter-pan-captain-hook-o1",
+      "text": "フックは、ピーター・パンに切り落とされた右手を食べたワニにつけ狙われていた。ワニが時計を飲みこんでいたため、フックはチクタクという音でその接近を知ることができた。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第5章"
+    },
+    {
+      "id": "disney-peter-pan-captain-hook-o2",
+      "text": "最後の戦いで、ピーターが剣で刺さずに蹴り落としたのを見たフックは、「行儀が悪いぞ」とあざけり、満足してワニのもとへ落ちていった。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第15章"
+    },
+    {
+      "id": "disney-peter-pan-captain-hook-cmp",
+      "text": "恐ろしさと滑稽さを両方そなえた悪役として、後の海賊像にも影響を与えたと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-peter-pan",
+    "wikipedia-ja-disney-peter-pan",
+    "barrie-peter-and-wendy"
+  ],
+  "articleIds": []
+}

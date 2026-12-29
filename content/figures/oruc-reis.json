@@ -1,0 +1,48 @@
+{
+  "id": "oruc-reis",
+  "slug": "oruc-reis",
+  "name": "ウルージ・バルバロッサ",
+  "reading": "うるーじばるばろっさ",
+  "originalName": "Aruj Barbarossa",
+  "alternativeNames": ["オルチ・レイス", "アルージ・バルバロッサ"],
+  "type": "historical",
+  "roles": ["海賊", "アルジェの君主"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "地中海で活動したオスマン帝国の海賊（1474年頃〜1518年）。のちにアルジェの君主となった。弟は、オスマン海軍の提督として知られるハイレディン・バルバロッサ。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "「父ウルージ」"
+    },
+    {
+      "type": "paragraph",
+      "text": "ウルージは、スペインを追われたムスリムたちを船で北アフリカへ運び、「ババ・ウルージ（父ウルージ）」と呼ばれました。スペイン軍との戦いで左腕を失いましたが、その後も戦い続け、1518年にトレムセン近くで命を落とします。",
+      "claimIds": ["fg-oruc-reis-1", "fg-oruc-reis-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-oruc-reis-1",
+      "text": "ウルージはレスボス島生まれの海賊で、スペインを追われたムスリムたちを北アフリカへ運んだことから「ババ・ウルージ（父ウルージ）」と呼ばれた。ヨーロッパではバルバロッサの名で知られた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、1504〜1510年の活動についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-oruc-reis-2",
+      "text": "ウルージは1512年の戦いで左腕を失った。のちにアルジェの君主となり、1518年、スペイン軍に追われるなか、取り残された部下のもとへ引き返して戦死したと伝えられる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-aruj-barbarossa"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "左腕の喪失、最期についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-aruj-barbarossa"]
+}

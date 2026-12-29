@@ -1,0 +1,161 @@
+{
+  "id": "sailor-moon-mars",
+  "slug": "sailor-moon-mars",
+  "name": "火野レイ／セーラーマーズ",
+  "reading": "ひのれい",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "火星の名は軍神マルス、ギリシャのアレスにあたる神から来ている。火川神社の霊感少女は、「戦いの戦士」の名を背負う。",
+    "claimIds": [
+      "sailor-moon-mars-w1",
+      "sailor-moon-mars-w2",
+      "sailor-moon-mars-o1",
+      "sailor-moon-mars-o2"
+    ]
+  },
+  "description": {
+    "text": "火星を守護にもつ「戦いの戦士」セーラーマーズに変身する、火川神社の霊感少女。",
+    "claimIds": ["sailor-moon-mars-w1", "sailor-moon-mars-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "守護星の名を通じて軍神とつながり、「戦いの戦士」という肩書きも一致する。神社や霊感、火の力は作品独自の組み合わせである。",
+    "claimIds": [
+      "sailor-moon-mars-w1",
+      "sailor-moon-mars-w2",
+      "sailor-moon-mars-o1",
+      "sailor-moon-mars-o2",
+      "sailor-moon-mars-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "ares",
+      "label": "火星の名",
+      "inWork": {
+        "text": "守護星は火星。",
+        "claimIds": ["sailor-moon-mars-w2"]
+      },
+      "inMyth": {
+        "text": "争いと戦いを好む神アレス。",
+        "claimIds": ["sailor-moon-mars-o2"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "ares",
+      "label": "戦い",
+      "inWork": {
+        "text": "「戦いの戦士」。",
+        "claimIds": ["sailor-moon-mars-w2"]
+      },
+      "inMyth": {
+        "text": "争いと戦いを好む神。",
+        "claimIds": ["sailor-moon-mars-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "アレスは戦いを好むあまり父ゼウスにも憎まれた。レイの戦いは、仲間とともに大切な人を守るためのものである。",
+      "claimIds": [
+        "sailor-moon-mars-w1",
+        "sailor-moon-mars-w2",
+        "sailor-moon-mars-o1",
+        "sailor-moon-mars-o2",
+        "sailor-moon-mars-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "火星",
+        "claimIds": ["sailor-moon-mars-w2"]
+      },
+      "inMyth": {
+        "text": "軍神アレス",
+        "claimIds": ["sailor-moon-mars-o2"]
+      }
+    },
+    {
+      "label": "戦い",
+      "verdict": "common",
+      "inWork": {
+        "text": "戦いの戦士",
+        "claimIds": ["sailor-moon-mars-w2"]
+      },
+      "inMyth": {
+        "text": "戦いを好む神",
+        "claimIds": ["sailor-moon-mars-o2"]
+      }
+    },
+    {
+      "label": "仲間との関係",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間とともに戦う",
+        "claimIds": ["sailor-moon-mars-w2"]
+      },
+      "inMyth": {
+        "text": "父にも憎まれる",
+        "claimIds": ["sailor-moon-mars-o2"]
+      }
+    },
+    {
+      "label": "神社",
+      "verdict": "original",
+      "inWork": {
+        "text": "火川神社の霊感少女",
+        "claimIds": ["sailor-moon-mars-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-mars-w1",
+      "text": "火野レイは、火川神社の霊感少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-mars-w2",
+      "text": "火の星・火星を守護にもつ戦いの戦士セーラーマーズに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-mars-o1",
+      "text": "アテナに助けられたディオメデスは、槍でアレスの腹を傷つけた。アレスは九千、一万の兵が叫ぶような声をあげた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.855–863"
+    },
+    {
+      "id": "sailor-moon-mars-o2",
+      "text": "オリュンポスで嘆くアレスに、ゼウスは、争いと戦いばかりを好むお前が神々のなかで最も憎いと言う。それでも、わが子であるため苦しみ続けさせはしなかった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889–898"
+    },
+    {
+      "id": "sailor-moon-mars-cmp",
+      "text": "火星の英語名マーズは、アレスにあたるローマの神マルスに由来する。西洋の軍神の星と日本の神社を一人の少女に重ねた点が、この作品らしい組み合わせになっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon", "homer-iliad"],
+  "articleIds": []
+}

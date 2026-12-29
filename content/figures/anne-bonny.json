@@ -1,0 +1,46 @@
+{
+  "id": "anne-bonny",
+  "slug": "anne-bonny",
+  "name": "アン・ボニー",
+  "reading": "あんぼにー",
+  "originalName": "Anne Bonny",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["女海賊"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "1720年にカリブ海で活動した女海賊。ジョン・ラカムの一味に加わり、メアリ・リードとともに名を残した。生没年や晩年はわかっていない。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "最後まで甲板に残った女"
+    },
+    {
+      "type": "paragraph",
+      "text": "『海賊史』によれば、ラカムの船が襲われたとき、甲板で戦い続けたのはメアリ・リードとアン・ボニー、そしてもう一人だけでした。捕らえられたボニーは妊娠を理由に刑を猶予され、その後の消息は不明です。",
+      "claimIds": ["fg-anne-bonny-1", "fg-anne-bonny-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-anne-bonny-1",
+      "text": "ラカムの船が捕らえられたとき、甲板に残ったのはメアリ・リードとアン・ボニーともう一人だけだった。危険な企てにこの二人ほど果敢な者はいなかったと証言された。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第7章に続くメアリ・リードの伝記"
+    },
+    {
+      "id": "fg-anne-bonny-2",
+      "text": "アン・ボニーは処刑される前のラカムに、男らしく戦っていれば犬のように吊るされずに済んだものを、と言った。自身は出産まで獄に置かれて刑を何度も猶予され、その後の消息はわからないが、処刑はされなかった。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』アン・ボニーの伝記の末尾"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["johnson-general-history-pyrates"]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "al-capone",
+  "slug": "al-capone",
+  "name": "アル・カポネ",
+  "reading": "あるかぽね",
+  "originalName": "Al Capone",
+  "alternativeNames": ["スカーフェイス"],
+  "type": "historical",
+  "roles": ["ギャング"],
+  "mythologyIds": ["modern-world"],
+  "description": "禁酒法時代のシカゴで犯罪組織を率いたアメリカのギャング（1899〜1947年）。「スカーフェイス」のあだ名で知られ、1931年に脱税で有罪となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "禁酒法時代の首領"
+    },
+    {
+      "type": "paragraph",
+      "text": "カポネはニューヨークでイタリア系移民の家に生まれ、シカゴに移って犯罪組織シカゴ・アウトフィットのボスになりました。密造酒の取引で勢力を広げましたが、最後は脱税で有罪となり、懲役11年を言い渡されます。",
+      "claimIds": ["fg-al-capone-1", "fg-al-capone-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-al-capone-1",
+      "text": "カポネは1899年1月17日にニューヨークのイタリア系移民の家に生まれ、1925年から1931年までシカゴの犯罪組織のボスを務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-al-capone"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-al-capone-2",
+      "text": "カポネは1931年に脱税で有罪となり、連邦刑務所での11年の刑を言い渡された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-al-capone"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-al-capone"]
+}

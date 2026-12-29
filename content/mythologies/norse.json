@@ -24,9 +24,11 @@
     "brynhildr",
     "ymir",
     "ottar",
-    "norns"
+    "norns",
+    "alfhild",
+    "heimdall"
   ],
   "storyIds": ["ragnarok", "norns-at-the-well"],
-  "sourceIds": ["snorri-edda", "poetic-edda"],
+  "sourceIds": ["snorri-edda", "poetic-edda", "saxo-gesta-danorum"],
   "order": 2
 }

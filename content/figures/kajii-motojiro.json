@@ -1,0 +1,45 @@
+{
+  "id": "kajii-motojiro",
+  "slug": "kajii-motojiro",
+  "name": "梶井基次郎",
+  "reading": "かじいもとじろう",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1901〜1932年。短編「檸檬」で知られる小説家。1925年に同人誌『青空』の創刊号に発表された「檸檬」は、のちに代表作となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "丸善の爆弾"
+    },
+    {
+      "type": "paragraph",
+      "text": "「檸檬」の「私」は、得体の知れない不吉な塊に心を圧えつけられています。果物屋で買った檸檬を丸善の本の上に置いて立ち去り、それが爆弾で、丸善が大爆発する場面を空想します。",
+      "claimIds": ["fg-kajii-motojiro-1", "fg-kajii-motojiro-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-kajii-motojiro-1",
+      "text": "「檸檬」の「私」は、えたいの知れない不吉な塊に心を圧えつけられている。紡錘形の檸檬を一つ買い、丸善に入る。",
+      "classification": "fact",
+      "sourceIds": ["kajii-lemon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭と果物屋の場面"
+    },
+    {
+      "id": "fg-kajii-motojiro-2",
+      "text": "「私」は檸檬を丸善に置いたまま外へ出て、黄金色に輝く恐ろしい爆弾を仕掛けた悪漢が自分で、丸善が大爆発するのだったらと空想する。",
+      "classification": "fact",
+      "sourceIds": ["kajii-lemon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["kajii-lemon"]
+}

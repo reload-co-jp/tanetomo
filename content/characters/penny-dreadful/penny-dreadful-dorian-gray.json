@@ -1,0 +1,153 @@
+{
+  "id": "penny-dreadful-dorian-gray",
+  "slug": "penny-dreadful-dorian-gray",
+  "name": "ドリアン・グレイ",
+  "reading": "どりあんぐれい",
+  "workId": "penny-dreadful",
+  "hook": {
+    "text": "老いることのない美青年が、怪物たちの集まるロンドンの夜を歩く。オスカー・ワイルドの小説の主人公は、ここでは謎めいた誘惑者である。",
+    "claimIds": [
+      "penny-dreadful-dorian-gray-w1",
+      "penny-dreadful-dorian-gray-w2",
+      "penny-dreadful-dorian-gray-o1",
+      "penny-dreadful-dorian-gray-o2"
+    ]
+  },
+  "description": {
+    "text": "不老不死の力をもつ、裕福な貴族の美青年。その美貌で周囲を翻弄する。",
+    "claimIds": ["penny-dreadful-dorian-gray-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "オスカー・ワイルドの小説の主人公本人として登場する。年をとらない美しさという核を受け継ぎ、ほかの怪奇小説の人物たちと出会わせている。",
+    "claimIds": [
+      "penny-dreadful-dorian-gray-w1",
+      "penny-dreadful-dorian-gray-w2",
+      "penny-dreadful-dorian-gray-o1",
+      "penny-dreadful-dorian-gray-o2",
+      "penny-dreadful-dorian-gray-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "dorian-gray",
+      "label": "老いない美しさ",
+      "inWork": {
+        "text": "不老不死の力をもつ。",
+        "claimIds": ["penny-dreadful-dorian-gray-w1"]
+      },
+      "inMyth": {
+        "text": "自分が若いまま絵のほうが年をとることを願った。",
+        "claimIds": ["penny-dreadful-dorian-gray-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "dorian-gray",
+      "label": "人を惑わす魅力",
+      "inWork": {
+        "text": "美貌で周囲を翻弄する。",
+        "claimIds": ["penny-dreadful-dorian-gray-w1"]
+      },
+      "inMyth": {
+        "text": "若さのためなら魂でも差し出すと言った。",
+        "claimIds": ["penny-dreadful-dorian-gray-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "小説のドリアンは、絵を傷つけたことで本当の姿に戻り、命を落とす。ドラマの彼は、長い退屈のなかで新しい刺激を求め続ける。",
+      "claimIds": [
+        "penny-dreadful-dorian-gray-w1",
+        "penny-dreadful-dorian-gray-w2",
+        "penny-dreadful-dorian-gray-o1",
+        "penny-dreadful-dorian-gray-o2",
+        "penny-dreadful-dorian-gray-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "若さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "不老不死",
+        "claimIds": ["penny-dreadful-dorian-gray-w1"]
+      },
+      "inMyth": {
+        "text": "絵が身代わりに老いる",
+        "claimIds": ["penny-dreadful-dorian-gray-o1"]
+      }
+    },
+    {
+      "label": "結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "生き続ける美青年",
+        "claimIds": ["penny-dreadful-dorian-gray-w1"]
+      },
+      "inMyth": {
+        "text": "老人の姿で死ぬ",
+        "claimIds": ["penny-dreadful-dorian-gray-o2"]
+      }
+    },
+    {
+      "label": "出会い",
+      "verdict": "original",
+      "inWork": {
+        "text": "ヴァネッサと惹かれ合う",
+        "claimIds": ["penny-dreadful-dorian-gray-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "penny-dreadful-dorian-gray-w1",
+      "text": "ドリアン・グレイは裕福な貴族の美青年。不老不死の不思議な力をもち、その美貌で周囲を翻弄する。",
+      "classification": "creative",
+      "sourceIds": ["work-penny-dreadful", "wikipedia-ja-penny-dreadful"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "penny-dreadful-dorian-gray-w2",
+      "text": "霊能力をもつ女性ヴァネッサと惹かれ合う。",
+      "classification": "creative",
+      "sourceIds": ["work-penny-dreadful", "wikipedia-ja-penny-dreadful"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "penny-dreadful-dorian-gray-o1",
+      "text": "バジルの描いた肖像画を見たドリアンは、自分がいつまでも若いままで絵のほうが年をとるのなら、そのためには魂でも差し出すと言った。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第2章"
+    },
+    {
+      "id": "penny-dreadful-dorian-gray-o2",
+      "text": "ドリアンが肖像画をナイフで突き刺すと悲鳴が響いた。召使いたちが見たのは、若く美しい姿の肖像画と、胸にナイフを刺して倒れたしわだらけの醜い老人の死体で、指輪によってようやくそれがドリアンだとわかった。",
+      "classification": "fact",
+      "sourceIds": ["wilde-dorian-gray"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ドリアン・グレイの肖像』第20章"
+    },
+    {
+      "id": "penny-dreadful-dorian-gray-cmp",
+      "text": "19世紀の怪奇小説の人物を一つの街に集めたドラマのなかで、「人の姿をした怪物」を代表している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-penny-dreadful",
+    "wikipedia-ja-penny-dreadful",
+    "wilde-dorian-gray"
+  ],
+  "articleIds": []
+}

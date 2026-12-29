@@ -1,0 +1,176 @@
+{
+  "id": "sherlock-hound-holmes",
+  "slug": "sherlock-hound-holmes",
+  "name": "ホームズ",
+  "reading": "ほーむず",
+  "workId": "sherlock-hound",
+  "hook": {
+    "text": "ベーカー街221Bの名探偵が、犬になった。愛車を駆って悪人を追うホームズは、原作よりずっと元気で健康的だ。",
+    "claimIds": [
+      "sherlock-hound-holmes-w1",
+      "sherlock-hound-holmes-w2",
+      "sherlock-hound-holmes-w3",
+      "sherlock-hound-holmes-o1",
+      "sherlock-hound-holmes-o2"
+    ]
+  },
+  "description": {
+    "text": "犬の姿の名探偵。頭脳明晰で勇敢、愛車プロトベンツを駆って事件を追う。",
+    "claimIds": ["sherlock-hound-holmes-w1", "sherlock-hound-holmes-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "コナン・ドイルの名探偵本人を、擬人化した犬として描く。住まいや相棒ワトソンは原作どおりで、健康的で活動的な人物に変えている。",
+    "claimIds": [
+      "sherlock-hound-holmes-w1",
+      "sherlock-hound-holmes-w2",
+      "sherlock-hound-holmes-w3",
+      "sherlock-hound-holmes-o1",
+      "sherlock-hound-holmes-o2",
+      "sherlock-hound-holmes-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "sherlock-holmes",
+      "label": "名探偵",
+      "inWork": {
+        "text": "ベーカー街の私立探偵。",
+        "claimIds": ["sherlock-hound-holmes-w1", "sherlock-hound-holmes-w2"]
+      },
+      "inMyth": {
+        "text": "自分をただ一人の「諮問探偵」だと説明した。",
+        "claimIds": ["sherlock-hound-holmes-o2"]
+      }
+    },
+    {
+      "aspect": "place",
+      "figureId": "sherlock-holmes",
+      "label": "ベーカー街221B",
+      "inWork": {
+        "text": "221Bに事務所をかまえる。",
+        "claimIds": ["sherlock-hound-holmes-w2"]
+      },
+      "inMyth": {
+        "text": "ワトソンと221Bで部屋を分け合った。",
+        "claimIds": ["sherlock-hound-holmes-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のホームズは部屋で考えこむ時間も長い。作品では子どもにわかりやすいように、追いかけっこと機械仕掛けの対決が中心になっている。",
+      "claimIds": [
+        "sherlock-hound-holmes-w1",
+        "sherlock-hound-holmes-w2",
+        "sherlock-hound-holmes-w3",
+        "sherlock-hound-holmes-o1",
+        "sherlock-hound-holmes-o2",
+        "sherlock-hound-holmes-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "住まい",
+      "verdict": "common",
+      "inWork": {
+        "text": "ベーカー街221B",
+        "claimIds": ["sherlock-hound-holmes-w2"]
+      },
+      "inMyth": {
+        "text": "ベイカー街221B",
+        "claimIds": ["sherlock-hound-holmes-o1"]
+      }
+    },
+    {
+      "label": "相棒",
+      "verdict": "common",
+      "inWork": {
+        "text": "医師のワトソン",
+        "claimIds": ["sherlock-hound-holmes-w3"]
+      },
+      "inMyth": {
+        "text": "軍医だったワトソン",
+        "claimIds": ["sherlock-hound-holmes-o1"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "擬人化された犬",
+        "claimIds": ["sherlock-hound-holmes-w3"]
+      }
+    },
+    {
+      "label": "動き方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "愛車で現場へ飛び出す",
+        "claimIds": ["sherlock-hound-holmes-w2"]
+      },
+      "inMyth": {
+        "text": "諮問探偵として相談を受ける",
+        "claimIds": ["sherlock-hound-holmes-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-hound-holmes-w1",
+      "text": "ホームズは私立探偵で、本作の主人公。原作よりも健康的で若い設定になっている。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-holmes-w2",
+      "text": "頭脳明晰で勇敢。ベーカー街221Bの事務所にこもらず、愛車のプロトベンツを駆る。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-holmes-w3",
+      "text": "登場人物はすべて擬人化した犬に置きかわっている。相棒は医師のワトソンである。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-holmes-o1",
+      "text": "ワトソンは軍医としてアフガニスタンの戦争に従軍し、マイワンドの戦いで負傷してイギリスに帰国した。その後ホームズと知り合い、ベイカー街221Bで部屋を分け合った。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第1章"
+    },
+    {
+      "id": "sherlock-hound-holmes-o2",
+      "text": "ホームズは『緋色の研究』で、自分を世界でただ一人の「諮問探偵」だと説明した。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第2章"
+    },
+    {
+      "id": "sherlock-hound-holmes-cmp",
+      "text": "人物の関係は原作を守りながら、雰囲気は明るい冒険活劇に変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-hound",
+    "wikipedia-ja-sherlock-hound",
+    "doyle-study-in-scarlet"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,181 @@
+{
+  "id": "gintama-hijikata-toshiro",
+  "slug": "gintama-hijikata-toshiro",
+  "name": "土方十四郎",
+  "reading": "ひじかたとうしろう",
+  "workId": "gintama",
+  "hook": {
+    "text": "マヨネーズをこよなく愛する「鬼の副長」。名前は一字違い、役職は同じ。幕末の新選組副長・土方歳三がモデルである。",
+    "claimIds": [
+      "gintama-hijikata-toshiro-w1",
+      "gintama-hijikata-toshiro-w2",
+      "gintama-hijikata-toshiro-w3",
+      "gintama-hijikata-toshiro-o1",
+      "gintama-hijikata-toshiro-o2"
+    ]
+  },
+  "description": {
+    "text": "真選組の副長。「鬼の副長」と恐れられ、頭も切れる「真選組の頭脳」。",
+    "claimIds": ["gintama-hijikata-toshiro-w1", "gintama-hijikata-toshiro-w2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "新選組副長の土方歳三から、姓、副長という役職、厳しい統率者の印象を受け継ぐ。マヨネーズ好きや宇宙人のいる江戸という舞台は作品独自のもの。",
+    "claimIds": [
+      "gintama-hijikata-toshiro-w1",
+      "gintama-hijikata-toshiro-w2",
+      "gintama-hijikata-toshiro-w3",
+      "gintama-hijikata-toshiro-o1",
+      "gintama-hijikata-toshiro-o2",
+      "gintama-hijikata-toshiro-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "hijikata-toshizo",
+      "label": "土方の姓",
+      "inWork": {
+        "text": "名は土方十四郎。",
+        "claimIds": ["gintama-hijikata-toshiro-w1"]
+      },
+      "inMyth": {
+        "text": "新選組副長の土方歳三。",
+        "claimIds": ["gintama-hijikata-toshiro-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "hijikata-toshizo",
+      "label": "副長",
+      "inWork": {
+        "text": "真選組の副長。",
+        "claimIds": ["gintama-hijikata-toshiro-w1"]
+      },
+      "inMyth": {
+        "text": "新選組の副長。",
+        "claimIds": ["gintama-hijikata-toshiro-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の土方は、箱館で戦死するまで戦い続けた。作品の土方は、江戸で仲間とともに騒がしい毎日を送っている。",
+      "claimIds": [
+        "gintama-hijikata-toshiro-w1",
+        "gintama-hijikata-toshiro-w2",
+        "gintama-hijikata-toshiro-w3",
+        "gintama-hijikata-toshiro-o1",
+        "gintama-hijikata-toshiro-o2",
+        "gintama-hijikata-toshiro-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "真選組副長",
+        "claimIds": ["gintama-hijikata-toshiro-w1"]
+      },
+      "inMyth": {
+        "text": "新選組副長",
+        "claimIds": ["gintama-hijikata-toshiro-o1"]
+      }
+    },
+    {
+      "label": "規律",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "全46条の局中法度を定める",
+        "claimIds": ["gintama-hijikata-toshiro-w2"]
+      },
+      "inMyth": {
+        "text": "新選組を副長として支えた",
+        "claimIds": ["gintama-hijikata-toshiro-o1"]
+      }
+    },
+    {
+      "label": "時代",
+      "verdict": "different",
+      "inWork": {
+        "text": "宇宙人のいる江戸",
+        "claimIds": ["gintama-hijikata-toshiro-w3"]
+      },
+      "inMyth": {
+        "text": "幕末から明治初め",
+        "claimIds": [
+          "gintama-hijikata-toshiro-o1",
+          "gintama-hijikata-toshiro-o2"
+        ]
+      }
+    },
+    {
+      "label": "好物",
+      "verdict": "original",
+      "inWork": {
+        "text": "極度のマヨネーズ好き",
+        "claimIds": ["gintama-hijikata-toshiro-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "gintama-hijikata-toshiro-w1",
+      "text": "土方十四郎は真選組の副長で、「鬼の副長」と恐れられる。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-hijikata-toshiro-w2",
+      "text": "頭が切れるため「真選組の頭脳」とも認められ、全46条にもなる局中法度を定めた。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-hijikata-toshiro-w3",
+      "text": "カツ丼など、あらゆる料理にマヨネーズを大量にかけて食べる。作品の舞台は、宇宙からやって来た天人が闊歩する江戸である。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-hijikata-toshiro-o1",
+      "text": "土方歳三は天保6年（1835年）に武蔵国多摩郡石田村で生まれ、新選組副長となった。蝦夷地の榎本武揚の政権では陸軍奉行並を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "本文「生涯」の各節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-hijikata-toshiro-o2",
+      "text": "明治2年5月11日、新政府軍の箱館総攻撃のなか、孤立した弁天台場を救うため出陣し、戦死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-hijikata-toshizo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "箱館戦争についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-hijikata-toshiro-cmp",
+      "text": "厳格な副長という史実の像があるからこそ、マヨネーズ好きという落差が笑いになっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-gintama",
+    "wikipedia-ja-gintama",
+    "wikipedia-ja-hijikata-toshizo"
+  ],
+  "articleIds": []
+}

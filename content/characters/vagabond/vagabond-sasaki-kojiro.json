@@ -1,0 +1,162 @@
+{
+  "id": "vagabond-sasaki-kojiro",
+  "slug": "vagabond-sasaki-kojiro",
+  "name": "佐々木小次郎",
+  "reading": "ささきこじろう",
+  "workId": "vagabond",
+  "hook": {
+    "text": "耳の聞こえない剣の天才。長い刀だけを抱えて海から流れ着いた赤ん坊が、やがて「巌流」を名のる。",
+    "claimIds": [
+      "vagabond-sasaki-kojiro-w1",
+      "vagabond-sasaki-kojiro-w2",
+      "vagabond-sasaki-kojiro-o1",
+      "vagabond-sasaki-kojiro-o2"
+    ]
+  },
+  "description": {
+    "text": "第二章の主人公。巌流の開祖で、生まれつき耳が聞こえない天才剣士。",
+    "claimIds": ["vagabond-sasaki-kojiro-w1", "vagabond-sasaki-kojiro-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "武蔵の決闘相手として伝わる佐々木小次郎本人として登場する。長い太刀と巌流の名を受け継ぎ、ろう者であるという独自の設定で人物像を作りかえている。",
+    "claimIds": [
+      "vagabond-sasaki-kojiro-w1",
+      "vagabond-sasaki-kojiro-w2",
+      "vagabond-sasaki-kojiro-o1",
+      "vagabond-sasaki-kojiro-o2",
+      "vagabond-sasaki-kojiro-cmp"
+    ]
+  },
+  "originNoun": "伝承",
+  "motifs": [
+    {
+      "aspect": "weapon",
+      "figureId": "sasaki-kojiro",
+      "label": "長い太刀",
+      "inWork": {
+        "text": "ともに流れ着いた形見の長剣を、肌身離さず持つ。",
+        "claimIds": ["vagabond-sasaki-kojiro-w2"]
+      },
+      "inMyth": {
+        "text": "刃渡り三尺あまりの太刀を用いた。",
+        "claimIds": ["vagabond-sasaki-kojiro-o2"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "sasaki-kojiro",
+      "label": "巌流",
+      "inWork": {
+        "text": "巌流の開祖。",
+        "claimIds": ["vagabond-sasaki-kojiro-w1"]
+      },
+      "inMyth": {
+        "text": "「岩流」と記される兵法の達人。",
+        "claimIds": ["vagabond-sasaki-kojiro-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "小次郎は史料によって名前さえ異なる、謎の多い人物である。作品はその余白に、言葉ではなく剣で世界とつながる一人の若者を描いた。",
+      "claimIds": [
+        "vagabond-sasaki-kojiro-w1",
+        "vagabond-sasaki-kojiro-w2",
+        "vagabond-sasaki-kojiro-o1",
+        "vagabond-sasaki-kojiro-o2",
+        "vagabond-sasaki-kojiro-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "太刀",
+      "verdict": "common",
+      "inWork": {
+        "text": "形見の長剣",
+        "claimIds": ["vagabond-sasaki-kojiro-w2"]
+      },
+      "inMyth": {
+        "text": "三尺あまりの太刀",
+        "claimIds": ["vagabond-sasaki-kojiro-o2"]
+      }
+    },
+    {
+      "label": "流派",
+      "verdict": "common",
+      "inWork": {
+        "text": "巌流",
+        "claimIds": ["vagabond-sasaki-kojiro-w1"]
+      },
+      "inMyth": {
+        "text": "岩流",
+        "claimIds": ["vagabond-sasaki-kojiro-o1"]
+      }
+    },
+    {
+      "label": "耳",
+      "verdict": "original",
+      "inWork": {
+        "text": "生まれつき耳が聞こえない",
+        "claimIds": ["vagabond-sasaki-kojiro-w1"]
+      }
+    },
+    {
+      "label": "育ち",
+      "verdict": "original",
+      "inWork": {
+        "text": "漂着し、鐘巻自斎に育てられる",
+        "claimIds": ["vagabond-sasaki-kojiro-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "vagabond-sasaki-kojiro-w1",
+      "text": "佐々木小次郎は第二章の主人公で、巌流の開祖。生まれつきろう者である。",
+      "classification": "creative",
+      "sourceIds": ["work-vagabond", "wikipedia-ja-vagabond"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vagabond-sasaki-kojiro-w2",
+      "text": "赤ん坊のころ、落城した城から小舟で逃れて流れ着き、鐘巻自斎に育てられた。一緒に積まれていた形見の長剣を肌身離さず持っていた。",
+      "classification": "creative",
+      "sourceIds": ["work-vagabond", "wikipedia-ja-vagabond"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "vagabond-sasaki-kojiro-o1",
+      "text": "『二天記』の本文では決闘の相手を「岩流小次郎」、注釈では「佐々木小次郎」と記す。小倉碑文では相手は「岩流」とのみ記されている。",
+      "classification": "fact",
+      "sourceIds": ["nitenki", "kokura-hibun"],
+      "verificationStatus": "verified",
+      "sourceLocation": "nitenki: 『二天記』巌流島の決闘の条（本文・注釈）、kokura-hibun: 小倉碑文（巌流島の決闘の条）"
+    },
+    {
+      "id": "vagabond-sasaki-kojiro-o2",
+      "text": "小次郎は刃渡り三尺あまりの太刀を用い、武蔵は櫂を削った大きな木刀でこれを破った。",
+      "classification": "fact",
+      "sourceIds": ["nitenki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『二天記』巌流島の決闘の条"
+    },
+    {
+      "id": "vagabond-sasaki-kojiro-cmp",
+      "text": "宿敵を「倒される役」で終わらせず、一章をかけて主人公にした構成が、巌流島の決闘の意味を変えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-vagabond",
+    "wikipedia-ja-vagabond",
+    "nitenki",
+    "kokura-hibun"
+  ],
+  "articleIds": []
+}

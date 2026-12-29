@@ -1,0 +1,165 @@
+{
+  "id": "kaibutsu-kun-dracula",
+  "slug": "kaibutsu-kun-dracula",
+  "name": "ドラキュラ",
+  "reading": "どらきゅら",
+  "workId": "kaibutsu-kun",
+  "hook": {
+    "text": "恐怖の伯爵が、子どもの教育係になった。『怪物くん』のドラキュラは、口うるさく品のよい、怪物ランドの家庭教師である。",
+    "claimIds": [
+      "kaibutsu-kun-dracula-w1",
+      "kaibutsu-kun-dracula-w2",
+      "kaibutsu-kun-dracula-o1",
+      "kaibutsu-kun-dracula-o2"
+    ]
+  },
+  "description": {
+    "text": "怪物くんのお供の一人。由緒正しい家柄の出で、しつけと勉強を受けもつ。",
+    "claimIds": ["kaibutsu-kun-dracula-w1", "kaibutsu-kun-dracula-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "小説と映画で広まった吸血鬼ドラキュラの名と黒いマントの姿、貴族らしさを借りる。恐怖の存在ではなく、子ども思いの教育係に変えている。",
+    "claimIds": [
+      "kaibutsu-kun-dracula-w1",
+      "kaibutsu-kun-dracula-w2",
+      "kaibutsu-kun-dracula-o1",
+      "kaibutsu-kun-dracula-o2",
+      "kaibutsu-kun-dracula-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "appearance",
+      "figureId": "dracula",
+      "label": "貴族の姿",
+      "inWork": {
+        "text": "黒いシルクハットとマントを身につける。",
+        "claimIds": ["kaibutsu-kun-dracula-w2"]
+      },
+      "inMyth": {
+        "text": "城に住む伯爵で、鏡に姿が映らない。",
+        "claimIds": ["kaibutsu-kun-dracula-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "dracula",
+      "label": "気位の高さ",
+      "inWork": {
+        "text": "潔癖でプライドが高い。",
+        "claimIds": ["kaibutsu-kun-dracula-w2"]
+      },
+      "inMyth": {
+        "text": "狼の声を「夜の子ら」の音楽とたたえ、町の者にはわからないと言う。",
+        "claimIds": ["kaibutsu-kun-dracula-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の伯爵は客を城に閉じこめて恐れさせた。こちらのドラキュラは、わがままな王子に振り回される側である。",
+      "claimIds": [
+        "kaibutsu-kun-dracula-w1",
+        "kaibutsu-kun-dracula-w2",
+        "kaibutsu-kun-dracula-o1",
+        "kaibutsu-kun-dracula-o2",
+        "kaibutsu-kun-dracula-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "身分",
+      "verdict": "common",
+      "inWork": {
+        "text": "由緒正しい一族",
+        "claimIds": ["kaibutsu-kun-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "城に住む伯爵",
+        "claimIds": ["kaibutsu-kun-dracula-o1"]
+      }
+    },
+    {
+      "label": "気位",
+      "verdict": "common",
+      "inWork": {
+        "text": "プライドが高い",
+        "claimIds": ["kaibutsu-kun-dracula-w2"]
+      },
+      "inMyth": {
+        "text": "狩人の誇りを語る",
+        "claimIds": ["kaibutsu-kun-dracula-o2"]
+      }
+    },
+    {
+      "label": "役目",
+      "verdict": "different",
+      "inWork": {
+        "text": "王子の教育係",
+        "claimIds": ["kaibutsu-kun-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "鏡に映らない不気味な伯爵",
+        "claimIds": ["kaibutsu-kun-dracula-o1"]
+      }
+    },
+    {
+      "label": "学問",
+      "verdict": "original",
+      "inWork": {
+        "text": "「怪物魔物学」の学者",
+        "claimIds": ["kaibutsu-kun-dracula-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaibutsu-kun-dracula-w1",
+      "text": "ドラキュラは怪物くんのお供の一人。由緒正しい一族の出身という経歴を買われ、怪物くんのしつけと学問を担当する。",
+      "classification": "creative",
+      "sourceIds": ["work-kaibutsu-kun", "wikipedia-ja-kaibutsu-kun"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaibutsu-kun-dracula-w2",
+      "text": "黒いシルクハットとマント、モーニングコートを普段着とする。潔癖でプライドが高い。「怪物魔物学」の学者でもある。",
+      "classification": "creative",
+      "sourceIds": ["work-kaibutsu-kun", "wikipedia-ja-kaibutsu-kun"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaibutsu-kun-dracula-o1",
+      "text": "ハーカーがひげを剃っていると背後に伯爵が現れたが、鏡には部屋全体が映っているのに伯爵の姿は映っていなかった。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第2章"
+    },
+    {
+      "id": "kaibutsu-kun-dracula-o2",
+      "text": "城に着いた夜、谷から多くの狼の遠吠えが聞こえると、伯爵は目を光らせ、「夜の子らだ。なんという音楽を奏でることか」と語る。ハーカーの表情を見て、町に住む者には狩人の気持ちは分からないと言い添える。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第2章"
+    },
+    {
+      "id": "kaibutsu-kun-dracula-cmp",
+      "text": "貴族の気品という一点を残して恐怖を笑いに変えた、見事な裏返しといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kaibutsu-kun",
+    "wikipedia-ja-kaibutsu-kun",
+    "stoker-dracula"
+  ],
+  "articleIds": []
+}

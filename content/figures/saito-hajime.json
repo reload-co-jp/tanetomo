@@ -1,0 +1,47 @@
+{
+  "id": "saito-hajime",
+  "slug": "saito-hajime",
+  "name": "斎藤一",
+  "reading": "さいとうはじめ",
+  "alternativeNames": ["藤田五郎"],
+  "type": "historical",
+  "roles": ["武士", "新選組三番隊組長", "警察官"],
+  "mythologyIds": ["modern-japan"],
+  "description": "幕末の新選組で三番隊組長などを務めた武士。戊辰戦争を生き延び、明治維新後は「藤田五郎」と名のって警視庁の警察官となった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "明治を生きた新選組幹部"
+    },
+    {
+      "type": "paragraph",
+      "text": "斎藤は若くして新選組の幹部となり、三番隊組長や撃剣師範を務めました。戊辰戦争では旧幕府軍に従って新政府軍と戦い、明治には警察官として西南戦争に加わっています。",
+      "claimIds": ["fg-saito-hajime-1", "fg-saito-hajime-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-saito-hajime-1",
+      "text": "斎藤一は新選組で四番隊組長、三番隊組長、撃剣師範などを務めた。戊辰戦争では旧幕府軍に従って新政府軍と戦った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-saito-hajime-2",
+      "text": "斎藤は明治に藤田五郎と名を改め、警視庁の警察官となって西南戦争に加わった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、改名についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-saito-hajime"]
+}

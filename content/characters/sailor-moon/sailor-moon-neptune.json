@@ -1,0 +1,161 @@
+{
+  "id": "sailor-moon-neptune",
+  "slug": "sailor-moon-neptune",
+  "name": "海王みちる／セーラーネプチューン",
+  "reading": "かいおうみちる",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "深海の星に守られた優雅なバイオリニスト。その守護星の名は、くじ引きで海を得た神から来ている。",
+    "claimIds": [
+      "sailor-moon-neptune-w1",
+      "sailor-moon-neptune-w2",
+      "sailor-moon-neptune-o1",
+      "sailor-moon-neptune-o2"
+    ]
+  },
+  "description": {
+    "text": "海王星を守護にもつ「抱擁の戦士」セーラーネプチューンに変身する、少女バイオリニスト。",
+    "claimIds": ["sailor-moon-neptune-w1", "sailor-moon-neptune-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ネプチューンはポセイドンにあたるローマの海神。海の支配者という役割を、「深海の星」の戦士という設定に受け継いでいる。",
+    "claimIds": [
+      "sailor-moon-neptune-w1",
+      "sailor-moon-neptune-w2",
+      "sailor-moon-neptune-o1",
+      "sailor-moon-neptune-o2",
+      "sailor-moon-neptune-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "poseidon",
+      "label": "海王星の名",
+      "inWork": {
+        "text": "守護星は海王星。",
+        "claimIds": ["sailor-moon-neptune-w2"]
+      },
+      "inMyth": {
+        "text": "海を得た神ポセイドン。",
+        "claimIds": ["sailor-moon-neptune-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "poseidon",
+      "label": "海",
+      "inWork": {
+        "text": "「深海の星」に守られる。",
+        "claimIds": ["sailor-moon-neptune-w2"]
+      },
+      "inMyth": {
+        "text": "くじ引きで海を得た。",
+        "claimIds": ["sailor-moon-neptune-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ポセイドンは波の上を戦車で駆ける荒々しい神である。みちるは「抱擁の戦士」として、静かで深い海の面を表す。",
+      "claimIds": [
+        "sailor-moon-neptune-w1",
+        "sailor-moon-neptune-w2",
+        "sailor-moon-neptune-o1",
+        "sailor-moon-neptune-o2",
+        "sailor-moon-neptune-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "海王星",
+        "claimIds": ["sailor-moon-neptune-w2"]
+      },
+      "inMyth": {
+        "text": "海神ポセイドン",
+        "claimIds": ["sailor-moon-neptune-o1"]
+      }
+    },
+    {
+      "label": "海",
+      "verdict": "common",
+      "inWork": {
+        "text": "深海の星",
+        "claimIds": ["sailor-moon-neptune-w2"]
+      },
+      "inMyth": {
+        "text": "海の支配者",
+        "claimIds": ["sailor-moon-neptune-o1"]
+      }
+    },
+    {
+      "label": "印象",
+      "verdict": "different",
+      "inWork": {
+        "text": "優雅なバイオリニスト",
+        "claimIds": ["sailor-moon-neptune-w1"]
+      },
+      "inMyth": {
+        "text": "戦車で波の上を駆ける",
+        "claimIds": ["sailor-moon-neptune-o2"]
+      }
+    },
+    {
+      "label": "相棒",
+      "verdict": "original",
+      "inWork": {
+        "text": "はるかと行動する",
+        "claimIds": ["sailor-moon-neptune-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-neptune-w1",
+      "text": "海王みちるは、天王はるかと行動する少女バイオリニスト。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-neptune-w2",
+      "text": "深海の星・海王星を守護にもつ抱擁の戦士セーラーネプチューンに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-neptune-o1",
+      "text": "ポセイドンはクロノスとレアの子で、くじ引きによって海を得た。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "sailor-moon-neptune-o2",
+      "text": "ポセイドンが戦車で波の上を駆けると、海の獣たちは主を知って深みから現れ、戯れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』13.27–29"
+    },
+    {
+      "id": "sailor-moon-neptune-cmp",
+      "text": "ネプチューンは、ポセイドンにあたるローマの神ネプトゥヌスの英語名。同じ海の神でも、荒れる海ではなく深海の静けさを選んだ解釈が特徴的である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon", "homer-iliad"],
+  "articleIds": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "simo-hayha",
+  "slug": "simo-hayha",
+  "name": "シモ・ヘイヘ",
+  "reading": "しもへいへ",
+  "originalName": "Simo Häyhä",
+  "alternativeNames": ["白い死神"],
+  "type": "historical",
+  "roles": ["軍人", "狙撃手"],
+  "mythologyIds": ["modern-world"],
+  "description": "冬戦争（1939〜1940年）で戦ったフィンランドの狙撃手（1905〜2002年）。農家に生まれ、コッラーの戦いでソ連軍と対峙した。「白い死神」のあだ名で知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "コッラーの狙撃手"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘイヘは白い迷彩服を着て、厳しい寒さのコッラー戦線で狙撃手として戦いました。500人を超える敵兵を倒したとされますが、正確な数には議論があります。1940年3月に顎を撃たれて重傷を負い、回復後は農業と狩猟の暮らしに戻りました。",
+      "claimIds": ["fg-simo-hayha-1", "fg-simo-hayha-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-simo-hayha-1",
+      "text": "ヘイヘは冬戦争のコッラーの戦いで狙撃手として戦い、モシン・ナガンのフィンランド製改良型を使った。500人を超える敵兵を倒したとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-simo-hayha"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Winter War service」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-simo-hayha-2",
+      "text": "「白い死神」のあだ名はソ連軍がつけたとされるが、フィンランドの宣伝から生まれたという見方もある。1940年3月6日、ヘイヘは顔を撃たれて左顎を砕かれる重傷を負った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-simo-hayha"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Winter War service」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-simo-hayha"]
+}

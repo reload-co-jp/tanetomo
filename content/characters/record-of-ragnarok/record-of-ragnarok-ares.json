@@ -1,0 +1,171 @@
+{
+  "id": "record-of-ragnarok-ares",
+  "slug": "record-of-ragnarok-ares",
+  "name": "アレス",
+  "reading": "あれす",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "強そうなのに、どこか残念な軍神。『終末のワルキューレ』のアレスの扱いは、実は『イリアス』の時代から変わっていない。",
+    "claimIds": [
+      "record-of-ragnarok-ares-w1",
+      "record-of-ragnarok-ares-w2",
+      "record-of-ragnarok-ares-o1",
+      "record-of-ragnarok-ares-o2"
+    ]
+  },
+  "description": {
+    "text": "ギリシャの軍神。屈強な美青年の姿で、ヘルメスとともにラグナロクを観戦する。",
+    "claimIds": ["record-of-ragnarok-ares-w1", "record-of-ragnarok-ares-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話のアレス本人として登場する。力自慢だが圧倒的ではない軍神という原典の印象を受け継ぎ、試合に驚いてみせる常識的な観戦役という新しい役割を与えている。",
+    "claimIds": [
+      "record-of-ragnarok-ares-w1",
+      "record-of-ragnarok-ares-w2",
+      "record-of-ragnarok-ares-o1",
+      "record-of-ragnarok-ares-o2",
+      "record-of-ragnarok-ares-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "ares",
+      "label": "軍神",
+      "inWork": {
+        "text": "オリュンポス十二神の一柱で、屈強な軍神。",
+        "claimIds": ["record-of-ragnarok-ares-w1"]
+      },
+      "inMyth": {
+        "text": "争いと戦いを好む神。",
+        "claimIds": ["record-of-ragnarok-ares-o2"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "ares",
+      "label": "半神や人間との戦い",
+      "inWork": {
+        "text": "テーバイでヘラクレスと互角に渡り合う。",
+        "claimIds": ["record-of-ragnarok-ares-w2"]
+      },
+      "inMyth": {
+        "text": "人間ディオメデスに槍で傷つけられる。",
+        "claimIds": ["record-of-ragnarok-ares-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のアレスは父に最も憎まれる神だった。作品では、奔放な神々のなかの常識人として親しみやすく描かれ、ほかの神の死に涙を見せる。",
+      "claimIds": [
+        "record-of-ragnarok-ares-w1",
+        "record-of-ragnarok-ares-w2",
+        "record-of-ragnarok-ares-o1",
+        "record-of-ragnarok-ares-o2",
+        "record-of-ragnarok-ares-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役割",
+      "verdict": "common",
+      "inWork": {
+        "text": "軍神",
+        "claimIds": ["record-of-ragnarok-ares-w1"]
+      },
+      "inMyth": {
+        "text": "戦いの神",
+        "claimIds": ["record-of-ragnarok-ares-o2"]
+      }
+    },
+    {
+      "label": "苦戦",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "ヘラクレスと互角",
+        "claimIds": ["record-of-ragnarok-ares-w2"]
+      },
+      "inMyth": {
+        "text": "ディオメデスに傷つけられる",
+        "claimIds": ["record-of-ragnarok-ares-o1"]
+      }
+    },
+    {
+      "label": "性格",
+      "verdict": "different",
+      "inWork": {
+        "text": "数少ない常識的な神",
+        "claimIds": ["record-of-ragnarok-ares-w1"]
+      },
+      "inMyth": {
+        "text": "争いばかりを好む",
+        "claimIds": ["record-of-ragnarok-ares-o2"]
+      }
+    },
+    {
+      "label": "観戦役",
+      "verdict": "original",
+      "inWork": {
+        "text": "ヘルメスとともに試合を見守る",
+        "claimIds": ["record-of-ragnarok-ares-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-ares-w1",
+      "text": "アレスはオリュンポス十二神の第6柱に名を連ねる軍神で、屈強な美青年の姿をしている。ヘルメスとともにラグナロクを観戦する、数少ない常識的な神である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-ares-w2",
+      "text": "かつて軍を率いてテーバイに攻め入り、ゼウスの力を得たヘラクレスと互角に渡り合った。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-ares-o1",
+      "text": "アテナに助けられたディオメデスは、槍でアレスの腹を傷つけた。アレスは九千、一万の兵が叫ぶような声をあげた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.855–863"
+    },
+    {
+      "id": "record-of-ragnarok-ares-o2",
+      "text": "オリュンポスで嘆くアレスに、ゼウスは、争いと戦いばかりを好むお前が神々のなかで最も憎いと言う。それでも、わが子であるため苦しみ続けさせはしなかった。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889–898"
+    },
+    {
+      "id": "record-of-ragnarok-ares-cmp",
+      "text": "読者と同じ目線で試合に驚く神として、原典の「格好のつかない軍神」が生かされている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "homer-iliad"
+  ],
+  "articleIds": []
+}

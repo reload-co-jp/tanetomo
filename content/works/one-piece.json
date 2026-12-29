@@ -14,10 +14,24 @@
     "greek",
     "japanese-legends",
     "chinese",
-    "early-modern-europe"
+    "early-modern-europe",
+    "norse",
+    "modern-world"
   ],
   "articleIds": [],
-  "sourceIds": ["work-one-piece"],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "johnson-general-history-pyrates",
+    "saxo-gesta-danorum",
+    "wikipedia-en-william-kidd",
+    "wikipedia-en-edward-low",
+    "wikipedia-en-al-capone",
+    "wikipedia-en-john-hawkins",
+    "hakluyt-famous-voyage",
+    "wikipedia-en-chui-apoo",
+    "wikipedia-en-aruj-barbarossa"
+  ],
   "highlights": [
     {
       "title": "古代兵器はギリシャ・ローマ神話の神々の名",

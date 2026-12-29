@@ -1,0 +1,172 @@
+{
+  "id": "van-helsing-dracula",
+  "slug": "van-helsing-dracula",
+  "name": "ドラキュラ伯爵",
+  "reading": "どらきゅらはくしゃく",
+  "workId": "van-helsing",
+  "hook": {
+    "text": "フランケンシュタインの研究を後押ししていたのは、ドラキュラだった。この映画の伯爵は、怪物たちの物語を一つに結ぶ黒幕である。",
+    "claimIds": [
+      "van-helsing-dracula-w1",
+      "van-helsing-dracula-w2",
+      "van-helsing-dracula-w3",
+      "van-helsing-dracula-o1",
+      "van-helsing-dracula-o2"
+    ]
+  },
+  "description": {
+    "text": "トランシルヴァニアを支配する、始祖の吸血鬼。フランケンシュタインの怪物を利用しようとする。",
+    "claimIds": ["van-helsing-dracula-w1", "van-helsing-dracula-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ブラム・ストーカーの小説の吸血鬼を、名門一族の出身とする独自の過去をもたせて描く。宿敵ヴァン・ヘルシングも原作の老教授から若い狩人に変わっている。",
+    "claimIds": [
+      "van-helsing-dracula-w1",
+      "van-helsing-dracula-w2",
+      "van-helsing-dracula-w3",
+      "van-helsing-dracula-o1",
+      "van-helsing-dracula-o2",
+      "van-helsing-dracula-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "dracula",
+      "label": "吸血鬼の伯爵",
+      "inWork": {
+        "text": "始祖の吸血鬼。",
+        "claimIds": ["van-helsing-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "かつてトルコと戦った武将だと語られる。",
+        "claimIds": ["van-helsing-dracula-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "dracula",
+      "label": "ヴァン・ヘルシングとの対決",
+      "inWork": {
+        "text": "彼を討つため、ヴァン・ヘルシングが送りこまれる。",
+        "claimIds": ["van-helsing-dracula-w3"]
+      },
+      "inMyth": {
+        "text": "ヴァン・ヘルシングらに追われ、日没の直前に倒される。",
+        "claimIds": ["van-helsing-dracula-o1", "van-helsing-dracula-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の伯爵はロンドンへ渡って獲物を求めた。映画の伯爵は故郷にとどまり、科学の力まで使って一族を増やそうとする。",
+      "claimIds": [
+        "van-helsing-dracula-w1",
+        "van-helsing-dracula-w2",
+        "van-helsing-dracula-w3",
+        "van-helsing-dracula-o1",
+        "van-helsing-dracula-o2",
+        "van-helsing-dracula-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "始祖の吸血鬼",
+        "claimIds": ["van-helsing-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "トルコと戦った武将",
+        "claimIds": ["van-helsing-dracula-o1"]
+      }
+    },
+    {
+      "label": "宿敵",
+      "verdict": "common",
+      "inWork": {
+        "text": "ヴァン・ヘルシング",
+        "claimIds": ["van-helsing-dracula-w3"]
+      },
+      "inMyth": {
+        "text": "ヴァン・ヘルシング",
+        "claimIds": ["van-helsing-dracula-o1"]
+      }
+    },
+    {
+      "label": "生年",
+      "verdict": "original",
+      "inWork": {
+        "text": "1422年生まれ、1462年没",
+        "claimIds": ["van-helsing-dracula-w1"]
+      }
+    },
+    {
+      "label": "企み",
+      "verdict": "original",
+      "inWork": {
+        "text": "怪物の力を利用する",
+        "claimIds": ["van-helsing-dracula-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "van-helsing-dracula-w1",
+      "text": "ドラキュラ伯爵は中世からトランシルヴァニアに君臨する始祖の吸血鬼。1422年に生まれ、1462年に没したとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-dracula-w2",
+      "text": "フランケンシュタイン博士に命じて怪物を作らせ、悪用しようとする。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-dracula-w3",
+      "text": "バチカンの騎士団に属するヴァン・ヘルシングが、伯爵を討つためにトランシルヴァニアへ送られる。",
+      "classification": "creative",
+      "sourceIds": ["work-van-helsing", "wikipedia-ja-van-helsing"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "van-helsing-dracula-o1",
+      "text": "ヴァン・ヘルシングは、ドラキュラをかつて大河を越えて何度もトルコの地に軍を進め、打ち負かされても再び戻ってきた武将だと語る。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第25章"
+    },
+    {
+      "id": "van-helsing-dracula-o2",
+      "text": "日没の直前、ジョナサンのナイフが伯爵の喉を切り裂き、同時にクインシー・モリスのボウイナイフが心臓に突き立てられた。伯爵の体は塵となって崩れ落ちた。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第27章"
+    },
+    {
+      "id": "van-helsing-dracula-cmp",
+      "text": "往年の怪奇映画の人気者たちを一堂に集めるために、伯爵が物語の中心に据えられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-van-helsing",
+    "wikipedia-ja-van-helsing",
+    "stoker-dracula"
+  ],
+  "articleIds": []
+}

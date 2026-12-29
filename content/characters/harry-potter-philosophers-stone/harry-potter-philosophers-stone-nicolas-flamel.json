@@ -1,0 +1,194 @@
+{
+  "id": "harry-potter-philosophers-stone-nicolas-flamel",
+  "slug": "harry-potter-philosophers-stone-nicolas-flamel",
+  "name": "ニコラス・フラメル",
+  "reading": "にこらすふらめる",
+  "workId": "harry-potter-philosophers-stone",
+  "hook": {
+    "text": "ハリーたちが図書館で必死に探した名前は、実在した。パリの書記ニコラ・フラメルは、死後に「賢者の石を作った男」になった人物である。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-nicolas-flamel-w1",
+      "harry-potter-philosophers-stone-nicolas-flamel-w2",
+      "harry-potter-philosophers-stone-nicolas-flamel-w3",
+      "harry-potter-philosophers-stone-nicolas-flamel-o1",
+      "harry-potter-philosophers-stone-nicolas-flamel-o2"
+    ]
+  },
+  "description": {
+    "text": "賢者の石を作った錬金術師。妻ペレネレとともに665歳まで生きている。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-nicolas-flamel-w1",
+      "harry-potter-philosophers-stone-nicolas-flamel-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "中世パリの実在の人物と、死後に生まれた錬金術師の伝説をそのまま取り入れる。伝説どおり石を完成させ、今も生きている魔法使いとして描く。",
+    "claimIds": [
+      "harry-potter-philosophers-stone-nicolas-flamel-w1",
+      "harry-potter-philosophers-stone-nicolas-flamel-w2",
+      "harry-potter-philosophers-stone-nicolas-flamel-w3",
+      "harry-potter-philosophers-stone-nicolas-flamel-o1",
+      "harry-potter-philosophers-stone-nicolas-flamel-o2",
+      "harry-potter-philosophers-stone-nicolas-flamel-cmp"
+    ]
+  },
+  "originNoun": "錬金術書",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "nicolas-flamel",
+      "label": "錬金術師",
+      "inWork": {
+        "text": "錬金術で賢者の石を作った。",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w1"]
+      },
+      "inMyth": {
+        "text": "「赤い石」で水銀を金に変えたと語られる。",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "nicolas-flamel",
+      "label": "長い命",
+      "inWork": {
+        "text": "665歳になっている。",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w1"]
+      },
+      "inMyth": {
+        "text": "史実では1418年に没した。",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実のフラメルが錬金術師だった証拠はない。作品は、伝説のほうが真実だったらという前提で、魔法界の歴史に組み入れている。",
+      "claimIds": [
+        "harry-potter-philosophers-stone-nicolas-flamel-w1",
+        "harry-potter-philosophers-stone-nicolas-flamel-w2",
+        "harry-potter-philosophers-stone-nicolas-flamel-w3",
+        "harry-potter-philosophers-stone-nicolas-flamel-o1",
+        "harry-potter-philosophers-stone-nicolas-flamel-o2",
+        "harry-potter-philosophers-stone-nicolas-flamel-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "賢者の石",
+      "verdict": "common",
+      "inWork": {
+        "text": "石を作った",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w1"]
+      },
+      "inMyth": {
+        "text": "赤い石で金を作ったと語る",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-o1"]
+      }
+    },
+    {
+      "label": "命",
+      "verdict": "different",
+      "inWork": {
+        "text": "665歳で健在",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w1"]
+      },
+      "inMyth": {
+        "text": "1418年に没した",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-o2"]
+      }
+    },
+    {
+      "label": "暮らし",
+      "verdict": "different",
+      "inWork": {
+        "text": "デボン州で妻とオペラを楽しむ",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w2"]
+      },
+      "inMyth": {
+        "text": "パリで書記を営んだ",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-o2"]
+      }
+    },
+    {
+      "label": "石の行方",
+      "verdict": "original",
+      "inWork": {
+        "text": "ホグワーツに隠される",
+        "claimIds": ["harry-potter-philosophers-stone-nicolas-flamel-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-w1",
+      "text": "ニコラス・フラメルは錬金術で賢者の石を作った人物で、第1巻の時点で665歳。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-w2",
+      "text": "妻のペレネレとともにデボン州に住む、オペラの愛好家である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-w3",
+      "text": "賢者の石はホグワーツ魔法魔術学校に隠され、三頭犬のフラッフィーなどに守られている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-philosophers-stone",
+        "wikipedia-ja-harry-potter-characters"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-o1",
+      "text": "フラメルは1382年1月17日に水銀を銀に変え、同年4月25日に「赤い石」を使って水銀をほとんど同じ量の金に変えたと語る。",
+      "classification": "fact",
+      "sourceIds": ["flamel-hieroglyphical-figures"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『象形寓意図の書』序"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-o2",
+      "text": "史実のフラメルはパリで書記を営み、1418年に没した。錬金術に関わったことを示す証拠はなく、錬金術師としての伝説は17世紀に現れた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nicolas-flamel"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Nicolas Flamel」：Life／Posthumous reputation as an alchemist",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "harry-potter-philosophers-stone-nicolas-flamel-cmp",
+      "text": "実在の名前を手がかりに調べものをする展開は、読者が本当に調べても答えにたどり着ける仕掛けになっている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-characters",
+    "flamel-hieroglyphical-figures",
+    "wikipedia-en-nicolas-flamel"
+  ],
+  "articleIds": []
+}

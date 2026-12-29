@@ -1,0 +1,176 @@
+{
+  "id": "record-of-ragnarok-nikola-tesla",
+  "slug": "record-of-ragnarok-nikola-tesla",
+  "name": "ニコラ・テスラ",
+  "reading": "にこらてすら",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "「魔法使い」と呼ばれるのは嫌いだ。神と戦う科学者ニコラ・テスラは、最後まで自分の力を「科学」と呼ぶ。",
+    "claimIds": [
+      "record-of-ragnarok-nikola-tesla-w1",
+      "record-of-ragnarok-nikola-tesla-w2",
+      "record-of-ragnarok-nikola-tesla-o1",
+      "record-of-ragnarok-nikola-tesla-o2"
+    ]
+  },
+  "description": {
+    "text": "第8回戦の人類側闘士。「人類史上唯一の魔法使い」と呼ばれる天才科学者で、電気の鎧をまとって戦う。",
+    "claimIds": [
+      "record-of-ragnarok-nikola-tesla-w1",
+      "record-of-ragnarok-nikola-tesla-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の発明家テスラ本人として登場する。テスラコイルと高電圧の研究を、身にまとう装甲と戦いの技へ発展させている。",
+    "claimIds": [
+      "record-of-ragnarok-nikola-tesla-w1",
+      "record-of-ragnarok-nikola-tesla-w2",
+      "record-of-ragnarok-nikola-tesla-o1",
+      "record-of-ragnarok-nikola-tesla-o2",
+      "record-of-ragnarok-nikola-tesla-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "nikola-tesla",
+      "label": "電気の発明家",
+      "inWork": {
+        "text": "現代の技術のもとを発明した科学者。",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w1"]
+      },
+      "inMyth": {
+        "text": "交流の電動機などを開発した発明家。",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-o1"]
+      }
+    },
+    {
+      "aspect": "weapon",
+      "figureId": "nikola-tesla",
+      "label": "テスラコイル",
+      "inWork": {
+        "text": "装甲に三つの「スーパー・テスラコイル」を備える。",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w2"]
+      },
+      "inMyth": {
+        "text": "1891年にテスラコイルの特許を取った。",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "実在のテスラは、時代に先んじた構想の多くを実現できずに終わった。作品は、死後も研究を続けて理論を完成させた姿を描き、かなわなかった未来を見せている。",
+      "claimIds": [
+        "record-of-ragnarok-nikola-tesla-w1",
+        "record-of-ragnarok-nikola-tesla-w2",
+        "record-of-ragnarok-nikola-tesla-o1",
+        "record-of-ragnarok-nikola-tesla-o2",
+        "record-of-ragnarok-nikola-tesla-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "職業",
+      "verdict": "common",
+      "inWork": {
+        "text": "天才科学者",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w1"]
+      },
+      "inMyth": {
+        "text": "発明家・電気技術者",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-o1"]
+      }
+    },
+    {
+      "label": "テスラコイル",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "戦闘用の装甲に組み込む",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w2"]
+      },
+      "inMyth": {
+        "text": "高電圧の実験に使う",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-o2"]
+      }
+    },
+    {
+      "label": "研究の行方",
+      "verdict": "different",
+      "inWork": {
+        "text": "死後に理論を完成させる",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w2"]
+      },
+      "inMyth": {
+        "text": "無線送電の実現を目指した",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-o2"]
+      }
+    },
+    {
+      "label": "相手",
+      "verdict": "original",
+      "inWork": {
+        "text": "ベルゼブブと戦う",
+        "claimIds": ["record-of-ragnarok-nikola-tesla-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-nikola-tesla-w1",
+      "text": "ニコラ・テスラは第8回戦の人類側闘士で、ベルゼブブと戦う。その偉業から「人類史上唯一の魔法使い」と呼ばれるが、本人は「魔法」ではなく「科学」だと言う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-nikola-tesla-w2",
+      "text": "神器は、死後も続けた研究で完成させた理論を形にした装甲。胸と両腕に合計三つの「スーパー・テスラコイル」を備える。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-nikola-tesla-o1",
+      "text": "テスラは1856年にオーストリア帝国領のスミリャンに生まれ、1884年にアメリカへ渡った。交流の誘導電動機などの特許は、1888年にウェスティングハウス社に使われた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nikola-tesla"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Early years」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-nikola-tesla-o2",
+      "text": "テスラは1891年にテスラコイルの特許を取り、高電圧・高周波の実験を通じて無線の照明や送電の実現を目指した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nikola-tesla"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Tesla coil」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-nikola-tesla-cmp",
+      "text": "「魔法」に見える力を科学と言い切る姿勢は、人類の側に立つ闘士としての誇りを示している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-en-nikola-tesla"
+  ],
+  "articleIds": []
+}

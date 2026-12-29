@@ -1,0 +1,48 @@
+{
+  "id": "nikola-tesla",
+  "slug": "nikola-tesla",
+  "name": "ニコラ・テスラ",
+  "reading": "にこらてすら",
+  "originalName": "Никола Тесла",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["発明家", "電気技術者"],
+  "mythologyIds": ["modern-world"],
+  "description": "オーストリア帝国領（現在のクロアチア）に生まれた発明家（1856〜1943年）。1884年にアメリカへ渡り、交流の電力システムの発展に大きく貢献した。磁束密度の単位「テスラ」に名を残す。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "交流を広めた発明家"
+    },
+    {
+      "type": "paragraph",
+      "text": "テスラはアメリカで一時エジソンの会社に勤めたのち独立し、交流の誘導電動機を開発しました。1891年にはテスラコイルの特許を取っています。無線で電力を送る構想も追いましたが、実用には至りませんでした。",
+      "claimIds": ["fg-nikola-tesla-1", "fg-nikola-tesla-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nikola-tesla-1",
+      "text": "テスラは1856年にオーストリア帝国領のスミリャンに生まれ、1884年にアメリカへ渡った。交流の誘導電動機などの特許は、1888年にウェスティングハウス社に使われた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nikola-tesla"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Early years」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-nikola-tesla-2",
+      "text": "テスラは1891年にテスラコイルの特許を取り、高電圧・高周波の実験を通じて無線の照明や送電の実現を目指した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-nikola-tesla"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Tesla coil」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-nikola-tesla"]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "beelzebub-manga-baby-beel",
+  "slug": "beelzebub-manga-baby-beel",
+  "name": "ベル坊",
+  "reading": "べるぼう",
+  "workId": "beelzebub-manga",
+  "hook": {
+    "text": "人類を滅ぼす魔王の息子は、まだ赤ん坊だった。「悪魔のかしら」の名を受け継ぐベル坊を、最強の不良高校生が育てることになる。",
+    "claimIds": [
+      "beelzebub-manga-baby-beel-w1",
+      "beelzebub-manga-baby-beel-w2",
+      "beelzebub-manga-baby-beel-o1",
+      "beelzebub-manga-baby-beel-o2"
+    ]
+  },
+  "description": {
+    "text": "大魔王の息子の赤ん坊。本名はカイゼル・デ・エンペラーナ・ベルゼバブ4世。",
+    "claimIds": ["beelzebub-manga-baby-beel-w1"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "聖書に由来する悪魔ベルゼブブの名を、魔王一家の名として借りる。人類を滅ぼすために送りこまれた赤ん坊という設定は作品独自。",
+    "claimIds": [
+      "beelzebub-manga-baby-beel-w1",
+      "beelzebub-manga-baby-beel-w2",
+      "beelzebub-manga-baby-beel-o1",
+      "beelzebub-manga-baby-beel-o2",
+      "beelzebub-manga-baby-beel-cmp"
+    ]
+  },
+  "originNoun": "聖書",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "beelzebub",
+      "label": "ベルゼブブ",
+      "inWork": {
+        "text": "本名はベルゼバブ4世。",
+        "claimIds": ["beelzebub-manga-baby-beel-w1"]
+      },
+      "inMyth": {
+        "text": "エクロンの神バアル・ゼブブの名に始まる。",
+        "claimIds": ["beelzebub-manga-baby-beel-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "beelzebub",
+      "label": "悪魔の王",
+      "inWork": {
+        "text": "大魔王の息子。",
+        "claimIds": ["beelzebub-manga-baby-beel-w1"]
+      },
+      "inMyth": {
+        "text": "「悪魔のかしら」と呼ばれるベルゼブブ。",
+        "claimIds": ["beelzebub-manga-baby-beel-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "福音書のベルゼブブは、名前だけで人々を恐れさせた。作品では、その名の持ち主が泣き虫の赤ん坊であることが笑いを生む。",
+      "claimIds": [
+        "beelzebub-manga-baby-beel-w1",
+        "beelzebub-manga-baby-beel-w2",
+        "beelzebub-manga-baby-beel-o1",
+        "beelzebub-manga-baby-beel-o2",
+        "beelzebub-manga-baby-beel-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ベルゼバブ",
+        "claimIds": ["beelzebub-manga-baby-beel-w1"]
+      },
+      "inMyth": {
+        "text": "ベルゼブブ",
+        "claimIds": ["beelzebub-manga-baby-beel-o2"]
+      }
+    },
+    {
+      "label": "地位",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "大魔王の息子",
+        "claimIds": ["beelzebub-manga-baby-beel-w1"]
+      },
+      "inMyth": {
+        "text": "悪魔のかしら",
+        "claimIds": ["beelzebub-manga-baby-beel-o2"]
+      }
+    },
+    {
+      "label": "目的",
+      "verdict": "original",
+      "inWork": {
+        "text": "人類を滅ぼすため送りこまれる",
+        "claimIds": ["beelzebub-manga-baby-beel-w2"]
+      }
+    },
+    {
+      "label": "育ての親",
+      "verdict": "original",
+      "inWork": {
+        "text": "不良高校生の男鹿",
+        "claimIds": ["beelzebub-manga-baby-beel-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "beelzebub-manga-baby-beel-w1",
+      "text": "ベル坊は大魔王の息子である赤ん坊。本名はカイゼル・デ・エンペラーナ・ベルゼバブ4世。",
+      "classification": "creative",
+      "sourceIds": ["work-beelzebub-manga", "wikipedia-ja-beelzebub-manga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "beelzebub-manga-baby-beel-w2",
+      "text": "人類を滅ぼすために魔界から送りこまれたが、凶悪な強さで恐れられる高校生・男鹿辰巳に拾われ、育てられることになる。",
+      "classification": "creative",
+      "sourceIds": ["work-beelzebub-manga", "wikipedia-ja-beelzebub-manga"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "beelzebub-manga-baby-beel-o1",
+      "text": "アハズヤ王は、病から回復するかをエクロンの神バアル・ゼブブに尋ねさせようと使者を送った。主の使いに命じられたエリヤは、イスラエルに神がいないためかとただした。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『列王記下』1:2–4"
+    },
+    {
+      "id": "beelzebub-manga-baby-beel-o2",
+      "text": "ファリサイ派の人々は、イエスが悪霊を追い出すのは、悪魔のかしらベルゼブブの力によるのだと言った。",
+      "classification": "fact",
+      "sourceIds": ["kjv-bible"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マタイによる福音書』12:24"
+    },
+    {
+      "id": "beelzebub-manga-baby-beel-cmp",
+      "text": "最も恐ろしい名前を最も弱い存在に与えたことで、子育てと喧嘩という二つの物語が結びついている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-beelzebub-manga",
+    "wikipedia-ja-beelzebub-manga",
+    "kjv-bible"
+  ],
+  "articleIds": []
+}

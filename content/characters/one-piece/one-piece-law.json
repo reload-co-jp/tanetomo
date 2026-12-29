@@ -1,0 +1,182 @@
+{
+  "id": "one-piece-law",
+  "slug": "one-piece-law",
+  "name": "トラファルガー・ロー",
+  "reading": "とらふぁるがーろー",
+  "workId": "one-piece",
+  "hook": {
+    "text": "捕虜への残虐さで恐れられた海賊と、「死の外科医」。同じ「ロー」の名をもつ二人は、恐ろしい評判とその裏の情という点で少し似ている。",
+    "claimIds": [
+      "one-piece-law-w1",
+      "one-piece-law-w2",
+      "one-piece-law-w3",
+      "one-piece-law-o1",
+      "one-piece-law-o2"
+    ]
+  },
+  "description": {
+    "text": "ハートの海賊団の船長で「最悪の世代」の一人。医者でもあり、「死の外科医」の異名をもつ。",
+    "claimIds": ["one-piece-law-w1", "one-piece-law-w2"]
+  },
+  "nameOrigin": {
+    "text": "実在の海賊エドワード・ローに由来する。",
+    "claimIds": ["one-piece-law-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "名前と「残忍な海賊」という評判を借りる。医者であることや、空間を手術室のように支配する力は作品独自の設定。",
+    "claimIds": [
+      "one-piece-law-w1",
+      "one-piece-law-w2",
+      "one-piece-law-w3",
+      "one-piece-law-o1",
+      "one-piece-law-o2",
+      "one-piece-law-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "edward-low",
+      "label": "エドワード・ロー",
+      "inWork": {
+        "text": "名前は「ロー」。",
+        "claimIds": ["one-piece-law-w3"]
+      },
+      "inMyth": {
+        "text": "18世紀の海賊エドワード・ロー。",
+        "claimIds": ["one-piece-law-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "edward-low",
+      "label": "恐ろしい評判",
+      "inWork": {
+        "text": "世間では残忍とされるが、仲間思い。",
+        "claimIds": ["one-piece-law-w1"]
+      },
+      "inMyth": {
+        "text": "拷問で悪名を残したが、娘を残したことを悔やんだという。",
+        "claimIds": ["one-piece-law-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "エドワード・ローの残虐さは記録に残る。作品のローの恐ろしさは異名と噂による面が大きく、実際には仲間や命を大切にする人物として描かれる。",
+      "claimIds": [
+        "one-piece-law-w1",
+        "one-piece-law-w2",
+        "one-piece-law-w3",
+        "one-piece-law-o1",
+        "one-piece-law-o2",
+        "one-piece-law-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "ロー",
+        "claimIds": ["one-piece-law-w3"]
+      },
+      "inMyth": {
+        "text": "ロー",
+        "claimIds": ["one-piece-law-o1"]
+      }
+    },
+    {
+      "label": "評判",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "「死の外科医」と恐れられる",
+        "claimIds": ["one-piece-law-w1"]
+      },
+      "inMyth": {
+        "text": "拷問で悪名を残す",
+        "claimIds": ["one-piece-law-o2"]
+      }
+    },
+    {
+      "label": "情",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "仲間思い",
+        "claimIds": ["one-piece-law-w1"]
+      },
+      "inMyth": {
+        "text": "娘を思い、既婚者を無理に加えない",
+        "claimIds": ["one-piece-law-o2"]
+      }
+    },
+    {
+      "label": "能力",
+      "verdict": "original",
+      "inWork": {
+        "text": "円の中を手術室のように支配する",
+        "claimIds": ["one-piece-law-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-law-w1",
+      "text": "トラファルガー・ローはハートの海賊団の船長で、「最悪の世代」の一人。異名は「死の外科医」。世間では残忍とされるが、非常に仲間思いである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-law-w2",
+      "text": "「オペオペの実」の能力者で、円の内部を手術室のように支配し、物や体を切断・転移させる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-law-w3",
+      "text": "名前の由来は実在の海賊エドワード・ローである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-law-o1",
+      "text": "ローはウェストミンスターに生まれ、ボストンの索具工場で働いた。その後、仲間12人と海に出て船を奪い、黒い旗を作って全世界に宣戦した。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第13章「ロー船長とその一味」"
+    },
+    {
+      "id": "one-piece-law-o2",
+      "text": "ローは短い活動期間に少なくとも100隻の船を捕らえ、捕虜を激しく拷問したことで悪名を残した。いっぽう、娘を残してきたことを悔やみ、結婚している男を無理に仲間に入れることは拒んだという。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-edward-low"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Early life」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-law-cmp",
+      "text": "悪名高い海賊の名を、命を救う医者に与えた落差が、人物の二面性を引き立てている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "johnson-general-history-pyrates",
+    "wikipedia-en-edward-low"
+  ],
+  "articleIds": []
+}

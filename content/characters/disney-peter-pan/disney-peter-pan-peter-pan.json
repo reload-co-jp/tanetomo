@@ -1,0 +1,156 @@
+{
+  "id": "disney-peter-pan-peter-pan",
+  "slug": "disney-peter-pan-peter-pan",
+  "name": "ピーター・パン",
+  "reading": "ぴーたーぱん",
+  "workId": "disney-peter-pan",
+  "hook": {
+    "text": "いつまでも子どものままの、空飛ぶ少年。ディズニーのピーター・パンは、原作の少年から寂しさを少し引いて、冒険の楽しさを足している。",
+    "claimIds": [
+      "disney-peter-pan-peter-pan-w1",
+      "disney-peter-pan-peter-pan-w2",
+      "disney-peter-pan-peter-pan-o1",
+      "disney-peter-pan-peter-pan-o2"
+    ]
+  },
+  "description": {
+    "text": "永遠に子どものままの少年。空を飛び、ウェンディたちをネバーランドへ連れていく。",
+    "claimIds": [
+      "disney-peter-pan-peter-pan-w1",
+      "disney-peter-pan-peter-pan-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ジェームズ・M・バリーの戯曲と小説の主人公を映画化したもの。大人にならない少年、ネバーランド、フックとの対決という柱はそのまま受け継ぐ。",
+    "claimIds": [
+      "disney-peter-pan-peter-pan-w1",
+      "disney-peter-pan-peter-pan-w2",
+      "disney-peter-pan-peter-pan-o1",
+      "disney-peter-pan-peter-pan-o2",
+      "disney-peter-pan-peter-pan-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "personality",
+      "figureId": "peter-pan",
+      "label": "大人にならない",
+      "inWork": {
+        "text": "いつまでも子どもの少年。",
+        "claimIds": ["disney-peter-pan-peter-pan-w1"]
+      },
+      "inMyth": {
+        "text": "いつまでも小さな男の子のままでいたいと言った。",
+        "claimIds": ["disney-peter-pan-peter-pan-o2"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "peter-pan",
+      "label": "ネバーランドの案内人",
+      "inWork": {
+        "text": "ウェンディたちをネバーランドへ連れていく。",
+        "claimIds": ["disney-peter-pan-peter-pan-w2"]
+      },
+      "inMyth": {
+        "text": "子どもはみんな、ひとりを除いて大人になる。その一人である。",
+        "claimIds": ["disney-peter-pan-peter-pan-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の書き出しには、大人になることへの切なさがにじむ。映画は妖精や海賊との冒険を前に出し、明るい夢の物語にしている。",
+      "claimIds": [
+        "disney-peter-pan-peter-pan-w1",
+        "disney-peter-pan-peter-pan-w2",
+        "disney-peter-pan-peter-pan-o1",
+        "disney-peter-pan-peter-pan-o2",
+        "disney-peter-pan-peter-pan-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "年齢",
+      "verdict": "common",
+      "inWork": {
+        "text": "永遠に子ども",
+        "claimIds": ["disney-peter-pan-peter-pan-w1"]
+      },
+      "inMyth": {
+        "text": "大人にならないただ一人",
+        "claimIds": ["disney-peter-pan-peter-pan-o1"]
+      }
+    },
+    {
+      "label": "空を飛ぶ少年",
+      "verdict": "original",
+      "inWork": {
+        "text": "妖精とともに飛び回る",
+        "claimIds": ["disney-peter-pan-peter-pan-w1"]
+      }
+    },
+    {
+      "label": "雰囲気",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "明るい冒険",
+        "claimIds": ["disney-peter-pan-peter-pan-w2"]
+      },
+      "inMyth": {
+        "text": "生まれた日に逃げ出したと語る",
+        "claimIds": ["disney-peter-pan-peter-pan-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "disney-peter-pan-peter-pan-w1",
+      "text": "ピーター・パンは、いつまでも子どもの少年で、空を飛ぶ力をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-peter-pan", "wikipedia-ja-disney-peter-pan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-peter-pan-peter-pan-w2",
+      "text": "ウェンディたちをネバーランドへ連れていき、宿敵フック船長の率いる海賊と戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-disney-peter-pan", "wikipedia-ja-disney-peter-pan"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "disney-peter-pan-peter-pan-o1",
+      "text": "小説は「子どもはみんな、ひとりを除いて大人になる」という一文で始まる。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第1章冒頭"
+    },
+    {
+      "id": "disney-peter-pan-peter-pan-o2",
+      "text": "ピーターはウェンディに、自分は生まれた日に逃げ出したと語り、大人にはなりたくない、いつまでも小さな男の子のままで遊んでいたいと言った。",
+      "classification": "fact",
+      "sourceIds": ["barrie-peter-and-wendy"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ピーター・パンとウェンディ』第3章"
+    },
+    {
+      "id": "disney-peter-pan-peter-pan-cmp",
+      "text": "世界中で思い浮かべられる緑の服の少年の姿は、この映画によるところが大きい。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-disney-peter-pan",
+    "wikipedia-ja-disney-peter-pan",
+    "barrie-peter-and-wendy"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,182 @@
+{
+  "id": "one-piece-hawkins",
+  "slug": "one-piece-hawkins",
+  "name": "バジル・ホーキンス",
+  "reading": "ばじるほーきんす",
+  "workId": "one-piece",
+  "hook": {
+    "text": "カードで明日の運勢を占う「魔術師」。その姓のもとは、無敵艦隊と戦ったイングランドの提督である。",
+    "claimIds": [
+      "one-piece-hawkins-w1",
+      "one-piece-hawkins-w2",
+      "one-piece-hawkins-w3",
+      "one-piece-hawkins-o1",
+      "one-piece-hawkins-o2"
+    ]
+  },
+  "description": {
+    "text": "ホーキンス海賊団の船長で「最悪の世代」の一人。占いの結果を信じて動く、冷静沈着な男。",
+    "claimIds": ["one-piece-hawkins-w1", "one-piece-hawkins-w2"]
+  },
+  "nameOrigin": {
+    "text": "私掠船長ジョン・ホーキンスと、海賊バジル・リングローズに由来する。",
+    "claimIds": ["one-piece-hawkins-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "二人の実在の人物から姓と名を借りている。占いや藁人形の能力は作品独自で、海軍の改革者だった提督の経歴とは直接つながらない。",
+    "claimIds": [
+      "one-piece-hawkins-w1",
+      "one-piece-hawkins-w2",
+      "one-piece-hawkins-w3",
+      "one-piece-hawkins-o1",
+      "one-piece-hawkins-o2",
+      "one-piece-hawkins-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "john-hawkins",
+      "label": "ジョン・ホーキンス",
+      "inWork": {
+        "text": "姓は「ホーキンス」。",
+        "claimIds": ["one-piece-hawkins-w3"]
+      },
+      "inMyth": {
+        "text": "エリザベス朝の私掠船長ホーキンス。",
+        "claimIds": ["one-piece-hawkins-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "john-hawkins",
+      "label": "船団を率いる者",
+      "inWork": {
+        "text": "自分の海賊団を率いる船長。",
+        "claimIds": ["one-piece-hawkins-w1"]
+      },
+      "inMyth": {
+        "text": "無敵艦隊との戦いで副提督を務めた。",
+        "claimIds": ["one-piece-hawkins-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実のホーキンスはドレイクの親類で、ともに遠征した。作品でも、同じくドレイクに由来するX・ドレークが「最悪の世代」に並んでいる。",
+      "claimIds": [
+        "one-piece-hawkins-w1",
+        "one-piece-hawkins-w2",
+        "one-piece-hawkins-w3",
+        "one-piece-hawkins-o1",
+        "one-piece-hawkins-o2",
+        "one-piece-hawkins-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "姓",
+      "verdict": "common",
+      "inWork": {
+        "text": "ホーキンス",
+        "claimIds": ["one-piece-hawkins-w3"]
+      },
+      "inMyth": {
+        "text": "ホーキンス",
+        "claimIds": ["one-piece-hawkins-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "占いを信じる海賊",
+        "claimIds": ["one-piece-hawkins-w1"]
+      },
+      "inMyth": {
+        "text": "国に仕えた提督で奴隷商人",
+        "claimIds": ["one-piece-hawkins-o1", "one-piece-hawkins-o2"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "different",
+      "inWork": {
+        "text": "ダメージを他人に肩代わりさせる",
+        "claimIds": ["one-piece-hawkins-w2"]
+      },
+      "inMyth": {
+        "text": "船を速く扱いやすく改める",
+        "claimIds": ["one-piece-hawkins-o2"]
+      }
+    },
+    {
+      "label": "占い",
+      "verdict": "original",
+      "inWork": {
+        "text": "カードで生死の確率を読む",
+        "claimIds": ["one-piece-hawkins-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-hawkins-w1",
+      "text": "バジル・ホーキンスはホーキンス海賊団の船長で、「最悪の世代」の一人。異名は「魔術師」。冷静で、カードで運気や死相を占い、その結果を確信して動く。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-hawkins-w2",
+      "text": "「ワラワラの実」の能力者で、受けたダメージを藁人形を通して他人に肩代わりさせる。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-hawkins-w3",
+      "text": "名前の由来は、私掠船長ジョン・ホーキンスと海賊バジル・リングローズである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-hawkins-o1",
+      "text": "ホーキンスは私掠船長・奴隷商人として、アフリカの人々をスペイン領の西インド諸島へ売り、大西洋奴隷貿易へのイングランドの関与を早くに推し進めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-hawkins-o2",
+      "text": "ホーキンスは1588年に副提督としてスペイン無敵艦隊と戦い、騎士に叙された。海軍財務官として、船をより速く扱いやすく改めた。のちにドレイクとともに西インド諸島へ向かう遠征の途中、海上で没した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-john-hawkins"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "one-piece-hawkins-cmp",
+      "text": "名の由来と人物像の結びつきは薄く、名前だけを借りた例と考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "wikipedia-en-john-hawkins"
+  ],
+  "articleIds": []
+}

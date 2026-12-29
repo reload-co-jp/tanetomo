@@ -1,0 +1,174 @@
+{
+  "id": "record-of-ragnarok-okita-soji",
+  "slug": "record-of-ragnarok-okita-soji",
+  "name": "沖田総司",
+  "reading": "おきたそうじ",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "病のために戦場で死ねなかった剣士に、もう一度だけ舞台が与えられる。沖田総司が待ち望んだのは、神との真剣勝負だった。",
+    "claimIds": [
+      "record-of-ragnarok-okita-soji-w1",
+      "record-of-ragnarok-okita-soji-w2",
+      "record-of-ragnarok-okita-soji-o1",
+      "record-of-ragnarok-okita-soji-o2"
+    ]
+  },
+  "description": {
+    "text": "新選組一番隊組長で、第10回戦の人類側闘士。近藤勇とともに出番を待ち望む、幕末最強の剣士。",
+    "claimIds": [
+      "record-of-ragnarok-okita-soji-w1",
+      "record-of-ragnarok-okita-soji-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組の沖田本人として登場する。一番隊組長の立場や近藤勇との絆、病で終わった生涯を受け継ぎ、戦いの中で果てたいという願いを物語の軸にしている。",
+    "claimIds": [
+      "record-of-ragnarok-okita-soji-w1",
+      "record-of-ragnarok-okita-soji-w2",
+      "record-of-ragnarok-okita-soji-o1",
+      "record-of-ragnarok-okita-soji-o2",
+      "record-of-ragnarok-okita-soji-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "okita-soji",
+      "label": "新選組一番隊組長",
+      "inWork": {
+        "text": "新選組の一番隊組長で、幕末最強の剣士。",
+        "claimIds": ["record-of-ragnarok-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "新選組一番隊組長と撃剣師範を務めた。",
+        "claimIds": ["record-of-ragnarok-okita-soji-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "okita-soji",
+      "label": "病死の無念",
+      "inWork": {
+        "text": "病で散った最期を思い出し、出場を志願する。",
+        "claimIds": ["record-of-ragnarok-okita-soji-w2"]
+      },
+      "inMyth": {
+        "text": "戦いに加われないまま病死した。",
+        "claimIds": ["record-of-ragnarok-okita-soji-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の沖田は、近藤とともに戦うことも、近藤の死を見届けることもできなかった。作品は、二人が並んで試合を見守る場面で、その離れ離れの最期を埋めている。",
+      "claimIds": [
+        "record-of-ragnarok-okita-soji-w1",
+        "record-of-ragnarok-okita-soji-w2",
+        "record-of-ragnarok-okita-soji-o1",
+        "record-of-ragnarok-okita-soji-o2",
+        "record-of-ragnarok-okita-soji-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "新選組一番隊組長",
+        "claimIds": ["record-of-ragnarok-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "新選組一番隊組長",
+        "claimIds": ["record-of-ragnarok-okita-soji-o1"]
+      }
+    },
+    {
+      "label": "近藤勇",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "控室でともに観戦する",
+        "claimIds": ["record-of-ragnarok-okita-soji-w1"]
+      },
+      "inMyth": {
+        "text": "病のため離れたまま死に別れる",
+        "claimIds": ["record-of-ragnarok-okita-soji-o2"]
+      }
+    },
+    {
+      "label": "最期",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "病死の無念から出場を志願",
+        "claimIds": ["record-of-ragnarok-okita-soji-w2"]
+      },
+      "inMyth": {
+        "text": "慶応4年に病死",
+        "claimIds": ["record-of-ragnarok-okita-soji-o2"]
+      }
+    },
+    {
+      "label": "相手",
+      "verdict": "original",
+      "inWork": {
+        "text": "スサノヲと戦う",
+        "claimIds": ["record-of-ragnarok-okita-soji-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-okita-soji-w1",
+      "text": "沖田総司は新選組の一番隊組長で、幕末最強の剣士。近藤勇とともに控室でラグナロクを観戦し、自分の出番を待ち望んでいる。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「沖田総司」"
+    },
+    {
+      "id": "record-of-ragnarok-okita-soji-w2",
+      "text": "戦場ではなく病で散った自分の最期を思い出し、出場を志願して第10回戦でスサノヲと戦う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-okita-soji-o1",
+      "text": "沖田総司は九歳ごろに天然理心流の試衛館に入り、近藤勇や土方歳三と同門となった。新選組では一番隊組長と撃剣師範を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-okita-soji-o2",
+      "text": "沖田は病のため鳥羽・伏見の戦いに加われず、慶応4年（1868年）5月30日、近藤の処刑から約2か月後に病死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「病死」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-okita-soji-cmp",
+      "text": "「病死した天才剣士」という広く知られた像を、果たせなかった願いの物語として組み立て直している。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-ja-okita-soji"
+  ],
+  "articleIds": []
+}

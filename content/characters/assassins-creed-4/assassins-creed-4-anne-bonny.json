@@ -1,0 +1,175 @@
+{
+  "id": "assassins-creed-4-anne-bonny",
+  "slug": "assassins-creed-4-anne-bonny",
+  "name": "アン・ボニー",
+  "reading": "あんぼにー",
+  "workId": "assassins-creed-4",
+  "spoiler": "後半の展開",
+  "hook": {
+    "text": "酒場の給女から、海賊船の副官へ。記録がその後を伝えない女海賊に、『ブラック フラッグ』は新しい航海を用意した。",
+    "claimIds": [
+      "assassins-creed-4-anne-bonny-w1",
+      "assassins-creed-4-anne-bonny-w2",
+      "assassins-creed-4-anne-bonny-o1",
+      "assassins-creed-4-anne-bonny-o2"
+    ]
+  },
+  "description": {
+    "text": "ナッソーの酒場で働く女性。のちに主人公の船ジャックドー号の副官になる。",
+    "claimIds": [
+      "assassins-creed-4-anne-bonny-w1",
+      "assassins-creed-4-anne-bonny-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の女海賊アン・ボニー本人として登場する。ラカムやメアリとの縁は史実どおりだが、独身とするなど設定を変え、記録の途切れた先を描いている。",
+    "claimIds": [
+      "assassins-creed-4-anne-bonny-w1",
+      "assassins-creed-4-anne-bonny-w2",
+      "assassins-creed-4-anne-bonny-o1",
+      "assassins-creed-4-anne-bonny-o2",
+      "assassins-creed-4-anne-bonny-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "anne-bonny",
+      "label": "女海賊",
+      "inWork": {
+        "text": "ジャックドー号の副官として戦う。",
+        "claimIds": ["assassins-creed-4-anne-bonny-w2"]
+      },
+      "inMyth": {
+        "text": "ラカムの船で最後まで甲板に残って戦った。",
+        "claimIds": ["assassins-creed-4-anne-bonny-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "anne-bonny",
+      "label": "ラカムとメアリ",
+      "inWork": {
+        "text": "ラカムに口説かれ、メアリの死に深く傷つく。",
+        "claimIds": [
+          "assassins-creed-4-anne-bonny-w1",
+          "assassins-creed-4-anne-bonny-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "メアリ・リードとともにラカムの船で捕らえられた。",
+        "claimIds": ["assassins-creed-4-anne-bonny-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "『海賊史』は、処刑を免れた彼女のその後はわからないと結ぶ。作品はその空白を、主人公とともに海へ戻る物語で埋めた。",
+      "claimIds": [
+        "assassins-creed-4-anne-bonny-w1",
+        "assassins-creed-4-anne-bonny-w2",
+        "assassins-creed-4-anne-bonny-o1",
+        "assassins-creed-4-anne-bonny-o2",
+        "assassins-creed-4-anne-bonny-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "仲間",
+      "verdict": "common",
+      "inWork": {
+        "text": "ラカムとメアリ",
+        "claimIds": [
+          "assassins-creed-4-anne-bonny-w1",
+          "assassins-creed-4-anne-bonny-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "ラカムとメアリ",
+        "claimIds": ["assassins-creed-4-anne-bonny-o1"]
+      }
+    },
+    {
+      "label": "はじめの姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "酒場の独身の給女",
+        "claimIds": ["assassins-creed-4-anne-bonny-w1"]
+      },
+      "inMyth": {
+        "text": "ラカムの一味の海賊",
+        "claimIds": ["assassins-creed-4-anne-bonny-o1"]
+      }
+    },
+    {
+      "label": "その後",
+      "verdict": "original",
+      "inWork": {
+        "text": "ジャックドー号の副官になる",
+        "claimIds": ["assassins-creed-4-anne-bonny-w2"]
+      }
+    },
+    {
+      "label": "気性",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "悲しみから立ち直って戦う",
+        "claimIds": ["assassins-creed-4-anne-bonny-w2"]
+      },
+      "inMyth": {
+        "text": "ラカムを厳しくなじる",
+        "claimIds": ["assassins-creed-4-anne-bonny-o2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "assassins-creed-4-anne-bonny-w1",
+      "text": "アン・ボニーはナッソーの酒場「オールド・アヴェリー」の給女で、ラカムに口説かれる。史実と異なり、独身という設定になっている。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-4", "wikipedia-ja-assassins-creed-4"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-4-anne-bonny-w2",
+      "text": "メアリの死などで気力をなくすが、主人公と再会したのち、ジャックドー号の副官として彼の戦いに加わる。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-4", "wikipedia-ja-assassins-creed-4"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-4-anne-bonny-o1",
+      "text": "ラカムの船が捕らえられたとき、甲板に残ったのはメアリ・リードとアン・ボニーともう一人だけだった。危険な企てにこの二人ほど果敢な者はいなかったと証言された。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第7章に続くメアリ・リードの伝記"
+    },
+    {
+      "id": "assassins-creed-4-anne-bonny-o2",
+      "text": "アン・ボニーは処刑される前のラカムに、男らしく戦っていれば犬のように吊るされずに済んだものを、と言った。自身は出産まで獄に置かれて刑を何度も猶予され、その後の消息はわからないが、処刑はされなかった。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』アン・ボニーの伝記の末尾"
+    },
+    {
+      "id": "assassins-creed-4-anne-bonny-cmp",
+      "text": "消息不明という史実の余白を、物語の出番に変えた例である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-assassins-creed-4",
+    "wikipedia-ja-assassins-creed-4",
+    "johnson-general-history-pyrates"
+  ],
+  "articleIds": []
+}

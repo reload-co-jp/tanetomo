@@ -1,0 +1,36 @@
+{
+  "id": "modern-world",
+  "slug": "modern-world",
+  "name": "近代世界の人物",
+  "reading": "きんだいせかいのじんぶつ",
+  "region": "ヨーロッパ・アメリカ・中国",
+  "period": "19〜20世紀の人物。記録や報道、伝記が残る",
+  "description": "今も正体のわからない殺人犯ジャック・ザ・リッパー。交流の電気を広めた発明家ニコラ・テスラ。「白い死神」と呼ばれた狙撃手シモ・ヘイヘ。名前や呼び名が伝説のように語られる、近代の人々。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、記録や報道が多く残る近代の人物です。ただし、あだ名の由来や逸話には、宣伝や後世の創作が含まれることもあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "タネトモでは、確認できることと、広まった話や作品での姿を分けて紹介します。"
+    }
+  ],
+  "figureIds": [
+    "al-capone",
+    "chui-apoo",
+    "jack-the-ripper",
+    "nikola-tesla",
+    "simo-hayha"
+  ],
+  "storyIds": [],
+  "sourceIds": [
+    "wikipedia-en-al-capone",
+    "wikipedia-en-chui-apoo",
+    "wikipedia-en-jack-the-ripper",
+    "wikipedia-en-nikola-tesla",
+    "wikipedia-en-simo-hayha"
+  ],
+  "kind": "history",
+  "order": 61
+}

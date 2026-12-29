@@ -1,0 +1,203 @@
+{
+  "id": "kabukicho-sherlock-sherlock",
+  "slug": "kabukicho-sherlock-sherlock",
+  "name": "シャーロック・ホームズ",
+  "reading": "しゃーろっくほーむず",
+  "workId": "kabukicho-sherlock",
+  "hook": {
+    "text": "推理は、落語で語る。歌舞伎町の探偵長屋に住むシャーロックは、事件の真相を一席の噺にしてしまう変わり者である。",
+    "claimIds": [
+      "kabukicho-sherlock-sherlock-w1",
+      "kabukicho-sherlock-sherlock-w2",
+      "kabukicho-sherlock-sherlock-w3",
+      "kabukicho-sherlock-sherlock-o1",
+      "kabukicho-sherlock-sherlock-o2",
+      "kabukicho-sherlock-sherlock-o3"
+    ]
+  },
+  "description": {
+    "text": "落語好きの名探偵。歌舞伎町の探偵長屋に住み、「推理落語」で真相を語る。",
+    "claimIds": [
+      "kabukicho-sherlock-sherlock-w1",
+      "kabukicho-sherlock-sherlock-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "原作の名探偵と同じ名前、同じような才能と変わった性格をもつ人物。舞台を新宿區歌舞伎町に移し、落語という独自の表現を加えている。",
+    "claimIds": [
+      "kabukicho-sherlock-sherlock-w1",
+      "kabukicho-sherlock-sherlock-w2",
+      "kabukicho-sherlock-sherlock-w3",
+      "kabukicho-sherlock-sherlock-o1",
+      "kabukicho-sherlock-sherlock-o2",
+      "kabukicho-sherlock-sherlock-o3",
+      "kabukicho-sherlock-sherlock-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "sherlock-holmes",
+      "label": "名探偵",
+      "inWork": {
+        "text": "歌舞伎町の探偵長屋で探偵をしている。",
+        "claimIds": [
+          "kabukicho-sherlock-sherlock-w1",
+          "kabukicho-sherlock-sherlock-w3"
+        ]
+      },
+      "inMyth": {
+        "text": "世界でただ一人の「諮問探偵」だと名のる。",
+        "claimIds": ["kabukicho-sherlock-sherlock-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "sherlock-holmes",
+      "label": "推理力",
+      "inWork": {
+        "text": "明晰な頭脳をもち、変装も得意。",
+        "claimIds": ["kabukicho-sherlock-sherlock-w2"]
+      },
+      "inMyth": {
+        "text": "不可能を取り除けば真実が残ると説く。",
+        "claimIds": ["kabukicho-sherlock-sherlock-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作のホームズも、推理を人に語って驚かせることを好んだ。その語りの楽しさを、作品は落語という話芸に置きかえている。",
+      "claimIds": [
+        "kabukicho-sherlock-sherlock-w1",
+        "kabukicho-sherlock-sherlock-w2",
+        "kabukicho-sherlock-sherlock-w3",
+        "kabukicho-sherlock-sherlock-o1",
+        "kabukicho-sherlock-sherlock-o2",
+        "kabukicho-sherlock-sherlock-o3",
+        "kabukicho-sherlock-sherlock-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "職業",
+      "verdict": "common",
+      "inWork": {
+        "text": "探偵",
+        "claimIds": ["kabukicho-sherlock-sherlock-w1"]
+      },
+      "inMyth": {
+        "text": "諮問探偵",
+        "claimIds": ["kabukicho-sherlock-sherlock-o1"]
+      }
+    },
+    {
+      "label": "推理の披露",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "落語の形で語る",
+        "claimIds": ["kabukicho-sherlock-sherlock-w1"]
+      },
+      "inMyth": {
+        "text": "理屈をワトソンに説く",
+        "claimIds": ["kabukicho-sherlock-sherlock-o2"]
+      }
+    },
+    {
+      "label": "住まい",
+      "verdict": "different",
+      "inWork": {
+        "text": "歌舞伎町の探偵長屋",
+        "claimIds": ["kabukicho-sherlock-sherlock-w3"]
+      },
+      "inMyth": {
+        "text": "ベイカー街221B",
+        "claimIds": ["kabukicho-sherlock-sherlock-o3"]
+      }
+    },
+    {
+      "label": "経歴",
+      "verdict": "original",
+      "inWork": {
+        "text": "落語家に破門された",
+        "claimIds": ["kabukicho-sherlock-sherlock-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kabukicho-sherlock-sherlock-w1",
+      "text": "シャーロック・ホームズは落語好きな名探偵で、本作の主人公。推理を落語の形式で語り聞かせる「推理落語」を行う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-w2",
+      "text": "長屋の探偵の中で最も変わり者だが、非常に明晰な頭脳と推理力をもち、変装も得意。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-w3",
+      "text": "名家の出だが退屈して家を出て、歌舞伎町に流れ着いた。落語家に弟子入りしたが5年で破門され、探偵長屋で探偵業を始めた。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-kabukicho-sherlock",
+        "wikipedia-ja-kabukicho-sherlock"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-o1",
+      "text": "ホームズは『緋色の研究』で、自分を世界でただ一人の「諮問探偵」だと説明した。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第2章"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-o2",
+      "text": "ホームズはワトソンに、不可能なものを取り除けば、残ったものがどんなにありそうになくても真実のはずだと何度言ったことか、と語る。犯人は扉からも窓からも煙突からも来ておらず、部屋に隠れてもいなかったと続ける。",
+      "classification": "fact",
+      "sourceIds": ["doyle-sign-of-four"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『四つの署名』第6章"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-o3",
+      "text": "ワトソンは軍医としてアフガニスタンの戦争に従軍し、マイワンドの戦いで負傷してイギリスに帰国した。その後ホームズと知り合い、ベイカー街221Bで部屋を分け合った。",
+      "classification": "fact",
+      "sourceIds": ["doyle-study-in-scarlet"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『緋色の研究』第1部 第1章"
+    },
+    {
+      "id": "kabukicho-sherlock-sherlock-cmp",
+      "text": "語りの芸として推理を見せる発想は、探偵小説の「謎解きの場面」をよくとらえている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kabukicho-sherlock",
+    "wikipedia-ja-kabukicho-sherlock",
+    "doyle-study-in-scarlet",
+    "doyle-sign-of-four"
+  ],
+  "articleIds": []
+}

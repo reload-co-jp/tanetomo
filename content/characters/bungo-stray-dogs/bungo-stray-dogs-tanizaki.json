@@ -1,0 +1,183 @@
+{
+  "id": "bungo-stray-dogs-tanizaki",
+  "slug": "bungo-stray-dogs-tanizaki",
+  "name": "谷崎潤一郎",
+  "reading": "たにざきじゅんいちろう",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "静かに降る雪が、そこにいるはずの姿を消す。異能「細雪」は、姉妹の暮らしを描いた長編小説の題を、本物の雪に変えたもの。",
+    "claimIds": [
+      "bungo-stray-dogs-tanizaki-w1",
+      "bungo-stray-dogs-tanizaki-w2",
+      "bungo-stray-dogs-tanizaki-w3",
+      "bungo-stray-dogs-tanizaki-o1",
+      "bungo-stray-dogs-tanizaki-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社の社員。妹のナオミを大切にする18歳の少年で、雪の中に幻影を映す異能「細雪」をもつ。",
+    "claimIds": ["bungo-stray-dogs-tanizaki-w1", "bungo-stray-dogs-tanizaki-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・谷崎潤一郎と同じ。異能の名も小説『細雪』に由来する。",
+    "claimIds": ["bungo-stray-dogs-tanizaki-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "小説の題を、雪をスクリーンにして幻を映す異能に変えている。兄と妹の強い結びつきは、姉妹を描いた『細雪』や、妹の名のもとになった『痴人の愛』のナオミを思わせる。",
+    "claimIds": [
+      "bungo-stray-dogs-tanizaki-w1",
+      "bungo-stray-dogs-tanizaki-w2",
+      "bungo-stray-dogs-tanizaki-w3",
+      "bungo-stray-dogs-tanizaki-o1",
+      "bungo-stray-dogs-tanizaki-o2",
+      "bungo-stray-dogs-tanizaki-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "tanizaki-junichiro",
+      "label": "『細雪』の題",
+      "inWork": {
+        "text": "雪を降らせ、その空間に幻影を映す。",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w2"]
+      },
+      "inMyth": {
+        "text": "四姉妹の暮らしを描く小説の題。",
+        "claimIds": ["bungo-stray-dogs-tanizaki-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "tanizaki-junichiro",
+      "label": "きょうだいの物語",
+      "inWork": {
+        "text": "妹のナオミのためなら大胆になる。",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w1"]
+      },
+      "inMyth": {
+        "text": "雪子たち姉妹の縁談と暮らしを描く。",
+        "claimIds": [
+          "bungo-stray-dogs-tanizaki-o1",
+          "bungo-stray-dogs-tanizaki-o2"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "小説の「細雪」は物語全体を包む題名で、超常の力とは関係がない。作品はその言葉の美しさを、姿を隠す静かな力へと置きかえた。",
+      "claimIds": [
+        "bungo-stray-dogs-tanizaki-w1",
+        "bungo-stray-dogs-tanizaki-w2",
+        "bungo-stray-dogs-tanizaki-w3",
+        "bungo-stray-dogs-tanizaki-o1",
+        "bungo-stray-dogs-tanizaki-o2",
+        "bungo-stray-dogs-tanizaki-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "細雪",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "幻を映す雪",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w2"]
+      },
+      "inMyth": {
+        "text": "姉妹の物語の題",
+        "claimIds": ["bungo-stray-dogs-tanizaki-o1"]
+      }
+    },
+    {
+      "label": "家族",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "妹を強く思う兄",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w1"]
+      },
+      "inMyth": {
+        "text": "四人の姉妹",
+        "claimIds": ["bungo-stray-dogs-tanizaki-o1"]
+      }
+    },
+    {
+      "label": "意思表示",
+      "verdict": "different",
+      "inWork": {
+        "text": "妹のためには大胆に動く",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w1"]
+      },
+      "inMyth": {
+        "text": "雪子ははっきり返事をしない",
+        "claimIds": ["bungo-stray-dogs-tanizaki-o2"]
+      }
+    },
+    {
+      "label": "使い道",
+      "verdict": "original",
+      "inWork": {
+        "text": "潜入や暗殺に向いた力",
+        "claimIds": ["bungo-stray-dogs-tanizaki-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-tanizaki-w1",
+      "text": "谷崎潤一郎は武装探偵社に属する18歳の少年。常に妹のナオミと行動し、妹のこととなると大胆に動く。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-tanizaki-w2",
+      "text": "異能「細雪」は、周囲に雪を降らせ、その空間をスクリーンのようにして幻影を映す能力。直接の攻撃力はないが、潜入や暗殺に向いている。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-tanizaki-w3",
+      "text": "名前は谷崎潤一郎と同じで、異能の名はその小説に由来する。妹ナオミの名は『痴人の愛』の登場人物に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-tanizaki-o1",
+      "text": "『細雪』には鶴子・幸子・雪子・妙子の姉妹が登場する。",
+      "classification": "fact",
+      "sourceIds": ["tanizaki-sasameyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "下巻 冒頭近くの手紙の場面"
+    },
+    {
+      "id": "bungo-stray-dogs-tanizaki-o2",
+      "text": "雪子には縁談が持ち込まれるが、行くとも行かないともはっきりした返事をせず、「ふん」「はあ」と受け答えするだけである。",
+      "classification": "fact",
+      "sourceIds": ["tanizaki-sasameyuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "下巻 冒頭近く"
+    },
+    {
+      "id": "bungo-stray-dogs-tanizaki-cmp",
+      "text": "「細雪」という語の淡く消えやすい印象が、姿をくらます幻影の異能によく合っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "tanizaki-sasameyuki"
+  ],
+  "articleIds": []
+}

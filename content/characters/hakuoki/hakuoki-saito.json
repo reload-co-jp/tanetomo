@@ -1,0 +1,178 @@
+{
+  "id": "hakuoki-saito",
+  "slug": "hakuoki-saito",
+  "name": "斎藤一",
+  "reading": "さいとうはじめ",
+  "workId": "hakuoki",
+  "hook": {
+    "text": "寡黙で、左利きの居合の達人。『薄桜鬼』の斎藤一は、謎の多い史実の剣士を、静かな一匹狼として描いている。",
+    "claimIds": [
+      "hakuoki-saito-w1",
+      "hakuoki-saito-w2",
+      "hakuoki-saito-w3",
+      "hakuoki-saito-o1",
+      "hakuoki-saito-o2"
+    ]
+  },
+  "description": {
+    "text": "新選組三番組組長。寡黙で冷静な、左利きの居合の達人。",
+    "claimIds": ["hakuoki-saito-w1", "hakuoki-saito-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組の斎藤一本人として登場する。三番組組長の立場と剣の腕を受け継ぎ、武士としての生き方に悩む内面を描き加えている。",
+    "claimIds": [
+      "hakuoki-saito-w1",
+      "hakuoki-saito-w2",
+      "hakuoki-saito-w3",
+      "hakuoki-saito-o1",
+      "hakuoki-saito-o2",
+      "hakuoki-saito-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "saito-hajime",
+      "label": "三番組組長",
+      "inWork": {
+        "text": "新選組の三番組組長。",
+        "claimIds": ["hakuoki-saito-w1"]
+      },
+      "inMyth": {
+        "text": "新選組で三番隊組長などを務めた。",
+        "claimIds": ["hakuoki-saito-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "saito-hajime",
+      "label": "剣の腕",
+      "inWork": {
+        "text": "左利きの居合の達人。",
+        "claimIds": ["hakuoki-saito-w2"]
+      },
+      "inMyth": {
+        "text": "撃剣師範を務めた。",
+        "claimIds": ["hakuoki-saito-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の斎藤は明治まで生き、警察官になった。作品では、武士の時代の終わりにどう生きるかが彼の物語の中心になる。",
+      "claimIds": [
+        "hakuoki-saito-w1",
+        "hakuoki-saito-w2",
+        "hakuoki-saito-w3",
+        "hakuoki-saito-o1",
+        "hakuoki-saito-o2",
+        "hakuoki-saito-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "三番組組長",
+        "claimIds": ["hakuoki-saito-w1"]
+      },
+      "inMyth": {
+        "text": "三番隊組長",
+        "claimIds": ["hakuoki-saito-o1"]
+      }
+    },
+    {
+      "label": "剣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "左利きの居合の達人",
+        "claimIds": ["hakuoki-saito-w2"]
+      },
+      "inMyth": {
+        "text": "撃剣師範",
+        "claimIds": ["hakuoki-saito-o1"]
+      }
+    },
+    {
+      "label": "明治以後",
+      "verdict": "different",
+      "inWork": {
+        "text": "武士としての生き方を選び取る",
+        "claimIds": ["hakuoki-saito-w3"]
+      },
+      "inMyth": {
+        "text": "警察官となる",
+        "claimIds": ["hakuoki-saito-o2"]
+      }
+    },
+    {
+      "label": "好み",
+      "verdict": "original",
+      "inWork": {
+        "text": "石田散薬を好む",
+        "claimIds": ["hakuoki-saito-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "hakuoki-saito-w1",
+      "text": "斎藤一は新選組三番組組長で、最年少の幹部。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-saito-w2",
+      "text": "左利きの居合の達人。寡黙な一匹狼で、冷静な判断力をもつ。石田散薬を好む。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-saito-w3",
+      "text": "人として死ぬことよりも、力を得て生きることを選ぶなど、武士としての生き方が物語の中心になる。",
+      "classification": "creative",
+      "sourceIds": ["work-hakuoki", "wikipedia-ja-hakuoki"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-saito-o1",
+      "text": "斎藤一は新選組で四番隊組長、三番隊組長、撃剣師範などを務めた。戊辰戦争では旧幕府軍に従って新政府軍と戦った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-saito-o2",
+      "text": "斎藤は明治に藤田五郎と名を改め、警視庁の警察官となって西南戦争に加わった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、改名についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "hakuoki-saito-cmp",
+      "text": "左利きという設定は広く知られるが、史実としては議論のある話であり、創作のなかで定着した像といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-hakuoki",
+    "wikipedia-ja-hakuoki",
+    "wikipedia-ja-saito-hajime"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,177 @@
+{
+  "id": "sailor-moon-tsukino-usagi",
+  "slug": "sailor-moon-tsukino-usagi",
+  "name": "月野うさぎ／セーラームーン",
+  "reading": "つきのうさぎ",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "ドジで泣き虫な中学生の前世は、月の王女だった。月の女神が地上の美青年に恋をしたギリシャ神話は、うさぎと衛の恋によく似ている。",
+    "claimIds": [
+      "sailor-moon-tsukino-usagi-w1",
+      "sailor-moon-tsukino-usagi-w2",
+      "sailor-moon-tsukino-usagi-w3",
+      "sailor-moon-tsukino-usagi-o1",
+      "sailor-moon-tsukino-usagi-o2"
+    ]
+  },
+  "description": {
+    "text": "月を守護にもつセーラームーンに変身する、本作の主人公。月の王国の王女プリンセス・セレニティの生まれ変わり。",
+    "claimIds": ["sailor-moon-tsukino-usagi-w1", "sailor-moon-tsukino-usagi-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "月の女神セレネの恋物語を、月の王女と地球の王子の恋に置きかえている。中学生としての暮らしや、戦士として戦う役目は作品独自の設定。",
+    "claimIds": [
+      "sailor-moon-tsukino-usagi-w1",
+      "sailor-moon-tsukino-usagi-w2",
+      "sailor-moon-tsukino-usagi-w3",
+      "sailor-moon-tsukino-usagi-o1",
+      "sailor-moon-tsukino-usagi-o2",
+      "sailor-moon-tsukino-usagi-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "selene",
+      "label": "月の女神",
+      "inWork": {
+        "text": "月の王国の王女の生まれ変わり。",
+        "claimIds": ["sailor-moon-tsukino-usagi-w2"]
+      },
+      "inMyth": {
+        "text": "月そのものである女神セレネ。",
+        "claimIds": ["sailor-moon-tsukino-usagi-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "selene",
+      "label": "地上の美青年への恋",
+      "inWork": {
+        "text": "地球国の王子エンディミオンと結ばれる運命にある。",
+        "claimIds": ["sailor-moon-tsukino-usagi-w3"]
+      },
+      "inMyth": {
+        "text": "美しい人間エンデュミオンに恋をする。",
+        "claimIds": ["sailor-moon-tsukino-usagi-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話の恋は、相手が永遠に眠り続けることで時を止める。作品の恋は二人が生まれ変わり、時を越えて続いていく。",
+      "claimIds": [
+        "sailor-moon-tsukino-usagi-w1",
+        "sailor-moon-tsukino-usagi-w2",
+        "sailor-moon-tsukino-usagi-w3",
+        "sailor-moon-tsukino-usagi-o1",
+        "sailor-moon-tsukino-usagi-o2",
+        "sailor-moon-tsukino-usagi-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "月とのつながり",
+      "verdict": "common",
+      "inWork": {
+        "text": "月の王国の王女",
+        "claimIds": ["sailor-moon-tsukino-usagi-w2"]
+      },
+      "inMyth": {
+        "text": "月の女神",
+        "claimIds": ["sailor-moon-tsukino-usagi-o1"]
+      }
+    },
+    {
+      "label": "恋の相手",
+      "verdict": "common",
+      "inWork": {
+        "text": "エンディミオン",
+        "claimIds": ["sailor-moon-tsukino-usagi-w3"]
+      },
+      "inMyth": {
+        "text": "エンデュミオン",
+        "claimIds": ["sailor-moon-tsukino-usagi-o2"]
+      }
+    },
+    {
+      "label": "恋の結末",
+      "verdict": "different",
+      "inWork": {
+        "text": "生まれ変わって再び出会う",
+        "claimIds": ["sailor-moon-tsukino-usagi-w3"]
+      },
+      "inMyth": {
+        "text": "恋人は永遠に眠る",
+        "claimIds": ["sailor-moon-tsukino-usagi-o2"]
+      }
+    },
+    {
+      "label": "戦士の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "月を守護にもつ戦士に変身する",
+        "claimIds": ["sailor-moon-tsukino-usagi-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-tsukino-usagi-w1",
+      "text": "月野うさぎは、ドジで泣き虫な明るい少女。月を守護にもつ愛と正義の戦士セーラームーンに変身する、本作の主人公である。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-tsukino-usagi-w2",
+      "text": "月の王国「シルバー・ミレニアム」の王女プリンセス・セレニティの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-tsukino-usagi-w3",
+      "text": "恋人の地場衛は、地球国の王子プリンス・エンディミオンの生まれ変わりである。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-tsukino-usagi-o1",
+      "text": "テイアはヒュペリオンと結ばれ、太陽ヘリオス、月セレネ、曙エオスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』371–374行"
+    },
+    {
+      "id": "sailor-moon-tsukino-usagi-o2",
+      "text": "月の女神は、並外れて美しいエンデュミオンに恋をした。ゼウスが望むものを選ばせると、彼は不死不老のまま永遠に眠ることを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    },
+    {
+      "id": "sailor-moon-tsukino-usagi-cmp",
+      "text": "「セレニティ」の響きは月の女神セレネに近く、恋人の名エンディミオンとあわせて、神話の組み合わせを踏まえたものと考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "hesiod-theogony",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

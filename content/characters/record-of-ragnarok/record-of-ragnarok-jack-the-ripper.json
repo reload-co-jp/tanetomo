@@ -1,0 +1,177 @@
+{
+  "id": "record-of-ragnarok-jack-the-ripper",
+  "slug": "record-of-ragnarok-jack-the-ripper",
+  "name": "ジャック・ザ・リッパー",
+  "reading": "じゃっくざりっぱー",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "誰も正体を知らない殺人犯が、神の前では紳士を名のる。『終末のワルキューレ』は、史実の「空白」に一人の男の人生を書き込んだ。",
+    "claimIds": [
+      "record-of-ragnarok-jack-the-ripper-w1",
+      "record-of-ragnarok-jack-the-ripper-w2",
+      "record-of-ragnarok-jack-the-ripper-o1",
+      "record-of-ragnarok-jack-the-ripper-o2"
+    ]
+  },
+  "description": {
+    "text": "第4回戦の人類側闘士。モノクルをかけた老紳士の姿で、嘘と罠で相手を翻弄する「霧の殺人鬼」。",
+    "claimIds": [
+      "record-of-ragnarok-jack-the-ripper-w1",
+      "record-of-ragnarok-jack-the-ripper-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の未解決事件の犯人が、そのままの名で登場する。史実では不明の顔や生い立ちを補い、相手の感情を色として見る目など、独自の設定を加えている。",
+    "claimIds": [
+      "record-of-ragnarok-jack-the-ripper-w1",
+      "record-of-ragnarok-jack-the-ripper-w2",
+      "record-of-ragnarok-jack-the-ripper-o1",
+      "record-of-ragnarok-jack-the-ripper-o2",
+      "record-of-ragnarok-jack-the-ripper-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "jack-the-ripper",
+      "label": "ロンドンの殺人犯",
+      "inWork": {
+        "text": "霧の都ロンドンを恐怖に陥れた殺人鬼。",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w1"]
+      },
+      "inMyth": {
+        "text": "1888年のロンドンで起きた連続殺人の犯人。",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "jack-the-ripper",
+      "label": "正体と偽り",
+      "inWork": {
+        "text": "嘘を巧みに操り、相手を欺く。",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w1"]
+      },
+      "inMyth": {
+        "text": "正体は不明で、名も偽の手紙から広まったとされる。",
+        "claimIds": [
+          "record-of-ragnarok-jack-the-ripper-o1",
+          "record-of-ragnarok-jack-the-ripper-o2"
+        ]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実では、名前さえ本人のものか疑わしい。作品はその「偽り」を、嘘を武器にする闘士という個性へ変えている。",
+      "claimIds": [
+        "record-of-ragnarok-jack-the-ripper-w1",
+        "record-of-ragnarok-jack-the-ripper-w2",
+        "record-of-ragnarok-jack-the-ripper-o1",
+        "record-of-ragnarok-jack-the-ripper-o2",
+        "record-of-ragnarok-jack-the-ripper-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "舞台",
+      "verdict": "common",
+      "inWork": {
+        "text": "霧の都ロンドン",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w1"]
+      },
+      "inMyth": {
+        "text": "ロンドンのホワイトチャペル",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-o1"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "モノクルの老紳士",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w2"]
+      },
+      "inMyth": {
+        "text": "今も不明",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-o1"]
+      }
+    },
+    {
+      "label": "偽り",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "嘘と罠で相手を欺く",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w1"]
+      },
+      "inMyth": {
+        "text": "名は偽の手紙から広まった",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-o2"]
+      }
+    },
+    {
+      "label": "目",
+      "verdict": "original",
+      "inWork": {
+        "text": "相手の感情を色で見分ける",
+        "claimIds": ["record-of-ragnarok-jack-the-ripper-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-jack-the-ripper-w1",
+      "text": "ジャック・ザ・リッパーは第4回戦の人類側闘士。霧の都ロンドンを恐怖に陥れた殺人鬼で、嘘を巧みに操って相手を翻弄する。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「ジャック・ザ・リッパー」"
+    },
+    {
+      "id": "record-of-ragnarok-jack-the-ripper-w2",
+      "text": "モノクルをかけた老紳士の姿をし、右眼で相手の感情を色として見分ける。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-jack-the-ripper-o1",
+      "text": "ジャック・ザ・リッパーは、1888年にロンドンのホワイトチャペル地区とその周辺で活動した、正体不明の連続殺人犯である。事件は未解決のまま終わった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-jack-the-ripper"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-jack-the-ripper-o2",
+      "text": "「ジャック・ザ・リッパー」の名は、犯人を名のる「親愛なるボスへ」の手紙に由来する。手紙は偽物で、記者が書いたものとも考えられている。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-jack-the-ripper"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-jack-the-ripper-cmp",
+      "text": "正体が不明であることを、作者が自由に人物を作れる余白として生かしていると読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-en-jack-the-ripper"
+  ],
+  "articleIds": []
+}

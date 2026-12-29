@@ -1,0 +1,45 @@
+{
+  "id": "miyazawa-kenji",
+  "slug": "miyazawa-kenji",
+  "name": "宮沢賢治",
+  "reading": "みやざわけんじ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["詩人・童話作家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1896〜1933年。岩手出身の詩人・童話作家。『銀河鉄道の夜』『注文の多い料理店』のほか、手帳に残された「雨ニモマケズ」で知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "サウイフモノニ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「雨ニモマケズ」は、雨にも風にも負けない丈夫な体をもち、欲はなく、いつも静かに笑っている人の姿を書いた詩です。病気の子どもや疲れた母のもとへ行って助ける、質素な暮らしが描かれます。",
+      "claimIds": ["fg-miyazawa-kenji-1", "fg-miyazawa-kenji-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-miyazawa-kenji-1",
+      "text": "〔雨ニモマケズ〕は、雨や風、雪や夏の暑さにも負けない「丈夫ナカラダ」をもち、欲がなく、いつも静かに笑っている人を描く。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-ame-nimo-makezu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "fg-miyazawa-kenji-2",
+      "text": "その人は一日に玄米四合と味噌と少しの野菜を食べ、野原の小さな小屋に住み、病気の子どもの看病や疲れた母の手助けに行く。",
+      "classification": "fact",
+      "sourceIds": ["miyazawa-ame-nimo-makezu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "中盤"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["miyazawa-ame-nimo-makezu"]
+}

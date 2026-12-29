@@ -1,0 +1,48 @@
+{
+  "id": "chui-apoo",
+  "slug": "chui-apoo",
+  "name": "徐亞保（チュイ・アプー）",
+  "reading": "ちゅいあぷー",
+  "originalName": "徐亞保",
+  "alternativeNames": ["チュイ・アプー"],
+  "type": "historical",
+  "roles": ["海賊"],
+  "mythologyIds": ["modern-world"],
+  "description": "19世紀半ばの南シナ海で、50隻を超えるジャンク船を率いた清の海賊（？〜1851年）。十五仔（シャプ・ン・ツァイ）と並んで恐れられたが、イギリス艦隊に敗れた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "南シナ海の船団"
+    },
+    {
+      "type": "paragraph",
+      "text": "徐亞保は香港の東の大鵬湾一帯を拠点とした海賊です。1849年に二人のイギリス士官を殺害して懸賞金をかけられ、同じ年の秋、イギリス軍艦の攻撃で船団の多くを失いました。",
+      "claimIds": ["fg-chui-apoo-1", "fg-chui-apoo-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-chui-apoo-1",
+      "text": "徐亞保は、50隻を超えるジャンク船の船団を南シナ海で率いた清の海賊である。1849年にイギリス士官二人を殺害し、500ポンドの懸賞金をかけられた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-chui-apoo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-chui-apoo-2",
+      "text": "1849年秋、徐亞保の船団はイギリス艦隊に敗れた。1851年に捕らえられて終身流刑となったが、執行の前に獄中で命を絶った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-chui-apoo"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-chui-apoo"]
+}

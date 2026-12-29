@@ -1,0 +1,45 @@
+{
+  "id": "yumeno-kyusaku",
+  "slug": "yumeno-kyusaku",
+  "name": "夢野久作",
+  "reading": "ゆめのきゅうさく",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1889〜1936年。怪奇幻想の小説で知られる作家。長編『ドグラ・マグラ』は、記憶を失って精神病院で目覚めた青年をめぐる迷宮のような物語。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "記憶のない目覚め"
+    },
+    {
+      "type": "paragraph",
+      "text": "『ドグラ・マグラ』は、時計の音で目を覚ました「私」が、自分が誰かを思い出せない場面から始まります。作中には同じ題の書き物が現れ、題名は幻魔術や手品を指す方言だと説明されます。",
+      "claimIds": ["fg-yumeno-kyusaku-1", "fg-yumeno-kyusaku-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-yumeno-kyusaku-1",
+      "text": "『ドグラ・マグラ』の「私」は時計の音で目覚めるが、過去の記憶を失っており、自分のいる場所が監獄か精神病院かと疑う。",
+      "classification": "fact",
+      "sourceIds": ["yumeno-dogra-magra"],
+      "verificationStatus": "verified",
+      "sourceLocation": "冒頭"
+    },
+    {
+      "id": "fg-yumeno-kyusaku-2",
+      "text": "作中では「ドグラ・マグラ」という言葉が、切支丹伴天連の使う幻魔術を指した長崎地方の方言で、「堂廻目眩」「戸惑面喰」の字を当ててもよいと説明される。",
+      "classification": "fact",
+      "sourceIds": ["yumeno-dogra-magra"],
+      "verificationStatus": "verified",
+      "sourceLocation": "若林博士が「ドグラ・マグラ」の書き物を説明する場面"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["yumeno-dogra-magra"]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-dazai",
+  "slug": "bungo-stray-dogs-dazai",
+  "name": "太宰治",
+  "reading": "だざいおさむ",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "触れるだけで、どんな異能も消してしまう。笑顔を絶やさない太宰治の能力名は、人間への恐れを道化で隠した男の手記『人間失格』から取られている。",
+    "claimIds": [
+      "bungo-stray-dogs-dazai-w1",
+      "bungo-stray-dogs-dazai-w2",
+      "bungo-stray-dogs-dazai-w3",
+      "bungo-stray-dogs-dazai-o1",
+      "bungo-stray-dogs-dazai-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社の社員で、元ポートマフィア幹部。掴みどころのない笑顔の青年で、触れた異能を無効にする「人間失格」をもつ。",
+    "claimIds": ["bungo-stray-dogs-dazai-w1", "bungo-stray-dogs-dazai-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前も異能の名も、小説『人間失格』の作者・太宰治に由来する。",
+    "claimIds": ["bungo-stray-dogs-dazai-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "作者の名と代表作の題名を使い、「失格」という言葉を異能の無効化に読みかえている。笑みで本心を見せない人物像には、道化を演じた葉蔵の姿も重なる。",
+    "claimIds": [
+      "bungo-stray-dogs-dazai-w1",
+      "bungo-stray-dogs-dazai-w2",
+      "bungo-stray-dogs-dazai-w3",
+      "bungo-stray-dogs-dazai-o1",
+      "bungo-stray-dogs-dazai-o2",
+      "bungo-stray-dogs-dazai-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "dazai-osamu",
+      "label": "「人間失格」の題名",
+      "inWork": {
+        "text": "直接触れた異能を無効にする。",
+        "claimIds": ["bungo-stray-dogs-dazai-w2"]
+      },
+      "inMyth": {
+        "text": "葉蔵が、人間でなくなった自分に下した言葉。",
+        "claimIds": ["bungo-stray-dogs-dazai-o2"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "dazai-osamu",
+      "label": "笑顔の仮面",
+      "inWork": {
+        "text": "笑顔を絶やさず、掴みどころがない。",
+        "claimIds": ["bungo-stray-dogs-dazai-w1"]
+      },
+      "inMyth": {
+        "text": "人間への恐れを隠し、道化を演じる。",
+        "claimIds": ["bungo-stray-dogs-dazai-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "題名の言葉は、原典では自分自身への宣告であり、作品では相手の異能を打ち消す力になった。明るい表面と内側の隔たりという点では、二つの人物像は近い。",
+      "claimIds": [
+        "bungo-stray-dogs-dazai-w1",
+        "bungo-stray-dogs-dazai-w2",
+        "bungo-stray-dogs-dazai-w3",
+        "bungo-stray-dogs-dazai-o1",
+        "bungo-stray-dogs-dazai-o2",
+        "bungo-stray-dogs-dazai-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "言葉の向き",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "相手の異能を打ち消す",
+        "claimIds": ["bungo-stray-dogs-dazai-w2"]
+      },
+      "inMyth": {
+        "text": "自分を人間失格と呼ぶ",
+        "claimIds": ["bungo-stray-dogs-dazai-o2"]
+      }
+    },
+    {
+      "label": "ふるまい",
+      "verdict": "common",
+      "inWork": {
+        "text": "いつも笑顔で本心が見えない",
+        "claimIds": ["bungo-stray-dogs-dazai-w1"]
+      },
+      "inMyth": {
+        "text": "道化を演じて恐れを隠す",
+        "claimIds": ["bungo-stray-dogs-dazai-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "探偵社の切れ者",
+        "claimIds": ["bungo-stray-dogs-dazai-w1"]
+      },
+      "inMyth": {
+        "text": "脳病院に入れられる",
+        "claimIds": ["bungo-stray-dogs-dazai-o2"]
+      }
+    },
+    {
+      "label": "欠点",
+      "verdict": "original",
+      "inWork": {
+        "text": "自分に役立つ異能まで消してしまう",
+        "claimIds": ["bungo-stray-dogs-dazai-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-dazai-w1",
+      "text": "太宰治は武装探偵社に所属する22歳の男性。笑顔を絶やさず掴みどころがないが、頭が切れる。以前はポートマフィアの幹部だった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-dazai-w2",
+      "text": "異能「人間失格」は、直接触れたあらゆる異能を無効にする。本人の意思とは関係なく働き、自分に利のある異能まで打ち消してしまう。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-dazai-w3",
+      "text": "名前は小説家・太宰治と同じで、異能の名は同名の小説『人間失格』に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-dazai-o1",
+      "text": "『人間失格』の葉蔵は、人間への恐れを隠して道化を演じ、それによってわずかに人間とつながることができたと語る。",
+      "classification": "fact",
+      "sourceIds": ["dazai-ningen-shikkaku"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第一の手記"
+    },
+    {
+      "id": "bungo-stray-dogs-dazai-o2",
+      "text": "葉蔵は脳病院に入れられ、「人間、失格。もはや、自分は、完全に、人間で無くなりました」と記す。",
+      "classification": "fact",
+      "sourceIds": ["dazai-ningen-shikkaku"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第三の手記"
+    },
+    {
+      "id": "bungo-stray-dogs-dazai-cmp",
+      "text": "「人間」という資格を失う物語の題名を、「異能」という特別さを失わせる力に置きかえたものと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "dazai-ningen-shikkaku"
+  ],
+  "articleIds": []
+}

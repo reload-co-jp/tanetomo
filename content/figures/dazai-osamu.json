@@ -1,0 +1,45 @@
+{
+  "id": "dazai-osamu",
+  "slug": "dazai-osamu",
+  "name": "太宰治",
+  "reading": "だざいおさむ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1909〜1948年。『人間失格』『走れメロス』『斜陽』などで知られる小説家。『人間失格』は亡くなる年に発表された。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "道化を演じた男の手記"
+    },
+    {
+      "type": "paragraph",
+      "text": "『人間失格』は、「恥の多い生涯を送って来ました」と始まる大庭葉蔵の手記を中心とする小説です。葉蔵は人間を恐れ、道化を演じることでかろうじて人とつながろうとします。",
+      "claimIds": ["fg-dazai-osamu-1", "fg-dazai-osamu-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-dazai-osamu-1",
+      "text": "『人間失格』の葉蔵は、人間への恐れを隠して道化を演じ、それによってわずかに人間とつながることができたと語る。",
+      "classification": "fact",
+      "sourceIds": ["dazai-ningen-shikkaku"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第一の手記"
+    },
+    {
+      "id": "fg-dazai-osamu-2",
+      "text": "葉蔵は脳病院に入れられ、「人間、失格。もはや、自分は、完全に、人間で無くなりました」と記す。",
+      "classification": "fact",
+      "sourceIds": ["dazai-ningen-shikkaku"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第三の手記"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["dazai-ningen-shikkaku"]
+}

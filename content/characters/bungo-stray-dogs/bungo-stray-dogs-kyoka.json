@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-kyoka",
+  "slug": "bungo-stray-dogs-kyoka",
+  "name": "泉鏡花",
+  "reading": "いずみきょうか",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "電話の声に縛られた少女と、鐘の音に縛られた竜神。異能「夜叉白雪」の名をたどると、自由を奪われた姫の物語に行き着く。",
+    "claimIds": [
+      "bungo-stray-dogs-kyoka-w1",
+      "bungo-stray-dogs-kyoka-w2",
+      "bungo-stray-dogs-kyoka-w3",
+      "bungo-stray-dogs-kyoka-o1",
+      "bungo-stray-dogs-kyoka-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアで暗殺をしていた14歳の少女。白い甲冑武者姿の女性「夜叉白雪」を呼び出す異能をもつ。",
+    "claimIds": ["bungo-stray-dogs-kyoka-w1", "bungo-stray-dogs-kyoka-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は作家・泉鏡花と同じ。異能の名は『夜叉ヶ池』と、そこに登場する竜神・白雪姫に由来する。",
+    "claimIds": ["bungo-stray-dogs-kyoka-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "竜神・白雪姫の名を、少女が呼び出す異能の武者に与えている。原典の姫が鐘の約束に縛られるように、作品の「夜叉白雪」ははじめ電話の声にしか従わない。なお、実在の作家は男性だが、作品では少女として描かれる。",
+    "claimIds": [
+      "bungo-stray-dogs-kyoka-w1",
+      "bungo-stray-dogs-kyoka-w2",
+      "bungo-stray-dogs-kyoka-w3",
+      "bungo-stray-dogs-kyoka-o1",
+      "bungo-stray-dogs-kyoka-o2",
+      "bungo-stray-dogs-kyoka-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "izumi-kyoka",
+      "label": "夜叉ヶ池の白雪姫",
+      "inWork": {
+        "text": "仕込み杖を持つ女性「夜叉白雪」を呼び出す。",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2"]
+      },
+      "inMyth": {
+        "text": "夜叉ヶ池の主である竜神・白雪姫。",
+        "claimIds": ["bungo-stray-dogs-kyoka-o1"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "izumi-kyoka",
+      "label": "音による縛り",
+      "inWork": {
+        "text": "異能は携帯電話から聞こえる声だけに従っていた。",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2"]
+      },
+      "inMyth": {
+        "text": "鐘の音が、人間との約束を思い出させ続ける。",
+        "claimIds": ["bungo-stray-dogs-kyoka-o1", "bungo-stray-dogs-kyoka-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "名前だけでなく、「音によって力が縛られている」という構図も似ている。原典の姫は恋のために自由を望み、作品の鏡花は人を殺さない生き方を選ぼうとする。",
+      "claimIds": [
+        "bungo-stray-dogs-kyoka-w1",
+        "bungo-stray-dogs-kyoka-w2",
+        "bungo-stray-dogs-kyoka-w3",
+        "bungo-stray-dogs-kyoka-o1",
+        "bungo-stray-dogs-kyoka-o2",
+        "bungo-stray-dogs-kyoka-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "夜叉白雪",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2", "bungo-stray-dogs-kyoka-w3"]
+      },
+      "inMyth": {
+        "text": "夜叉ヶ池の白雪姫",
+        "claimIds": ["bungo-stray-dogs-kyoka-o1"]
+      }
+    },
+    {
+      "label": "縛るもの",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "携帯電話の声",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2"]
+      },
+      "inMyth": {
+        "text": "三度撞かれる鐘",
+        "claimIds": ["bungo-stray-dogs-kyoka-o1"]
+      }
+    },
+    {
+      "label": "正体",
+      "verdict": "different",
+      "inWork": {
+        "text": "異能で現れる甲冑武者",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2"]
+      },
+      "inMyth": {
+        "text": "池に棲む竜神",
+        "claimIds": ["bungo-stray-dogs-kyoka-o1"]
+      }
+    },
+    {
+      "label": "由来",
+      "verdict": "original",
+      "inWork": {
+        "text": "母から死の間際に譲られた異能",
+        "claimIds": ["bungo-stray-dogs-kyoka-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-kyoka-w1",
+      "text": "泉鏡花は和服姿の14歳の少女。孤児だったところをポートマフィアに拾われて殺人を重ねたが、のちに武装探偵社へ移る。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kyoka-w2",
+      "text": "異能「夜叉白雪」は、仕込み杖を持つ白い甲冑武者姿の女性を召喚する。母から死の間際に譲られたもので、探偵社に入る前は携帯電話から聞こえる指示にだけ従っていた。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kyoka-w3",
+      "text": "名前は泉鏡花と同じで、異能の名は『夜叉ヶ池』と、そこに登場する竜神・白雪姫に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-kyoka-o1",
+      "text": "『夜叉ヶ池』の白雪姫は夜叉ヶ池の主である。竜神は人間と約束を交わしており、人間は約束を忘れさせないため一昼夜に三度、鐘を撞き続けている。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "登場人物表、萩原晃が伝説を語る場面"
+    },
+    {
+      "id": "bungo-stray-dogs-kyoka-o2",
+      "text": "白雪姫は剣ヶ峰千蛇ヶ池の若君に焦がれているが、鐘が撞かれるかぎり、人間との約束のために思いどおりに動けない。",
+      "classification": "fact",
+      "sourceIds": ["kyoka-yashagaike"],
+      "verificationStatus": "verified",
+      "sourceLocation": "池の眷属たちの場面"
+    },
+    {
+      "id": "bungo-stray-dogs-kyoka-cmp",
+      "text": "鐘と電話はどちらも、力ある存在を外から縛る「音」であり、設定の重なりと読むことができる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "kyoka-yashagaike"
+  ],
+  "articleIds": []
+}

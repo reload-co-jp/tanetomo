@@ -1,0 +1,45 @@
+{
+  "id": "sakaguchi-ango",
+  "slug": "sakaguchi-ango",
+  "name": "坂口安吾",
+  "reading": "さかぐちあんご",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家・評論家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1906〜1955年。「堕落論」「白痴」などで知られる作家。1946年に発表した「堕落論」は、敗戦直後の人々に強い印象を残した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "生きよ堕ちよ"
+    },
+    {
+      "type": "paragraph",
+      "text": "「堕落論」は、義士も聖女も堕落するもので、それを防ぐことはできないと説きます。人間は変わったのではなく人間へ戻ってきたのだとして、「生きよ堕ちよ」と呼びかけます。",
+      "claimIds": ["fg-sakaguchi-ango-1", "fg-sakaguchi-ango-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-sakaguchi-ango-1",
+      "text": "「堕落論」は「人間は堕落する。義士も聖女も堕落する」と述べ、それを防ぐことも、防ぐことで人を救うこともできないと説く。",
+      "classification": "fact",
+      "sourceIds": ["ango-darakuron"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤"
+    },
+    {
+      "id": "fg-sakaguchi-ango-2",
+      "text": "「堕落論」は、堕落という母胎によって初めて人間が誕生したとし、「生きよ堕ちよ」と呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["ango-darakuron"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["ango-darakuron"]
+}

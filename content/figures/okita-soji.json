@@ -1,0 +1,47 @@
+{
+  "id": "okita-soji",
+  "slug": "okita-soji",
+  "name": "沖田総司",
+  "reading": "おきたそうじ",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["武士", "新選組一番隊組長"],
+  "mythologyIds": ["modern-japan"],
+  "description": "幕末の新選組一番隊組長（1842年または1844年〜1868年）。天然理心流の道場・試衛館で近藤勇らと剣を学び、若くして塾頭を務めた。肺結核のため、近藤の死の約2か月後に江戸で没した。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "病に倒れた剣士"
+    },
+    {
+      "type": "paragraph",
+      "text": "沖田は九歳ごろに試衛館へ入り、のちに新選組一番隊組長となりました。踏み込みの音が一度しかしない間に三度突いたという「三段突き」の話が伝わります。病が重くなって戦線を離れ、慶応4年5月30日に亡くなりました。",
+      "claimIds": ["fg-okita-soji-1", "fg-okita-soji-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-okita-soji-1",
+      "text": "沖田総司は九歳ごろに天然理心流の試衛館に入り、近藤勇や土方歳三と同門となった。新選組では一番隊組長と撃剣師範を務めた。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「生涯」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-okita-soji-2",
+      "text": "沖田は病のため鳥羽・伏見の戦いに加われず、慶応4年（1868年）5月30日、近藤の処刑から約2か月後に病死した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-okita-soji"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「病死」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-ja-okita-soji"]
+}

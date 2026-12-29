@@ -1,0 +1,48 @@
+{
+  "id": "william-kidd",
+  "slug": "william-kidd",
+  "name": "ウィリアム・キッド",
+  "reading": "うぃりあむきっど",
+  "originalName": "William Kidd",
+  "alternativeNames": ["キャプテン・キッド"],
+  "type": "historical",
+  "roles": ["私掠船長", "海賊"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "「キャプテン・キッド」の名で知られるスコットランド生まれの私掠船長（1645年頃〜1701年）。海賊を捕らえる任務を受けて出航したが、自分が海賊として裁かれ、ロンドンで処刑された。隠した財宝の伝説が広く語られている。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "海賊狩りから海賊へ"
+    },
+    {
+      "type": "paragraph",
+      "text": "キッドは1695年に海賊とフランス船を討つ任務を受け、翌年アドベンチャー・ギャレー号で出航しました。しかし1698年にクェダ・マーチャント号を捕らえたことなどから海賊とされ、裁判の末に処刑されます。死後は財宝を埋めたという話が広まりました。",
+      "claimIds": ["fg-william-kidd-1", "fg-william-kidd-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-william-kidd-1",
+      "text": "キッドは1695年に海賊と敵国フランスの船を討つ任務を受け、翌年アドベンチャー・ギャレー号で出航した。1698年に大型船クェダ・マーチャント号を捕らえたが、海賊と非難され、逮捕された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "fg-william-kidd-2",
+      "text": "キッドはロンドンで裁かれて1701年に絞首刑となった。死後、埋めた財宝を残したという話が広まり、多くの宝探しを生んだ。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-william-kidd"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["wikipedia-en-william-kidd"]
+}

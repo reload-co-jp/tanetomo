@@ -1,0 +1,190 @@
+{
+  "id": "rurouni-kenshin-saito-hajime",
+  "slug": "rurouni-kenshin-saito-hajime",
+  "name": "斎藤一",
+  "reading": "さいとうはじめ",
+  "workId": "rurouni-kenshin",
+  "hook": {
+    "text": "「悪・即・斬」。新選組が消えたあとも、その正義だけを抱えて生きる男がいる。明治の警官・藤田五郎の正体は、史実どおり斎藤一である。",
+    "claimIds": [
+      "rurouni-kenshin-saito-hajime-w1",
+      "rurouni-kenshin-saito-hajime-w2",
+      "rurouni-kenshin-saito-hajime-w3",
+      "rurouni-kenshin-saito-hajime-o1",
+      "rurouni-kenshin-saito-hajime-o2"
+    ]
+  },
+  "description": {
+    "text": "元新選組三番隊組長で、明治政府の警官。剣心の幕末時代からの宿敵。",
+    "claimIds": [
+      "rurouni-kenshin-saito-hajime-w1",
+      "rurouni-kenshin-saito-hajime-w2"
+    ]
+  },
+  "nameOrigin": {
+    "text": "維新後の名「藤田五郎」は、史実の斎藤が名のった名と同じ。",
+    "claimIds": ["rurouni-kenshin-saito-hajime-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "新選組の生き残りの斎藤一本人として登場する。警察官となって藤田五郎と名のった史実を土台に、剣心との因縁や「悪・即・斬」の信念を加えている。",
+    "claimIds": [
+      "rurouni-kenshin-saito-hajime-w1",
+      "rurouni-kenshin-saito-hajime-w2",
+      "rurouni-kenshin-saito-hajime-w3",
+      "rurouni-kenshin-saito-hajime-o1",
+      "rurouni-kenshin-saito-hajime-o2",
+      "rurouni-kenshin-saito-hajime-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "saito-hajime",
+      "label": "新選組三番隊組長",
+      "inWork": {
+        "text": "元新選組三番隊組長。",
+        "claimIds": ["rurouni-kenshin-saito-hajime-w1"]
+      },
+      "inMyth": {
+        "text": "三番隊組長などを務めた。",
+        "claimIds": ["rurouni-kenshin-saito-hajime-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "saito-hajime",
+      "label": "警官になった剣士",
+      "inWork": {
+        "text": "維新後は警官となり、藤田五郎と名のる。",
+        "claimIds": [
+          "rurouni-kenshin-saito-hajime-w1",
+          "rurouni-kenshin-saito-hajime-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "藤田五郎と名を改め、警視庁の警察官となる。",
+        "claimIds": ["rurouni-kenshin-saito-hajime-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "敗れた側の剣士が、勝った側の政府に仕えている。史実のこの逆転を、作品は「正義は変わらない」という信念で説明してみせた。",
+      "claimIds": [
+        "rurouni-kenshin-saito-hajime-w1",
+        "rurouni-kenshin-saito-hajime-w2",
+        "rurouni-kenshin-saito-hajime-w3",
+        "rurouni-kenshin-saito-hajime-o1",
+        "rurouni-kenshin-saito-hajime-o2",
+        "rurouni-kenshin-saito-hajime-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "経歴",
+      "verdict": "common",
+      "inWork": {
+        "text": "新選組から警官へ",
+        "claimIds": [
+          "rurouni-kenshin-saito-hajime-w1",
+          "rurouni-kenshin-saito-hajime-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "新選組から警察官へ",
+        "claimIds": [
+          "rurouni-kenshin-saito-hajime-o1",
+          "rurouni-kenshin-saito-hajime-o2"
+        ]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "藤田五郎",
+        "claimIds": ["rurouni-kenshin-saito-hajime-w2"]
+      },
+      "inMyth": {
+        "text": "藤田五郎",
+        "claimIds": ["rurouni-kenshin-saito-hajime-o2"]
+      }
+    },
+    {
+      "label": "信念",
+      "verdict": "original",
+      "inWork": {
+        "text": "「悪・即・斬」",
+        "claimIds": ["rurouni-kenshin-saito-hajime-w3"]
+      }
+    },
+    {
+      "label": "剣心との因縁",
+      "verdict": "original",
+      "inWork": {
+        "text": "幕末からの宿敵",
+        "claimIds": ["rurouni-kenshin-saito-hajime-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rurouni-kenshin-saito-hajime-w1",
+      "text": "斎藤一は元新選組三番隊組長で、維新後は明治政府の警官（警部補）である。",
+      "classification": "creative",
+      "sourceIds": ["work-rurouni-kenshin", "wikipedia-ja-rurouni-kenshin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-saito-hajime-w2",
+      "text": "維新後は「藤田五郎」と名を改めている。",
+      "classification": "creative",
+      "sourceIds": ["work-rurouni-kenshin", "wikipedia-ja-rurouni-kenshin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-saito-hajime-w3",
+      "text": "幕末からの剣心の宿敵で、悪を即座に絶つ「悪・即・斬」の正義を信念とする。",
+      "classification": "creative",
+      "sourceIds": ["work-rurouni-kenshin", "wikipedia-ja-rurouni-kenshin"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-saito-hajime-o1",
+      "text": "斎藤一は新選組で四番隊組長、三番隊組長、撃剣師範などを務めた。戊辰戦争では旧幕府軍に従って新政府軍と戦った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-saito-hajime-o2",
+      "text": "斎藤は明治に藤田五郎と名を改め、警視庁の警察官となって西南戦争に加わった。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-saito-hajime"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、改名についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "rurouni-kenshin-saito-hajime-cmp",
+      "text": "幕末と明治の両方を生きた実在の剣士がいたからこそ、剣心の過去と現在をつなぐ役が成り立っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-rurouni-kenshin",
+    "wikipedia-ja-rurouni-kenshin",
+    "wikipedia-ja-saito-hajime"
+  ],
+  "articleIds": []
+}

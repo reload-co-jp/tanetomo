@@ -1,0 +1,46 @@
+{
+  "id": "selene",
+  "slug": "selene",
+  "name": "セレネ",
+  "reading": "せれね",
+  "originalName": "Σελήνη",
+  "alternativeNames": ["ルナ"],
+  "type": "god",
+  "roles": ["月の女神"],
+  "mythologyIds": ["greek"],
+  "description": "ギリシャ神話の月の女神。太陽神ヘリオス、曙の女神エオスのきょうだい。美しい人間エンデュミオンに恋をした話で知られる。ローマ神話のルナにあたる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "眠る美青年に恋した月"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスは、セレネをヒュペリオンとテイアの娘とします。アポロドロスによれば、月の女神は並外れて美しいエンデュミオンに恋をしました。ゼウスから望みを選ぶことを許された彼は、不死不老のまま永遠に眠り続けることを選びます。",
+      "claimIds": ["fg-selene-1", "fg-selene-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-selene-1",
+      "text": "テイアはヒュペリオンと結ばれ、太陽ヘリオス、月セレネ、曙エオスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』371–374行"
+    },
+    {
+      "id": "fg-selene-2",
+      "text": "月の女神は、並外れて美しいエンデュミオンに恋をした。ゼウスが望むものを選ばせると、彼は不死不老のまま永遠に眠ることを選んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "1.7.5"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["hesiod-theogony", "apollodorus-library"]
+}

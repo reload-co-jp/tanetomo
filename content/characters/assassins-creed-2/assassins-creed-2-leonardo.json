@@ -1,0 +1,164 @@
+{
+  "id": "assassins-creed-2-leonardo",
+  "slug": "assassins-creed-2-leonardo",
+  "name": "レオナルド・ダ・ヴィンチ",
+  "reading": "れおなるどだゔぃんち",
+  "workId": "assassins-creed-2",
+  "hook": {
+    "text": "暗殺者の武器を作っていたのは、モナ・リザの画家だった。『アサシン クリード II』は、万能の天才を主人公の頼れる親友として描く。",
+    "claimIds": [
+      "assassins-creed-2-leonardo-w1",
+      "assassins-creed-2-leonardo-w2",
+      "assassins-creed-2-leonardo-o1",
+      "assassins-creed-2-leonardo-o2"
+    ]
+  },
+  "description": {
+    "text": "主人公エツィオの親友。古い写本を解読し、武器や道具を作って助ける芸術家・発明家。",
+    "claimIds": [
+      "assassins-creed-2-leonardo-w1",
+      "assassins-creed-2-leonardo-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "実在の芸術家レオナルド本人として登場する。画家であり技術者でもあった万能の人という像を生かし、アサシンの武器を作る役目を与えている。",
+    "claimIds": [
+      "assassins-creed-2-leonardo-w1",
+      "assassins-creed-2-leonardo-w2",
+      "assassins-creed-2-leonardo-o1",
+      "assassins-creed-2-leonardo-o2",
+      "assassins-creed-2-leonardo-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "leonardo-da-vinci",
+      "label": "芸術家",
+      "inWork": {
+        "text": "ルネサンスを代表する芸術家・発明家。",
+        "claimIds": ["assassins-creed-2-leonardo-w1"]
+      },
+      "inMyth": {
+        "text": "モナ・リザの肖像を描いた画家。",
+        "claimIds": ["assassins-creed-2-leonardo-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "leonardo-da-vinci",
+      "label": "人を引きつける人柄",
+      "inWork": {
+        "text": "エツィオに助けられたことから親友になる。",
+        "claimIds": ["assassins-creed-2-leonardo-w2"]
+      },
+      "inMyth": {
+        "text": "描くあいだ、楽士や道化を呼んでモナ・リザを楽しませた。",
+        "claimIds": ["assassins-creed-2-leonardo-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ヴァザーリの伝えるレオナルドは、王に愛された宮廷の芸術家である。作品では、裏の世界で戦う若者をこっそり支える協力者になっている。",
+      "claimIds": [
+        "assassins-creed-2-leonardo-w1",
+        "assassins-creed-2-leonardo-w2",
+        "assassins-creed-2-leonardo-o1",
+        "assassins-creed-2-leonardo-o2",
+        "assassins-creed-2-leonardo-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "仕事",
+      "verdict": "common",
+      "inWork": {
+        "text": "芸術家・発明家",
+        "claimIds": ["assassins-creed-2-leonardo-w1"]
+      },
+      "inMyth": {
+        "text": "モナ・リザの画家",
+        "claimIds": ["assassins-creed-2-leonardo-o1"]
+      }
+    },
+    {
+      "label": "後ろ盾",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "エツィオの母が援助する",
+        "claimIds": ["assassins-creed-2-leonardo-w1"]
+      },
+      "inMyth": {
+        "text": "フランス王に看取られたと伝わる",
+        "claimIds": ["assassins-creed-2-leonardo-o2"]
+      }
+    },
+    {
+      "label": "発明",
+      "verdict": "original",
+      "inWork": {
+        "text": "隠し武器を作る",
+        "claimIds": ["assassins-creed-2-leonardo-w2"]
+      }
+    },
+    {
+      "label": "親友",
+      "verdict": "original",
+      "inWork": {
+        "text": "アサシンのエツィオ",
+        "claimIds": ["assassins-creed-2-leonardo-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "assassins-creed-2-leonardo-w1",
+      "text": "レオナルド・ダ・ヴィンチはルネサンスを代表する芸術家・発明家で、エツィオの母マリアが援助する芸術家の一人。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-2", "wikipedia-ja-assassins-creed-2"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-2-leonardo-w2",
+      "text": "エツィオの装備を修理した際に番兵から守られたことをきっかけに親友となる。写本を解読し、毒の刃や銃などの武器で彼を助ける。",
+      "classification": "creative",
+      "sourceIds": ["work-assassins-creed-2", "wikipedia-ja-assassins-creed-2"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "assassins-creed-2-leonardo-o1",
+      "text": "レオナルドはフランチェスコ・デル・ジョコンドの妻モナ・リザの肖像を4年かけて描き、未完のまま残した。描く間は歌い手や楽士、道化を呼んで彼女を楽しませ、憂いを帯びた表情にならないようにした。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    },
+    {
+      "id": "assassins-creed-2-leonardo-o2",
+      "text": "臨終の床で、フランソワ1世がレオナルドの頭を両腕で抱き、レオナルドは王の腕の中で息を引き取ったと記される。",
+      "classification": "fact",
+      "sourceIds": ["vasari-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『美術家列伝』レオナルド・ダ・ヴィンチ伝"
+    },
+    {
+      "id": "assassins-creed-2-leonardo-cmp",
+      "text": "発明の才で知られる人物だからこそ、仕掛け武器の作り手という役が自然に受け入れられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-assassins-creed-2",
+    "wikipedia-ja-assassins-creed-2",
+    "vasari-lives"
+  ],
+  "articleIds": []
+}

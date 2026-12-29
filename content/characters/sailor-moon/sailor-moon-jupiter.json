@@ -1,0 +1,165 @@
+{
+  "id": "sailor-moon-jupiter",
+  "slug": "sailor-moon-jupiter",
+  "name": "木野まこと／セーラージュピター",
+  "reading": "きのまこと",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "木星の戦士なのに、使うのは雷。その理由は、木星の名のもとになった神が、雷を操る神々の王だからである。",
+    "claimIds": [
+      "sailor-moon-jupiter-w1",
+      "sailor-moon-jupiter-w2",
+      "sailor-moon-jupiter-o1",
+      "sailor-moon-jupiter-o2"
+    ]
+  },
+  "description": {
+    "text": "木星を守護にもつ「保護の戦士」セーラージュピターに変身する、男勝りな怪力少女。",
+    "claimIds": ["sailor-moon-jupiter-w1", "sailor-moon-jupiter-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "守護星ジュピターの名はゼウスにあたるローマの神に由来し、雷の力もこの神から受け継いでいる。",
+    "claimIds": [
+      "sailor-moon-jupiter-w1",
+      "sailor-moon-jupiter-w2",
+      "sailor-moon-jupiter-o1",
+      "sailor-moon-jupiter-o2",
+      "sailor-moon-jupiter-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "zeus",
+      "label": "雷",
+      "inWork": {
+        "text": "「雷の星・木星」を守護にもつ。",
+        "claimIds": ["sailor-moon-jupiter-w2"]
+      },
+      "inMyth": {
+        "text": "キュクロプスから雷鳴と稲妻と雷霆を与えられた。",
+        "claimIds": ["sailor-moon-jupiter-o1"]
+      }
+    },
+    {
+      "aspect": "name",
+      "figureId": "zeus",
+      "label": "木星の名",
+      "inWork": {
+        "text": "守護星は木星。",
+        "claimIds": ["sailor-moon-jupiter-w2"]
+      },
+      "inMyth": {
+        "text": "天空を割り当てられた神ゼウス。",
+        "claimIds": ["sailor-moon-jupiter-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ゼウスは神々を支配する王である。まことは王としてではなく、仲間を守る「保護の戦士」としてその力を使う。",
+      "claimIds": [
+        "sailor-moon-jupiter-w1",
+        "sailor-moon-jupiter-w2",
+        "sailor-moon-jupiter-o1",
+        "sailor-moon-jupiter-o2",
+        "sailor-moon-jupiter-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "木星",
+        "claimIds": ["sailor-moon-jupiter-w2"]
+      },
+      "inMyth": {
+        "text": "天空の神ゼウス",
+        "claimIds": ["sailor-moon-jupiter-o2"]
+      }
+    },
+    {
+      "label": "雷",
+      "verdict": "common",
+      "inWork": {
+        "text": "雷の星",
+        "claimIds": ["sailor-moon-jupiter-w2"]
+      },
+      "inMyth": {
+        "text": "雷鳴と稲妻と雷霆",
+        "claimIds": ["sailor-moon-jupiter-o1"]
+      }
+    },
+    {
+      "label": "役目",
+      "verdict": "different",
+      "inWork": {
+        "text": "保護の戦士",
+        "claimIds": ["sailor-moon-jupiter-w2"]
+      },
+      "inMyth": {
+        "text": "天空の支配者",
+        "claimIds": ["sailor-moon-jupiter-o2"]
+      }
+    },
+    {
+      "label": "怪力",
+      "verdict": "original",
+      "inWork": {
+        "text": "男勝りな怪力少女",
+        "claimIds": ["sailor-moon-jupiter-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-jupiter-w1",
+      "text": "木野まことは、男勝りな怪力少女。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-jupiter-w2",
+      "text": "雷の星・木星を守護にもつ保護の戦士セーラージュピターに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-jupiter-o1",
+      "text": "ティタンとの戦いに際し、キュクロプスたちはゼウスに雷鳴と稲妻と雷霆を、プルトン（ハデス）に兜を、ポセイドンに三叉の矛を与えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "sailor-moon-jupiter-o2",
+      "text": "ティタンに勝ったのち、神々はくじを引き、ゼウスは天空、ポセイドンは海、プルトン（ハデス）は冥界の支配を割り当てられた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "sailor-moon-jupiter-cmp",
+      "text": "木星の英語名ジュピターは、ゼウスにあたるローマの神ユピテルに由来する。「木」の字と「雷」の神話を両方生かした、漢字と神話の二重の由来をもつ戦士といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "apollodorus-library"
+  ],
+  "articleIds": []
+}

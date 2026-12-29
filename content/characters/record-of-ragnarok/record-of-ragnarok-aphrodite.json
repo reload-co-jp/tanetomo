@@ -1,0 +1,175 @@
+{
+  "id": "record-of-ragnarok-aphrodite",
+  "slug": "record-of-ragnarok-aphrodite",
+  "name": "アフロディテ",
+  "reading": "あふろでぃて",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "『イリアス』で「戦いは任せておけ」と諭された美の女神が、人類滅亡に賛成票を投じる。『終末のワルキューレ』のアフロディテは、甘いほほえみの裏に冷たい裁きをもつ。",
+    "claimIds": [
+      "record-of-ragnarok-aphrodite-w1",
+      "record-of-ragnarok-aphrodite-w2",
+      "record-of-ragnarok-aphrodite-o1",
+      "record-of-ragnarok-aphrodite-o2"
+    ]
+  },
+  "description": {
+    "text": "ギリシャの美の女神。従者たちを従えてラグナロクを見守り、人類の滅亡に賛成する。",
+    "claimIds": [
+      "record-of-ragnarok-aphrodite-w1",
+      "record-of-ragnarok-aphrodite-w2"
+    ]
+  },
+  "relation": {
+    "type": "same",
+    "text": "ギリシャ神話のアフロディテ本人として登場する。美と愛の女神としての魅力を誇張しつつ、人類を害とみなす冷徹な考えを加えている。",
+    "claimIds": [
+      "record-of-ragnarok-aphrodite-w1",
+      "record-of-ragnarok-aphrodite-w2",
+      "record-of-ragnarok-aphrodite-o1",
+      "record-of-ragnarok-aphrodite-o2",
+      "record-of-ragnarok-aphrodite-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "aphrodite",
+      "label": "美の女神",
+      "inWork": {
+        "text": "「美の女神」として妖艶な姿で現れる。",
+        "claimIds": ["record-of-ragnarok-aphrodite-w1"]
+      },
+      "inMyth": {
+        "text": "愛とほほえみを受けもつ女神。",
+        "claimIds": ["record-of-ragnarok-aphrodite-o1"]
+      }
+    },
+    {
+      "aspect": "appearance",
+      "figureId": "aphrodite",
+      "label": "人を従える美しさ",
+      "inWork": {
+        "text": "屈強な従者たちに体を支えさせる。",
+        "claimIds": ["record-of-ragnarok-aphrodite-w1"]
+      },
+      "inMyth": {
+        "text": "上陸した足もとに草が生える、美しい女神。",
+        "claimIds": ["record-of-ragnarok-aphrodite-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典のアフロディテは人間の恋に深く関わる女神である。作品では、その人間を世界を滅ぼす災いと断じ、離れたところから裁く側に立つ。",
+      "claimIds": [
+        "record-of-ragnarok-aphrodite-w1",
+        "record-of-ragnarok-aphrodite-w2",
+        "record-of-ragnarok-aphrodite-o1",
+        "record-of-ragnarok-aphrodite-o2",
+        "record-of-ragnarok-aphrodite-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役割",
+      "verdict": "common",
+      "inWork": {
+        "text": "美の女神",
+        "claimIds": ["record-of-ragnarok-aphrodite-w1"]
+      },
+      "inMyth": {
+        "text": "愛と美の女神",
+        "claimIds": ["record-of-ragnarok-aphrodite-o1"]
+      }
+    },
+    {
+      "label": "戦い",
+      "verdict": "different",
+      "inWork": {
+        "text": "「戦の女神」ともされる",
+        "claimIds": ["record-of-ragnarok-aphrodite-w1"]
+      },
+      "inMyth": {
+        "text": "戦いは任せるよう諭される",
+        "claimIds": ["record-of-ragnarok-aphrodite-o2"]
+      }
+    },
+    {
+      "label": "人間への態度",
+      "verdict": "different",
+      "inWork": {
+        "text": "滅亡に賛成する",
+        "claimIds": ["record-of-ragnarok-aphrodite-w2"]
+      },
+      "inMyth": {
+        "text": "人にも愛と喜びをもたらす",
+        "claimIds": ["record-of-ragnarok-aphrodite-o1"]
+      }
+    },
+    {
+      "label": "従者",
+      "verdict": "original",
+      "inWork": {
+        "text": "体を支える屈強な従者たち",
+        "claimIds": ["record-of-ragnarok-aphrodite-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-aphrodite-w1",
+      "text": "アフロディテはオリュンポス十二神の第5柱に名を連ねる女神。「美の女神」「戦の女神」とされ、屈強な従者たちに体を支えさせている。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-aphrodite-w2",
+      "text": "人類の滅亡に進んで賛成し、人類こそ世界を滅ぼす災害だと断言する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-aphrodite-o1",
+      "text": "アフロディテは海に漂う白い泡の中で育ち、キュプロス島に上がった。その足もとには草が生えた。乙女のささやき、ほほえみ、欺き、甘い喜びと愛を受けもつ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』190–206行"
+    },
+    {
+      "id": "record-of-ragnarok-aphrodite-o2",
+      "text": "ゼウスは傷を負ったアフロディテに、結婚の営みに心を配り、戦いはアレスとアテナに任せるように言う。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.426–430"
+    },
+    {
+      "id": "record-of-ragnarok-aphrodite-cmp",
+      "text": "愛の女神が人類に冷淡であるという落差が、神々の側の傲慢さを際立たせている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "wikipedia-ja-record-of-ragnarok",
+    "hesiod-theogony",
+    "homer-iliad"
+  ],
+  "articleIds": []
+}

@@ -4,8 +4,8 @@
   "name": "近世日本の偉人",
   "reading": "きんせいにほんのいじん",
   "region": "日本",
-  "period": "16〜17世紀（戦国時代〜江戸時代初期）の人物。同時代の記録や本人の著作が残る",
-  "description": "桶狭間で今川義元を討ち、本能寺に散った織田信長。六十余度の勝負に一度も負けなかったと記した宮本武蔵と、巌流島で彼に敗れた佐々木小次郎。原城に籠城した少年・天草四郎。ゲームや漫画でおなじみの、戦国から江戸初期の人物たち。",
+  "period": "16〜19世紀（戦国時代〜江戸時代）の人物。同時代の記録や本人の著作が残る",
+  "description": "桶狭間で今川義元を討ち、本能寺に散った織田信長。六十余度の勝負に一度も負けなかったと記した宮本武蔵と、巌流島で彼に敗れた佐々木小次郎。原城に籠城した少年・天草四郎。相撲史上最強ともいわれる力士・雷電爲右エ門。ゲームや漫画でおなじみの、戦国から江戸時代の人物たち。",
   "body": [
     {
       "type": "paragraph",
@@ -21,7 +21,8 @@
     "miyamoto-musashi",
     "sasaki-kojiro",
     "amakusa-shiro",
-    "ishikawa-goemon"
+    "ishikawa-goemon",
+    "raiden-tameemon"
   ],
   "storyIds": [
     "battle-of-okehazama",
@@ -38,7 +39,8 @@
     "nitenki",
     "shiro-hattosho",
     "hosokawa-tadatoshi-letter-1638",
-    "wikipedia-ja-ishikawa-goemon"
+    "wikipedia-ja-ishikawa-goemon",
+    "wikipedia-ja-raiden-tameemon"
   ],
   "kind": "history",
   "order": 33

@@ -1,0 +1,45 @@
+{
+  "id": "nakajima-atsushi",
+  "slug": "nakajima-atsushi",
+  "name": "中島敦",
+  "reading": "なかじまあつし",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1909〜1942年。中国の古典に題材を得た短編「山月記」で知られる小説家。詩人になる夢に破れた男・李徴が虎になる物語は、国語の教科書でも親しまれている。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "虎になった詩人"
+    },
+    {
+      "type": "paragraph",
+      "text": "「山月記」では、詩人として名を成そうとした李徴が虎に変わり、旧友の袁傪と叢ごしに言葉を交わします。李徴は、みずからの「臆病な自尊心」と「尊大な羞恥心」が虎になった原因だと語ります。",
+      "claimIds": ["fg-nakajima-atsushi-1", "fg-nakajima-atsushi-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-nakajima-atsushi-1",
+      "text": "「山月記」の李徴は詩人として名を成すことを望んだが果たせず、虎に変わる。兎を見た途端に自分の中の人間が姿を消し、気づくと口が兎の血に塗れていたと語る。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "李徴の告白の場面"
+    },
+    {
+      "id": "fg-nakajima-atsushi-2",
+      "text": "李徴は、人間は誰でも猛獣使いであり、自分の場合は「尊大な羞恥心」が猛獣、すなわち虎だったと語る。最後は白く光を失った月を仰いで咆哮し、叢に姿を消す。",
+      "classification": "fact",
+      "sourceIds": ["nakajima-sangetsuki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "終盤と結末"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["nakajima-sangetsuki"]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "bungo-stray-dogs-yosano",
+  "slug": "bungo-stray-dogs-yosano",
+  "name": "与謝野晶子",
+  "reading": "よさのあきこ",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "瀕死の人間しか治せない女医。その異能「君死給勿」は、戦場の弟に「死なないで」と呼びかけた詩の名をもつ。",
+    "claimIds": [
+      "bungo-stray-dogs-yosano-w1",
+      "bungo-stray-dogs-yosano-w2",
+      "bungo-stray-dogs-yosano-w3",
+      "bungo-stray-dogs-yosano-o1",
+      "bungo-stray-dogs-yosano-o2"
+    ]
+  },
+  "description": {
+    "text": "武装探偵社の専属医を担う25歳の女性。瀕死の外傷を完全に治す異能「君死給勿」をもつ。",
+    "claimIds": ["bungo-stray-dogs-yosano-w1", "bungo-stray-dogs-yosano-w2"]
+  },
+  "nameOrigin": {
+    "text": "名前は歌人・与謝野晶子と同じ。異能の名も詩「君死にたまふことなかれ」に由来する。",
+    "claimIds": ["bungo-stray-dogs-yosano-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "戦地の弟に死なないでほしいと願った詩を、命を引き戻す治癒の異能に変えている。大戦で兵士を治し続けたという過去にも、戦争と命という詩の主題が重なる。",
+    "claimIds": [
+      "bungo-stray-dogs-yosano-w1",
+      "bungo-stray-dogs-yosano-w2",
+      "bungo-stray-dogs-yosano-w3",
+      "bungo-stray-dogs-yosano-o1",
+      "bungo-stray-dogs-yosano-o2",
+      "bungo-stray-dogs-yosano-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "yosano-akiko",
+      "label": "死なせない力",
+      "inWork": {
+        "text": "瀕死の外傷を跡形もなく治す。",
+        "claimIds": ["bungo-stray-dogs-yosano-w2"]
+      },
+      "inMyth": {
+        "text": "「君死にたまふことなかれ」と弟に呼びかける。",
+        "claimIds": ["bungo-stray-dogs-yosano-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "yosano-akiko",
+      "label": "戦争と兵士",
+      "inWork": {
+        "text": "大戦末期、負傷兵を治しては戦場へ送り返すことになった。",
+        "claimIds": ["bungo-stray-dogs-yosano-w1"]
+      },
+      "inMyth": {
+        "text": "人を殺して死ねと育てたのか、と問う。",
+        "claimIds": ["bungo-stray-dogs-yosano-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の願いは戦場から生きて帰ることにあった。作品では、死なせない力が兵士を戦場へ戻すために使われ、願いと逆の結果を生んでしまう。",
+      "claimIds": [
+        "bungo-stray-dogs-yosano-w1",
+        "bungo-stray-dogs-yosano-w2",
+        "bungo-stray-dogs-yosano-w3",
+        "bungo-stray-dogs-yosano-o1",
+        "bungo-stray-dogs-yosano-o2",
+        "bungo-stray-dogs-yosano-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "言葉",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "瀕死の者を治す異能の名",
+        "claimIds": ["bungo-stray-dogs-yosano-w2", "bungo-stray-dogs-yosano-w3"]
+      },
+      "inMyth": {
+        "text": "弟の無事を願う呼びかけ",
+        "claimIds": ["bungo-stray-dogs-yosano-o1"]
+      }
+    },
+    {
+      "label": "戦争",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "治した兵士が戦場へ戻される",
+        "claimIds": ["bungo-stray-dogs-yosano-w1"]
+      },
+      "inMyth": {
+        "text": "戦地の弟を嘆く",
+        "claimIds": ["bungo-stray-dogs-yosano-o1"]
+      }
+    },
+    {
+      "label": "命への態度",
+      "verdict": "common",
+      "inWork": {
+        "text": "死を軽んじる者を嫌う",
+        "claimIds": ["bungo-stray-dogs-yosano-w1"]
+      },
+      "inMyth": {
+        "text": "人を殺して死ねと育てたかと問う",
+        "claimIds": ["bungo-stray-dogs-yosano-o2"]
+      }
+    },
+    {
+      "label": "条件",
+      "verdict": "original",
+      "inWork": {
+        "text": "瀕死の者しか治せない",
+        "claimIds": ["bungo-stray-dogs-yosano-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-yosano-w1",
+      "text": "与謝野晶子は武装探偵社で医務を担う25歳の女性で、死を軽く考える者を嫌う。14年前の大戦末期に軍に徴用され、異能で回復させた負傷兵が何度も戦場へ送り返された過去をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-yosano-w2",
+      "text": "異能「君死給勿」は、自他の外傷を完全に治す能力。ただし、瀕死の人間にしか使えない。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-yosano-w3",
+      "text": "名前は歌人・与謝野晶子と同じで、異能の名はその詩に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-yosano-o1",
+      "text": "「君死にたまふことなかれ」は、旅順口包囲軍の中にいる弟を嘆いて書かれ、「君死にたまふことなかれ」とくり返し呼びかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」詞書と第一連・第二連"
+    },
+    {
+      "id": "bungo-stray-dogs-yosano-o2",
+      "text": "詩は、親が刃を握らせて人を殺せと教えたか、人を殺して死ねと二十四歳まで育てたか、と問いかける。",
+      "classification": "fact",
+      "sourceIds": ["yosano-koigoromo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「君死にたまふことなかれ」第一連"
+    },
+    {
+      "id": "bungo-stray-dogs-yosano-cmp",
+      "text": "「死なないで」という願いが兵士を戦場に縛る皮肉は、反戦の詩としての読みを踏まえた設定と考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "yosano-koigoromo"
+  ],
+  "articleIds": []
+}

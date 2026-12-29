@@ -1,0 +1,149 @@
+{
+  "id": "odin-sphere-gwendolyn",
+  "slug": "odin-sphere-gwendolyn",
+  "name": "グウェンドリン",
+  "reading": "ぐうぇんどりん",
+  "workId": "odin-sphere",
+  "hook": {
+    "text": "父に認められたくて戦う戦乙女。グウェンドリンの物語は、主神に背いて眠りにつかされたブリュンヒルデの伝説を下敷きにしている。",
+    "claimIds": [
+      "odin-sphere-gwendolyn-w1",
+      "odin-sphere-gwendolyn-w2",
+      "odin-sphere-gwendolyn-o1",
+      "odin-sphere-gwendolyn-o2"
+    ]
+  },
+  "description": {
+    "text": "魔王オーダインの娘で、戦場を駆ける優秀なワルキューレ。父の愛を求めて戦う。",
+    "claimIds": ["odin-sphere-gwendolyn-w1"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "北欧の伝説のワルキューレ、ブリュンヒルデがモデル。戦乙女という立場と、オーディンを思わせる名の王との関係を受け継ぎ、父と娘の物語を中心に据えている。",
+    "claimIds": [
+      "odin-sphere-gwendolyn-w1",
+      "odin-sphere-gwendolyn-w2",
+      "odin-sphere-gwendolyn-o1",
+      "odin-sphere-gwendolyn-o2",
+      "odin-sphere-gwendolyn-cmp"
+    ]
+  },
+  "originNoun": "北欧の詩",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "brynhildr",
+      "label": "ワルキューレ",
+      "inWork": {
+        "text": "戦場を駆けるワルキューレ。",
+        "claimIds": ["odin-sphere-gwendolyn-w1"]
+      },
+      "inMyth": {
+        "text": "戦いの勝敗を左右した戦乙女ブリュンヒルド。",
+        "claimIds": ["odin-sphere-gwendolyn-o1"]
+      }
+    },
+    {
+      "aspect": "plot",
+      "figureId": "brynhildr",
+      "label": "主神との関係",
+      "inWork": {
+        "text": "魔王オーダインの娘で、その寵愛を求める。",
+        "claimIds": ["odin-sphere-gwendolyn-w1"]
+      },
+      "inMyth": {
+        "text": "オーディンの怒りを買い、盾に囲まれて眠らされる。",
+        "claimIds": ["odin-sphere-gwendolyn-o1", "odin-sphere-gwendolyn-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のブリュンヒルドは自分の判断で主神に背いた。グウェンドリンは父に従おうとし続け、やがて自分の心で選ぶことを学ぶ。",
+      "claimIds": [
+        "odin-sphere-gwendolyn-w1",
+        "odin-sphere-gwendolyn-w2",
+        "odin-sphere-gwendolyn-o1",
+        "odin-sphere-gwendolyn-o2",
+        "odin-sphere-gwendolyn-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "ワルキューレ",
+        "claimIds": ["odin-sphere-gwendolyn-w1"]
+      },
+      "inMyth": {
+        "text": "戦乙女",
+        "claimIds": ["odin-sphere-gwendolyn-o1"]
+      }
+    },
+    {
+      "label": "主神",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "父である魔王オーダイン",
+        "claimIds": ["odin-sphere-gwendolyn-w1"]
+      },
+      "inMyth": {
+        "text": "罰を与えるオーディン",
+        "claimIds": ["odin-sphere-gwendolyn-o2"]
+      }
+    },
+    {
+      "label": "父への思い",
+      "verdict": "original",
+      "inWork": {
+        "text": "寵愛を得るために戦う",
+        "claimIds": ["odin-sphere-gwendolyn-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "odin-sphere-gwendolyn-w1",
+      "text": "グウェンドリンは魔王オーダインの娘で、優秀なワルキューレとして戦場を駆けている。すべては父の寵愛を得るためである。",
+      "classification": "creative",
+      "sourceIds": ["work-odin-sphere", "wikipedia-ja-odin-sphere"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "odin-sphere-gwendolyn-w2",
+      "text": "モデルは、人間の剣士と結ばれたとされるワルキューレのブリュンヒルデ。",
+      "classification": "creative",
+      "sourceIds": ["work-odin-sphere", "wikipedia-ja-odin-sphere"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "odin-sphere-gwendolyn-o1",
+      "text": "ブリュンヒルドは、ゴート族の王ヒャルムグンナルを死なせてアウザの兄弟に勝利を与えたため、オーディンの怒りを買ったと語る。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ブリュンヒルドの冥府への旅」8節"
+    },
+    {
+      "id": "odin-sphere-gwendolyn-o2",
+      "text": "オーディンはブリュンヒルドを盾で囲み、その眠りを破るのは恐れを知らぬ者でなければならないと定めた。",
+      "classification": "fact",
+      "sourceIds": ["poetic-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古エッダ』「ブリュンヒルドの冥府への旅」9節"
+    },
+    {
+      "id": "odin-sphere-gwendolyn-cmp",
+      "text": "主神と戦乙女の関係を親子の愛情の物語として読み直した点に、この作品の情感がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": ["work-odin-sphere", "wikipedia-ja-odin-sphere", "poetic-edda"],
+  "articleIds": []
+}

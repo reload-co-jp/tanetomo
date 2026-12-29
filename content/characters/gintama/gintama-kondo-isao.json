@@ -1,0 +1,178 @@
+{
+  "id": "gintama-kondo-isao",
+  "slug": "gintama-kondo-isao",
+  "name": "近藤勲",
+  "reading": "こんどういさお",
+  "workId": "gintama",
+  "hook": {
+    "text": "道場の主から局長へ。人を引きつける大将という近藤勇の姿を、『銀魂』は「ゴリラ」と呼ばれるお人よしに描き直した。",
+    "claimIds": [
+      "gintama-kondo-isao-w1",
+      "gintama-kondo-isao-w2",
+      "gintama-kondo-isao-w3",
+      "gintama-kondo-isao-o1",
+      "gintama-kondo-isao-o2"
+    ]
+  },
+  "description": {
+    "text": "真選組の局長。剣術道場の跡取りで、行き場のない土方や沖田を迎え入れた人望の厚い男。",
+    "claimIds": ["gintama-kondo-isao-w1", "gintama-kondo-isao-w2"]
+  },
+  "relation": {
+    "type": "model",
+    "text": "新選組局長・近藤勇から、姓、局長という役職、剣術道場の主という経歴を受け継ぐ。三枚目の役回りは作品独自のもの。",
+    "claimIds": [
+      "gintama-kondo-isao-w1",
+      "gintama-kondo-isao-w2",
+      "gintama-kondo-isao-w3",
+      "gintama-kondo-isao-o1",
+      "gintama-kondo-isao-o2",
+      "gintama-kondo-isao-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "kondo-isami",
+      "label": "局長",
+      "inWork": {
+        "text": "真選組の局長。",
+        "claimIds": ["gintama-kondo-isao-w1"]
+      },
+      "inMyth": {
+        "text": "新選組の局長。",
+        "claimIds": ["gintama-kondo-isao-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "kondo-isami",
+      "label": "剣術道場",
+      "inWork": {
+        "text": "道場の跡取りで、土方や沖田を門下に迎えた。",
+        "claimIds": ["gintama-kondo-isao-w2"]
+      },
+      "inMyth": {
+        "text": "天然理心流宗家の四代目を継いだ。",
+        "claimIds": ["gintama-kondo-isao-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の近藤は仲間より先に刑場で命を落とした。作品では、仲間を束ねる器の大きさを保ちつつ、恋に破れ続ける喜劇の担い手になっている。",
+      "claimIds": [
+        "gintama-kondo-isao-w1",
+        "gintama-kondo-isao-w2",
+        "gintama-kondo-isao-w3",
+        "gintama-kondo-isao-o1",
+        "gintama-kondo-isao-o2",
+        "gintama-kondo-isao-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "役職",
+      "verdict": "common",
+      "inWork": {
+        "text": "真選組局長",
+        "claimIds": ["gintama-kondo-isao-w1"]
+      },
+      "inMyth": {
+        "text": "新選組局長",
+        "claimIds": ["gintama-kondo-isao-o1"]
+      }
+    },
+    {
+      "label": "道場",
+      "verdict": "common",
+      "inWork": {
+        "text": "道場の跡取り",
+        "claimIds": ["gintama-kondo-isao-w2"]
+      },
+      "inMyth": {
+        "text": "天然理心流四代目",
+        "claimIds": ["gintama-kondo-isao-o1"]
+      }
+    },
+    {
+      "label": "印象",
+      "verdict": "different",
+      "inWork": {
+        "text": "「ゴリラ」と呼ばれる三枚目",
+        "claimIds": ["gintama-kondo-isao-w3"]
+      },
+      "inMyth": {
+        "text": "幕臣に取り立てられた隊長",
+        "claimIds": ["gintama-kondo-isao-o1"]
+      }
+    },
+    {
+      "label": "恋",
+      "verdict": "original",
+      "inWork": {
+        "text": "お妙に一途に思いを寄せる",
+        "claimIds": ["gintama-kondo-isao-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "gintama-kondo-isao-w1",
+      "text": "近藤勲は真選組の局長で、28歳。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-kondo-isao-w2",
+      "text": "剣術道場の跡取りで、行き場のなかった土方や沖田らを門下生として迎え入れた。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-kondo-isao-w3",
+      "text": "周囲から「ゴリラ」と呼ばれる三枚目。お妙に一方的な好意を抱き、何度拒まれてもあきらめない。",
+      "classification": "creative",
+      "sourceIds": ["work-gintama", "wikipedia-ja-gintama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "gintama-kondo-isao-o1",
+      "text": "近藤勇は新選組局長で、のちに幕臣に取り立てられ、甲陽鎮撫隊の隊長となった。文久元年（1861年）には天然理心流宗家四代目の襲名披露の野試合を行った。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-kondo-isami"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、襲名披露についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-kondo-isao-o2",
+      "text": "慶応4年4月25日（1868年5月17日）、近藤は中山道板橋宿近くの板橋刑場で斬首された。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-kondo-isami"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "最期についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "gintama-kondo-isao-cmp",
+      "text": "笑いの中心にいながら隊士に慕われ続ける姿に、多くの剣士を束ねた局長の面影が残る。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-gintama",
+    "wikipedia-ja-gintama",
+    "wikipedia-ja-kondo-isami"
+  ],
+  "articleIds": []
+}

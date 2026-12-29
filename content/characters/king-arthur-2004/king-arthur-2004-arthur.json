@@ -1,0 +1,176 @@
+{
+  "id": "king-arthur-2004-arthur",
+  "slug": "king-arthur-2004-arthur",
+  "name": "アーサー",
+  "reading": "あーさー",
+  "workId": "king-arthur-2004",
+  "hook": {
+    "text": "魔法も湖の乙女も出てこない。この映画のアーサーは、滅びゆくローマ帝国の辺境で戦う、一人の司令官である。",
+    "claimIds": [
+      "king-arthur-2004-arthur-w1",
+      "king-arthur-2004-arthur-w2",
+      "king-arthur-2004-arthur-w3",
+      "king-arthur-2004-arthur-o1",
+      "king-arthur-2004-arthur-o2"
+    ]
+  },
+  "description": {
+    "text": "ローマの軍人で、円卓の騎士たちを率いる。衰えゆく帝国の北の果てでサクソン人と戦う。",
+    "claimIds": ["king-arthur-2004-arthur-w1", "king-arthur-2004-arthur-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "アーサー王のモデルを、実在したローマの将軍とする仮説をもとに描く。騎士たちの名は伝説から受け継ぎ、時代と背景を古代の終わりに移している。",
+    "claimIds": [
+      "king-arthur-2004-arthur-w1",
+      "king-arthur-2004-arthur-w2",
+      "king-arthur-2004-arthur-w3",
+      "king-arthur-2004-arthur-o1",
+      "king-arthur-2004-arthur-o2",
+      "king-arthur-2004-arthur-cmp"
+    ]
+  },
+  "originNoun": "アーサー王伝説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "arthur",
+      "label": "騎士を率いる者",
+      "inWork": {
+        "text": "円卓の騎士を率いる隊長。",
+        "claimIds": ["king-arthur-2004-arthur-w1"]
+      },
+      "inMyth": {
+        "text": "石と鉄床から剣を抜いた、正しき王。",
+        "claimIds": ["king-arthur-2004-arthur-o1"]
+      }
+    },
+    {
+      "aspect": "setting",
+      "figureId": "arthur",
+      "label": "ブリテンの守り手",
+      "inWork": {
+        "text": "ブリテン島に攻めこむサクソン人と戦う。",
+        "claimIds": ["king-arthur-2004-arthur-w2"]
+      },
+      "inMyth": {
+        "text": "湖の乙女から剣を授かり、イングランドの王として立つ。",
+        "claimIds": ["king-arthur-2004-arthur-o1", "king-arthur-2004-arthur-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝説のアーサーは、不思議な力に選ばれて王になる。映画のアーサーは、信じていたローマに失望し、自分の意志でブリテンに残る。",
+      "claimIds": [
+        "king-arthur-2004-arthur-w1",
+        "king-arthur-2004-arthur-w2",
+        "king-arthur-2004-arthur-w3",
+        "king-arthur-2004-arthur-o1",
+        "king-arthur-2004-arthur-o2",
+        "king-arthur-2004-arthur-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "円卓の騎士を率いる隊長",
+        "claimIds": ["king-arthur-2004-arthur-w1"]
+      },
+      "inMyth": {
+        "text": "イングランドの正しき王",
+        "claimIds": ["king-arthur-2004-arthur-o1"]
+      }
+    },
+    {
+      "label": "時代",
+      "verdict": "different",
+      "inWork": {
+        "text": "ローマ帝国の衰退期",
+        "claimIds": ["king-arthur-2004-arthur-w2"]
+      },
+      "inMyth": {
+        "text": "石と鉄床の剣が現れる伝説の世界",
+        "claimIds": ["king-arthur-2004-arthur-o1"]
+      }
+    },
+    {
+      "label": "不思議な力",
+      "verdict": "different",
+      "inWork": {
+        "text": "歴史の仮説にもとづく",
+        "claimIds": ["king-arthur-2004-arthur-w2"]
+      },
+      "inMyth": {
+        "text": "湖の乙女の剣",
+        "claimIds": ["king-arthur-2004-arthur-o2"]
+      }
+    },
+    {
+      "label": "理想",
+      "verdict": "original",
+      "inWork": {
+        "text": "ローマへの理想を失う",
+        "claimIds": ["king-arthur-2004-arthur-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "king-arthur-2004-arthur-w1",
+      "text": "アーサーは、ランスロット、ガウェイン、トリスタンらの円卓の騎士を率いて15年の兵役についていた。",
+      "classification": "creative",
+      "sourceIds": ["work-king-arthur-2004", "wikipedia-ja-king-arthur-2004"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "king-arthur-2004-arthur-w2",
+      "text": "アーサー王のモデルを、ローマ時代の将軍ルキウス・アルトリウス・カストゥスとする仮説をもとにしている。舞台は衰えゆくローマ帝国とブリテン島で、侵略者のサクソン人と戦う。",
+      "classification": "creative",
+      "sourceIds": ["work-king-arthur-2004", "wikipedia-ja-king-arthur-2004"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "king-arthur-2004-arthur-w3",
+      "text": "自分がローマに抱いていた理想が幻想にすぎなかったと知り、思い悩む。",
+      "classification": "creative",
+      "sourceIds": ["work-king-arthur-2004", "wikipedia-ja-king-arthur-2004"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "king-arthur-2004-arthur-o1",
+      "text": "教会の庭の石と鉄床に刺さった剣には「この剣を石と鉄床から抜く者こそ、生まれながらのイングランドの正しき王」と金文字で記されており、アーサーがそれを抜いた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第5章"
+    },
+    {
+      "id": "king-arthur-2004-arthur-o2",
+      "text": "アーサーはマーリンに導かれた湖で、湖の乙女から剣（エクスカリバー）を授かった。マーリンは、鞘は剣の十倍の値打ちがあり、身につけているかぎりどれほど傷ついても血を失わないと告げた。",
+      "classification": "fact",
+      "sourceIds": ["malory-morte-darthur"],
+      "verificationStatus": "verified",
+      "sourceLocation": "マロリー『アーサー王の死』第1巻第25章"
+    },
+    {
+      "id": "king-arthur-2004-arthur-cmp",
+      "text": "伝説の「もとの姿」を想像する試みだが、実在のモデルについては諸説あり、確かなことはわかっていない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-king-arthur-2004",
+    "wikipedia-ja-king-arthur-2004",
+    "malory-morte-darthur"
+  ],
+  "articleIds": []
+}

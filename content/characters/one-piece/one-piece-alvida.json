@@ -1,0 +1,180 @@
+{
+  "id": "one-piece-alvida",
+  "slug": "one-piece-alvida",
+  "name": "アルビダ",
+  "reading": "あるびだ",
+  "workId": "one-piece",
+  "hook": {
+    "text": "「この海で一番美しいものは？」と部下に問う金棒の女海賊。その名のもとは、美しさのために海賊の頭に選ばれたと伝えられる北欧の王女である。",
+    "claimIds": [
+      "one-piece-alvida-w1",
+      "one-piece-alvida-w2",
+      "one-piece-alvida-w3",
+      "one-piece-alvida-o1",
+      "one-piece-alvida-o2"
+    ]
+  },
+  "description": {
+    "text": "「金棒のアルビダ」と呼ばれる女海賊。自分の美しさを誇り、のちに「スベスベの実」を食べて姿が変わる。",
+    "claimIds": ["one-piece-alvida-w1", "one-piece-alvida-w2"]
+  },
+  "nameOrigin": {
+    "text": "女海賊アルビダ（アルフヒルド）に由来する。",
+    "claimIds": ["one-piece-alvida-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "女海賊の頭という立場と名前を借りる。美しさが人を従わせるという点も伝承に通じるが、海へ出た理由や性格はまったく異なる。",
+    "claimIds": [
+      "one-piece-alvida-w1",
+      "one-piece-alvida-w2",
+      "one-piece-alvida-w3",
+      "one-piece-alvida-o1",
+      "one-piece-alvida-o2",
+      "one-piece-alvida-cmp"
+    ]
+  },
+  "originNoun": "伝承",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "alfhild",
+      "label": "女海賊アルビダ",
+      "inWork": {
+        "text": "名前は「アルビダ」。",
+        "claimIds": ["one-piece-alvida-w3"]
+      },
+      "inMyth": {
+        "text": "アルビダの名でも知られる王女アルフヒルド。",
+        "claimIds": ["one-piece-alvida-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "alfhild",
+      "label": "海賊を率いる女",
+      "inWork": {
+        "text": "アルビダ海賊団の船長。",
+        "claimIds": ["one-piece-alvida-w1"]
+      },
+      "inMyth": {
+        "text": "娘たちを率い、海賊の頭に選ばれた。",
+        "claimIds": ["one-piece-alvida-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "伝承の王女は顔を隠して育ち、美しさを人に見せまいとした。作品のアルビダは、自分こそ一番美しいと豪語する。美しさへの態度は正反対である。",
+      "claimIds": [
+        "one-piece-alvida-w1",
+        "one-piece-alvida-w2",
+        "one-piece-alvida-w3",
+        "one-piece-alvida-o1",
+        "one-piece-alvida-o2",
+        "one-piece-alvida-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "立場",
+      "verdict": "common",
+      "inWork": {
+        "text": "女海賊の船長",
+        "claimIds": ["one-piece-alvida-w1"]
+      },
+      "inMyth": {
+        "text": "女海賊の頭",
+        "claimIds": ["one-piece-alvida-o1"]
+      }
+    },
+    {
+      "label": "美しさ",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自分が一番だと豪語する",
+        "claimIds": ["one-piece-alvida-w1"]
+      },
+      "inMyth": {
+        "text": "美しさを買われて頭になる",
+        "claimIds": ["one-piece-alvida-o1"]
+      }
+    },
+    {
+      "label": "正体が変わる場面",
+      "verdict": "different",
+      "inWork": {
+        "text": "悪魔の実で姿が変わる",
+        "claimIds": ["one-piece-alvida-w2"]
+      },
+      "inMyth": {
+        "text": "兜を落とされて正体が知れる",
+        "claimIds": ["one-piece-alvida-o2"]
+      }
+    },
+    {
+      "label": "武器",
+      "verdict": "original",
+      "inWork": {
+        "text": "金棒",
+        "claimIds": ["one-piece-alvida-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-alvida-w1",
+      "text": "アルビダはアルビダ海賊団の船長で、異名は「金棒のアルビダ」。「この海で一番美しいものは自分」と豪語する。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-alvida-w2",
+      "text": "「スベスベの実」を食べて体型が変わり、絶世の美女になった。あらゆるものを滑らせる肌をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-alvida-w3",
+      "text": "名前の由来は女海賊アルビダである。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-alvida-o1",
+      "text": "ゴート人の王の娘アルフヒルドは、求婚者アルフを退け、男の服を着て海賊となった。同じ志の娘たちを率い、頭を失った海賊の一団からも、その美しさのために頭に選ばれた。",
+      "classification": "fact",
+      "sourceIds": ["saxo-gesta-danorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7巻"
+    },
+    {
+      "id": "one-piece-alvida-o2",
+      "text": "アルフの仲間ボルガルが海戦でアルフヒルドの兜を打ち落とすと、彼女だと知れた。アルフは彼女に女の服を着せ、二人の間に娘グリッドが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["saxo-gesta-danorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7巻"
+    },
+    {
+      "id": "one-piece-alvida-cmp",
+      "text": "美しさをめぐる伝承の要素が、自信満々の船長という喜劇的な人物像に変えられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "saxo-gesta-danorum"
+  ],
+  "articleIds": []
+}

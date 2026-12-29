@@ -19,7 +19,11 @@
     "three-kingdoms",
     "classical-antiquity",
     "ancient-china",
-    "early-modern-japan"
+    "early-modern-japan",
+    "modern-world",
+    "modern-japan",
+    "biblical-tradition",
+    "buddhist"
   ],
   "articleIds": ["record-of-ragnarok-valkyries"],
   "sourceIds": [
@@ -31,7 +35,17 @@
     "herodotus-histories",
     "shiji",
     "hesiod-theogony",
-    "mahabharata"
+    "mahabharata",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-en-jack-the-ripper",
+    "wikipedia-ja-raiden-tameemon",
+    "wikipedia-en-nikola-tesla",
+    "wikipedia-en-simo-hayha",
+    "wikipedia-ja-okita-soji",
+    "kjv-bible",
+    "wikipedia-ja-shaka",
+    "genesis",
+    "homer-iliad"
   ],
   "highlights": [
     {

@@ -1,0 +1,186 @@
+{
+  "id": "kaguya-sama-shinomiya-kaguya",
+  "slug": "kaguya-sama-shinomiya-kaguya",
+  "name": "四宮かぐや",
+  "reading": "しのみやかぐや",
+  "workId": "kaguya-sama",
+  "hook": {
+    "text": "求婚者に無理難題を出した姫が、現代では「相手に告白させる」ための頭脳戦に挑む。四宮かぐやは、恋を認められない現代のかぐや姫だ。",
+    "claimIds": [
+      "kaguya-sama-shinomiya-kaguya-w1",
+      "kaguya-sama-shinomiya-kaguya-w2",
+      "kaguya-sama-shinomiya-kaguya-w3",
+      "kaguya-sama-shinomiya-kaguya-o1",
+      "kaguya-sama-shinomiya-kaguya-o2"
+    ]
+  },
+  "description": {
+    "text": "秀知院学園の生徒会副会長で、四宮グループの令嬢。白銀に告白させようと策をめぐらす。",
+    "claimIds": [
+      "kaguya-sama-shinomiya-kaguya-w1",
+      "kaguya-sama-shinomiya-kaguya-w2"
+    ]
+  },
+  "nameOrigin": {
+    "text": "登場人物の名前は『竹取物語』から取られている。",
+    "claimIds": ["kaguya-sama-shinomiya-kaguya-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "『竹取物語』のかぐや姫から名前と、誰もがあこがれる高嶺の花という立場を受け継ぐ。告白を拒む姫を、告白を待つ令嬢に置きかえている。",
+    "claimIds": [
+      "kaguya-sama-shinomiya-kaguya-w1",
+      "kaguya-sama-shinomiya-kaguya-w2",
+      "kaguya-sama-shinomiya-kaguya-w3",
+      "kaguya-sama-shinomiya-kaguya-o1",
+      "kaguya-sama-shinomiya-kaguya-o2",
+      "kaguya-sama-shinomiya-kaguya-cmp"
+    ]
+  },
+  "originNoun": "竹取物語",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "kaguya-hime",
+      "label": "かぐや姫",
+      "inWork": {
+        "text": "名は四宮かぐや。登場人物の名は『竹取物語』に由来する。",
+        "claimIds": [
+          "kaguya-sama-shinomiya-kaguya-w1",
+          "kaguya-sama-shinomiya-kaguya-w3"
+        ]
+      },
+      "inMyth": {
+        "text": "『竹取物語』のかぐや姫。",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-o1"]
+      }
+    },
+    {
+      "aspect": "personality",
+      "figureId": "kaguya-hime",
+      "label": "素直に応じない姫",
+      "inWork": {
+        "text": "高すぎるプライドのため、自分からは告白できない。",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-w2"]
+      },
+      "inMyth": {
+        "text": "五人の貴公子に無理な品を求めた。",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "かぐや姫は誰の求婚も受けないまま月へ帰った。四宮かぐやの物語は、手の届かない姫が自分から手を伸ばせるかどうかを描く。",
+      "claimIds": [
+        "kaguya-sama-shinomiya-kaguya-w1",
+        "kaguya-sama-shinomiya-kaguya-w2",
+        "kaguya-sama-shinomiya-kaguya-w3",
+        "kaguya-sama-shinomiya-kaguya-o1",
+        "kaguya-sama-shinomiya-kaguya-o2",
+        "kaguya-sama-shinomiya-kaguya-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "かぐや",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-w1"]
+      },
+      "inMyth": {
+        "text": "かぐや姫",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-o1"]
+      }
+    },
+    {
+      "label": "相手への態度",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "告白させようと策をめぐらす",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-w2"]
+      },
+      "inMyth": {
+        "text": "難題を出して求婚を退ける",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-o1"]
+      }
+    },
+    {
+      "label": "別れ",
+      "verdict": "different",
+      "inWork": {
+        "text": "同じ生徒会で競い合う",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-w2"]
+      },
+      "inMyth": {
+        "text": "月へ帰る",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-o2"]
+      }
+    },
+    {
+      "label": "家",
+      "verdict": "original",
+      "inWork": {
+        "text": "巨大財閥の令嬢",
+        "claimIds": ["kaguya-sama-shinomiya-kaguya-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-w1",
+      "text": "四宮かぐやは秀知院学園高等部の生徒会副会長で、本作の主人公の一人。巨大財閥「四宮グループ」の令嬢である。",
+      "classification": "creative",
+      "sourceIds": ["work-kaguya-sama", "wikipedia-ja-kaguya-sama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-w2",
+      "text": "生徒会長の白銀御行と惹かれ合っているが、高すぎるプライドのために告白できず、相手に告白させようと頭脳戦を繰り広げる。",
+      "classification": "creative",
+      "sourceIds": ["work-kaguya-sama", "wikipedia-ja-kaguya-sama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-w3",
+      "text": "登場人物の名前は『竹取物語』から取られていると、公式ファンブックで明かされている。",
+      "classification": "creative",
+      "sourceIds": ["work-kaguya-sama", "wikipedia-ja-kaguya-sama"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-o1",
+      "text": "かぐや姫は五人の貴公子に、仏の御石の鉢、蓬莱の玉の枝、火鼠の皮衣、龍の首の玉、燕の子安貝を持ってくるよう求めた。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』五人の貴公子の求婚"
+    },
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-o2",
+      "text": "かぐや姫は月の都の人で、八月十五日の夜、帝が遣わした兵も戦う心を失うなか、天人たちとともに月へ帰った。",
+      "classification": "fact",
+      "sourceIds": ["taketori-monogatari"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『竹取物語』かぐや姫の昇天"
+    },
+    {
+      "id": "kaguya-sama-shinomiya-kaguya-cmp",
+      "text": "難題を出す姫の知恵を恋の駆け引きに読みかえたところに、古典の生かし方のうまさがある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-kaguya-sama",
+    "wikipedia-ja-kaguya-sama",
+    "taketori-monogatari"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,153 @@
+{
+  "id": "penny-dreadful-creature",
+  "slug": "penny-dreadful-creature",
+  "name": "クリーチャー",
+  "reading": "くりーちゃー",
+  "workId": "penny-dreadful",
+  "hook": {
+    "text": "「第1号」と呼ばれる人造人間。生みの親フランケンシュタインを追ってロンドンに現れる彼は、怪物たちの中でもっとも言葉を大切にする。",
+    "claimIds": [
+      "penny-dreadful-creature-w1",
+      "penny-dreadful-creature-w2",
+      "penny-dreadful-creature-o1",
+      "penny-dreadful-creature-o2"
+    ]
+  },
+  "description": {
+    "text": "フランケンシュタイン博士に作られた人造人間の第1号。",
+    "claimIds": ["penny-dreadful-creature-w1"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "メアリー・シェリーの小説の怪物本人として登場する。作り手に捨てられた存在という立場を、19世紀末のロンドンに移している。",
+    "claimIds": [
+      "penny-dreadful-creature-w1",
+      "penny-dreadful-creature-w2",
+      "penny-dreadful-creature-o1",
+      "penny-dreadful-creature-o2",
+      "penny-dreadful-creature-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "frankensteins-creature",
+      "label": "作られた命",
+      "inWork": {
+        "text": "博士に作られた人造人間の第1号。",
+        "claimIds": ["penny-dreadful-creature-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが生命の火花を与えて生み出した。",
+        "claimIds": ["penny-dreadful-creature-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "frankensteins-creature",
+      "label": "作り手との関係",
+      "inWork": {
+        "text": "人造人間の誕生に野心を燃やす博士によって生み出された。",
+        "claimIds": ["penny-dreadful-creature-w2"]
+      },
+      "inMyth": {
+        "text": "自分のために伴侶を作ってほしいと求めた。",
+        "claimIds": ["penny-dreadful-creature-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "小説の舞台は18世紀のヨーロッパである。ドラマは時代を1891年まで進め、ドリアン・グレイらと同じ街に怪物を立たせている。",
+      "claimIds": [
+        "penny-dreadful-creature-w1",
+        "penny-dreadful-creature-w2",
+        "penny-dreadful-creature-o1",
+        "penny-dreadful-creature-o2",
+        "penny-dreadful-creature-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "生まれ",
+      "verdict": "common",
+      "inWork": {
+        "text": "博士が作った",
+        "claimIds": ["penny-dreadful-creature-w1"]
+      },
+      "inMyth": {
+        "text": "ヴィクターが作った",
+        "claimIds": ["penny-dreadful-creature-o1"]
+      }
+    },
+    {
+      "label": "舞台",
+      "verdict": "different",
+      "inWork": {
+        "text": "1891年のロンドン",
+        "claimIds": ["penny-dreadful-creature-w2"]
+      },
+      "inMyth": {
+        "text": "11月のわびしい夜の実験室",
+        "claimIds": ["penny-dreadful-creature-o1"]
+      }
+    },
+    {
+      "label": "呼び名",
+      "verdict": "original",
+      "inWork": {
+        "text": "人造人間第1号",
+        "claimIds": ["penny-dreadful-creature-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "penny-dreadful-creature-w1",
+      "text": "クリーチャーは、フランケンシュタイン博士に作られた人造人間の第1号である。",
+      "classification": "creative",
+      "sourceIds": ["work-penny-dreadful", "wikipedia-ja-penny-dreadful"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "penny-dreadful-creature-w2",
+      "text": "舞台は1891年、怪現象のはびこるロンドン。フランケンシュタインは人造人間の誕生に野心を燃やす若い博士である。",
+      "classification": "creative",
+      "sourceIds": ["work-penny-dreadful", "wikipedia-ja-penny-dreadful"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "penny-dreadful-creature-o1",
+      "text": "11月のわびしい夜の午前1時、ろうそくが燃え尽きかけたころ、ヴィクターは生命の火花を与えようとし、怪物のにごった黄色い目が開くのを見る。恐怖と嫌悪に満たされ、部屋から飛び出す。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』第5章"
+    },
+    {
+      "id": "penny-dreadful-creature-o2",
+      "text": "怪物はヴィクターに「自分のために女を作ってほしい」と求め、自分と同じく醜い、別の性の生き物を望んだ。",
+      "classification": "fact",
+      "sourceIds": ["shelley-frankenstein"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『フランケンシュタイン』（1831年版）第17章"
+    },
+    {
+      "id": "penny-dreadful-creature-cmp",
+      "text": "怪物の側の孤独に光をあてる姿勢は、怪物が自ら語る原作の構成を受け継いでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-penny-dreadful",
+    "wikipedia-ja-penny-dreadful",
+    "shelley-frankenstein"
+  ],
+  "articleIds": []
+}

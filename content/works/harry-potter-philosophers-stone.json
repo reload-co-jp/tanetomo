@@ -1,0 +1,34 @@
+{
+  "id": "harry-potter-philosophers-stone",
+  "slug": "harry-potter-philosophers-stone",
+  "title": "ハリー・ポッターと賢者の石",
+  "reading": "はりーぽったーとけんじゃのいし",
+  "type": "novel",
+  "mediaTypes": ["film"],
+  "author": "J・K・ローリング",
+  "period": "1997年",
+  "description": "自分が魔法使いだと知った少年ハリー・ポッターが、魔法学校で仲間と出会い、隠された石の謎に挑む小説。シリーズ第1巻。実在した人物ニコラ・フラメルや、神話の番犬ケルベロスを思わせる三頭犬が登場する。",
+  "world": "舞台は現代のイギリス。ふつうの人間の知らないところに魔法使いの社会があり、子どもたちはホグワーツ魔法魔術学校で学びます。\n\n魔法界には、錬金術で作られた「賢者の石」の話が伝わっています。金と、命を延ばす薬を生み出す石です。",
+  "synopsis": "おじの家で冷たく扱われてきたハリーは、11歳の誕生日に、自分が魔法使いだと知らされます。ホグワーツに入学した彼は、ロンとハーマイオニーという友を得ます。\n\n立ち入りを禁じられた廊下には、巨大な三頭犬がいました。三人は、犬が何を守っているのかを調べ、「ニコラス・フラメル」という名前にたどり着きます。",
+  "highlights": [
+    {
+      "title": "実在したフラメル",
+      "text": "ニコラ・フラメルは、14〜15世紀のパリで書記を営んだ実在の人物です。錬金術師だという伝説は、死後に広まりました。"
+    },
+    {
+      "title": "冥界の番犬が学校に",
+      "text": "三つの頭をもつ犬といえば、ギリシャ神話の冥界の番犬ケルベロス。学校では「フラッフィー」と呼ばれています。"
+    }
+  ],
+  "mythologyIds": ["alchemy", "greek"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-philosophers-stone",
+    "wikipedia-ja-harry-potter-characters",
+    "flamel-hieroglyphical-figures",
+    "wikipedia-en-nicolas-flamel",
+    "hesiod-theogony"
+  ],
+  "imageIds": []
+}

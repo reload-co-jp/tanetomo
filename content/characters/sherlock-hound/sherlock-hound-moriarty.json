@@ -1,0 +1,176 @@
+{
+  "id": "sherlock-hound-moriarty",
+  "slug": "sherlock-hound-moriarty",
+  "name": "モリアーティ教授",
+  "reading": "もりあーてぃきょうじゅ",
+  "workId": "sherlock-hound",
+  "hook": {
+    "text": "「犯罪界のナポレオン」のはずが、パンの耳をかじる貧乏暮らし。白いマントのモリアーティ教授は、憎めない悪役の代表である。",
+    "claimIds": [
+      "sherlock-hound-moriarty-w1",
+      "sherlock-hound-moriarty-w2",
+      "sherlock-hound-moriarty-w3",
+      "sherlock-hound-moriarty-o1",
+      "sherlock-hound-moriarty-o2"
+    ]
+  },
+  "description": {
+    "text": "ホームズをライバル視する知能犯。部下のトッド、スマイリーと悪事を働いては阻止される。",
+    "claimIds": ["sherlock-hound-moriarty-w1", "sherlock-hound-moriarty-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "原作の宿敵モリアーティ教授本人を、狼に似た顔立ちの犬として描く。頭の切れる犯罪者という設定は残し、詰めの甘い喜劇的な悪役に変えている。",
+    "claimIds": [
+      "sherlock-hound-moriarty-w1",
+      "sherlock-hound-moriarty-w2",
+      "sherlock-hound-moriarty-w3",
+      "sherlock-hound-moriarty-o1",
+      "sherlock-hound-moriarty-o2",
+      "sherlock-hound-moriarty-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "moriarty",
+      "label": "ホームズの宿敵",
+      "inWork": {
+        "text": "ホームズをライバル視する知能犯。",
+        "claimIds": ["sherlock-hound-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "ホームズに「犯罪界のナポレオン」と呼ばれた。",
+        "claimIds": ["sherlock-hound-moriarty-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "moriarty",
+      "label": "頭脳",
+      "inWork": {
+        "text": "緻密な計画を練る。",
+        "claimIds": ["sherlock-hound-moriarty-w2"]
+      },
+      "inMyth": {
+        "text": "若くして数学の論文で名を知られ、教授となった。",
+        "claimIds": ["sherlock-hound-moriarty-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原作の教授は姿を見せずにロンドンの悪を操る。作品の教授は毎回みずから現場に出て、大型の機械を持ち出しては失敗する。",
+      "claimIds": [
+        "sherlock-hound-moriarty-w1",
+        "sherlock-hound-moriarty-w2",
+        "sherlock-hound-moriarty-w3",
+        "sherlock-hound-moriarty-o1",
+        "sherlock-hound-moriarty-o2",
+        "sherlock-hound-moriarty-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "宿敵",
+      "verdict": "common",
+      "inWork": {
+        "text": "ホームズのライバル",
+        "claimIds": ["sherlock-hound-moriarty-w1"]
+      },
+      "inMyth": {
+        "text": "「犯罪界のナポレオン」",
+        "claimIds": ["sherlock-hound-moriarty-o1"]
+      }
+    },
+    {
+      "label": "頭脳",
+      "verdict": "common",
+      "inWork": {
+        "text": "緻密な計画を立てる",
+        "claimIds": ["sherlock-hound-moriarty-w2"]
+      },
+      "inMyth": {
+        "text": "数学の教授",
+        "claimIds": ["sherlock-hound-moriarty-o2"]
+      }
+    },
+    {
+      "label": "手口",
+      "verdict": "different",
+      "inWork": {
+        "text": "部下と自ら動く",
+        "claimIds": ["sherlock-hound-moriarty-w1", "sherlock-hound-moriarty-w2"]
+      },
+      "inMyth": {
+        "text": "陰で悪事を操る",
+        "claimIds": ["sherlock-hound-moriarty-o1"]
+      }
+    },
+    {
+      "label": "暮らし",
+      "verdict": "original",
+      "inWork": {
+        "text": "慢性的に貧乏",
+        "claimIds": ["sherlock-hound-moriarty-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sherlock-hound-moriarty-w1",
+      "text": "モリアーティ教授はホームズをライバル視する知能犯。片眼鏡に白いシルクハットとマントの姿で、部下のトッド、スマイリーと犯罪を行うが、ことごとく阻止される。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-moriarty-w2",
+      "text": "緻密な計画を練る犯罪者を自称し、実際に頭は切れるが、詰めが甘い。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-moriarty-w3",
+      "text": "犯罪のたびに新しい大型機械を使うためか、慢性的に貧乏である。",
+      "classification": "creative",
+      "sourceIds": ["work-sherlock-hound", "wikipedia-ja-sherlock-hound"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sherlock-hound-moriarty-o1",
+      "text": "ホームズはモリアーティを、ロンドンの悪事の大半と未解決事件のほとんどを陰で操る「犯罪界のナポレオン」と呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "sherlock-hound-moriarty-o2",
+      "text": "モリアーティは21歳で二項定理についての論文を書いてヨーロッパに名を知られ、小さな大学の数学の教授の職を得た。",
+      "classification": "fact",
+      "sourceIds": ["doyle-final-problem"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「最後の事件」"
+    },
+    {
+      "id": "sherlock-hound-moriarty-cmp",
+      "text": "恐ろしい宿敵を、部下思いのところもある愉快な悪役に変えたことが、作品の親しみやすさを支えている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sherlock-hound",
+    "wikipedia-ja-sherlock-hound",
+    "doyle-final-problem"
+  ],
+  "articleIds": []
+}

@@ -1,0 +1,165 @@
+{
+  "id": "sailor-moon-saturn",
+  "slug": "sailor-moon-saturn",
+  "name": "土萠ほたる／セーラーサターン",
+  "reading": "ともえほたる",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "「破滅と誕生の戦士」。わが子を飲みこみながら神々の時代を開いたクロノスの星を守護にもつのは、病弱な少女だった。",
+    "claimIds": [
+      "sailor-moon-saturn-w1",
+      "sailor-moon-saturn-w2",
+      "sailor-moon-saturn-o1",
+      "sailor-moon-saturn-o2"
+    ]
+  },
+  "description": {
+    "text": "土星を守護にもつ「破滅と誕生の戦士」セーラーサターンに変身する、病弱な少女。",
+    "claimIds": ["sailor-moon-saturn-w1", "sailor-moon-saturn-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "サターンはクロノスにあたるローマの神。わが子を飲みこんだ父神のもつ破滅の印象が、戦士の二つ名に重なる。",
+    "claimIds": [
+      "sailor-moon-saturn-w1",
+      "sailor-moon-saturn-w2",
+      "sailor-moon-saturn-o1",
+      "sailor-moon-saturn-o2",
+      "sailor-moon-saturn-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "cronus",
+      "label": "土星の名",
+      "inWork": {
+        "text": "守護星は土星。",
+        "claimIds": ["sailor-moon-saturn-w2"]
+      },
+      "inMyth": {
+        "text": "わが子を飲みこんだ神クロノス。",
+        "claimIds": ["sailor-moon-saturn-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "cronus",
+      "label": "終わりと始まり",
+      "inWork": {
+        "text": "「破滅と誕生の戦士」。",
+        "claimIds": ["sailor-moon-saturn-w2"]
+      },
+      "inMyth": {
+        "text": "子を飲みこんで支配を保とうとし、やがてタルタロスへ投げこまれる。",
+        "claimIds": ["sailor-moon-saturn-o1", "sailor-moon-saturn-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "クロノスは自分の支配が終わることを恐れて子を飲みこんだ。ほたるの力は、終わらせることと新しく始めることが一つになっている。",
+      "claimIds": [
+        "sailor-moon-saturn-w1",
+        "sailor-moon-saturn-w2",
+        "sailor-moon-saturn-o1",
+        "sailor-moon-saturn-o2",
+        "sailor-moon-saturn-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "土星",
+        "claimIds": ["sailor-moon-saturn-w2"]
+      },
+      "inMyth": {
+        "text": "クロノス",
+        "claimIds": ["sailor-moon-saturn-o1"]
+      }
+    },
+    {
+      "label": "破滅",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "破滅と誕生の戦士",
+        "claimIds": ["sailor-moon-saturn-w2"]
+      },
+      "inMyth": {
+        "text": "子を次々に飲みこむ",
+        "claimIds": ["sailor-moon-saturn-o1"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "different",
+      "inWork": {
+        "text": "病弱な一人娘",
+        "claimIds": ["sailor-moon-saturn-w1"]
+      },
+      "inMyth": {
+        "text": "ティタンの王",
+        "claimIds": ["sailor-moon-saturn-o1", "sailor-moon-saturn-o2"]
+      }
+    },
+    {
+      "label": "肩書き",
+      "verdict": "original",
+      "inWork": {
+        "text": "「沈黙の星」の戦士",
+        "claimIds": ["sailor-moon-saturn-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-saturn-w1",
+      "text": "土萠ほたるは、私立無限学園理事長の病弱な一人娘。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-saturn-w2",
+      "text": "沈黙の星・土星を守護にもつ破滅と誕生の戦士セーラーサターンに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-saturn-o1",
+      "text": "レアはクロノスとのあいだにヘスティア、デメテル、ヘラ、ハデス、ポセイドン、ゼウスを産んだ。クロノスは自分の子に打ち倒される運命だと大地と天から聞き、生まれた子を次々に飲みこんだ。レアは末子ゼウスをクレタで産んで隠し、クロノスには産着に包んだ石を飲ませた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』453–491行"
+    },
+    {
+      "id": "sailor-moon-saturn-o2",
+      "text": "ティタンたちはコットス、ブリアレオス、ギュゲスに打ち負かされ、天が地から離れているのと同じだけ大地の下にあるタルタロスへ投げこまれて、鎖につながれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘシオドス『神統記』713–725行"
+    },
+    {
+      "id": "sailor-moon-saturn-cmp",
+      "text": "サターンは、クロノスにあたるローマの神サトゥルヌスの英語名。古い時代を終わらせて次の世代を生んだ神の物語と、「破滅と誕生」という言葉はよく響き合う。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "hesiod-theogony"
+  ],
+  "articleIds": []
+}

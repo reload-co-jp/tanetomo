@@ -1,0 +1,180 @@
+{
+  "id": "one-piece-whitebeard",
+  "slug": "one-piece-whitebeard",
+  "name": "エドワード・ニューゲート（白ひげ）",
+  "reading": "えどわーどにゅーげーと",
+  "workId": "one-piece",
+  "hook": {
+    "text": "白ひげと黒ひげ。物語では親子同然の間柄から敵となった二人の名は、実はどちらも一人の海賊「黒髭」エドワード・ティーチから生まれている。",
+    "claimIds": [
+      "one-piece-whitebeard-w1",
+      "one-piece-whitebeard-w2",
+      "one-piece-whitebeard-w3",
+      "one-piece-whitebeard-o1",
+      "one-piece-whitebeard-o2"
+    ]
+  },
+  "description": {
+    "text": "「白ひげ」の異名をもつ、世界最強と呼ばれた海賊。仲間を家族として大切にし、地震を起こす力をもつ。",
+    "claimIds": ["one-piece-whitebeard-w1", "one-piece-whitebeard-w2"]
+  },
+  "nameOrigin": {
+    "text": "「エドワード」の名は、イギリスの海賊「黒髭」の本名とされるエドワード・ティーチに由来する。",
+    "claimIds": ["one-piece-whitebeard-w3"]
+  },
+  "relation": {
+    "type": "namesake",
+    "text": "実在の黒髭の名を「エドワード」と「ティーチ」に分け、白ひげと黒ひげの二人に与えている。人物のモデルは別で、作者がよく行っていた飲み屋の主人だという。",
+    "claimIds": [
+      "one-piece-whitebeard-w1",
+      "one-piece-whitebeard-w2",
+      "one-piece-whitebeard-w3",
+      "one-piece-whitebeard-o1",
+      "one-piece-whitebeard-o2",
+      "one-piece-whitebeard-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "blackbeard",
+      "label": "エドワード・ティーチ",
+      "inWork": {
+        "text": "名は「エドワード・ニューゲート」。",
+        "claimIds": ["one-piece-whitebeard-w1", "one-piece-whitebeard-w3"]
+      },
+      "inMyth": {
+        "text": "本名をエドワード・ティーチとされる海賊「黒髭」。",
+        "claimIds": ["one-piece-whitebeard-o1"]
+      }
+    },
+    {
+      "aspect": "title",
+      "figureId": "blackbeard",
+      "label": "ひげの異名",
+      "inWork": {
+        "text": "「白ひげ」と呼ばれる。",
+        "claimIds": ["one-piece-whitebeard-w1"]
+      },
+      "inMyth": {
+        "text": "長い黒ひげから「黒髭」と呼ばれた。",
+        "claimIds": ["one-piece-whitebeard-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "恐ろしい見た目で敵をおびえさせた黒髭に対し、白ひげは家族を守る海賊として慕われる。同じ名から、対照的な海賊像が作られている。",
+      "claimIds": [
+        "one-piece-whitebeard-w1",
+        "one-piece-whitebeard-w2",
+        "one-piece-whitebeard-w3",
+        "one-piece-whitebeard-o1",
+        "one-piece-whitebeard-o2",
+        "one-piece-whitebeard-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "異名",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "白ひげ",
+        "claimIds": ["one-piece-whitebeard-w1"]
+      },
+      "inMyth": {
+        "text": "黒髭",
+        "claimIds": ["one-piece-whitebeard-o1"]
+      }
+    },
+    {
+      "label": "名前",
+      "verdict": "common",
+      "inWork": {
+        "text": "エドワード",
+        "claimIds": ["one-piece-whitebeard-w1", "one-piece-whitebeard-w3"]
+      },
+      "inMyth": {
+        "text": "エドワード・ティーチ",
+        "claimIds": ["one-piece-whitebeard-o1"]
+      }
+    },
+    {
+      "label": "仲間",
+      "verdict": "original",
+      "inWork": {
+        "text": "船員を「息子」と呼び家族とする",
+        "claimIds": ["one-piece-whitebeard-w1"]
+      }
+    },
+    {
+      "label": "力",
+      "verdict": "different",
+      "inWork": {
+        "text": "地震を起こす能力",
+        "claimIds": ["one-piece-whitebeard-w2"]
+      },
+      "inMyth": {
+        "text": "3対のピストルと導火線の姿",
+        "claimIds": ["one-piece-whitebeard-o1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "one-piece-whitebeard-w1",
+      "text": "エドワード・ニューゲートは「世界最強の海賊」と呼ばれる白ひげ海賊団の船長。財宝に執着せず、船員を「息子」と呼んで家族のように大切にする。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-whitebeard-w2",
+      "text": "「グラグラの実」の能力者で、大気にひびを入れて地震や津波、衝撃波を起こす。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-whitebeard-w3",
+      "text": "名前の由来は海賊「黒髭」の本名とされるエドワード・ティーチ。キャラクターのモデルは、作者がよく行っていた飲み屋の主人である。",
+      "classification": "creative",
+      "sourceIds": ["work-one-piece", "wikipedia-ja-one-piece-pirates"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "one-piece-whitebeard-o1",
+      "text": "黒髭の名は、顔をおおう長い黒ひげに由来する。戦いのときには3対のピストルを下げ、帽子の下に火のついた導火線を差していた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "one-piece-whitebeard-o2",
+      "text": "1718年、オクラコーク島沖の戦いで黒髭は5発の銃弾と20か所の切り傷を受けて倒れ、首は船の舳先に吊るされた。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第3章「黒髭ことティーチ船長」"
+    },
+    {
+      "id": "one-piece-whitebeard-cmp",
+      "text": "一人の海賊の名を二人に分けたことで、白ひげと黒ひげの対立が名前の上でも際立っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-one-piece",
+    "wikipedia-ja-one-piece-pirates",
+    "johnson-general-history-pyrates"
+  ],
+  "articleIds": []
+}

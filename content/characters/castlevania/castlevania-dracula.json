@@ -1,0 +1,176 @@
+{
+  "id": "castlevania-dracula",
+  "slug": "castlevania-dracula",
+  "name": "ドラキュラ伯爵",
+  "reading": "どらきゅらはくしゃく",
+  "workId": "castlevania",
+  "hook": {
+    "text": "倒しても、100年ごとによみがえる。『悪魔城ドラキュラ』の城主は、一冊の小説から生まれ、何十年も倒され続けてきた魔王である。",
+    "claimIds": [
+      "castlevania-dracula-w1",
+      "castlevania-dracula-w2",
+      "castlevania-dracula-w3",
+      "castlevania-dracula-o1",
+      "castlevania-dracula-o2"
+    ]
+  },
+  "description": {
+    "text": "悪魔城の城主。シリーズのほぼ全作で最後に立ちはだかる吸血鬼の魔王。",
+    "claimIds": ["castlevania-dracula-w1", "castlevania-dracula-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "ストーカーの小説の吸血鬼ドラキュラと、その名のもとになった武将ヴラド・ツェペシュの名をあわせもつ。何度も復活する魔王という設定は作品独自。",
+    "claimIds": [
+      "castlevania-dracula-w1",
+      "castlevania-dracula-w2",
+      "castlevania-dracula-w3",
+      "castlevania-dracula-o1",
+      "castlevania-dracula-o2",
+      "castlevania-dracula-cmp"
+    ]
+  },
+  "originNoun": "原作小説",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "dracula",
+      "label": "ドラキュラ",
+      "inWork": {
+        "text": "名はドラキュラ伯爵（ヴラド・ツェペシュ）。",
+        "claimIds": ["castlevania-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "トルコと戦った武将だと語られる伯爵。",
+        "claimIds": ["castlevania-dracula-o1"]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "dracula",
+      "label": "滅びと復活",
+      "inWork": {
+        "text": "倒されても100年に一度よみがえるとされる。",
+        "claimIds": ["castlevania-dracula-w2"]
+      },
+      "inMyth": {
+        "text": "喉と心臓を刺され、塵となって崩れ落ちた。",
+        "claimIds": ["castlevania-dracula-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "小説の伯爵は一度の戦いで滅び、物語は終わる。ゲームでは復活が約束されているため、狩人の一族との戦いが世代を越えて続く。",
+      "claimIds": [
+        "castlevania-dracula-w1",
+        "castlevania-dracula-w2",
+        "castlevania-dracula-w3",
+        "castlevania-dracula-o1",
+        "castlevania-dracula-o2",
+        "castlevania-dracula-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "正体",
+      "verdict": "common",
+      "inWork": {
+        "text": "吸血鬼の城主",
+        "claimIds": ["castlevania-dracula-w1"]
+      },
+      "inMyth": {
+        "text": "武将だった吸血鬼",
+        "claimIds": ["castlevania-dracula-o1"]
+      }
+    },
+    {
+      "label": "滅び",
+      "verdict": "different",
+      "inWork": {
+        "text": "何度でもよみがえる",
+        "claimIds": ["castlevania-dracula-w2"]
+      },
+      "inMyth": {
+        "text": "塵となって滅びる",
+        "claimIds": ["castlevania-dracula-o2"]
+      }
+    },
+    {
+      "label": "戦い方",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "火の玉を放ち、狼や蝙蝠に変身する",
+        "claimIds": ["castlevania-dracula-w3"]
+      },
+      "inMyth": {
+        "text": "打ち負かされても戻ってくる武将",
+        "claimIds": ["castlevania-dracula-o1"]
+      }
+    },
+    {
+      "label": "魔王",
+      "verdict": "original",
+      "inWork": {
+        "text": "邪神の力を借りて魔物を呼ぶ",
+        "claimIds": ["castlevania-dracula-w3"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "castlevania-dracula-w1",
+      "text": "ドラキュラ伯爵（ヴラド・ツェペシュ）は吸血鬼であり魔王ともされる城主。ほぼ全作に最終ボスなどで登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-castlevania", "wikipedia-ja-castlevania"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "castlevania-dracula-w2",
+      "text": "トランシルヴァニアに伝わる魔人伝説では、100年に一度、邪悪な心の人間たちによってよみがえるとされる。",
+      "classification": "creative",
+      "sourceIds": ["work-castlevania", "wikipedia-ja-castlevania"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "castlevania-dracula-w3",
+      "text": "マントを翻して火の玉などを放ち、蝙蝠や狼に変身する。設定は作品ごとに異なり、邪神の力を借りて魔物を世に送り出したとする作品もある。",
+      "classification": "creative",
+      "sourceIds": ["work-castlevania", "wikipedia-ja-castlevania"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "castlevania-dracula-o1",
+      "text": "ヴァン・ヘルシングは、ドラキュラをかつて大河を越えて何度もトルコの地に軍を進め、打ち負かされても再び戻ってきた武将だと語る。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第25章"
+    },
+    {
+      "id": "castlevania-dracula-o2",
+      "text": "日没の直前、ジョナサンのナイフが伯爵の喉を切り裂き、同時にクインシー・モリスのボウイナイフが心臓に突き立てられた。伯爵の体は塵となって崩れ落ちた。",
+      "classification": "fact",
+      "sourceIds": ["stoker-dracula"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『吸血鬼ドラキュラ』第27章"
+    },
+    {
+      "id": "castlevania-dracula-cmp",
+      "text": "「また戻ってくる」という小説の武将の印象が、復活を繰り返す魔王という設定とよくなじんでいる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-castlevania",
+    "wikipedia-ja-castlevania",
+    "stoker-dracula"
+  ],
+  "articleIds": []
+}

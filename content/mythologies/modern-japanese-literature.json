@@ -1,0 +1,54 @@
+{
+  "id": "modern-japanese-literature",
+  "slug": "modern-japanese-literature",
+  "name": "近代日本の文豪",
+  "reading": "きんだいにほんのぶんごう",
+  "region": "日本",
+  "period": "19世紀後半〜20世紀前半（明治〜昭和）の作家と作品",
+  "description": "虎になった詩人を描いた中島敦。三つの手記に「恥の多い生涯」をつづらせた太宰治。荒れた羅生門の下人を描いた芥川龍之介。明治から昭和にかけて、今も読み継がれる作品を残した作家たち。",
+  "body": [
+    {
+      "type": "paragraph",
+      "text": "ここで紹介する人物は、実在した作家や思想家です。漫画やゲームでは、作家本人の名前と作品の題名が組み合わされて、新しいキャラクターが生まれることがあります。"
+    },
+    {
+      "type": "paragraph",
+      "text": "タネトモでは、作品の本文から確認できることと、現代の作品での姿を分けて紹介します。"
+    }
+  ],
+  "figureIds": [
+    "nakajima-atsushi",
+    "dazai-osamu",
+    "akutagawa-ryunosuke",
+    "miyazawa-kenji",
+    "yosano-akiko",
+    "izumi-kyoka",
+    "nakahara-chuya",
+    "ozaki-koyo",
+    "kajii-motojiro",
+    "yumeno-kyusaku",
+    "mori-ogai",
+    "sakaguchi-ango",
+    "fukuzawa-yukichi",
+    "tanizaki-junichiro"
+  ],
+  "storyIds": [],
+  "sourceIds": [
+    "nakajima-sangetsuki",
+    "dazai-ningen-shikkaku",
+    "akutagawa-rashomon",
+    "miyazawa-ame-nimo-makezu",
+    "yosano-koigoromo",
+    "kyoka-yashagaike",
+    "nakahara-yagi-no-uta",
+    "ozaki-konjiki-yasha",
+    "kajii-lemon",
+    "yumeno-dogra-magra",
+    "ogai-vita-sexualis",
+    "ango-darakuron",
+    "fukuzawa-gakumon-no-susume",
+    "tanizaki-sasameyuki"
+  ],
+  "kind": "literature",
+  "order": 59
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ozaki-koyo",
+  "slug": "ozaki-koyo",
+  "name": "尾崎紅葉",
+  "reading": "おざきこうよう",
+  "alternativeNames": [],
+  "type": "historical",
+  "roles": ["小説家"],
+  "mythologyIds": ["modern-japanese-literature"],
+  "description": "1868〜1903年。明治の文学結社・硯友社を率いた小説家。新聞に連載した『金色夜叉』は、作者の死によって未完に終わった。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "月を曇らせる涙"
+    },
+    {
+      "type": "paragraph",
+      "text": "『金色夜叉』の間貫一は、許嫁の宮が銀行家の息子との結婚を選んだと知り、一月十七日の熱海の浜で、来年の今月今夜の月を涙で曇らせてみせると言い残します。その後は高利貸しの手代となりました。",
+      "claimIds": ["fg-ozaki-koyo-1", "fg-ozaki-koyo-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-ozaki-koyo-1",
+      "text": "『金色夜叉』の間貫一は熱海の浜辺で宮に、来年の今月今夜になったら自分の涙で必ず月を曇らせてみせると言う。",
+      "classification": "fact",
+      "sourceIds": ["ozaki-konjiki-yasha"],
+      "verificationStatus": "verified",
+      "sourceLocation": "前編 熱海の浜の場面"
+    },
+    {
+      "id": "fg-ozaki-koyo-2",
+      "text": "宮との別れのあと、間貫一は鰐淵直行のもとに身を寄せ、高利貸しの手代となる。",
+      "classification": "fact",
+      "sourceIds": ["ozaki-konjiki-yasha"],
+      "verificationStatus": "verified",
+      "sourceLocation": "中編"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["ozaki-konjiki-yasha"]
+}

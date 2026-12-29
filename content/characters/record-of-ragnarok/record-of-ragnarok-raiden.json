@@ -1,0 +1,177 @@
+{
+  "id": "record-of-ragnarok-raiden",
+  "slug": "record-of-ragnarok-raiden",
+  "name": "雷電為右衛門",
+  "reading": "らいでんためえもん",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "生涯で負けは十度だけ。強すぎて技を禁じられたと伝わる力士が、その禁じ手をすべて解き放って神と相撲を取る。",
+    "claimIds": [
+      "record-of-ragnarok-raiden-w1",
+      "record-of-ragnarok-raiden-w2",
+      "record-of-ragnarok-raiden-o1",
+      "record-of-ragnarok-raiden-o2"
+    ]
+  },
+  "description": {
+    "text": "第5回戦の人類側闘士。「無類力士」と呼ばれる史上最強の力士で、強すぎる筋肉を身に宿す。",
+    "claimIds": ["record-of-ragnarok-raiden-w1", "record-of-ragnarok-raiden-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "江戸時代の力士・雷電本人として登場する。圧倒的な成績と禁じ手の逸話を受け継ぎ、自分の体さえ壊す筋肉という設定を加えている。",
+    "claimIds": [
+      "record-of-ragnarok-raiden-w1",
+      "record-of-ragnarok-raiden-w2",
+      "record-of-ragnarok-raiden-o1",
+      "record-of-ragnarok-raiden-o2",
+      "record-of-ragnarok-raiden-cmp"
+    ]
+  },
+  "originNoun": "史実",
+  "motifs": [
+    {
+      "aspect": "role",
+      "figureId": "raiden-tameemon",
+      "label": "史上最強の力士",
+      "inWork": {
+        "text": "「無類力士」と呼ばれる。",
+        "claimIds": ["record-of-ragnarok-raiden-w1"]
+      },
+      "inMyth": {
+        "text": "254勝10敗、勝率.962を残した大関。",
+        "claimIds": ["record-of-ragnarok-raiden-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "raiden-tameemon",
+      "label": "四つの禁じ手",
+      "inWork": {
+        "text": "張り手・鉄砲・閂・鯖折りを禁じられていた。",
+        "claimIds": ["record-of-ragnarok-raiden-w2"]
+      },
+      "inMyth": {
+        "text": "同じ四つを禁じられたという話が伝わる。",
+        "claimIds": ["record-of-ragnarok-raiden-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "史実の記録だけでも桁外れだが、作品はさらに、生前は一度も全力を出せなかった男として描く。禁じ手の伝説は、本当の力を解き放つ場面のための仕掛けになった。",
+      "claimIds": [
+        "record-of-ragnarok-raiden-w1",
+        "record-of-ragnarok-raiden-w2",
+        "record-of-ragnarok-raiden-o1",
+        "record-of-ragnarok-raiden-o2",
+        "record-of-ragnarok-raiden-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "強さ",
+      "verdict": "common",
+      "inWork": {
+        "text": "相撲史上最強とされる",
+        "claimIds": [
+          "record-of-ragnarok-raiden-w1",
+          "record-of-ragnarok-raiden-w2"
+        ]
+      },
+      "inMyth": {
+        "text": "勝率.962",
+        "claimIds": ["record-of-ragnarok-raiden-o1"]
+      }
+    },
+    {
+      "label": "禁じ手",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "四つの技を本当に禁じられた",
+        "claimIds": ["record-of-ragnarok-raiden-w2"]
+      },
+      "inMyth": {
+        "text": "禁じられたと伝わるが疑わしい",
+        "claimIds": ["record-of-ragnarok-raiden-o2"]
+      }
+    },
+    {
+      "label": "幼名",
+      "verdict": "common",
+      "inWork": {
+        "text": "太郎吉",
+        "claimIds": ["record-of-ragnarok-raiden-w2"]
+      },
+      "inMyth": {
+        "text": "関太郎吉",
+        "claimIds": ["record-of-ragnarok-raiden-o1"]
+      }
+    },
+    {
+      "label": "体",
+      "verdict": "original",
+      "inWork": {
+        "text": "筋肉が自分の骨を折るほど強い",
+        "claimIds": [
+          "record-of-ragnarok-raiden-w1",
+          "record-of-ragnarok-raiden-w2"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-raiden-w1",
+      "text": "雷電為右衛門は第5回戦の人類側闘士。史上最強の力士で「無類力士」と呼ばれ、自分の体さえ壊すほど強力な筋肉をもつ。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「雷電為右衛門」"
+    },
+    {
+      "id": "record-of-ragnarok-raiden-w2",
+      "text": "幼名は太郎吉。あまりの強さに張り手・鉄砲・閂・鯖折りの四つを禁じ手とされた。生まれつきの筋肉は、幼いころに自分の骨を折るほどだった。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-raiden-o1",
+      "text": "雷電は信濃国大石村（現在の長野県東御市）に生まれ、本名を関太郎吉という。江戸本場所に35場所出場し、254勝10敗、勝率.962を残した。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-raiden-tameemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「主な成績」",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-raiden-o2",
+      "text": "あまりの強さに「鉄砲（突っ張り）」「張り手」「閂」「鯖折り」を禁じ手にされたという話が伝わるが、真実性には疑問が強い。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-raiden-tameemon"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "禁じ手の逸話についての記述",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-raiden-cmp",
+      "text": "真偽の定かでない逸話を事実として採用し、物語の核に置いた点に、この作品らしい史実の使い方が表れている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-ja-raiden-tameemon"
+  ],
+  "articleIds": []
+}

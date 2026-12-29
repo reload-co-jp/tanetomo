@@ -1,0 +1,167 @@
+{
+  "id": "record-of-ragnarok-buddha",
+  "slug": "record-of-ragnarok-buddha",
+  "name": "釈迦",
+  "reading": "しゃか",
+  "workId": "record-of-ragnarok",
+  "hook": {
+    "text": "サングラスに棒付きキャンディー。型破りな釈迦だが、「与えられた幸福を捨てて城を出た」という核心は、仏典が伝える王子の物語そのものである。",
+    "claimIds": [
+      "record-of-ragnarok-buddha-w1",
+      "record-of-ragnarok-buddha-w2",
+      "record-of-ragnarok-buddha-o1",
+      "record-of-ragnarok-buddha-o2"
+    ]
+  },
+  "description": {
+    "text": "天界一自由な男。自分の意思だけに従い、第6回戦では神でありながら人類側として戦う。",
+    "claimIds": ["record-of-ragnarok-buddha-w1", "record-of-ragnarok-buddha-w2"]
+  },
+  "relation": {
+    "type": "same",
+    "text": "仏教の開祖・釈迦本人として登場する。王子の身分を捨てて悟りを開いた生涯と「天上天下唯我独尊」の言葉を、何者にも縛られない自由人の生き方として描き直している。",
+    "claimIds": [
+      "record-of-ragnarok-buddha-w1",
+      "record-of-ragnarok-buddha-w2",
+      "record-of-ragnarok-buddha-o1",
+      "record-of-ragnarok-buddha-o2",
+      "record-of-ragnarok-buddha-cmp"
+    ]
+  },
+  "originNoun": "仏典",
+  "motifs": [
+    {
+      "aspect": "episode",
+      "figureId": "shakyamuni",
+      "label": "王子の出家",
+      "inWork": {
+        "text": "家や身分を捨て、一人で悟りに至った。",
+        "claimIds": ["record-of-ragnarok-buddha-w1"]
+      },
+      "inMyth": {
+        "text": "王族の暮らしを捨て、29歳で出家した。",
+        "claimIds": ["record-of-ragnarok-buddha-o1"]
+      }
+    },
+    {
+      "aspect": "line",
+      "figureId": "shakyamuni",
+      "label": "天上天下唯我独尊",
+      "inWork": {
+        "text": "「天上天下唯我独尊」を地で行く。",
+        "claimIds": ["record-of-ragnarok-buddha-w1"]
+      },
+      "inMyth": {
+        "text": "誕生のときに唱えたと伝えられる言葉。",
+        "claimIds": ["record-of-ragnarok-buddha-o2"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "見た目は大きく変えられているが、決められた運命を疑い、自分で道を選ぶという筋立ては伝承と重なる。人類側に立つ選択も、苦しむ者に向き合った開祖の姿に通じる。",
+      "claimIds": [
+        "record-of-ragnarok-buddha-w1",
+        "record-of-ragnarok-buddha-w2",
+        "record-of-ragnarok-buddha-o1",
+        "record-of-ragnarok-buddha-o2",
+        "record-of-ragnarok-buddha-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "出家",
+      "verdict": "common",
+      "inWork": {
+        "text": "家や身分を捨てる",
+        "claimIds": ["record-of-ragnarok-buddha-w1"]
+      },
+      "inMyth": {
+        "text": "29歳で城を出る",
+        "claimIds": ["record-of-ragnarok-buddha-o1"]
+      }
+    },
+    {
+      "label": "唯我独尊",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "自由な生き方を表す",
+        "claimIds": ["record-of-ragnarok-buddha-w1"]
+      },
+      "inMyth": {
+        "text": "誕生のときの言葉",
+        "claimIds": ["record-of-ragnarok-buddha-o2"]
+      }
+    },
+    {
+      "label": "姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "サングラスに棒付きキャンディー",
+        "claimIds": ["record-of-ragnarok-buddha-w2"]
+      }
+    },
+    {
+      "label": "未来を見る力",
+      "verdict": "original",
+      "inWork": {
+        "text": "魂の揺らぎから少し先を見る",
+        "claimIds": ["record-of-ragnarok-buddha-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "record-of-ragnarok-buddha-w1",
+      "text": "釈迦は「天上天下唯我独尊」を地で行く、天界一自由な男。家や身分を捨て、たった一人で真理にたどり着き、悟りへと至った。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "record-of-ragnarok-official"],
+      "verificationStatus": "verified",
+      "sourceLocation": "record-of-ragnarok-official: 公式サイト 第2期キャラクター（/2nd/character/）「釈迦」"
+    },
+    {
+      "id": "record-of-ragnarok-buddha-w2",
+      "text": "もとは釈迦族の王子ゴータマ・シッダールタ。サングラスをかけ、棒付きキャンディーを好む。魂の揺らぎから少し先の未来を見る。第6回戦では人類側として神と戦う。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "wikipedia-ja-record-of-ragnarok"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-buddha-o1",
+      "text": "釈迦は王族としての安逸な暮らしでは苦を克服できないと考え、29歳で出家した。のちにピッパラ樹（菩提樹）の下で悟りを開いたとされる。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「出家」「悟り」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-buddha-o2",
+      "text": "生まれたばかりの釈迦が七歩歩き、右手で天を、左手で地を指して「天上天下唯我独尊」と唱えたという伝承がある。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-ja-shaka"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "誕生についての節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    },
+    {
+      "id": "record-of-ragnarok-buddha-cmp",
+      "text": "「自分だけが尊い」と誤解されやすい言葉を、「自分のことは自分で決める」という意味で生かしている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-record-of-ragnarok",
+    "record-of-ragnarok-official",
+    "wikipedia-ja-record-of-ragnarok",
+    "wikipedia-ja-shaka"
+  ],
+  "articleIds": []
+}

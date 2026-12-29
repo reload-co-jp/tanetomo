@@ -1,0 +1,166 @@
+{
+  "id": "sailor-moon-pluto",
+  "slug": "sailor-moon-pluto",
+  "name": "冥王せつな／セーラープルート",
+  "reading": "めいおうせつな",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "人の出入りを許さない扉の番人。冥界の王プルートの名をもつ戦士は、死者の国ではなく「時空の扉」を守っている。",
+    "claimIds": [
+      "sailor-moon-pluto-w1",
+      "sailor-moon-pluto-w2",
+      "sailor-moon-pluto-o1",
+      "sailor-moon-pluto-o2"
+    ]
+  },
+  "description": {
+    "text": "冥王星を守護にもつ「変革の戦士」セーラープルート。過去と未来をつなぐ「時空の扉」の番人。",
+    "claimIds": ["sailor-moon-pluto-w1", "sailor-moon-pluto-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "プルートは冥界の王ハデスの別名プルトンに由来する。閉ざされた世界を守る者という役割を、時間の扉の番人へ移している。",
+    "claimIds": [
+      "sailor-moon-pluto-w1",
+      "sailor-moon-pluto-w2",
+      "sailor-moon-pluto-o1",
+      "sailor-moon-pluto-o2",
+      "sailor-moon-pluto-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "hades",
+      "label": "冥王星の名",
+      "inWork": {
+        "text": "守護星は冥王星。",
+        "claimIds": ["sailor-moon-pluto-w2"]
+      },
+      "inMyth": {
+        "text": "プルトンとも呼ばれる冥界の王ハデス。",
+        "claimIds": ["sailor-moon-pluto-o1"]
+      }
+    },
+    {
+      "aspect": "role",
+      "figureId": "hades",
+      "label": "境界を守る者",
+      "inWork": {
+        "text": "「時空の扉」の番人。",
+        "claimIds": ["sailor-moon-pluto-w1"]
+      },
+      "inMyth": {
+        "text": "くじ引きで冥界の支配を割り当てられた。",
+        "claimIds": ["sailor-moon-pluto-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "ハデスは、なだめることも屈服させることもできない神として恐れられた。せつなの厳しさも、扉を守る務めから来ている。",
+      "claimIds": [
+        "sailor-moon-pluto-w1",
+        "sailor-moon-pluto-w2",
+        "sailor-moon-pluto-o1",
+        "sailor-moon-pluto-o2",
+        "sailor-moon-pluto-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "冥王星",
+        "claimIds": ["sailor-moon-pluto-w2"]
+      },
+      "inMyth": {
+        "text": "プルトン",
+        "claimIds": ["sailor-moon-pluto-o1"]
+      }
+    },
+    {
+      "label": "守る場所",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "時空の扉",
+        "claimIds": ["sailor-moon-pluto-w1"]
+      },
+      "inMyth": {
+        "text": "冥界",
+        "claimIds": ["sailor-moon-pluto-o1"]
+      }
+    },
+    {
+      "label": "立場",
+      "verdict": "different",
+      "inWork": {
+        "text": "仲間とともに戦う戦士",
+        "claimIds": ["sailor-moon-pluto-w2"]
+      },
+      "inMyth": {
+        "text": "人間に最も憎まれる神",
+        "claimIds": ["sailor-moon-pluto-o2"]
+      }
+    },
+    {
+      "label": "現代の姿",
+      "verdict": "original",
+      "inWork": {
+        "text": "女子大生",
+        "claimIds": ["sailor-moon-pluto-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-pluto-w1",
+      "text": "冥王せつなは、過去と未来をつなぐ「時空の扉」の番人で、現代の姿は女子大生である。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-pluto-w2",
+      "text": "時空の星・冥王星を守護にもつ変革の戦士セーラープルートに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-pluto-o1",
+      "text": "ティタンに勝ったのち、神々はくじを引き、ゼウスは天空、ポセイドンは海、プルトン（ハデス）は冥界の支配を割り当てられた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "sailor-moon-pluto-o2",
+      "text": "アガメムノンは、ハデスはなだめることも屈服させることもできず、それゆえ人間に最も憎まれる神だと語る。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』9.158–159"
+    },
+    {
+      "id": "sailor-moon-pluto-cmp",
+      "text": "死者の国と時の扉は、どちらも一度越えれば簡単には戻れない境界であり、置きかえとして自然に感じられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "apollodorus-library",
+    "homer-iliad"
+  ],
+  "articleIds": []
+}

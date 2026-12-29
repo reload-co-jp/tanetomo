@@ -1,0 +1,186 @@
+{
+  "id": "bungo-stray-dogs-akutagawa",
+  "slug": "bungo-stray-dogs-akutagawa",
+  "name": "芥川龍之介",
+  "reading": "あくたがわりゅうのすけ",
+  "workId": "bungo-stray-dogs",
+  "hook": {
+    "text": "黒い外套が獣となり、あらゆるものを喰らう。その異能「羅生門」のもとになった短編でも、一枚の衣が、生き延びるための暴力の象徴になっていた。",
+    "claimIds": [
+      "bungo-stray-dogs-akutagawa-w1",
+      "bungo-stray-dogs-akutagawa-w2",
+      "bungo-stray-dogs-akutagawa-w3",
+      "bungo-stray-dogs-akutagawa-o1",
+      "bungo-stray-dogs-akutagawa-o2"
+    ]
+  },
+  "description": {
+    "text": "ポートマフィアの構成員。黒い外套を獣に変える異能「羅生門」で、敦の前に立ちはだかる青年。",
+    "claimIds": [
+      "bungo-stray-dogs-akutagawa-w1",
+      "bungo-stray-dogs-akutagawa-w2"
+    ]
+  },
+  "nameOrigin": {
+    "text": "名前は小説家・芥川龍之介と同じ。異能の名は短編「羅生門」に由来する。",
+    "claimIds": ["bungo-stray-dogs-akutagawa-w3"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "作者の名と短編の題名に加え、貧しさの中で生き延びようとする設定が原典と響き合う。黒い外套を操る力そのものは作品独自のもの。",
+    "claimIds": [
+      "bungo-stray-dogs-akutagawa-w1",
+      "bungo-stray-dogs-akutagawa-w2",
+      "bungo-stray-dogs-akutagawa-w3",
+      "bungo-stray-dogs-akutagawa-o1",
+      "bungo-stray-dogs-akutagawa-o2",
+      "bungo-stray-dogs-akutagawa-cmp"
+    ]
+  },
+  "originNoun": "原典",
+  "motifs": [
+    {
+      "aspect": "ability",
+      "figureId": "akutagawa-ryunosuke",
+      "label": "「羅生門」と黒い衣",
+      "inWork": {
+        "text": "外套を、何でも喰らう黒い獣に変えて操る。",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w2"]
+      },
+      "inMyth": {
+        "text": "下人は老婆の着物を剥ぎ取り、夜の闇へ消える。",
+        "claimIds": [
+          "bungo-stray-dogs-akutagawa-o1",
+          "bungo-stray-dogs-akutagawa-o2"
+        ]
+      }
+    },
+    {
+      "aspect": "episode",
+      "figureId": "akutagawa-ryunosuke",
+      "label": "飢えの中で生きる",
+      "inWork": {
+        "text": "貧民街の浮浪児として育った。",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w1"]
+      },
+      "inMyth": {
+        "text": "饑死を避けるために引剥をする。",
+        "claimIds": ["bungo-stray-dogs-akutagawa-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "原典の下人は飢えに迫られて悪に踏み込む。作品の芥川も貧民街から裏社会へ入った人物で、「衣」と「闇」が力の形になっている。",
+      "claimIds": [
+        "bungo-stray-dogs-akutagawa-w1",
+        "bungo-stray-dogs-akutagawa-w2",
+        "bungo-stray-dogs-akutagawa-w3",
+        "bungo-stray-dogs-akutagawa-o1",
+        "bungo-stray-dogs-akutagawa-o2",
+        "bungo-stray-dogs-akutagawa-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "衣",
+      "verdict": "arranged",
+      "inWork": {
+        "text": "外套が獣になる",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w2"]
+      },
+      "inMyth": {
+        "text": "老婆の着物を剥ぎ取る",
+        "claimIds": ["bungo-stray-dogs-akutagawa-o1"]
+      }
+    },
+    {
+      "label": "境遇",
+      "verdict": "common",
+      "inWork": {
+        "text": "貧民街の浮浪児だった",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w1"]
+      },
+      "inMyth": {
+        "text": "饑死寸前の下人",
+        "claimIds": ["bungo-stray-dogs-akutagawa-o1"]
+      }
+    },
+    {
+      "label": "行方",
+      "verdict": "different",
+      "inWork": {
+        "text": "ポートマフィアで戦い続ける",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w1"]
+      },
+      "inMyth": {
+        "text": "誰も知らない",
+        "claimIds": ["bungo-stray-dogs-akutagawa-o2"]
+      }
+    },
+    {
+      "label": "防御",
+      "verdict": "original",
+      "inWork": {
+        "text": "黒獣を盾としても使う",
+        "claimIds": ["bungo-stray-dogs-akutagawa-w2"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "bungo-stray-dogs-akutagawa-w1",
+      "text": "芥川龍之介は黒い外套をまとう20歳の青年で、ポートマフィアの構成員。貧民街の浮浪児だったが、太宰に誘われてその部下となった。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-akutagawa-w2",
+      "text": "異能「羅生門」は、外套を不定形で何でも喰らう「黒獣」に変えて操る能力。敵を切り裂く矛にも、攻撃を防ぐ盾にもなる。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-akutagawa-w3",
+      "text": "名前は小説家・芥川龍之介と同じで、異能の名は同名の短編小説に由来する。",
+      "classification": "creative",
+      "sourceIds": ["work-bungo-stray-dogs", "wikipedia-ja-bungo-stray-dogs"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "bungo-stray-dogs-akutagawa-o1",
+      "text": "「羅生門」の下人は、生きるために死人の髪を抜くという老婆の言葉を聞き、「己もそうしなければ、饑死をする体なのだ」と言って着物を剥ぎ取る。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-rashomon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末の場面"
+    },
+    {
+      "id": "bungo-stray-dogs-akutagawa-o2",
+      "text": "下人が去ったあとの門の外には「黒洞々たる夜」が広がり、下人の行方は誰も知らない。",
+      "classification": "fact",
+      "sourceIds": ["akutagawa-rashomon"],
+      "verificationStatus": "verified",
+      "sourceLocation": "結末"
+    },
+    {
+      "id": "bungo-stray-dogs-akutagawa-cmp",
+      "text": "着物を奪う物語から、衣が人を喰らう異能が生まれたと見ると、「羅生門」という名は外套の能力によく合っている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-bungo-stray-dogs",
+    "wikipedia-ja-bungo-stray-dogs",
+    "akutagawa-rashomon"
+  ],
+  "articleIds": []
+}

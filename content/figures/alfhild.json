@@ -1,0 +1,46 @@
+{
+  "id": "alfhild",
+  "slug": "alfhild",
+  "name": "アルフヒルド（アルビダ）",
+  "reading": "あるふひるど",
+  "originalName": "Alfhild",
+  "alternativeNames": ["アルビダ", "アルヴィダ", "アウィルダ"],
+  "type": "human",
+  "roles": ["王女", "女海賊"],
+  "mythologyIds": ["norse"],
+  "description": "サクソ・グラマティクスの『デーン人の事績』が伝える王女。求婚者から逃れるために男装し、娘たちを率いる海賊となった。アルビダ（アルヴィダ、アウィルダ）の名でも知られる。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "海賊になった王女"
+    },
+    {
+      "type": "paragraph",
+      "text": "アルフヒルドは、蛇に部屋を守られて育った王女です。デーン人の王子アルフの求婚を退け、男の服を着て海へ出ました。仲間の娘たちを率い、美しさを買われて海賊たちの頭にも選ばれます。海戦のさなかに兜を打ち落とされて正体が知れ、アルフと結ばれました。",
+      "claimIds": ["fg-alfhild-1", "fg-alfhild-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-alfhild-1",
+      "text": "ゴート人の王の娘アルフヒルドは、求婚者アルフを退け、男の服を着て海賊となった。同じ志の娘たちを率い、頭を失った海賊の一団からも、その美しさのために頭に選ばれた。",
+      "classification": "fact",
+      "sourceIds": ["saxo-gesta-danorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7巻"
+    },
+    {
+      "id": "fg-alfhild-2",
+      "text": "アルフの仲間ボルガルが海戦でアルフヒルドの兜を打ち落とすと、彼女だと知れた。アルフは彼女に女の服を着せ、二人の間に娘グリッドが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["saxo-gesta-danorum"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第7巻"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["saxo-gesta-danorum"]
+}

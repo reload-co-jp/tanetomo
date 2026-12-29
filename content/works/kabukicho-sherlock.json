@@ -1,0 +1,38 @@
+{
+  "id": "kabukicho-sherlock",
+  "slug": "kabukicho-sherlock",
+  "title": "歌舞伎町シャーロック",
+  "reading": "かぶきちょうしゃーろっく",
+  "type": "anime",
+  "mediaTypes": [],
+  "author": "Production I.G（原作・制作）",
+  "period": "2019〜2020年",
+  "description": "架空の新宿區歌舞伎町を舞台に、個性の強い探偵たちが切り裂きジャックを追うテレビアニメ作品。落語好きの名探偵シャーロック・ホームズをはじめ、探偵小説の人物の名をもつ登場人物が集まる。",
+  "world": "舞台は、東と西に分かれた架空の「新宿區」。にぎやかで猥雑な東側の中心が歌舞伎町です。\n\n大家のハドソン夫人が営む店の奥には「探偵長屋」があり、風変わりな探偵たちが、持ちこまれる依頼をめぐって競い合っています。",
+  "synopsis": "西側の病院に勤める医師ジョン・H・ワトソンは、ある依頼のために歌舞伎町の探偵長屋を訪れます。そこで出会ったのが、落語の形で推理を語る変わり者、シャーロックでした。\n\nワトソンは彼の助手のような立場になり、街を恐怖に陥れる切り裂きジャックの事件に巻きこまれていきます。",
+  "highlights": [
+    {
+      "title": "推理を落語で語る",
+      "text": "ホームズは推理を語って聞かせる名探偵でした。その語りの楽しさを、落語という日本の話芸に置きかえています。"
+    },
+    {
+      "title": "モリアーティが「親友」",
+      "text": "原作では宿敵だったモリアーティが、少年の姿で「親友」として登場します。原作を知る人ほど気になる関係です。"
+    },
+    {
+      "title": "「あの女性」との同居",
+      "text": "原作でホームズの裏をかいたアイリーン・アドラー。歌舞伎町では、彼の部屋に居候することになります。"
+    }
+  ],
+  "mythologyIds": ["sherlock-holmes"],
+  "articleIds": [],
+  "sourceIds": [
+    "work-kabukicho-sherlock",
+    "wikipedia-ja-kabukicho-sherlock",
+    "doyle-study-in-scarlet",
+    "doyle-sign-of-four",
+    "doyle-final-problem",
+    "doyle-scandal-in-bohemia"
+  ],
+  "imageIds": []
+}

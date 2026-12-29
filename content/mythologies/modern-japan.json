@@ -5,7 +5,7 @@
   "reading": "きんだいにほんのじんぶつ",
   "region": "日本",
   "period": "19〜20世紀（幕末〜昭和）の人物",
-  "description": "箱館に散った新選組副長・土方歳三。厳重な獄舎を四度破った「昭和の脱獄王」白鳥由栄。幕末から昭和にかけて実在し、漫画や小説の人物像のもとになった人々。",
+  "description": "箱館に散った新選組副長・土方歳三。厳重な獄舎を四度破った「昭和の脱獄王」白鳥由栄。病に倒れた新選組一番隊組長・沖田総司。隊を率いた局長・近藤勇と、明治に警察官となった斎藤一。幕末から昭和にかけて実在し、漫画や小説の人物像のもとになった人々。",
   "body": [
     {
       "type": "paragraph",
@@ -16,12 +16,21 @@
       "text": "タネトモでは、記録から確認できることと、後世の逸話や作品での姿を分けて紹介します。"
     }
   ],
-  "figureIds": ["hijikata-toshizo", "shiratori-yoshie"],
+  "figureIds": [
+    "hijikata-toshizo",
+    "shiratori-yoshie",
+    "okita-soji",
+    "kondo-isami",
+    "saito-hajime"
+  ],
   "storyIds": ["death-of-hijikata", "abashiri-prison-break"],
   "sourceIds": [
     "wikipedia-ja-hijikata-toshizo",
     "wikipedia-ja-shiratori-yoshie",
-    "gendai-shiratori-golden-kamuy"
+    "gendai-shiratori-golden-kamuy",
+    "wikipedia-ja-okita-soji",
+    "wikipedia-ja-kondo-isami",
+    "wikipedia-ja-saito-hajime"
   ],
   "kind": "history",
   "order": 52

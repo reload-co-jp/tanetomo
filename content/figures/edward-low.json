@@ -1,0 +1,47 @@
+{
+  "id": "edward-low",
+  "slug": "edward-low",
+  "name": "エドワード・ロー",
+  "reading": "えどわーどろー",
+  "originalName": "Edward Low",
+  "alternativeNames": ["ネッド・ロー"],
+  "type": "historical",
+  "roles": ["海賊"],
+  "mythologyIds": ["early-modern-europe"],
+  "description": "1720年代にニューイングランドの沿岸やカリブ海で活動したイギリスの海賊（1690年頃〜1724年頃）。わずか3年ほどの間に多くの船を襲い、捕虜への残虐な仕打ちで恐れられた。",
+  "body": [
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "全世界への宣戦"
+    },
+    {
+      "type": "paragraph",
+      "text": "『海賊史』によれば、ローはウェストミンスターに生まれ、読み書きができませんでした。仲間と小船で海に出た翌日に船を奪い、黒い旗を作って「全世界に宣戦した」と書かれています。",
+      "claimIds": ["fg-edward-low-1", "fg-edward-low-2"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "fg-edward-low-1",
+      "text": "ローはウェストミンスターに生まれ、ボストンの索具工場で働いた。その後、仲間12人と海に出て船を奪い、黒い旗を作って全世界に宣戦した。",
+      "classification": "fact",
+      "sourceIds": ["johnson-general-history-pyrates"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『海賊史』第13章「ロー船長とその一味」"
+    },
+    {
+      "id": "fg-edward-low-2",
+      "text": "ローは短い活動期間に少なくとも100隻の船を捕らえ、捕虜を激しく拷問したことで悪名を残した。いっぽう、娘を残してきたことを悔やみ、結婚している男を無理に仲間に入れることは拒んだという。",
+      "classification": "fact",
+      "sourceIds": ["wikipedia-en-edward-low"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "冒頭の概要、「Early life」の節",
+      "note": "Wikipedia の記述で確認。一次資料・研究書での照合は未実施。"
+    }
+  ],
+  "relatedFigureIds": [],
+  "relatedStoryIds": [],
+  "articleIds": [],
+  "sourceIds": ["johnson-general-history-pyrates", "wikipedia-en-edward-low"]
+}

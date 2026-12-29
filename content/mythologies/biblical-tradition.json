@@ -16,14 +16,15 @@
       "text": "後世の伝承は、聖書の余白を埋めるように育ってきました。タネトモでは、聖書に書かれていることと、のちに加わった物語を分けて紹介します。天使の序列については[天使の階級](/articles/angel-hierarchy/)で解説しています。"
     }
   ],
-  "figureIds": ["adam", "lilith", "longinus"],
+  "figureIds": ["adam", "lilith", "longinus", "beelzebub"],
   "storyIds": ["creation-of-adam", "lilith-leaves-adam", "lance-at-the-cross"],
   "sourceIds": [
     "genesis",
     "gospel-of-john",
     "jewish-encyclopedia-lilith",
     "wikipedia-ja-lilith",
-    "wikipedia-en-longinus"
+    "wikipedia-en-longinus",
+    "kjv-bible"
   ],
   "kind": "myth",
   "order": 55

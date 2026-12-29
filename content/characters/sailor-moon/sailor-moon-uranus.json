@@ -1,0 +1,165 @@
+{
+  "id": "sailor-moon-uranus",
+  "slug": "sailor-moon-uranus",
+  "name": "天王はるか／セーラーウラヌス",
+  "reading": "てんおうはるか",
+  "workId": "sailor-moon",
+  "hook": {
+    "text": "「天空の星」の戦士、セーラーウラヌス。その名のもとは、大地をおおう星空そのものだった天空神ウラノスである。",
+    "claimIds": [
+      "sailor-moon-uranus-w1",
+      "sailor-moon-uranus-w2",
+      "sailor-moon-uranus-o1",
+      "sailor-moon-uranus-o2"
+    ]
+  },
+  "description": {
+    "text": "天王星を守護にもつ「飛翔の戦士」セーラーウラヌスに変身する、中性的な少女レーサー。",
+    "claimIds": ["sailor-moon-uranus-w1", "sailor-moon-uranus-w2"]
+  },
+  "relation": {
+    "type": "motif",
+    "text": "守護星の名は天空神ウラノスに由来し、「天空の星」という呼び名と空を飛ぶイメージに生かされている。",
+    "claimIds": [
+      "sailor-moon-uranus-w1",
+      "sailor-moon-uranus-w2",
+      "sailor-moon-uranus-o1",
+      "sailor-moon-uranus-o2",
+      "sailor-moon-uranus-cmp"
+    ]
+  },
+  "originNoun": "神話",
+  "motifs": [
+    {
+      "aspect": "name",
+      "figureId": "ouranos",
+      "label": "天王星の名",
+      "inWork": {
+        "text": "守護星は天王星。",
+        "claimIds": ["sailor-moon-uranus-w2"]
+      },
+      "inMyth": {
+        "text": "天空神ウラノス。",
+        "claimIds": ["sailor-moon-uranus-o1"]
+      }
+    },
+    {
+      "aspect": "ability",
+      "figureId": "ouranos",
+      "label": "天空",
+      "inWork": {
+        "text": "「天空の星」の「飛翔の戦士」。",
+        "claimIds": ["sailor-moon-uranus-w2"]
+      },
+      "inMyth": {
+        "text": "大地をすっかりおおう星空。",
+        "claimIds": ["sailor-moon-uranus-o1"]
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "text": "神話のウラノスは子に倒されて座を追われる古い神である。作品では、速さと自由を好む若い戦士の守護星になった。",
+      "claimIds": [
+        "sailor-moon-uranus-w1",
+        "sailor-moon-uranus-w2",
+        "sailor-moon-uranus-o1",
+        "sailor-moon-uranus-o2",
+        "sailor-moon-uranus-cmp"
+      ]
+    }
+  ],
+  "comparisonPoints": [
+    {
+      "label": "星",
+      "verdict": "common",
+      "inWork": {
+        "text": "天王星",
+        "claimIds": ["sailor-moon-uranus-w2"]
+      },
+      "inMyth": {
+        "text": "ウラノス",
+        "claimIds": ["sailor-moon-uranus-o1"]
+      }
+    },
+    {
+      "label": "天空",
+      "verdict": "common",
+      "inWork": {
+        "text": "天空の星",
+        "claimIds": ["sailor-moon-uranus-w2"]
+      },
+      "inMyth": {
+        "text": "星のきらめく天",
+        "claimIds": ["sailor-moon-uranus-o1"]
+      }
+    },
+    {
+      "label": "物語",
+      "verdict": "different",
+      "inWork": {
+        "text": "戦士として戦う",
+        "claimIds": ["sailor-moon-uranus-w2"]
+      },
+      "inMyth": {
+        "text": "末子クロノスに倒される",
+        "claimIds": ["sailor-moon-uranus-o2"]
+      }
+    },
+    {
+      "label": "レーサー",
+      "verdict": "original",
+      "inWork": {
+        "text": "中性的な少女レーサー",
+        "claimIds": ["sailor-moon-uranus-w1"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "sailor-moon-uranus-w1",
+      "text": "天王はるかは、中性的な少女レーサー。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-uranus-w2",
+      "text": "天空の星・天王星を守護にもつ飛翔の戦士セーラーウラヌスに変身する。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "wikipedia-ja-sailor-moon"],
+      "verificationStatus": "partially_verified",
+      "note": "Wikipedia の記述で確認。作品本編での照合は未実施。"
+    },
+    {
+      "id": "sailor-moon-uranus-o1",
+      "text": "ガイアは、自分と同じ大きさで自分をすっかりおおう、星のきらめく天ウラノスを産んだ。二人のあいだに、オケアノス、クレイオス、テミス、クロノスらが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』126–138行"
+    },
+    {
+      "id": "sailor-moon-uranus-o2",
+      "text": "クロノスは待ち伏せして父ウラノスの体の一部を大鎌で切り落とし、海へ投げこんだ。そこに生じた泡から、アフロディテが生まれた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』176–200行"
+    },
+    {
+      "id": "sailor-moon-uranus-cmp",
+      "text": "天空の広がりが、風のように駆ける人物像へ置きかえられている。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ],
+  "sourceIds": [
+    "work-sailor-moon",
+    "wikipedia-ja-sailor-moon",
+    "hesiod-theogony"
+  ],
+  "articleIds": []
+}
