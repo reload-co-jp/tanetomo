@@ -1,21 +1,250 @@
 {
   "id": "what-is-mythology",
   "slug": "what-is-mythology",
-  "title": "神話とは何か？伝説・昔話との違い",
-  "description": "神話・伝説・昔話はどう違うのか。民俗学・神話学での区別を紹介します。",
+  "title": "神話とは？伝説・昔話との違いを例つきでわかりやすく解説",
+  "shortTitle": "神話とは？",
+  "eyecatchText": "神話とは",
+  "description": "神話とは何か。神話・伝説・昔話の違いを、登場人物・時代・場所・信じられ方の比較表と具体例で解説します。グリム兄弟と柳田國男が述べた伝説と昔話の違い、世界の主な神話、きっちり分けられない例も紹介。",
+  "lead": "ヤマタノオロチは神話、浦島太郎は昔話、では義経は？　なんとなく使い分けている三つの言葉を、学者たちはどう区別してきたのでしょうか。",
   "category": "basics",
-  "tags": ["神話"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": ["神話", "伝説", "昔話", "違い", "民俗学"],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
   "figureIds": [],
-  "mythologyIds": [],
+  "noSubject": true,
+  "mythologyIds": ["greek", "japanese"],
   "storyIds": [],
   "workIds": [],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "wikipedia-en-myth",
+    "grimm-deutsche-sagen",
+    "yanagita-nihon-no-densetsu"
+  ],
+  "relatedArticleIds": [
+    "greek-mythology-overview",
+    "japanese-mythology-overview",
+    "japanese-legends-overview",
+    "greek-mythology-sources"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話とは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "神話とは、神々や世界の始まりを語り、それを伝える人々にとって真実とされた物語です。世界はなぜあるのか、人はなぜ死ぬのか、王や祭りはどこから来たのか。こうした問いに、物語の形で答えます。",
+      "claimIds": ["wm-def", "wm-bascom"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話・伝説・昔話の違い",
+      "anchor": "difference"
+    },
+    {
+      "type": "table",
+      "caption": "神話・伝説・昔話の比較",
+      "head": ["項目", "神話", "伝説", "昔話"],
+      "rows": [
+        [
+          "主な登場人物",
+          "神々、文化をもたらす英雄",
+          "人間（英雄、王、名のある人物）",
+          "名もない人や動物など"
+        ],
+        [
+          "時代",
+          "今とは違う、はるか昔の世界",
+          "歴史の中の、より近い過去",
+          "「むかしむかし」"
+        ],
+        [
+          "場所",
+          "天界や冥界など別の世界も",
+          "実在の土地と結びつく",
+          "「あるところ」"
+        ],
+        [
+          "信じられ方",
+          "真実とされ、神聖",
+          "真実とされる",
+          "作り話として楽しむ"
+        ],
+        ["例", "天岩戸、カオスからの世界の誕生", "源義経と弁慶", "桃太郎"]
+      ],
+      "claimIds": ["wm-bascom", "wm-examples"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この分け方は、アメリカの民俗学者バスコムが1965年の論文で示した整理をもとにしています。神話の主役はふつう人間ではなく、舞台は今とは違う古い世界や、天や冥界です。伝説の主役は人間で、移住や戦争、英雄や王の行いを語る、とされます。",
+      "claimIds": ["wm-bascom"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "グリム兄弟の区別",
+      "anchor": "grimm"
+    },
+    {
+      "type": "paragraph",
+      "text": "童話集で知られるグリム兄弟は、1816年の『ドイツ伝説集』の序文で「昔話はより詩的で、伝説はより歴史的である」と述べました。昔話はほとんどそれ自体で完結しているのに対し、伝説は特定の土地や人の記憶と結びつく、という見方です。",
+      "claimIds": ["wm-grimm"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "柳田國男のたとえ：昔話は動物、伝説は植物",
+      "anchor": "yanagita"
+    },
+    {
+      "type": "paragraph",
+      "text": "日本の民俗学を築いた柳田國男は、『日本の伝説』のはしがきで、昔話は動物のようなもの、伝説は植物のようなものだと説明しました。昔話は方々を飛び歩くので、どこへ行っても同じ姿を見かけます。伝説は一つの土地に根を生やし、そこで成長していきます。",
+      "claimIds": ["wm-yanagita"]
+    },
+    {
+      "type": "paragraph",
+      "text": "桃太郎の話は全国どこでも「桃太郎」ですが、池や岩にまつわる伝説は、その場所を離れると成り立ちません。違いをつかむのに、とても便利なたとえです。",
+      "claimIds": ["wm-examples"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "境界はあいまい",
+      "anchor": "border"
+    },
+    {
+      "type": "paragraph",
+      "text": "三つの区別は、便利な整理であって、物語にもともとついている札ではありません。同じ物語が、時代や土地によって別の種類になることもあります。",
+      "claimIds": ["wm-border"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[トロイア戦争](/articles/trojan-war/)：神々が活躍する神話だが、古代ギリシャ人は過去の出来事とも考えた",
+        "[桃太郎](/articles/momotaro/)：昔話だが、岡山では[温羅伝説](/articles/ura-legend/)と結びつき、土地の伝説としても語られる",
+        "[アーサー王](/articles/king-arthur/)：伝説の王だが、魔法や異界の要素も多い"
+      ],
+      "claimIds": ["wm-border"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「神話」は「うそ」という意味ではない",
+      "text": "日常の言葉では、根拠のない思い込みを「安全神話」のように呼ぶことがあります。神話学や民俗学で神話と言うときは、事実かどうかの判定ではなく、その社会で大切な真実として語られた物語という性格を指します。",
+      "claimIds": ["wm-notlie"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神話は何を語るのか",
+      "anchor": "themes"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "世界の始まり：[エヌマ・エリシュ](/articles/enuma-elish/)、[原初の巨人ユミル](/articles/ymir/)",
+        "人間と災いの由来：[プロメテウス](/articles/prometheus/)、[パンドラの箱](/articles/pandoras-box/)",
+        "死後の世界：[冥界の神々の比較](/articles/underworld-gods-comparison/)",
+        "世界の終わり：[ラグナロク](/articles/ragnarok/)",
+        "怪物退治：[大蛇退治の神話](/articles/serpent-slayers/)"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界の主な神話",
+      "anchor": "world"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[ギリシャ神話](/articles/greek-mythology-overview/)",
+        "[北欧神話の神々](/articles/norse-gods/)",
+        "[日本神話](/articles/japanese-mythology-overview/)",
+        "[エジプト神話](/articles/egyptian-mythology-overview/)",
+        "[メソポタミア神話](/articles/mesopotamian-mythology-overview/)",
+        "[インド神話](/articles/indian-mythology-overview/)",
+        "[ケルト神話](/articles/celtic-mythology-overview/)",
+        "[中国神話](/articles/chinese-mythology-overview/)"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "神話は神々と世界の始まりを、伝説は土地と人の記憶を、昔話は楽しみのための物語を語ります。迷ったら「誰が、いつ、どこで、信じられていたか」の四つを確かめてみてください。",
+      "claimIds": ["wm-def", "wm-bascom"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "wm-def",
+      "text": "神話は、神々や世界の始まりなどを語り、伝える人々にとって真実とされた物語とまとめられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "wm-bascom",
+      "text": "バスコムは、神話の主役はふつう人間ではなく、舞台は今と異なる昔の世界や天・冥界で、伝説の主役は人間で、移住、戦争、英雄や王の行いを語ると整理した。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-en-myth"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Myth」注に引用された W. Bascom, The Forms of Folklore (1965), pp. 4–5, 9",
+      "note": "英語版 Wikipedia に引用された文章で確認。論文そのものは未確認。昔話の欄は一般的な説明による。"
+    },
+    {
+      "id": "wm-grimm",
+      "text": "グリム兄弟は『ドイツ伝説集』の序文で、昔話はより詩的で、伝説はより歴史的であり、昔話はほとんどそれ自体で成り立つと述べた。",
+      "classification": "scholarship",
+      "sourceIds": ["grimm-deutsche-sagen"],
+      "verificationStatus": "verified",
+      "sourceLocation": "第1巻 序文"
+    },
+    {
+      "id": "wm-yanagita",
+      "text": "柳田國男は、昔話は動物のごとく方々を飛び歩き、伝説は植物のように一つの土地に根を生やして成長すると述べた。",
+      "classification": "scholarship",
+      "sourceIds": ["yanagita-nihon-no-densetsu"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「はしがき」"
+    },
+    {
+      "id": "wm-examples",
+      "text": "天岩戸は神話、源義経と弁慶は伝説、桃太郎は昔話の代表例といえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "wm-border",
+      "text": "神話・伝説・昔話の境界はあいまいで、トロイア戦争や桃太郎、アーサー王のように複数の性格をもつ物語がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "wm-notlie",
+      "text": "神話学・民俗学でいう神話は、事実でないという意味の「神話」とは異なる用法である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    }
+  ]
 }

@@ -39,7 +39,9 @@
     "poseidon",
     "norse-gods",
     "greek-and-roman-mythology",
-    "greek-monsters"
+    "greek-monsters",
+    "greek-mythology-overview",
+    "ares-and-athena"
   ],
   "body": [
     {
@@ -84,13 +86,13 @@
           "ミネルウァ（ミネルヴァ）"
         ],
         [
-          "[アポロン](/figures/apollo/)",
+          "[アポロン](/articles/apollo/)",
           "予言・音楽・弓・医術",
           "弓、竪琴、月桂樹",
           "アポロ"
         ],
         [
-          "アルテミス",
+          "[アルテミス](/articles/artemis/)",
           "狩りと野生の動物。出産",
           "弓矢",
           "ディアナ（ダイアナ）"
@@ -104,7 +106,7 @@
           "ウルカヌス（ヴァルカン）"
         ],
         [
-          "[ヘルメス](/figures/hermes/)",
+          "[ヘルメス](/articles/hermes/)",
           "神々の伝令。旅・商業・盗み",
           "伝令の杖",
           "メルクリウス（マーキュリー）"

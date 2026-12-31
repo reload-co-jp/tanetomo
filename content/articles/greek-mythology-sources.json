@@ -34,7 +34,9 @@
     "hades",
     "trojan-war",
     "pandoras-box",
-    "olympian-gods"
+    "olympian-gods",
+    "greek-mythology-overview",
+    "origins-of-greek-mythology"
   ],
   "body": [
     {
@@ -165,7 +167,7 @@
       "type": "note",
       "classification": "editorial",
       "title": "成立年代について",
-      "text": "古典文献の成立年代には諸説あるものが多く、タネトモでは年代を「頃」「諸説あり」と幅をもたせて表記しています。正確な年代が議論の対象になっている点も、古典を読む際の大切な前提です。",
+      "text": "古典文献の成立年代には諸説あるものが多く、タネトモでは年代を「頃」「諸説あり」と幅をもたせて表記しています。正確な年代が議論の対象になっている点も、古典を読む際の大切な前提です。物語がいつ、どのように形づくられたのかは[ギリシャ神話の成立](/articles/origins-of-greek-mythology/)で扱っています。",
       "claimIds": ["greek-mythology-sources-editorial-dating"]
     },
     {

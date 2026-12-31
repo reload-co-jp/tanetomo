@@ -1,21 +1,320 @@
 {
   "id": "cyclopes",
   "slug": "cyclopes",
-  "title": "サイクロプスとは？一つ目の巨人の伝承",
-  "description": "一つ目の巨人キュクロプス。ヘシオドスとホメロスで異なる二つのキュクロプス像を解説します。",
+  "title": "キュクロプス（サイクロプス）とは？一つ目の巨人の二つの神話、雷霆を作った鍛冶師とポリュペモス",
+  "shortTitle": "サイクロプスとは？",
+  "eyecatchText": "サイクロプス",
+  "description": "サイクロプスは、ギリシャ神話の一つ目の巨人キュクロプスの英語読み。ゼウスの雷を作った三兄弟と、オデュッセウスに目をつぶされた人食いポリュペモスという二つの姿、ガラテイアへの恋を原典から解説します。",
+  "lead": "一つ目の巨人といえば、洞窟で人を食べる乱暴者。ところが原典には、最高神の武器を作った名工としてのキュクロプスもいます。同じ名をもつ、まるで違う二つの巨人像を読み比べます。",
   "category": "monsters",
-  "tags": ["キュクロプス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "サイクロプス",
+    "キュクロプス",
+    "ギリシャ神話",
+    "ポリュペモス",
+    "オデュッセイア",
+    "一つ目"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["zeus", "poseidon", "hephaestus"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "characterIds": [],
+  "topicIds": ["monsters", "divine-items"],
+  "sourceIds": [
+    "hesiod-theogony",
+    "apollodorus-library",
+    "callimachus-hymns",
+    "homer-odyssey",
+    "ovid-metamorphoses"
+  ],
+  "relatedArticleIds": [
+    "titanomachy",
+    "greek-monsters",
+    "poseidon",
+    "legendary-weapons",
+    "zeus"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "サイクロプスとキュクロプスの違い",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "二つは同じ巨人の呼び名です。ギリシャ語ではキュクロプス、英語読みでサイクロプスといいます。『神統記』は、額に丸い目が一つあることから「丸い目の者」と呼ばれたと説明します。",
+      "claimIds": ["cyc-name", "cyc-eng"]
+    },
+    {
+      "type": "table",
+      "caption": "二つのキュクロプス像",
+      "head": ["項目", "ヘシオドス『神統記』", "ホメロス『オデュッセイア』"],
+      "rows": [
+        [
+          "親",
+          "天空神ウラノスと大地の女神ガイア",
+          "ポセイドンとニンフのトオサ（ポリュペモス）"
+        ],
+        [
+          "顔ぶれ",
+          "ブロンテス、ステロペス、アルゲス",
+          "ポリュペモスと、近くに住む仲間たち"
+        ],
+        ["暮らし", "力と技にすぐれた職人", "法も集会もなく、洞窟で羊を飼う"],
+        ["神々との関係", "ゼウスに雷を与えた味方", "ゼウスも恐れないと言い放つ"]
+      ],
+      "claimIds": ["cyc-name", "cyc-hom", "cyc-poly", "cyc-zeus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスの雷を作った三兄弟",
+      "anchor": "smiths"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの三兄弟の名は、それぞれ雷鳴、稲妻、閃光に通じます。父ウラノスに憎まれて大地の奥に閉じこめられ、のちに[ゼウス](/articles/zeus/)に解放されました。",
+      "claimIds": ["cyc-names", "cyc-free"]
+    },
+    {
+      "type": "paragraph",
+      "text": "お礼に作った武器が、[神々とティタンの戦争](/articles/titanomachy/)の行方を決めます。",
+      "claimIds": ["cyc-free"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ゼウスには雷鳴、稲妻、雷霆",
+        "[ポセイドン](/articles/poseidon/)には三叉の矛",
+        "[ハデス](/articles/hades/)には兜"
+      ],
+      "claimIds": ["cyc-weapons"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その最期は悲劇的です。息子アスクレピオスをゼウスの雷で殺された[アポロン](/articles/apollo/)が、雷を作ったキュクロプスたちに怒りをぶつけ、皆殺しにしました。",
+      "claimIds": ["cyc-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "カリマコスの詩では、リパラ島にある[ヘパイストス](/figures/hephaestus/)の仕事場で鉄を打ち、幼い[アルテミス](/articles/artemis/)の弓を作ります。",
+      "claimIds": ["cyc-callim"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "人食いの巨人ポリュペモス",
+      "anchor": "polyphemus"
+    },
+    {
+      "type": "paragraph",
+      "text": "『オデュッセイア』第9歌のポリュペモスは、海神ポセイドンの息子です。トロイアからの帰り道、英雄オデュッセウスは部下12人と彼の洞窟に入り、閉じこめられてしまいます。",
+      "claimIds": ["cyc-poly", "cyc-cave"]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "ポリュペモスは巨大な岩で入口をふさぎ、部下を二人ずつ食べる",
+        "オデュッセウスは強いワインを飲ませ、「私の名はウーティス（誰でもない）」と名乗る",
+        "眠りこんだ巨人の目を、焼いたオリーブの丸太でつぶす",
+        "駆けつけた仲間に、巨人は「誰でもないが私を殺そうとしている」と叫び、仲間は帰ってしまう",
+        "一行は羊の腹の下に隠れて洞窟を抜け出す"
+      ],
+      "claimIds": ["cyc-cave", "cyc-noman"]
+    },
+    {
+      "type": "paragraph",
+      "text": "殺さずに目をつぶしたのは、入口の大岩を人間の力では動かせないからでした。生かしておかなければ、自分たちも出られません。",
+      "claimIds": ["cyc-rock"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "本名を名乗った代償",
+      "anchor": "curse"
+    },
+    {
+      "type": "paragraph",
+      "text": "船に逃げたオデュッセウスは、我慢できずに本当の名を叫びました。ポリュペモスは父ポセイドンに祈ります。「帰れないように。帰る定めなら、仲間をすべて失い、遅く、みじめに帰るように」。この祈りは聞き届けられ、英雄の長い漂流が始まりました。",
+      "claimIds": ["cyc-curse"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "恋するキュクロプス",
+      "anchor": "galatea"
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスの『変身物語』のポリュペモスは、海のニンフのガラテイアに恋をします。熊手で髪をとかし、鎌でひげを整え、水鏡で顔を確かめる姿は、どこか滑稽です。しかし彼女が愛する青年アキスを見つけると、山からもぎとった岩で押しつぶしました。アキスは川の神に変わります。",
+      "claimIds": ["cyc-gal"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品の中の一つ目の巨人",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲームのサイクロプスは、棍棒を振るう大型の敵として描かれることが多く、人食いのポリュペモスに近い姿です。一方、武器職人としての姿は[神話の武器一覧](/articles/legendary-weapons/)で紹介した三兄弟の武具に受け継がれています。",
+      "claimIds": ["cyc-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "サイクロプスはキュクロプスの英語読み",
+        "『神統記』では、ゼウスの雷を作った三兄弟",
+        "『オデュッセイア』では、人を食べる羊飼いの巨人",
+        "ポリュペモスの祈りが、オデュッセウスの長い漂流の原因になった"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "cyc-name",
+      "text": "ガイアはウラノスとのあいだにブロンテス、ステロペス、アルゲスを産んだ。額に一つの目をもち、その丸い目からキュクロプスと呼ばれた。仕事には力と技があり、ゼウスに雷鳴を与え雷霆を作った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』139–146行"
+    },
+    {
+      "id": "cyc-eng",
+      "text": "「サイクロプス」は英語 Cyclops の読みにもとづく表記である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "cyc-names",
+      "text": "三兄弟の名は雷鳴・稲妻・閃光を表す語に通じる。",
+      "classification": "editorial",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』140–141行",
+      "note": "ギリシャ語の語（brontē 雷鳴、steropē 稲妻、argēs 輝く）との対応による編集部の説明。"
+    },
+    {
+      "id": "cyc-free",
+      "text": "ウラノスは生まれた子らを大地に隠した。解放されたキュクロプスは、感謝してゼウスに雷鳴と雷霆と稲妻を与えた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』154–159行、501–506行"
+    },
+    {
+      "id": "cyc-weapons",
+      "text": "キュクロプスはゼウスに雷鳴・稲妻・雷霆を、プルトン（ハデス）に兜を、ポセイドンに三叉の矛を与え、神々はこれでティタンに勝った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "cyc-death",
+      "text": "アスクレピオスを殺されたアポロンは、雷霆を作ったキュクロプスたちを殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.4"
+    },
+    {
+      "id": "cyc-callim",
+      "text": "アルテミスはリパラ島で、ヘパイストスの金床を囲むキュクロプスたちに弓矢を作るよう頼んだ。",
+      "classification": "fact",
+      "sourceIds": ["callimachus-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルテミス讃歌』（第3歌）46–86行"
+    },
+    {
+      "id": "cyc-hom",
+      "text": "キュクロプスたちは耕さず、評議の集会も法ももたず、高い山の洞窟に住み、それぞれが妻子を治めて互いを気にかけない。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.105–115"
+    },
+    {
+      "id": "cyc-poly",
+      "text": "ポリュペモスは、ポルキュスの娘トオサとポセイドンの子である。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』1.68–73"
+    },
+    {
+      "id": "cyc-zeus",
+      "text": "ポリュペモスは、キュクロプスはゼウスにも神々にもかまわない、自分たちのほうが強いと言う。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.273–278"
+    },
+    {
+      "id": "cyc-cave",
+      "text": "オデュッセウスは部下12人と洞窟に入った。ポリュペモスは大岩で入口をふさぎ、部下を二人ずつ食べた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.193–197、240–243、287–293"
+    },
+    {
+      "id": "cyc-noman",
+      "text": "オデュッセウスはワインを飲ませ、ウーティス（誰でもない）と名乗り、焼いたオリーブの丸太で目をつぶした。仲間は「誰でもない」が襲うなら病だと去った。一行は羊の腹の下に隠れて脱出した。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.345–463"
+    },
+    {
+      "id": "cyc-rock",
+      "text": "オデュッセウスは眠る巨人を剣で刺そうとしたが、入口の岩を動かせず自分たちも死ぬと気づいて思いとどまった。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.299–305"
+    },
+    {
+      "id": "cyc-curse",
+      "text": "本名を知ったポリュペモスは、オデュッセウスが帰れないよう、帰るなら仲間をすべて失って遅くみじめに帰るようポセイドンに祈り、神は聞き入れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』9.500–536"
+    },
+    {
+      "id": "cyc-gal",
+      "text": "ポリュペモスはガラテイアに恋して熊手で髪をとかし鎌でひげを整えたが、恋人アキスに山からもぎとった岩を投げて押しつぶした。アキスは川の神に変わった。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』13.750–897"
+    },
+    {
+      "id": "cyc-works",
+      "text": "ゲームに登場するサイクロプスの多くは、ポリュペモスに近い乱暴な巨人として描かれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "編集部の印象による整理で、作品を網羅的に調べたものではない。"
+    }
+  ]
 }

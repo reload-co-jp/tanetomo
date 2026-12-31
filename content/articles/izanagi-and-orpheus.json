@@ -27,7 +27,12 @@
   "characterIds": [],
   "topicIds": ["underworld", "taboo"],
   "sourceIds": ["kojiki", "ovid-metamorphoses", "work-persona-4"],
-  "relatedArticleIds": ["persona-4-japanese-mythology", "hades", "persephone"],
+  "relatedArticleIds": [
+    "persona-4-japanese-mythology",
+    "hades",
+    "persephone",
+    "orpheus-and-eurydice"
+  ],
   "body": [
     {
       "type": "heading",
@@ -108,7 +113,7 @@
       "type": "note",
       "classification": "editorial",
       "title": "「見るなの禁忌」",
-      "text": "禁じられたものを見てしまうことで取り返しのつかない結果を招く物語は、民俗学で「見るなの禁忌（タブー）」と呼ばれる型の一つにも数えられます。イザナギとオルフェウスの物語は、その型を冥界からの帰還という場面に置いている点で共通しています。",
+      "text": "禁じられたものを見てしまうことで取り返しのつかない結果を招く物語は、民俗学で「見るなの禁忌（タブー）」と呼ばれる型の一つにも数えられます。イザナギとオルフェウスの物語は、その型を冥界からの帰還という場面に置いている点で共通しています。オルフェウスの物語の全体は[オルフェウスとエウリュディケの解説](/articles/orpheus-and-eurydice/)をご覧ください。",
       "claimIds": ["io-cmp"]
     },
     {

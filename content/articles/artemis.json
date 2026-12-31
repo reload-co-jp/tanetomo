@@ -1,21 +1,406 @@
 {
   "id": "artemis",
   "slug": "artemis",
-  "title": "アルテミスとは？月と狩猟の女神",
-  "description": "狩猟の女神アルテミスの誕生と役割、月の女神とされるようになった経緯を原典から解説します。",
+  "title": "アルテミスとは？狩りの女神の性格と、月の女神と呼ばれる理由、オリオンの神話を解説",
+  "shortTitle": "アルテミスとは？",
+  "eyecatchText": "アルテミス",
+  "description": "アルテミスは、狩りと野生をつかさどるギリシャ神話の女神。アポロンとの誕生、処女を守る誓い、アクタイオンやニオベへの罰、オリオンの死の諸説、月の女神セレネやローマのディアナとの関係を原典から解説します。",
+  "lead": "月の女神として親しまれるアルテミス。けれども古い詩の中の彼女は、黄金の弓を手に山を駆ける狩人です。愛らしい願いごとをする少女の顔と、怒らせた相手を許さない苛烈な顔。その両方を原典から見ていきます。",
   "category": "gods-heroes",
-  "tags": ["アルテミス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "アルテミス",
+    "ギリシャ神話",
+    "オリュンポス十二神",
+    "月の女神",
+    "オリオン",
+    "ディアナ"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["apollo", "selene", "zeus"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["record-of-ragnarok", "sailor-moon"],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "hesiod-theogony",
+    "homeric-hymns-minor",
+    "apollodorus-library",
+    "homeric-hymn-apollo",
+    "callimachus-hymns",
+    "hyginus-fabulae",
+    "smith-dictionary",
+    "theoi-olympian-gods"
+  ],
+  "relatedArticleIds": [
+    "apollo",
+    "olympian-gods",
+    "cyclopes",
+    "trojan-war",
+    "greek-and-roman-mythology"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アルテミスとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "アルテミスは、[ゼウス](/articles/zeus/)とレトの娘で、[アポロン](/articles/apollo/)のきょうだいです。狩りと野生の獣、少女たち、そして出産を見守ります。",
+      "claimIds": ["art-birth", "art-wish"]
+    },
+    {
+      "type": "table",
+      "caption": "アルテミスの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["親", "ゼウスとレト"],
+        ["きょうだい", "アポロン"],
+        ["おもな役割", "狩り、野生の獣、少女、出産の守護"],
+        ["持ち物", "弓と矢、猟犬、黄金の戦車"],
+        ["お供", "オケアノスの娘たちとニンフ"],
+        ["ローマ名", "ディアナ（英語でダイアナ）"]
+      ],
+      "claimIds": [
+        "art-birth",
+        "art-hunt",
+        "art-wish",
+        "art-chariot",
+        "art-roman"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "『ホメロス風讃歌』第27歌のアルテミスは、黄金の弓を引いて山々を震わせます。狩りに満足するとデルポイのアポロンの館を訪れ、弓を掛けて、ムーサたちの踊りを率いました。",
+      "claimIds": ["art-hunt"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アポロンとは双子？どちらが先に生まれたのか",
+      "anchor": "twins"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスによれば、先に生まれたのはアルテミスです。生まれたばかりの彼女が母を助け、続いてアポロンが生まれました。",
+      "claimIds": ["art-midwife"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ただし『アポロン讃歌』は、アルテミスはオルテュギア、アポロンはデロスで生まれたと、別々の場所を挙げます。",
+      "claimIds": ["art-ortygia"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "父ゼウスへの願いごと",
+      "anchor": "wish"
+    },
+    {
+      "type": "paragraph",
+      "text": "詩人カリマコスは、幼いアルテミスが父のひざの上で願いごとを並べる場面を描きました。",
+      "claimIds": ["art-wish"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "いつまでも処女でいること",
+        "アポロンに負けないほど多くの呼び名",
+        "弓と矢、ひざ丈の服",
+        "お供のオケアノスの娘60人と、20人のニンフ",
+        "すべての山々"
+      ],
+      "claimIds": ["art-wish"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスは笑ってすべてを認め、三十の都市まで与えました。弓を作ったのは[キュクロプス](/articles/cyclopes/)たちです。女の子が震え上がる一つ目の巨人の胸毛を、三歳のアルテミスはむしり取ったといいます。",
+      "claimIds": ["art-gift", "art-cyc"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "怒らせると怖い女神",
+      "anchor": "wrath"
+    },
+    {
+      "type": "table",
+      "caption": "アルテミスの怒りを受けた人々",
+      "head": ["人物", "理由", "結末"],
+      "rows": [
+        [
+          "アクタイオン",
+          "女神の水浴びを見た",
+          "鹿に変えられ、自分の猟犬50頭に食い殺される"
+        ],
+        [
+          "ニオベ",
+          "子の多さをレトに自慢した",
+          "娘たちをアルテミスに、息子たちをアポロンに射殺され、石になる"
+        ],
+        [
+          "アガメムノン",
+          "「アルテミスでもこうはいかない」と狩りの腕を自慢した",
+          "船を風で足止めされ、娘イピゲネイアを捧げるよう求められる"
+        ],
+        [
+          "カリスト",
+          "ゼウスに愛され、処女の誓いを破ったとされる",
+          "熊に変えられ、アルテミスに射られる。のちにおおぐま座になる"
+        ]
+      ],
+      "claimIds": ["art-act", "art-niobe", "art-iph", "art-callisto"]
+    },
+    {
+      "type": "paragraph",
+      "text": "イピゲネイアについては、救いのある伝えもあります。いけにえの瞬間、アルテミスは娘をさらって身代わりに鹿を置き、自分の巫女にしました。[トロイア戦争](/articles/trojan-war/)の始まりに起きた出来事です。",
+      "claimIds": ["art-iph2"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オリオンの死をめぐる諸説",
+      "anchor": "orion"
+    },
+    {
+      "type": "paragraph",
+      "text": "巨人の狩人オリオンは、アルテミスに殺されたと伝えられます。理由は資料によってまちまちです。",
+      "claimIds": ["art-orion"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "円盤投げの勝負をアルテミスに挑んだため",
+        "北の果てから来た乙女オピスに乱暴しようとしたため",
+        "アルテミス自身に乱暴しようとしたため（ヒュギヌス）"
+      ],
+      "claimIds": ["art-orion", "art-orion-hyg"]
+    },
+    {
+      "type": "paragraph",
+      "text": "死後は、ゼウスによって星座になったとヒュギヌスは伝えます。二人が恋人どうしだったという話も広く知られますが、ここで確かめたアポロドロスとヒュギヌス『神話集』195話には出てきません。",
+      "claimIds": ["art-orion-hyg"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アルテミスは月の女神なのか",
+      "anchor": "moon"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』で月の女神とされるのは、ヒュペリオンの娘セレネです。冒頭の神々の列挙でも、アルテミスとセレネは別々に名を呼ばれます。",
+      "claimIds": ["art-selene"]
+    },
+    {
+      "type": "paragraph",
+      "text": "古典事典の説明では、アポロンが太陽神ヘリオスと同一視されると、その姉妹アルテミスも月と結びつけられました。月の女神アルテミスは、少なくとも後代の姿だということになります。セレネの物語は[人物ページ](/figures/selene/)で紹介しています。",
+      "claimIds": ["art-moon"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "変わらない共通点",
+      "text": "狩人としての姿と月の女神としての姿には、夜の山野という舞台が共通します。二つの像が無理なく重なった背景として、そう読むこともできます。",
+      "claimIds": ["art-ed"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品の中のアルテミス",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "[『終末のワルキューレ』のアポロン](/characters/record-of-ragnarok-apollo/)は、神器に「アルテミスの糸」という名をもちます。[『セーラームーン』の月野うさぎ](/characters/sailor-moon-tsukino-usagi/)は、アルテミスではなく月の女神セレネの神話とつながるキャラクターです。二柱の違いを知っておくと、元ネタが見分けやすくなります。",
+      "claimIds": ["art-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "アルテミスは狩りと野生の女神で、アポロンのきょうだい",
+        "先に生まれて弟の誕生を助けたという伝えがある",
+        "侮辱や誓い破りには厳しい罰を与える",
+        "月の女神はもともとセレネで、結びつきはのちに広まった"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "art-birth",
+      "text": "レトはゼウスと交わり、アポロンと、矢を喜ぶアルテミスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』918–920行"
+    },
+    {
+      "id": "art-hunt",
+      "text": "アルテミスは黄金の弓を引いて獣を狩り、山々は震える。満足するとデルポイのアポロンの館へ行き、弓を掛けてムーサとカリスたちの踊りを率いる。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymns-minor"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ホメロス風讃歌』第27歌"
+    },
+    {
+      "id": "art-chariot",
+      "text": "アルテミスは黄金の戦車を駆ってクラロスのアポロンのもとへ向かう。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymns-minor"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ホメロス風讃歌』第9歌"
+    },
+    {
+      "id": "art-midwife",
+      "text": "レトはまずアルテミスを産み、その助けを得てアポロンを産んだ。アルテミスは狩りに励み、処女を守った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.4.1"
+    },
+    {
+      "id": "art-ortygia",
+      "text": "レトはアルテミスをオルテュギアで、アポロンを岩の多いデロスで産んだ。",
+      "classification": "variant",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』14–18行"
+    },
+    {
+      "id": "art-wish",
+      "text": "幼いアルテミスはゼウスのひざで、永遠の処女、多くの呼び名、弓矢、ひざまでの服、60人のオケアノスの娘と20人のニンフ、すべての山々を願い、出産に苦しむ女性が呼ぶときだけ町を訪れると言った。",
+      "classification": "fact",
+      "sourceIds": ["callimachus-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルテミス讃歌』（第3歌）1–25行"
+    },
+    {
+      "id": "art-gift",
+      "text": "ゼウスは笑ってすべてを認め、三十の都市も与えると約束した。",
+      "classification": "fact",
+      "sourceIds": ["callimachus-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルテミス讃歌』（第3歌）28–39行"
+    },
+    {
+      "id": "art-cyc",
+      "text": "アルテミスはリパラ島のキュクロプスたちに弓と矢を作らせた。三歳のころにはブロンテスの胸毛をむしり取った。オケアノスの娘たちは彼らを見て恐れた。",
+      "classification": "fact",
+      "sourceIds": ["callimachus-hymns"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アルテミス讃歌』（第3歌）46–86行"
+    },
+    {
+      "id": "art-act",
+      "text": "アクタイオンはアルテミスの水浴びを見たため鹿に変えられ、狂わされた50頭の猟犬に食われた。ゼウスの怒りとする伝えもある。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.4.4"
+    },
+    {
+      "id": "art-niobe",
+      "text": "ニオベは子に恵まれたことをレトに自慢した。アルテミスは娘たちを、アポロンは息子たちを射殺し、ニオベは石に変わった。生き残った子がいるとする伝えもある。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.6"
+    },
+    {
+      "id": "art-iph",
+      "text": "アガメムノンは鹿を射て「アルテミスでもこうはいかない」と言った。船は風のため出られず、カルカスは娘を捧げなければならないと告げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 3.21"
+    },
+    {
+      "id": "art-iph2",
+      "text": "アルテミスはイピゲネイアをタウロイ人の地へさらって巫女とし、祭壇には鹿を置いた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 3.22"
+    },
+    {
+      "id": "art-callisto",
+      "text": "カリストはアルテミスの狩りの供で、処女を誓った。ゼウスに愛されて熊に変えられ、ヘラに促されたアルテミス、または誓いを破ったことに怒ったアルテミスに射られた。ゼウスは彼女を星にした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.8.2"
+    },
+    {
+      "id": "art-orion",
+      "text": "オリオンは、アルテミスに円盤投げの勝負を挑んだためとも、ヒュペルボレオイの乙女オピスに乱暴しようとしたためとも伝えられる理由で殺された。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.4.3–5"
+    },
+    {
+      "id": "art-orion-hyg",
+      "text": "オリオンはディアナ（アルテミス）に乱暴しようとして殺され、ユピテルによって星座になった。",
+      "classification": "variant",
+      "sourceIds": ["hyginus-fabulae"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神話集』195話"
+    },
+    {
+      "id": "art-selene",
+      "text": "テイアはヒュペリオンとのあいだにヘリオス、セレネ、エオスを産んだ。冒頭の神々の列挙でも、アルテミスとセレネは別々に挙げられる。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』11–21行、371–374行"
+    },
+    {
+      "id": "art-moon",
+      "text": "アポロンがヘリオスと同一視されると、姉妹のアルテミスはセレネと見なされ、少なくとも後代には月の女神となった。",
+      "classification": "scholarship",
+      "sourceIds": ["smith-dictionary"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Artemis」の項（Theoi Project のアルテミスのページに収録）",
+      "note": "同項は、月を本来の性格とみるブットマンらの説も紹介する。19世紀の事典であり、その後の研究は確認していない。"
+    },
+    {
+      "id": "art-ed",
+      "text": "狩人の姿と月の女神の姿には、夜の山野という舞台が共通する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "art-roman",
+      "text": "アルテミスのローマ名はディアナである。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Theoi Project アルテミスのページのローマ名"
+    },
+    {
+      "id": "art-works",
+      "text": "作品に見られるアルテミスの名と、セレネとの違い。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の設定は当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

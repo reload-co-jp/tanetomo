@@ -2328,5 +2328,60 @@
     "url": "https://en.wikipedia.org/wiki/Apophis",
     "urlLabel": "Wikipedia 英語版",
     "notes": "アペプ（アポピス）の役割と姿の確認に使用。"
+  },
+  {
+    "id": "smith-dictionary",
+    "title": "ギリシャ・ローマ人名神話事典",
+    "originalTitle": "Dictionary of Greek and Roman Biography and Mythology",
+    "author": "W. スミス 編",
+    "type": "reference",
+    "publishedPeriod": "1849年（初版）",
+    "url": "https://www.theoi.com/Olympios/Apollon.html",
+    "urlLabel": "Theoi Project（各神のページに収録）",
+    "notes": "19世紀の古典事典。Theoi Project のアポロン、アルテミス、スフィンクスの各ページに収録された該当項目を参照した。古い事典であり、その後の研究は含まない。"
+  },
+  {
+    "id": "grimm-deutsche-sagen",
+    "title": "ドイツ伝説集",
+    "originalTitle": "Deutsche Sagen",
+    "author": "ヤーコプ・グリム、ヴィルヘルム・グリム",
+    "type": "secondary",
+    "publishedPeriod": "1816年（第1巻）",
+    "url": "https://de.wikisource.org/wiki/Deutsche_Sagen_(Br%C3%BCder_Grimm,_Band_1)",
+    "urlLabel": "Wikisource（ドイツ語原文）",
+    "notes": "グリム兄弟がドイツの伝説を集めて編んだ書物。序文で昔話と伝説の違いを述べる。"
+  },
+  {
+    "id": "yanagita-nihon-no-densetsu",
+    "title": "日本の伝説",
+    "originalTitle": "日本の伝説",
+    "author": "柳田國男",
+    "type": "secondary",
+    "publishedPeriod": "1940年（改版の序文の日付）",
+    "url": "https://www.aozora.gr.jp/cards/001566/card53810.html",
+    "urlLabel": "青空文庫",
+    "notes": "各地の伝説を若い読者に向けて紹介した書物。「はしがき」で伝説と昔話の違いを述べる。"
+  },
+  {
+    "id": "wikipedia-en-myth",
+    "title": "Myth（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月31日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Myth",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "神話・伝説の定義と、民俗学者バスコムの論文（1965年）の引用の確認に使用。"
+  },
+  {
+    "id": "wikipedia-en-mycenaean-religion",
+    "title": "Mycenaean religion（Wikipedia 英語版）",
+    "author": "Wikipedia 執筆者",
+    "type": "web",
+    "reliability": "general",
+    "publishedPeriod": "2026年12月31日閲覧",
+    "url": "https://en.wikipedia.org/wiki/Mycenaean_religion",
+    "urlLabel": "Wikipedia 英語版",
+    "notes": "線文字Bの粘土板に見える神名の確認に使用。"
   }
 ]

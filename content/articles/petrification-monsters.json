@@ -1,21 +1,328 @@
 {
   "id": "petrification-monsters",
   "slug": "petrification-monsters",
-  "title": "石化能力を持つ怪物はなぜ生まれたのか",
-  "description": "メデューサをはじめとする「石化」の能力をもつ怪物の伝承を比較し、その背景を考えます。",
+  "title": "石化能力を持つ怪物・神話まとめ｜メデューサだけじゃない、石に変えられた者たちの伝承",
+  "shortTitle": "石化の怪物と神話",
+  "eyecatchText": "石化",
+  "description": "見た者を石に変えるメデューサとゴルゴン三姉妹をはじめ、石化の神話を原典から比較。ゴルゴンの首で石になった人々、涙を流す岩ニオベ、岩を砕くバシリスク、ゲームの石化能力との違いまで解説します。",
+  "lead": "ゲームの状態異常でおなじみの「石化」。その元祖はゴルゴンですが、神話で人が石になる理由は、怪物の力だけではありませんでした。",
   "category": "comparison",
-  "tags": ["石化", "メデューサ"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "石化",
+    "メデューサ",
+    "ゴルゴン",
+    "バシリスク",
+    "ギリシャ神話",
+    "怪物"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["medusa"],
+  "figureIds": ["gorgon", "medusa", "perseus"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "workIds": ["fate-stay-night", "one-piece", "saint-seiya"],
+  "characterIds": [
+    "fate-stay-night-rider",
+    "one-piece-boa-hancock",
+    "saint-seiya-algol"
+  ],
+  "topicIds": ["petrification", "monsters"],
+  "sourceIds": [
+    "hesiod-theogony",
+    "apollodorus-library",
+    "ovid-metamorphoses",
+    "pliny-natural-history",
+    "work-fate-stay-night",
+    "work-one-piece",
+    "work-saint-seiya"
+  ],
+  "relatedArticleIds": ["medusa", "greek-monsters", "pegasus", "sirens"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "石化する怪物と神話の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "table",
+      "caption": "石化にまつわる伝承",
+      "head": ["名前", "何が起きるか", "石化か"],
+      "rows": [
+        ["ゴルゴン（メデューサ）", "見た者が石になる", "石化する"],
+        ["ニオベ", "子を失った悲しみの果てに石になる", "本人が石になる"],
+        [
+          "オルフェウスの首を狙った蛇",
+          "アポロンによって石に変えられる",
+          "神の力で石になる"
+        ],
+        ["バシリスク", "見られただけで死ぬ、岩を砕く", "石化ではない"]
+      ],
+      "claimIds": [
+        "pt-gorgon",
+        "pt-niobe",
+        "pt-serpent",
+        "pt-basil-see",
+        "pt-basil"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "元祖はゴルゴン三姉妹",
+      "anchor": "gorgon"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゴルゴンは、ステンノ、エウリュアレ、メデューサの三姉妹です。アポロドロスによれば、竜の鱗に覆われた頭と猪のような牙、青銅の手、黄金の翼をもち、見た者を石に変えました。石化の力は[メデューサ](/articles/medusa/)一人のものではなく、三姉妹に共通する力だったのです。",
+      "claimIds": ["pt-sisters", "pt-gorgon"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスの『変身物語』で、ペルセウスは道すがらの光景を語ります。野にも道にも、メデューサを見て石になった人や獣が、彫像のように立ち並んでいました。",
+      "claimIds": ["pt-statues"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "「見られる」のではなく「見る」と石になる",
+      "anchor": "look"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲームやアニメでは、怪物の視線を浴びて石になることがよくあります。けれども原典で危険なのは、ゴルゴンを見ることです。だからこそペルセウスは、青銅の盾に映った姿を見ながら近づき、首を切ることができました。",
+      "claimIds": ["pt-gorgon", "pt-shield"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "首だけになっても石化は続く",
+      "anchor": "head"
+    },
+    {
+      "type": "paragraph",
+      "text": "メデューサの力は、死後も失われません。ペルセウスは切り取った首を武器にします。",
+      "claimIds": ["pt-head"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "婚礼の席を襲ったピネウス：命ごいをするが、「刀では傷つけない」と言われ、おびえた顔のまま石像になる",
+        "セリポス島の王ポリュデクテスと仲間たち：首を見せられ、そのときの姿勢のまま石になる"
+      ],
+      "claimIds": ["pt-phineus", "pt-head"]
+    },
+    {
+      "type": "paragraph",
+      "text": "首は最後にアテナへ贈られ、盾の中央にはめ込まれました。",
+      "claimIds": ["pt-head"]
+    },
+    {
+      "type": "paragraph",
+      "text": "海藻が珊瑚になった由来も、この首で語られます。首を置いた海草が固くなり、今も珊瑚は水から出ると石になるのだといいます。",
+      "claimIds": ["pt-coral"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "悲しみで石になったニオベ",
+      "anchor": "niobe"
+    },
+    {
+      "type": "paragraph",
+      "text": "怪物のいない石化もあります。子だくさんを誇って女神レトを侮ったニオベは、[アポロン](/articles/apollo/)と[アルテミス](/articles/artemis/)に子どもたちを射殺されます。すべてを失った彼女は、髪も風に揺れず、目も動かなくなり、そのまま石になりました。それでも涙だけは流れ続けたといいます。",
+      "claimIds": ["pt-niobe"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "バシリスクは石化の怪物？",
+      "anchor": "basilisk"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゲームで石化能力をもつことがあるバシリスクは、古代ローマのプリニウスの『博物誌』に登場する蛇です。北アフリカのキュレナイカに棲み、長さは十二インチ（約30センチ）ほど。頭に冠のような白い模様があります。",
+      "claimIds": ["pt-basil"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その息は草を焦がし、岩を砕きます。人は見られただけで死ぬともいわれました。ただし、プリニウスのこれらの記述に「石に変える」とはありません。視線で命を奪う力が、ゴルゴンの石化と重ねられていったのかもしれません。",
+      "claimIds": ["pt-basil", "pt-basil-see", "pt-basil-guess"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ「石」なのか",
+      "anchor": "why"
+    },
+    {
+      "type": "paragraph",
+      "text": "石化の物語には、少なくとも三つの働きがあります。",
+      "claimIds": ["pt-why"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "恐怖で身動きできなくなる感覚を、目に見える形にする",
+        "人の形に見える岩や、珊瑚のような不思議なものの由来を説明する",
+        "罰や悲しみの瞬間を、永遠に残るものとして示す"
+      ],
+      "claimIds": ["pt-why"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "推測であること",
+      "text": "石化の神話が生まれた理由を直接説明する古代の資料は確認していません。上の三点は、物語の内容から当サイトがまとめた読み方です。",
+      "claimIds": ["pt-why"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "石化能力をもつキャラクター",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『Fate/stay night』：[ライダー](/characters/fate-stay-night-rider/)。真名はメドゥーサで、視線で相手を石にする",
+        "『ONE PIECE』：[ボア・ハンコック](/characters/one-piece-boa-hancock/)。自分に見惚れた者を石にする",
+        "『聖闘士星矢』：[ペルセウス座のアルゴル](/characters/saint-seiya-algol/)。メドゥサの盾で相手を石に変える"
+      ],
+      "claimIds": ["pt-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "石化の元祖ゴルゴンは「見てはいけない」怪物でした。ニオベの悲しみや珊瑚の由来まで含めると、石になることは罰であり、悲しみの形であり、世界の不思議を説明する言葉でもあったことがわかります。",
+      "claimIds": ["pt-gorgon", "pt-niobe", "pt-coral"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "pt-sisters",
+      "text": "ゴルゴンはステンノ、エウリュアレ、メデューサの三姉妹である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』274–278行"
+    },
+    {
+      "id": "pt-gorgon",
+      "text": "ゴルゴンたちは竜の鱗に覆われた頭、猪のような牙、青銅の手、金の翼をもち、見た者を石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "pt-statues",
+      "text": "ペルセウスは、メデューサを見て石になった人や獣が、野や道に彫像のように立っているのを見たと語る。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』4.779–781"
+    },
+    {
+      "id": "pt-shield",
+      "text": "ペルセウスは青銅の盾に映る姿を見ながら、メデューサの首を切った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "pt-head",
+      "text": "ペルセウスが首を見せると、ポリュデクテスと仲間たちはそのときの姿勢のまま石になった。首はのちにアテナに与えられ、盾の中央にはめ込まれた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.3"
+    },
+    {
+      "id": "pt-phineus",
+      "text": "ピネウスは顔を背けて命ごいをしたが、メデューサの首を向けられ、おびえた表情のまま石になった。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』5.210–235"
+    },
+    {
+      "id": "pt-coral",
+      "text": "メデューサの首を置いた海草が固まり、それ以来、珊瑚は空気に触れると石になる。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』4.740–752"
+    },
+    {
+      "id": "pt-niobe",
+      "text": "レトを侮ったニオベはアポロンとアルテミスに子どもたちを殺され、悲しみのうちに石となり、なお涙を流し続けた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』6.146–312／『ビブリオテーケー』3.5.6"
+    },
+    {
+      "id": "pt-serpent",
+      "text": "レスボス島に流れ着いたオルフェウスの首を襲おうとした蛇を、アポロンが石に変えた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』11.56–60"
+    },
+    {
+      "id": "pt-basil",
+      "text": "バシリスクはキュレナイカに棲む十二インチほどの蛇で、頭に冠のような白い模様があり、息で草を焦がし、岩を砕く。",
+      "classification": "fact",
+      "sourceIds": ["pliny-natural-history"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『博物誌』8.33"
+    },
+    {
+      "id": "pt-basil-see",
+      "text": "バシリスクは、人を見るだけで死なせるといわれる。",
+      "classification": "fact",
+      "sourceIds": ["pliny-natural-history"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『博物誌』29.66"
+    },
+    {
+      "id": "pt-basil-guess",
+      "text": "バシリスクが石化の怪物とされることがあるのは、視線で命を奪う力がゴルゴンの石化と重ねられたためとも考えられる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pt-why",
+      "text": "石化の物語は、恐怖で動けなくなる感覚の表現、岩や珊瑚の由来の説明、罰や悲しみの瞬間を残す働きをもつと読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "pt-works",
+      "text": "『Fate/stay night』のライダー、『ONE PIECE』のボア・ハンコック、『聖闘士星矢』のアルゴルは、いずれも相手を石にする力をもつ。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-fate-stay-night",
+        "work-one-piece",
+        "work-saint-seiya"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

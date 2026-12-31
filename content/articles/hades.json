@@ -28,7 +28,13 @@
     "apollodorus-library",
     "pausanias-description"
   ],
-  "relatedArticleIds": ["persephone", "cerberus", "zeus", "olympian-gods"],
+  "relatedArticleIds": [
+    "persephone",
+    "cerberus",
+    "zeus",
+    "olympian-gods",
+    "underworld-gods-comparison"
+  ],
   "body": [
     {
       "type": "heading",
@@ -194,7 +200,7 @@
     },
     {
       "type": "paragraph",
-      "text": "実際、ハデスを祀る神殿は多くありませんでした。紀元後2世紀の旅行家パウサニアスは、エリスにハデスの聖域と神殿があり、年に一度だけ開かれるが、そのときでさえ神官以外は入れないと記しています。そして「われわれの知る限り、ハデスを崇拝するのはエリスの人々だけである」と述べています。",
+      "text": "実際、ハデスを祀る神殿は多くありませんでした。紀元後2世紀の旅行家パウサニアスは、エリスにハデスの聖域と神殿があり、年に一度だけ開かれるが、そのときでさえ神官以外は入れないと記しています。そして「われわれの知る限り、ハデスを崇拝するのはエリスの人々だけである」と述べています。他の神話の冥界の支配者との違いは[世界の冥界の神々の比較](/articles/underworld-gods-comparison/)で紹介しています。",
       "claimIds": ["hades-pausanias-elis"]
     },
     {

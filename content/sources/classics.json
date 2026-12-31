@@ -1977,5 +1977,113 @@
     "url": "https://www.gutenberg.org/ebooks/14568",
     "urlLabel": "Project Gutenberg（Richard Morris 校訂）",
     "notes": "中英語で書かれたアーサー王物語の詩。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymn-apollo",
+    "title": "アポロン讃歌（ホメロス風讃歌 第3歌）",
+    "originalTitle": "Hymn to Apollo",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前7〜6世紀頃（諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns1.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "デロス島でのアポロンの誕生と、デルポイの神託所の創設を語る讃歌。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymn-hermes",
+    "title": "ヘルメス讃歌（ホメロス風讃歌 第4歌）",
+    "originalTitle": "Hymn to Hermes",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前6世紀頃（諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns2.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "生まれた日のヘルメスが竪琴を発明し、アポロンの牛を盗む物語を語る讃歌。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymns-minor",
+    "title": "ホメロス風讃歌（小讃歌）",
+    "originalTitle": "Homeric Hymns",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前7世紀以降（歌ごとに異なり、諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns3.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "神々への短い讃歌群。第9歌・第27歌（アルテミス）、第18歌（ヘルメス）を参照した。箇所は歌の番号で示す。"
+  },
+  {
+    "id": "callimachus-hymns",
+    "title": "讃歌",
+    "originalTitle": "Hymni",
+    "author": "カリマコス",
+    "translator": "A. W. メア英訳（ローブ古典叢書, 1921年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前3世紀",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "urlLabel": "Theoi Project（メア英訳）",
+    "notes": "アレクサンドリアの詩人カリマコスによる神々への讃歌。第3歌『アルテミス讃歌』を参照した。箇所は行番号で示す。"
+  },
+  {
+    "id": "inana-descent",
+    "title": "イナンナの冥界下り",
+    "originalTitle": "Inana's descent to the nether world",
+    "author": "作者不詳",
+    "translator": "ETCSL（オックスフォード大学）英訳",
+    "type": "primary",
+    "publishedPeriod": "紀元前2千年紀前半の写本で伝わる（成立時期は諸説あり）",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1",
+    "urlLabel": "ETCSL t.1.4.1（オックスフォード大学）",
+    "notes": "女神イナンナが姉エレシュキガルの治める冥界へ下り、よみがえるまでを語るシュメール語の物語。箇所は行番号で示す。"
+  },
+  {
+    "id": "plato-symposium",
+    "title": "饗宴",
+    "originalTitle": "Symposion",
+    "author": "プラトン",
+    "type": "primary",
+    "publishedPeriod": "紀元前4世紀",
+    "url": "https://www.gutenberg.org/ebooks/1600",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "愛（エロス）をめぐる対話篇。パイドロスの演説にオルフェウスの冥界下りへの言及がある。箇所はステファヌス版のページで示す。",
+    "translator": "B. ジョウェット英訳"
+  },
+  {
+    "id": "virgil-georgics",
+    "title": "農耕詩",
+    "originalTitle": "Georgica",
+    "author": "ウェルギリウス",
+    "type": "primary",
+    "publishedPeriod": "紀元前1世紀",
+    "url": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+    "urlLabel": "Theoi Project（フェアクロー英訳）",
+    "notes": "農業を主題とするラテン語の詩。第4歌の終わりでオルフェウスとエウリュディケの物語を語る。箇所は「歌.行」で示す。",
+    "translator": "H. R. フェアクロー英訳（ローブ古典叢書, 1916年）"
+  },
+  {
+    "id": "pliny-natural-history",
+    "title": "博物誌",
+    "originalTitle": "Naturalis Historia",
+    "author": "大プリニウス",
+    "type": "primary",
+    "publishedPeriod": "1世紀",
+    "url": "https://topostext.org/work/148",
+    "urlLabel": "ToposText（英訳）",
+    "notes": "自然界のあらゆる事物を扱う古代ローマの百科全書。バシリスクの記述を参照した。箇所は「巻.章」または「巻.節」で示す。",
+    "translator": "H. ラッカム、W. H. S. ジョーンズほか英訳（ローブ古典叢書）"
+  },
+  {
+    "id": "nibelungenlied",
+    "title": "ニーベルンゲンの歌",
+    "originalTitle": "Das Nibelungenlied",
+    "author": "作者不詳",
+    "type": "primary",
+    "publishedPeriod": "1200年頃",
+    "url": "https://www.gutenberg.org/ebooks/1151",
+    "urlLabel": "Project Gutenberg（シャムウェイ英訳）",
+    "notes": "英雄ジークフリートの死と、妻クリームヒルトの復讐を語る中世ドイツの叙事詩。箇所は歌章で示す。",
+    "translator": "D. B. シャムウェイ英訳（1909年）"
   }
 ]

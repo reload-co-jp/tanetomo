@@ -1,21 +1,413 @@
 {
   "id": "hermes",
   "slug": "hermes",
-  "title": "ヘルメスとは？神々の伝令の役割",
-  "description": "神々の使者ヘルメスの誕生譚と、伝令・導き手としての役割を原典から解説します。",
+  "title": "ヘルメスとは？ギリシャ神話の伝令神の役割と杖、牛泥棒の誕生神話をわかりやすく解説",
+  "shortTitle": "ヘルメスとは？",
+  "eyecatchText": "ヘルメス",
+  "description": "ヘルメスは、神々の使者をつとめるギリシャ神話の神。生まれた日に牛を盗み、竪琴を発明した誕生神話、黄金の杖とサンダル、アルゴス退治、死者の魂を導く役目、メルクリウスやトトとの関係を原典から解説します。",
+  "lead": "「水星」の英語名マーキュリーのもとになった神、ヘルメス。伝令、泥棒、商売、死者の案内まで、役割の多さはオリュンポスの神々の中でも目立ちます。その多才ぶりは、生まれたその日の大事件から始まっていました。",
   "category": "gods-heroes",
-  "tags": ["ヘルメス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "ヘルメス",
+    "ギリシャ神話",
+    "オリュンポス十二神",
+    "アポロン",
+    "メルクリウス"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["hermes"],
+  "figureIds": ["hermes", "apollo", "zeus", "thoth"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": [
+    "record-of-ragnarok",
+    "danmachi",
+    "hades-2",
+    "persona-3",
+    "sailor-moon"
+  ],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "homeric-hymn-hermes",
+    "homeric-hymns-minor",
+    "apollodorus-library",
+    "homer-odyssey",
+    "homeric-hymn-demeter",
+    "ovid-metamorphoses",
+    "theoi-olympian-gods",
+    "plutarch-isis-osiris"
+  ],
+  "relatedArticleIds": [
+    "apollo",
+    "olympian-gods",
+    "zeus",
+    "hades",
+    "greek-and-roman-mythology"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘルメスとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘルメスは、[ゼウス](/articles/zeus/)と、アトラスの娘マイアの子です。[オリュンポス十二神](/articles/olympian-gods/)の一柱で、神々の使者をつとめます。",
+      "claimIds": ["her-birth", "her-herald"]
+    },
+    {
+      "type": "table",
+      "caption": "ヘルメスの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["親", "ゼウスとマイア"],
+        ["生まれた場所", "アルカディアのキュレネ山の洞窟"],
+        ["おもな役割", "神々の伝令、牧畜と取引の神、死者の魂の導き手"],
+        ["持ち物", "黄金の杖、黄金のサンダル"],
+        ["別名", "アルゴス殺し（アルゲイポンテス）"],
+        ["ローマ名", "メルクリウス（英語でマーキュリー）"]
+      ],
+      "claimIds": [
+        "her-birth",
+        "her-herald",
+        "her-rights",
+        "her-wand",
+        "her-argus",
+        "her-roman"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "生まれた日の牛泥棒",
+      "anchor": "cattle"
+    },
+    {
+      "type": "paragraph",
+      "text": "いちばん詳しい誕生神話は、『ヘルメス讃歌』（ホメロス風讃歌 第4歌）にあります。夜明けに生まれ、昼には竪琴を弾き、夕方には[アポロン](/articles/apollo/)の牛を盗んだという、あわただしい一日です。",
+      "claimIds": ["her-day"]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "洞窟の入口で亀を見つけ、甲羅に7本の弦を張って竪琴を作る",
+        "アポロンの群れから牛50頭を盗み、後ろ向きに歩かせて足跡の向きをごまかす",
+        "自分は木の枝を編んだサンダルをはき、足跡をわからなくする",
+        "洞窟に戻ると、産着にくるまって赤ん坊のふりをする"
+      ],
+      "claimIds": ["her-lyre", "her-trick"]
+    },
+    {
+      "type": "paragraph",
+      "text": "追ってきたアポロンに、ヘルメスは「きのう生まれたばかりで、牛が何かも知らない」と言いはります。二人はゼウスの前で争い、ゼウスは大声で笑って、牛を返すよう命じました。",
+      "claimIds": ["her-trial"]
+    },
+    {
+      "type": "paragraph",
+      "text": "決着をつけたのは竪琴でした。音色に心を奪われたアポロンは、五十頭の牛に値すると讃えます。ヘルメスは竪琴を贈り、アポロンは牛の番を任せて、黄金の杖も約束しました。二人はこうして親友になります。",
+      "claimIds": ["her-friend"]
+    },
+    {
+      "type": "note",
+      "classification": "variant",
+      "title": "資料による違い",
+      "text": "アポロドロスでは、牛の足に履物をはかせて足跡を隠します。竪琴は牛と、のちに作った笛は黄金の杖と交換しました。大筋は同じでも、細部は資料ごとに異なります。",
+      "claimIds": ["her-apo"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘルメスの役割",
+      "anchor": "roles"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**伝令**：ゼウスの命令を神々や人間に伝える。『オデュッセイア』ではカリュプソの島へ、『デメテル讃歌』では冥界へ向かう",
+        "**死者の導き手**：『オデュッセイア』第24歌では、殺された求婚者たちの魂を杖で率い、冥界へ連れていく",
+        "**取引と家畜**：『ヘルメス讃歌』で、人々のあいだに取引を成り立たせる役目と、家畜を守る役目を与えられる",
+        "**泥棒**：アポロンから「盗人たちの頭」と呼ばれる"
+      ],
+      "claimIds": ["her-messenger", "her-psycho", "her-rights", "her-thief"]
+    },
+    {
+      "type": "paragraph",
+      "text": "地上と[ハデス](/articles/hades/)の国を行き来できる神は限られます。『ヘルメス讃歌』は、冥界への使者に任じられたのはヘルメスだけだと語ります。境目を越えるのが、この神の得意技なのです。",
+      "claimIds": ["her-rights"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "黄金の杖とサンダル",
+      "anchor": "wand"
+    },
+    {
+      "type": "paragraph",
+      "text": "杖は、人の目を思いのままに眠らせ、また目覚めさせます。サンダルは黄金でできた不滅の品で、海の上も大地の上も、風の速さでヘルメスを運びました。",
+      "claimIds": ["her-wand"]
+    },
+    {
+      "type": "paragraph",
+      "text": "『ヘルメス讃歌』の杖は「三つの枝をもつ黄金の杖」です。二匹の蛇が巻きついた杖（ケリュケイオン、ラテン語でカドゥケウス）がよく知られますが、この讃歌に蛇は出てきません。",
+      "claimIds": ["her-staff"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "百の目をもつアルゴスを倒す",
+      "anchor": "argus"
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスは恋の相手イオを、妻ヘラから隠すため牛に変えました。ヘラは牛を譲り受け、すべてを見る番人アルゴスに見張らせます。ゼウスに救出を命じられたヘルメスは、石を投げてアルゴスを殺しました。「アルゴス殺し」という別名の由来です。",
+      "claimIds": ["her-argus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスの『変身物語』では、笛と物語でアルゴスを眠らせ、曲がった剣で首を切ります。百の目は、ユノ（ヘラ）の鳥である孔雀の羽を飾ることになりました。",
+      "claimIds": ["her-argus-ovid"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "英雄たちを助ける",
+      "anchor": "heroes"
+    },
+    {
+      "type": "paragraph",
+      "text": "ペルセウスは、ヘルメスから金剛の鎌を受け取って[メデューサ](/articles/medusa/)を倒しました。[巨人との戦い](/articles/gigantomachy/)では、ヘルメス自身がハデスの兜をかぶり、巨人ヒッポリュトスを討ち取っています。",
+      "claimIds": ["her-perseus", "her-giant"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "メルクリウス、トトとの関係",
+      "anchor": "names"
+    },
+    {
+      "type": "paragraph",
+      "text": "ローマでは、ヘルメスはメルクリウスと同一視されました。英語名マーキュリーは水星の名でもあります。名前の対応は[ギリシャ神話とローマ神話の違い](/articles/greek-and-roman-mythology/)で一覧にしています。",
+      "claimIds": ["her-roman"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ人は、エジプトの知恵の神[トト](/figures/thoth/)もヘルメスの名で呼びました。プルタルコスの『イシスとオシリスについて』に、その例があります。",
+      "claimIds": ["her-thoth"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘルメスが元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『終末のワルキューレ』ヘルメス](/characters/record-of-ragnarok-hermes/)：父ゼウスに仕え、バイオリンを弾く。原典で竪琴を発明した神と重なる",
+        "[『ダンまち』ヘルメス](/characters/danmachi-hermes/)：ヘルメス・ファミリアの主神。策略家の一面は原典の牛泥棒を思わせる",
+        "[『Hades II』ヘルメス](/characters/hades-2-hermes/)：素早さにかかわる恩恵を授ける神々の使者",
+        "[『ペルソナ3』伊織順平](/characters/persona-3-junpei/)：ペルソナがヘルメスから「トリスメギストス」に変わる",
+        "[『美少女戦士セーラームーン』水野亜美](/characters/sailor-moon-mercury/)：水星を守護にもつ知の戦士"
+      ],
+      "claimIds": ["her-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ヘルメスはゼウスとマイアの子で、神々の使者",
+        "生まれた日に竪琴を作り、アポロンの牛を盗んだ",
+        "死者の魂を冥界へ導く役目ももつ",
+        "杖に巻きつく蛇は『ヘルメス讃歌』には登場しない"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "her-birth",
+      "text": "ヘルメスはゼウスと、アトラスの娘マイアの子で、アルカディアのキュレネの洞窟で生まれた。",
+      "classification": "fact",
+      "sourceIds": [
+        "homeric-hymn-hermes",
+        "homeric-hymns-minor",
+        "apollodorus-library"
+      ],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』1–12行、『ホメロス風讃歌』第18歌、『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "her-herald",
+      "text": "ゼウスはヘルメスを、自分と冥界の神々の伝令に任じた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "her-day",
+      "text": "ヘルメスは夜明けに生まれ、昼に竪琴を弾き、夕方にアポロンの牛を盗んだ。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』17–19行"
+    },
+    {
+      "id": "her-lyre",
+      "text": "ヘルメスは亀の甲羅に葦と牛の皮、角をつけ、羊の腸の弦を7本張って竪琴を作った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』24–51行"
+    },
+    {
+      "id": "her-trick",
+      "text": "ヘルメスは群れから50頭の牛を切り離し、後ろ向きに歩かせ、自分は木の枝を編んだサンダルをはいた。洞窟に戻ると産着をまとって赤ん坊のように揺りかごに横たわった。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』68–86行、145–153行"
+    },
+    {
+      "id": "her-trial",
+      "text": "ヘルメスは、自分はきのう生まれたばかりで、牛のことは話に聞くだけだと否定した。ゼウスは大声で笑い、牛の隠し場所へ案内するよう命じた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』260–277行、366–396行"
+    },
+    {
+      "id": "her-friend",
+      "text": "アポロンは歌が五十頭の牛に値すると言い、ヘルメスは竪琴を贈った。アポロンは鞭を渡して牛の番を任せ、のちに黄金の杖も約束した。二人は互いを大切な友とした。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』436–532行"
+    },
+    {
+      "id": "her-apo",
+      "text": "アポロドロスでは、牛の足に履物をはかせて足跡を隠す。アポロンは竪琴と引き換えに牛を与え、ヘルメスは笛を渡して黄金の杖と占いの術を得た。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.2"
+    },
+    {
+      "id": "her-messenger",
+      "text": "ゼウスの命令で、ヘルメスはカリュプソの島へ、またペルセポネを連れ戻すため冥界へ遣わされた。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey", "homeric-hymn-demeter"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』5.28–54、『デメテル讃歌』334–403行"
+    },
+    {
+      "id": "her-psycho",
+      "text": "ヘルメスは黄金の杖で求婚者たちの魂を導き、アスポデロスの野へ連れていった。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』24.1–14"
+    },
+    {
+      "id": "her-rights",
+      "text": "ヘルメスは人々のあいだに取引を成り立たせる役目と、家畜や羊の群れの主となる役目を与えられ、ただ一人、冥界への使者に任じられた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』516–517行、567–573行"
+    },
+    {
+      "id": "her-thief",
+      "text": "アポロンはヘルメスに、神々のあいだで「盗人たちの頭」と呼ばれ続けるだろうと告げた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』289–292行"
+    },
+    {
+      "id": "her-wand",
+      "text": "ヘルメスの黄金の不滅のサンダルは海と陸の上を風のように運び、杖は人の目を眠らせ、目覚めさせる。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』5.43–49"
+    },
+    {
+      "id": "her-staff",
+      "text": "アポロンが与えると約束した杖は、三つの枝をもつ黄金の杖とされ、蛇への言及はない。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』528–532行"
+    },
+    {
+      "id": "her-argus",
+      "text": "ヘラは牛に変えられたイオの番をアルゴスにさせた。ゼウスに命じられたヘルメスは石を投げてアルゴスを殺し、アルゲイポンテスと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.1.3"
+    },
+    {
+      "id": "her-argus-ovid",
+      "text": "メルクリウスは笛と物語でアルゴスを眠らせ、曲がった剣で首を切った。ユノは百の目を自分の鳥の羽に移した。",
+      "classification": "variant",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』1.668–723"
+    },
+    {
+      "id": "her-perseus",
+      "text": "ペルセウスはヘルメスから金剛の鎌を受け取った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』2.4.2"
+    },
+    {
+      "id": "her-giant",
+      "text": "巨人との戦いで、ヘルメスはハデスの兜をかぶってヒッポリュトスを殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.2"
+    },
+    {
+      "id": "her-roman",
+      "text": "ヘルメスにあたるローマの神はメルクリウスである。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Theoi Project ヘルメスのページのローマ名"
+    },
+    {
+      "id": "her-thoth",
+      "text": "プルタルコスは、エジプトの神トトをヘルメスの名で呼んでいる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イシスとオシリスについて』12–13章"
+    },
+    {
+      "id": "her-works",
+      "text": "各作品のヘルメスに関する設定と、原典との共通点。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の設定は当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

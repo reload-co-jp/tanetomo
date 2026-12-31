@@ -1,10 +1,10 @@
 {
   "id": "indian-mythology-overview",
   "slug": "indian-mythology-overview",
-  "title": "インド神話とは？『リグ・ヴェーダ』から『マハーバーラタ』まで、時代で変わる神々をわかりやすく解説",
+  "title": "インド神話とは？神様一覧と最高神、『マハーバーラタ』『ラーマーヤナ』のあらすじをわかりやすく解説",
   "shortTitle": "インド神話とは？",
   "eyecatchText": "インド神話",
-  "description": "インド神話はどんな資料から知られているのか。最古の讃歌集『リグ・ヴェーダ』の雷神インドラから、叙事詩『マハーバーラタ』の英雄カルナとアルジュナ、最高神シヴァまで、時代によって変わる神々の姿を原典にもとづいて整理します。",
+  "description": "インド神話の主な神々を一覧表で紹介。インドラ、ヴィシュヌ、シヴァの関係と最高神、『マハーバーラタ』『ラーマーヤナ』のあらすじ、ハヌマーンの活躍、ヴァジュラなどの武器を、原典にもとづいてわかりやすく解説します。",
   "lead": "インドラ、シヴァ、カルナ、アルジュナ——インド神話の神々と英雄は、ゲームや漫画でも大人気です。けれども、三千年以上にわたって語り継がれてきたインド神話は、時代によって神々の顔ぶれも地位も大きく変わります。読み解くための基本を整理します。",
   "category": "basics",
   "tags": [
@@ -13,10 +13,12 @@
     "マハーバーラタ",
     "インドラ",
     "シヴァ",
-    "基礎知識"
+    "基礎知識",
+    "ヴィシュヌ",
+    "ラーマーヤナ"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-31",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -35,11 +37,21 @@
     "karna-armor",
     "death-of-karna"
   ],
-  "workIds": [],
+  "workIds": [
+    "fate-grand-order",
+    "fate-apocrypha",
+    "record-of-ragnarok",
+    "laputa"
+  ],
   "characterIds": [],
   "topicIds": [],
-  "sourceIds": ["rigveda", "mahabharata"],
-  "relatedArticleIds": ["karna", "shiva", "serpent-slayers"],
+  "sourceIds": ["rigveda", "mahabharata", "ramayana"],
+  "relatedArticleIds": [
+    "karna",
+    "shiva",
+    "serpent-slayers",
+    "legendary-weapons"
+  ],
   "body": [
     {
       "type": "heading",
@@ -61,6 +73,52 @@
         "プラーナ：シヴァやヴィシュヌを中心に、宇宙の創造や神々の物語を集めた後代の文献群"
       ],
       "claimIds": ["io2-rv", "io2-mb"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "主な神々と英雄の一覧",
+      "anchor": "gods"
+    },
+    {
+      "type": "table",
+      "caption": "インド神話の主な神々と英雄",
+      "head": ["名前", "役割", "代表的な物語"],
+      "rows": [
+        [
+          "[インドラ](/figures/indra/)",
+          "雷神。ヴェーダの英雄神",
+          "竜ヴリトラを倒し、水を解き放つ"
+        ],
+        [
+          "ヴィシュヌ",
+          "三歩で世界を測る神。のちの最高神",
+          "ラーマなどに生まれ変わり、世界を救う"
+        ],
+        [
+          "[シヴァ](/articles/shiva/)",
+          "三つの目をもつ大神",
+          "世界を滅ぼしかけた猛毒を飲みこむ"
+        ],
+        ["ブラフマー", "神々に助言を与える神", "シヴァに毒を飲むよう求める"],
+        ["[スーリヤ](/figures/surya/)", "太陽神", "カルナの父"],
+        [
+          "[クリシュナ](/figures/krishna/)",
+          "ヴィシュヌの化身とされる英雄",
+          "アルジュナの戦車の御者をつとめる"
+        ],
+        ["ラーマ", "『ラーマーヤナ』の主人公", "魔王ラーヴァナを討つ"],
+        ["ハヌマーン", "猿の勇士", "海を跳び越え、さらわれたシーターを見つける"]
+      ],
+      "claimIds": [
+        "io2-vritra",
+        "io2-vishnu",
+        "io2-rama",
+        "io2-shiva",
+        "io2-karna",
+        "io2-krishna",
+        "io2-hanuman"
+      ]
     },
     {
       "type": "heading",
@@ -117,13 +175,84 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "『ラーマーヤナ』——ラーマ王子と猿の勇士",
+      "anchor": "ramayana"
+    },
+    {
+      "type": "paragraph",
+      "text": "もう一つの叙事詩『ラーマーヤナ』は、さらわれた妃シーターを取り戻す、ラーマ王子の物語です。",
+      "claimIds": ["io2-hanuman"]
+    },
+    {
+      "type": "paragraph",
+      "text": "発端は魔王ラーヴァナの慢心でした。彼はブラフマーから、神や魔物には殺されない力を授かります。しかし人間を見くびり、願いに含めませんでした。そこで神々の頼みを受けたヴィシュヌが、人間の王子として生まれることを選びます。",
+      "claimIds": ["io2-rama"]
+    },
+    {
+      "type": "paragraph",
+      "text": "捜索で活躍するのが、猿の勇士ハヌマーンです。海を跳び越えてラーヴァナの都ランカーに忍びこみ、シーターを見つけます。捕まって尾に火をつけられると、その火で都を燃やして帰りました。のちにラーマが、神の矢でラーヴァナを討ちます。",
+      "claimIds": ["io2-hanuman", "io2-ravana"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "シヴァとヴィシュヌ",
       "anchor": "shiva"
     },
     {
       "type": "paragraph",
+      "text": "ヴィシュヌは『リグ・ヴェーダ』にも登場します。大地を測り、三歩で世界をまたいだとうたわれる神です。ただし讃歌の数ではインドラに及びません。",
+      "claimIds": ["io2-vishnu"]
+    },
+    {
+      "type": "paragraph",
       "text": "後代のヒンドゥー教で最高神として崇拝されるのが、シヴァとヴィシュヌです。『マハーバーラタ』にも、神々とアスラが不死の霊薬を求めて大海を攪拌したとき、湧き出た猛毒をシヴァが飲み込み、喉が青くなって「ニーラカンタ（青い喉の者）」と呼ばれるようになった物語が語られています。シヴァについては[シヴァとは？](/articles/shiva/)で解説しています。",
       "claimIds": ["io2-shiva"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "インド神話の最高神は誰か",
+      "text": "『リグ・ヴェーダ』ならインドラ、後代の信仰ではシヴァやヴィシュヌ、というのが簡単な答えです。どの時代の、誰の立場から見るかで答えが変わります。",
+      "claimIds": ["io2-indra-later"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々の武器",
+      "anchor": "weapons"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**ヴァジュラ**：工匠神トヴァシュトリが造った、インドラの雷霆。竜ヴリトラを倒した",
+        "**インドラの槍**：カルナが、鎧と耳飾りを差し出して手に入れた。使えるのは一度だけ",
+        "**パーシュパタ**：シヴァがアルジュナに授けた、神の武器"
+      ],
+      "claimIds": ["io2-vritra", "io2-spear", "io2-pashupata"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの神話の武器とは、[神話の武器一覧](/articles/legendary-weapons/)で比べられます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "インド神話が元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『Fate/Grand Order』アルジュナ](/characters/fgo-arjuna/)：『マハーバーラタ』の弓の英雄",
+        "[『Fate/Apocrypha』赤のランサー](/characters/fate-apocrypha-red-lancer/)：太陽神の子カルナ",
+        "[『終末のワルキューレ』シヴァ](/characters/record-of-ragnarok-shiva/)：インド神話の頂点に立つ神",
+        "[『天空の城ラピュタ』インドラの矢](/characters/laputa-indra-arrow/)：セリフの中で古代の叙事詩に触れる"
+      ],
+      "claimIds": ["io2-works"]
     },
     {
       "type": "heading",
@@ -138,6 +267,7 @@
         "インド神話は、ヴェーダ・二大叙事詩・プラーナと時代によって層をなす",
         "最古の『リグ・ヴェーダ』では雷神インドラが英雄神として讃えられる",
         "『マハーバーラタ』ではカルナやアルジュナら英雄の物語に神々が深く関わる",
+        "『ラーマーヤナ』では、ヴィシュヌがラーマ王子に生まれて魔王を討つ",
         "後代にはシヴァやヴィシュヌが最高神として崇拝される"
       ],
       "claimIds": []
@@ -198,6 +328,71 @@
       "sourceIds": ["mahabharata"],
       "verificationStatus": "verified",
       "sourceLocation": "『マハーバーラタ』始まりの巻 18節（Ganguli 英訳）"
+    },
+    {
+      "id": "io2-vishnu",
+      "text": "ヴィシュヌは大地の領域を測り、三歩で広くまたいだ神として讃えられる。",
+      "classification": "fact",
+      "sourceIds": ["rigveda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『リグ・ヴェーダ』1.154"
+    },
+    {
+      "id": "io2-krishna",
+      "text": "クリシュナはヴィシュヌの化身とされ、アルジュナの戦車の御者をつとめる。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "『マハーバーラタ』ドローナの巻・カルナの巻（Ganguli 英訳）",
+      "note": "当サイトの既存人物ページの記述による。今回、該当箇所の本文は確認し直していない。"
+    },
+    {
+      "id": "io2-rama",
+      "text": "ブラフマーは神や魔物に殺されない力をラーヴァナに与えたが、ラーヴァナは人間を見くびって願いに含めなかった。神々に頼まれたヴィシュヌは、ダシャラタ王の子として人間に生まれると決めた。",
+      "classification": "fact",
+      "sourceIds": ["ramayana"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ラーマーヤナ』第1巻 14–15章（Griffith 英訳）"
+    },
+    {
+      "id": "io2-hanuman",
+      "text": "ハヌマーンは海を跳び越えてランカーへ渡り、アショーカ園でシーターを見つけた。尾に火をつけられ、その火でランカーを焼いた。",
+      "classification": "fact",
+      "sourceIds": ["ramayana"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ラーマーヤナ』第5巻 1章、14–15章、53–54章（Griffith 英訳）"
+    },
+    {
+      "id": "io2-ravana",
+      "text": "ラーマは、ブラフマーの造った矢を放ってラーヴァナを倒した。",
+      "classification": "fact",
+      "sourceIds": ["ramayana"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ラーマーヤナ』第6巻 110章（Griffith 英訳）"
+    },
+    {
+      "id": "io2-spear",
+      "text": "インドラは鎧と耳飾りと引き換えに、一人の強敵を倒すと自分のもとへ戻る槍をカルナに与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 308節（Ganguli 英訳）"
+    },
+    {
+      "id": "io2-pashupata",
+      "text": "シヴァは猟師の姿でアルジュナと戦ったのち、神の武器パーシュパタを授けた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』森の巻 39–40節（Ganguli 英訳）"
+    },
+    {
+      "id": "io2-works",
+      "text": "各作品とインド神話の対応。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の設定は当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }

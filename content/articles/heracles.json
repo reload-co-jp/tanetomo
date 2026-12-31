@@ -156,8 +156,8 @@
     },
     {
       "type": "paragraph",
-      "text": "薪が燃えるあいだ、雲がヘラクレスの下に現れ、雷鳴とともに彼を天へ運び上げたといいます。こうしてヘラクレスは不死を得て、ヘラと和解し、その娘ヘベを妻としました。ヘシオドスも、苦難を終えたヘラクレスが不死の神々のもとで老いることなく暮らしていると語っています。",
-      "claimIds": ["heracles-pyre", "heracles-hebe"]
+      "text": "薪が燃えるあいだ、雲がヘラクレスの下に現れ、雷鳴とともに彼を天へ運び上げたといいます。こうしてヘラクレスは不死を得て、ヘラと和解し、その娘ヘベを妻としました。生前には、神々が巨人族と戦った[ギガントマキア](/articles/gigantomachy/)でも、勝利に欠かせない人間として加勢しています。ヘシオドスも、苦難を終えたヘラクレスが不死の神々のもとで老いることなく暮らしていると語っています。",
+      "claimIds": ["heracles-pyre", "heracles-hebe", "heracles-giants"]
     },
     {
       "type": "note",
@@ -341,6 +341,14 @@
       "classification": "editorial",
       "sourceIds": [],
       "verificationStatus": "verified"
+    },
+    {
+      "id": "heracles-giants",
+      "text": "巨人は人間の加勢がなければ倒せないという神託があり、ゼウスはアテナを通じてヘラクレスを呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.1–2"
     }
   ]
 }

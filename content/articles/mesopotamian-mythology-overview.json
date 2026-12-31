@@ -1,10 +1,10 @@
 {
   "id": "mesopotamian-mythology-overview",
   "slug": "mesopotamian-mythology-overview",
-  "title": "メソポタミア神話とは？粘土板に残る世界最古級の神話と主な神々をわかりやすく解説",
+  "title": "メソポタミア神話とは？神様一覧と最高神、イナンナの冥界下り、シュメール神話との関係をわかりやすく解説",
   "shortTitle": "メソポタミア神話とは？",
   "eyecatchText": "メソポタミア神話",
-  "description": "『ギルガメシュ叙事詩』や『エヌマ・エリシュ』で知られるメソポタミア神話。楔形文字の粘土板という資料の特徴、シュメール語とアッカド語で名が変わる神々、ギルガメシュ・イシュタル・マルドゥクなどの主な神々と英雄を紹介します。",
+  "description": "メソポタミア神話の主な神々を一覧表で紹介。最高神アヌ・エンリル・マルドゥク、シュメール神話との関係、ギルガメシュ叙事詩とエヌマ・エリシュ、イナンナの冥界下りのあらすじを、粘土板の原典にもとづいて解説します。",
   "lead": "『Fate』シリーズの英雄王ギルガメッシュや、ゲームでおなじみのティアマト、イシュタル。その出典は、いまのイラク周辺で数千年前に粘土板へ刻まれた物語です。世界最古級の神話を読むための基本を整理します。",
   "category": "basics",
   "tags": [
@@ -12,10 +12,12 @@
     "ギルガメシュ叙事詩",
     "エヌマ・エリシュ",
     "粘土板",
-    "基礎知識"
+    "基礎知識",
+    "イシュタル",
+    "シュメール神話"
   ],
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-31",
   "status": "published",
   "featured": false,
   "figureIds": [
@@ -33,11 +35,11 @@
     "plant-of-youth",
     "marduk-and-tiamat"
   ],
-  "workIds": [],
+  "workIds": ["fate-stay-night", "fate-grand-order", "danmachi"],
   "characterIds": [],
   "topicIds": [],
-  "sourceIds": ["gilgamesh-epic", "enuma-elish"],
-  "relatedArticleIds": ["gilgamesh", "enuma-elish"],
+  "sourceIds": ["gilgamesh-epic", "enuma-elish", "inana-descent"],
+  "relatedArticleIds": ["gilgamesh", "enuma-elish", "persephone"],
   "body": [
     {
       "type": "heading",
@@ -85,6 +87,82 @@
       "claimIds": []
     },
     {
+      "type": "paragraph",
+      "text": "シュメール神話とメソポタミア神話は、別々の神話というより、部分と全体の関係です。シュメール語で書かれた古い物語と、アッカド語で書かれたバビロニアやアッシリアの物語を合わせて、メソポタミア神話と呼びます。",
+      "claimIds": ["mo-sumer"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "主な神々の一覧",
+      "anchor": "gods"
+    },
+    {
+      "type": "paragraph",
+      "text": "このページで参照した三つの物語に登場する神々を、役割ごとにまとめました。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "メソポタミア神話の主な神々",
+      "head": ["神", "役割", "物語での活躍"],
+      "rows": [
+        [
+          "アヌ（アン）",
+          "天空の神",
+          "イシュタルの父。求めに応じて天の牡牛を造る"
+        ],
+        [
+          "エンリル",
+          "神々の有力者",
+          "杉の森の番人にフンババを任じる。洪水の生存者に永遠の命を与える"
+        ],
+        [
+          "エア（エンキ）",
+          "知恵と水の神",
+          "洪水をひそかに人間へ知らせる。冥界で死んだイナンナを救う"
+        ],
+        ["シャマシュ（ウトゥ）", "太陽の神", "風を送り、フンババ退治を助ける"],
+        [
+          "[イシュタル（イナンナ）](/figures/ishtar/)",
+          "愛と戦いの女神",
+          "ギルガメシュに求婚して断られる。冥界へ下り、よみがえる"
+        ],
+        ["エレシュキガル", "冥界の女王", "妹イナンナを死なせる"],
+        [
+          "ドゥムジ（タンムズ）",
+          "牧人の神",
+          "イナンナの夫。身代わりとして冥界へ送られる"
+        ],
+        [
+          "[マルドゥク](/figures/marduk/)",
+          "バビロンの主神",
+          "ティアマトを倒し、神々の王となる"
+        ],
+        [
+          "[ティアマト](/figures/tiamat/)",
+          "原初の海の女神",
+          "怪物の軍勢を率いて神々と戦う"
+        ]
+      ],
+      "claimIds": [
+        "mo-anu",
+        "mo-enlil",
+        "mo-ea",
+        "mo-shamash",
+        "mo-inana",
+        "mo-dumuzi",
+        "mo-ee"
+      ]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "最高神は誰か",
+      "text": "答えは時代と物語によって変わります。天の神アヌは神々の父として、エンリルは決定を下す神として重んじられました。『エヌマ・エリシュ』では、若いマルドゥクがティアマトを倒して王位につきます。都市バビロンの神を頂点に置く物語と読めます。",
+      "claimIds": ["mo-top"]
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "主な物語",
@@ -115,6 +193,56 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "イナンナの冥界下り",
+      "anchor": "inana"
+    },
+    {
+      "type": "paragraph",
+      "text": "シュメール語の『イナンナの冥界下り』は、愛の女神が死者の国へ乗りこむ物語です。天も地も捨てたイナンナは、七つの神の力を身に帯び、姉エレシュキガルの治める冥界へ向かいます。",
+      "claimIds": ["mo-inana-start"]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "冥界の七つの門をくぐるたびに、冠や首飾り、衣を一つずつ奪われる",
+        "裸で姉の前に立ち、七人の裁き手アヌンナに断罪されて死体となり、鉤に吊るされる",
+        "三日三晩ののち、従者ニンシュブルが神々に助けを求める",
+        "エンキが爪の垢から二つの存在を作り、命の草と水を持たせる",
+        "二人の力でイナンナはよみがえるが、冥界を出るには身代わりが必要になる"
+      ],
+      "claimIds": ["mo-inana-gates", "mo-inana"]
+    },
+    {
+      "type": "paragraph",
+      "text": "地上に戻ると、夫ドゥムジだけは悲しむ様子もなく、立派な衣をまとって玉座に座っていました。怒ったイナンナは、彼を身代わりに引き渡します。最後には、ドゥムジと姉妹が半年ずつ交代で冥界にとどまると定められました。",
+      "claimIds": ["mo-dumuzi"]
+    },
+    {
+      "type": "paragraph",
+      "text": "半年を冥界で過ごす神という筋は、ギリシャ神話の[ペルセポネ](/articles/persephone/)を思わせます。両者の直接の影響関係は、ここでは確かめていません。",
+      "claimIds": ["mo-perse"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "メソポタミア神話が元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『Fate/stay night』ギルガメッシュ](/characters/fate-stay-night-gilgamesh/)：ウルクの王がモデルの英雄王",
+        "[『Fate/Grand Order』イシュタル](/characters/fgo-ishtar/)：天の牡牛の物語とつながる女神",
+        "[『Fate/Grand Order』ティアマト](/characters/fgo-tiamat/)：原初の海の女神",
+        "[『ダンまち』イシュタル](/characters/danmachi-ishtar/)：愛の女神をファミリアの主神として描く"
+      ],
+      "claimIds": ["mo-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "まとめ",
       "anchor": "summary"
     },
@@ -124,7 +252,9 @@
       "items": [
         "メソポタミア神話は、楔形文字で粘土板に記された世界最古級の神話",
         "同じ神がシュメール語とアッカド語で別の名をもつことがある",
-        "代表作は英雄譚『ギルガメシュ叙事詩』と創世神話『エヌマ・エリシュ』"
+        "代表作は英雄譚『ギルガメシュ叙事詩』と創世神話『エヌマ・エリシュ』",
+        "シュメール語の『イナンナの冥界下り』は、女神の死とよみがえりを語る",
+        "最高神は、アヌ、エンリル、マルドゥクと、時代や物語によって変わる"
       ],
       "claimIds": []
     }
@@ -169,6 +299,102 @@
       "sourceIds": ["enuma-elish"],
       "verificationStatus": "verified",
       "sourceLocation": "『エヌマ・エリシュ』第4粘土板 93–140行"
+    },
+    {
+      "id": "mo-sumer",
+      "text": "シュメール語とアッカド語の神話をあわせてメソポタミア神話と呼ぶ。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "用語の一般的な説明。"
+    },
+    {
+      "id": "mo-anu",
+      "text": "イシュタルは父アヌに天の牡牛を造らせた。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第6粘土板"
+    },
+    {
+      "id": "mo-enlil",
+      "text": "エンリルは杉の森の番人にフンババを任じた。洪水ののち、ウトナピシュティム夫妻を神々のようにした。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第3–5粘土板、第11粘土板"
+    },
+    {
+      "id": "mo-ea",
+      "text": "エアは葦の壁に語りかけて洪水を知らせた。エンキは命の草と命の水を持たせてイナンナを救った。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic", "inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第11粘土板、『イナンナの冥界下り』217–281行"
+    },
+    {
+      "id": "mo-shamash",
+      "text": "太陽神の送る風の助けで、フンババは捕らえられた。シュメールの太陽神ウトゥは、イナンナの夫ドゥムジの義兄弟とされる。",
+      "classification": "fact",
+      "sourceIds": ["gilgamesh-epic", "inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギルガメシュ叙事詩』第3–5粘土板、『イナンナの冥界下り』368–383行"
+    },
+    {
+      "id": "mo-top",
+      "text": "どの神を最高位に置くかは時代と物語で異なり、『エヌマ・エリシュ』はマルドゥクを神々の王とする。",
+      "classification": "editorial",
+      "sourceIds": ["enuma-elish"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『エヌマ・エリシュ』第2–7粘土板"
+    },
+    {
+      "id": "mo-inana-start",
+      "text": "イナンナは天と地を捨て、七つの神の力を身につけて冥界へ下った。冥界の女王エレシュキガルは姉である。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』1–25行、85–89行"
+    },
+    {
+      "id": "mo-inana-gates",
+      "text": "冥界の七つの門で、イナンナは身につけたものを順に奪われた。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』114–163行"
+    },
+    {
+      "id": "mo-inana",
+      "text": "七人の裁き手アヌンナの判決でイナンナは死体となり、鉤に吊るされた。三日三晩ののちニンシュブルが神々に訴え、エンキが爪の汚れからクルガラとガラトゥラを作って命の草と水を持たせ、イナンナはよみがえった。アヌンナは身代わりを求めた。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』164–289行"
+    },
+    {
+      "id": "mo-dumuzi",
+      "text": "ドゥムジは立派な衣で玉座に座っていたため、イナンナは彼を悪霊たちに引き渡した。結末では、ドゥムジと姉妹が半年ずつ冥界にいると定められる。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』348–358行、404–410行"
+    },
+    {
+      "id": "mo-perse",
+      "text": "半年を冥界で過ごす神の筋は、一年の一部を冥界で過ごすペルセポネの神話と似ている。",
+      "classification": "editorial",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』404–410行"
+    },
+    {
+      "id": "mo-works",
+      "text": "各作品とメソポタミア神話の対応。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の設定は当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }

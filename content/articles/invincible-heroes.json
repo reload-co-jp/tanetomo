@@ -1,21 +1,353 @@
 {
   "id": "invincible-heroes",
   "slug": "invincible-heroes",
-  "title": "神話に登場する不死身の英雄たち",
-  "description": "アキレウスなど「不死身」とされる英雄たちの伝承と、その弱点の由来を比較します。",
+  "title": "神話の不死身の英雄たちと弱点一覧｜アキレウス、ジークフリート、バルドル、カルナを比較",
+  "shortTitle": "不死身の英雄と弱点",
+  "eyecatchText": "不死身の英雄",
+  "description": "アキレウスのかかと、ジークフリートの背中、バルドルのヤドリギ。神話や伝説の「不死身」の英雄と神を、不死身になった理由と弱点、最期の一覧表で比較し、なぜ必ず弱点が残るのかを原典から考えます。",
+  "lead": "剣も槍も通らない体をもちながら、彼らはみな命を落とします。守りのわずかな隙間は、どうして生まれたのか。六つの物語を並べると、共通する型が見えてきます。",
   "category": "comparison",
-  "tags": ["英雄", "不死"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "不死身",
+    "弱点",
+    "アキレウス",
+    "ジークフリート",
+    "バルドル",
+    "カルナ"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
-  "mythologyIds": ["greek"],
+  "figureIds": ["baldr", "karna"],
+  "noSubject": true,
+  "mythologyIds": ["greek", "norse", "indian"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["god-of-war-2018", "fate-apocrypha"],
+  "characterIds": ["god-of-war-baldur", "fate-apocrypha-red-lancer"],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "statius-achilleid",
+    "apollodorus-library",
+    "homer-iliad",
+    "nibelungenlied",
+    "snorri-edda",
+    "mahabharata",
+    "ovid-metamorphoses",
+    "work-god-of-war-2018",
+    "work-fate-apocrypha"
+  ],
+  "relatedArticleIds": ["achilles", "karna", "loki", "legendary-weapons"],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "不死身の英雄と弱点の一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "table",
+      "caption": "不死身とされる英雄・神の比較",
+      "head": ["名前", "不死身の理由", "弱点", "最期"],
+      "rows": [
+        [
+          "アキレウス（ギリシャ）",
+          "母がステュクス川の水に浸した",
+          "かかと（後世に広まった形）",
+          "足首を矢で射られる"
+        ],
+        [
+          "ジークフリート（ドイツ）",
+          "竜の血を浴びた",
+          "菩提樹の葉がはりついた肩の間",
+          "ハゲネに背中を槍で刺される"
+        ],
+        [
+          "バルドル（北欧）",
+          "万物が傷つけないと誓った",
+          "誓いから漏れたヤドリギ",
+          "ヤドリギを投げつけられる"
+        ],
+        [
+          "カルナ（インド）",
+          "生まれつきの鎧と耳飾り",
+          "鎧と耳飾りを手放すこと",
+          "アルジュナに首を射落とされる"
+        ],
+        [
+          "キュクノス（ギリシャ）",
+          "海の神の子",
+          "武器は通らないが、息はできなくなる",
+          "兜のひもで首を絞められる"
+        ],
+        [
+          "タロス（ギリシャ）",
+          "青銅の体",
+          "足首で一本の血管をとめる釘",
+          "釘を抜かれ、神の血が流れ出る"
+        ]
+      ],
+      "claimIds": [
+        "iv-ach-styx",
+        "iv-ach-death",
+        "iv-sig",
+        "iv-sig-death",
+        "iv-bal",
+        "iv-karna",
+        "iv-karna-death",
+        "iv-cyc",
+        "iv-talos"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アキレウス：かかとの弱点は後から生まれた",
+      "anchor": "achilles"
+    },
+    {
+      "type": "paragraph",
+      "text": "母テティスは、幼いアキレウスをステュクス川の水で守りました。スタティウスの『アキレイス』で、彼女は「すっかり浸していればよかった」と悔やみます。つかんでいたかかとだけが水に触れなかった、という有名な話につながる場面です。",
+      "claimIds": ["iv-ach-styx"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、アポロドロスでは、テティスは子を夜ごと火に入れ、死すべき部分を焼き尽くそうとします。しかし夫ペレウスに見られ、果たせませんでした。そして『イリアス』のアキレウスは、槍で腕を傷つけられて血を流します。もとから不死身だったわけではないのです。詳しくは[アキレウスの解説](/articles/achilles/)をご覧ください。",
+      "claimIds": ["iv-ach-fire", "iv-ach-blood"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ジークフリート：一枚の葉が残した隙",
+      "anchor": "siegfried"
+    },
+    {
+      "type": "paragraph",
+      "text": "中世ドイツの叙事詩『ニーベルンゲンの歌』の英雄ジークフリートは、倒した竜の血を浴び、どんな武器にも傷つかない体になりました。ところがそのとき、菩提樹の広い葉が肩の間に落ち、そこだけ血がつきませんでした。",
+      "claimIds": ["iv-sig"]
+    },
+    {
+      "type": "paragraph",
+      "text": "秘密を漏らしたのは、夫を案じる妻クリームヒルトです。守ってもらうつもりで、ハゲネに弱点を教え、服に印の十字まで縫いつけました。ハゲネは、泉で水を飲むジークフリートを、その印めがけて槍で刺します。",
+      "claimIds": ["iv-sig-secret", "iv-sig-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "北欧の伝承で彼にあたるのがシグルズです。シグルズと戦乙女の物語は[ブリュンヒルデの記事](/articles/brynhildr/)で紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "バルドル：誓いから漏れたヤドリギ",
+      "anchor": "baldr"
+    },
+    {
+      "type": "paragraph",
+      "text": "北欧の光り輝く神バルドルは、母フリッグが火や水、鉄や石、毒などあらゆるものに「傷つけない」と誓わせたため、何を投げられても平気でした。ただ一つ、若すぎるからと誓わせなかったのがヤドリギです。女に化けてそれを聞き出した[ロキ](/articles/loki/)は、盲目のヘズに投げさせ、バルドルを死なせました。",
+      "claimIds": ["iv-bal"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "カルナ：自分で手放した守り",
+      "anchor": "karna"
+    },
+    {
+      "type": "paragraph",
+      "text": "『マハーバーラタ』の英雄カルナは、太陽神の子として黄金の鎧と耳飾りをつけて生まれました。身につけているかぎり誰にも殺されません。しかし、バラモンに姿を変えたインドラに乞われると、施しの誓いを守って体から切り離し、与えてしまいます。のちにカルナはアルジュナとの戦いで倒れました。詳しくは[カルナの解説](/articles/karna/)をご覧ください。",
+      "claimIds": ["iv-karna", "iv-karna-death"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "キュクノスとタロス：意外な倒し方",
+      "anchor": "others"
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスが語る海神の子キュクノスは、アキレウスの槍を受けてもかすり傷一つ負いません。鎧は飾りにすぎないと豪語する相手を、アキレウスは地面に押さえつけ、兜のひもで首を絞めて倒しました。キュクノスは白鳥に姿を変えます。アポロドロスでは、頭に石を投げつけて倒したとされ、語り方が違います。",
+      "claimIds": ["iv-cyc", "iv-cyc-apd"]
+    },
+    {
+      "type": "paragraph",
+      "text": "クレタ島を守る青銅の男タロスには、首から足首まで一本の血管が通り、端が青銅の釘でとめられていました。メデイアは不死にしてやると約束して釘を抜いた、といわれます。毒で狂わせた、足首を矢で射られたという伝えもありました。",
+      "claimIds": ["iv-talos"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ必ず弱点があるのか",
+      "anchor": "why"
+    },
+    {
+      "type": "paragraph",
+      "text": "並べてみると、弱点の生まれ方には共通点があります。",
+      "claimIds": ["iv-pattern"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "守りを与える行為に漏れがある：アキレウス、ジークフリート、バルドル",
+        "守ろうとする身内が、結果として破滅に手を貸す：クリームヒルト、フリッグ",
+        "自分の誇りや誓いのために守りを捨てる：カルナ"
+      ],
+      "claimIds": ["iv-pattern"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "不死身は死の物語",
+      "text": "ここで挙げた物語は、不死身の強さそのものより、完全に見えた守りがどう破れるかを語っています。人は死を避けられないという考えを、もっとも強い者の姿で示したものとも読めます。",
+      "claimIds": ["iv-pattern"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品に登場する不死身のキャラクター",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『ゴッド・オブ・ウォー』：[バルドル](/characters/god-of-war-baldur/)。母フレイヤの魔法で傷つかない体を得た代わりに、何も感じられなくなる",
+        "『Fate/Apocrypha』：[赤のランサー](/characters/fate-apocrypha-red-lancer/)。真名はカルナで、体と一体化したような黄金の鎧をまとう"
+      ],
+      "claimIds": ["iv-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "アキレウスは母の手、ジークフリートは一枚の葉、バルドルは小さな木、カルナは自らの誓い。不死身の英雄を倒すのは、より強い力ではなく、見過ごされた小さな隙間です。",
+      "claimIds": ["iv-pattern"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "iv-ach-styx",
+      "text": "テティスはアキレウスをステュクスの水で守り、すっかり浸していればよかったと語る。",
+      "classification": "fact",
+      "sourceIds": ["statius-achilleid"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アキレイス』1.268–270"
+    },
+    {
+      "id": "iv-ach-fire",
+      "text": "テティスは夜に子を火に入れて死すべき部分を滅ぼそうとしたが、ペレウスに見られて果たせなかった。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.13.6"
+    },
+    {
+      "id": "iv-ach-blood",
+      "text": "アステロパイオスの槍がアキレウスの右の前腕をかすめ、黒い血が流れた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』21.166–168"
+    },
+    {
+      "id": "iv-ach-death",
+      "text": "アキレウスはパリスとアポロンに足首を射られて死んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 5.3"
+    },
+    {
+      "id": "iv-sig",
+      "text": "ジークフリートは竜を倒してその血を浴び、武器に傷つけられなくなったが、菩提樹の葉が肩の間に落ち、そこだけ傷つく。",
+      "classification": "fact",
+      "sourceIds": ["nibelungenlied"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ニーベルンゲンの歌』第15歌章"
+    },
+    {
+      "id": "iv-sig-secret",
+      "text": "クリームヒルトは夫を守ってもらうため、ハゲネに弱点を教え、服に十字の印を縫いつけると約束した。",
+      "classification": "fact",
+      "sourceIds": ["nibelungenlied"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ニーベルンゲンの歌』第15歌章"
+    },
+    {
+      "id": "iv-sig-death",
+      "text": "ハゲネは泉で水を飲むジークフリートを、印の十字を通して槍で刺した。",
+      "classification": "fact",
+      "sourceIds": ["nibelungenlied"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ニーベルンゲンの歌』第16歌章"
+    },
+    {
+      "id": "iv-bal",
+      "text": "フリッグは万物にバルドルを傷つけないと誓わせたが、若いヤドリギには誓わせなかった。女の姿で聞き出したロキが盲目のヘズに投げさせ、バルドルは死んだ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章"
+    },
+    {
+      "id": "iv-karna",
+      "text": "カルナは鎧と耳飾りをつけて生まれ、身につけているかぎり殺されない。バラモンの姿のインドラに乞われ、体から切り離して与えた。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』始まりの巻 67節、森の巻 300節・308節（Ganguli 英訳）"
+    },
+    {
+      "id": "iv-karna-death",
+      "text": "アルジュナはカルナの首を射落とした。",
+      "classification": "fact",
+      "sourceIds": ["mahabharata"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『マハーバーラタ』カルナの巻 91節（Ganguli 英訳）"
+    },
+    {
+      "id": "iv-cyc",
+      "text": "海神の子キュクノスにはアキレウスの槍が通らず、アキレウスは兜のひもで首を絞めて倒した。キュクノスは白鳥になった。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』12.72–145"
+    },
+    {
+      "id": "iv-cyc-apd",
+      "text": "アポロドロスでは、アキレウスはキュクノスの頭に石を投げて殺した。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 3.31"
+    },
+    {
+      "id": "iv-talos",
+      "text": "青銅の男タロスには首から足首まで一本の血管があり、端を青銅の釘がとめていた。メデイアが毒で狂わせた、釘を抜いた、ポイアスが足首を射たという諸説がある。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.9.26"
+    },
+    {
+      "id": "iv-pattern",
+      "text": "不死身の英雄の物語では、守りを与える行為の漏れ、守ろうとする身内の行動、自らの誓いが破滅につながる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "iv-works",
+      "text": "『ゴッド・オブ・ウォー』のバルドルは母の魔法で傷つかない体を得た代わりに感覚を失い、『Fate/Apocrypha』の赤のランサーの真名はカルナで黄金の鎧をまとう。",
+      "classification": "creative",
+      "sourceIds": ["work-god-of-war-2018", "work-fate-apocrypha"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

@@ -104,9 +104,12 @@
       "head": ["ギリシャ側", "トロイア側"],
       "rows": [
         ["ヘラ", "アレス"],
-        ["[アテナ](/articles/athena/)", "アポロン"],
-        ["[ポセイドン](/articles/poseidon/)", "アルテミス"],
-        ["ヘルメス", "レト"],
+        ["[アテナ](/articles/athena/)", "[アポロン](/articles/apollo/)"],
+        [
+          "[ポセイドン](/articles/poseidon/)",
+          "[アルテミス](/articles/artemis/)"
+        ],
+        ["[ヘルメス](/articles/hermes/)", "レト"],
         ["ヘパイストス", "クサントス（河の神）"],
         ["—", "アフロディテ"]
       ],

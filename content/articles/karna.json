@@ -27,7 +27,12 @@
   "characterIds": ["fate-apocrypha-red-lancer"],
   "topicIds": ["divine-items", "heroic-quest"],
   "sourceIds": ["work-fate-apocrypha", "mahabharata"],
-  "relatedArticleIds": ["indian-mythology-overview", "shiva", "cu-chulainn"],
+  "relatedArticleIds": [
+    "indian-mythology-overview",
+    "shiva",
+    "cu-chulainn",
+    "invincible-heroes"
+  ],
   "body": [
     {
       "type": "heading",
