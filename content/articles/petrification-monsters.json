@@ -23,11 +23,19 @@
   "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": ["fate-stay-night", "one-piece", "saint-seiya"],
+  "workIds": [
+    "fate-stay-night",
+    "one-piece",
+    "saint-seiya",
+    "clash-of-the-titans",
+    "percy-jackson"
+  ],
   "characterIds": [
     "fate-stay-night-rider",
     "one-piece-boa-hancock",
-    "saint-seiya-algol"
+    "saint-seiya-algol",
+    "clash-of-the-titans-medusa",
+    "percy-jackson-percy"
   ],
   "topicIds": ["petrification", "monsters"],
   "sourceIds": [
@@ -37,7 +45,9 @@
     "pliny-natural-history",
     "work-fate-stay-night",
     "work-one-piece",
-    "work-saint-seiya"
+    "work-saint-seiya",
+    "work-clash-of-the-titans",
+    "work-percy-jackson"
   ],
   "relatedArticleIds": ["medusa", "greek-monsters", "pegasus", "sirens"],
   "body": [
@@ -193,9 +203,11 @@
       "items": [
         "『Fate/stay night』：[ライダー](/characters/fate-stay-night-rider/)。真名はメドゥーサで、視線で相手を石にする",
         "『ONE PIECE』：[ボア・ハンコック](/characters/one-piece-boa-hancock/)。自分に見惚れた者を石にする",
-        "『聖闘士星矢』：[ペルセウス座のアルゴル](/characters/saint-seiya-algol/)。メドゥサの盾で相手を石に変える"
+        "『聖闘士星矢』：[ペルセウス座のアルゴル](/characters/saint-seiya-algol/)。メドゥサの盾で相手を石に変える",
+        "映画『タイタンの戦い』：[メデューサ](/characters/clash-of-the-titans-medusa/)。切られた首が海の怪物クラーケンを石に変える",
+        "『パーシー・ジャクソン』：[パーシー](/characters/percy-jackson-percy/)。第1巻でメドゥーサに襲われ、のちにその首が義父を石に変える"
       ],
-      "claimIds": ["pt-works"]
+      "claimIds": ["pt-works", "pt-works-2"]
     },
     {
       "type": "heading",
@@ -321,6 +333,14 @@
         "work-one-piece",
         "work-saint-seiya"
       ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    },
+    {
+      "id": "pt-works-2",
+      "text": "映画『タイタンの戦い』ではメデューサの首が海の怪物クラーケンを石に変え、『パーシー・ジャクソン』第1巻では切り落とされたメドゥーサの首で義父ゲイブが石になる。",
+      "classification": "creative",
+      "sourceIds": ["work-clash-of-the-titans", "work-percy-jackson"],
       "verificationStatus": "partially_verified",
       "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }

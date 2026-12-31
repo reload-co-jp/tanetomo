@@ -43,7 +43,12 @@
     "record-of-ragnarok",
     "laputa"
   ],
-  "characterIds": [],
+  "characterIds": [
+    "fgo-arjuna",
+    "fate-apocrypha-red-lancer",
+    "record-of-ragnarok-shiva",
+    "laputa-indra-arrow"
+  ],
   "topicIds": [],
   "sourceIds": ["rigveda", "mahabharata", "ramayana"],
   "relatedArticleIds": [

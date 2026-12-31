@@ -23,14 +23,21 @@
   "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": ["children-of-cronos", "division-of-the-world"],
-  "workIds": ["hades-2"],
-  "characterIds": [],
+  "workIds": ["hades-2", "disney-hercules", "persona-3"],
+  "characterIds": [
+    "hades-2-chronos",
+    "hades-2-prometheus",
+    "disney-hercules-hades",
+    "persona-3-tartarus"
+  ],
   "topicIds": [],
   "sourceIds": [
     "hesiod-theogony",
     "apollodorus-library",
     "aeschylus-prometheus",
-    "work-hades-2"
+    "work-hades-2",
+    "work-disney-hercules",
+    "work-persona-3"
   ],
   "relatedArticleIds": [
     "gigantomachy",
@@ -199,6 +206,16 @@
       "claimIds": ["tit-works"]
     },
     {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『Hades II』：[プロメテウス](/characters/hades-2-prometheus/)。クロノスの軍勢を率いてオリュンポス山を攻める",
+        "ディズニー映画『ヘラクレス』：[ハデス](/characters/disney-hercules-hades/)。封印されていたタイタン族を解き放つ",
+        "『ペルソナ3』：[タルタロス](/characters/persona-3-tartarus/)。敗れたティタンたちが閉じこめられた奈落の名をもつ塔"
+      ],
+      "claimIds": ["tit-works-2"]
+    },
+    {
       "type": "heading",
       "level": 2,
       "text": "まとめ",
@@ -337,6 +354,14 @@
       "sourceIds": ["work-hades-2"],
       "verificationStatus": "partially_verified",
       "note": "当サイトの既存キャラクターページの記述（Wikipedia 英語版で確認）による。作品本編との照合はしていない。"
+    },
+    {
+      "id": "tit-works-2",
+      "text": "『Hades II』のプロメテウスはクロノスの軍勢を率いてオリュンポス山を攻め、ディズニー映画『ヘラクレス』のハデスは封印されていたタイタン族を解き放つ。『ペルソナ3』のダンジョンの名はタルタロスである。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2", "work-disney-hercules", "work-persona-3"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }

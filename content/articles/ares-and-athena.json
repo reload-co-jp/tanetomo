@@ -15,8 +15,18 @@
   "figureIds": ["ares", "athena"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": ["record-of-ragnarok", "saint-seiya"],
-  "characterIds": ["record-of-ragnarok-ares", "saint-seiya-saori"],
+  "workIds": [
+    "record-of-ragnarok",
+    "saint-seiya",
+    "sailor-moon",
+    "wonder-woman"
+  ],
+  "characterIds": [
+    "record-of-ragnarok-ares",
+    "saint-seiya-saori",
+    "sailor-moon-mars",
+    "wonder-woman-diana"
+  ],
   "topicIds": [],
   "sourceIds": [
     "hesiod-theogony",
@@ -26,7 +36,9 @@
     "theoi-roman-names",
     "livy-history-of-rome",
     "work-record-of-ragnarok",
-    "work-saint-seiya"
+    "work-saint-seiya",
+    "work-sailor-moon",
+    "work-wonder-woman"
   ],
   "relatedArticleIds": [
     "athena",
@@ -168,9 +180,11 @@
       "ordered": false,
       "items": [
         "『終末のワルキューレ』：[アレス](/characters/record-of-ragnarok-ares/)は、ヘルメスとともに戦いを見守るギリシャの軍神",
-        "『聖闘士星矢』：[城戸沙織](/characters/saint-seiya-saori/)は女神アテナの化身"
+        "『聖闘士星矢』：[城戸沙織](/characters/saint-seiya-saori/)は女神アテナの化身",
+        "『美少女戦士セーラームーン』：[火野レイ](/characters/sailor-moon-mars/)。アレスのローマ名マルスにちなむ火星を守護にもつ「戦いの戦士」",
+        "映画『ワンダーウーマン』：[ダイアナ](/characters/wonder-woman-diana/)。大戦の陰に戦争の神アレスがいると信じて島を出る"
       ],
-      "claimIds": ["aa-works"]
+      "claimIds": ["aa-works", "aa-works-2"]
     },
     {
       "type": "heading",
@@ -285,6 +299,14 @@
       "text": "『終末のワルキューレ』のアレスはヘルメスとともに戦いを観戦するギリシャの軍神で、『聖闘士星矢』の城戸沙織は女神アテナの化身である。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok", "work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    },
+    {
+      "id": "aa-works-2",
+      "text": "『美少女戦士セーラームーン』の火野レイは火星を守護にもつ「戦いの戦士」で、映画『ワンダーウーマン』のダイアナは戦争の神アレスを追う。",
+      "classification": "creative",
+      "sourceIds": ["work-sailor-moon", "work-wonder-woman"],
       "verificationStatus": "partially_verified",
       "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }

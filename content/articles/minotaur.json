@@ -24,7 +24,7 @@
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": ["yasei-no-lastboss"],
-  "characterIds": [],
+  "characterIds": ["yasei-no-lastboss-taurus"],
   "topicIds": ["monsters"],
   "sourceIds": [
     "apollodorus-library",

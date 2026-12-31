@@ -16,14 +16,21 @@
   "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": ["children-of-cronos", "division-of-the-world"],
-  "workIds": [],
-  "characterIds": [],
+  "workIds": ["record-of-ragnarok", "disney-hercules", "percy-jackson"],
+  "characterIds": [
+    "record-of-ragnarok-zeus",
+    "disney-hercules-hercules",
+    "percy-jackson-percy"
+  ],
   "topicIds": ["creation"],
   "sourceIds": [
     "homer-iliad",
     "hesiod-theogony",
     "apollodorus-library",
-    "hesiod-works-days"
+    "hesiod-works-days",
+    "work-record-of-ragnarok",
+    "work-disney-hercules",
+    "work-percy-jackson"
   ],
   "relatedArticleIds": [
     "olympian-gods",
@@ -183,6 +190,27 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "ギリシャ神話が元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『終末のワルキューレ』：[ゼウス](/characters/record-of-ragnarok-zeus/)。「全宇宙の父」と呼ばれる最高神",
+        "ディズニー映画『ヘラクレス』：[ヘラクレス](/characters/disney-hercules-hercules/)。ゼウスの息子が「本当のヒーロー」を目指す",
+        "『パーシー・ジャクソン』：[パーシー](/characters/percy-jackson-percy/)。現代に生きるポセイドンの息子"
+      ],
+      "claimIds": ["ov-works"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの作品は[ギリシャ神話が元ネタの作品一覧](/sources/greek/works/)から探せます。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "まとめ",
       "anchor": "summary"
     },
@@ -256,6 +284,18 @@
       "sourceIds": ["apollodorus-library"],
       "verificationStatus": "verified",
       "sourceLocation": "『ビブリオテーケー』1.9.16–28、2.4–2.7、3.10.7以下、摘要"
+    },
+    {
+      "id": "ov-works",
+      "text": "『終末のワルキューレ』のゼウスは「全宇宙の父」と呼ばれる最高神、ディズニー映画『ヘラクレス』の主人公はゼウスの息子、『パーシー・ジャクソン』の主人公はポセイドンの息子である。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-record-of-ragnarok",
+        "work-disney-hercules",
+        "work-percy-jackson"
+      ],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }

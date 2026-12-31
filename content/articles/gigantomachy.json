@@ -23,10 +23,15 @@
   "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "characterIds": [],
+  "workIds": ["record-of-ragnarok", "hades-2"],
+  "characterIds": ["record-of-ragnarok-heracles", "hades-2-typhon"],
   "topicIds": [],
-  "sourceIds": ["apollodorus-library", "hesiod-theogony"],
+  "sourceIds": [
+    "apollodorus-library",
+    "hesiod-theogony",
+    "work-record-of-ragnarok",
+    "work-hades-2"
+  ],
   "relatedArticleIds": [
     "titanomachy",
     "heracles",
@@ -179,6 +184,21 @@
     {
       "type": "heading",
       "level": 2,
+      "text": "神々の戦いにつながるキャラクター",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『終末のワルキューレ』：[ヘラクレス](/characters/record-of-ragnarok-heracles/)。半神半人の身で神々の側に立って戦う姿は、ギガントマキアでの役割と重なる",
+        "『Hades II』：[テュポン](/characters/hades-2-typhon/)。オリュンポス山を攻める最後の敵として登場する"
+      ],
+      "claimIds": ["gig-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
       "text": "まとめ",
       "anchor": "summary"
     },
@@ -267,6 +287,14 @@
       "sourceIds": ["apollodorus-library"],
       "verificationStatus": "verified",
       "sourceLocation": "『ビブリオテーケー』1.2.1、1.6.1、1.6.3"
+    },
+    {
+      "id": "gig-works",
+      "text": "『終末のワルキューレ』のヘラクレスは半神半人の闘士として神側で戦い、『Hades II』のテュポンはクロノスの軍勢とともにオリュンポス山を攻める。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "work-hades-2"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }

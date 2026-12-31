@@ -23,7 +23,11 @@
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": ["record-of-ragnarok", "danmachi", "kamigami-no-asobi"],
-  "characterIds": [],
+  "characterIds": [
+    "record-of-ragnarok-apollo",
+    "danmachi-apollon",
+    "kamigami-apollon"
+  ],
   "topicIds": [],
   "sourceIds": [
     "hesiod-theogony",

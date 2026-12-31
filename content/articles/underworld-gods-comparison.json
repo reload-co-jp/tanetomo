@@ -31,8 +31,13 @@
     "japanese"
   ],
   "storyIds": [],
-  "workIds": ["record-of-ragnarok", "saint-seiya"],
-  "characterIds": ["record-of-ragnarok-hades", "saint-seiya-hades"],
+  "workIds": ["record-of-ragnarok", "saint-seiya", "hades", "persona-4"],
+  "characterIds": [
+    "record-of-ragnarok-hades",
+    "saint-seiya-hades",
+    "hades-hades",
+    "persona-4-izanami"
+  ],
   "topicIds": ["underworld"],
   "sourceIds": [
     "homer-iliad",
@@ -44,7 +49,11 @@
     "rigveda",
     "kojiki",
     "work-record-of-ragnarok",
-    "work-saint-seiya"
+    "work-saint-seiya",
+    "work-hades",
+    "work-persona-4",
+    "work-god-of-war-2018",
+    "work-jojo-stardust-crusaders"
   ],
   "relatedArticleIds": [
     "hades",
@@ -229,9 +238,13 @@
       "ordered": false,
       "items": [
         "『終末のワルキューレ』：[ハデス](/characters/record-of-ragnarok-hades/)。ギリシャ四兄弟の長兄で「冥界の王」",
-        "『聖闘士星矢』：[ハーデス](/characters/saint-seiya-hades/)。冥王として登場する"
+        "『聖闘士星矢』：[ハーデス](/characters/saint-seiya-hades/)。冥王として登場する",
+        "『Hades』：[ハデス](/characters/hades-hades/)。館で死者の魂を裁く冥界の王",
+        "『ペルソナ4』：[イザナミ](/characters/persona-4-izanami/)。黄泉比良坂で真の姿を現す",
+        "『ゴッド・オブ・ウォー』：[ヘルヘイム](/characters/god-of-war-helheim/)。凍てついた死者の国",
+        "『ジョジョの奇妙な冒険』第3部：[ダニエル・J・ダービー](/characters/jojo-daniel-j-darby/)。スタンド「オシリス神」で敗者の魂を奪う"
       ],
-      "claimIds": ["ug-works"]
+      "claimIds": ["ug-works", "ug-works-2"]
     },
     {
       "type": "heading",
@@ -363,6 +376,19 @@
       "text": "『終末のワルキューレ』のハデスはギリシャ四兄弟の長兄で冥界の王、『聖闘士星矢』のハーデスは冥王として登場する。",
       "classification": "creative",
       "sourceIds": ["work-record-of-ragnarok", "work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    },
+    {
+      "id": "ug-works-2",
+      "text": "『Hades』のハデスは館で死者の魂を裁く冥界の王、『ペルソナ4』のイザナミは黄泉比良坂で真の姿を現す黒幕である。『ゴッド・オブ・ウォー』には凍てついた死者の国ヘルヘイムが、『ジョジョの奇妙な冒険』第3部には魂を奪うスタンド「オシリス神」が登場する。",
+      "classification": "creative",
+      "sourceIds": [
+        "work-hades",
+        "work-persona-4",
+        "work-god-of-war-2018",
+        "work-jojo-stardust-crusaders"
+      ],
       "verificationStatus": "partially_verified",
       "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }

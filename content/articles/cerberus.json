@@ -23,7 +23,12 @@
     "homer-iliad",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["hades", "solomon-72-demons", "greek-monsters"],
+  "relatedArticleIds": [
+    "hades",
+    "solomon-72-demons",
+    "greek-monsters",
+    "underworld-gods-comparison"
+  ],
   "body": [
     {
       "type": "heading",

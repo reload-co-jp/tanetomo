@@ -24,7 +24,7 @@
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": ["record-of-ragnarok", "sailor-moon"],
-  "characterIds": [],
+  "characterIds": ["record-of-ragnarok-apollo", "sailor-moon-tsukino-usagi"],
   "topicIds": [],
   "sourceIds": [
     "hesiod-theogony",

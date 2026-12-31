@@ -23,15 +23,17 @@
   "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "characterIds": [],
+  "workIds": ["hades-2", "record-of-ragnarok"],
+  "characterIds": ["hades-2-zeus", "record-of-ragnarok-poseidon"],
   "topicIds": ["monsters", "divine-items"],
   "sourceIds": [
     "hesiod-theogony",
     "apollodorus-library",
     "callimachus-hymns",
     "homer-odyssey",
-    "ovid-metamorphoses"
+    "ovid-metamorphoses",
+    "work-hades-2",
+    "work-record-of-ragnarok"
   ],
   "relatedArticleIds": [
     "titanomachy",
@@ -168,6 +170,11 @@
       "type": "paragraph",
       "text": "ゲームのサイクロプスは、棍棒を振るう大型の敵として描かれることが多く、人食いのポリュペモスに近い姿です。一方、武器職人としての姿は[神話の武器一覧](/articles/legendary-weapons/)で紹介した三兄弟の武具に受け継がれています。",
       "claimIds": ["cyc-works"]
+    },
+    {
+      "type": "paragraph",
+      "text": "三兄弟が作った雷霆と三叉の矛は、作品の神々にも受け継がれています。[『Hades II』のゼウス](/characters/hades-2-zeus/)は主人公に雷の力を授け、[『終末のワルキューレ』のポセイドン](/characters/record-of-ragnarok-poseidon/)はトライデントを振るいます。",
+      "claimIds": ["cyc-works-2"]
     },
     {
       "type": "heading",
@@ -315,6 +322,14 @@
       "sourceIds": [],
       "verificationStatus": "verified",
       "note": "編集部の印象による整理で、作品を網羅的に調べたものではない。"
+    },
+    {
+      "id": "cyc-works-2",
+      "text": "『Hades II』のゼウスは主人公に雷の力を授け、『終末のワルキューレ』のポセイドンはトライデントを武器とする。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2", "work-record-of-ragnarok"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }
   ]
 }
