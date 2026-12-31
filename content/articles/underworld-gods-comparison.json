@@ -1,21 +1,370 @@
 {
   "id": "underworld-gods-comparison",
   "slug": "underworld-gods-comparison",
-  "title": "冥界を支配する神々の比較",
-  "description": "ギリシャのハデスをはじめ、世界の神話で冥界を治める神々を比較します。",
+  "title": "冥界の神一覧｜ハデス、オシリス、ヘル、エレシュキガル、ヤマなど世界の死者の国の支配者を比較",
+  "shortTitle": "冥界の神の比較",
+  "eyecatchText": "冥界の神々",
+  "description": "ギリシャのハデス、エジプトのオシリス、北欧のヘル、メソポタミアのエレシュキガル、インドのヤマ、日本のイザナミ。世界の神話で死者の国を治める神々を、性格や支配者になった理由、冥界の様子で比較します。",
+  "lead": "死者の国の王は、どの神話でも恐ろしい悪役なのでしょうか。原典を並べると、くじで決まった王、殺されて王になった神、人々のために最初の道を見いだした者と、その成り立ちは驚くほど違います。",
   "category": "comparison",
-  "tags": ["冥界"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "冥界",
+    "ハデス",
+    "オシリス",
+    "ヘル",
+    "ヤマ",
+    "エレシュキガル",
+    "イザナミ"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["hades"],
-  "mythologyIds": [],
+  "figureIds": ["hades", "osiris", "hel", "izanami"],
+  "noSubject": true,
+  "mythologyIds": [
+    "greek",
+    "egyptian",
+    "norse",
+    "mesopotamian",
+    "indian",
+    "japanese"
+  ],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "workIds": ["record-of-ragnarok", "saint-seiya"],
+  "characterIds": ["record-of-ragnarok-hades", "saint-seiya-hades"],
+  "topicIds": ["underworld"],
+  "sourceIds": [
+    "homer-iliad",
+    "hesiod-theogony",
+    "plutarch-isis-osiris",
+    "book-of-the-dead",
+    "snorri-edda",
+    "inana-descent",
+    "rigveda",
+    "kojiki",
+    "work-record-of-ragnarok",
+    "work-saint-seiya"
+  ],
+  "relatedArticleIds": [
+    "hades",
+    "osiris",
+    "izanagi-and-orpheus",
+    "cerberus",
+    "orpheus-and-eurydice"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界の冥界の神一覧",
+      "anchor": "list"
+    },
+    {
+      "type": "table",
+      "caption": "死者の国を治める神々の比較",
+      "head": ["神", "神話", "支配者になった理由", "特徴"],
+      "rows": [
+        [
+          "ハデス",
+          "ギリシャ",
+          "兄弟とのくじ引き",
+          "無慈悲だが悪ではない。生きて動く神"
+        ],
+        [
+          "オシリス",
+          "エジプト",
+          "弟に殺されたのち冥界の王となる",
+          "死者の裁きに立ち会う"
+        ],
+        [
+          "ヘル",
+          "北欧",
+          "オーディンに投げ込まれ、任された",
+          "半身が青黒い。病や老いで死んだ者を迎える"
+        ],
+        [
+          "エレシュキガル",
+          "メソポタミア",
+          "（『イナンナの冥界下り』では語られない）",
+          "イナンナの姉。冥界の掟を守る"
+        ],
+        [
+          "ヤマ",
+          "インド",
+          "はじめて道を見いだした者",
+          "天の楽園で死者を迎える。二匹の犬をもつ"
+        ],
+        [
+          "イザナミ",
+          "日本",
+          "火の神を産んで死に、黄泉の神となる",
+          "一日に千人を殺すと告げる"
+        ]
+      ],
+      "claimIds": [
+        "ug-hades-lot",
+        "ug-hades-char",
+        "ug-osiris",
+        "ug-hel-given",
+        "ug-hel-look",
+        "ug-eresh",
+        "ug-yama-first",
+        "ug-yama-dogs",
+        "ug-izanami"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ハデス：くじで決まった冥界の王",
+      "anchor": "hades"
+    },
+    {
+      "type": "paragraph",
+      "text": "ハデスはゼウスの兄です。三兄弟で世界を分けるくじを引き、天空でも海でもなく闇の世界を得ました。無慈悲とは形容されますが、死者を苦しめて楽しむ悪役ではありません。なだめることのできない死そのものの厳しさを表す神です。詳しくは[ハデスの解説](/articles/hades/)をご覧ください。",
+      "claimIds": ["ug-hades-lot", "ug-hades-char"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オシリス：殺されて王になった神",
+      "anchor": "osiris"
+    },
+    {
+      "type": "paragraph",
+      "text": "エジプトのオシリスは、もとは地上の王でした。弟セトに殺されたのち、冥界の側の存在となり、息子ホルスを鍛えて戦いに送り出します。「死者の書」の挿絵では、心臓の計量を終えた死者が、玉座のオシリスの前へ導かれます。詳しくは[オシリス神話](/articles/osiris/)と[アヌビス](/articles/anubis/)の記事をご覧ください。",
+      "claimIds": ["ug-osiris"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘル：半身が青黒い冥界の女王",
+      "anchor": "hel"
+    },
+    {
+      "type": "paragraph",
+      "text": "北欧のヘルは、[ロキ](/articles/loki/)と女巨人アングルボザの娘です。予言で災いを恐れたオーディンにニヴルヘイムへ投げ込まれ、病や老いで死んだ者に住まいを割り当てる役目を任されました。館の食卓の名は「空腹」、ナイフの名は「飢え」、寝床の名は「病床」にあたる言葉だと説明されます。",
+      "claimIds": ["ug-hel-given", "ug-hel-hall"]
+    },
+    {
+      "type": "paragraph",
+      "text": "それでもヘルは、話の通じない相手ではありません。死んだバルドルを返してほしいと頼まれると、世界のすべてのものが彼のために泣くなら帰そう、と条件を示しました。",
+      "claimIds": ["ug-hel-baldr"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エレシュキガル：妹にも掟を曲げない女王",
+      "anchor": "ereshkigal"
+    },
+    {
+      "type": "paragraph",
+      "text": "シュメールの『イナンナの冥界下り』で、冥界の女王エレシュキガルは、訪ねてきた妹イナンナの力を七つの門で一つずつ奪わせます。裁判官たちの判決を受けたイナンナは死体となり、よみがえって帰るときも身代わりを求められました。冥界へ下って無事に戻った者はいない、というのがその理由です。詳しくは[メソポタミア神話の解説](/articles/mesopotamian-mythology-overview/)で紹介しています。",
+      "claimIds": ["ug-eresh", "ug-eresh-sub"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヤマ：閻魔大王のもとになった、最初の道を開いた者",
+      "anchor": "yama"
+    },
+    {
+      "type": "paragraph",
+      "text": "インド最古の聖典『リグ・ヴェーダ』のヤマは、恐ろしい裁判官というより、祖先たちの待つ場所へ死者を導く王です。はじめて人々のために道を見いだし、水と光に満ちた憩いの場所を死者に与えます。道を守るのは、四つの目をもつまだらの二匹の犬です。",
+      "claimIds": ["ug-yama-first", "ug-yama-dogs"]
+    },
+    {
+      "type": "paragraph",
+      "text": "日本の閻魔（えんま）は、このヤマが仏教を通じて伝わった姿とされます。",
+      "claimIds": ["ug-enma"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "イザナミ：夫に追い返された黄泉の神",
+      "anchor": "izanami"
+    },
+    {
+      "type": "paragraph",
+      "text": "日本神話のイザナミは、火の神を産んで命を落とし、黄泉の国の住人になりました。変わり果てた姿を夫イザナギに見られて怒り、別れの場で「一日に千人を殺す」と告げます。のちに黄泉津大神（よもつおおかみ）と呼ばれました。",
+      "claimIds": ["ug-izanami"]
+    },
+    {
+      "type": "paragraph",
+      "text": "冥界を治めるのが、国を産んだ母でもあるところに、この神話の特色があります。イザナギの旅は[オルフェウスの物語との比較](/articles/izanagi-and-orpheus/)で詳しく扱っています。",
+      "claimIds": ["ug-izanami"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "比べてわかる三つの共通点",
+      "anchor": "common"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "冥界の神は「悪の神」とは限らない。死者の国の秩序を守る王や女王として語られる",
+        "生者が簡単に帰れない決まりがある。帰るには条件や身代わりが求められる",
+        "番犬や門など、境を守るものがいる。[ケルベロス](/articles/cerberus/)とヤマの犬がその例"
+      ],
+      "claimIds": ["ug-common"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "似ていても、つながりがあるとは限らない",
+      "text": "番犬や門が似ていることは、神話どうしに直接の影響があった証拠にはなりません。ここでは物語の内容だけを比べています。",
+      "claimIds": ["ug-common"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品に登場する冥界の神",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『終末のワルキューレ』：[ハデス](/characters/record-of-ragnarok-hades/)。ギリシャ四兄弟の長兄で「冥界の王」",
+        "『聖闘士星矢』：[ハーデス](/characters/saint-seiya-hades/)。冥王として登場する"
+      ],
+      "claimIds": ["ug-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "くじ、殺害、追放、先駆け、出産による死。冥界の支配者になった経緯は、神話ごとにまったく違います。それでも、死者の国には決まりがあり、それを守る者がいる、という考えは共通しています。",
+      "claimIds": ["ug-common"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ug-hades-lot",
+      "text": "ゼウス・ポセイドン・ハデスはくじで世界を分け、ハデスは闇を得た。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "ug-hades-char",
+      "text": "『神統記』はハデスを無慈悲な心の強き神と形容し、『イリアス』は、なだめることも屈服させることもできない神と語る。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』455–456行／『イリアス』9.158–159"
+    },
+    {
+      "id": "ug-osiris",
+      "text": "オシリスはテュポン（セト）に殺され、冥界からホルスのもとに来て戦いに備えさせた。アニのパピルスでは、計量を終えた死者が玉座のオシリスの前へ導かれる。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-isis-osiris", "book-of-the-dead"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イシスとオシリスについて』13章、19章／「死者の書」第125章とその挿絵（アニのパピルス）"
+    },
+    {
+      "id": "ug-hel-given",
+      "text": "オーディンはロキとアングルボザの娘ヘルをニヴルヘイムに投げ込み、病や老いで死んだ者に住まいを割り当てる力を与えた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 34章"
+    },
+    {
+      "id": "ug-hel-look",
+      "text": "ヘルは体の半分が青黒く、半分が肌の色である。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 34章"
+    },
+    {
+      "id": "ug-hel-hall",
+      "text": "ヘルの食卓は空腹、ナイフは飢え、寝床は病床や心労を意味する名をもつ。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 34章",
+      "note": "R. B. アンダーソン英訳では、食卓は famine、ナイフは starvation、寝床は care と訳される。訳語は版により異なる。"
+    },
+    {
+      "id": "ug-hel-baldr",
+      "text": "ヘルは、生きているものも死んでいるものもすべてがバルドルのために泣くなら、彼を神々のもとへ帰すと答えた。",
+      "classification": "fact",
+      "sourceIds": ["snorri-edda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『散文エッダ』ギュルヴィたぶらかし 49章"
+    },
+    {
+      "id": "ug-eresh",
+      "text": "冥界の女王エレシュキガルはイナンナの姉で、イナンナは七つの門で身につけたものを奪われ、七人の裁判官アヌンナの判決によって死体となった。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』85–89行、114–172行"
+    },
+    {
+      "id": "ug-eresh-sub",
+      "text": "帰ろうとするイナンナをアヌンナが捕らえ、冥界から無事に戻った者はいないとして身代わりを求めた。",
+      "classification": "fact",
+      "sourceIds": ["inana-descent"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イナンナの冥界下り』285–289行"
+    },
+    {
+      "id": "ug-yama-first",
+      "text": "ヤマははじめて人々のために憩う場所を見いだした王で、死者に光と水に飾られた場所を与える。",
+      "classification": "fact",
+      "sourceIds": ["rigveda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『リグ・ヴェーダ』10.14.1–2、10.14.9"
+    },
+    {
+      "id": "ug-yama-dogs",
+      "text": "ヤマには、道を守る四つ目でまだらの二匹の犬がいる。",
+      "classification": "fact",
+      "sourceIds": ["rigveda"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『リグ・ヴェーダ』10.14.10–12"
+    },
+    {
+      "id": "ug-enma",
+      "text": "閻魔はインドのヤマが仏教を通じて東アジアに伝わった姿とされる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "partially_verified",
+      "note": "一般に知られる説明による。仏典・研究書での確認はしていない。"
+    },
+    {
+      "id": "ug-izanami",
+      "text": "伊耶那美命は火の神を産んで世を去り、黄泉国で姿を見られて怒り、一日に千人を絞り殺すと告げた。のちに黄泉津大神と呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["kojiki"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『古事記』上巻（黄泉国）"
+    },
+    {
+      "id": "ug-common",
+      "text": "冥界の支配者は悪神とは限らず秩序を守る者として語られ、生者の帰還には条件があり、境を守る犬や門がある。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "ug-works",
+      "text": "『終末のワルキューレ』のハデスはギリシャ四兄弟の長兄で冥界の王、『聖闘士星矢』のハーデスは冥王として登場する。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

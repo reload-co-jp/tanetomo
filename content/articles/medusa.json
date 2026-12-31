@@ -24,7 +24,7 @@
     "homer-iliad",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["pegasus", "greek-monsters"],
+  "relatedArticleIds": ["pegasus", "greek-monsters", "petrification-monsters"],
   "body": [
     {
       "type": "heading",
@@ -189,7 +189,7 @@
     },
     {
       "type": "paragraph",
-      "text": "つまり古典資料では、石化の力は「見られること」よりも「見ること」に結びついて語られています。また首を切られたあとも、その首を見せることで敵を石に変えている点から、力は首そのものに宿るものとして描かれていることがわかります。",
+      "text": "つまり古典資料では、石化の力は「見られること」よりも「見ること」に結びついて語られています。また首を切られたあとも、その首を見せることで敵を石に変えている点から、力は首そのものに宿るものとして描かれていることがわかります。ほかの石化の伝承は[石化の怪物と神話](/articles/petrification-monsters/)にまとめました。",
       "claimIds": ["medusa-editorial-petrification", "medusa-perseus-return"]
     },
     {

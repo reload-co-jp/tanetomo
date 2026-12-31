@@ -17,7 +17,7 @@
   "workIds": [],
   "topicIds": ["underworld"],
   "sourceIds": ["hesiod-theogony", "homeric-hymn-demeter", "homer-odyssey"],
-  "relatedArticleIds": ["hades", "zeus", "sirens"],
+  "relatedArticleIds": ["hades", "zeus", "sirens", "orpheus-and-eurydice"],
   "body": [
     {
       "type": "heading",

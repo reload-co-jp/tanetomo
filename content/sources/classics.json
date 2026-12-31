@@ -2037,5 +2037,53 @@
     "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1",
     "urlLabel": "ETCSL t.1.4.1（オックスフォード大学）",
     "notes": "女神イナンナが姉エレシュキガルの治める冥界へ下り、よみがえるまでを語るシュメール語の物語。箇所は行番号で示す。"
+  },
+  {
+    "id": "plato-symposium",
+    "title": "饗宴",
+    "originalTitle": "Symposion",
+    "author": "プラトン",
+    "type": "primary",
+    "publishedPeriod": "紀元前4世紀",
+    "url": "https://www.gutenberg.org/ebooks/1600",
+    "urlLabel": "Project Gutenberg（英訳）",
+    "notes": "愛（エロス）をめぐる対話篇。パイドロスの演説にオルフェウスの冥界下りへの言及がある。箇所はステファヌス版のページで示す。",
+    "translator": "B. ジョウェット英訳"
+  },
+  {
+    "id": "virgil-georgics",
+    "title": "農耕詩",
+    "originalTitle": "Georgica",
+    "author": "ウェルギリウス",
+    "type": "primary",
+    "publishedPeriod": "紀元前1世紀",
+    "url": "https://www.theoi.com/Text/VirgilGeorgics2.html",
+    "urlLabel": "Theoi Project（フェアクロー英訳）",
+    "notes": "農業を主題とするラテン語の詩。第4歌の終わりでオルフェウスとエウリュディケの物語を語る。箇所は「歌.行」で示す。",
+    "translator": "H. R. フェアクロー英訳（ローブ古典叢書, 1916年）"
+  },
+  {
+    "id": "pliny-natural-history",
+    "title": "博物誌",
+    "originalTitle": "Naturalis Historia",
+    "author": "大プリニウス",
+    "type": "primary",
+    "publishedPeriod": "1世紀",
+    "url": "https://topostext.org/work/148",
+    "urlLabel": "ToposText（英訳）",
+    "notes": "自然界のあらゆる事物を扱う古代ローマの百科全書。バシリスクの記述を参照した。箇所は「巻.章」または「巻.節」で示す。",
+    "translator": "H. ラッカム、W. H. S. ジョーンズほか英訳（ローブ古典叢書）"
+  },
+  {
+    "id": "nibelungenlied",
+    "title": "ニーベルンゲンの歌",
+    "originalTitle": "Das Nibelungenlied",
+    "author": "作者不詳",
+    "type": "primary",
+    "publishedPeriod": "1200年頃",
+    "url": "https://www.gutenberg.org/ebooks/1151",
+    "urlLabel": "Project Gutenberg（シャムウェイ英訳）",
+    "notes": "英雄ジークフリートの死と、妻クリームヒルトの復讐を語る中世ドイツの叙事詩。箇所は歌章で示す。",
+    "translator": "D. B. シャムウェイ英訳（1909年）"
   }
 ]

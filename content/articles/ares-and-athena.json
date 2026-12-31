@@ -1,21 +1,292 @@
 {
   "id": "ares-and-athena",
   "slug": "ares-and-athena",
-  "title": "アレスとアテナの違いとは？二柱の戦いの神",
-  "description": "同じ「戦いの神」でも性格が大きく異なるアレスとアテナ。『イリアス』での描かれ方を中心に比較します。",
+  "title": "アレスとアテナの違いとは？二柱の戦いの神の性格、強さ、『イリアス』での対決をわかりやすく解説",
+  "shortTitle": "アレスとアテナの違い",
+  "eyecatchText": "アレスとアテナ",
+  "description": "アレスとアテナはどちらもギリシャ神話の戦いの神。性格や役割の違い、どちらが強いのか、『イリアス』での二度の対決、ゼウスの態度の差、町との結びつきまで、原典をもとに比較表つきで解説します。",
+  "lead": "ギリシャ神話には、戦いの神が二柱います。血と叫びを好むアレスと、知恵で戦士を導くアテナ。トロイアの戦場でぶつかった二柱の勝敗は、はっきりと語られています。",
   "category": "gods-heroes",
-  "tags": ["アレス", "アテナ"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": ["アレス", "アテナ", "ギリシャ神話", "イリアス", "戦いの神"],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["athena"],
+  "figureIds": ["ares", "athena"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["record-of-ragnarok", "saint-seiya"],
+  "characterIds": ["record-of-ragnarok-ares", "saint-seiya-saori"],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "hesiod-theogony",
+    "homer-iliad",
+    "apollodorus-library",
+    "homer-odyssey",
+    "theoi-roman-names",
+    "livy-history-of-rome",
+    "work-record-of-ragnarok",
+    "work-saint-seiya"
+  ],
+  "relatedArticleIds": [
+    "athena",
+    "olympian-gods",
+    "greek-and-roman-mythology",
+    "trojan-war"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アレスとアテナの違い",
+      "anchor": "difference"
+    },
+    {
+      "type": "paragraph",
+      "text": "どちらもゼウスの子で、[オリュンポス十二神](/articles/olympian-gods/)に数えられる戦いの神です。大まかに言えば、アレスは戦いの荒々しさそのもの、アテナは知恵と技で勝利へ導く力を受けもちます。",
+      "claimIds": ["aa-summary"]
+    },
+    {
+      "type": "table",
+      "caption": "アレスとアテナの比較",
+      "head": ["項目", "アレス", "アテナ"],
+      "rows": [
+        [
+          "親",
+          "ゼウスとヘラ",
+          "ゼウス（母メティスを呑みこんだのち、頭から生まれる）"
+        ],
+        [
+          "性格",
+          "争いと戦いをいつも好む",
+          "戦いを喜ぶが、知恵と分別をそなえる"
+        ],
+        ["トロイア戦争", "トロイア側", "ギリシャ側"],
+        ["二柱の対決", "二度とも敗れる", "二度とも勝つ"],
+        [
+          "結びつく町",
+          "アテナイのアレイオス・パゴス（アレスの丘）",
+          "アテナイ（町の名の由来とされる）"
+        ],
+        ["ローマ名", "マルス", "ミネルウァ"]
+      ],
+      "claimIds": [
+        "aa-ares-parents",
+        "aa-athena-birth",
+        "aa-hate",
+        "aa-first",
+        "aa-second",
+        "aa-athens",
+        "aa-trial",
+        "aa-roman"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "対決その一：人間の槍で傷つくアレス",
+      "anchor": "first"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』第5歌で、アテナは英雄ディオメデスの戦車に乗りこみ、アレスに立ち向かわせます。姿を見られないよう「ハデスの帽子」をかぶった女神は、アレスの槍をそらし、ディオメデスの槍を押しこんでアレスの腹を傷つけました。アレスは九千、一万の兵が叫ぶような声をあげます。",
+      "claimIds": ["aa-first"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "対決その二：石で倒されるアレス",
+      "anchor": "second"
+    },
+    {
+      "type": "paragraph",
+      "text": "第21歌では、神々どうしが直接戦います。前の恨みを口にしたアレスは、アテナのアイギスを槍で突きました。しかしアイギスは、ゼウスの雷でさえ破れない防具です。アテナは地面の大石をつかんで首に投げつけ、アレスは倒れます。アテナは笑い、自分のほうがどれほど強いか、まだわからないのかと言い放ちました。",
+      "claimIds": ["aa-second"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "どちらが強い？",
+      "anchor": "stronger"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』に描かれた二度の対決に限れば、アテナの完勝です。ただし、これは叙事詩の中での描かれ方です。アレスは傷ついてもすぐに治る不死の神であり、弱い神というわけではありません。",
+      "claimIds": ["aa-first", "aa-second", "aa-heal"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスの態度の差",
+      "anchor": "zeus"
+    },
+    {
+      "type": "paragraph",
+      "text": "傷ついて訴えるアレスに、ゼウスは「オリュンポスの神々の中で、お前が最も憎い」と言います。いつも争いと戦いばかりを好むからです。それでも、わが子だからと傷を治させました。",
+      "claimIds": ["aa-hate", "aa-heal"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方のアレスは、アテナばかり甘やかされていると父に不満をぶつけています。親の態度の差は、本人も感じていたのです。",
+      "claimIds": ["aa-complain"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "戦い以外の顔",
+      "anchor": "others"
+    },
+    {
+      "type": "paragraph",
+      "text": "アテナには、町を守る神の顔があります。アッティカの土地をポセイドンと争い、オリーブの木を植えて勝ち、町を自分の名からアテナイと名づけました。詳しくは[アテナの解説記事](/articles/athena/)をご覧ください。",
+      "claimIds": ["aa-athens"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アレスにも、荒々しさだけではない物語があります。娘アルキッペを襲おうとしたポセイドンの子ハリロティオスを討ち、十二神の裁きを受けて無罪となりました。アレイオス・パゴス（アレスの丘）での裁判です。アフロディテとの恋がヘパイストスに知られる話も、『オデュッセイア』で歌われます。",
+      "claimIds": ["aa-trial", "aa-aphrodite"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ローマではマルスが大人気",
+      "anchor": "rome"
+    },
+    {
+      "type": "paragraph",
+      "text": "アレスにあたるローマの神マルスは、建国者ロムルスの父とされ、ギリシャのアレスよりずっと重んじられました。詳しくは[ギリシャ神話とローマ神話の違い](/articles/greek-and-roman-mythology/)で解説しています。",
+      "claimIds": ["aa-roman"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "作品のアレスとアテナ",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『終末のワルキューレ』：[アレス](/characters/record-of-ragnarok-ares/)は、ヘルメスとともに戦いを見守るギリシャの軍神",
+        "『聖闘士星矢』：[城戸沙織](/characters/saint-seiya-saori/)は女神アテナの化身"
+      ],
+      "claimIds": ["aa-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "アレスは戦いの激しさを、アテナは戦いを勝利へ導く知恵を表します。『イリアス』の勝敗ははっきりしていますが、アレスには娘を守った父としての顔もあります。",
+      "claimIds": ["aa-summary", "aa-trial"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "aa-summary",
+      "text": "原典での描かれ方をまとめると、アレスは戦いの荒々しさ、アテナは知恵と技をともなう戦いを受けもつといえる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "aa-ares-parents",
+      "text": "アレスはゼウスとヘラの子である。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』921–923行"
+    },
+    {
+      "id": "aa-athena-birth",
+      "text": "ゼウスはメティスを呑みこみ、のちに自らの頭からアテナを産んだ。アテナは父に匹敵する力と賢い分別をもつとされ、戦いを喜ぶ女神と形容される。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』886–898行、924–926行"
+    },
+    {
+      "id": "aa-first",
+      "text": "アテナはハデスの帽子をかぶり、アレスの槍をそらして、ディオメデスの槍でアレスの腹を傷つけさせた。アレスは九千、一万の兵のように叫んだ。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.835–863"
+    },
+    {
+      "id": "aa-second",
+      "text": "アレスはアテナのアイギスを突いたが、ゼウスの雷でも破れないものだった。アテナは大石をアレスの首に投げて倒し、笑って自分の強さを誇った。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』21.391–414"
+    },
+    {
+      "id": "aa-hate",
+      "text": "ゼウスはアレスに、いつも争いと戦いを好むお前が、オリュンポスの神々の中で最も憎いと言った。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.889–893"
+    },
+    {
+      "id": "aa-heal",
+      "text": "ゼウスはアレスがわが子であるため苦しみ続けさせず、パイエオンに傷を治させた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.895–904"
+    },
+    {
+      "id": "aa-complain",
+      "text": "アレスはゼウスに、アテナだけは言葉でも行いでも咎めないと不満を述べた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』5.872–887"
+    },
+    {
+      "id": "aa-athens",
+      "text": "アテナはポセイドンとアッティカを争い、オリーブを植えて十二神の裁定で勝ち、町をアテナイと名づけた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.14.1"
+    },
+    {
+      "id": "aa-trial",
+      "text": "アレスは娘アルキッペを襲おうとしたハリロティオスを殺し、アレイオス・パゴスで十二神の裁きを受けて無罪となった。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.14.2"
+    },
+    {
+      "id": "aa-aphrodite",
+      "text": "楽人デモドコスは、アレスとアフロディテの密会がヘパイストスに知られる話を歌う。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』8.266–366"
+    },
+    {
+      "id": "aa-roman",
+      "text": "アレスはローマの神マルス、アテナはミネルウァにあたり、マルスはロムルスの父とされる。",
+      "classification": "fact",
+      "sourceIds": ["theoi-roman-names", "livy-history-of-rome"],
+      "verificationStatus": "verified",
+      "sourceLocation": "対応表／リウィウス『ローマ建国史』1.4"
+    },
+    {
+      "id": "aa-works",
+      "text": "『終末のワルキューレ』のアレスはヘルメスとともに戦いを観戦するギリシャの軍神で、『聖闘士星矢』の城戸沙織は女神アテナの化身である。",
+      "classification": "creative",
+      "sourceIds": ["work-record-of-ragnarok", "work-saint-seiya"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

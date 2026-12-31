@@ -1,21 +1,261 @@
 {
   "id": "greek-mythology-overview",
   "slug": "greek-mythology-overview",
-  "title": "ギリシャ神話の世界観を簡単に解説",
-  "description": "天空・海・冥界の三分割や神々の世代交代など、ギリシャ神話の世界観をわかりやすく解説します。",
+  "title": "ギリシャ神話とは？世界の始まりから英雄の時代まで、世界観とあらすじをわかりやすく解説",
+  "shortTitle": "ギリシャ神話とは？",
+  "eyecatchText": "ギリシャ神話入門",
+  "description": "ギリシャ神話をはじめて読む人のための入門ガイド。カオスから始まる世界の誕生、神々の三世代の交代、天空・海・冥界の三分割、人間の五つの時代、代表的な英雄と有名な物語を、原典にもとづいて順番に解説します。",
+  "lead": "神々の名前は知っていても、物語の順番となると意外にあいまいなもの。世界の始まりから英雄たちの戦いまで、ギリシャ神話の全体像を一本の流れでつかみます。",
   "category": "myths",
-  "tags": ["ギリシャ神話"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": ["ギリシャ神話", "世界観", "神統記", "ゼウス", "入門"],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["zeus", "hades", "poseidon"],
+  "figureIds": ["zeus", "cronus", "poseidon", "hades"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
-  "storyIds": [],
+  "storyIds": ["children-of-cronos", "division-of-the-world"],
   "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "characterIds": [],
+  "topicIds": ["creation"],
+  "sourceIds": [
+    "homer-iliad",
+    "hesiod-theogony",
+    "apollodorus-library",
+    "hesiod-works-days"
+  ],
+  "relatedArticleIds": [
+    "olympian-gods",
+    "greek-mythology-sources",
+    "titanomachy",
+    "origins-of-greek-mythology",
+    "trojan-war"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギリシャ神話とは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話は、古代ギリシャの人々が語り伝えた神々と英雄の物語です。一冊の聖典があるわけではなく、ホメロスやヘシオドスなど多くの詩人・作家の作品に分かれて伝わっています。同じ話にいくつもの形があるのは、そのためです。詳しくは[原典の解説](/articles/greek-mythology-sources/)と[成立の歴史](/articles/origins-of-greek-mythology/)をご覧ください。",
+      "claimIds": ["ov-sources"]
+    },
+    {
+      "type": "table",
+      "caption": "ギリシャ神話の大きな流れ",
+      "head": ["段階", "おもな出来事"],
+      "rows": [
+        ["世界の始まり", "カオス、大地ガイア、タルタロス、エロスが現れる"],
+        ["神々の世代交代", "ウラノス → クロノス → ゼウス"],
+        ["三分割", "ゼウスが天空、ポセイドンが海、ハデスが冥界を得る"],
+        ["人間の時代", "黄金・銀・青銅・英雄・鉄の五つの種族"],
+        ["英雄の時代", "怪物退治、アルゴ船の冒険、トロイア戦争"]
+      ],
+      "claimIds": [
+        "ov-chaos",
+        "ov-succession",
+        "ov-division",
+        "ov-ages",
+        "ov-heroes"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "世界の始まり",
+      "anchor": "beginning"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』では、まずカオス（空隙）が生じ、続いて大地ガイア、地の底のタルタロス、愛の神エロスが現れます。ガイアは自分を覆う天空ウラノスや、山々、海を産みました。世界は誰かの手で造られたのではなく、神々が次々に生まれることで形になっていきます。",
+      "claimIds": ["ov-chaos"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々の三世代の交代",
+      "anchor": "succession"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "天空の神ウラノスは子どもたちを大地の奥に押しこめ、末子クロノスに倒される",
+        "クロノスは子に王位を奪われる予言を恐れ、生まれた子を次々に呑みこむ",
+        "難を逃れた末子ゼウスが兄や姉を救い、ティタン神族との戦争に勝って王となる"
+      ],
+      "claimIds": ["ov-succession"]
+    },
+    {
+      "type": "paragraph",
+      "text": "この戦争が[ティタノマキア](/articles/titanomachy/)です。その後、神々は巨人族とも戦いました（[ギガントマキア](/articles/gigantomachy/)）。勝ち抜いた[ゼウス](/articles/zeus/)を中心とする神々が、[オリュンポス十二神](/articles/olympian-gods/)と呼ばれます。",
+      "claimIds": ["ov-succession"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "天空・海・冥界の三分割",
+      "anchor": "world"
+    },
+    {
+      "type": "paragraph",
+      "text": "三兄弟はくじを引き、ゼウスが天空、[ポセイドン](/articles/poseidon/)が海、[ハデス](/articles/hades/)が冥界を得ました。大地とオリュンポスは全員のものとされます。",
+      "claimIds": ["ov-division"]
+    },
+    {
+      "type": "paragraph",
+      "text": "冥界よりさらに深いところに、敗れたティタンたちが閉じこめられたタルタロスがあります。青銅の金床を落とすと、天から大地まで九日九夜、大地からタルタロスまでも九日九夜かかり、十日目に着くといいます。",
+      "claimIds": ["ov-anvil"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "人間の五つの時代",
+      "anchor": "ages"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『仕事と日』は、人間の歴史を五つの種族で語ります。",
+      "claimIds": ["ov-ages"]
+    },
+    {
+      "type": "table",
+      "caption": "人間の五つの種族",
+      "head": ["種族", "特徴"],
+      "rows": [
+        ["黄金", "クロノスの時代。苦労も老いも知らず、神々のように暮らす"],
+        ["銀", "黄金に劣り、百年も母のもとで育つ"],
+        ["青銅", "力が強く、戦いを好む"],
+        ["英雄", "半神と呼ばれる、より正しい種族。テバイやトロイアで戦う"],
+        ["鉄", "今の人間。苦労と悲しみがやまない"]
+      ],
+      "claimIds": ["ov-ages"]
+    },
+    {
+      "type": "paragraph",
+      "text": "人間に火をもたらしたのが[プロメテウス](/articles/prometheus/)、その代償として災いが世に広まる話が[パンドラの箱](/articles/pandoras-box/)です。",
+      "claimIds": ["ov-pandora"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "英雄たちの時代",
+      "anchor": "heroes"
+    },
+    {
+      "type": "paragraph",
+      "text": "神々の血を引く英雄たちが、怪物や戦争に挑みます。はじめに知っておきたいのは次の五人です。",
+      "claimIds": ["ov-heroes"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[ヘラクレス](/articles/heracles/)：十二の功業をなしとげた最強の英雄",
+        "ペルセウス：[メデューサ](/articles/medusa/)の首を取った英雄",
+        "テセウス：迷宮で[ミノタウロス](/articles/minotaur/)を倒したアテナイの王子",
+        "[アキレウス](/articles/achilles/)：[トロイア戦争](/articles/trojan-war/)で最強の戦士",
+        "オデュッセウス：[サイクロプス](/articles/cyclopes/)や[セイレーン](/articles/sirens/)の海を越えて帰る知将"
+      ],
+      "claimIds": ["ov-heroes"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "有名な物語から読む",
+      "anchor": "stories"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[ペルセポネの誘拐](/articles/persephone/)：季節の始まりを語る",
+        "[オルフェウスとエウリュディケ](/articles/orpheus-and-eurydice/)：妻を追って冥界へ下る",
+        "[スフィンクスの謎](/articles/sphinx/)：答えられなければ食べられる",
+        "[ギリシャ神話の怪物一覧](/articles/greek-monsters/)：怪物の系譜をまとめて知る"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話の土台は、神々の世代交代です。争いの末にゼウスの秩序が定まり、その世界で人間と英雄の物語が始まります。流れをつかんだら、気になる神や英雄の記事へ進んでみてください。",
+      "claimIds": ["ov-succession", "ov-heroes"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "ov-sources",
+      "text": "ギリシャ神話は一冊の聖典ではなく、ホメロス、ヘシオドス、アポロドロスなど多くの作品に分かれて伝わる。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad", "hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "各作品"
+    },
+    {
+      "id": "ov-chaos",
+      "text": "まずカオスが生じ、次いで大地、タルタロス、エロスが現れた。大地は天空、山々、海を産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』116–132行"
+    },
+    {
+      "id": "ov-succession",
+      "text": "ウラノスはクロノスに倒され、子を呑みこんだクロノスはゼウスに敗れ、ゼウスはティタン神族に勝って神々の王となった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』154–182行、453–506行、617–735行、881–885行"
+    },
+    {
+      "id": "ov-division",
+      "text": "三兄弟はくじで世界を分け、ゼウスは天空、ポセイドンは海、ハデスは闇を得て、大地とオリュンポスは共有とされた。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』15.187–193"
+    },
+    {
+      "id": "ov-anvil",
+      "text": "青銅の金床は天から大地まで九日九夜落ちて十日目に着き、大地からタルタロスまでも同じだけかかる。ティタンたちはそこに閉じこめられた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』717–735行"
+    },
+    {
+      "id": "ov-ages",
+      "text": "人間には黄金、銀、青銅、英雄、鉄の五つの種族があり、今は鉄の種族の時代である。英雄たちはテバイやトロイアで戦った。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『仕事と日』109–201行"
+    },
+    {
+      "id": "ov-pandora",
+      "text": "プロメテウスは火を盗んで人間に与え、ゼウスは代償としてパンドラを送り、災いが人間の世に広まった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-works-days"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『仕事と日』47–105行"
+    },
+    {
+      "id": "ov-heroes",
+      "text": "アポロドロスは、ペルセウスのメデューサ退治、ヘラクレスの功業、アルゴ船の冒険、テセウスのミノタウロス退治、トロイア戦争とオデュッセウスの帰国を語る。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.9.16–28、2.4–2.7、3.10.7以下、摘要"
+    }
+  ]
 }

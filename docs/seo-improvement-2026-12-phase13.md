@@ -35,4 +35,4 @@ Google サジェストで、検索されている語の組み合わせを確認�
 
 ## 4. 残る下書き
 
-`ares-and-athena`、`greek-mythology-overview`、`invincible-heroes`、`origins-of-greek-mythology`、`orpheus-and-eurydice`、`petrification-monsters`、`underworld-gods-comparison`、`what-is-mythology` の8本。公開後は Search Console で表示回数と検索語を確認し、優先順位を決める。
+この時点で残った8本は、同日に続けて公開した（[第14弾](seo-improvement-2026-12-phase14.md)）。

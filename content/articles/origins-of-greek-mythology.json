@@ -1,21 +1,251 @@
 {
   "id": "origins-of-greek-mythology",
   "slug": "origins-of-greek-mythology",
-  "title": "ギリシャ神話はいつ、どのように成立したのか",
-  "description": "口承から叙事詩へ。ギリシャ神話がいつ、どのように形づくられたのかを研究にもとづいて解説します。",
+  "title": "ギリシャ神話はいつ、誰が作った？口承から叙事詩まで、成立の歴史をわかりやすく解説",
+  "shortTitle": "ギリシャ神話はいつできた？",
+  "eyecatchText": "ギリシャ神話の成立",
+  "description": "ギリシャ神話はいつ、誰が作ったのか。作者は一人ではなく、口承の物語がホメロスやヘシオドスの詩で形をとり、数百年かけて書き継がれました。線文字Bの神名からオウィディウスまで、成立の流れを年表で解説します。",
+  "lead": "「ギリシャ神話の作者は誰？」という問いに、一人の名前では答えられません。それでも古代ギリシャ人自身は、二人の詩人の名を挙げました。",
   "category": "basics",
-  "tags": ["ギリシャ神話"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": ["ギリシャ神話", "ホメロス", "ヘシオドス", "成立", "口承"],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["zeus"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "perseus-digital-library",
+    "wikipedia-en-mycenaean-religion",
+    "homer-odyssey",
+    "herodotus-histories",
+    "hesiod-theogony",
+    "aeschylus-prometheus",
+    "apollodorus-library",
+    "ovid-metamorphoses"
+  ],
+  "relatedArticleIds": [
+    "greek-mythology-sources",
+    "greek-mythology-overview",
+    "what-is-mythology",
+    "greek-and-roman-mythology"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "結論：作者は一人ではない",
+      "anchor": "answer"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話に、一人の作者や決まった成立年はありません。語り伝えられた物語が、紀元前8〜7世紀頃とされるホメロスやヘシオドスの詩で形をとり、その後も数百年にわたって書き継がれました。",
+      "claimIds": ["og-answer", "og-dates"]
+    },
+    {
+      "type": "table",
+      "caption": "ギリシャ神話の成立の流れ",
+      "head": ["時期（おおよそ）", "出来事"],
+      "rows": [
+        [
+          "紀元前2千年紀後半",
+          "ミケーネ文明の粘土板に、のちの神々と重なる名が記される"
+        ],
+        [
+          "紀元前8〜7世紀頃",
+          "『イリアス』『オデュッセイア』『神統記』が成立したとされる"
+        ],
+        [
+          "紀元前5世紀",
+          "悲劇詩人が神話を舞台に載せ、ヘロドトスが神々の由来を論じる"
+        ],
+        ["1世紀初め", "オウィディウス『変身物語』がラテン語で語り直す"],
+        ["1〜2世紀頃", "『ビブリオテーケー』が神話を系譜順にまとめる"]
+      ],
+      "claimIds": [
+        "og-linearb",
+        "og-dates",
+        "og-herodotus",
+        "og-tragedy",
+        "og-late"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ホメロス以前：粘土板に残る神の名",
+      "anchor": "linearb"
+    },
+    {
+      "type": "paragraph",
+      "text": "ミケーネ文明の人々は、線文字Bという文字でギリシャ語を記しました。ピュロスの粘土板には、アルテミスにあたるとみられる名や、「ポトニア（女主人）」と呼ばれる女神への言及があります。神への供え物の一覧が中心で、物語は残っていません。名前はあっても、どんな神話が語られていたかはわからないのです。",
+      "claimIds": ["og-linearb"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "歌で伝えられた物語",
+      "anchor": "oral"
+    },
+    {
+      "type": "paragraph",
+      "text": "『オデュッセイア』には、竪琴を手に物語を歌う楽人が登場します。イタケのペミオスや、パイアケス人の国のデモドコスです。デモドコスは、オデュッセウスとアキレウスの争いや、アレスとアフロディテの恋を歌いました。物語が宴の席で歌われる様子を、叙事詩そのものが描いているのです。",
+      "claimIds": ["og-bards"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ヘロドトスの答え：ホメロスとヘシオドス",
+      "anchor": "herodotus"
+    },
+    {
+      "type": "paragraph",
+      "text": "紀元前5世紀の歴史家ヘロドトスは、この問いを考えた一人です。神々がどこから生まれ、どんな姿なのかをギリシャ人が知ったのは「いわば昨日か一昨日」のことだ。神々の系譜を作り、呼び名や役割、姿を定めたのは、自分より四百年ほど前のヘシオドスとホメロスだ、と述べました。",
+      "claimIds": ["og-herodotus"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "「作った」の意味",
+      "text": "ヘロドトスの言葉は、二人が神話を一から創作したという意味に限りません。各地で語られた神々を、系譜と姿のある体系にまとめた功績を述べたものとも読めます。",
+      "claimIds": ["og-reading"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドス自身は、ヘリコン山で羊を飼っていたとき、ムーサたちから歌を授けられたと語っています。詩人の側から見れば、神話は作るものではなく、女神から教わるものでした。",
+      "claimIds": ["og-muses"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エジプトから来た？ヘロドトスのもう一つの説",
+      "anchor": "egypt"
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘロドトスは、ギリシャの神々の名のほとんどがエジプトから来たとも考えました。ただし、ポセイドンやヘラ、ヘスティアなどは例外だとしています。これは古代の一人の歴史家の見解で、そのまま史実とは受け取れません。",
+      "claimIds": ["og-egypt", "og-egypt-caution"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "書き継がれ、変わり続けた神話",
+      "anchor": "later"
+    },
+    {
+      "type": "paragraph",
+      "text": "神話は、書かれたあとも変わり続けました。アイスキュロスは『縛られたプロメテウス』でゼウスを暴君として描き、オウィディウスは、もとは怪物だったメデューサを、髪を蛇に変えられた美しい娘として語りました。どの形が「正しい」のかではなく、誰がいつ語った形なのかを見ることが大切です。",
+      "claimIds": ["og-tragedy", "og-late"]
+    },
+    {
+      "type": "paragraph",
+      "text": "それぞれの作品の内容は、[ギリシャ神話の原典の解説](/articles/greek-mythology-sources/)で紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話は、一人の作者がある日に書いたものではありません。歌い継がれた物語を詩人たちが形にし、後の時代の作家が語り直し続けた積み重ねです。",
+      "claimIds": ["og-answer", "og-bards", "og-late"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "og-answer",
+      "text": "ギリシャ神話には単独の作者も決まった成立年もなく、多くの詩人・作家の作品の積み重ねとして伝わる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "og-dates",
+      "text": "『イリアス』『オデュッセイア』は紀元前8世紀頃、『神統記』は紀元前700年頃の成立とされる（諸説あり）。",
+      "classification": "scholarship",
+      "sourceIds": ["perseus-digital-library"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "各作品の解説",
+      "note": "当サイトの出典一覧に記した一般的な年代による。成立年代には諸説あり、個別の研究は確認していない。"
+    },
+    {
+      "id": "og-linearb",
+      "text": "線文字Bの粘土板は供え物の一覧などで、神話の物語は残さない。ピュロスの粘土板にはアルテミスにあたるとみられる名や「ポトニア」が見える。",
+      "classification": "scholarship",
+      "sourceIds": ["wikipedia-en-mycenaean-religion"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "「Mycenaean religion」本文と注",
+      "note": "英語版 Wikipedia の記述と、そこに引かれたチャドウィックらの研究の要約による。研究書そのものは未確認。"
+    },
+    {
+      "id": "og-bards",
+      "text": "『オデュッセイア』では、ペミオスが求婚者たちの前で歌い、デモドコスがオデュッセウスとアキレウスの争いや、アレスとアフロディテの恋を歌う。",
+      "classification": "fact",
+      "sourceIds": ["homer-odyssey"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『オデュッセイア』1.150–155、8.72–82、8.266–366"
+    },
+    {
+      "id": "og-herodotus",
+      "text": "ヘロドトスは、自分より四百年ほど前のヘシオドスとホメロスが、ギリシャ人のために神々の系譜を作り、呼び名を与え、役割と技を分け、姿を示したと述べた。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』2.53"
+    },
+    {
+      "id": "og-reading",
+      "text": "ヘロドトスの言葉は、神話の創作ではなく体系化を述べたものとも読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "og-muses",
+      "text": "ヘシオドスは、ヘリコン山のふもとで羊を飼っていたとき、ムーサたちに歌を教えられたと語る。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』22–34行"
+    },
+    {
+      "id": "og-egypt",
+      "text": "ヘロドトスは、神々の名のほとんどがエジプトからギリシャに来たとし、ポセイドン、ディオスクロイ、ヘラ、ヘスティア、テミスなどを例外とした。",
+      "classification": "fact",
+      "sourceIds": ["herodotus-histories"],
+      "verificationStatus": "verified",
+      "sourceLocation": "ヘロドトス『歴史』2.50"
+    },
+    {
+      "id": "og-egypt-caution",
+      "text": "神々の名がエジプトから来たという説は古代の一見解であり、そのまま史実とは受け取れない。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "og-tragedy",
+      "text": "『縛られたプロメテウス』は、ゼウスを新たに支配の座についた厳しい王として描く。",
+      "classification": "fact",
+      "sourceIds": ["aeschylus-prometheus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『縛られたプロメテウス』全体（冒頭の場面ほか）"
+    },
+    {
+      "id": "og-late",
+      "text": "『ビブリオテーケー』は神話を系譜に沿ってまとめ、オウィディウスはメデューサの髪が蛇に変えられた物語を語る。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library", "ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』全体／『変身物語』4.793–803"
+    }
+  ]
 }

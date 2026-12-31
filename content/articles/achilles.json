@@ -37,7 +37,8 @@
     "trojan-war",
     "olympian-gods",
     "alexander-the-great",
-    "zeus"
+    "zeus",
+    "invincible-heroes"
   ],
   "body": [
     {
@@ -191,7 +192,7 @@
     },
     {
       "type": "paragraph",
-      "text": "アキレス腱は、ふくらはぎの筋肉とかかとの骨をつなぐ腱の名です。足を射られて倒れた英雄にちなみ、「強い者の唯一の弱点」という比喩にも使われます。",
+      "text": "アキレス腱は、ふくらはぎの筋肉とかかとの骨をつなぐ腱の名です。足を射られて倒れた英雄にちなみ、「強い者の唯一の弱点」という比喩にも使われます。ほかの神話の不死身の英雄とは[弱点の一覧表](/articles/invincible-heroes/)で比べられます。",
       "claimIds": ["ach-tendon"]
     },
     {

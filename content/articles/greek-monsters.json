@@ -39,7 +39,14 @@
     "apollonius-argonautica",
     "homer-odyssey"
   ],
-  "relatedArticleIds": ["medusa", "cerberus", "chimera", "sirens", "heracles"],
+  "relatedArticleIds": [
+    "medusa",
+    "cerberus",
+    "chimera",
+    "sirens",
+    "heracles",
+    "petrification-monsters"
+  ],
   "body": [
     {
       "type": "heading",

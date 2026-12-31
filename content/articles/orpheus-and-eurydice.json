@@ -1,21 +1,311 @@
 {
   "id": "orpheus-and-eurydice",
   "slug": "orpheus-and-eurydice",
-  "title": "オルフェウスとエウリュディケの物語",
-  "description": "亡き妻を取り戻すため冥界へ下った詩人オルフェウスの物語を、オウィディウスなどの資料から解説します。",
+  "title": "オルフェウスとエウリュディケの物語とは？冥界下りのあらすじと、なぜ振り返ったのかをわかりやすく解説",
+  "shortTitle": "オルフェウスの物語とは？",
+  "eyecatchText": "オルフェウス",
+  "description": "亡き妻を連れ戻すため冥界へ下った竪琴の名手オルフェウス。あらすじ、振り返った理由、エウリュディケの最後の言葉、その後の死と再会までを、オウィディウスとウェルギリウスの違いとともに解説します。",
+  "lead": "あと一歩で地上というところで、オルフェウスは振り返ってしまいました。なぜ約束を破ったのか。古代の詩人たちの答えは、実は一つではありません。",
   "category": "myths",
-  "tags": ["オルフェウス", "冥界"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "オルフェウス",
+    "エウリュディケ",
+    "ギリシャ神話",
+    "冥界",
+    "見るなの禁忌"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["hades", "persephone"],
+  "figureIds": ["orpheus", "hades", "persephone"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "workIds": ["saint-seiya", "kaos"],
+  "characterIds": ["saint-seiya-orphee", "kaos-orpheus"],
+  "topicIds": ["underworld", "taboo"],
+  "sourceIds": [
+    "apollodorus-library",
+    "ovid-metamorphoses",
+    "virgil-georgics",
+    "plato-symposium",
+    "pausanias-description",
+    "work-saint-seiya",
+    "work-kaos"
+  ],
+  "relatedArticleIds": [
+    "izanagi-and-orpheus",
+    "hades",
+    "persephone",
+    "underworld-gods-comparison"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オルフェウスとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "オルフェウスは、竪琴と歌の名手として語られるギリシャ神話の詩人です。母は詩の女神ムーサの一人カリオペ、父はオイアグロスで、アポロンの子ともいわれました。その歌は石や木さえ動かしたといいます。妻の名がエウリュディケです。",
+      "claimIds": ["or-who"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "物語のあらすじ",
+      "anchor": "story"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "婚礼のあと、草原を歩いていたエウリュディケが蛇にかまれて死ぬ",
+        "オルフェウスはタイナロンの門から冥界へ下る",
+        "[ハデス](/articles/hades/)（プルートー）と[ペルセポネ](/articles/persephone/)の前で歌い、妻を返してほしいと願う",
+        "「冥界の谷を出るまで振り返らない」という条件で、妻を連れ帰ることを許される",
+        "地上の間近で振り返り、妻は冥界へ引き戻される"
+      ],
+      "claimIds": ["or-snake", "or-condition", "or-turn"]
+    },
+    {
+      "type": "paragraph",
+      "text": "歌の力はすさまじいものでした。亡霊は涙を流し、罰を受けていたタンタロスは水を追うのをやめ、イクシオンの車輪は止まり、シシュポスは自分の岩に腰を下ろします。復讐の女神たちの頬も、このとき初めて涙に濡れたといいます。",
+      "claimIds": ["or-song"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オルフェウスは、妻を永遠に返せと求めたわけではありません。人はみないずれ冥界に来るのだから、それまでの年月を貸してほしい、と訴えました。",
+      "claimIds": ["or-plea"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ振り返ったのか",
+      "anchor": "why"
+    },
+    {
+      "type": "paragraph",
+      "text": "振り返った理由は、語り手によって違います。",
+      "claimIds": []
+    },
+    {
+      "type": "table",
+      "caption": "振り返りの場面の違い",
+      "head": ["作品", "振り返った理由", "妻の最後"],
+      "rows": [
+        [
+          "オウィディウス『変身物語』",
+          "また失うのではと恐れ、ひと目見たくて",
+          "責める言葉はなく「さようなら」とだけ言う"
+        ],
+        [
+          "ウェルギリウス『農耕詩』",
+          "突然の狂気にとらわれて",
+          "「何という狂気が」と嘆き、別れを告げる"
+        ],
+        [
+          "アポロドロス『ビブリオテーケー』",
+          "理由は書かれていない（約束に背いた）",
+          "冥界へ戻る"
+        ]
+      ],
+      "claimIds": ["or-turn", "or-virgil", "or-apollod"]
+    },
+    {
+      "type": "paragraph",
+      "text": "条件にも違いがあります。アポロドロスでは「自分の家に着くまで」振り返ってはならず、オウィディウスでは「アウェルヌスの谷を出るまで」です。ウェルギリウスでは、この条件を定めたのは冥界の女王プロセルピナ（ペルセポネ）でした。",
+      "claimIds": ["or-apollod", "or-condition", "or-virgil"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "責めなかった妻",
+      "text": "オウィディウスは、エウリュディケに夫を責める理由があるだろうか、愛されたことのほかに、と書き添えます。失敗の原因を愛そのものに置いた語り方です。",
+      "claimIds": ["or-turn"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "プラトンの辛口なオルフェウス評",
+      "anchor": "plato"
+    },
+    {
+      "type": "paragraph",
+      "text": "哲学者プラトンの『饗宴』では、登場人物パイドロスが手厳しい見方を示します。夫のために死んだアルケスティスと違い、オルフェウスは生きたまま冥界へ行った臆病者だ。だから神々は妻の幻だけを見せ、彼を女たちの手で死なせたのだ、というのです。",
+      "claimIds": ["or-plato"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オルフェウスの最期と再会",
+      "anchor": "death"
+    },
+    {
+      "type": "paragraph",
+      "text": "妻を二度失ったオルフェウスは、トラキアの女たちに襲われます。はじめは石さえ歌に負けて足もとに落ちましたが、笛や太鼓の騒音が歌をかき消し、彼は引き裂かれました。首と竪琴はヘブロス川を流れながらなお音を立て、レスボス島に着いたといいます。",
+      "claimIds": ["or-death"]
+    },
+    {
+      "type": "paragraph",
+      "text": "オウィディウスの物語は、ここで終わりません。冥界に下ったオルフェウスの魂はエウリュディケを見つけて抱きしめます。二人は並んで歩き、ときには彼が前を行き、もう恐れることなく彼女を振り返るのです。",
+      "claimIds": ["or-reunion"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、パウサニアスは、妻の魂がついて来ていると思って振り返り、失ったと知って自ら命を絶ったという別の伝えを記しています。",
+      "claimIds": ["or-paus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "イザナギの黄泉国訪問との共通点",
+      "anchor": "izanagi"
+    },
+    {
+      "type": "paragraph",
+      "text": "妻を追って死者の国へ行き、見てはならないという禁忌を破って失敗する筋は、日本神話のイザナギの物語とよく似ています。詳しくは[イザナギとオルフェウスの比較](/articles/izanagi-and-orpheus/)で解説しています。",
+      "claimIds": ["or-izanagi"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オルフェウスが元ネタのキャラクター",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "『聖闘士星矢』：[琴座のオルフェ](/characters/saint-seiya-orphee/)。毒蛇にかまれて死んだ恋人ユリティースを追い、冥界に乗り込む",
+        "『KAOS／カオス』：[オルフェウス](/characters/kaos-orpheus/)。事故で死んだ妻リディ（エウリュディケ）を取り戻すため冥界へ下る"
+      ],
+      "claimIds": ["or-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "paragraph",
+      "text": "オルフェウスの物語は、歌で死の掟を動かした男が、愛ゆえの一瞬で妻を失う悲劇です。恐れか、狂気か、臆病か。振り返った理由の違いに、語り手それぞれの愛の見方が表れています。",
+      "claimIds": ["or-turn", "or-virgil", "or-plato"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "or-who",
+      "text": "オルフェウスはカリオペとオイアグロス（名目上はアポロン）の子で、歌で石や木を動かした。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.3.2"
+    },
+    {
+      "id": "or-snake",
+      "text": "エウリュディケは婚礼ののち草原で蛇にかまれて死に、オルフェウスはタイナロンの門から冥界へ下った。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.1–17"
+    },
+    {
+      "id": "or-song",
+      "text": "オルフェウスの歌に亡霊は泣き、タンタロス、イクシオンの車輪、シシュポスが動きを止め、エウメニデスの頬が初めて涙に濡れた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.40–48"
+    },
+    {
+      "id": "or-plea",
+      "text": "オルフェウスは、人はみな最後には冥界に来るとし、エウリュディケの定められた年月だけを借りたいと願った。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.17–39"
+    },
+    {
+      "id": "or-condition",
+      "text": "プルートーは、アウェルヌスの谷を出るまで振り返れば贈り物は失われると告げた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.50–52"
+    },
+    {
+      "id": "or-turn",
+      "text": "地上の間近で、オルフェウスは再び失うことを恐れ、見たさに振り返った。エウリュディケは夫を責めず「さようなら」とだけ言った。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』10.53–63"
+    },
+    {
+      "id": "or-virgil",
+      "text": "ウェルギリウスでは条件を定めたのはプロセルピナで、オルフェウスは突然の狂気にとらわれて振り返る。エウリュディケは、何という狂気が二人を滅ぼしたのかと嘆いて消える。",
+      "classification": "variant",
+      "sourceIds": ["virgil-georgics"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『農耕詩』4.485–503"
+    },
+    {
+      "id": "or-apollod",
+      "text": "アポロドロスでは、自分の家に着くまで振り返らないという条件で、オルフェウスは背いて振り返り、妻は戻っていった。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.3.2"
+    },
+    {
+      "id": "or-plato",
+      "text": "『饗宴』のパイドロスは、オルフェウスは生きたまま冥界へ行った臆病者で、神々は妻の幻だけを見せ、のちに女たちの手で死なせたと語る。",
+      "classification": "variant",
+      "sourceIds": ["plato-symposium"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『饗宴』179d"
+    },
+    {
+      "id": "or-death",
+      "text": "トラキア（キコネス族）の女たちがオルフェウスを襲って引き裂き、首と竪琴はヘブロス川を流れてレスボス島に着いた。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』11.1–55"
+    },
+    {
+      "id": "or-reunion",
+      "text": "冥界に下ったオルフェウスの魂はエウリュディケと再会し、ともに歩き、恐れることなく彼女を振り返る。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』11.61–66"
+    },
+    {
+      "id": "or-paus",
+      "text": "パウサニアスは、オルフェウスがテスプロティスのアオルノンへ行き、妻の魂がついて来ていると思って振り返り、失って自ら命を絶ったという伝えを記す。",
+      "classification": "variant",
+      "sourceIds": ["pausanias-description"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギリシア案内記』9.30.6"
+    },
+    {
+      "id": "or-izanagi",
+      "text": "イザナギの黄泉国訪問は、亡き妻を追って死者の国へ行き、見てはならないという禁忌を破る点で、オルフェウスの物語と共通する。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "or-works",
+      "text": "『聖闘士星矢』の琴座のオルフェは死んだ恋人ユリティースのために冥界へ乗り込み、『KAOS／カオス』のオルフェウスは死んだ妻を取り戻すため冥界へ下る。",
+      "classification": "creative",
+      "sourceIds": ["work-saint-seiya", "work-kaos"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }
