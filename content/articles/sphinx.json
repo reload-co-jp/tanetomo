@@ -1,21 +1,277 @@
 {
   "id": "sphinx",
   "slug": "sphinx",
-  "title": "スフィンクスとは？謎を出す怪物の正体",
-  "description": "テバイの人々を苦しめた怪物スフィンクスの系譜と、オイディプスの謎かけの物語を解説します。",
+  "title": "スフィンクスとは？なぞなぞの答えと正体、エジプトとギリシャの違いをわかりやすく解説",
+  "shortTitle": "スフィンクスとは？",
+  "eyecatchText": "スフィンクス",
+  "description": "「一つの声をもち、四本足、二本足、三本足になるものは何か」。スフィンクスのなぞなぞの答えと意味、オイディプスとの対決、怪物の姿と家族、エジプトのスフィンクスとの違い、古代の別の解釈を原典から解説します。",
+  "lead": "旅人に謎をかけ、答えられない者を食べる怪物スフィンクス。その謎を解いた英雄は、王座と引き換えに、もっと恐ろしい真実へ近づいていきます。ギザの石像との違いもあわせて整理します。",
   "category": "monsters",
-  "tags": ["スフィンクス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "スフィンクス",
+    "ギリシャ神話",
+    "なぞなぞ",
+    "オイディプス",
+    "テバイ",
+    "エジプト"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["typhon", "echidna", "chimera"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "characterIds": [],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "apollodorus-library",
+    "hesiod-theogony",
+    "smith-dictionary",
+    "hyginus-fabulae",
+    "pausanias-description"
+  ],
+  "relatedArticleIds": [
+    "greek-monsters",
+    "chimera",
+    "minotaur",
+    "medusa",
+    "egyptian-mythology-overview"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "スフィンクスとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギリシャ神話のスフィンクスは、都市テバイを苦しめた怪物です。女の顔、獅子の胸と足と尾、鳥の翼をもちます。ギリシャ語に近い表記では「スピンクス」と書きます。",
+      "claimIds": ["sph-form"]
+    },
+    {
+      "type": "table",
+      "caption": "スフィンクスの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["姿", "女の顔、獅子の体、鳥の翼"],
+        [
+          "親",
+          "[テュポン](/figures/typhon/)と[エキドナ](/figures/echidna/)（アポロドロス）"
+        ],
+        ["いた場所", "テバイ近くのピキオン山"],
+        ["送りこんだ神", "ヘラ"],
+        ["謎を解いた人物", "オイディプス"]
+      ],
+      "claimIds": ["sph-form", "sph-hera"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』では、親は双頭の犬オルトスです。母には、エキドナと[キマイラ](/articles/chimera/)の二つの読み方があります。同じ箇所では、ネメアの獅子がきょうだいとされます。",
+      "claimIds": ["sph-parents"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぞなぞの問題と答え",
+      "anchor": "riddle"
+    },
+    {
+      "type": "note",
+      "classification": "fact",
+      "title": "問題",
+      "text": "一つの声をもちながら、四本足、二本足、三本足になるものは何か。",
+      "claimIds": ["sph-riddle"]
+    },
+    {
+      "type": "paragraph",
+      "text": "答えは**人間**です。赤ん坊のときは手足ではって四本足、大人になると二本足、年をとると杖をついて三本足になります。",
+      "claimIds": ["sph-riddle"]
+    },
+    {
+      "type": "paragraph",
+      "text": "「朝は四本足、昼は二本足、夕方は三本足」という形でも親しまれています。ただし、アポロドロスの本文に朝・昼・夕の言葉はありません。人生を一日にたとえた形が、よく知られるようになったものです。",
+      "claimIds": ["sph-morning"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "オイディプスとの対決",
+      "anchor": "oedipus"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "スフィンクスは、芸術の女神ムーサから学んだ謎を山の上で出し、解けないテバイの人々を一人ずつ食べる",
+        "王の代理クレオンの息子ハイモンも犠牲になる",
+        "クレオンは、謎を解いた者に王位と先王ライオスの妃を与えると布告する",
+        "オイディプスが謎を解き、スフィンクスは高所から身を投げる"
+      ],
+      "claimIds": ["sph-riddle", "sph-win"]
+    },
+    {
+      "type": "paragraph",
+      "text": "しかしオイディプスは、テバイへ来る途中、道を争って先王ライオスを殺していました。ライオスは実の父です。褒美として迎えた妃は、実の母でした。「父を殺し、母と交わる」という神託は、謎を解いた栄光によって完成します。",
+      "claimIds": ["sph-fate"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "謎の皮肉",
+      "text": "「人間とは何か」に答えた男が、自分が何者かを知らなかった。この物語の怖さは、怪物よりもそこにあると読めます。",
+      "claimIds": ["sph-ed"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "エジプトのスフィンクスとの違い",
+      "anchor": "egypt"
+    },
+    {
+      "type": "table",
+      "caption": "ギリシャとエジプトの比較",
+      "head": ["項目", "ギリシャ", "エジプト"],
+      "rows": [
+        ["顔", "女性", "人間"],
+        ["翼", "ある", "ない"],
+        ["姿勢", "高い所に座って待ち受ける", "伏せた獅子"],
+        ["役割", "謎をかけ、人を襲う", "神殿へ続く参道に並べられる"]
+      ],
+      "claimIds": ["sph-form", "sph-riddle", "sph-egypt"]
+    },
+    {
+      "type": "paragraph",
+      "text": "19世紀の古典事典は、ギリシャのスフィンクスの姿はエジプトまたはエチオピアに由来し、ギリシャの物語に入ってから形が変わったと説明します。ギザの大スフィンクスが謎をかける話は、ギリシャ神話のものではありません。",
+      "claimIds": ["sph-egypt"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "怪物ではなかった？古代の別説",
+      "anchor": "rational"
+    },
+    {
+      "type": "paragraph",
+      "text": "2世紀の旅行家パウサニアスは、二つの現実的な説を書きとめました。",
+      "claimIds": ["sph-paus"]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "スフィンクスは船団を率いる海賊で、山を根城に略奪をはたらき、オイディプスの軍勢に敗れた",
+        "ライオス王の娘で、王位を求めて来た兄弟たちに秘密の神託を問い、答えられない者を罰した"
+      ],
+      "claimIds": ["sph-paus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "スフィンクスは女の顔、獅子の体、鳥の翼をもつテバイの怪物",
+        "なぞなぞの答えは「人間」",
+        "謎を解いたオイディプスは、知らずに実の母を妻にした",
+        "エジプトのスフィンクスは翼がなく、謎もかけない"
+      ],
+      "claimIds": []
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの怪物との親子関係は、[ギリシャ神話の怪物一覧](/articles/greek-monsters/)で確かめられます。",
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "sph-form",
+      "text": "スフィンクスは女の顔、獅子の胸と足と尾、鳥の翼をもつ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    },
+    {
+      "id": "sph-hera",
+      "text": "ヘラがスフィンクスを送った。母はエキドナ、父はテュポンで、ピキオン山に座っていた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    },
+    {
+      "id": "sph-parents",
+      "text": "スフィンクスとネメアの獅子はオルトスを父とする。母は原文の代名詞の読み方により、エキドナともキマイラとも解される。",
+      "classification": "variant",
+      "sourceIds": ["hesiod-theogony", "smith-dictionary"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』326–332行、スミス事典「Sphinx」の項（Theoi Project に収録）",
+      "note": "エヴリン・ホワイト英訳はエキドナ、スミスの事典はキマイラを母とする。"
+    },
+    {
+      "id": "sph-riddle",
+      "text": "スフィンクスはムーサから学んだ謎「一つの声をもち、四本足、二本足、三本足になるものは何か」を出し、解けないテバイ人を一人ずつ食べた。答えは人間で、赤子は四つんばい、大人は二本足、老人は杖が三本目の足になる。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    },
+    {
+      "id": "sph-morning",
+      "text": "確認したアポロドロスの本文に、朝・昼・夕の語はない。",
+      "classification": "editorial",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8"
+    },
+    {
+      "id": "sph-win",
+      "text": "クレオンの息子ハイモンが殺されると、クレオンは謎を解いた者に王国とライオスの妻を与えると布告した。オイディプスが解くと、スフィンクスは高所から身を投げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library", "hyginus-fabulae"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.8、『神話集』67話"
+    },
+    {
+      "id": "sph-fate",
+      "text": "オイディプスは父を殺し母と交わると神託で告げられ、旅の途中、狭い道でライオスを殺した。王国を継ぎ、知らずに母と結婚した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.5.7–8"
+    },
+    {
+      "id": "sph-ed",
+      "text": "人間を答えとする謎を解いた者が自分の素性を知らないという対比が読みとれる。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "sph-egypt",
+      "text": "エジプトのスフィンクスは翼のない伏せた獅子で、上半身は人間。神殿へ向かう参道に並べられた。ギリシャのスフィンクスの姿はエジプトまたはエチオピアに由来し、のちに変化したと説明される。",
+      "classification": "scholarship",
+      "sourceIds": ["smith-dictionary"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「Sphinx」の項（Theoi Project のスフィンクスのページに収録）",
+      "note": "19世紀の事典の説明。その後の研究は確認していない。"
+    },
+    {
+      "id": "sph-paus",
+      "text": "スフィンクスは海賊で、オイディプスの軍に敗れたという説と、ライオスの娘で、王位を求める兄弟にカドモスへの神託を問い、答えられない者を死で罰したという説がある。",
+      "classification": "variant",
+      "sourceIds": ["pausanias-description"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ギリシア案内記』9.26.2–4"
+    }
+  ]
 }

@@ -1,21 +1,342 @@
 {
   "id": "titanomachy",
   "slug": "titanomachy",
-  "title": "ティタノマキアとは？神々と巨神族の戦争",
-  "description": "ゼウスたちオリュンポスの神々とクロノス率いるティタン神族の戦争ティタノマキアを解説します。",
+  "title": "ティタノマキアとは？ゼウスとティタン神族の十年戦争、ギガントマキアとの違いをわかりやすく解説",
+  "shortTitle": "ティタノマキアとは？",
+  "eyecatchText": "ティタノマキア",
+  "description": "ティタノマキアは、ゼウスらオリュンポスの神々と、クロノス率いるティタン神族の十年にわたる戦争。原因、両陣営の顔ぶれ、勝敗を分けたヘカトンケイル、敗者のゆくえ、ギガントマキアとの違いを原典から解説します。",
+  "lead": "「ティタン」と「ギガス」、どちらも巨大な敵で、どちらも神々に敗れます。名前の似た二つの戦争のうち、先に起きたのがティタノマキアです。世界の支配者が入れ替わった十年を、順を追って見ていきます。",
   "category": "myths",
-  "tags": ["ティタノマキア"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "ティタノマキア",
+    "ギリシャ神話",
+    "ティタン",
+    "ゼウス",
+    "クロノス",
+    "ギガントマキア"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": ["zeus"],
+  "figureIds": ["zeus", "cronus", "poseidon", "hades"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
-  "storyIds": [],
-  "workIds": [],
+  "storyIds": ["children-of-cronos", "division-of-the-world"],
+  "workIds": ["hades-2"],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "hesiod-theogony",
+    "apollodorus-library",
+    "aeschylus-prometheus",
+    "work-hades-2"
+  ],
+  "relatedArticleIds": [
+    "gigantomachy",
+    "zeus",
+    "cyclopes",
+    "prometheus",
+    "olympian-gods"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ティタノマキアとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ティタノマキアは「ティタンとの戦い」を意味します。[ゼウス](/articles/zeus/)とそのきょうだいが、父の世代にあたるティタン神族から世界の支配権を奪った戦争です。",
+      "claimIds": ["tit-ten", "tit-word"]
+    },
+    {
+      "type": "table",
+      "caption": "両陣営の比較",
+      "head": ["項目", "オリュンポス側", "ティタン側"],
+      "rows": [
+        ["中心", "ゼウス", "[クロノス](/figures/cronus/)"],
+        ["本拠", "オリュンポス山", "オトリュス山"],
+        [
+          "主な顔ぶれ",
+          "ポセイドン、ハデス、ヘラ、デメテル、ヘスティア",
+          "メノイティオスなど、クロノスの一族"
+        ],
+        [
+          "加わった味方",
+          "ステュクスとその子、キュクロプス、ヘカトンケイル",
+          "―"
+        ],
+        ["戦後", "天・海・冥界を分けて治める", "多くがタルタロスに幽閉される"]
+      ],
+      "claimIds": [
+        "tit-ten",
+        "tit-birth",
+        "tit-styx",
+        "tit-hundred",
+        "tit-weapons",
+        "tit-lots",
+        "tit-tartarus",
+        "tit-meno"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "戦争の原因：子を呑みこむクロノス",
+      "anchor": "cause"
+    },
+    {
+      "type": "paragraph",
+      "text": "クロノスは、父ウラノスを大鎌で倒して王になりました。やがて自分も子に倒されると告げられ、生まれた子を次々に呑みこみます。末っ子のゼウスだけは、母レアがクレタ島に隠し、身代わりの石を呑ませました。",
+      "claimIds": ["tit-birth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "成長したゼウスは、知恵の女神メティスの助けで父に薬を飲ませます。吐き出された兄姉とともに、ゼウスは戦いを挑みました。",
+      "claimIds": ["tit-metis"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "十年続いた互角の戦い",
+      "anchor": "ten-years"
+    },
+    {
+      "type": "paragraph",
+      "text": "『神統記』は、オトリュス山のティタンとオリュンポス山の神々が、丸十年戦っても決着がつかなかったと語ります。",
+      "claimIds": ["tit-ten"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ゼウスは味方集めにも手を打ちます。「ともに戦う神の地位と権利は奪わない。クロノスのもとで地位のなかった者には与える」と約束したのです。最初に駆けつけたのは冥界の川の女神ステュクスでした。その子には勝利の女神ニケもいます。",
+      "claimIds": ["tit-styx"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "勝敗を分けたヘカトンケイル",
+      "anchor": "hundred-handers"
+    },
+    {
+      "type": "paragraph",
+      "text": "大地の女神ガイアは、地下に閉じこめられた三兄弟を味方にすれば勝てると告げました。百の腕と五十の頭をもつコットス、ブリアレオス、ギュゲスです。ゼウスは彼らを救い出し、神々の食べ物でもてなします。",
+      "claimIds": ["tit-hundred"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスによれば、[キュクロプス](/articles/cyclopes/)たちも同じくタルタロスから解放され、ゼウスに雷霆、[ポセイドン](/articles/poseidon/)に三叉の矛、[ハデス](/articles/hades/)に兜を贈りました。",
+      "claimIds": ["tit-weapons"]
+    },
+    {
+      "type": "paragraph",
+      "text": "決戦の日、ゼウスの雷が大地と海を沸き立たせます。三兄弟は三百の岩をいちどに投げつけ、ティタンを大地の下へ埋めました。",
+      "claimIds": ["tit-final"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "敗れたティタンたちのその後",
+      "anchor": "after"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "**幽閉**：ティタンたちは、天から落ちた青銅の金床が大地に着くのに十日、さらに十日かかる深さのタルタロスに閉じこめられた。番をするのはヘカトンケイル",
+        "**アトラス**：世界の果てで天を支え続ける役目を負わされた",
+        "**メノイティオス**：ゼウスの雷に打たれ、暗闇エレボスへ落とされた",
+        "**勝者**：くじを引き、ゼウスが天、ポセイドンが海、ハデスが冥界を得た"
+      ],
+      "claimIds": ["tit-tartarus", "tit-atlas", "tit-meno", "tit-lots"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ティタンの一族すべてが敵だったわけではありません。悲劇『縛られたプロメテウス』では、[プロメテウス](/articles/prometheus/)が母とともにゼウスの側につき、その助言が勝利を導いたと語ります。",
+      "claimIds": ["tit-prom"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギガントマキアとの違い",
+      "anchor": "difference"
+    },
+    {
+      "type": "table",
+      "caption": "ティタノマキアとギガントマキア",
+      "head": ["項目", "ティタノマキア", "ギガントマキア"],
+      "rows": [
+        [
+          "敵",
+          "ティタン神族（神々の親の世代）",
+          "巨人族ギガンテス（大地の子）"
+        ],
+        ["順序", "先", "後"],
+        [
+          "きっかけ",
+          "支配権をめぐる世代交代",
+          "ティタンの敗北に怒ったガイアが巨人を生む"
+        ],
+        ["決め手", "ヘカトンケイルとキュクロプス", "人間の血を引くヘラクレス"]
+      ],
+      "claimIds": ["tit-ten", "tit-hundred", "tit-weapons", "tit-giants"]
+    },
+    {
+      "type": "paragraph",
+      "text": "詳しくは[ギガントマキアとは？](/articles/gigantomachy/)で解説しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ティタノマキアと作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "[『Hades II』のクロノス](/characters/hades-2-chronos/)は、子に倒されたティタンが復讐のためによみがえるという設定です。神話では終わったはずの戦争の、続きを描く物語といえます。",
+      "claimIds": ["tit-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ティタノマキアは、ゼウスたちとティタン神族の十年戦争",
+        "原因は、子を呑みこんだクロノスの支配",
+        "ヘカトンケイルとキュクロプスの加勢が勝敗を決めた",
+        "ギガントマキアは、その後に起きた別の戦争"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "tit-ten",
+      "text": "オトリュス山のティタンたちと、オリュンポス山の、レアとクロノスの子である神々は、丸十年戦い続け、互角だった。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』629–638行"
+    },
+    {
+      "id": "tit-word",
+      "text": "「ティタノマキア」は、ティタンと、戦いを意味するギリシャ語マケーを合わせた語である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "語の構成からの説明。"
+    },
+    {
+      "id": "tit-birth",
+      "text": "クロノスは父ウラノスを大鎌で傷つけた。子に倒されると告げられ、ヘスティア、デメテル、ヘラ、ハデス、ポセイドンを呑みこんだ。レアはゼウスをクレタに隠し、石を呑ませた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』173–182行、453–491行"
+    },
+    {
+      "id": "tit-metis",
+      "text": "ゼウスはメティスの助けでクロノスに薬を飲ませ、石と子どもたちを吐き出させ、彼らとともにクロノスとティタンに戦いを挑んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "tit-styx",
+      "text": "ゼウスは、ともにティタンと戦う神の権利は奪わず、クロノスのもとで地位のなかった者には与えると約束した。ステュクスがニケら子どもたちを連れて最初に来た。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』383–403行"
+    },
+    {
+      "id": "tit-hundred",
+      "text": "ガイアの助言で、神々は父に縛られていたオブリアレオス（ブリアレオス）、コットス、ギュゲスを光の中へ戻し、ネクタルとアンブロシアを与えた。彼らは百の腕と五十の頭をもつ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』617–673行"
+    },
+    {
+      "id": "tit-weapons",
+      "text": "ゼウスはタルタロスに落とされていた者たちを解放し、キュクロプスたちはゼウスに雷鳴・稲妻・雷霆、プルトンに兜、ポセイドンに三叉の矛を与えた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "tit-final",
+      "text": "ゼウスの雷で大地と海が沸き立った。三兄弟は三百の岩を投げてティタンを打ち負かし、大地の下で鎖につないだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』687–718行"
+    },
+    {
+      "id": "tit-tartarus",
+      "text": "青銅の金床が天から九日九夜落ちて十日目に大地に着き、同じだけ落ちてタルタロスに着く。ティタンはそこに隠され、ギュゲス、コットス、オブリアレオスが番をする。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』717–735行"
+    },
+    {
+      "id": "tit-atlas",
+      "text": "アトラスは、ゼウスの定めにより世界の果てで天を支えている。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』517–520行",
+      "note": "『神統記』のこの箇所は、戦争への罰とは明言していない。"
+    },
+    {
+      "id": "tit-meno",
+      "text": "メノイティオスは雷霆に打たれて暗闇へ落とされた。アポロドロスは、これをティタンとの戦いでのこととする。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』514–516行、『ビブリオテーケー』1.2.3"
+    },
+    {
+      "id": "tit-lots",
+      "text": "神々はくじを引き、ゼウスは天、ポセイドンは海、プルトンは冥界の支配を得た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1"
+    },
+    {
+      "id": "tit-prom",
+      "text": "プロメテウスは、ティタンが自分の助言を聞かなかったため母とともにゼウスの側につき、その助言でクロノスとその味方はタルタロスに閉じこめられたと語る。",
+      "classification": "fact",
+      "sourceIds": ["aeschylus-prometheus"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『縛られたプロメテウス』199–223行"
+    },
+    {
+      "id": "tit-giants",
+      "text": "ティタンのことで怒ったガイアは巨人たちを生んだ。神々は人間の助けがなければ巨人を滅ぼせないと告げられ、ヘラクレスを呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.1"
+    },
+    {
+      "id": "tit-works",
+      "text": "『Hades II』のクロノスは、かつて子どもたちに倒され、復讐のためによみがえる。",
+      "classification": "creative",
+      "sourceIds": ["work-hades-2"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述（Wikipedia 英語版で確認）による。作品本編との照合はしていない。"
+    }
+  ]
 }

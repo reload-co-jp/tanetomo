@@ -1,21 +1,272 @@
 {
   "id": "gigantomachy",
   "slug": "gigantomachy",
-  "title": "ギガントマキアとは？巨人族との戦い",
-  "description": "神々と巨人族ギガンテスの戦いギガントマキアを、アポロドロスなどの資料から解説します。",
+  "title": "ギガントマキアとは？神々と巨人族の戦い、倒した神の一覧とヘラクレスの役割を神話から解説",
+  "shortTitle": "ギガントマキアとは？",
+  "eyecatchText": "ギガントマキア",
+  "description": "ギガントマキアは、大地の女神ガイアが生んだ巨人族ギガンテスとオリュンポスの神々の戦争。巨人の名前と倒した神の一覧、ヘラクレスが必要だった理由、不死身のアルキュオネウス、テュポンとの関係を原典から解説します。",
+  "lead": "漫画やゲームの名前としても耳にする「ギガントマキア」。もとはギリシャ神話で、神々が巨人族と戦った大戦争の名です。神々だけでは勝てないという予言が、一人の英雄を戦場へ呼びよせました。",
   "category": "myths",
-  "tags": ["ギガントマキア"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "ギガントマキア",
+    "ギリシャ神話",
+    "ギガンテス",
+    "巨人",
+    "ヘラクレス",
+    "ティタノマキア"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["heracles", "zeus", "athena", "typhon"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
   "workIds": [],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": ["apollodorus-library", "hesiod-theogony"],
+  "relatedArticleIds": [
+    "titanomachy",
+    "heracles",
+    "zeus",
+    "olympian-gods",
+    "athena"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ギガントマキアの意味",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ギガントマキアは「巨人（ギガンテス）との戦い」を意味します。[ティタノマキア](/articles/titanomachy/)でティタン神族を破った[オリュンポスの神々](/articles/olympian-gods/)が、次に迎えた大戦です。",
+      "claimIds": ["gig-word", "gig-earth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "大地の女神ガイアは、わが子ティタンたちの扱いに怒り、天空神ウラノスとのあいだに巨人族を生みました。巨人は長い髪とひげを垂らし、足は竜のうろこにおおわれ、燃える樫の木と岩を天に向かって投げつけます。",
+      "claimIds": ["gig-earth"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヘシオドスの『神統記』では、傷つけられたウラノスの血がしたたった大地から、輝く武具と長い槍をもって生まれます。竜の足という特徴は、この箇所にはありません。",
+      "claimIds": ["gig-hesiod"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "神々だけでは勝てない予言",
+      "anchor": "oracle"
+    },
+    {
+      "type": "paragraph",
+      "text": "神々には、巨人は神の手では滅ぼせず、人間が加勢すれば倒せるという予言がありました。それを知ったガイアは、人間にも殺されなくなる薬草を探します。",
+      "claimIds": ["gig-oracle"]
+    },
+    {
+      "type": "paragraph",
+      "text": "[ゼウス](/articles/zeus/)は太陽と月と暁に光を出すことを禁じ、暗闇の中で先に薬草を摘みとりました。そして[アテナ](/articles/athena/)を使いに出し、人間の母をもつ[ヘラクレス](/articles/heracles/)を呼びよせます。",
+      "claimIds": ["gig-oracle"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "巨人の名前と、倒した神の一覧",
+      "anchor": "giants"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの伝える戦いを表にまとめました。最後には、どの巨人にもヘラクレスが矢を放ってとどめを刺します。",
+      "claimIds": ["gig-list"]
+    },
+    {
+      "type": "table",
+      "caption": "巨人と倒した者",
+      "head": ["巨人", "倒した者", "倒し方"],
+      "rows": [
+        [
+          "アルキュオネウス",
+          "ヘラクレス",
+          "矢で射たあと、生まれた土地の外へ引きずり出す"
+        ],
+        [
+          "ポルピュリオン",
+          "ゼウスとヘラクレス",
+          "雷霆で打ち、矢でとどめを刺す"
+        ],
+        [
+          "エピアルテス",
+          "[アポロン](/articles/apollo/)とヘラクレス",
+          "左目と右目を矢で射る"
+        ],
+        ["エウリュトス", "ディオニュソス", "テュルソス（聖なる杖）で倒す"],
+        ["クリュティオス", "[ヘカテ](/figures/hecate/)", "たいまつで倒す"],
+        [
+          "ミマス",
+          "[ヘパイストス](/figures/hephaestus/)",
+          "焼けた金属を投げつける"
+        ],
+        ["エンケラドス", "アテナ", "逃げるところへシチリア島を投げつける"],
+        ["パラス", "アテナ", "皮をはぎ、自分の体を守る盾にする"],
+        [
+          "ポリュボテス",
+          "[ポセイドン](/articles/poseidon/)",
+          "コス島の一部をちぎって投げつける"
+        ],
+        [
+          "ヒッポリュトス",
+          "[ヘルメス](/articles/hermes/)",
+          "ハデスの兜をかぶって倒す"
+        ],
+        [
+          "グラティオン",
+          "[アルテミス](/articles/artemis/)",
+          "討ち取る（方法の記述はない）"
+        ],
+        ["アグリオスとトアス", "運命の女神モイラたち", "青銅の棍棒で倒す"]
+      ],
+      "claimIds": ["gig-list", "gig-alc", "gig-por"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "故郷では死なない巨人アルキュオネウス",
+      "anchor": "alcyoneus"
+    },
+    {
+      "type": "paragraph",
+      "text": "とりわけ強かったのが、アルキュオネウスとポルピュリオンです。アルキュオネウスは、生まれた土地で戦うかぎり不死でした。矢を受けて倒れても、大地に触れると息を吹き返します。アテナの助言で、ヘラクレスは彼をパレネの外へ引きずり出し、ようやく倒しました。",
+      "claimIds": ["gig-alc"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ポルピュリオンはヘラクレスとヘラに襲いかかります。ゼウスは彼にヘラへの欲望を抱かせ、隙が生まれたところを雷で打ちました。",
+      "claimIds": ["gig-por"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "戦いはまだ終わらない：テュポンの登場",
+      "anchor": "typhon"
+    },
+    {
+      "type": "paragraph",
+      "text": "巨人が敗れると、ガイアはさらに怒り、タルタロスとのあいだに最強の怪物[テュポン](/figures/typhon/)を生みます。山より大きく、頭は星に触れ、その姿を見た神々はエジプトへ逃げて動物に化けました。ゼウスは手足の腱を奪われるほど苦戦し、最後にエトナ山を投げつけて勝ちます。",
+      "claimIds": ["gig-typhon"]
+    },
+    {
+      "type": "table",
+      "caption": "ゼウスの王座をめぐる三つの戦い",
+      "head": ["順序", "戦い", "敵"],
+      "rows": [
+        ["1", "ティタノマキア", "クロノスたちティタン神族"],
+        ["2", "ギガントマキア", "ガイアが生んだ巨人族"],
+        ["3", "テュポンとの戦い", "ガイアとタルタロスの子テュポン"]
+      ],
+      "claimIds": ["gig-earth", "gig-typhon"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "同じ母がくり返し挑む",
+      "text": "三つの戦いのうち二つで、敵を生んだのは大地の女神ガイアです。ティタンを倒すときには味方だった女神が、わが子の敗北のたびに敵へ回る。天の王と大地の母の対立として読むと、流れがつかみやすくなります。",
+      "claimIds": ["gig-ed"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ギガントマキアは、ガイアが生んだ巨人族と神々の戦争",
+        "予言により、人間の母をもつヘラクレスの力が必要だった",
+        "アルキュオネウスは、生まれた土地の外でしか死なない",
+        "ティタノマキアが先、テュポンとの戦いが後"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "gig-word",
+      "text": "「ギガントマキア」は、ギガス（巨人）と、戦いを意味するギリシャ語マケーを合わせた語である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "語の構成からの説明。"
+    },
+    {
+      "id": "gig-earth",
+      "text": "ティタンのことで怒ったガイアは、ウラノスとのあいだに巨人たちを生んだ。長い髪とひげ、竜のうろこの足をもち、岩と燃える樫を天に投げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.1"
+    },
+    {
+      "id": "gig-hesiod",
+      "text": "ウラノスの血のしずくを受けた大地は、輝く武具をまとい長い槍を持つ巨人たちを生んだ。",
+      "classification": "variant",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』183–187行"
+    },
+    {
+      "id": "gig-oracle",
+      "text": "巨人は神々の手では滅ぼせず、人間の加勢があれば倒せるという神託があった。ガイアは薬草を求めたが、ゼウスは暁と月と太陽に光を禁じて先に摘み、アテナを通じてヘラクレスを呼んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.1"
+    },
+    {
+      "id": "gig-list",
+      "text": "エピアルテス、エウリュトス、クリュティオス、ミマス、エンケラドス、パラス、ポリュボテス、ヒッポリュトス、グラティオン、アグリオス、トアスは、それぞれ神々に倒された。残りはゼウスが雷霆で倒し、ヘラクレスが死にゆく巨人すべてに矢を放った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.2",
+      "note": "巨人の名や、倒し方の細部には写本と校訂による違いがある。フレイザー英訳による。"
+    },
+    {
+      "id": "gig-alc",
+      "text": "アルキュオネウスは生まれた土地で戦うかぎり不死だった。ヘラクレスの矢で倒れても息を吹き返したため、アテナの助言でパレネの外へ引きずり出され、死んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.1"
+    },
+    {
+      "id": "gig-por",
+      "text": "ポルピュリオンはヘラクレスとヘラを襲った。ゼウスは彼にヘラへの欲望を抱かせ、雷霆で打ち、ヘラクレスが射殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.2"
+    },
+    {
+      "id": "gig-typhon",
+      "text": "さらに怒ったガイアはタルタロスと交わってテュポンを生んだ。神々はエジプトへ逃げて動物に姿を変えた。ゼウスは手足の腱を切り取られたが、取り戻して戦い、エトナ山を投げつけた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.6.3"
+    },
+    {
+      "id": "gig-ed",
+      "text": "ガイアはティタンとの戦いではゼウス側に助言し、のちに巨人とテュポンを生んで敵対する。",
+      "classification": "editorial",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.2.1、1.6.1、1.6.3"
+    }
+  ]
 }

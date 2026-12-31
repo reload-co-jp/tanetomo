@@ -1,21 +1,413 @@
 {
   "id": "apollo",
   "slug": "apollo",
-  "title": "アポロンとは？太陽・音楽・予言の神",
-  "description": "音楽・予言・弓の神アポロンの誕生と役割、デルポイの神託との関わりを原典から解説します。",
+  "title": "アポロンとは？太陽神と呼ばれる理由と、デルポイの神託・恋の物語をわかりやすく解説",
+  "shortTitle": "アポロンとは？",
+  "eyecatchText": "アポロン",
+  "description": "アポロンは、弓・音楽・予言をつかさどるギリシャ神話の神。デロス島での誕生、大蛇ピュトン退治とデルポイの神託、ダプネやカッサンドラとの恋、アルテミスとの関係、太陽神と呼ばれるようになった経緯を原典から解説します。",
+  "lead": "太陽神として知られるアポロン。ところが『イリアス』で最初に見せる姿は、銀の弓で疫病をもたらす恐ろしい神です。古い詩では、太陽はヘリオスという別の神でした。弓と竪琴、予言と疫病をあわせもつ神の素顔をたどります。",
   "category": "gods-heroes",
-  "tags": ["アポロン"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "アポロン",
+    "ギリシャ神話",
+    "オリュンポス十二神",
+    "デルポイ",
+    "アルテミス",
+    "太陽神"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["apollo", "zeus", "hermes"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
+  "workIds": ["record-of-ragnarok", "danmachi", "kamigami-no-asobi"],
+  "characterIds": [],
   "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "sourceIds": [
+    "hesiod-theogony",
+    "homeric-hymn-apollo",
+    "apollodorus-library",
+    "smith-dictionary",
+    "homer-iliad",
+    "homeric-hymn-hermes",
+    "ovid-metamorphoses",
+    "theoi-olympian-gods"
+  ],
+  "relatedArticleIds": [
+    "artemis",
+    "hermes",
+    "olympian-gods",
+    "trojan-war",
+    "cyclopes"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アポロンとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロンは、[ゼウス](/articles/zeus/)と女神レトの子で、[アルテミス](/articles/artemis/)のきょうだいです。[オリュンポス十二神](/articles/olympian-gods/)の中でも、とくに多くの役割をもっています。",
+      "claimIds": ["apo-birth"]
+    },
+    {
+      "type": "table",
+      "caption": "アポロンの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["親", "ゼウスとレト"],
+        ["きょうだい", "アルテミス"],
+        ["生まれた場所", "デロス島"],
+        ["おもな役割", "弓、音楽、予言、医術、疫病"],
+        ["持ち物", "銀の弓、竪琴、月桂樹"],
+        ["聖地", "デルポイ、デロス島"],
+        ["子", "医術の神アスクレピオスなど"],
+        ["ローマ名", "アポロ"]
+      ],
+      "claimIds": [
+        "apo-birth",
+        "apo-delos",
+        "apo-words",
+        "apo-plague",
+        "apo-laurel",
+        "apo-ascl",
+        "apo-roman"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "デロス島での誕生",
+      "anchor": "birth"
+    },
+    {
+      "type": "paragraph",
+      "text": "身ごもったレトは、産む場所を求めてさまよいます。どの土地も、強大な神の誕生を恐れて断りました。受け入れたのは、岩だらけの小島デロスだけです。",
+      "claimIds": ["apo-delos"]
+    },
+    {
+      "type": "paragraph",
+      "text": "お産は九日九晩に及びました。ヘラが出産の女神エイレイテュイアを引きとめていたためです。女神イリスが首飾りを約束して彼女を呼び、レトはヤシの木を抱いてアポロンを産みます。",
+      "claimIds": ["apo-labor"]
+    },
+    {
+      "type": "paragraph",
+      "text": "神々の食べ物を口にしたとたん、赤子は産着の帯を断ち切って宣言しました。「竪琴と曲がった弓を愛し、ゼウスのゆるぎない意志を人間に告げよう」。音楽、弓、予言という三つの顔が、この一言にそろっています。",
+      "claimIds": ["apo-words"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "大蛇ピュトン退治とデルポイの神託",
+      "anchor": "delphi"
+    },
+    {
+      "type": "paragraph",
+      "text": "神託所を開く土地を探したアポロンは、デルポイで人々を苦しめる雌の大蛇を矢で倒しました。大蛇がその地で朽ちた（ピュテイン）ことから、土地はピュト、神はピュティオスと呼ばれたと『アポロン讃歌』は語ります。",
+      "claimIds": ["apo-python"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの伝えでは、神託所はもともと女神テミスのもので、大蛇ピュトンが守っていました。アポロンはこれを殺して神託所を引き継ぎます。",
+      "claimIds": ["apo-python2"]
+    },
+    {
+      "type": "paragraph",
+      "text": "その後、イルカの姿でクレタ人の船に飛び乗り、彼らを神殿に仕える者としてデルポイへ導きました。",
+      "claimIds": ["apo-dolphin"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アポロンは太陽神なのか",
+      "anchor": "sun"
+    },
+    {
+      "type": "paragraph",
+      "text": "古い詩では、太陽の神はヒュペリオンの子ヘリオスです。『アポロン讃歌』では、アポロンが倒した大蛇をヘリオスの力が朽ちさせます。同じ場面に、二柱が別々の神として登場するのです。",
+      "claimIds": ["apo-helios"]
+    },
+    {
+      "type": "paragraph",
+      "text": "19世紀の古典事典は、ホメロスとその後の数世紀は両者がはっきり区別され、のちの詩人や哲学者のあいだで同一視が広まったと説明しています。太陽神アポロンは、後から定着した姿といえます。",
+      "claimIds": ["apo-sun"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "疫病の神、音楽の神",
+      "anchor": "plague"
+    },
+    {
+      "type": "paragraph",
+      "text": "『イリアス』の冒頭で、アポロンは神官を侮辱したギリシャ軍に怒り、九日のあいだ矢を射て疫病を広めました。[トロイア戦争](/articles/trojan-war/)ではトロイア側に立つ神です。",
+      "claimIds": ["apo-plague"]
+    },
+    {
+      "type": "paragraph",
+      "text": "音楽でも容赦はありません。笛の腕比べを挑んだマルシュアスを負かすと、木に吊るして皮をはぎました。竪琴を逆さにしても弾けるか、という条件を出しての勝利です。竪琴は、もとは弟の[ヘルメス](/articles/hermes/)が発明し、アポロンに贈ったものでした。",
+      "claimIds": ["apo-marsyas", "apo-lyre"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アポロンの恋の物語",
+      "anchor": "love"
+    },
+    {
+      "type": "paragraph",
+      "text": "美しい神として知られますが、悲しい結末に終わる恋が目立ちます。",
+      "claimIds": ["apo-birth"]
+    },
+    {
+      "type": "table",
+      "caption": "アポロンが愛した相手",
+      "head": ["相手", "結末"],
+      "rows": [
+        [
+          "ダプネ",
+          "愛の矢を受けたアポロンに追われ、父の川の神に祈って月桂樹に変わる"
+        ],
+        [
+          "コロニス",
+          "別の男を選び、アポロンに殺される。炎の中から救われた子がアスクレピオス"
+        ],
+        [
+          "カッサンドラ",
+          "予言の術を教わったのに恋を拒み、誰にも信じてもらえない呪いを受ける"
+        ],
+        ["ヒュアキントス", "アポロンが投げた円盤が誤って当たり、命を落とす"]
+      ],
+      "claimIds": ["apo-daphne", "apo-ascl", "apo-cass", "apo-hyac"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ダプネが姿を変えた月桂樹は、アポロンの木になりました。『変身物語』によれば、恋のきっかけは、クピド（エロス）の小さな弓をばかにしたことです。",
+      "claimIds": ["apo-laurel", "apo-daphne"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ゼウスに逆らい、人間に仕える",
+      "anchor": "servant"
+    },
+    {
+      "type": "paragraph",
+      "text": "息子アスクレピオスは医術をきわめ、死者まで生き返らせました。ゼウスは人間が死を免れることを恐れ、雷で打ち殺します。怒ったアポロンは、雷を作った[キュクロプス](/articles/cyclopes/)たちを殺しました。",
+      "claimIds": ["apo-ascl", "apo-cyc"]
+    },
+    {
+      "type": "paragraph",
+      "text": "罰として、アポロンは一年のあいだ人間の王アドメトスに仕えます。牛飼いとしての働きぶりは見事で、雌牛はみな双子を産んだといいます。",
+      "claimIds": ["apo-admetus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "アポロンが元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "[『終末のワルキューレ』アポロン](/characters/record-of-ragnarok-apollo/)：神器の名は「アルテミスの糸」。きょうだい神の名を冠する",
+        "[『ダンまち』アポロン](/characters/danmachi-apollon/)：恋多き神として主人公に執着する",
+        "[『神々の悪戯』アポロン](/characters/kamigami-apollon/)：明るい太陽神として登場する"
+      ],
+      "claimIds": ["apo-works"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "アポロンはゼウスとレトの子で、アルテミスのきょうだい",
+        "弓、音楽、予言が、誕生の場面から三つの柱になっている",
+        "大蛇を倒し、デルポイの神託所を手に入れた",
+        "太陽の神はもともとヘリオスで、同一視はのちに広まった"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "apo-birth",
+      "text": "レトはゼウスと交わり、天の子らのうち最も美しいアポロンと、矢を喜ぶアルテミスを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』918–920行"
+    },
+    {
+      "id": "apo-delos",
+      "text": "レトは多くの土地をめぐったが、恐れてアポロンを受け入れる土地はなく、岩の多いデロス島が受け入れた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』30–88行"
+    },
+    {
+      "id": "apo-labor",
+      "text": "レトは九日九晩苦しんだ。ヘラがエイレイテュイアを引きとめていたためで、女神たちはイリスを遣わし首飾りを約束して呼び寄せた。レトはヤシの木を抱いてアポロンを産んだ。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』89–119行"
+    },
+    {
+      "id": "apo-words",
+      "text": "ネクタルとアンブロシアを口にしたアポロンは帯を断ち切り、竪琴と弓を愛し、ゼウスのゆるぎない意志を人間に告げると宣言した。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』123–132行"
+    },
+    {
+      "id": "apo-python",
+      "text": "アポロンは人々を襲う雌の大蛇を矢で射殺した。大蛇がその地で朽ちたため、土地はピュト、神はピュティオスと呼ばれた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』300–374行"
+    },
+    {
+      "id": "apo-python2",
+      "text": "デルポイではテミスが神託を告げていた。神託所を守る蛇ピュトンが行く手をはばむと、アポロンはこれを殺して神託所を引き継いだ。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.4.1"
+    },
+    {
+      "id": "apo-dolphin",
+      "text": "アポロンはイルカの姿でクノッソスのクレタ人の船に飛び乗り、自分に仕える者とするため導いた。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『アポロン讃歌』388–439行"
+    },
+    {
+      "id": "apo-helios",
+      "text": "ヘリオスはヒュペリオンとテイアの子である。『アポロン讃歌』では、アポロンが倒した大蛇を、ヘリオスの力がその場で朽ちさせた。",
+      "classification": "fact",
+      "sourceIds": ["hesiod-theogony", "homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神統記』371–374行、『アポロン讃歌』363–374行"
+    },
+    {
+      "id": "apo-sun",
+      "text": "アポロンをヘリオスと同一とする見方は後代の詩人や哲学者にほぼ共通するが、ホメロスとその後の数世紀は両者がはっきり区別されていた。同一視が本来のものか後代のものかには両説がある。",
+      "classification": "scholarship",
+      "sourceIds": ["smith-dictionary"],
+      "verificationStatus": "disputed",
+      "sourceLocation": "「Apollo」の項（Theoi Project のアポロンのページに収録）",
+      "note": "代表的な説は後代に同一視されたとするもの。スミスの事典は、本来は同一の神だったとするブットマンらの説も紹介している。19世紀の事典であり、その後の研究は確認していない。"
+    },
+    {
+      "id": "apo-plague",
+      "text": "クリュセスの祈りを聞いたアポロンは銀の弓で九日にわたりギリシャ軍の陣営に矢を射かけ、疫病で人々を倒した。",
+      "classification": "fact",
+      "sourceIds": ["homer-iliad"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『イリアス』1.37–53"
+    },
+    {
+      "id": "apo-marsyas",
+      "text": "マルシュアスとの腕比べで、アポロンは竪琴を逆さにして弾き、同じことを求めた。できなかったマルシュアスは負け、木に吊るされて皮をはがれた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』1.4.2"
+    },
+    {
+      "id": "apo-lyre",
+      "text": "竪琴はヘルメスが作り、アポロンに贈った。",
+      "classification": "fact",
+      "sourceIds": ["homeric-hymn-hermes"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ヘルメス讃歌』39–51行、496–502行"
+    },
+    {
+      "id": "apo-daphne",
+      "text": "クピドの弓をあざけったアポロンは恋の矢を、ダプネは恋を拒む矢を受けた。追われたダプネは父の川の神に祈り、月桂樹に変わった。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』1.452–567"
+    },
+    {
+      "id": "apo-laurel",
+      "text": "アポロンは月桂樹に変わったダプネを愛し、自分の木とした。『アポロン讃歌』も、アポロンが月桂樹から神託を告げると語る。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses", "homeric-hymn-apollo"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』1.553–567、『アポロン讃歌』394–396行"
+    },
+    {
+      "id": "apo-ascl",
+      "text": "コロニスは別の男と結ばれ、アポロンに殺された。火葬の炎から救われたアスクレピオスはケイロンに育てられて医術をきわめ、死者も生き返らせた。ゼウスは彼を雷で打った。母をアルシノエとする説もある。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.3–4"
+    },
+    {
+      "id": "apo-cass",
+      "text": "アポロンはカッサンドラに予言の術を教えると約束したが、彼女は術を得ても愛を受け入れなかったため、予言から人を信じさせる力を奪った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.12.5"
+    },
+    {
+      "id": "apo-hyac",
+      "text": "ヒュアキントスはアポロンに愛され、アポロンの投げた円盤で誤って殺された。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.3"
+    },
+    {
+      "id": "apo-cyc",
+      "text": "アスクレピオスの死に怒ったアポロンは、ゼウスのために雷霆を作ったキュクロプスたちを殺した。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.4"
+    },
+    {
+      "id": "apo-admetus",
+      "text": "アポロンはタルタロスに落とされるところをレトのとりなしで免れ、一年のあいだアドメトスの牛飼いとして仕え、雌牛すべてに双子を産ませた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.10.4"
+    },
+    {
+      "id": "apo-roman",
+      "text": "アポロンのローマ名はアポロである。",
+      "classification": "fact",
+      "sourceIds": ["theoi-olympian-gods"],
+      "verificationStatus": "verified",
+      "sourceLocation": "Theoi Project アポロンのページのローマ名"
+    },
+    {
+      "id": "apo-works",
+      "text": "各作品のアポロンに関する設定と、原典との比較。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "作品側の設定は当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    }
+  ]
 }

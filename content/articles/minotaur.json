@@ -1,21 +1,337 @@
 {
   "id": "minotaur",
   "slug": "minotaur",
-  "title": "ミノタウロスとは？迷宮の怪物",
-  "description": "クレタ島の迷宮に閉じ込められた牛頭の怪物ミノタウロスの誕生とテセウスによる退治を解説します。",
+  "title": "ミノタウロスとは？迷宮ラビュリントスに閉じこめられた牛頭の怪物とテセウスの神話を解説",
+  "shortTitle": "ミノタウロスとは？",
+  "eyecatchText": "ミノタウロス",
+  "description": "ミノタウロスは、クレタ島の迷宮ラビュリントスに閉じこめられた牛頭人身の怪物。王妃と牡牛の間に生まれた理由、本名アステリオス、いけにえの少年少女、テセウスとアリアドネの糸、最期までを原典から解説します。",
+  "lead": "ゲームやファンタジーでおなじみの、斧を振るう牛頭の怪物。原典のミノタウロスには本名があり、怪物として生まれた責任は、彼ではなく父王の裏切りにありました。迷宮の奥で何が起きたのかをたどります。",
   "category": "monsters",
-  "tags": ["ミノタウロス"],
-  "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
-  "status": "draft",
+  "tags": [
+    "ミノタウロス",
+    "ギリシャ神話",
+    "ラビュリントス",
+    "テセウス",
+    "アリアドネ",
+    "クレタ島"
+  ],
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "status": "published",
   "featured": false,
-  "figureIds": [],
+  "figureIds": ["poseidon"],
+  "noSubject": true,
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": [],
-  "topicIds": [],
-  "sourceIds": [],
-  "relatedArticleIds": [],
-  "body": [],
-  "claims": []
+  "workIds": ["yasei-no-lastboss"],
+  "characterIds": [],
+  "topicIds": ["monsters"],
+  "sourceIds": [
+    "apollodorus-library",
+    "plutarch-lives",
+    "hyginus-fabulae",
+    "ovid-metamorphoses",
+    "work-yasei-no-lastboss",
+    "wikipedia-ja-yasei-no-lastboss"
+  ],
+  "relatedArticleIds": [
+    "greek-monsters",
+    "sphinx",
+    "cyclopes",
+    "poseidon",
+    "medusa"
+  ],
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ミノタウロスとは",
+      "anchor": "about"
+    },
+    {
+      "type": "paragraph",
+      "text": "ミノタウロスは、牛の顔と人間の体をもつ怪物です。クレタ島の王ミノスの妃パシパエから生まれ、迷宮ラビュリントスに閉じこめられました。名前は「ミノスの牛」を意味します。",
+      "claimIds": ["min-birth", "min-name"]
+    },
+    {
+      "type": "table",
+      "caption": "ミノタウロスの基本情報",
+      "head": ["項目", "内容"],
+      "rows": [
+        ["本名", "アステリオス"],
+        ["母", "パシパエ（ミノス王の妃）"],
+        ["父", "海から現れた牡牛"],
+        ["姿", "顔は牛、体は人間"],
+        ["住みか", "ラビュリントス（ダイダロス作の迷宮）"],
+        ["倒した英雄", "アテナイの王子テセウス"]
+      ],
+      "claimIds": ["min-birth", "min-bull", "min-theseus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "なぜ怪物は生まれたのか",
+      "anchor": "birth"
+    },
+    {
+      "type": "paragraph",
+      "text": "王位を望んだミノスは、[ポセイドン](/articles/poseidon/)に「海から牡牛を送ってくだされば、いけにえに捧げます」と祈りました。願いはかない、王位も手に入ります。ところがミノスは、見事な牡牛を惜しんで自分の群れに加え、別の牛を捧げてしまいました。",
+      "claimIds": ["min-bull"]
+    },
+    {
+      "type": "paragraph",
+      "text": "怒ったポセイドンは、王妃パシパエが牡牛に恋するよう仕向けます。王妃を手助けしたのが、アテナイを追われていた名工ダイダロスです。彼が作った木の雌牛の中に入り、パシパエは牡牛と交わりました。生まれた子がミノタウロスです。",
+      "claimIds": ["min-pasiphae"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ヒュギヌスの『神話集』では、恋の原因は、パシパエが女神ウェヌス（アフロディテ）への供え物を怠ったことだとされます。",
+      "claimIds": ["min-hyg"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "迷宮ラビュリントス",
+      "anchor": "labyrinth"
+    },
+    {
+      "type": "paragraph",
+      "text": "ミノスは神託に従い、怪物をラビュリントスに隠しました。設計者はダイダロスです。オウィディウスは、曲がりくねった道があまりに複雑で、作った本人さえ出口に戻るのに苦労したと語ります。",
+      "claimIds": ["min-birth", "min-maze"]
+    },
+    {
+      "type": "paragraph",
+      "text": "英語のラビリンス（labyrinth）は、この迷宮の名に由来する言葉です。",
+      "claimIds": ["min-word"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "いけにえにされた少年少女",
+      "anchor": "tribute"
+    },
+    {
+      "type": "paragraph",
+      "text": "アテナイは、ミノスの息子アンドロゲオスの死をきっかけに、クレタへ貢ぎ物を送ることになりました。プルタルコスによれば、九年ごとに少年七人と少女七人です。劇的な筋書きでは、彼らは迷宮でミノタウロスに殺されるか、出口を見つけられずに息絶えます。",
+      "claimIds": ["min-tribute"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "テセウスとアリアドネの糸",
+      "anchor": "theseus"
+    },
+    {
+      "type": "paragraph",
+      "text": "三度目の貢ぎ物の一行に、アテナイの王子テセウスが加わります。くじで選ばれたとも、自ら名乗り出たともいわれます。",
+      "claimIds": ["min-volunteer"]
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "ミノスの娘アリアドネがテセウスに恋し、妻にする約束と引き換えに助けを申し出る",
+        "ダイダロスの助言で、糸玉をテセウスに渡す",
+        "テセウスは糸の端を扉に結び、引きながら奥へ進む",
+        "いちばん奥でミノタウロスを見つけ、こぶしで殴り殺す",
+        "糸をたどって外へ出る"
+      ],
+      "claimIds": ["min-theseus"]
+    },
+    {
+      "type": "paragraph",
+      "text": "アポロドロスの伝えでは、武器は剣ではなく素手です。難問を解く手がかりを「アリアドネの糸」と呼ぶのは、この物語にちなみます。",
+      "claimIds": ["min-theseus", "min-word"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "その後：忘れられた白い帆",
+      "anchor": "after"
+    },
+    {
+      "type": "paragraph",
+      "text": "アリアドネはナクソス島で神ディオニュソスに連れ去られました。悲しみに沈んだテセウスは、無事なら白い帆を張るという父との約束を忘れます。黒い帆を見た父アイゲウスは、息子が死んだと思い、身を投げました。",
+      "claimIds": ["min-after"]
+    },
+    {
+      "type": "paragraph",
+      "text": "一方、怒ったミノスはダイダロスを、息子イカロスとともに迷宮へ閉じこめます。ここから、翼で空へ逃げる有名な物語が始まります。",
+      "claimIds": ["min-icarus"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ミノタウロスは実在した？古代人の解釈",
+      "anchor": "history"
+    },
+    {
+      "type": "paragraph",
+      "text": "古代にも、怪物をそのまま信じない人々がいました。プルタルコスが引くピロコロスの説では、クレタ人はラビュリントスをただの牢獄だと語ります。貢ぎ物の若者は競技の賞品で、最初の優勝者がタウロス（「牡牛」の意）という乱暴な将軍だったというのです。",
+      "claimIds": ["min-philo"]
+    },
+    {
+      "type": "note",
+      "classification": "editorial",
+      "title": "怪物の側から見る",
+      "text": "牛を惜しんだのは王、恋を仕組んだのは神、迷宮を作ったのは名工でした。ミノタウロス自身の言葉は、ここで見た資料には残っていません。周囲の罪を背負わされた存在として読むこともできます。",
+      "claimIds": ["min-ed"]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ミノタウロスが元ネタの作品",
+      "anchor": "works"
+    },
+    {
+      "type": "paragraph",
+      "text": "[『野生のラスボスが現れた!』のタウルス](/characters/yasei-no-lastboss-taurus/)は、牡牛座を担うミノタウロスです。本名のアステリオスは、アポロドロスが伝える名と一致します。",
+      "claimIds": ["min-works"]
+    },
+    {
+      "type": "paragraph",
+      "text": "ほかの怪物は[ギリシャ神話の怪物一覧](/articles/greek-monsters/)で紹介しています。",
+      "claimIds": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "まとめ",
+      "anchor": "summary"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        "ミノタウロスの本名はアステリオスで、王妃パシパエと牡牛の子",
+        "誕生の原因は、ミノス王がポセイドンとの約束を破ったこと",
+        "テセウスがアリアドネの糸を頼りに迷宮へ入り、倒した",
+        "古代から、怪物を人間の将軍とみる解釈もあった"
+      ],
+      "claimIds": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "min-birth",
+      "text": "パシパエはアステリオス、すなわちミノタウロスを産んだ。顔は牛で、ほかは人間だった。ミノスは神託に従い、ダイダロスが造ったラビュリントスに閉じこめて見張らせた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.1.4"
+    },
+    {
+      "id": "min-name",
+      "text": "「ミノタウロス」はミノスとタウロス（牡牛）を合わせた名である。",
+      "classification": "editorial",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「テセウス伝」15–16章（タウロスの名）",
+      "note": "語の構成からの編集部の説明。語源の専門資料は確認していない。"
+    },
+    {
+      "id": "min-bull",
+      "text": "ミノスは、海から牡牛が現れたらいけにえにすると約束してポセイドンに祈った。牡牛が送られて王位を得たが、群れに加え、別の牛を捧げた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.1.3"
+    },
+    {
+      "id": "min-pasiphae",
+      "text": "怒ったポセイドンはパシパエに牡牛への恋を抱かせた。アテナイを追放されていたダイダロスが、中が空洞の木の雌牛を作った。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』3.1.4"
+    },
+    {
+      "id": "min-hyg",
+      "text": "パシパエは数年間ウェヌスに供え物をしなかったため、女神に牡牛への恋を植えつけられた。",
+      "classification": "variant",
+      "sourceIds": ["hyginus-fabulae"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『神話集』40話"
+    },
+    {
+      "id": "min-maze",
+      "text": "ダイダロスの迷宮は道が無数に入り組み、設計者自身も入口へ戻るのが難しかった。",
+      "classification": "fact",
+      "sourceIds": ["ovid-metamorphoses"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『変身物語』8.157–168"
+    },
+    {
+      "id": "min-word",
+      "text": "「ラビリンス」「アリアドネの糸」は、この神話に由来する言葉である。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified",
+      "note": "広く知られた語の説明。辞書などの出典は確認していない。"
+    },
+    {
+      "id": "min-tribute",
+      "text": "アンドロゲオスの死ののち、アテナイは九年ごとに少年七人と少女七人をクレタへ送ると約束した。最も劇的な話では、彼らはラビュリントスでミノタウロスに殺されるか、出口を見つけられず死んだ。",
+      "classification": "fact",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「テセウス伝」15章"
+    },
+    {
+      "id": "min-volunteer",
+      "text": "テセウスは三度目の貢ぎ物の一人に数えられた。自ら志願したとも伝えられる。",
+      "classification": "variant",
+      "sourceIds": ["apollodorus-library", "plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 1.7、「テセウス伝」17章"
+    },
+    {
+      "id": "min-theseus",
+      "text": "アリアドネは妻にする約束を得て、ダイダロスの助言で糸玉を渡した。テセウスは糸を扉に結んで入り、最も奥でミノタウロスをこぶしで打ち殺し、糸をたどって出た。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 1.8–9"
+    },
+    {
+      "id": "min-after",
+      "text": "ナクソスでディオニュソスがアリアドネを連れ去った。悲しんだテセウスは白い帆を張るのを忘れ、黒い帆を見たアイゲウスは身を投げて死んだ。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 1.7、1.9–10"
+    },
+    {
+      "id": "min-icarus",
+      "text": "テセウスの逃亡を知ったミノスは、ダイダロスを息子イカロスとともにラビュリントスに閉じこめた。",
+      "classification": "fact",
+      "sourceIds": ["apollodorus-library"],
+      "verificationStatus": "verified",
+      "sourceLocation": "『ビブリオテーケー』摘要 1.12"
+    },
+    {
+      "id": "min-philo",
+      "text": "ピロコロスによれば、クレタ人はラビュリントスは牢獄にすぎず、若者たちは葬礼競技の賞品だったと言う。最初の競技の勝者は、乱暴なミノスの将軍タウロスだった。",
+      "classification": "variant",
+      "sourceIds": ["plutarch-lives"],
+      "verificationStatus": "verified",
+      "sourceLocation": "「テセウス伝」16章"
+    },
+    {
+      "id": "min-ed",
+      "text": "ミノタウロスは、周囲の人物の行いの結果として生まれ、閉じこめられた存在と読める。",
+      "classification": "editorial",
+      "sourceIds": [],
+      "verificationStatus": "verified"
+    },
+    {
+      "id": "min-works",
+      "text": "『野生のラスボスが現れた!』のタウルスはミノタウロスで、本名はアステリオス。",
+      "classification": "creative",
+      "sourceIds": ["work-yasei-no-lastboss", "wikipedia-ja-yasei-no-lastboss"],
+      "verificationStatus": "partially_verified",
+      "sourceLocation": "Wikipedia「野生のラスボスが現れた!」：登場人物「タウルス」",
+      "note": "Wikipedia 日本語版の記述で確認。原作・公式資料での照合は未実施。"
+    }
+  ]
 }

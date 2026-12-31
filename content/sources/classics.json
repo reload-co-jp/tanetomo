@@ -1977,5 +1977,65 @@
     "url": "https://www.gutenberg.org/ebooks/14568",
     "urlLabel": "Project Gutenberg（Richard Morris 校訂）",
     "notes": "中英語で書かれたアーサー王物語の詩。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymn-apollo",
+    "title": "アポロン讃歌（ホメロス風讃歌 第3歌）",
+    "originalTitle": "Hymn to Apollo",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前7〜6世紀頃（諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns1.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "デロス島でのアポロンの誕生と、デルポイの神託所の創設を語る讃歌。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymn-hermes",
+    "title": "ヘルメス讃歌（ホメロス風讃歌 第4歌）",
+    "originalTitle": "Hymn to Hermes",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前6世紀頃（諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns2.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "生まれた日のヘルメスが竪琴を発明し、アポロンの牛を盗む物語を語る讃歌。箇所は行番号で示す。"
+  },
+  {
+    "id": "homeric-hymns-minor",
+    "title": "ホメロス風讃歌（小讃歌）",
+    "originalTitle": "Homeric Hymns",
+    "author": "作者不詳",
+    "translator": "H. G. エヴリン・ホワイト英訳（ローブ古典叢書, 1914年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前7世紀以降（歌ごとに異なり、諸説あり）",
+    "url": "https://www.theoi.com/Text/HomericHymns3.html",
+    "urlLabel": "Theoi Project（エヴリン・ホワイト英訳）",
+    "notes": "神々への短い讃歌群。第9歌・第27歌（アルテミス）、第18歌（ヘルメス）を参照した。箇所は歌の番号で示す。"
+  },
+  {
+    "id": "callimachus-hymns",
+    "title": "讃歌",
+    "originalTitle": "Hymni",
+    "author": "カリマコス",
+    "translator": "A. W. メア英訳（ローブ古典叢書, 1921年）",
+    "type": "primary",
+    "publishedPeriod": "紀元前3世紀",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "urlLabel": "Theoi Project（メア英訳）",
+    "notes": "アレクサンドリアの詩人カリマコスによる神々への讃歌。第3歌『アルテミス讃歌』を参照した。箇所は行番号で示す。"
+  },
+  {
+    "id": "inana-descent",
+    "title": "イナンナの冥界下り",
+    "originalTitle": "Inana's descent to the nether world",
+    "author": "作者不詳",
+    "translator": "ETCSL（オックスフォード大学）英訳",
+    "type": "primary",
+    "publishedPeriod": "紀元前2千年紀前半の写本で伝わる（成立時期は諸説あり）",
+    "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.4.1",
+    "urlLabel": "ETCSL t.1.4.1（オックスフォード大学）",
+    "notes": "女神イナンナが姉エレシュキガルの治める冥界へ下り、よみがえるまでを語るシュメール語の物語。箇所は行番号で示す。"
   }
 ]
