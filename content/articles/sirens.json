@@ -33,7 +33,8 @@
     "persephone",
     "medusa",
     "olympian-gods",
-    "greek-monsters"
+    "greek-monsters",
+    "orpheus-and-eurydice"
   ],
   "body": [
     {
@@ -72,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "それより前の世代の英雄たち、アルゴ号の一行もセイレーンに出会っています。紀元前3世紀の『アルゴナウティカ』では、オルフェウスが竪琴をかき鳴らし、歌声を圧倒しました。それでもブテスだけは海へ飛び込み、女神アフロディテに救われます。",
+      "text": "それより前の世代の英雄たち、アルゴ号の一行もセイレーンに出会っています。紀元前3世紀の『アルゴナウティカ』では、[オルフェウス](/articles/orpheus-and-eurydice/)が竪琴をかき鳴らし、歌声を圧倒しました。それでもブテスだけは海へ飛び込み、女神アフロディテに救われます。",
       "claimIds": ["siren-orpheus"]
     },
     {

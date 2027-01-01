@@ -21,8 +21,12 @@
   "figureIds": ["orpheus", "hades", "persephone"],
   "mythologyIds": ["greek"],
   "storyIds": [],
-  "workIds": ["saint-seiya", "kaos"],
-  "characterIds": ["saint-seiya-orphee", "kaos-orpheus"],
+  "workIds": ["saint-seiya", "kaos", "persona-3"],
+  "characterIds": [
+    "saint-seiya-orphee",
+    "kaos-orpheus",
+    "persona-3-protagonist"
+  ],
   "topicIds": ["underworld", "taboo"],
   "sourceIds": [
     "apollodorus-library",
@@ -31,7 +35,8 @@
     "plato-symposium",
     "pausanias-description",
     "work-saint-seiya",
-    "work-kaos"
+    "work-kaos",
+    "work-persona-3"
   ],
   "relatedArticleIds": [
     "izanagi-and-orpheus",
@@ -48,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "オルフェウスは、竪琴と歌の名手として語られるギリシャ神話の詩人です。母は詩の女神ムーサの一人カリオペ、父はオイアグロスで、アポロンの子ともいわれました。その歌は石や木さえ動かしたといいます。妻の名がエウリュディケです。",
+      "text": "オルフェウスは、竪琴と歌の名手として語られるギリシャ神話の詩人です。母は詩の女神ムーサの一人カリオペ、父はオイアグロスで、[アポロン](/articles/apollo/)の子ともいわれました。その歌は石や木さえ動かしたといいます。妻の名がエウリュディケです。",
       "claimIds": ["or-who"]
     },
     {
@@ -179,9 +184,10 @@
       "ordered": false,
       "items": [
         "『聖闘士星矢』：[琴座のオルフェ](/characters/saint-seiya-orphee/)。毒蛇にかまれて死んだ恋人ユリティースを追い、冥界に乗り込む",
-        "『KAOS／カオス』：[オルフェウス](/characters/kaos-orpheus/)。事故で死んだ妻リディ（エウリュディケ）を取り戻すため冥界へ下る"
+        "『KAOS／カオス』：[オルフェウス](/characters/kaos-orpheus/)。事故で死んだ妻リディ（エウリュディケ）を取り戻すため冥界へ下る",
+        "『ペルソナ3』：[主人公](/characters/persona-3-protagonist/)。最初に呼び出すペルソナがオルフェウス"
       ],
-      "claimIds": ["or-works"]
+      "claimIds": ["or-works", "or-works-2"]
     },
     {
       "type": "heading",
@@ -304,6 +310,14 @@
       "text": "『聖闘士星矢』の琴座のオルフェは死んだ恋人ユリティースのために冥界へ乗り込み、『KAOS／カオス』のオルフェウスは死んだ妻を取り戻すため冥界へ下る。",
       "classification": "creative",
       "sourceIds": ["work-saint-seiya", "work-kaos"],
+      "verificationStatus": "partially_verified",
+      "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
+    },
+    {
+      "id": "or-works-2",
+      "text": "『ペルソナ3』の主人公が最初に呼び出すペルソナはオルフェウスである。",
+      "classification": "creative",
+      "sourceIds": ["work-persona-3"],
       "verificationStatus": "partially_verified",
       "note": "当サイトの既存キャラクターページの記述による。作品本編との照合はしていない。"
     }

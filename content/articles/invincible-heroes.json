@@ -24,7 +24,11 @@
   "mythologyIds": ["greek", "norse", "indian"],
   "storyIds": [],
   "workIds": ["god-of-war-2018", "fate-apocrypha"],
-  "characterIds": ["god-of-war-baldur", "fate-apocrypha-red-lancer"],
+  "characterIds": [
+    "god-of-war-baldur",
+    "fate-apocrypha-red-lancer",
+    "god-of-war-baldur-death"
+  ],
   "topicIds": [],
   "sourceIds": [
     "statius-achilleid",
@@ -212,7 +216,7 @@
       "type": "list",
       "ordered": false,
       "items": [
-        "『ゴッド・オブ・ウォー』：[バルドル](/characters/god-of-war-baldur/)。母フレイヤの魔法で傷つかない体を得た代わりに、何も感じられなくなる",
+        "『ゴッド・オブ・ウォー』：[バルドル](/characters/god-of-war-baldur/)。母フレイヤの魔法で傷つかない体を得た代わりに、何も感じられなくなる。不死身が破られる場面は[バルドルの死](/characters/god-of-war-baldur-death/)で解説",
         "『Fate/Apocrypha』：[赤のランサー](/characters/fate-apocrypha-red-lancer/)。真名はカルナで、体と一体化したような黄金の鎧をまとう"
       ],
       "claimIds": ["iv-works"]

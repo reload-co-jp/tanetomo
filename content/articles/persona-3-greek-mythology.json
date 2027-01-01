@@ -52,7 +52,8 @@
   "relatedArticleIds": [
     "izanagi-and-orpheus",
     "persona-4-japanese-mythology",
-    "athena"
+    "athena",
+    "orpheus-and-eurydice"
   ],
   "body": [
     {
@@ -82,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "主人公が最初に呼び出すペルソナは、ギリシャ神話の竪琴の名手オルフェウスです。物語の最後、主人公は宇宙のアルカナ「ユニバース」の力で、自らの命を封印として、世界に死をもたらすニュクスを封じました。",
+      "text": "主人公が最初に呼び出すペルソナは、ギリシャ神話の竪琴の名手[オルフェウス](/articles/orpheus-and-eurydice/)です。物語の最後、主人公は宇宙のアルカナ「ユニバース」の力で、自らの命を封印として、世界に死をもたらすニュクスを封じました。",
       "claimIds": ["p3a-hero"]
     },
     {

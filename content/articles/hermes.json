@@ -28,7 +28,13 @@
     "persona-3",
     "sailor-moon"
   ],
-  "characterIds": [],
+  "characterIds": [
+    "record-of-ragnarok-hermes",
+    "danmachi-hermes",
+    "hades-2-hermes",
+    "persona-3-junpei",
+    "sailor-moon-mercury"
+  ],
   "topicIds": [],
   "sourceIds": [
     "homeric-hymn-hermes",

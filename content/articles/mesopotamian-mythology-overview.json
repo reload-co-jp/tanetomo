@@ -36,7 +36,12 @@
     "marduk-and-tiamat"
   ],
   "workIds": ["fate-stay-night", "fate-grand-order", "danmachi"],
-  "characterIds": [],
+  "characterIds": [
+    "fate-stay-night-gilgamesh",
+    "fgo-ishtar",
+    "fgo-tiamat",
+    "danmachi-ishtar"
+  ],
   "topicIds": [],
   "sourceIds": ["gilgamesh-epic", "enuma-elish", "inana-descent"],
   "relatedArticleIds": ["gilgamesh", "enuma-elish", "persephone"],

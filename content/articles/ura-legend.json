@@ -286,5 +286,9 @@
     "akutagawa-momotaro",
     "tougen-anki-official"
   ],
-  "relatedArticleIds": ["momotaro", "japanese-legends-overview"]
+  "relatedArticleIds": [
+    "momotaro",
+    "japanese-legends-overview",
+    "what-is-mythology"
+  ]
 }

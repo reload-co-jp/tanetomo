@@ -17,7 +17,7 @@
   "workIds": [],
   "topicIds": ["monsters", "heroic-quest"],
   "sourceIds": ["homer-iliad", "hesiod-theogony", "apollodorus-library"],
-  "relatedArticleIds": ["pegasus", "greek-monsters"],
+  "relatedArticleIds": ["pegasus", "greek-monsters", "sphinx"],
   "body": [
     {
       "type": "heading",
